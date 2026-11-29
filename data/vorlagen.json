@@ -48,11 +48,83 @@
     "Art. 336c OR"
    ],
    "related": [
+    "kuendigungsgespraech",
     "unterschied-ordentliche-fristlose-kuendigung",
     "sperrfristen",
     "missbraeuchliche-kuendigung"
    ],
    "tool": "kuendigung"
+  },
+  {
+   "slug": "gespraechsleitfaden-kuendigung",
+   "title": "Gesprächsleitfaden Kündigungsgespräch",
+   "short": "Leitfaden Kündigungsgespräch",
+   "seo_title": "Kündigungsgespräch Leitfaden Vorlage (Word, PDF)",
+   "description": "Kostenloser Leitfaden für das Kündigungsgespräch als Word und PDF: Vorbereitung, Ablauf, Formulierungen, Merkblatt für die betroffene Person und Gesprächsprotokoll.",
+   "intro": "Leitfaden zum Ausdrucken und Mitnehmen ins Kündigungsgespräch: Prüfpunkte vorab, Ablauf mit Formulierungen, die wichtigsten Informationen für die betroffene Person und ein Protokoll für das Personaldossier.",
+   "wann": "Zur Vorbereitung und Durchführung jedes Kündigungsgesprächs durch Führungskräfte und HR, zusammen mit dem Kündigungsschreiben.",
+   "hinweise": [
+    "Den Leitfaden vor dem Gespräch mit der Führungskraft durchgehen und die Rollen klären: Wer sagt was?",
+    "Formulierungen an die eigene Sprache anpassen, aber den Entscheid immer klar und am Anfang mitteilen.",
+    "Das Protokoll unmittelbar nach dem Gespräch ausfüllen und ins Personaldossier legen.",
+    "Den Abschnitt «Informationen für die Mitarbeiterin / den Mitarbeiter» kann man der Person als Merkblatt mitgeben."
+   ],
+   "refs": [
+    "Art. 335 OR",
+    "Art. 335c OR",
+    "Art. 336c OR",
+    "Art. 330a OR"
+   ],
+   "related": [
+    "kuendigungsgespraech",
+    "sperrfristen",
+    "missbraeuchliche-kuendigung"
+   ],
+   "tool": "kuendigung",
+   "text": [
+    "# Leitfaden für das Kündigungsgespräch",
+    "Mitarbeiter/in: [Vorname Name], Funktion: [Funktion], Eintritt: [Datum]",
+    "Gespräch am: [Datum], [Uhrzeit], Raum: [Raum]",
+    "Gesprächsführung: [Name, Funktion]; HR: [Name]",
+    "## 1. Vor dem Gespräch prüfen",
+    "- Probezeit abgelaufen? [ja/nein]  Kündigungsfrist: [Anzahl] Monate, Endtermin: [Datum]",
+    "- Keine Sperrfrist: nicht krank oder verunfallt, nicht schwanger, kein Militär-, Zivil- oder Schutzdienst, kein Betreuungsurlaub",
+    "- Kein Hinweis auf ein missbräuchliches Motiv (z.B. kürzlich geltend gemachte Ansprüche, Meldung von Missständen, Arbeitnehmervertretung)",
+    "- Bei älteren oder langjährigen Mitarbeitenden: vorher informiert, angehört und Alternativen geprüft",
+    "- Dokumentation vorhanden: Gespräche, Ziele, Verwarnungen",
+    "- GAV und Schwellenwerte Massenentlassung geprüft",
+    "- Ferien-, Überstunden- und Bonusansprüche berechnet",
+    "- Freistellung entschieden: [ja ab Datum / nein]",
+    "- Zeitpunkt passend: kein Geburtstag, kein Jubiläum, nicht unmittelbar vor Ferien",
+    "- Kündigungsschreiben unterzeichnet, zwei Exemplare, Merkblatt bereit",
+    "## 2. Ablauf und Formulierungen",
+    "Einstieg (1 Minute): «Danke, dass Sie sich Zeit nehmen. Ich habe heute leider eine schwierige Nachricht für Sie.»",
+    "Entscheid (1 Minute): «Wir haben entschieden, das Arbeitsverhältnis mit Ihnen auf den [Datum] zu kündigen.»",
+    "Grund (1 Minute): «Der Grund ist [kurzer, sachlicher Grund]. Dieser Entscheid ist definitiv.»",
+    "Pause: Reaktion abwarten, zuhören, nicht rechtfertigen und nicht diskutieren.",
+    "Fakten (5 Minuten): Kündigungstermin, Freistellung, Ferien und Überstunden, Lohn bis zum Ende, Arbeitszeugnis, Rückgabe von Arbeitsmitteln.",
+    "Übergabe: Kündigungsschreiben übergeben und Empfang bestätigen lassen. «Mit Ihrer Unterschrift bestätigen Sie nur den Erhalt, nicht Ihr Einverständnis.»",
+    "Abschluss: «Für Fragen ist [Name] Ihre Ansprechperson. Wir sehen uns am [Datum] zu einem zweiten Gespräch.»",
+    "Vermeiden: Smalltalk vor der Nachricht, Distanzierung vom Entscheid, neue Vorwürfe, Bemerkungen zu Alter, Gesundheit, Familie oder Herkunft, Versprechen zum Zeugnis oder zu Zahlungen.",
+    "## 3. Informationen für die Mitarbeiterin / den Mitarbeiter",
+    "- Letzter Arbeitstag: [Datum]; Ende des Arbeitsverhältnisses: [Datum]",
+    "- (Optional) Freistellung ab [Datum]; Ferien- und Überstundensaldo gelten damit als bezogen",
+    "- Lohn wird bis zum Ende des Arbeitsverhältnisses ausgerichtet; 13. Monatslohn [pro rata]",
+    "- Arbeitszeugnis: Zwischenzeugnis auf Wunsch, Schlusszeugnis zum Austritt",
+    "- Rückgabe von Laptop, Telefon, Schlüssel und Badge bis [Datum]",
+    "- Unfallversicherung: Deckung endet 31 Tage nach Ende des Lohnanspruchs; Abredeversicherung möglich",
+    "- Pensionskasse: Informationen zur Freizügigkeitsleistung folgen",
+    "- RAV: Anmeldung so früh wie möglich, Arbeitsbemühungen schon während der Kündigungsfrist",
+    "- Ansprechperson HR: [Name, Telefon, E-Mail]",
+    "## 4. Gesprächsprotokoll",
+    "Datum und Dauer: [Datum], [Uhrzeit] bis [Uhrzeit]",
+    "Anwesend: [Namen]",
+    "Kündigungsschreiben übergeben um [Uhrzeit]; Empfang bestätigt: [ja / verweigert]",
+    "Reaktion und Fragen der Mitarbeiterin / des Mitarbeiters: [Stichworte]",
+    "Vereinbarungen und nächste Schritte: [Stichworte]",
+    "|",
+    "=SIG:Gesprächsführung: [Name];HR: [Name]"
+   ]
   },
   {
    "slug": "kuendigung-arbeitnehmer",
@@ -145,6 +217,7 @@
     "Art. 337 OR"
    ],
    "related": [
+    "kuendigungsgespraech",
     "fristlose-kuendigung",
     "unterschied-ordentliche-fristlose-kuendigung"
    ],

@@ -256,6 +256,299 @@
       }
     },
     {
+      "slug": "kuendigungsgespraech",
+      "category": "arbeitsrecht",
+      "short": "Kündigungsgespräch",
+      "title": "Kündigungsgespräch: Checkliste und Gesprächsleitfaden",
+      "seo_title": "Kündigungsgespräch führen: Checkliste und Leitfaden für HR",
+      "description": "Kündigungsgespräch richtig vorbereiten und führen: was HR vorher prüfen muss, wie das Gespräch abläuft, was danach zu tun ist. Mit Checkliste und Leitfaden als Word und PDF.",
+      "intro": "Eine Kündigung ist rechtlich schnell ausgesprochen, menschlich aber eines der schwierigsten Gespräche im Führungsalltag. Mit dieser Checkliste prüfen Sie vorher die rechtlichen Fallstricke, führen das Gespräch klar und respektvoll und vergessen danach nichts.",
+      "vorlage": "gespraechsleitfaden-kuendigung",
+      "sections": [
+        {
+          "h": "Worauf es ankommt",
+          "p": "Ein gutes Kündigungsgespräch ist kurz, klar und respektvoll. Der Entscheid ist gefallen und wird nicht verhandelt. Die betroffene Person soll in den ersten Minuten wissen, worum es geht, und am Ende wissen, wie es weitergeht. Fehler passieren meist vorher: eine übersehene Sperrfrist, eine fehlende Dokumentation oder ein Zeitpunkt, der als verletzend empfunden wird."
+        },
+        {
+          "h": "Was Sie im Gespräch sagen und was besser nicht",
+          "items": [
+            {
+              "t": "Gut",
+              "d": "«Ich habe heute eine schwierige Nachricht für Sie: Wir haben entschieden, das Arbeitsverhältnis mit Ihnen zu kündigen.»"
+            },
+            {
+              "t": "Gut",
+              "d": "«Der Grund ist die Aufhebung Ihrer Stelle im Rahmen der Reorganisation. Das hat nichts mit Ihrer Person zu tun.» (nur wenn es stimmt)"
+            },
+            {
+              "t": "Gut",
+              "d": "«Ich verstehe, dass das ein Schock ist. Nehmen Sie sich die Zeit, die Sie brauchen.»"
+            },
+            {
+              "t": "Vermeiden",
+              "d": "Lange Einleitungen und Smalltalk, bevor die Nachricht kommt."
+            },
+            {
+              "t": "Vermeiden",
+              "d": "«Ich kann Sie gut verstehen, ich hätte auch anders entschieden.» Distanzierung vom Entscheid schwächt die Führung und lädt zur Verhandlung ein."
+            },
+            {
+              "t": "Vermeiden",
+              "d": "Neue Vorwürfe, Diskussion einzelner Vorfälle oder Aussagen zu Alter, Gesundheit, Familie oder Herkunft. Solche Bemerkungen können später als Hinweis auf ein missbräuchliches Motiv dienen."
+            },
+            {
+              "t": "Vermeiden",
+              "d": "Versprechen, die Sie nicht halten können, etwa zum Inhalt des Arbeitszeugnisses oder zu einer Abfindung."
+            }
+          ]
+        },
+        {
+          "h": "Ablauf in 15 bis 20 Minuten",
+          "items": [
+            {
+              "t": "1. Begrüssung, kurz",
+              "d": "Keine Floskeln, direkt zum Anlass."
+            },
+            {
+              "t": "2. Entscheid mitteilen",
+              "d": "In den ersten zwei Minuten, in einfachen Worten."
+            },
+            {
+              "t": "3. Grund kurz nennen",
+              "d": "Sachlich, in ein bis zwei Sätzen, ohne Diskussion."
+            },
+            {
+              "t": "4. Reaktion zulassen",
+              "d": "Pause machen, zuhören, nicht rechtfertigen."
+            },
+            {
+              "t": "5. Fakten erklären",
+              "d": "Kündigungstermin, Freistellung, Ferien, Lohn, Zeugnis, Rückgabe."
+            },
+            {
+              "t": "6. Schreiben übergeben",
+              "d": "Empfang bestätigen lassen; die Unterschrift bedeutet kein Einverständnis."
+            },
+            {
+              "t": "7. Nächste Schritte",
+              "d": "Wer ist Ansprechperson, wann folgt ein zweites Gespräch, wie wird das Team informiert."
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        {
+          "h": "Vor dem Gespräch: rechtlich prüfen",
+          "items": [
+            {
+              "t": "Sperrfristen prüfen",
+              "d": "Krankheit oder Unfall, Schwangerschaft und 16 Wochen nach der Geburt, Militär-, Zivil- oder Schutzdienst, Betreuungsurlaub: Nach der Probezeit ist eine Kündigung während einer Sperrfrist nichtig (Art. 336c OR).",
+              "th": "sperrfristen"
+            },
+            {
+              "t": "Probezeit klären",
+              "d": "Läuft die Probezeit noch, gilt eine Kündigungsfrist von sieben Tagen, sofern nichts anderes vereinbart ist (Art. 335b OR), und es gibt keine Sperrfristen.",
+              "th": "probezeit"
+            },
+            {
+              "t": "Kündigungsfrist und Endtermin berechnen",
+              "d": "Nach Vertrag, GAV oder Gesetz (Art. 335c OR), in der Regel auf ein Monatsende. Die Kündigung muss vor Beginn der Frist bei der Person eintreffen.",
+              "th": "kuendigung"
+            },
+            {
+              "t": "Missbrauchsrisiko prüfen",
+              "d": "Hat die Person kürzlich Ansprüche geltend gemacht, Missstände gemeldet oder ist sie Arbeitnehmervertreterin? Kündigungen als Reaktion darauf können missbräuchlich sein (Art. 336 OR).",
+              "th": "missbraeuchliche-kuendigung"
+            },
+            {
+              "t": "Ältere und langjährige Mitarbeitende",
+              "d": "Erhöhte Fürsorgepflicht: vorher informieren, anhören und mildere Massnahmen prüfen (BGE 132 III 115). Das Vorgehen dokumentieren."
+            },
+            {
+              "t": "Dokumentation vollständig",
+              "d": "Mitarbeitergespräche, Zielvereinbarungen, Verwarnungen, Leistungsbeurteilungen. Bei Konflikten: Welche Massnahmen wurden zur Entschärfung ergriffen?"
+            },
+            {
+              "t": "Massenentlassung oder GAV",
+              "d": "Werden innert 30 Tagen mehrere Kündigungen aus wirtschaftlichen Gründen ausgesprochen, die Schwellenwerte und das Konsultationsverfahren prüfen. GAV auf Konsultations- oder Anhörungspflichten prüfen.",
+              "th": "massenentlassung"
+            },
+            {
+              "t": "Ansprüche zusammenstellen",
+              "d": "Ferien- und Überstundensaldo, 13. Monatslohn und Bonus pro rata, Rückzahlungsvereinbarungen, Spesen, Konkurrenzverbot, Mitarbeiterbeteiligungen."
+            }
+          ]
+        },
+        {
+          "h": "Vor dem Gespräch: organisieren",
+          "items": [
+            {
+              "t": "Wer führt das Gespräch?",
+              "d": "Die direkte vorgesetzte Person führt, HR ist dabei. Nicht mehr als zwei Personen auf Arbeitgeberseite."
+            },
+            {
+              "t": "Kündigungsschreiben bereit",
+              "d": "Unterzeichnet, mit Empfangsbestätigung. Zweites Exemplar mitnehmen. Vorlage: Kündigung durch den Arbeitgeber."
+            },
+            {
+              "t": "Freistellung entscheiden",
+              "d": "Bleibt die Person bis zum Ende im Betrieb oder wird sie freigestellt? Ferien und Überstunden ausdrücklich regeln.",
+              "th": "freistellung"
+            },
+            {
+              "t": "Raum und Zeit",
+              "d": "Ein ruhiger, geschlossener Raum. Ein Zeitpunkt, nach dem die Person nach Hause gehen kann, ohne an Kolleginnen und Kollegen vorbei zu müssen."
+            },
+            {
+              "t": "Kommunikation vorbereiten",
+              "d": "Was wird dem Team, den Kunden und Lieferanten wann gesagt? Die betroffene Person zuerst fragen, wie sie es wünscht."
+            },
+            {
+              "t": "IT und Zugänge",
+              "d": "Bei Freistellung: Wann werden Zugänge gesperrt? Gibt es private Daten auf Geräten, die die Person noch sichern darf?"
+            }
+          ]
+        },
+        {
+          "h": "Fingerspitzengefühl beim Zeitpunkt",
+          "items": [
+            {
+              "t": "Nicht am Geburtstag oder Dienstjubiläum",
+              "d": "Rechtlich ohne Bedeutung, menschlich verletzend und bleibt in Erinnerung, bei der Person und im Team."
+            },
+            {
+              "t": "Nicht kurz vor Ferien oder Feiertagen",
+              "d": "Wenn möglich nicht am letzten Tag vor den Ferien oder unmittelbar vor Weihnachten. Rechtlich zulässig, aber Ferien sind keine Sperrfrist."
+            },
+            {
+              "t": "Persönliche Situation beachten",
+              "d": "Todesfall in der Familie, Geburt eines Kindes, eben zurück aus einer längeren Abwesenheit: Hier besonders sorgfältig abwägen."
+            },
+            {
+              "t": "Nicht per E-Mail, Telefon oder vor dem Team",
+              "d": "Wenn immer möglich persönlich und unter vier (bzw. sechs) Augen. Bei Homeoffice: Video nur als Ausnahme, das Schreiben trotzdem nachweisbar zustellen."
+            },
+            {
+              "t": "Wochentag bewusst wählen",
+              "d": "Viele Fachleute raten von Freitagnachmittag ab, weil Fragen und Unterstützung dann bis Montag warten. Früh in der Woche bleibt Zeit für ein Folgegespräch."
+            }
+          ]
+        },
+        {
+          "h": "Im Gespräch",
+          "items": [
+            {
+              "t": "Entscheid in den ersten zwei Minuten",
+              "d": "Klar und ohne Umschweife. Der Entscheid steht fest und wird nicht verhandelt."
+            },
+            {
+              "t": "Grund kurz und sachlich",
+              "d": "Ein Grund muss nicht genannt werden, ein ehrlicher kurzer Satz ist aber fair. Verlangt die Person eine Begründung, muss sie schriftlich erfolgen (Art. 335 Abs. 2 OR)."
+            },
+            {
+              "t": "Emotionen zulassen",
+              "d": "Zuhören, nicht beschwichtigen und nicht rechtfertigen. Taschentücher und Wasser bereithalten."
+            },
+            {
+              "t": "Schreiben übergeben, Empfang bestätigen",
+              "d": "Weigert sich die Person, den Empfang zu bestätigen, das Gespräch mit Datum und Zeugen protokollieren."
+            },
+            {
+              "t": "Wichtige Informationen auch schriftlich",
+              "d": "Unter Schock wird wenig behalten. Ein Merkblatt mit Endtermin, Freistellung, Ferien, Ansprechperson und Sozialversicherungen mitgeben."
+            },
+            {
+              "t": "Nächstes Gespräch vereinbaren",
+              "d": "Ein Folgegespräch in den nächsten Tagen für offene Fragen, Zeugnis und Übergabe."
+            }
+          ]
+        },
+        {
+          "h": "Nach dem Gespräch",
+          "items": [
+            {
+              "t": "Gesprächsnotiz erstellen",
+              "d": "Datum, Teilnehmende, Ablauf, Reaktion, Übergabe des Schreibens. Ins Personaldossier."
+            },
+            {
+              "t": "Team informieren",
+              "d": "Zeitnah, kurz und respektvoll, ohne Details zu Gründen. Vorher mit der betroffenen Person abstimmen."
+            },
+            {
+              "t": "Lohn, Sozialversicherungen und Pensionskasse",
+              "d": "Austritt im Lohnsystem erfassen, Pensionskasse und Krankentaggeldversicherung melden. Auf die Nachdeckung bei der Unfallversicherung von 31 Tagen und die Abredeversicherung hinweisen.",
+              "th": "sozialversicherungen-lohn"
+            },
+            {
+              "t": "Hinweis auf das RAV",
+              "d": "Die Person sollte sich so früh wie möglich beim RAV melden und schon während der Kündigungsfrist Arbeitsbemühungen nachweisen."
+            },
+            {
+              "t": "Zeit für die Stellensuche",
+              "d": "Die Person hat Anspruch auf die übliche freie Zeit für die Stellensuche (Art. 329 Abs. 3 OR)."
+            },
+            {
+              "t": "Arbeitszeugnis",
+              "d": "Auf Wunsch ein Zwischenzeugnis, spätestens zum Austritt das Schlusszeugnis (Art. 330a OR).",
+              "th": "arbeitszeugnis"
+            },
+            {
+              "t": "Rückgabe und Abrechnung",
+              "d": "Laptop, Handy, Schlüssel, Badges und Unterlagen zurück (Art. 339a OR). Ferien, Überstunden und Spesen abrechnen."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Darf man jemandem an seinem Geburtstag kündigen?",
+          "a": "Rechtlich ja. Der Geburtstag ist keine Sperrfrist und macht eine Kündigung nicht missbräuchlich. Aus Respekt und mit Blick auf die Wirkung im Team sollte man diesen Tag aber meiden."
+        },
+        {
+          "q": "Muss die Person die Kündigung unterschreiben?",
+          "a": "Nein. Die Kündigung wirkt mit dem Empfang, eine Unterschrift ist nicht nötig. Die Empfangsbestätigung dient nur als Beweis, dass und wann die Kündigung zugegangen ist. Sie bedeutet kein Einverständnis."
+        },
+        {
+          "q": "Muss ich die Kündigung begründen?",
+          "a": "Nur auf Verlangen. Dann muss die Begründung schriftlich erfolgen (Art. 335 Abs. 2 OR). Sie sollte wahr und sachlich sein, da sie in einem Verfahren wegen missbräuchlicher Kündigung eine Rolle spielt."
+        },
+        {
+          "q": "Was gilt, wenn die Person nach dem Gespräch krank wird?",
+          "a": "Wurde die Kündigung vor der Krankheit zugestellt, ist sie gültig. Fällt die Krankheit in die Kündigungsfrist, wird diese nach der Probezeit unterbrochen und läuft nach der Genesung weiter (Art. 336c Abs. 2 OR)."
+        },
+        {
+          "q": "Wer sollte das Kündigungsgespräch führen?",
+          "a": "In der Regel die direkte vorgesetzte Person, begleitet von HR. Die Führungskraft vertritt den Entscheid, HR beantwortet Fragen zu Lohn, Ferien, Sozialversicherungen und Zeugnis."
+        },
+        {
+          "q": "Kann man die Kündigung per E-Mail aussprechen?",
+          "a": "Wenn Vertrag oder GAV keine Schriftform verlangen, ist eine Kündigung formfrei gültig. Der Arbeitgeber muss aber den Zugang beweisen, und eine Kündigung per E-Mail wirkt respektlos. Besser persönlich übergeben oder eingeschrieben senden."
+        }
+      ],
+      "tools": [
+        "kuendigung",
+        "ferien"
+      ],
+      "refs": [
+        "Art. 335 OR",
+        "Art. 335c OR",
+        "Art. 336 OR",
+        "Art. 336c OR",
+        "Art. 329 Abs. 3 OR",
+        "Art. 330a OR",
+        "Art. 339a OR"
+      ],
+      "match": {
+        "tags": [
+          "Kündigung",
+          "Kündigungsgespräch"
+        ],
+        "words": [
+          "Kündigungsgespräch"
+        ]
+      }
+    },
+    {
       "slug": "sperrfristen",
       "category": "arbeitsrecht",
       "title": "Sperrfristen: Kündigung bei Krankheit, Unfall und Schwangerschaft",
