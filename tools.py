@@ -31,7 +31,7 @@ function addMonths(d,n){var y=d.getUTCFullYear(),m=d.getUTCMonth()+n,day=d.getUT
 function endOfMonth(d){return new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+1,0));}
 function dienstjahr(start,d){var n=0;while(addMonths(start,12*(n+1))<=d)n++;return n+1;}
 function anniversary(start,n){return addMonths(start,12*n);}
-function out(id,html){var el=$(id);el.innerHTML=html;el.hidden=false;}
+function out(id,html){var el=$(id);el.innerHTML=html;el.hidden=false;var f=$('f');if(!f)return;f.querySelectorAll('[aria-invalid]').forEach(function(x){x.removeAttribute('aria-invalid');});if(html.indexOf('class="warn"')<0)return;var bad=[].filter.call(f.querySelectorAll('input:invalid,select:invalid'),function(x){return x.offsetParent!==null;});bad.forEach(function(x){x.setAttribute('aria-invalid','true');});if(bad.length)bad[0].focus();}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function chf(n){return 'CHF '+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,"'");}
 """

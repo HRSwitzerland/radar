@@ -206,28 +206,6 @@ def write(path, content):
         f.write(content)
 
 
-def cover(a, cls="cover"):
-    """Deterministische, verspielte Titelgrafik pro Artikel (SVG, keine Fremdbilder)."""
-    fg, bg = PALETTE.get(a["category"], ("#2b2540", "#efebff"))
-    rnd = random.Random(int(hashlib.md5(a["id"].encode()).hexdigest(), 16))
-    accents = ["#ffd76e", "#ff6f59", "#bfe8d6", "#ddd3ff", "#ffffff"]
-    shapes = []
-    for _ in range(3):
-        cx, cy, r = rnd.randint(40, 560), rnd.randint(20, 300), rnd.randint(50, 130)
-        col = rnd.choice(accents + [fg])
-        op = 0.9 if col != fg else 0.18
-        shapes.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{col}" opacity="{op}"/>')
-    x0 = rnd.randint(-40, 120)
-    pts = " ".join(f"{x0 + i * 60},{rnd.randint(120, 260) + (25 if i % 2 else -25)}" for i in range(12))
-    shapes.append(f'<polyline points="{pts}" fill="none" stroke="{fg}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>')
-    dots = "".join(f'<circle cx="{rnd.randint(380, 590)}" cy="{rnd.randint(20, 120)}" r="5" fill="{fg}" opacity=".5"/>' for _ in range(7))
-    rx, ry = rnd.randint(30, 420), rnd.randint(30, 200)
-    rect = f'<rect x="{rx}" y="{ry}" width="{rnd.randint(70, 140)}" height="{rnd.randint(70, 140)}" rx="26" fill="{rnd.choice(accents)}" transform="rotate({rnd.randint(-25, 25)} {rx + 50} {ry + 50})"/>'
-    icon = ICONS[a["category"]].replace('viewBox="0 0 24 24"', 'x="248" y="108" width="104" height="104" viewBox="0 0 24 24"').replace('stroke="currentColor"', f'stroke="{fg}"').replace('stroke-width="2"', 'stroke-width="1.6"')
-    badge = '<circle cx="300" cy="160" r="82" fill="#ffffff"/>'
-    return f'<svg class="{cls}" viewBox="0 0 600 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration zur Rubrik {e(CATS[a["category"]][0])}"><rect width="600" height="320" fill="{bg}"/>{"".join(shapes)}{rect}{dots}{badge}{icon}</svg>'
-
-
 # ---------- Farben: helle und dunkle Variante pro Rubrik, mit Kontrastprüfung ----------
 DARK_BG, DARK_INK, LIGHT_INK = "#17141f", "#f3f0fa", "#2b2540"
 MIN_CONTRAST = 4.5  # WCAG AA für normalen Text
@@ -542,13 +520,18 @@ if (copy) {{
 """
 
 
-def meta(a, up, long=False, rt=True):
+def tag_label(k):
+    return f'<span class="tag" style="{cat_style(k)}">{e(CATS[k][1])}</span>'
+
+
+def meta(a, up, long=False, rt=True, tag_link=True):
     eff = f'<span class="eff">gilt ab {d_short(a["effective"])}</span>' if a.get("effective") else ""
     when = d_long(a["published"]) if long else d_short(a["published"])
     rts = f'<span class="dot-sep">{reading_time(a)} Min. Lesezeit</span>' if rt else ""
     bg = '<span class="bg-badge">Hintergrund</span>' if a.get("type") == "hintergrund" else ""
     alert = '<span class="alert-badge">Eilmeldung</span>' if a.get("alert") else ""
-    return f'<div class="meta">{alert}{bg}{tag(a["category"], up)}<time datetime="{a["published"]}">{when}</time>{eff}{rts}</div>'
+    t = tag(a["category"], up) if tag_link else tag_label(a["category"])
+    return f'<div class="meta">{alert}{bg}{t}<time datetime="{a["published"]}">{when}</time>{eff}{rts}</div>'
 
 
 def card(a, up, size=""):
@@ -558,7 +541,7 @@ def card(a, up, size=""):
         teaser = teaser[:170].rsplit(" ", 1)[0] + " …"
     return f"""<article class="card {size}" data-cat="{a['category']}" style="{cat_style(a['category'])}">
   <a class="card-link" href="{href}" tabindex="-1" aria-hidden="true"></a>
-  <div class="card-body"><div class="card-top"><span class="icon" aria-hidden="true">{ICONS[a['category']]}</span>{meta(a, up, rt=False)}</div><h3><a href="{href}">{e(a['title'])}</a></h3><p>{e(teaser)}</p><span class="more">Weiterlesen</span></div>
+  <div class="card-body"><div class="card-top"><span class="icon" aria-hidden="true">{ICONS[a['category']]}</span>{meta(a, up, rt=False, tag_link=False)}</div><h3><a href="{href}">{e(a['title'])}</a></h3><p>{e(teaser)}</p><span class="more">Weiterlesen</span></div>
 </article>"""
 
 
@@ -658,11 +641,11 @@ def build_home():
             tags[t] = tags.get(t, 0) + 1
     tag_html = "".join(f'<a class="topic" href="suche.html#{e(t)}">{e(t)}<span>{n}</span></a>' for t, n in sorted(tags.items(), key=lambda x: (-x[1], x[0]))[:18])
     body = f"""<section class="hero"><div class="wrap">
-  <div class="today"><span class="hand">Heute auf dem Radar</span><span class="today-date">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</span></div>
+  <div class="today"><span class="hand">Neu auf dem Radar</span><span class="today-date">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</span></div>
   <div class="hero-grid">
     <article class="lead-story" style="{cat_style(lead['category'])}">
       <a class="card-link" href="artikel/{lead['id']}.html" tabindex="-1" aria-hidden="true"></a>
-      <div class="lead-body"><div class="lead-top"><span class="sticker">Top-Thema</span></div>{meta(lead, '')}<h1><a href="artikel/{lead['id']}.html">{e(lead['title'])}</a></h1><p>{e(lead['teaser'])}</p>{lead_hr(lead)}<span class="btn">Ganzen Beitrag lesen</span></div>
+      <div class="lead-body"><div class="lead-top"><span class="sticker">Top-Thema</span></div>{meta(lead, '', tag_link=False)}<h1><a href="artikel/{lead['id']}.html">{e(lead['title'])}</a></h1><p>{e(lead['teaser'])}</p>{lead_hr(lead)}<span class="btn">Ganzen Beitrag lesen</span></div>
     </article>
     <aside class="side-stories" aria-label="Weitere Top-Beiträge"><h2 class="hand">Ebenfalls wichtig</h2>{"".join(mini_row(a, "") for a in side)}</aside>
   </div>
@@ -770,6 +753,8 @@ def build_jobs():
 <div class="job-chips" aria-label="Schnellfilter">{"".join(f'<button type="button" class="topic job-chip" data-f="{e(x)}">{e(x)}</button>' for x in ("Zürich", "Basel", "Bern", "Luzern", "Zug", "St. Gallen", "Aargau", "Genf", "Lausanne", "HR Business Partner", "Leiter HR", "Payroll", "Recruit", "Generalist"))}</div>
 <p class="job-count" id="job-count">{len(jobs)} {"Stelle" if len(jobs) == 1 else "Stellen"} bei {len(firms)} {"Arbeitgeber" if len(firms) == 1 else "Arbeitgebern"}.{upd}</p>
 {f'<ul class="jobs" id="jobs">{rows}</ul>' if jobs else empty}
+<div class="job-none" id="job-none" hidden><p>Keine Stelle passt zu «<span id="job-none-q"></span>».</p><button type="button" class="btn ghost" id="job-reset">Filter zurücksetzen</button></div>
+<p class="job-more-row" id="job-more-row" hidden><button type="button" class="btn ghost" id="job-more">Weitere Stellen anzeigen</button></p>
 <div class="job-note"><h2>So funktioniert die Liste</h2>
 <p>Wir zeigen ausschliesslich Stellen, welche die Arbeitgeber selbst auf ihren Karriereseiten veröffentlichen, und verlinken direkt auf das Originalinserat. Die Bewerbung läuft beim Arbeitgeber; {e(SITE_NAME)} erhält keine Bewerbungsdaten. Ein Teil der Stellen stammt aus der Jobsuchmaschine Jooble, der Rest direkt aus den Bewerbungssystemen der Arbeitgeber. Angaben ohne Gewähr, massgebend ist das Inserat des Arbeitgebers.</p>
 <p>Sie möchten, dass Ihre HR-Stellen hier erscheinen? <a href="ueber.html">Melden Sie sich bei uns.</a></p>
@@ -779,13 +764,22 @@ def build_jobs():
 (function () {{
   var q = document.getElementById('job-q'), list = document.getElementById('jobs'), cnt = document.getElementById('job-count');
   if (!q || !list) return;
-  var items = list.querySelectorAll('.job'), base = cnt.textContent;
-  document.querySelectorAll('.job-chip').forEach(function (b) {{ b.addEventListener('click', function () {{ q.value = q.value.trim().toLowerCase() === b.dataset.f.toLowerCase() ? '' : b.dataset.f; q.dispatchEvent(new Event('input')); }}); }});
-  q.addEventListener('input', function () {{
+  var items = list.querySelectorAll('.job'), base = cnt.textContent, PAGE = 30, shown = PAGE;
+  var none = document.getElementById('job-none'), noneQ = document.getElementById('job-none-q'), moreRow = document.getElementById('job-more-row'), more = document.getElementById('job-more');
+  function apply() {{
     var t = q.value.trim().toLowerCase().split(/\\s+/).filter(Boolean), n = 0;
-    items.forEach(function (li) {{ var ok = t.every(function (w) {{ return li.dataset.q.indexOf(w) > -1; }}); li.hidden = !ok; if (ok) n++; }});
+    items.forEach(function (li) {{ var ok = t.every(function (w) {{ return li.dataset.q.indexOf(w) > -1; }}); if (ok) n++; li.hidden = !(ok && (t.length || n <= shown)); }});
     cnt.textContent = t.length ? n + ' von ' + items.length + ' Stellen' : base;
-  }});
+    none.hidden = !(t.length && n === 0); noneQ.textContent = q.value.trim();
+    var rest = items.length - shown;
+    moreRow.hidden = t.length > 0 || rest <= 0;
+    more.textContent = 'Weitere ' + Math.min(PAGE, rest) + ' von ' + rest + ' Stellen anzeigen';
+  }}
+  document.querySelectorAll('.job-chip').forEach(function (b) {{ b.addEventListener('click', function () {{ q.value = q.value.trim().toLowerCase() === b.dataset.f.toLowerCase() ? '' : b.dataset.f; apply(); }}); }});
+  q.addEventListener('input', apply);
+  more.addEventListener('click', function () {{ shown += PAGE; apply(); }});
+  document.getElementById('job-reset').addEventListener('click', function () {{ q.value = ''; apply(); q.focus(); }});
+  apply();
   if (location.hash.length > 1) {{ q.value = decodeURIComponent(location.hash.slice(1)); q.dispatchEvent(new Event('input')); }}
 }})();
 </script>"""
@@ -850,7 +844,7 @@ def build_career():
 def build_article(a, draft=False):
     up = "../"
     k = a["category"]
-    secs = "".join(f"<h2>{e(s['h'])}</h2><p>{e(s['p'])}</p>" for s in a.get("sections", []))
+    secs = "".join(f"<h2 id=\"abschnitt-{i + 1}\">{e(s['h'])}</h2><p>{e(s['p'])}</p>" for i, s in enumerate(a.get("sections", [])))
     tldr = f'<div class="tldr"><span class="hand">In 30 Sekunden</span><p>{e(a["summary"])}</p></div>' if a.get("sections") else f'<div class="body"><p>{e(a["summary"])}</p></div>'
     takeaways = "".join(f"<li>{e(t)}</li>" for t in a.get("takeaways", []))
     refs = "".join(f'<span class="ref">{e(r)}</span>' for r in a.get("refs", []))
@@ -863,6 +857,11 @@ def build_article(a, draft=False):
     refs_block = f'<p class="refs-label">Rechtsgrundlagen und Stichworte</p><div class="refs">{refs}</div>' if refs else ""
     themes_html = "".join(f'<a class="topic theme-link" href="{up}thema/{t["slug"]}.html">Themenseite: {e(t.get("short") or t["title"].split(":")[0])}</a>' for t in themes_for(a))
     practice_h = "Das heisst für Legal" if k == "legal" else "Das heisst für HR"
+    toc = ""
+    if len(a.get("sections", [])) >= 4:
+        toc_items = "".join(f'<li><a href="#abschnitt-{i + 1}">{e(s["h"])}</a></li>' for i, s in enumerate(a["sections"]))
+        toc_items += f'<li><a href="#praxis">{practice_h}</a></li><li><a href="#q-h">Quellen</a></li>'
+        toc = f'<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">Inhalt</h2><ol>{toc_items}</ol></nav>'
     banner = '<div class="draft-banner"><b>Entwurf, nicht veröffentlicht.</b> Diese Vorschau ist nur über den direkten Link erreichbar und erscheint nirgends auf der Seite.</div>' if draft else ""
     body = f"""{banner}<article class="post" style="{cat_style(k)}">
   <div class="post-hero"><div class="narrow">
@@ -873,10 +872,10 @@ def build_article(a, draft=False):
     {event}
   </div></div>
   <div class="narrow">
-    <div class="post-cover">{cover(a)}</div>
     {tldr}
+    {toc}
     <div class="body">{secs}</div>
-    <div class="practice"><span class="icon">{BULB}</span><h2>{practice_h}</h2><ul>{takeaways}</ul></div>
+    <div class="practice" id="praxis"><span class="icon">{BULB}</span><h2>{practice_h}</h2><ul>{takeaways}</ul></div>
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Quellen</h2><ol>{srcs}</ol>{refs_block}</section>
     <div class="post-foot"><div class="topics">{themes_html}{tags_html}</div><button class="btn ghost" id="copy-link" type="button">{LINK}<span>Link kopieren</span></button></div>
     {"" if draft else nl_inline(up, f"Neues zu {CATS[k][0]} jeden Dienstag im Postfach", "Die wichtigsten Urteile, Gesetzesänderungen und Fristen der Woche, kompakt und mit Quellen. Kostenlos und jederzeit abbestellbar.", narrow=True)}
@@ -911,7 +910,7 @@ def build_category(k):
   <span class="cat-big" aria-hidden="true">{ICONS[k]}</span>
   <div><span class="hand">Rubrik</span><h1>{e(CATS[k][0])}</h1><p class="lead">{e(CATS[k][2])}</p><p class="count">{len(items)} Beiträge</p></div>
 </div></section>
-<section class="block"><div class="wrap"><div class="grid">{"".join(card(a, up) for a in items) or '<p class="empty">Noch keine Beiträge in dieser Rubrik. Schauen Sie bald wieder vorbei.</p>'}</div></div></section>"""
+<section class="block"><div class="wrap"><h2 class="sr-only">Alle Beiträge der Rubrik</h2><div class="grid">{"".join(card(a, up) for a in items) or '<p class="empty">Noch keine Beiträge in dieser Rubrik. Schauen Sie bald wieder vorbei.</p>'}</div></div></section>"""
     url = f"{SITE_URL}rubrik/{k}.html"
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": CATS[k][0], "description": CATS[k][2], "url": url, "inLanguage": "de-CH",
            "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE_URL}artikel/{a['id']}.html"} for i, a in enumerate(items[:20])]}},
@@ -1077,6 +1076,7 @@ def build_weeks():
 <span class="eyebrow"><span class="pill">Wochenrückblick</span></span>
 <h1>Die Woche im HR</h1>
 <p class="lead">Keine Zeit, jeden Tag reinzuschauen? Jede Woche fassen wir die wichtigsten Beiträge zusammen. Die aktuelle Woche wird laufend ergänzt, am Freitag erscheint die Einordnung der Redaktion.</p>
+<h2 class="sr-only">Alle Wochenrückblicke</h2>
 {rows}
 </div>"""
     write("woche/index.html", layout("Wochenrückblicke", body, 1, active="woche"))
@@ -1108,7 +1108,7 @@ def build_calculators():
   <span class="cat-big" aria-hidden="true">{ICONS['digital']}</span>
   <div><span class="hand">Werkzeugkiste</span><h1>HR-Rechner</h1><p class="lead">Die häufigsten Fragen aus dem HR-Alltag in Sekunden beantwortet, mit Erklärung jedes Rechenschritts und den gesetzlichen Grundlagen.</p></div>
 </div></section>
-<section class="block"><div class="wrap"><div class="tool-grid">{cards}</div></div></section>"""
+<section class="block"><div class="wrap"><h2 class="sr-only">Alle Rechner</h2><div class="tool-grid">{cards}</div></div></section>"""
     write("rechner/index.html", layout("HR-Rechner", body, 1, desc="Kostenlose HR-Rechner für die Schweiz: Kündigungsfrist und Sperrfrist, Lohnfortzahlung, Ferien pro rata, BVG.", active="rechner"))
 
 
@@ -1129,6 +1129,14 @@ def build_archive():
     write("archiv.html", layout("Archiv", body, 0, active="archiv"))
 
 
+def top_tags(n):
+    tags = {}
+    for a in articles():
+        for t in a.get("tags", []):
+            tags[t] = tags.get(t, 0) + 1
+    return [t for t, _ in sorted(tags.items(), key=lambda x: (-x[1], x[0]))[:n]]
+
+
 def build_search():
     index = [{"id": a["id"], "t": a["title"], "x": a["teaser"], "c": a["category"], "cn": CATS[a["category"]][1],
               "g": a.get("tags", []), "r": a.get("refs", []), "d": a["published"]} for a in articles()]
@@ -1139,21 +1147,29 @@ def build_search():
 <h1>Was suchen Sie?</h1>
 <div class="search-box">{SEARCH}<input type="search" id="q" placeholder="z.B. Kündigung, BVG, KI, Art. 336 OR" aria-label="Beiträge durchsuchen" autocomplete="off"></div>
 <p class="search-status" id="status" aria-live="polite"></p>
+<div class="search-suggest" id="suggest">
+  <h2>Beliebte Stichworte</h2>
+  <div class="topics">{"".join(f'<button type="button" class="topic" data-q="{e(t)}">{e(t)}</button>' for t in top_tags(14))}</div>
+  <h2>Oder direkt zu einem Thema</h2>
+  <div class="topics">{"".join(f'<a class="topic theme-link" href="thema/{t["slug"]}.html">{e(t.get("short") or t["title"].split(":")[0])}</a>' for t in [x for x in THEMEN if not x["slug"].startswith("unterschied-")][:8])}<a class="topic" href="thema/index.html">Alle Themen</a></div>
+</div>
 <div id="results" class="day-list"></div>
 </div>
 <script>
 (function () {{
   var COLORS = {colors};
-  var input = document.getElementById('q'), out = document.getElementById('results'), status = document.getElementById('status');
+  var input = document.getElementById('q'), out = document.getElementById('results'), status = document.getElementById('status'), suggest = document.getElementById('suggest');
+  suggest.querySelectorAll('button[data-q]').forEach(function (b) {{ b.addEventListener('click', function () {{ input.value = b.getAttribute('data-q'); render(); input.focus(); }}); }});
   var data = [];
   function render() {{
     var q = input.value.trim().toLowerCase();
     out.textContent = '';
-    if (!q) {{ status.textContent = data.length + ' Beiträge durchsuchbar.'; return; }}
+    if (!q) {{ status.textContent = data.length + ' Beiträge durchsuchbar.'; suggest.hidden = false; return; }}
     var hits = data.filter(function (a) {{
       return [a.t, a.x, a.cn, a.g.join(' '), a.r.join(' ')].join(' ').toLowerCase().indexOf(q) !== -1;
     }});
-    status.textContent = hits.length ? hits.length + ' Treffer' : 'Keine Treffer. Versuchen Sie einen anderen Begriff.';
+    status.textContent = hits.length ? hits.length + ' Treffer' : 'Keine Treffer für «' + input.value.trim() + '». Versuchen Sie einen anderen Begriff oder eines dieser Stichworte:';
+    suggest.hidden = hits.length > 0;
     hits.forEach(function (a) {{
       var link = document.createElement('a');
       link.className = 'mini-row'; link.href = 'artikel/' + a.id + '.html';
@@ -1197,7 +1213,7 @@ def build_background_page():
   <span class="cat-big" aria-hidden="true">{BOOK}</span>
   <div><span class="hand">Tiefer eintauchen</span><h1>Hintergrund &amp; Analyse</h1><p class="lead">Ausführliche Beiträge zu den grossen HR-Themen: Zusammenhänge, Rechtslage, Praxisbeispiele und Checklisten. Jeder Hintergrundartikel wird vor der Veröffentlichung redaktionell geprüft.</p><p class="count">{len(items)} Beiträge</p></div>
 </div></section>
-<section class="block"><div class="wrap"><div class="grid">{"".join(card(a, "") for a in items) or '<p class="empty">Der erste Hintergrundartikel erscheint in Kürze.</p>'}</div></div></section>"""
+<section class="block"><div class="wrap"><h2 class="sr-only">Alle Hintergrundartikel</h2><div class="grid">{"".join(card(a, "") for a in items) or '<p class="empty">Der erste Hintergrundartikel erscheint in Kürze.</p>'}</div></div></section>"""
     write("hintergrund.html", layout("Hintergrund & Analyse", body, 0, desc="Ausführliche Hintergrundartikel zu HR-Themen in der Schweiz.", active="hintergrund"))
 
 
@@ -1500,7 +1516,7 @@ def build_themes():
   <span class="cat-big" aria-hidden="true">{BOOK}</span>
   <div><span class="hand">Wissen kompakt</span><h1>Themen für HR und Legal</h1><p class="lead">Die Grundlagen zu den wichtigsten Fragen aus dem Alltag von HR- und Legal-Verantwortlichen, mit häufigen Fragen, Rechnern und allen aktuellen Beiträgen zum Thema.</p></div>
 </div></section>
-<section class="block"><div class="wrap"><div class="tool-grid">{cards}</div>
+<section class="block"><div class="wrap"><h2 class="sr-only">Alle Themen</h2><div class="tool-grid">{cards}</div>
 <p class="theme-note">Praktische Hilfen: <a href="{up}vorlagen/index.html">Mustervorlagen als Word und PDF</a> · <a href="{up}leitentscheide.html">Leitentscheide des Bundesgerichts</a> · <a href="{up}feiertage.html">Feiertage nach Kanton</a> · <a href="{up}familienzulagen.html">Familienzulagen nach Kanton</a></p></div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Themen für HR und Legal", "url": SITE_URL + "thema/", "inLanguage": "de-CH"},
           breadcrumb([("Aktuell", SITE_URL), ("Themen", SITE_URL + "thema/")])]
