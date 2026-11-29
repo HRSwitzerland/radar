@@ -1,0 +1,492 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HR Radar//Fristen und Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HR Radar: Fristen und Termine
+X-WR-TIMEZONE:Europe/Zurich
+X-WR-CALDESC:Inkrafttreten\, Fristen und Termine für HR in der Schweiz. Oh
+ ne Gewähr\, massgebend sind die verlinkten Quellen.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a-abstimmung-ahv-mwst-29-november@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:13. AHV-Rente: Am Sonntag entscheidet das Stimmvolk über die Finan
+ zierung
+DESCRIPTION:Am 29. November geht es um 0\,4 Prozentpunkte mehr Mehrwertsteu
+ er für die AHV. Die Umfragen zeigen ein knappes Rennen. Was die Vorlage f
+ ür Arbeitgeber und Lohnbuchhaltung bedeutet und was nicht.\n\nhttps://hr-
+ radar.ch/artikel/abstimmung-ahv-mwst-29-november.html
+URL:https://hr-radar.ch/artikel/abstimmung-ahv-mwst-29-november.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-c23ac36d78e1ac82@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Volksabstimmungen u.a. zur Finanzierung der 13. AHV-Rente (MWST) un
+ d im Wallis zum Mindestlohn
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-41d5a53265d1afb8@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:WBF legt die definitive Liste der meldepflichtigen Berufsarten 2027
+  fest (Ende November)
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-0c68f62663b92ccb@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Art. 32c ArGV 2 (Start-ups) tritt in Kraft
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-argv2-32c@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Start-ups: Neue Ausnahmen von Arbeits- und Ruhezeiten ab 1. Dezembe
+ r 2026
+DESCRIPTION:Der Bundesrat hat mit einer Revision der ArGV 2 die parlamentar
+ ische Initiative 16.442 umgesetzt. Ausnahmen von den allgemeinen Arbeits- 
+ und Ruhezeitvorschriften gelten nur\, wenn kumulativ: spezifische Fähigke
+ iten\, grosse Autonomie\, eine Kapitalbeteiligung über einen Mitarbeiterb
+ eteiligungsplan und die Arbeit in spezifischen\, befristeten Projekten vor
+ liegen.\n\nhttps://hr-radar.ch/artikel/argv2-32c.html
+URL:https://hr-radar.ch/artikel/argv2-32c.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-1b5d8f678a3f9dd5@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:EU-Plattformrichtlinie (EU) 2024/2831: Ende der Umsetzungsfrist\, V
+ ermutung der Anstellung gilt
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-eu-plattformrichtlinie-2-dezember-2026@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:EU-Plattformrichtlinie: Ab 2. Dezember gilt die Vermutung der Anste
+ llung
+DESCRIPTION:In einer Woche läuft die Frist zur Umsetzung der EU-Richtlinie
+  über Plattformarbeit ab. Die meisten Staaten sind im Verzug\, doch für 
+ Schweizer Firmen\, die über Apps Arbeit in der EU vermitteln\, lohnt sich
+  der Blick schon jetzt.\n\nhttps://hr-radar.ch/artikel/eu-plattformrichtli
+ nie-2-dezember-2026.html
+URL:https://hr-radar.ch/artikel/eu-plattformrichtlinie-2-dezember-2026.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-ahv-renten-2027@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:AHV/IV-Renten steigen um rund 1\,59 %\, Beitragssatz bleibt bei 10\
+ ,6 %
+DESCRIPTION:Der Bundesrat erhöht die Renten per 1. Januar 2027: Die Minima
+ lrente steigt auf CHF 1'280\, die Maximalrente auf CHF 2'560 pro Monat. De
+ r AHV/IV/EO-Beitragssatz bleibt bei 10\,6 % (je 5\,3 % Arbeitgeber und Arb
+ eitnehmende). Die 13. AHV-Rente wird im Dezember 2026 erstmals ausbezahlt.
+ \n\nhttps://hr-radar.ch/artikel/ahv-renten-2027.html
+URL:https://hr-radar.ch/artikel/ahv-renten-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-bvg-mindestzins@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:BVG-Mindestzins steigt auf 2 %
+DESCRIPTION:Der Bundesrat hebt den Mindestzinssatz im BVG-Obligatorium ab J
+ anuar 2027 von 1\,25 % auf 2 % an. Er geht damit über die Empfehlung der 
+ BVG-Kommission von 1\,75 % hinaus.\n\nhttps://hr-radar.ch/artikel/bvg-mind
+ estzins.html
+URL:https://hr-radar.ch/artikel/bvg-mindestzins.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-grenzgaenger-frankreich@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Grenzgänger aus Frankreich: Homeoffice-Tage und Lohndaten werden m
+ eldepflichtig
+DESCRIPTION:Ab 2027 melden Arbeitgeber Homeoffice-Tage und Lohndaten von Mi
+ tarbeitenden mit Wohnsitz in Frankreich an die kantonalen Steuerämter\; d
+ er automatische Lohndatenaustausch mit Frankreich startet am 1. Januar 202
+ 7. Massgebend sind 40 % der Arbeitszeit für die Steuer und 49\,9 % für d
+ ie Sozialversicherung. Die erste Übermittlung für das Jahr 2026 erfolgt 
+ Anfang 2027\, im Kanton Waadt bis 28. Februar 2027.\n\nhttps://hr-radar.ch
+ /artikel/grenzgaenger-frankreich.html
+URL:https://hr-radar.ch/artikel/grenzgaenger-frankreich.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-mindestloehne-2027@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Kantonale Mindestlöhne 2027
+DESCRIPTION:Genf: CHF 24.73 pro Stunde. Basel-Stadt: CHF 22.50 (bisher 22.2
+ 0)\, der Mindestlohn muss jeden Monat erreicht werden\, ein 13. Monatslohn
+  gleicht nicht aus. Jura: CHF 21.40 (unverändert). Tessin: je nach Branch
+ e CHF 20.50 bis 21.00. Neuenburg: Betrag 2027 noch nicht publiziert. Im Wa
+ llis wird am 29. November 2026 über eine Mindestlohn-Initiative (CHF 22.0
+ 0) abgestimmt.\n\nhttps://hr-radar.ch/artikel/mindestloehne-2027.html
+URL:https://hr-radar.ch/artikel/mindestloehne-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-kurzarbeit-2027@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Kurzarbeit: Gleitzeit-Toleranz fällt weg\, verlängerte Bezugsdaue
+ r läuft aus
+DESCRIPTION:Ab 2027 entfällt die Toleranz von 20 Stunden positivem Gleitze
+ itsaldo\; positive Salden müssen vor dem Bezug abgebaut werden. Die auf 2
+ 4 Monate verlängerte Höchstbezugsdauer gilt bis 31. Januar 2027\; danach
+  ist eine schrittweise Rückkehr zu den ordentlichen Regeln vorgesehen\, 
+ über die der Bundesrat im Dezember entscheidet. Ab 2028 ist ein höherer 
+ Arbeitgeber-Anteil bei der Wartezeit (3 statt 1 Tag) geplant\; die Vernehm
+ lassung folgt im Frühjahr 2027.\n\nhttps://hr-radar.ch/artikel/kurzarbeit
+ -2027.html
+URL:https://hr-radar.ch/artikel/kurzarbeit-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-3504b6db5d313994@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Neue AHV/BVG-Werte\, BVG-Mindestzins 2 %\, Wegfall Gleitzeit-Tolera
+ nz bei Kurzarbeit
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-bvg-grenzbetraege@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Neue BVG-Grenzbeträge und 3a-Maxima ab 2027
+DESCRIPTION:Mit der Rentenerhöhung steigen die BVG-Werte: Eintrittsschwell
+ e CHF 23'040\, Koordinationsabzug CHF 26'880\, oberer Grenzbetrag CHF 92'1
+ 60\, maximal koordinierter Lohn CHF 65'280\, minimal koordinierter Lohn CH
+ F 3'840. Der 3a-Maximalabzug beträgt CHF 7'373 mit und CHF 36'864 ohne Pe
+ nsionskasse.\n\nhttps://hr-radar.ch/artikel/bvg-grenzbetraege.html
+URL:https://hr-radar.ch/artikel/bvg-grenzbetraege.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-60b742b05244a4e4@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Neue Verpackungsverordnung (VerpV) tritt in Kraft\; weitere Pflicht
+ en gestaffelt bis 2032
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-verpackungsverordnung-2027@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Neue Verpackungsverordnung ab 2027: Welche Pflichten auf Hersteller
+  und Händler zukommen
+DESCRIPTION:Am 1. Januar 2027 tritt die neue Verpackungsverordnung in Kraft
+ . Sie ersetzt die Regeln für Getränkeverpackungen und erfasst erstmals a
+ lle Verpackungen. Die wichtigsten Pflichten kommen gestaffelt bis 2032\, v
+ orbereiten sollten sich Firmen aber schon jetzt.\n\nhttps://hr-radar.ch/ar
+ tikel/verpackungsverordnung-2027.html
+URL:https://hr-radar.ch/artikel/verpackungsverordnung-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-patentrecht-2027@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Neues Patentrecht ab 1. Januar 2027: Jede Anmeldung bekommt eine Re
+ cherche
+DESCRIPTION:Ab Januar prüft das IGE bei jeder Patentanmeldung den Stand de
+ r Technik\, auf Wunsch auch vollständig nach internationalem Standard. Wa
+ s KMU und Erfinder vor dem Stichtag wissen sollten.\n\nhttps://hr-radar.ch
+ /artikel/patentrecht-2027.html
+URL:https://hr-radar.ch/artikel/patentrecht-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-stellenmeldepflicht-2027@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Stellenmeldepflicht 2027: Neu auch Detailhandel
+DESCRIPTION:Gemäss provisorischer Liste fallen 2027 rund 14\,7 % der Erwer
+ bstätigen unter meldepflichtige Berufsarten (2026: 10\,8 %). Neu dazu kom
+ men unter anderem Detailhandel\, Sicherheitspersonal\, Baristas\, Fachleut
+ e für strategische Planung sowie Regie und Produktion. Das WBF legt die d
+ efinitive Liste Ende November 2026 fest.\n\nhttps://hr-radar.ch/artikel/st
+ ellenmeldepflicht-2027.html
+URL:https://hr-radar.ch/artikel/stellenmeldepflicht-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-transparenzregister-konzernstrukturen@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Transparenzregister in der Gruppe: Wie Legal die wirtschaftlich Ber
+ echtigten durch Konzernketten richtig ermittelt
+DESCRIPTION:Am 1. Januar 2027 läuft die erste Meldefrist für Aktiengesell
+ schaften mit ordentlicher Revision ab. Einfach ist die Meldung nur bei kla
+ ren Verhältnissen – in Holdingstrukturen\, mit Aktionärbindungsverträ
+ gen oder ausländischen Müttern stecken die Tücken im Detail.\n\nhttps:/
+ /hr-radar.ch/artikel/transparenzregister-konzernstrukturen.html
+URL:https://hr-radar.ch/artikel/transparenzregister-konzernstrukturen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-transparenzregister-fristen-2027@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Transparenzregister: Für viele AG läuft die Meldefrist am 1. Janu
+ ar 2027 ab
+DESCRIPTION:Seit 1. Oktober 2026 gilt das neue Transparenzgesetz. Bestehend
+ e Gesellschaften müssen ihre wirtschaftlich berechtigten Personen gestaff
+ elt bis April 2027 melden\, eine AG mit ordentlicher Revision schon in fü
+ nf Wochen.\n\nhttps://hr-radar.ch/artikel/transparenzregister-fristen-2027
+ .html
+URL:https://hr-radar.ch/artikel/transparenzregister-fristen-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-575d248274e50d82@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Transparenzregister: Meldefrist für AG mit ordentlicher Revision\;
+  neues Patentrecht\; MWST-Portalpflicht für Saldo- und Pauschalsteuersatz
+ methode
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-8d245b63b9557f76@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:EU-Maschinenverordnung (EU) 2023/1230 gilt\; ohne MRA-Aktualisierun
+ g Zusatzzertifizierung und EU-Vertreter für bestimmte Maschinen
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-maschinenverordnung-mra-2027@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Neue EU-Maschinenverordnung ab 20. Januar 2027: Schweizer Zertifika
+ te könnten nicht mehr reichen
+DESCRIPTION:In acht Wochen gilt in der EU die neue Maschinenverordnung. Wei
+ l Brüssel das Abkommen über die gegenseitige Anerkennung nicht aktualisi
+ ert\, drohen Schweizer Exporteuren zusätzliche Zertifizierungen und eine 
+ Vertretung in der EU.\n\nhttps://hr-radar.ch/artikel/maschinenverordnung-m
+ ra-2027.html
+URL:https://hr-radar.ch/artikel/maschinenverordnung-mra-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-3d59965fce139025@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Ende der verlängerten Kurzarbeits-Bezugsdauer von 24 Monaten
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-f2567d9e6c67f3fb@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Transparenzregister: Meldefrist für übrige Gesellschaften mit ord
+ entlicher Revision
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-632e3843090de3e0@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Ende der Vernehmlassung zur IV-Integrationsreform (u.a. +0\,2 Lohnp
+ rozente)
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-iv-integrationsreform-lohnbeitraege@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:IV-Integrationsreform: Lohnbeiträge sollen um 0\,2 Prozentpunkte s
+ teigen
+DESCRIPTION:Der IV droht das Geld auszugehen. Der Bundesrat will Lohnbeitr
+ äge erhöhen\, hohe Löhne befristet zusätzlich belasten und junge Erkra
+ nkte gezielter eingliedern. Die Vernehmlassung läuft bis am 4. Februar 20
+ 27\, die Kritik kommt von beiden Seiten.\n\nhttps://hr-radar.ch/artikel/iv
+ -integrationsreform-lohnbeitraege.html
+URL:https://hr-radar.ch/artikel/iv-integrationsreform-lohnbeitraege.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-69416efc6b6b15bd@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Waadt: Frist für die Meldung der Homeoffice-Tage französischer Gr
+ enzgänger 2026
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-dc6d1b313a3312f0@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Transparenzregister: Meldefrist für AG ohne ordentliche Revision
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-2ba27a32bc29b4f5@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Transparenzregister: Meldefrist für alle übrigen Gesellschaften (
+ u.a. GmbH ohne ordentliche Revision)
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-cc3c10e6de6cbe47@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:BVV 3: flexiblere Begünstigtenordnung in der Säule 3a
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-bvv-anpassungen@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Säule 3a: Mehr Flexibilität bei Begünstigten ab 1. Juni 2027
+DESCRIPTION:Der Bundesrat hat die BVV 3 und mehrere BVG-Verordnungen angepa
+ sst. Versicherte können die Begünstigten ihrer 3a-Leistungen ab Juni 202
+ 7 flexibler bestimmen. Die BVV 2 wird mit der 13. AHV-Altersrente koordini
+ ert\, und Vorsorgeeinrichtungen erhalten Zugang zu kurzfristiger Liquidit
+ ät für Wechselkursrisiken.\n\nhttps://hr-radar.ch/artikel/bvv-anpassunge
+ n.html
+URL:https://hr-radar.ch/artikel/bvv-anpassungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-cbcef7826ed9a1f7@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Angleichung der EO-Leistungen für Eltern
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-eo-angleichung@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:EO-Leistungen für Eltern werden per 1. Juli 2027 angeglichen
+DESCRIPTION:Das Parlament hat eine Revision des Erwerbsersatzgesetzes verab
+ schiedet\, die Leistungen für die verschiedenen Anspruchsgruppen vereinhe
+ itlicht. Mütter\, Väter\, die Ehefrau der Mutter\, Adoptiveltern sowie E
+ ltern schwer beeinträchtigter Kinder erhalten neu ebenfalls Nebenleistung
+ en der EO wie Kinder- und Betriebszulagen\, wie sie bisher nur Dienstleist
+ ende bekamen.\n\nhttps://hr-radar.ch/artikel/eo-angleichung.html
+URL:https://hr-radar.ch/artikel/eo-angleichung.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-78772f5a5cfe90a7@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20281001
+DTEND;VALUE=DATE:20281002
+SUMMARY:Transparenzregister: Frist\, wenn alle wirtschaftlich Berechtigten 
+ im Handelsregister eingetragen sind
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-fristenlauf-wochenendzustellung-2029@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:Post am Samstag im Briefkasten: Ab 2029 beginnen Fristen erst am Mo
+ ntag
+DESCRIPTION:Der Bundesrat setzt die neue Zustellregel für das ganze Bundes
+ recht auf den 1. Januar 2029 in Kraft. Wer Verfügungen\, Urteile oder Kü
+ ndigungen per A-Post Plus erhält oder verschickt\, sollte die Fristberech
+ nung anpassen.\n\nhttps://hr-radar.ch/artikel/fristenlauf-wochenendzustell
+ ung-2029.html
+URL:https://hr-radar.ch/artikel/fristenlauf-wochenendzustellung-2029.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-8b51632096c70a92@hr-radar.ch
+DTSTAMP:20261129T060000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:Zustellung am Wochenende: Fristen beginnen im ganzen Bundesrecht er
+ st am nächsten Werktag
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

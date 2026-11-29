@@ -48,6 +48,15 @@ Grundfarben in `assets/style.css` (je hell und dunkel definiert):
 ## Impressum und Datenschutzerklärung
 `build.py` (`build_legal`) erzeugt `impressum.html` und `datenschutz.html` erst, wenn in `data/articles.json` unter `site` die Felder `publisher` (Name und Adresse, ohne eckige Klammern) und `contact_email` ausgefüllt sind. Dann erscheinen auch die Links im Footer, auf der Über-Seite und bei der Newsletter-Einwilligung. Der Text ist ein Entwurf und muss vor dem Aktivieren rechtlich geprüft werden; bei neuen Diensten (z.B. anderes Hosting, eigene Schriften statt Google Fonts) den Text in `build_legal` anpassen.
 
+## Fristen-Kalender
+`build.py` (`build_calendar`) erzeugt bei jedem Build `termine.ics`: alle `effective`-Daten der Artikel und alle `termine`, kommend plus die letzten 60 Tage. Abonnieren über `aenderungen.html#kalender` (webcal-Link, Google Kalender, Link zum Kopieren für Outlook). Die Startseite verlinkt im Termine-Panel dorthin.
+
+## Schriften
+Fraunces, Nunito und IBM Plex Mono liegen lokal in `assets/fonts/` (SIL Open Font License, Lizenzdateien im Ordner) und werden in `assets/style.css` per `@font-face` geladen. Keine Anfragen an Google Fonts; Caveat (Handschrift) wird nicht mehr verwendet.
+
+## Newsletter-Hinweise
+`nl_inline()` in build.py: kurze Anmeldung (alle Rubriken und Eilmeldungen) auf der Startseite, unter jedem Artikel (Titel mit Rubrikname) und auf jeder Themenseite.
+
 ## Startseite: Aufbau
 Reihenfolge: Top-Thema (ohne Illustration, mit erstem «Das heisst für HR»-Hinweis) und «Ebenfalls wichtig», dann «Auf einen Blick» (Kennzahlen, Termine). Jeder Beitrag erscheint nur einmal als Karte: Top-Thema, «Ebenfalls wichtig», Hintergrund-Block, «Neueste Beiträge» (auf dem Handy zuerst 6, Rest per Knopf). «Die Rubriken» ist ein kompaktes Verzeichnis mit Beiträgen, die weiter oben noch nicht stehen. Nach «Neueste Beiträge» steht eine kurze Newsletter-Anmeldung (alle Rubriken und Eilmeldungen; Themenwahl auf `newsletter.html`).
 

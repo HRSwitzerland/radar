@@ -394,9 +394,8 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
 <link rel="icon" href="{up}assets/og/favicon.png" type="image/png">
 {extra_head}{palette_css()}{ld_html}
 <link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{up}feed.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&family=Nunito:wght@400;600;700;800&family=Caveat:wght@600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="preload" href="{up}assets/fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{up}assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}assets/style.css">
 </head>
 <body>
@@ -483,6 +482,13 @@ if (bar) {{
   }};
   window.addEventListener('scroll', onScroll, {{ passive: true }}); onScroll();
 }}
+document.querySelectorAll('[data-copy]').forEach(function (b) {{
+  b.addEventListener('click', function () {{
+    var src = document.querySelector(b.getAttribute('data-copy')); if (!src) return;
+    var done = function () {{ b.querySelector('span').textContent = 'Link kopiert'; }};
+    try {{ navigator.clipboard.writeText(src.value).then(done, function () {{ src.select(); }}); }} catch (err) {{ src.select(); }}
+  }});
+}});
 var copy = document.getElementById('copy-link');
 if (copy) {{
   copy.addEventListener('click', function () {{
@@ -545,7 +551,7 @@ def termine_panel(limit=None):
     if not ts:
         return ""
     lis = "".join(f'<li>{cal(t["date"])}<span><span class="sr-only">{d_short(t["date"])}: </span>{e(t["label"])}</span></li>' for t in ts)
-    return f'<div class="panel"><h3>Termine und Fristen</h3><ul class="dates">{lis}</ul></div>'
+    return f'<div class="panel"><h3>Termine und Fristen</h3><ul class="dates">{lis}</ul><p class="cal-link"><a href="aenderungen.html#kalender">Fristen im eigenen Kalender abonnieren</a></p></div>'
 
 
 def chips(target, present):
@@ -660,22 +666,26 @@ def lead_hr(a):
     return f'<div class="lead-hr"><b>Das heisst für HR</b><p>{e(tip)}</p></div>'
 
 
-def nl_inline():
-    """Kompakte Newsletter-Anmeldung für die Startseite: alle Rubriken, Themenwahl auf newsletter.html."""
+def nl_inline(up="", heading="Das Wichtigste der Woche im Postfach",
+              text="Kompakt und mit Link zu jedem Beitrag. Kostenlos und jederzeit abbestellbar.", narrow=False):
+    """Kompakte Newsletter-Anmeldung (alle Rubriken und Eilmeldungen; Themenwahl auf newsletter.html).
+    narrow=True: einspaltig für schmale Spalten (Artikel, Themenseiten), ohne eigenen Abschnitt."""
     if not NL_ACTION:
         return ""
     topics = "".join(f'<input type="hidden" name="{nl.ATTR[k]}" value="1">' for k in CATS)
-    return f"""<section class="nl-band"><div class="wrap"><div class="nl-box">
-  <div><span class="hand">Newsletter · jeden Dienstag</span><h2>Das Wichtigste der Woche im Postfach</h2><p>Kompakt und mit Link zu jedem Beitrag. Kostenlos und jederzeit abbestellbar.</p></div>
+    dse = f" <a href='{up}datenschutz.html'>Datenschutz</a>" if HAS_PUBLISHER else ""
+    box = f"""<div class="nl-box{' nl-box-narrow' if narrow else ''}">
+  <div><span class="hand">Newsletter · jeden Dienstag</span><h2>{e(heading)}</h2><p>{e(text)}</p></div>
   <form class="nl-inline" action="{e(NL_ACTION)}" method="post">
-    <div class="nl-row"><label class="sr-only" for="nl-email-home">E-Mail-Adresse</label><input type="email" id="nl-email-home" name="EMAIL" required autocomplete="email" placeholder="vorname.name@firma.ch"><button class="btn" type="submit">Abonnieren</button></div>
-    <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required><span>Ich bin einverstanden, dass meine E-Mail-Adresse für den Newsletter gespeichert und vom Versanddienst Brevo verarbeitet wird. Abmelden ist jederzeit möglich.{" <a href='datenschutz.html'>Datenschutz</a>" if HAS_PUBLISHER else ""}</span></label>
+    <div class="nl-row"><label class="sr-only" for="nl-email-inline">E-Mail-Adresse</label><input type="email" id="nl-email-inline" name="EMAIL" required autocomplete="email" placeholder="vorname.name@firma.ch"><button class="btn" type="submit">Abonnieren</button></div>
+    <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required><span>Ich bin einverstanden, dass meine E-Mail-Adresse für den Newsletter gespeichert und vom Versanddienst Brevo verarbeitet wird. Abmelden ist jederzeit möglich.{dse}</span></label>
     {topics}<input type="hidden" name="{nl.ALERT_ATTR}" value="1">
     <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
     <input type="hidden" name="locale" value="de"><input type="hidden" name="html_type" value="simple">
-    <p class="nl-small">Sie erhalten alle Rubriken und seltene Eilmeldungen. <a href="newsletter.html#anmelden">Themen selbst wählen</a></p>
+    <p class="nl-small">Sie erhalten alle Rubriken und seltene Eilmeldungen. <a href="{up}newsletter.html#anmelden">Themen selbst wählen</a></p>
   </form>
-</div></div></section>"""
+</div>"""
+    return box if narrow else f'<section class="nl-band"><div class="wrap">{box}</div></section>'
 
 
 def support_box(up, heading="Hat Ihnen dieser Beitrag geholfen?"):
@@ -829,6 +839,7 @@ def build_article(a, draft=False):
     <div class="practice"><span class="icon">{BULB}</span><h2>{practice_h}</h2><ul>{takeaways}</ul></div>
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Quellen</h2><ol>{srcs}</ol>{refs_block}</section>
     <div class="post-foot"><div class="topics">{themes_html}{tags_html}</div><button class="btn ghost" id="copy-link" type="button">{LINK}<span>Link kopieren</span></button></div>
+    {"" if draft else nl_inline(up, f"Neues zu {CATS[k][0]} jeden Dienstag im Postfach", "Die wichtigsten Urteile, Gesetzesänderungen und Fristen der Woche, kompakt und mit Quellen. Kostenlos und jederzeit abbestellbar.", narrow=True)}
     {support_box(up)}
   </div>
 </article>
@@ -892,6 +903,74 @@ def home_extras():
 </div></div></section>"""
 
 
+CAL_FILE = "termine.ics"
+
+
+def _ics_text(t):
+    return t.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+
+
+def _ics_fold(line):
+    """Zeilen nach RFC 5545 auf höchstens 75 Bytes falten."""
+    raw = line.encode("utf-8")
+    if len(raw) <= 75:
+        return line
+    parts, cur = [], b""
+    for ch in line:
+        b = ch.encode("utf-8")
+        if len(cur) + len(b) > (75 if not parts else 74):
+            parts.append(cur.decode("utf-8")); cur = b""
+        cur += b
+    parts.append(cur.decode("utf-8"))
+    return "\r\n ".join(parts)
+
+
+def build_calendar():
+    """Abonnierbarer Kalender mit Inkrafttreten («gilt ab») und Terminen: termine.ics.
+    Enthält kommende Einträge und die letzten 60 Tage, damit Abonnierte sie nicht sofort verlieren."""
+    today = date.today()
+    since = date.fromordinal(today.toordinal() - 60).isoformat()
+    stamp = DATA["updated"].replace("-", "") + "T060000Z"
+    events = []
+    for a in articles():
+        if a.get("effective") and a["effective"] >= since:
+            events.append((a["effective"], f"{a['title']}", a["teaser"], f"{SITE_URL}artikel/{a['id']}.html", "a-" + a["id"]))
+    for t in DATA.get("termine", []):
+        if t["date"] >= since:
+            uid = "t-" + hashlib.md5((t["date"] + t["label"]).encode("utf-8")).hexdigest()[:16]
+            events.append((t["date"], t["label"], "", f"{SITE_URL}aenderungen.html", uid))
+    events.sort()
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", f"PRODID:-//{SITE_NAME}//Fristen und Termine//DE", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+             f"X-WR-CALNAME:{_ics_text(SITE_NAME)}: Fristen und Termine", "X-WR-TIMEZONE:Europe/Zurich",
+             f"X-WR-CALDESC:{_ics_text('Inkrafttreten, Fristen und Termine für HR in der Schweiz. Ohne Gewähr, massgebend sind die verlinkten Quellen.')}",
+             "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]
+    host = SITE_URL.split("//", 1)[-1].split("/", 1)[0]
+    for d, title, desc, url, uid in events:
+        start = date.fromisoformat(d)
+        end = date.fromordinal(start.toordinal() + 1)
+        text = (desc + "\n\n" if desc else "") + url
+        lines += ["BEGIN:VEVENT", f"UID:{uid}@{host}", f"DTSTAMP:{stamp}",
+                  f"DTSTART;VALUE=DATE:{start.strftime('%Y%m%d')}", f"DTEND;VALUE=DATE:{end.strftime('%Y%m%d')}",
+                  f"SUMMARY:{_ics_text(title)}", f"DESCRIPTION:{_ics_text(text)}", f"URL:{url}", "TRANSP:TRANSPARENT", "END:VEVENT"]
+    lines.append("END:VCALENDAR")
+    with open(os.path.join(ROOT, CAL_FILE), "w", encoding="utf-8", newline="") as f:
+        f.write("\r\n".join(_ics_fold(l) for l in lines) + "\r\n")
+    return len(events)
+
+
+def cal_subscribe_box():
+    https_url = SITE_URL + CAL_FILE
+    webcal = "webcal://" + https_url.split("://", 1)[-1]
+    google = "https://calendar.google.com/calendar/r?cid=" + webcal
+    return f"""<section class="cal-sub no-print" id="kalender" aria-labelledby="kal-h">
+  <h2 id="kal-h">Fristen im eigenen Kalender</h2>
+  <p>Abonnieren Sie alle Inkrafttreten und Termine in Outlook, Apple Kalender oder Google Kalender. Neue Einträge erscheinen automatisch, ohne dass Sie etwas tun müssen.</p>
+  <div class="btn-row"><a class="btn" href="{webcal}">Kalender abonnieren</a><a class="btn ghost" href="{e(google)}" target="_blank" rel="noopener">In Google Kalender</a></div>
+  <p class="cal-copy"><label for="cal-url">Link für Outlook im Web und andere Programme</label><span class="cal-copy-row"><input id="cal-url" type="text" readonly value="{https_url}"><button class="btn ghost" type="button" data-copy="#cal-url"><span>Link kopieren</span></button></span></p>
+  <p class="hint">In Outlook: Kalender hinzufügen, «Aus dem Internet abonnieren» wählen und den Link einfügen.</p>
+</section>"""
+
+
 def build_changes():
     today = date.today().isoformat()
     entries = []
@@ -920,7 +999,7 @@ def build_changes():
   <div><span class="hand">Zeitleiste</span><h1>Das ändert sich</h1><p class="lead">Alle kommenden Inkrafttreten, Fristen und Termine für HR auf einen Blick, nach Monat geordnet. Zum Ausdrucken für Lohnbuchhaltung und Geschäftsleitung.</p>
   <div class="btn-row no-print"><button class="btn" id="print-btn" type="button">Seite drucken</button><a class="btn ghost" href="rubrik/gesetze.html">Alle Gesetzesbeiträge</a></div></div>
 </div></section>
-<div class="narrow page">{blocks or '<p class="empty">Aktuell sind keine kommenden Änderungen erfasst.</p>'}
+<div class="narrow page">{cal_subscribe_box()}{blocks or '<p class="empty">Aktuell sind keine kommenden Änderungen erfasst.</p>'}
 <p class="hint">Stand {d_long(DATA['updated'])}. Die Übersicht wird mit jedem neuen Beitrag automatisch aktualisiert. Massgebend sind die verlinkten Quellen.</p></div>"""
     write("aenderungen.html", layout("Das ändert sich", body, 0, desc="Alle kommenden Gesetzesänderungen, Inkrafttreten und Fristen für HR in der Schweiz auf einen Blick.", active="aenderungen"))
 
@@ -1106,6 +1185,7 @@ def build_newsletter_archive():
     rows = ""
     for i in issues:
         html_web = nl.build_issue_html(i, articles(), CATS, PALETTE, ORDER, SITE_NAME, SITE_URL, upcoming_list(), personalized=False)
+        html_web = re.sub(r'<link[^>]+fonts\.googleapis\.com[^>]*>', '', html_web)
         html_web = html_web.replace('<a href="{{ unsubscribe }}" style="color:#6b6580;">Newsletter abbestellen</a>', f'<a href="{SITE_URL}newsletter.html" style="color:#6b6580;">Newsletter abonnieren</a>')
         write(f"newsletter/archiv/{i['id']}.html", html_web)
         rows += f'<a class="list-row" href="newsletter/archiv/{i["id"]}.html"><div class="meta"><span class="pill-s">{e(i["label"])}</span><span>{d_long(i["date"])}</span></div><h3>{e(i.get("title") or "Newsletter")}</h3><p>{e(i.get("intro", ""))}</p></a>'
@@ -1191,7 +1271,7 @@ def build_legal():
 <p>{e(PUBLISHER)}<br>Kontakt: {mail}</p>
 <h2>Besuch der Website</h2>
 <p>Die Website wird über GitHub Pages (GitHub, Inc., USA) ausgeliefert. Dabei werden technisch notwendige Angaben wie IP-Adresse, Zeitpunkt, aufgerufene Seite und Browsertyp in Server-Protokollen erfasst, um die Seiten auszuliefern und den Betrieb zu sichern.</p>
-<p>Die Schriften werden von Servern der Google LLC (USA) geladen (Google Fonts). Dabei wird Ihre IP-Adresse an Google übermittelt.</p>
+<p>Schriften und alle übrigen Dateien werden direkt von dieser Website geladen, nicht von Drittanbietern.</p>
 <h2>Reichweitenmessung</h2>
 <p>Wir zählen Seitenaufrufe mit GoatCounter, um zu sehen, welche Beiträge gelesen werden. GoatCounter setzt keine Cookies und erstellt keine Nutzerprofile. Erfasst werden zum Beispiel aufgerufene Seite, Herkunftsseite, Browser, Bildschirmgrösse und Land.</p>
 <h2>Newsletter</h2>
@@ -1201,7 +1281,7 @@ def build_legal():
 <h2>Kontakt per E-Mail</h2>
 <p>Wenn Sie uns schreiben, bearbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten.</p>
 <h2>Bekanntgabe ins Ausland</h2>
-<p>Einzelne Dienstleister bearbeiten Daten in der EU (Brevo) oder in den USA (GitHub, Google). Für die USA stützen sich diese Anbieter auf das Swiss-U.S. Data Privacy Framework oder auf Standardvertragsklauseln.</p>
+<p>Einzelne Dienstleister bearbeiten Daten in der EU (Brevo) oder in den USA (GitHub). Für die USA stützt sich dieser Anbieter auf das Swiss-U.S. Data Privacy Framework oder auf Standardvertragsklauseln.</p>
 <h2>Ihre Rechte</h2>
 <p>Sie können Auskunft über Ihre Daten verlangen, ihre Berichtigung oder Löschung beantragen und eine Einwilligung jederzeit widerrufen. Schreiben Sie dafür an {mail}. Sie haben zudem das Recht, sich beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) zu beschweren.</p>
 </div>"""
@@ -1336,6 +1416,7 @@ def build_themes():
   {f'<h2>Häufige Fragen</h2><div class="faq">{faq}</div>' if faq else ''}
   {f'<h2>Passender Rechner</h2><div class="tool-grid">{tools_html}</div>' if tools_html else ''}
   <p class="theme-note">Ohne Gewähr. Allgemeine Information, keine Rechtsberatung. Massgebend sind Gesetz, Vertrag, GAV und die Umstände des Einzelfalls. Stand: {d_short(DATA['updated'])}.</p>
+  {nl_inline(up, "Änderungen zu diesem Thema nicht verpassen", "Jeden Dienstag die neuen Urteile, Gesetzesänderungen und Fristen für HR, kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}
 </div>
 <section class="block band-soft"><div class="wrap"><div class="block-head"><div><span class="hand">Aktuell</span><h2>Beiträge zum Thema</h2></div></div>
 <div class="grid">{grid}</div>
@@ -1427,6 +1508,7 @@ def main():
     for k in ORDER:
         build_category(k)
     build_changes()
+    build_calendar()
     build_weeks()
     build_calculators()
     build_archive()
