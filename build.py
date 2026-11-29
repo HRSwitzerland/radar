@@ -359,7 +359,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
     ld_html = "".join(ld_script(x) for x in (ld or []))
     cur = lambda key: ' aria-current="page"' if active == key else ""
     cats_nav = "".join(f'<a href="{up}rubrik/{k}.html" style="{cat_style(k)}"{cur("rubrik-" + k)}>{e(CATS[k][1])}</a>' for k in ORDER) + \
-        f'<span class="cats-sep" aria-hidden="true"></span><a href="{up}hintergrund.html" class="plain"{cur("hintergrund")}>Hintergrund</a><a href="{up}thema/index.html" class="plain"{cur("themen")}>Themen</a><a href="{up}vorlagen/index.html" class="plain"{' aria-current="page"' if active in ("vorlagen", "leitentscheide", "feiertage", "familienzulagen") else ""}>Vorlagen &amp; Hilfen</a>'
+        f'<span class="cats-sep" aria-hidden="true"></span><a href="{up}hintergrund.html" class="plain"{cur("hintergrund")}>Hintergrund</a><a href="{up}thema/index.html" class="plain"{cur("themen")}>Themen</a>'
     return f"""<!DOCTYPE html>
 <html lang="de-CH">
 <head>
@@ -401,6 +401,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
       {nav("aenderungen.html", "Das ändert sich", "aenderungen")}
       {nav("rechner/index.html", "Rechner", "rechner")}
       {nav("karriere.html", "Karriere", "karriere")}
+      <a href="{up}vorlagen/index.html" class="nav-extra"{' aria-current="page"' if active in ("vorlagen", "leitentscheide", "feiertage", "familienzulagen") else ""}>Vorlagen</a>
       {nav("newsletter.html", "Newsletter", "newsletter", "cta")}
       <a href="{up}suche.html" class="icon-link{' is-active' if active == 'suche' else ''}" aria-label="Suche">{SEARCH}</a>
     </nav>

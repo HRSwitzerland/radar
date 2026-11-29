@@ -648,3 +648,4 @@ table.cmp small.neu{color:#1f8a62;font-weight:700}
 .bge h3 span{display:block;font-weight:600;color:var(--muted);font-size:.92rem;margin-top:2px}
 .bge p{margin:0 0 6px}
 .bge-p{font-size:.94rem}
+@media (max-width: 560px) { nav.main a.nav-extra { display: none; } }
