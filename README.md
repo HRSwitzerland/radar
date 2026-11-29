@@ -57,6 +57,9 @@ Fraunces, Nunito und IBM Plex Mono liegen lokal in `assets/fonts/` (SIL Open Fon
 ## Newsletter-Hinweise
 `nl_inline()` in build.py: kurze Anmeldung (alle Rubriken und Eilmeldungen) auf der Startseite, unter jedem Artikel (Titel mit Rubrikname) und auf jeder Themenseite.
 
+## Vorschaubilder pro Artikel
+`og.py` zeichnet für jeden Artikel ein Vorschaubild (1200 x 630, `assets/og/artikel/<id>.png`) mit Rubrikfarbe, Logo, Rubrik, Titel und Datum, dazu Hinweise wie «gilt ab» oder «Hintergrund». `build.py` (`article_og`) zeichnet ein Bild nur neu, wenn sich Titel, Rubrik, Datum oder Hinweise ändern (`manifest.json`), und hängt `?v=` an die Adresse, damit LinkedIn und Teams neue Bilder laden. Benötigt Pillow; ohne Pillow gilt weiterhin das Rubrikbild. Schriften für die Bilder: `assets/og/fonts` (SIL OFL). Nach Gestaltungsänderungen in `og.py` `OG_VERSION` in build.py erhöhen.
+
 ## Startseite: Aufbau
 Reihenfolge: Top-Thema (ohne Illustration, mit erstem «Das heisst für HR»-Hinweis) und «Ebenfalls wichtig», dann «Auf einen Blick» (Kennzahlen, Termine). Jeder Beitrag erscheint nur einmal als Karte: Top-Thema, «Ebenfalls wichtig», Hintergrund-Block, «Neueste Beiträge» (auf dem Handy zuerst 6, Rest per Knopf). «Die Rubriken» ist ein kompaktes Verzeichnis mit Beiträgen, die weiter oben noch nicht stehen. Nach «Neueste Beiträge» steht eine kurze Newsletter-Anmeldung (alle Rubriken und Eilmeldungen; Themenwahl auf `newsletter.html`).
 

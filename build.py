@@ -310,6 +310,46 @@ def tag(k, up):
     return f'<a class="tag" href="{up}rubrik/{k}.html" style="{cat_style(k)}">{e(CATS[k][1])}</a>'
 
 
+OG_ART_DIR = "assets/og/artikel"
+OG_VERSION = "1"  # erhöhen, wenn sich die Gestaltung in og.py ändert: dann werden alle Bilder neu erzeugt
+_OG_MAN = os.path.join(ROOT, OG_ART_DIR, "manifest.json")
+OG_MANIFEST = json.load(open(_OG_MAN, encoding="utf-8")) if os.path.exists(_OG_MAN) else {}
+
+
+def article_og(a):
+    """Vorschaubild pro Artikel (assets/og/artikel/<id>.png). Wird nur neu gezeichnet, wenn sich Titel,
+    Rubrik, Datum oder Hinweise ändern. Ohne Pillow bleibt es beim Rubrikbild."""
+    k = a["category"]
+    sig = json.dumps([OG_VERSION, a["title"], k, a["published"], a.get("effective", ""), a.get("type", ""), bool(a.get("alert"))], ensure_ascii=False)
+    key = hashlib.md5(sig.encode("utf-8")).hexdigest()[:10]
+    rel = f"{OG_ART_DIR}/{a['id']}.png"
+    full = os.path.join(ROOT, rel)
+    if OG_MANIFEST.get(a["id"]) != key or not os.path.exists(full):
+        try:
+            import og
+            fg, bg = PALETTE[k]
+            pills = []
+            if a.get("alert"):
+                pills.append(("Eilmeldung", "#2b2540", "#ff6f59"))
+            if a.get("type") == "hintergrund":
+                pills.append(("Hintergrund", "#ffd76e", "#2b2540"))
+            if a.get("effective"):
+                pills.append((f"gilt ab {d_short(a['effective'])}", "#c0392b", "#ffe8e2"))
+            og.render(full, a["title"], CATS[k][0], d_short(a["published"]), light_variant(fg, bg), bg, pills)
+            OG_MANIFEST[a["id"]] = key
+        except Exception as ex:
+            print(f"Hinweis: Vorschaubild für {a['id']} nicht erzeugt ({ex}), Rubrikbild wird verwendet.")
+            return og_image(k)
+    return f"{SITE_URL}{rel}?v={key}"
+
+
+def save_og_manifest():
+    os.makedirs(os.path.dirname(_OG_MAN), exist_ok=True)
+    with open(_OG_MAN, "w", encoding="utf-8") as f:
+        json.dump(OG_MANIFEST, f, ensure_ascii=False, indent=0, sort_keys=True)
+        f.write("\n")
+
+
 def og_image(cat=None):
     if cat and os.path.exists(os.path.join(ROOT, "assets", "og", f"{cat}.png")):
         return f"{SITE_URL}assets/og/{cat}.png"
@@ -349,7 +389,7 @@ FOOT_LINKS = [("thema/index.html", "Themen"), ("hintergrund.html", "Hintergrund"
              ([("impressum.html", "Impressum"), ("datenschutz.html", "Datenschutz")] if HAS_PUBLISHER else [])
 
 
-def layout(title, body, depth=0, desc="", active="", article=False, noindex=False, ld=None, og_type="website", cat=None, extra_head="", show_cats=None):
+def layout(title, body, depth=0, desc="", active="", article=False, noindex=False, ld=None, og_type="website", cat=None, extra_head="", show_cats=None, og=None):
     up = "../" * depth
     if show_cats is None:
         show_cats = active not in NO_CATS_BAR
@@ -383,13 +423,13 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{e(title if title != SITE_NAME else full_title)}">
 <meta property="og:description" content="{e(desc)}">
-<meta property="og:image" content="{og_image(cat)}">
+<meta property="og:image" content="{og or og_image(cat)}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{e(title if title != SITE_NAME else full_title)}">
 <meta name="twitter:description" content="{e(desc)}">
-<meta name="twitter:image" content="{og_image(cat)}">
+<meta name="twitter:image" content="{og or og_image(cat)}">
 <meta name="theme-color" content="#ffd76e">
 <link rel="icon" href="{up}assets/og/favicon.png" type="image/png">
 {extra_head}{palette_css()}{ld_html}
@@ -849,18 +889,19 @@ def build_article(a, draft=False):
         write(f"vorschau/{a['id']}.html", layout("Entwurf: " + a["title"], body, 1, desc=a["teaser"][:160], article=True, noindex=True))
     else:
         url = f"{SITE_URL}artikel/{a['id']}.html"
+        og_url = article_og(a)
         mod = a.get("updated", a["published"])
         LASTMOD[f"artikel/{a['id']}.html"] = mod
         art_ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"][:110],
                   "description": a["teaser"], "datePublished": a["published"], "dateModified": mod,
                   "inLanguage": "de-CH", "articleSection": CATS[k][0], "keywords": ", ".join(a.get("tags", [])),
-                  "image": [og_image(k)], "mainEntityOfPage": url,
+                  "image": [og_url], "mainEntityOfPage": url,
                   "author": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL}, "publisher": PUBLISHER_LD,
                   "isAccessibleForFree": True, "citation": [s["url"] for s in a.get("sources", [])]}
         crumbs = breadcrumb([("Aktuell", SITE_URL), (CATS[k][0], f"{SITE_URL}rubrik/{k}.html"), (a["title"], url)])
         extra = f'<meta property="article:published_time" content="{a["published"]}">\n<meta property="article:modified_time" content="{mod}">\n<meta property="article:section" content="{e(CATS[k][0])}">\n' + "".join(f'<meta property="article:tag" content="{e(t)}">\n' for t in a.get("tags", []))
         desc = (a["teaser"] if len(a["teaser"]) <= 160 else a["teaser"][:157].rsplit(" ", 1)[0] + " …")
-        write(f"artikel/{a['id']}.html", layout(a["title"], body, 1, desc=desc, article=True, ld=[art_ld, crumbs], og_type="article", cat=k, extra_head=extra))
+        write(f"artikel/{a['id']}.html", layout(a["title"], body, 1, desc=desc, article=True, ld=[art_ld, crumbs], og_type="article", cat=k, extra_head=extra, og=og_url))
 
 
 def build_category(k):
@@ -1509,6 +1550,7 @@ def main():
         build_category(k)
     build_changes()
     build_calendar()
+    save_og_manifest()
     build_weeks()
     build_calculators()
     build_archive()
