@@ -341,6 +341,12 @@ JOBS_ON = JOBS_N >= JOBS_MIN
 NO_CATS_BAR = {"aenderungen", "rechner", "karriere", "newsletter", "ueber"}
 
 
+FOOT_LINKS = [("thema/index.html", "Themen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
+              ("vorlagen/index.html", "Vorlagen"), ("leitentscheide.html", "Leitentscheide"), ("feiertage.html", "Feiertage"), ("familienzulagen.html", "Familienzulagen"),
+              ("karriere.html", "Karriere im HR")] + ([("stellen.html", "HR-Stellen")] if JOBS_ON else []) + \
+             [("suche.html", "Suche"), ("feed.xml", "RSS-Feed"), ("ueber.html", "Über")] + ([("unterstuetzen.html", "Unterstützen")] if SUPPORT_URL else [])
+
+
 def layout(title, body, depth=0, desc="", active="", article=False, noindex=False, ld=None, og_type="website", cat=None, extra_head="", show_cats=None):
     up = "../" * depth
     if show_cats is None:
@@ -392,6 +398,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
 <link rel="stylesheet" href="{up}assets/style.css">
 </head>
 <body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 {'<div class="progress" id="progress" aria-hidden="true"></div>' if article else ''}
 <header class="site-head">
   <div class="wrap head-row">
@@ -408,7 +415,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
   </div>
 {f'''  <div class="cats-band"><div class="wrap"><span class="cats-label" aria-hidden="true">Rubriken</span><nav class="cats" aria-label="Rubriken">{cats_nav}</nav></div></div>
 ''' if show_cats else ""}</header>
-<main>
+<main id="inhalt" tabindex="-1">
 {body}
 </main>
 <footer class="site-foot">
@@ -416,11 +423,12 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
     <div>
       <h2>{e(SITE_NAME)}</h2>
       <p>Das Wichtigste für HR- und Legal-Verantwortliche in der Schweiz. Verständlich zusammengefasst, eingeordnet und immer mit Quellen.</p>
-      <p><a href="{up}thema/index.html">Themen</a> · <a href="{up}hintergrund.html">Hintergrund</a> · <a href="{up}woche/index.html">Wochenrückblick</a> · <a href="{up}archiv.html">Archiv</a> · <a href="{up}vorlagen/index.html">Vorlagen</a> · <a href="{up}leitentscheide.html">Leitentscheide</a> · <a href="{up}feiertage.html">Feiertage</a> · <a href="{up}familienzulagen.html">Familienzulagen</a> · <a href="{up}karriere.html">Karriere im HR</a> · {f'<a href="{up}stellen.html">HR-Stellen</a> · ' if JOBS_ON else ""}<a href="{up}suche.html">Suche</a> · <a href="{up}feed.xml">RSS-Feed</a> · <a href="{up}ueber.html">Über</a>{f' · <a href="{up}unterstuetzen.html">Unterstützen</a>' if SUPPORT_URL else ""}</p>
+      {f'<a class="btn foot-nl" href="{up}newsletter.html">Newsletter abonnieren</a>' if active != "newsletter" else ""}
+      <ul class="foot-links">{"".join(f'<li><a href="{up}{href}">{label}</a></li>' for href, label in FOOT_LINKS)}</ul>
     </div>
-    <div>
+    <div class="foot-themes-col">
       <h2>Themen</h2>
-      <p class="foot-themes">{" · ".join(f'<a href="{up}thema/{t["slug"]}.html">{e(t.get("short") or t["title"].split(":")[0])}</a>' for t in THEMEN if not t["slug"].startswith("unterschied-"))} · <a href="{up}thema/{neuerungen_slug()}.html">Neuerungen {neuerungen_year()}</a></p>
+      <ul class="foot-themes">{"".join(f'<li><a href="{up}thema/{t["slug"]}.html">{e(t.get("short") or t["title"].split(":")[0])}</a></li>' for t in THEMEN if not t["slug"].startswith("unterschied-"))}<li><a href="{up}thema/{neuerungen_slug()}.html">Neuerungen {neuerungen_year()}</a></li></ul>
     </div>
     <div>
       <h2>Gut zu wissen</h2>
@@ -436,6 +444,24 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
 <script>
 var pb = document.getElementById('print-btn');
 if (pb) {{ pb.addEventListener('click', function () {{ try {{ window.print(); }} catch (err) {{}} }}); }}
+var latestGrid = document.getElementById('latest'), latestMore = document.getElementById('latest-more');
+function showAllLatest() {{ if (latestGrid) latestGrid.classList.remove('is-collapsed'); if (latestMore) latestMore.hidden = true; }}
+if (latestGrid && latestMore && latestGrid.children.length > 6) {{
+  latestGrid.classList.add('is-collapsed'); latestMore.hidden = false;
+  latestMore.addEventListener('click', showAllLatest);
+}}
+var nlCount = document.querySelector('[data-nl-count]');
+if (nlCount) {{
+  var nlForm = nlCount.closest('form');
+  var nlUpdate = function () {{
+    var boxes = nlForm.querySelectorAll('.interest-grid input[type="checkbox"]'), n = 0;
+    boxes.forEach(function (b) {{ if (b.checked) n++; }});
+    var al = nlForm.querySelector('.alert-opt input');
+    var t = n === boxes.length ? 'Alle ' + n + ' Rubriken' : (n === 0 ? 'Keine Rubrik gewählt' : n + ' von ' + boxes.length + ' Rubriken');
+    nlCount.textContent = t + (al && al.checked ? ', mit Eilmeldungen' : ', ohne Eilmeldungen');
+  }};
+  nlForm.addEventListener('change', nlUpdate); nlUpdate();
+}}
 document.querySelectorAll('[data-filter]').forEach(function (group) {{
   var cards = document.querySelectorAll(group.getAttribute('data-filter'));
   group.querySelectorAll('.chip').forEach(function (b) {{
@@ -443,6 +469,7 @@ document.querySelectorAll('[data-filter]').forEach(function (group) {{
       group.querySelectorAll('.chip').forEach(function (x) {{ x.setAttribute('aria-pressed', String(x === b)); }});
       var c = b.getAttribute('data-cat');
       cards.forEach(function (card) {{ card.classList.toggle('hidden', c !== 'alle' && card.getAttribute('data-cat') !== c); }});
+      showAllLatest();
     }});
   }});
 }});
@@ -483,8 +510,7 @@ def card(a, up, size=""):
         teaser = teaser[:170].rsplit(" ", 1)[0] + " …"
     return f"""<article class="card {size}" data-cat="{a['category']}" style="{cat_style(a['category'])}">
   <a class="card-link" href="{href}" tabindex="-1" aria-hidden="true"></a>
-  <div class="card-cover">{cover(a)}</div>
-  <div class="card-body">{meta(a, up, rt=False)}<h3><a href="{href}">{e(a['title'])}</a></h3><p>{e(teaser)}</p><span class="more">Weiterlesen</span></div>
+  <div class="card-body"><div class="card-top"><span class="icon" aria-hidden="true">{ICONS[a['category']]}</span>{meta(a, up, rt=False)}</div><h3><a href="{href}">{e(a['title'])}</a></h3><p>{e(teaser)}</p><span class="more">Weiterlesen</span></div>
 </article>"""
 
 
@@ -558,17 +584,26 @@ def build_home():
     cand = [a for a in arts if a["category"] != HOME_DAMPED] or arts
     lead = next((a for a in cand if a.get("featured") and a["published"] == arts[0]["published"]), cand[0])
     rest = [a for a in arts if a is not lead]
+    # Jeder Beitrag erscheint auf der Startseite nur einmal als Karte:
+    # Top-Thema, dann «Ebenfalls wichtig», dann Hintergrund-Block, dann «Neueste Beiträge».
     side = capped(rest, 4, HOME_MAX["side"])
-    latest = capped([a for a in rest if a not in side], 12, HOME_MAX["latest"])
+    used = {a["id"] for a in [lead] + side}
+    bg_items = capped([a for a in background_articles() if a["id"] not in used], 3, HOME_MAX["background"])
+    used |= {a["id"] for a in bg_items}
+    latest = capped([a for a in rest if a["id"] not in used], 12, HOME_MAX["latest"])
+    used |= {a["id"] for a in latest}
     newest_day = arts[0]["published"]
     today_count = sum(1 for a in arts if a["published"] == newest_day)
+    # «Die Rubriken»: kompaktes Verzeichnis, nur mit Beiträgen, die weiter oben noch nicht stehen.
     sections = ""
     for k in ORDER:
-        items = [a for a in by_cat(k) if a is not lead][:3]
-        if len(items) < 2:
+        all_k = by_cat(k)
+        if not all_k:
             continue
-        sections += f"""<section class="cat-section" style="{cat_style(k)}"><div class="block-head"><span class="cat-kicker">{ICONS[k]}{e(CATS[k][0])}</span><a class="see-all" href="rubrik/{k}.html">Alle {len(by_cat(k))} Beiträge</a></div>
-<div class="grid three">{"".join(card(a, "") for a in items)}</div></section>"""
+        items = [a for a in all_k if a["id"] not in used][:3]
+        lis = "".join(f'<li><a href="artikel/{a["id"]}.html">{e(a["title"])}</a><time datetime="{a["published"]}">{d_short(a["published"])}</time></li>' for a in items)
+        inner = f'<ul class="cat-box-list">{lis}</ul>' if lis else f'<p class="cat-box-desc">{e(CATS[k][2])}</p>'
+        sections += f"""<section class="cat-box" style="{cat_style(k)}"><h3><a href="rubrik/{k}.html"><span class="mini-ico" aria-hidden="true">{ICONS[k]}</span>{e(CATS[k][0])}</a></h3>{inner}<a class="see-all" href="rubrik/{k}.html">{f'Alle {len(all_k)} Beiträge' if len(all_k) > 1 else 'Zur Rubrik'}</a></section>"""
     tags = {}
     for a in arts:
         for t in a.get("tags", []):
@@ -588,7 +623,9 @@ def build_home():
 <section class="block"><div class="wrap">
   <div class="block-head"><div><span class="hand">Frisch eingetroffen</span><h2>Neueste Beiträge</h2></div>{chips('#latest .card', {a['category'] for a in latest})}</div>
   <div class="grid" id="latest">{"".join(card(a, "") for a in latest)}</div>
+  <p class="latest-more-row"><button type="button" class="btn ghost latest-more" id="latest-more" hidden>Weitere {max(0, len(latest) - 6)} Beiträge anzeigen</button></p>
 </div></section>
+{nl_inline()}
 {home_extras()}
 {WAVE}
 <section class="block band"><div class="wrap">
@@ -596,10 +633,10 @@ def build_home():
   <div class="two">{kennzahlen_panel()}{termine_panel(6)}</div>
 </div></section>
 {WAVE_FLIP}
-{home_background()}
+{home_background(bg_items)}
 <section class="block"><div class="wrap">
   <div class="block-head"><div><span class="hand">Nach Themen stöbern</span><h2>Die Rubriken</h2></div></div>
-  {sections}
+  <div class="cat-dir">{sections}</div>
   <div class="topics-box"><h3>Beliebte Stichworte</h3><div class="topics">{tag_html}</div></div>
 </div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
@@ -612,11 +649,29 @@ def build_home():
 COFFEE = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3v3M12 3v3"/></svg>'
 
 
-def support_box(up):
+def nl_inline():
+    """Kompakte Newsletter-Anmeldung für die Startseite: alle Rubriken, Themenwahl auf newsletter.html."""
+    if not NL_ACTION:
+        return ""
+    topics = "".join(f'<input type="hidden" name="{nl.ATTR[k]}" value="1">' for k in CATS)
+    return f"""<section class="nl-band"><div class="wrap"><div class="nl-box">
+  <div><span class="hand">Newsletter · jeden Dienstag</span><h2>Das Wichtigste der Woche im Postfach</h2><p>Kompakt und mit Link zu jedem Beitrag. Kostenlos und jederzeit abbestellbar.</p></div>
+  <form class="nl-inline" action="{e(NL_ACTION)}" method="post">
+    <div class="nl-row"><label class="sr-only" for="nl-email-home">E-Mail-Adresse</label><input type="email" id="nl-email-home" name="EMAIL" required autocomplete="email" placeholder="vorname.name@firma.ch"><button class="btn" type="submit">Abonnieren</button></div>
+    <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required><span>Ich bin einverstanden, dass meine E-Mail-Adresse für den Newsletter gespeichert und vom Versanddienst Brevo verarbeitet wird. Abmelden ist jederzeit möglich.</span></label>
+    {topics}<input type="hidden" name="{nl.ALERT_ATTR}" value="1">
+    <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+    <input type="hidden" name="locale" value="de"><input type="hidden" name="html_type" value="simple">
+    <p class="nl-small">Sie erhalten alle Rubriken und seltene Eilmeldungen. <a href="newsletter.html#anmelden">Themen selbst wählen</a></p>
+  </form>
+</div></div></section>"""
+
+
+def support_box(up, heading="Hat Ihnen dieser Beitrag geholfen?"):
     """Dezenter Unterstuetzen-Kasten. Erscheint erst, wenn site.support_url gesetzt ist."""
     if not SUPPORT_URL:
         return ""
-    return f"""<aside class="support-box" aria-label="HR Radar unterstützen"><span class="icon">{COFFEE}</span><div><h2>Hat Ihnen dieser Beitrag geholfen?</h2><p>{e(SITE_NAME)} ist kostenlos, werbefrei und unabhängig. Wenn Sie die Arbeit daran unterstützen möchten, freuen wir uns über einen Kaffee.</p></div><a class="btn" href="{e(SUPPORT_URL)}" target="_blank" rel="noopener">Einen Kaffee spendieren</a></aside>"""
+    return f"""<aside class="support-box" aria-label="HR Radar unterstützen"><span class="icon">{COFFEE}</span><div><h2>{e(heading)}</h2><p>{e(SITE_NAME)} ist kostenlos, werbefrei und unabhängig. Wenn Sie die Arbeit daran unterstützen möchten, freuen wir uns über einen Kaffee.</p></div><a class="btn" href="{e(SUPPORT_URL)}" target="_blank" rel="noopener">Einen Kaffee spendieren</a></aside>"""
 
 
 def build_support():
@@ -821,7 +876,7 @@ def home_extras():
     calc = "".join(f'<a class="tool-chip" href="rechner/{k}.html" style="{cat_style(c)}">{ICONS[c]}{e(t)}</a>' for k, t, _, c in tools.RECHNER)
     y, w = wid.split("-")
     return f"""<section class="block"><div class="wrap"><div class="extras">
-  <a class="extra-card week-card" href="woche/{wid}.html"><span class="hand">Die Woche im HR</span><h3>KW {int(w)}/{y}: Das Wichtigste</h3><ol>{lis}</ol><span class="more">Zum Wochenrückblick</span></a>
+  <div class="extra-card week-card"><span class="hand">Die Woche im HR</span><h3><a href="woche/{wid}.html">KW {int(w)}/{y}: Das Wichtigste</a></h3><ol>{lis}</ol><a class="more" href="woche/{wid}.html">Zum Wochenrückblick</a></div>
   <div class="extra-card tools-card"><span class="hand">Werkzeugkiste</span><h3>HR-Rechner</h3><p>Fristen, Lohnfortzahlung, Ferien und BVG in Sekunden berechnet.</p><div class="tool-chips">{calc}</div></div>
 </div></div></section>"""
 
@@ -995,8 +1050,9 @@ def background_articles():
     return [a for a in articles() if a.get("type") == "hintergrund"]
 
 
-def home_background():
-    items = capped(background_articles(), 3, HOME_MAX["background"])
+def home_background(items=None):
+    if items is None:
+        items = capped(background_articles(), 3, HOME_MAX["background"])
     if not items:
         return ""
     return f"""<section class="block"><div class="wrap"><div class="bg-box">
@@ -1060,22 +1116,23 @@ def build_newsletter():
     body = f"""<div class="narrow page">
 <span class="eyebrow"><span class="pill">Newsletter</span>jeden Dienstag</span>
 <h1>Ihr persönlicher HR Radar</h1>
-<p class="lead">Jeden Dienstag die wichtigsten HR-News der Woche, nur aus den Rubriken, die Sie wählen. Und wenn etwas wirklich Wichtiges passiert, auf Wunsch sofort eine Eilmeldung.</p>
-<div class="nl-points"><div><b>Jeden Dienstag</b><span>am Morgen, kompakt, mit Link zu jedem Beitrag</span></div><div><b>Nur Ihre Themen</b><span>Sie wählen die Rubriken, der Rest bleibt draussen</span></div><div><b>Eilmeldungen</b><span>nur bei Entscheiden mit grosser Tragweite für HR</span></div></div>
+<p class="lead">Jeden Dienstagmorgen die wichtigsten HR-News der Woche: kompakt, mit Link zu jedem Beitrag und nur aus den Rubriken, die Sie wählen. Bei Entscheiden mit grosser Tragweite auf Wunsch sofort eine Eilmeldung.</p>
 {notice}
-<div class="nl-gift" id="anmelden"><b>Dankeschön für neue Abonnentinnen und Abonnenten:</b> die <a href="thema/jahreswechsel-checkliste-2027.html">Jahreswechsel-Checkliste 2027</a> für HR und Legal als PDF.</div>
-<form class="nl" {action}>
+<p class="nl-gift"><b>Dankeschön:</b> Nach der Bestätigung erhalten Sie die Jahreswechsel-Checkliste 2027 für HR und Legal als PDF, zum Ausdrucken und Abhaken.</p>
+<form class="nl" id="anmelden" {action}>
   <div class="field"><label for="nl-email">E-Mail-Adresse</label><input type="email" id="nl-email" name="EMAIL" required autocomplete="email" placeholder="vorname.name@firma.ch"></div>
   <div class="field"><label for="nl-name">Vorname (optional)</label><input type="text" id="nl-name" name="VORNAME" autocomplete="given-name"></div>
+  <details class="nl-topics"><summary><span class="nl-topics-label">Ihre Themen</span><span class="nl-topics-now" data-nl-count>Alle {len(CATS)} Rubriken, mit Eilmeldungen</span><span class="nl-topics-edit">Anpassen</span></summary>
   <fieldset><legend>Welche Rubriken interessieren Sie?</legend><div class="interest-grid">{interests}</div></fieldset>
   <label class="interest alert-opt"><span class="mini-ico" aria-hidden="true">{ICONS['gesetze']}</span><div><b>Eilmeldungen</b><span>Sofort informiert bei sehr wichtigen Entscheiden, etwa einem wegweisenden Urteil oder einer kurzfristigen Gesetzesänderung. Höchstens wenige Male pro Jahr.</span></div><input type="checkbox" name="{nl.ALERT_ATTR}" value="1" checked></label>
+  </details>
   <label class="consent"><input type="checkbox" id="nl-consent" name="OPT_IN" value="1" required><span>Ich möchte den Newsletter erhalten und bin einverstanden, dass meine E-Mail-Adresse, mein Vorname und meine Themenwahl dafür gespeichert und vom Versanddienst Brevo verarbeitet werden. Abmelden ist jederzeit über den Link in jeder E-Mail möglich.</span></label>
   <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
   <input type="hidden" name="locale" value="de"><input type="hidden" name="html_type" value="simple">
   <div><button class="btn red" type="submit"{disabled}>Newsletter abonnieren</button></div>
   <p class="nl-hint">Nach dem Absenden erhalten Sie eine E-Mail mit einem Bestätigungslink. Erst nach dem Klick darauf ist die Anmeldung aktiv.</p>
 </form>
-{support_box("")}
+{support_box("", "Gefällt Ihnen HR Radar?")}
 {archive}
 </div>"""
     write("newsletter.html", layout("Newsletter", body, 0, active="newsletter", desc="Der HR Radar Newsletter: jeden Dienstag die wichtigsten News zu Arbeitsrecht, HR und Legal in der Schweiz, nur aus den Rubriken, die Sie wählen. Kostenlos, jederzeit abbestellbar."))

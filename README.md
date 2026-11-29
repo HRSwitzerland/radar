@@ -40,6 +40,14 @@ Jeden Tag ergänzt eine geplante Aufgabe neue Artikel, führt `build.py` aus und
 ## Farben und Lesbarkeit
 Jede Rubrik hat in `build.py` (`PALETTE`) eine Akzent- und eine Hintergrundfarbe. `build.py` leitet daraus automatisch eine helle und eine dunkle Variante (Dunkelmodus) ab und prüft bei jedem Build den Kontrast nach WCAG AA (mindestens 4,5:1) für Titel und Akzenttext auf dem Rubrik-Hintergrund. Ist ein Wert zu tief, bricht der Build mit «FEHLER Kontrast» ab. Farben nie direkt in HTML oder Artikeltexte schreiben, sondern nur über `PALETTE`.
 
+Grundfarben in `assets/style.css` (je hell und dunkel definiert):
+- Text auf Koralle (`--accent`) immer mit `--on-accent`, Text auf Gelb (`--sun`) immer mit `--on-sun`, nie `#fff`.
+- Dunkle Flächen (Wochenkarte, Hintergrund-Block, Newsletter-Block) mit `--inverse`, `--on-inverse` und `--inverse-accent`, nie mit `--ink` als Hintergrund (kippt sonst im Dunkelmodus).
+- Fokusring: `--focus`. Handschrift (Caveat) nur im Logo-Untertitel; `.hand` ist ein ruhiger Kicker in Grossbuchstaben.
+
+## Startseite: Aufbau
+Jeder Beitrag erscheint nur einmal als Karte: Top-Thema, «Ebenfalls wichtig», Hintergrund-Block, «Neueste Beiträge» (auf dem Handy zuerst 6, Rest per Knopf). «Die Rubriken» ist ein kompaktes Verzeichnis mit Beiträgen, die weiter oben noch nicht stehen. Nach «Neueste Beiträge» steht eine kurze Newsletter-Anmeldung (alle Rubriken und Eilmeldungen; Themenwahl auf `newsletter.html`).
+
 ## Themenseiten (Landingpages) und SEO
 - `data/themen.json`: evergreen Themenseiten unter `thema/<slug>.html` (Grundlagen, FAQ, Rechner, automatisch verlinkte Beiträge über `match.tags` und `match.words`). Dazu `thema/index.html` und die automatische Seite `thema/neuerungen-<Jahr>.html` aus allen `effective`-Daten und `termine` des kommenden Jahres.
 - `build.py` erzeugt pro Seite Canonical-URL, Open-Graph- und Twitter-Tags, strukturierte Daten (NewsArticle, BreadcrumbList, CollectionPage, FAQPage, WebSite mit Suche), `sitemap.xml`, `robots.txt` und `404.html`.
