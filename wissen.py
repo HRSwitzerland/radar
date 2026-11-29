@@ -21,7 +21,7 @@ def gewaehr(extra=""):
 def hero(k, hand, title, lead, crumbs, icon=None):
     up = "../" * crumbs[0]
     cr = " › ".join(f'<a href="{up}{h}">{B.e(l)}</a>' for l, h in crumbs[1])
-    return f"""<section class="cat-hero" style="{B.cat_style(k)}"><span class="blob b1"></span><div class="wrap">
+    return f"""<section class="cat-hero" style="{B.cat_style(k)}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{icon or B.ICONS[k]}</span>
   <div><div class="crumbs">{cr}</div><span class="hand">{B.e(hand)}</span><h1>{B.e(title)}</h1><p class="lead">{B.e(lead)}</p></div>
 </div></section>"""

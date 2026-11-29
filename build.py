@@ -29,6 +29,7 @@ SUPPORT_URL = SITE.get("support_url", "")
 GOATCOUNTER = SITE.get("goatcounter", "")  # z.B. "hrradar" fuer https://hrradar.goatcounter.com
 PUBLISHER = SITE.get("publisher", "[Name, Adresse und E-Mail ergänzen]")
 HAS_PUBLISHER = bool(PUBLISHER.strip()) and not PUBLISHER.strip().startswith("[")
+CONTACT_EMAIL = SITE.get("contact_email", "")
 e = html.escape
 _TH_PATH = os.path.join(ROOT, "data", "themen.json")
 THEMEN = json.load(open(_TH_PATH, encoding="utf-8")).get("themen", []) if os.path.exists(_TH_PATH) else []
@@ -344,7 +345,8 @@ NO_CATS_BAR = {"aenderungen", "rechner", "karriere", "newsletter", "ueber"}
 FOOT_LINKS = [("thema/index.html", "Themen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
               ("vorlagen/index.html", "Vorlagen"), ("leitentscheide.html", "Leitentscheide"), ("feiertage.html", "Feiertage"), ("familienzulagen.html", "Familienzulagen"),
               ("karriere.html", "Karriere im HR")] + ([("stellen.html", "HR-Stellen")] if JOBS_ON else []) + \
-             [("suche.html", "Suche"), ("feed.xml", "RSS-Feed"), ("ueber.html", "Über")] + ([("unterstuetzen.html", "Unterstützen")] if SUPPORT_URL else [])
+             [("suche.html", "Suche"), ("feed.xml", "RSS-Feed"), ("ueber.html", "Über")] + ([("unterstuetzen.html", "Unterstützen")] if SUPPORT_URL else []) + \
+             ([("impressum.html", "Impressum"), ("datenschutz.html", "Datenschutz")] if HAS_PUBLISHER else [])
 
 
 def layout(title, body, depth=0, desc="", active="", article=False, noindex=False, ld=None, og_type="website", cat=None, extra_head="", show_cats=None):
@@ -609,17 +611,22 @@ def build_home():
         for t in a.get("tags", []):
             tags[t] = tags.get(t, 0) + 1
     tag_html = "".join(f'<a class="topic" href="suche.html#{e(t)}">{e(t)}<span>{n}</span></a>' for t, n in sorted(tags.items(), key=lambda x: (-x[1], x[0]))[:18])
-    body = f"""<section class="hero"><span class="blob b1"></span><span class="blob b2"></span><div class="wrap">
+    body = f"""<section class="hero"><div class="wrap">
   <div class="today"><span class="hand">Heute auf dem Radar</span><span class="today-date">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</span></div>
   <div class="hero-grid">
     <article class="lead-story" style="{cat_style(lead['category'])}">
       <a class="card-link" href="artikel/{lead['id']}.html" tabindex="-1" aria-hidden="true"></a>
-      <div class="lead-cover">{cover(lead)}<span class="sticker">Top-Thema</span></div>
-      <div class="lead-body">{meta(lead, '')}<h1><a href="artikel/{lead['id']}.html">{e(lead['title'])}</a></h1><p>{e(lead['teaser'])}</p><span class="btn">Ganzen Beitrag lesen</span></div>
+      <div class="lead-body"><div class="lead-top"><span class="sticker">Top-Thema</span></div>{meta(lead, '')}<h1><a href="artikel/{lead['id']}.html">{e(lead['title'])}</a></h1><p>{e(lead['teaser'])}</p>{lead_hr(lead)}<span class="btn">Ganzen Beitrag lesen</span></div>
     </article>
     <aside class="side-stories" aria-label="Weitere Top-Beiträge"><h2 class="hand">Ebenfalls wichtig</h2>{"".join(mini_row(a, "") for a in side)}</aside>
   </div>
 </div></section>
+{WAVE}
+<section class="block band"><div class="wrap">
+  <div class="block-head"><div><span class="hand">Zum Nachschlagen</span><h2>Auf einen Blick</h2></div><a class="see-all" href="aenderungen.html">Alle Änderungen</a></div>
+  <div class="two">{kennzahlen_panel()}{termine_panel(6)}</div>
+</div></section>
+{WAVE_FLIP}
 <section class="block"><div class="wrap">
   <div class="block-head"><div><span class="hand">Frisch eingetroffen</span><h2>Neueste Beiträge</h2></div>{chips('#latest .card', {a['category'] for a in latest})}</div>
   <div class="grid" id="latest">{"".join(card(a, "") for a in latest)}</div>
@@ -627,12 +634,6 @@ def build_home():
 </div></section>
 {nl_inline()}
 {home_extras()}
-{WAVE}
-<section class="block band"><div class="wrap">
-  <div class="block-head"><div><span class="hand">Zum Nachschlagen</span><h2>Auf einen Blick</h2></div><a class="see-all" href="aenderungen.html">Alle Änderungen</a></div>
-  <div class="two">{kennzahlen_panel()}{termine_panel(6)}</div>
-</div></section>
-{WAVE_FLIP}
 {home_background(bg_items)}
 <section class="block"><div class="wrap">
   <div class="block-head"><div><span class="hand">Nach Themen stöbern</span><h2>Die Rubriken</h2></div></div>
@@ -649,6 +650,16 @@ def build_home():
 COFFEE = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3v3M12 3v3"/></svg>'
 
 
+def lead_hr(a):
+    """Erster Praxis-Hinweis des Top-Themas («Das heisst für HR»), ohne den Vorspann."""
+    if not a.get("takeaways"):
+        return ""
+    tip = re.sub(r"^\s*Das heisst für HR:\s*", "", a["takeaways"][0]).strip()
+    if tip:
+        tip = tip[0].upper() + tip[1:]
+    return f'<div class="lead-hr"><b>Das heisst für HR</b><p>{e(tip)}</p></div>'
+
+
 def nl_inline():
     """Kompakte Newsletter-Anmeldung für die Startseite: alle Rubriken, Themenwahl auf newsletter.html."""
     if not NL_ACTION:
@@ -658,7 +669,7 @@ def nl_inline():
   <div><span class="hand">Newsletter · jeden Dienstag</span><h2>Das Wichtigste der Woche im Postfach</h2><p>Kompakt und mit Link zu jedem Beitrag. Kostenlos und jederzeit abbestellbar.</p></div>
   <form class="nl-inline" action="{e(NL_ACTION)}" method="post">
     <div class="nl-row"><label class="sr-only" for="nl-email-home">E-Mail-Adresse</label><input type="email" id="nl-email-home" name="EMAIL" required autocomplete="email" placeholder="vorname.name@firma.ch"><button class="btn" type="submit">Abonnieren</button></div>
-    <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required><span>Ich bin einverstanden, dass meine E-Mail-Adresse für den Newsletter gespeichert und vom Versanddienst Brevo verarbeitet wird. Abmelden ist jederzeit möglich.</span></label>
+    <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required><span>Ich bin einverstanden, dass meine E-Mail-Adresse für den Newsletter gespeichert und vom Versanddienst Brevo verarbeitet wird. Abmelden ist jederzeit möglich.{" <a href='datenschutz.html'>Datenschutz</a>" if HAS_PUBLISHER else ""}</span></label>
     {topics}<input type="hidden" name="{nl.ALERT_ATTR}" value="1">
     <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
     <input type="hidden" name="locale" value="de"><input type="hidden" name="html_type" value="simple">
@@ -764,7 +775,7 @@ def build_career():
     faqs_extra = '<li><a href="vorlagen/kuendigung-arbeitnehmer.html">Vorlage: Kündigung durch den Arbeitnehmer (Word/PDF)</a></li><li><a href="vorlagen/rueckzahlungsvereinbarung-weiterbildung.html">Vorlage: Rückzahlungsvereinbarung Weiterbildung</a></li>'
     slugs = {x["slug"] for x in THEMEN}
     faq_html = "".join(f'<li><a href="thema/{s}.html">{e(lbl)}</a></li>' for s, lbl in faqs if s in slugs) + faqs_extra
-    body = f"""<section class="cat-hero" style="{cat_style("praxis")}"><span class="blob b1"></span><div class="wrap">
+    body = f"""<section class="cat-hero" style="{cat_style("praxis")}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS["praxis"]}</span>
   <div><span class="hand">Karriere</span><h1>Karriere im HR: Stellen und Weiterbildung</h1><p class="lead">Offene HR-Stellen in der ganzen Schweiz und alle Wege, sich im HR weiterzubilden: vom HR-Assistenten über den eidgenössischen Fachausweis bis zur HR-Leitung und zum MAS.</p>
   <p><a class="btn" href="#stellen">Zu den Stellen</a> <a class="btn ghost" href="#weiterbildung">Zur Weiterbildung</a></p></div>
@@ -844,7 +855,7 @@ def build_article(a, draft=False):
 def build_category(k):
     up = "../"
     items = by_cat(k)
-    body = f"""<section class="cat-hero" style="{cat_style(k)}"><span class="blob b1"></span><div class="wrap">
+    body = f"""<section class="cat-hero" style="{cat_style(k)}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS[k]}</span>
   <div><span class="hand">Rubrik</span><h1>{e(CATS[k][0])}</h1><p class="lead">{e(CATS[k][2])}</p><p class="count">{len(items)} Beiträge</p></div>
 </div></section>
@@ -904,7 +915,7 @@ def build_changes():
             else:
                 rows += f'<li class="chg-item termin">{cal(en["date"])}<div><span class="mini-cat">Termin · {d_short(en["date"])}</span><b>{e(en["label"])}</b></div></li>'
         blocks += f'<section class="chg-month"><h2 class="hand">{MONTHS[int(m) - 1]} {y}</h2><ul class="chg-list">{rows}</ul></section>'
-    body = f"""<section class="cat-hero chg-hero"><span class="blob b1"></span><div class="wrap">
+    body = f"""<section class="cat-hero chg-hero"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS['gesetze']}</span>
   <div><span class="hand">Zeitleiste</span><h1>Das ändert sich</h1><p class="lead">Alle kommenden Inkrafttreten, Fristen und Termine für HR auf einen Blick, nach Monat geordnet. Zum Ausdrucken für Lohnbuchhaltung und Geschäftsleitung.</p>
   <div class="btn-row no-print"><button class="btn" id="print-btn" type="button">Seite drucken</button><a class="btn ghost" href="rubrik/gesetze.html">Alle Gesetzesbeiträge</a></div></div>
@@ -959,7 +970,7 @@ def build_calculators():
         others = "".join(f'<a class="tool-chip" href="{kk}.html" style="{cat_style(cc)}">{ICONS[cc]}{e(tt)}</a>' for kk, tt, _, cc in tools.RECHNER if kk != k)
         related = [t for t in THEMEN if k in t.get("tools", [])]
         related_html = ("<h2>Mehr zum Thema</h2><div class=\"tool-chips\">" + "".join(f'<a class="tool-chip" href="{up}thema/{t["slug"]}.html" style="{cat_style(t.get("category", "praxis"))}">{ICONS[t.get("category", "praxis")]}{e(t["title"])}</a>' for t in related) + "</div>") if related else ""
-        body = f"""<section class="cat-hero" style="{cat_style(c)}"><span class="blob b1"></span><div class="wrap">
+        body = f"""<section class="cat-hero" style="{cat_style(c)}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS[c]}</span>
   <div><div class="crumbs"><a href="{up}index.html">Aktuell</a> › <a href="index.html">Rechner</a></div><h1>{e(title)}</h1><p class="lead">{e(desc)}</p></div>
 </div></section>
@@ -973,7 +984,7 @@ def build_calculators():
 <script>{tools.JS_HELPERS}{js}</script>"""
         write(f"rechner/{k}.html", layout(title, body, 1, desc=desc, active="rechner"))
         cards += f'<a class="tool-card" href="{k}.html" style="{cat_style(c)}"><span class="mini-ico" aria-hidden="true">{ICONS[c]}</span><h3>{e(title)}</h3><p>{e(desc)}</p><span class="more">Rechner öffnen</span></a>'
-    body = f"""<section class="cat-hero chg-hero"><span class="blob b1"></span><div class="wrap">
+    body = f"""<section class="cat-hero chg-hero"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS['digital']}</span>
   <div><span class="hand">Werkzeugkiste</span><h1>HR-Rechner</h1><p class="lead">Die häufigsten Fragen aus dem HR-Alltag in Sekunden beantwortet, mit Erklärung jedes Rechenschritts und den gesetzlichen Grundlagen.</p></div>
 </div></section>
@@ -1062,7 +1073,7 @@ def home_background(items=None):
 
 def build_background_page():
     items = background_articles()
-    body = f"""<section class="cat-hero bg-hero"><span class="blob b1"></span><div class="wrap">
+    body = f"""<section class="cat-hero bg-hero"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{BOOK}</span>
   <div><span class="hand">Tiefer eintauchen</span><h1>Hintergrund &amp; Analyse</h1><p class="lead">Ausführliche Beiträge zu den grossen HR-Themen: Zusammenhänge, Rechtslage, Praxisbeispiele und Checklisten. Jeder Hintergrundartikel wird vor der Veröffentlichung redaktionell geprüft.</p><p class="count">{len(items)} Beiträge</p></div>
 </div></section>
@@ -1126,7 +1137,7 @@ def build_newsletter():
   <fieldset><legend>Welche Rubriken interessieren Sie?</legend><div class="interest-grid">{interests}</div></fieldset>
   <label class="interest alert-opt"><span class="mini-ico" aria-hidden="true">{ICONS['gesetze']}</span><div><b>Eilmeldungen</b><span>Sofort informiert bei sehr wichtigen Entscheiden, etwa einem wegweisenden Urteil oder einer kurzfristigen Gesetzesänderung. Höchstens wenige Male pro Jahr.</span></div><input type="checkbox" name="{nl.ALERT_ATTR}" value="1" checked></label>
   </details>
-  <label class="consent"><input type="checkbox" id="nl-consent" name="OPT_IN" value="1" required><span>Ich möchte den Newsletter erhalten und bin einverstanden, dass meine E-Mail-Adresse, mein Vorname und meine Themenwahl dafür gespeichert und vom Versanddienst Brevo verarbeitet werden. Abmelden ist jederzeit über den Link in jeder E-Mail möglich.</span></label>
+  <label class="consent"><input type="checkbox" id="nl-consent" name="OPT_IN" value="1" required><span>Ich möchte den Newsletter erhalten und bin einverstanden, dass meine E-Mail-Adresse, mein Vorname und meine Themenwahl dafür gespeichert und vom Versanddienst Brevo verarbeitet werden. Abmelden ist jederzeit über den Link in jeder E-Mail möglich.{" Mehr dazu in der <a href='datenschutz.html'>Datenschutzerklärung</a>." if HAS_PUBLISHER else ""}</span></label>
   <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
   <input type="hidden" name="locale" value="de"><input type="hidden" name="html_type" value="simple">
   <div><button class="btn red" type="submit"{disabled}>Newsletter abonnieren</button></div>
@@ -1151,6 +1162,52 @@ def build_newsletter():
         write(f"{slug}.html", layout(title, page, 0, active="newsletter", noindex=True))
 
 
+def build_legal():
+    """Impressum und Datenschutzerklärung. Entstehen erst, wenn site.publisher (und site.contact_email) ausgefüllt sind.
+    ENTWURF: Text vor dem Aktivieren rechtlich prüfen."""
+    if not HAS_PUBLISHER:
+        return
+    mail = f'<a href="mailto:{e(CONTACT_EMAIL)}">{e(CONTACT_EMAIL)}</a>' if CONTACT_EMAIL else "über die oben genannte Adresse"
+    stand = d_long(DATA["updated"])
+    imp = f"""<div class="narrow page legal">
+<span class="eyebrow"><span class="pill">Impressum</span></span>
+<h1>Impressum</h1>
+<h2>Herausgeber und verantwortlich für den Inhalt</h2>
+<p>{e(PUBLISHER)}</p>
+<p>Kontakt: {mail}</p>
+<h2>Keine Rechtsberatung</h2>
+<p>Die Beiträge dienen der allgemeinen Information und ersetzen keine Beratung im Einzelfall. Trotz sorgfältiger Prüfung wird keine Gewähr für Richtigkeit, Vollständigkeit und Aktualität übernommen. Massgebend sind die verlinkten Originalquellen.</p>
+<h2>Links auf andere Websites</h2>
+<p>Für Inhalte externer Websites, auf die verlinkt wird, sind ausschliesslich deren Betreiber verantwortlich.</p>
+<h2>Urheberrecht</h2>
+<p>Texte und Grafiken von {e(SITE_NAME)} sind urheberrechtlich geschützt. Zitate mit Quellenangabe und Link sind willkommen.</p>
+</div>"""
+    write("impressum.html", layout("Impressum", imp, 0, show_cats=False, desc=f"Impressum von {SITE_NAME}."))
+    dse = f"""<div class="narrow page legal">
+<span class="eyebrow"><span class="pill">Datenschutz</span>Stand: {stand}</span>
+<h1>Datenschutzerklärung</h1>
+<p class="lead">Wir bearbeiten so wenige Personendaten wie möglich. Hier steht, welche Daten beim Besuch von {e(SITE_NAME)} und bei der Newsletter-Anmeldung anfallen und welche Rechte Sie haben.</p>
+<h2>Verantwortlich</h2>
+<p>{e(PUBLISHER)}<br>Kontakt: {mail}</p>
+<h2>Besuch der Website</h2>
+<p>Die Website wird über GitHub Pages (GitHub, Inc., USA) ausgeliefert. Dabei werden technisch notwendige Angaben wie IP-Adresse, Zeitpunkt, aufgerufene Seite und Browsertyp in Server-Protokollen erfasst, um die Seiten auszuliefern und den Betrieb zu sichern.</p>
+<p>Die Schriften werden von Servern der Google LLC (USA) geladen (Google Fonts). Dabei wird Ihre IP-Adresse an Google übermittelt.</p>
+<h2>Reichweitenmessung</h2>
+<p>Wir zählen Seitenaufrufe mit GoatCounter, um zu sehen, welche Beiträge gelesen werden. GoatCounter setzt keine Cookies und erstellt keine Nutzerprofile. Erfasst werden zum Beispiel aufgerufene Seite, Herkunftsseite, Browser, Bildschirmgrösse und Land.</p>
+<h2>Newsletter</h2>
+<p>Für den Newsletter bearbeiten wir Ihre E-Mail-Adresse, freiwillig Ihren Vornamen, Ihre Themenwahl sowie Zeitpunkt und Bestätigung der Anmeldung. Grundlage ist Ihre Einwilligung, die Sie mit dem Bestätigungslink (Double-Opt-in) bestätigen. Versand und Verwaltung erfolgen über Brevo (Sendinblue SAS, Paris, Frankreich). Brevo erfasst standardmässig, ob ein Newsletter geöffnet und welche Links angeklickt werden. Sie können den Newsletter jederzeit über den Link in jeder E-Mail abbestellen und Ihre Einwilligung damit widerrufen.</p>
+<h2>Unterstützung</h2>
+<p>Wenn Sie {e(SITE_NAME)} über Buy Me a Coffee unterstützen, bearbeitet dieser Anbieter die dafür nötigen Daten nach seiner eigenen Datenschutzerklärung. Kartendaten sehen wir nicht.</p>
+<h2>Kontakt per E-Mail</h2>
+<p>Wenn Sie uns schreiben, bearbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten.</p>
+<h2>Bekanntgabe ins Ausland</h2>
+<p>Einzelne Dienstleister bearbeiten Daten in der EU (Brevo) oder in den USA (GitHub, Google). Für die USA stützen sich diese Anbieter auf das Swiss-U.S. Data Privacy Framework oder auf Standardvertragsklauseln.</p>
+<h2>Ihre Rechte</h2>
+<p>Sie können Auskunft über Ihre Daten verlangen, ihre Berichtigung oder Löschung beantragen und eine Einwilligung jederzeit widerrufen. Schreiben Sie dafür an {mail}. Sie haben zudem das Recht, sich beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) zu beschweren.</p>
+</div>"""
+    write("datenschutz.html", layout("Datenschutzerklärung", dse, 0, show_cats=False, desc=f"Datenschutzerklärung von {SITE_NAME}: welche Daten beim Besuch und beim Newsletter anfallen und welche Rechte Sie haben."))
+
+
 def build_about():
     RUBRIK_WORT = {7: "Sieben", 8: "Acht", 9: "Neun", 10: "Zehn"}.get(len(CATS), str(len(CATS)))
     cats = "".join(f'<li style="{cat_style(k)}"><span class="mini-ico" aria-hidden="true">{ICONS[k]}</span><div><b>{e(v[0])}</b><span>{e(v[2])}</span></div></li>' for k, v in CATS.items())
@@ -1165,7 +1222,8 @@ def build_about():
 <h2>Keine Rechtsberatung</h2>
 <p>Die Beiträge dienen der allgemeinen Information und ersetzen keine Beratung im Einzelfall. Trotz sorgfältiger Prüfung wird keine Gewähr für Vollständigkeit, Richtigkeit und Aktualität übernommen.</p>
 {f"<h2>Impressum</h2><p>Herausgeber: {e(PUBLISHER)}</p>" if HAS_PUBLISHER else ""}
-{"<h2>Datenschutz</h2><p>Wir zählen Seitenaufrufe anonym mit GoatCounter, um zu sehen, welche Beiträge gelesen werden. Dabei werden keine Cookies gesetzt und keine Personendaten gespeichert. Die Newsletter-Anmeldung läuft über Brevo, Beiträge zur Unterstützung über Buy Me a Coffee.</p>" if GOATCOUNTER else ""}
+{'<h2>Datenschutz</h2><p>Alles Wichtige zum Umgang mit Ihren Daten steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>' if HAS_PUBLISHER else ""}
+{"" if HAS_PUBLISHER else "<h2>Datenschutz</h2><p>Wir zählen Seitenaufrufe anonym mit GoatCounter, um zu sehen, welche Beiträge gelesen werden. Dabei werden keine Cookies gesetzt und keine Personendaten gespeichert. Die Newsletter-Anmeldung läuft über Brevo, Beiträge zur Unterstützung über Buy Me a Coffee.</p>" if GOATCOUNTER else ""}
 </div>"""
     write("ueber.html", layout("Über", body, 0, active="ueber"))
 
@@ -1268,7 +1326,7 @@ def build_themes():
         refs = "".join(f'<span class="ref">{e(r)}</span>' for r in t.get("refs", []))
         others = "".join(f'<a class="topic" href="{x["slug"]}.html">{e(x.get("short") or x["title"].split(":")[0])}</a>' for x in THEMEN if x is not t and not x["slug"].startswith("unterschied-"))
         grid = "".join(card(a, up) for a in items[:12]) or '<p class="empty">Zu diesem Thema erscheinen laufend neue Beiträge.</p>'
-        body = f"""<section class="cat-hero" style="{cat_style(k)}"><span class="blob b1"></span><div class="wrap">
+        body = f"""<section class="cat-hero" style="{cat_style(k)}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS[k]}</span>
   <div><div class="crumbs"><a href="{up}index.html">Aktuell</a> › <a href="index.html">Themen</a></div><span class="hand">{"Vergleich" if t.get("compare") else "Thema"}</span><h1>{e(t['title'])}</h1><p class="lead">{e(t['intro'])}</p>{f'<p class="count">{len(items)} {"Beitrag" if len(items) == 1 else "Beiträge"} zum Thema</p>' if items else ""}</div>
 </div></section>
@@ -1305,7 +1363,7 @@ def build_themes():
         inner = f'<a href="{href}"><b>{e(label)}</b></a><p>{e(txt)}</p>' if href else f'<b>{e(label)}</b>'
         rows += f'<li class="chg-item" style="{st}">{cal(dt)}<div><span class="mini-cat">{kicker}ab {d_short(dt)}</span>{inner}</div></li>'
     nurl = f"{SITE_URL}thema/{neuerungen_slug()}.html"
-    body = f"""<section class="cat-hero chg-hero"><span class="blob b1"></span><div class="wrap">
+    body = f"""<section class="cat-hero chg-hero"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS['gesetze']}</span>
   <div><div class="crumbs"><a href="{up}index.html">Aktuell</a> › <a href="index.html">Themen</a></div><span class="hand">Jahreswechsel</span><h1>Neuerungen {y}: Was sich für HR und Unternehmen ändert</h1><p class="lead">Alle Gesetzesänderungen, neuen Werte und Fristen {y} für Arbeitgeber, HR und Legal in der Schweiz auf einen Blick, chronologisch und mit Link zum ausführlichen Beitrag.</p><p class="count">{len(entries)} Einträge</p></div>
 </div></section>
@@ -1316,7 +1374,7 @@ def build_themes():
     write(f"thema/{neuerungen_slug()}.html", layout(f"Neuerungen {y} für HR, Lohn und Unternehmen in der Schweiz", body, 1,
           desc=f"Was ändert sich {y} für Arbeitgeber in der Schweiz? AHV, BVG, Kurzarbeit, Transparenzregister, Patentrecht und weitere Neuerungen mit Datum und Quellen.", active="themen", ld=ld, cat="gesetze"))
     cards = f'<a class="tool-card" href="{neuerungen_slug()}.html" style="{cat_style("gesetze")}"><span class="mini-ico" aria-hidden="true">{ICONS["gesetze"]}</span><h3>Neuerungen {y}</h3><p>Alle Änderungen und Fristen {y} für HR und Unternehmen auf einen Blick.</p><span class="more">{len(entries)} Einträge · öffnen</span></a>' + cards
-    body = f"""<section class="cat-hero chg-hero"><span class="blob b1"></span><div class="wrap">
+    body = f"""<section class="cat-hero chg-hero"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{BOOK}</span>
   <div><span class="hand">Wissen kompakt</span><h1>Themen für HR und Legal</h1><p class="lead">Die Grundlagen zu den wichtigsten Fragen aus dem Alltag von HR- und Legal-Verantwortlichen, mit häufigen Fragen, Rechnern und allen aktuellen Beiträgen zum Thema.</p></div>
 </div></section>
@@ -1378,6 +1436,7 @@ def main():
     build_newsletter()
     nl.write_outbox(ROOT, DATA, articles(), CATS, PALETTE, ORDER, SITE_NAME, SITE_URL, upcoming_list())
     build_about()
+    build_legal()
     build_support()
     build_jobs()
     build_career()

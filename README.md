@@ -45,8 +45,11 @@ Grundfarben in `assets/style.css` (je hell und dunkel definiert):
 - Dunkle Flächen (Wochenkarte, Hintergrund-Block, Newsletter-Block) mit `--inverse`, `--on-inverse` und `--inverse-accent`, nie mit `--ink` als Hintergrund (kippt sonst im Dunkelmodus).
 - Fokusring: `--focus`. Handschrift (Caveat) nur im Logo-Untertitel; `.hand` ist ein ruhiger Kicker in Grossbuchstaben.
 
+## Impressum und Datenschutzerklärung
+`build.py` (`build_legal`) erzeugt `impressum.html` und `datenschutz.html` erst, wenn in `data/articles.json` unter `site` die Felder `publisher` (Name und Adresse, ohne eckige Klammern) und `contact_email` ausgefüllt sind. Dann erscheinen auch die Links im Footer, auf der Über-Seite und bei der Newsletter-Einwilligung. Der Text ist ein Entwurf und muss vor dem Aktivieren rechtlich geprüft werden; bei neuen Diensten (z.B. anderes Hosting, eigene Schriften statt Google Fonts) den Text in `build_legal` anpassen.
+
 ## Startseite: Aufbau
-Jeder Beitrag erscheint nur einmal als Karte: Top-Thema, «Ebenfalls wichtig», Hintergrund-Block, «Neueste Beiträge» (auf dem Handy zuerst 6, Rest per Knopf). «Die Rubriken» ist ein kompaktes Verzeichnis mit Beiträgen, die weiter oben noch nicht stehen. Nach «Neueste Beiträge» steht eine kurze Newsletter-Anmeldung (alle Rubriken und Eilmeldungen; Themenwahl auf `newsletter.html`).
+Reihenfolge: Top-Thema (ohne Illustration, mit erstem «Das heisst für HR»-Hinweis) und «Ebenfalls wichtig», dann «Auf einen Blick» (Kennzahlen, Termine). Jeder Beitrag erscheint nur einmal als Karte: Top-Thema, «Ebenfalls wichtig», Hintergrund-Block, «Neueste Beiträge» (auf dem Handy zuerst 6, Rest per Knopf). «Die Rubriken» ist ein kompaktes Verzeichnis mit Beiträgen, die weiter oben noch nicht stehen. Nach «Neueste Beiträge» steht eine kurze Newsletter-Anmeldung (alle Rubriken und Eilmeldungen; Themenwahl auf `newsletter.html`).
 
 ## Themenseiten (Landingpages) und SEO
 - `data/themen.json`: evergreen Themenseiten unter `thema/<slug>.html` (Grundlagen, FAQ, Rechner, automatisch verlinkte Beiträge über `match.tags` und `match.words`). Dazu `thema/index.html` und die automatische Seite `thema/neuerungen-<Jahr>.html` aus allen `effective`-Daten und `termine` des kommenden Jahres.
