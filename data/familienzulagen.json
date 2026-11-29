@@ -1,0 +1,239 @@
+{
+ "stand": "BSV, Arten und Ansätze der Familienzulagen 2026 (Stand 12.12.2025); bekannte Änderungen 2027 gemäss kantonalen Mitteilungen bis November 2026",
+ "rows": [
+  {
+   "k": "ZH",
+   "name": "Zürich",
+   "kz": "215 / 268¹",
+   "az": "268",
+   "gz": "–",
+   "fak": "1,025",
+   "neu2027": ""
+  },
+  {
+   "k": "BE",
+   "name": "Bern",
+   "kz": "250",
+   "az": "310",
+   "gz": "–",
+   "fak": "1,5",
+   "neu2027": ""
+  },
+  {
+   "k": "LU",
+   "name": "Luzern",
+   "kz": "215 / 260¹",
+   "az": "268",
+   "gz": "1'075",
+   "fak": "1,35",
+   "neu2027": ""
+  },
+  {
+   "k": "UR",
+   "name": "Uri",
+   "kz": "240",
+   "az": "290",
+   "gz": "1'200",
+   "fak": "1,7",
+   "neu2027": ""
+  },
+  {
+   "k": "SZ",
+   "name": "Schwyz",
+   "kz": "230",
+   "az": "280",
+   "gz": "1'000",
+   "fak": "1,3",
+   "neu2027": ""
+  },
+  {
+   "k": "OW",
+   "name": "Obwalden",
+   "kz": "220",
+   "az": "270",
+   "gz": "–",
+   "fak": "1,4",
+   "neu2027": ""
+  },
+  {
+   "k": "NW",
+   "name": "Nidwalden",
+   "kz": "258",
+   "az": "311",
+   "gz": "–",
+   "fak": "1,5",
+   "neu2027": ""
+  },
+  {
+   "k": "GL",
+   "name": "Glarus",
+   "kz": "215",
+   "az": "268",
+   "gz": "–",
+   "fak": "1,4",
+   "neu2027": ""
+  },
+  {
+   "k": "ZG",
+   "name": "Zug",
+   "kz": "330",
+   "az": "330 / 385²",
+   "gz": "–",
+   "fak": "1,35",
+   "neu2027": ""
+  },
+  {
+   "k": "FR",
+   "name": "Freiburg",
+   "kz": "265 / 285³",
+   "az": "325 / 345³",
+   "gz": "1'500",
+   "fak": "2,27",
+   "neu2027": ""
+  },
+  {
+   "k": "SO",
+   "name": "Solothurn",
+   "kz": "215",
+   "az": "268",
+   "gz": "–",
+   "fak": "1,25",
+   "neu2027": "Ab 1.1.2027: Kinderzulage 230, Ausbildungszulage 280"
+  },
+  {
+   "k": "BS",
+   "name": "Basel-Stadt",
+   "kz": "275",
+   "az": "325",
+   "gz": "–",
+   "fak": "1,65",
+   "neu2027": ""
+  },
+  {
+   "k": "BL",
+   "name": "Basel-Landschaft",
+   "kz": "215",
+   "az": "268",
+   "gz": "–",
+   "fak": "1,3",
+   "neu2027": ""
+  },
+  {
+   "k": "SH",
+   "name": "Schaffhausen",
+   "kz": "230",
+   "az": "290",
+   "gz": "–",
+   "fak": "1,3",
+   "neu2027": ""
+  },
+  {
+   "k": "AR",
+   "name": "Appenzell Ausserrhoden",
+   "kz": "230",
+   "az": "280",
+   "gz": "–",
+   "fak": "1,6",
+   "neu2027": ""
+  },
+  {
+   "k": "AI",
+   "name": "Appenzell Innerrhoden",
+   "kz": "245",
+   "az": "298",
+   "gz": "–",
+   "fak": "1,6",
+   "neu2027": ""
+  },
+  {
+   "k": "SG",
+   "name": "St. Gallen",
+   "kz": "245",
+   "az": "298",
+   "gz": "–",
+   "fak": "1,8",
+   "neu2027": ""
+  },
+  {
+   "k": "GR",
+   "name": "Graubünden",
+   "kz": "240",
+   "az": "290",
+   "gz": "–",
+   "fak": "1,5",
+   "neu2027": ""
+  },
+  {
+   "k": "AG",
+   "name": "Aargau",
+   "kz": "225",
+   "az": "278",
+   "gz": "–",
+   "fak": "1,45",
+   "neu2027": ""
+  },
+  {
+   "k": "TG",
+   "name": "Thurgau",
+   "kz": "215",
+   "az": "280",
+   "gz": "–",
+   "fak": "1,4",
+   "neu2027": ""
+  },
+  {
+   "k": "TI",
+   "name": "Tessin",
+   "kz": "215",
+   "az": "268",
+   "gz": "–",
+   "fak": "1,6",
+   "neu2027": ""
+  },
+  {
+   "k": "VD",
+   "name": "Waadt",
+   "kz": "322 / 365³",
+   "az": "425 / 468³",
+   "gz": "1'617",
+   "fak": "2,37",
+   "neu2027": ""
+  },
+  {
+   "k": "VS",
+   "name": "Wallis",
+   "kz": "327 / 435³",
+   "az": "477 / 585³",
+   "gz": "2'142",
+   "fak": "2,5",
+   "neu2027": "2027 unverändert"
+  },
+  {
+   "k": "NE",
+   "name": "Neuenburg",
+   "kz": "240 / 270³",
+   "az": "320 / 350³",
+   "gz": "1'200",
+   "fak": "1,8",
+   "neu2027": ""
+  },
+  {
+   "k": "GE",
+   "name": "Genf",
+   "kz": "311 / 411³",
+   "az": "415 / 515³",
+   "gz": "2'073",
+   "fak": "2,22",
+   "neu2027": ""
+  },
+  {
+   "k": "JU",
+   "name": "Jura",
+   "kz": "275",
+   "az": "325",
+   "gz": "1'500",
+   "fak": "2,75",
+   "neu2027": "Ab 1.1.2027: Kinderzulage 295, Ausbildungszulage 350, Geburts-/Adoptionszulage 1'605"
+  }
+ ]
+}

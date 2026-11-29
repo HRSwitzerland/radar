@@ -12,6 +12,7 @@ import json
 import os
 import random
 import shutil
+import sys
 from datetime import date, datetime
 from email.utils import format_datetime
 
@@ -358,7 +359,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
     ld_html = "".join(ld_script(x) for x in (ld or []))
     cur = lambda key: ' aria-current="page"' if active == key else ""
     cats_nav = "".join(f'<a href="{up}rubrik/{k}.html" style="{cat_style(k)}"{cur("rubrik-" + k)}>{e(CATS[k][1])}</a>' for k in ORDER) + \
-        f'<span class="cats-sep" aria-hidden="true"></span><a href="{up}hintergrund.html" class="plain"{cur("hintergrund")}>Hintergrund</a><a href="{up}thema/index.html" class="plain"{cur("themen")}>Themen</a>'
+        f'<span class="cats-sep" aria-hidden="true"></span><a href="{up}hintergrund.html" class="plain"{cur("hintergrund")}>Hintergrund</a><a href="{up}thema/index.html" class="plain"{cur("themen")}>Themen</a><a href="{up}vorlagen/index.html" class="plain"{' aria-current="page"' if active in ("vorlagen", "leitentscheide", "feiertage", "familienzulagen") else ""}>Vorlagen &amp; Hilfen</a>'
     return f"""<!DOCTYPE html>
 <html lang="de-CH">
 <head>
@@ -414,7 +415,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
     <div>
       <h2>{e(SITE_NAME)}</h2>
       <p>Das Wichtigste für HR- und Legal-Verantwortliche in der Schweiz. Verständlich zusammengefasst, eingeordnet und immer mit Quellen.</p>
-      <p><a href="{up}thema/index.html">Themen</a> · <a href="{up}hintergrund.html">Hintergrund</a> · <a href="{up}woche/index.html">Wochenrückblick</a> · <a href="{up}archiv.html">Archiv</a> · <a href="{up}karriere.html">Karriere im HR</a> · {f'<a href="{up}stellen.html">HR-Stellen</a> · ' if JOBS_ON else ""}<a href="{up}suche.html">Suche</a> · <a href="{up}feed.xml">RSS-Feed</a> · <a href="{up}ueber.html">Über</a>{f' · <a href="{up}unterstuetzen.html">Unterstützen</a>' if SUPPORT_URL else ""}</p>
+      <p><a href="{up}thema/index.html">Themen</a> · <a href="{up}hintergrund.html">Hintergrund</a> · <a href="{up}woche/index.html">Wochenrückblick</a> · <a href="{up}archiv.html">Archiv</a> · <a href="{up}vorlagen/index.html">Vorlagen</a> · <a href="{up}leitentscheide.html">Leitentscheide</a> · <a href="{up}feiertage.html">Feiertage</a> · <a href="{up}familienzulagen.html">Familienzulagen</a> · <a href="{up}karriere.html">Karriere im HR</a> · {f'<a href="{up}stellen.html">HR-Stellen</a> · ' if JOBS_ON else ""}<a href="{up}suche.html">Suche</a> · <a href="{up}feed.xml">RSS-Feed</a> · <a href="{up}ueber.html">Über</a>{f' · <a href="{up}unterstuetzen.html">Unterstützen</a>' if SUPPORT_URL else ""}</p>
     </div>
     <div>
       <h2>Themen</h2>
@@ -422,7 +423,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
     </div>
     <div>
       <h2>Gut zu wissen</h2>
-      <p>Die Beiträge fassen öffentlich zugängliche Quellen zusammen und ersetzen keine Rechtsberatung. Massgebend sind die verlinkten Originalquellen. Inhalte werden mit KI-Unterstützung recherchiert und redaktionell zusammengestellt.</p>
+      <p><b>Alle Angaben ohne Gewähr, keine Rechtsberatung.</b> Die Beiträge fassen öffentlich zugängliche Quellen zusammen. Massgebend sind die verlinkten Originalquellen. Inhalte werden mit KI-Unterstützung recherchiert und redaktionell zusammengestellt.</p>
     </div>
     <div>
       <h2>{"Impressum" if HAS_PUBLISHER else "Aktualität"}</h2>
@@ -704,8 +705,9 @@ def build_career():
             ("arbeitsvertrag", "Arbeitsvertrag: was hineingehört"),
             ("konkurrenzverbot", "Konkurrenzverbot beim Stellenwechsel"),
             ("arbeitszeugnis", "Arbeitszeugnis richtig lesen und formulieren")]
+    faqs_extra = '<li><a href="vorlagen/kuendigung-arbeitnehmer.html">Vorlage: Kündigung durch den Arbeitnehmer (Word/PDF)</a></li><li><a href="vorlagen/rueckzahlungsvereinbarung-weiterbildung.html">Vorlage: Rückzahlungsvereinbarung Weiterbildung</a></li>'
     slugs = {x["slug"] for x in THEMEN}
-    faq_html = "".join(f'<li><a href="thema/{s}.html">{e(lbl)}</a></li>' for s, lbl in faqs if s in slugs)
+    faq_html = "".join(f'<li><a href="thema/{s}.html">{e(lbl)}</a></li>' for s, lbl in faqs if s in slugs) + faqs_extra
     body = f"""<section class="cat-hero" style="{cat_style("praxis")}"><span class="blob b1"></span><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS["praxis"]}</span>
   <div><span class="hand">Karriere</span><h1>Karriere im HR: Stellen und Weiterbildung</h1><p class="lead">Offene HR-Stellen in der ganzen Schweiz und alle Wege, sich im HR weiterzubilden: vom HR-Assistenten über den eidgenössischen Fachausweis bis zur HR-Leitung und zum MAS.</p>
@@ -1214,7 +1216,7 @@ def build_themes():
   {f'<p class="refs-label">Rechtsgrundlagen</p><div class="refs">{refs}</div>' if refs else ''}
   {f'<h2>Häufige Fragen</h2><div class="faq">{faq}</div>' if faq else ''}
   {f'<h2>Passender Rechner</h2><div class="tool-grid">{tools_html}</div>' if tools_html else ''}
-  <p class="theme-note">Allgemeine Information, keine Rechtsberatung. Massgebend sind Gesetz, Vertrag, GAV und die Umstände des Einzelfalls. Stand: {d_short(DATA['updated'])}.</p>
+  <p class="theme-note">Ohne Gewähr. Allgemeine Information, keine Rechtsberatung. Massgebend sind Gesetz, Vertrag, GAV und die Umstände des Einzelfalls. Stand: {d_short(DATA['updated'])}.</p>
 </div>
 <section class="block band-soft"><div class="wrap"><div class="block-head"><div><span class="hand">Aktuell</span><h2>Beiträge zum Thema</h2></div></div>
 <div class="grid">{grid}</div>
@@ -1257,7 +1259,8 @@ def build_themes():
   <span class="cat-big" aria-hidden="true">{BOOK}</span>
   <div><span class="hand">Wissen kompakt</span><h1>Themen für HR und Legal</h1><p class="lead">Die Grundlagen zu den wichtigsten Fragen aus dem Alltag von HR- und Legal-Verantwortlichen, mit häufigen Fragen, Rechnern und allen aktuellen Beiträgen zum Thema.</p></div>
 </div></section>
-<section class="block"><div class="wrap"><div class="tool-grid">{cards}</div></div></section>"""
+<section class="block"><div class="wrap"><div class="tool-grid">{cards}</div>
+<p class="theme-note">Praktische Hilfen: <a href="{up}vorlagen/index.html">Mustervorlagen als Word und PDF</a> · <a href="{up}leitentscheide.html">Leitentscheide des Bundesgerichts</a> · <a href="{up}feiertage.html">Feiertage nach Kanton</a> · <a href="{up}familienzulagen.html">Familienzulagen nach Kanton</a></p></div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Themen für HR und Legal", "url": SITE_URL + "thema/", "inLanguage": "de-CH"},
           breadcrumb([("Aktuell", SITE_URL), ("Themen", SITE_URL + "thema/")])]
     write("thema/index.html", layout("Themen: Arbeitsrecht, Lohn und Legal kompakt erklärt", body, 1,
@@ -1297,7 +1300,7 @@ def check():
 def main():
     check()
     check_contrast()
-    for d in ("artikel", "rubrik", "thema", "feeds", "meldungen", "ausgaben", "woche", "rechner", "vorschau", os.path.join("newsletter", "archiv")):
+    for d in ("artikel", "rubrik", "thema", "feeds", "meldungen", "ausgaben", "woche", "rechner", "vorschau", "vorlagen", os.path.join("newsletter", "archiv")):
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
     build_home()
     for a in DATA["articles"]:
@@ -1319,6 +1322,8 @@ def main():
     build_career()
     build_feeds()
     build_themes()
+    import wissen
+    wissen.build_all(sys.modules[__name__])
     build_404()
     build_sitemap()
     print(f"OK: {len(DATA['articles'])} Artikel in {len(CATS)} Rubriken, {drafts} Entwürfe")

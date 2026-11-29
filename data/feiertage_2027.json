@@ -1,0 +1,505 @@
+{
+ "jahr": 2027,
+ "stand": "November 2026",
+ "quelle": "Bundesamt für Justiz, Verzeichnis der gesetzlichen Feiertage der Kantone; feiertage-ch.ch (Zusammenstellung 2027)",
+ "kantone": [
+  "ZH",
+  "BE",
+  "LU",
+  "UR",
+  "SZ",
+  "OW",
+  "NW",
+  "GL",
+  "ZG",
+  "FR",
+  "SO",
+  "BS",
+  "BL",
+  "SH",
+  "AR",
+  "AI",
+  "SG",
+  "GR",
+  "AG",
+  "TG",
+  "TI",
+  "VD",
+  "VS",
+  "NE",
+  "GE",
+  "JU"
+ ],
+ "feiertage": [
+  {
+   "n": "Neujahrstag",
+   "d": "2027-01-01",
+   "k": [
+    "ZH",
+    "BE",
+    "LU",
+    "UR",
+    "SZ",
+    "OW",
+    "NW",
+    "GL",
+    "ZG",
+    "FR",
+    "SO",
+    "BS",
+    "BL",
+    "SH",
+    "AR",
+    "AI",
+    "SG",
+    "GR",
+    "AG",
+    "TG",
+    "TI",
+    "VD",
+    "VS",
+    "NE",
+    "GE",
+    "JU"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Berchtoldstag",
+   "d": "2027-01-02",
+   "k": [
+    "AG",
+    "BE",
+    "FR",
+    "GL",
+    "JU",
+    "LU",
+    "NW",
+    "OW",
+    "SG",
+    "SH",
+    "SO",
+    "TG",
+    "VD",
+    "VS",
+    "ZG",
+    "ZH"
+   ],
+   "note": "In GL, SG und SO wie ein Feiertag behandelt."
+  },
+  {
+   "n": "Heilige Drei Könige",
+   "d": "2027-01-06",
+   "k": [
+    "SZ",
+    "TI",
+    "UR"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Jahrestag der Republik",
+   "d": "2027-03-01",
+   "k": [
+    "NE"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Josefstag",
+   "d": "2027-03-19",
+   "k": [
+    "NW",
+    "SZ",
+    "TI",
+    "UR",
+    "VS"
+   ],
+   "note": "In SO nur in einzelnen Gemeinden."
+  },
+  {
+   "n": "Karfreitag",
+   "d": "2027-03-26",
+   "k": [
+    "ZH",
+    "BE",
+    "LU",
+    "UR",
+    "SZ",
+    "OW",
+    "NW",
+    "GL",
+    "ZG",
+    "FR",
+    "SO",
+    "BS",
+    "BL",
+    "SH",
+    "AR",
+    "AI",
+    "SG",
+    "GR",
+    "AG",
+    "TG",
+    "VD",
+    "NE",
+    "GE",
+    "JU"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Ostermontag",
+   "d": "2027-03-29",
+   "k": [
+    "ZH",
+    "BE",
+    "LU",
+    "UR",
+    "SZ",
+    "OW",
+    "NW",
+    "GL",
+    "ZG",
+    "FR",
+    "SO",
+    "BS",
+    "BL",
+    "SH",
+    "AR",
+    "AI",
+    "SG",
+    "GR",
+    "AG",
+    "TG",
+    "TI",
+    "VD",
+    "VS",
+    "GE",
+    "JU"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Näfelser Fahrt",
+   "d": "2027-04-01",
+   "k": [
+    "GL"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Tag der Arbeit",
+   "d": "2027-05-01",
+   "k": [
+    "AG",
+    "BL",
+    "BS",
+    "JU",
+    "NE",
+    "SH",
+    "SO",
+    "TG",
+    "TI",
+    "ZH"
+   ],
+   "note": "In AG nur in einzelnen Bezirken, in SO ab 12 Uhr."
+  },
+  {
+   "n": "Auffahrt",
+   "d": "2027-05-06",
+   "k": [
+    "ZH",
+    "BE",
+    "LU",
+    "UR",
+    "SZ",
+    "OW",
+    "NW",
+    "GL",
+    "ZG",
+    "FR",
+    "SO",
+    "BS",
+    "BL",
+    "SH",
+    "AR",
+    "AI",
+    "SG",
+    "GR",
+    "AG",
+    "TG",
+    "TI",
+    "VD",
+    "VS",
+    "NE",
+    "GE",
+    "JU"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Pfingstmontag",
+   "d": "2027-05-17",
+   "k": [
+    "ZH",
+    "BE",
+    "LU",
+    "UR",
+    "SZ",
+    "OW",
+    "NW",
+    "GL",
+    "ZG",
+    "FR",
+    "SO",
+    "BS",
+    "BL",
+    "SH",
+    "AR",
+    "AI",
+    "SG",
+    "GR",
+    "AG",
+    "TG",
+    "TI",
+    "VD",
+    "VS",
+    "GE",
+    "JU"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Fronleichnam",
+   "d": "2027-05-27",
+   "k": [
+    "AG",
+    "AI",
+    "FR",
+    "JU",
+    "LU",
+    "NW",
+    "OW",
+    "SZ",
+    "SO",
+    "TI",
+    "UR",
+    "VS",
+    "ZG"
+   ],
+   "note": "In AG und FR nur in katholischen Gebieten bzw. einzelnen Bezirken, in NE nur in Le Landeron."
+  },
+  {
+   "n": "Jurassischer Unabhängigkeitstag",
+   "d": "2027-06-23",
+   "k": [
+    "JU"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Peter und Paul",
+   "d": "2027-06-29",
+   "k": [
+    "TI"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Bundesfeiertag",
+   "d": "2027-08-01",
+   "k": [
+    "ZH",
+    "BE",
+    "LU",
+    "UR",
+    "SZ",
+    "OW",
+    "NW",
+    "GL",
+    "ZG",
+    "FR",
+    "SO",
+    "BS",
+    "BL",
+    "SH",
+    "AR",
+    "AI",
+    "SG",
+    "GR",
+    "AG",
+    "TG",
+    "TI",
+    "VD",
+    "VS",
+    "NE",
+    "GE",
+    "JU"
+   ],
+   "note": "Einziger schweizweit gesetzlicher Feiertag (Art. 110 Abs. 3 BV)."
+  },
+  {
+   "n": "Mariä Himmelfahrt",
+   "d": "2027-08-15",
+   "k": [
+    "AG",
+    "AI",
+    "FR",
+    "JU",
+    "LU",
+    "NW",
+    "OW",
+    "SZ",
+    "SO",
+    "TI",
+    "UR",
+    "VS",
+    "ZG"
+   ],
+   "note": "In AG und FR nur in einzelnen Gebieten."
+  },
+  {
+   "n": "Jeûne genevois (Genfer Bettag)",
+   "d": "2027-09-09",
+   "k": [
+    "GE"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Bettagsmontag",
+   "d": "2027-09-20",
+   "k": [
+    "VD"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Mauritiustag",
+   "d": "2027-09-22",
+   "k": [
+    "AI"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Bruderklausenfest",
+   "d": "2027-09-25",
+   "k": [
+    "OW"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Allerheiligen",
+   "d": "2027-11-01",
+   "k": [
+    "AG",
+    "AI",
+    "FR",
+    "GL",
+    "JU",
+    "LU",
+    "NW",
+    "OW",
+    "SZ",
+    "SO",
+    "SG",
+    "TI",
+    "UR",
+    "VS",
+    "ZG"
+   ],
+   "note": "In AG und FR nur in einzelnen Gebieten."
+  },
+  {
+   "n": "Mariä Empfängnis",
+   "d": "2027-12-08",
+   "k": [
+    "AG",
+    "AI",
+    "FR",
+    "LU",
+    "NW",
+    "OW",
+    "SZ",
+    "TI",
+    "UR",
+    "VS",
+    "ZG"
+   ],
+   "note": "In AG und FR nur in einzelnen Gebieten."
+  },
+  {
+   "n": "Weihnachtstag",
+   "d": "2027-12-25",
+   "k": [
+    "ZH",
+    "BE",
+    "LU",
+    "UR",
+    "SZ",
+    "OW",
+    "NW",
+    "GL",
+    "ZG",
+    "FR",
+    "SO",
+    "BS",
+    "BL",
+    "SH",
+    "AR",
+    "AI",
+    "SG",
+    "GR",
+    "AG",
+    "TG",
+    "TI",
+    "VD",
+    "VS",
+    "NE",
+    "GE",
+    "JU"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Stephanstag",
+   "d": "2027-12-26",
+   "k": [
+    "ZH",
+    "BE",
+    "LU",
+    "UR",
+    "SZ",
+    "OW",
+    "NW",
+    "GL",
+    "ZG",
+    "FR",
+    "SO",
+    "BS",
+    "BL",
+    "SH",
+    "AR",
+    "AI",
+    "SG",
+    "GR",
+    "AG",
+    "TG",
+    "TI",
+    "VS"
+   ],
+   "note": ""
+  },
+  {
+   "n": "Restauration de la République",
+   "d": "2027-12-31",
+   "k": [
+    "GE"
+   ],
+   "note": ""
+  }
+ ]
+}

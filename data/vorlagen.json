@@ -1,0 +1,335 @@
+{
+ "_hinweis": "Muster-Vorlagen. Zeilen: '# ' = Betreff (fett), '## ' = Zwischentitel, '- ' = Aufzählung, '|' = Leerzeile, '=SIG:Links;Rechts' = Unterschriftenblock, sonst Absatz. Platzhalter in [eckigen Klammern]. scripts/vorlagen_docs.py erzeugt Word und PDF.",
+ "vorlagen": [
+  {
+   "slug": "kuendigung-arbeitgeber",
+   "title": "Kündigung durch den Arbeitgeber",
+   "short": "Kündigung Arbeitgeber",
+   "seo_title": "Kündigung Vorlage Arbeitgeber Schweiz (Word, PDF)",
+   "description": "Kostenlose Vorlage für die ordentliche Kündigung durch den Arbeitgeber nach Schweizer Recht, als Word und PDF, mit Hinweisen zu Fristen, Sperrfristen und Zustellung.",
+   "intro": "Muster für die ordentliche Kündigung eines Arbeitsverhältnisses durch den Arbeitgeber, mit optionaler Freistellung. Für fristlose Kündigungen ist diese Vorlage nicht geeignet.",
+   "wann": "Wenn der Arbeitgeber ein unbefristetes Arbeitsverhältnis unter Einhaltung der Kündigungsfrist beenden will, zum Beispiel aus wirtschaftlichen Gründen, wegen ungenügender Leistung oder nach gescheiterten Gesprächen.",
+   "hinweise": [
+    "Sperrfristen prüfen: Ist die Person krank, verunfallt, schwanger oder im Militärdienst, ist eine Kündigung nach der Probezeit nichtig (Art. 336c OR).",
+    "Die Kündigung muss vor Beginn der Kündigungsfrist beim Empfänger eintreffen. Am sichersten ist die persönliche Übergabe mit Empfangsbestätigung oder ein eingeschriebener Brief.",
+    "Kündigungsfrist und Endtermin aus Vertrag, GAV oder Gesetz bestimmen (Art. 335c OR); der Kündigungsfrist-Rechner hilft.",
+    "Ein Grund muss nicht genannt werden; verlangt die Person eine Begründung, ist sie schriftlich zu geben (Art. 335 Abs. 2 OR). Missbräuchliche Motive vermeiden (Art. 336 OR).",
+    "Bei mehreren Kündigungen aus wirtschaftlichen Gründen die Schwellenwerte der Massenentlassung prüfen (Art. 335d OR)."
+   ],
+   "text": [
+    "[Firma]",
+    "[Adresse]",
+    "|",
+    "Persönlich übergeben / Einschreiben",
+    "[Vorname Name]",
+    "[Adresse]",
+    "|",
+    "[Ort], [Datum]",
+    "|",
+    "# Kündigung Ihres Arbeitsverhältnisses",
+    "Sehr geehrte/r [Frau/Herr Name]",
+    "Hiermit kündigen wir das mit Ihnen bestehende Arbeitsverhältnis unter Einhaltung der Kündigungsfrist von [Anzahl] Monaten auf den [Datum, in der Regel Monatsende].",
+    "(Optional) Wir stellen Sie ab [Datum] bis zum Ende des Arbeitsverhältnisses unter Fortzahlung des Lohnes von der Arbeitspflicht frei. Ihr Ferien- und allfälliges Überstundenguthaben gilt mit der Freistellung als bezogen.",
+    "Ihr Lohn wird bis zum Ende des Arbeitsverhältnisses ordentlich ausgerichtet. (Optional) Ihr restliches Ferienguthaben von [Anzahl] Tagen beziehen Sie bitte bis zum Austritt in Absprache mit Ihrer vorgesetzten Person.",
+    "Bitte geben Sie spätestens am letzten Arbeitstag sämtliche Arbeitsmittel, Schlüssel, Badges und Unterlagen des Unternehmens zurück.",
+    "Ihr Arbeitszeugnis erhalten Sie auf das Austrittsdatum. Über das Ende der Unfallversicherungsdeckung, die Möglichkeit einer Abredeversicherung und die Freizügigkeitsleistung der Pensionskasse informieren wir Sie separat. Wir empfehlen Ihnen, sich frühzeitig beim RAV zu melden.",
+    "Wir danken Ihnen für Ihren Einsatz und wünschen Ihnen für Ihre berufliche und private Zukunft alles Gute.",
+    "Freundliche Grüsse",
+    "[Firma]",
+    "=SIG:[Name, Funktion];[Name, Funktion]",
+    "## Empfangsbestätigung",
+    "Ich bestätige, dieses Schreiben am [Datum] erhalten zu haben.",
+    "=SIG:[Vorname Name];"
+   ],
+   "refs": [
+    "Art. 335 OR",
+    "Art. 335c OR",
+    "Art. 336 OR",
+    "Art. 336c OR"
+   ],
+   "related": [
+    "unterschied-ordentliche-fristlose-kuendigung",
+    "sperrfristen",
+    "missbraeuchliche-kuendigung"
+   ],
+   "tool": "kuendigung"
+  },
+  {
+   "slug": "kuendigung-arbeitnehmer",
+   "title": "Kündigung durch den Arbeitnehmer",
+   "short": "Kündigung Arbeitnehmer",
+   "seo_title": "Kündigung Vorlage Arbeitnehmer Schweiz (Word, PDF)",
+   "description": "Kostenlose Vorlage für die Kündigung durch Arbeitnehmerinnen und Arbeitnehmer in der Schweiz, als Word und PDF, mit Hinweisen zu Fristen und Zustellung.",
+   "intro": "Muster für die eigene Kündigung einer Stelle, kurz, korrekt und freundlich formuliert.",
+   "wann": "Wenn Sie Ihre Stelle unter Einhaltung der Kündigungsfrist kündigen möchten, zum Beispiel wegen eines Stellenwechsels.",
+   "hinweise": [
+    "Die Kündigung muss vor Beginn der Kündigungsfrist beim Arbeitgeber eintreffen; massgebend ist der Zugang, nicht das Datum des Briefes.",
+    "Frist und Endtermin aus Arbeitsvertrag, GAV oder Gesetz entnehmen (Art. 335c OR). Während der Probezeit gilt in der Regel eine Frist von sieben Tagen.",
+    "Ein Grund muss nicht angegeben werden.",
+    "Die Sperrfristen bei Krankheit schützen nur vor Kündigungen durch den Arbeitgeber; Arbeitnehmende dürfen jederzeit kündigen.",
+    "Ein vertragliches Konkurrenzverbot prüfen, bevor Sie bei der Konkurrenz unterschreiben."
+   ],
+   "text": [
+    "[Vorname Name]",
+    "[Adresse]",
+    "|",
+    "[Firma]",
+    "[z.Hd. Name, Funktion]",
+    "[Adresse]",
+    "|",
+    "[Ort], [Datum]",
+    "|",
+    "# Kündigung meines Arbeitsverhältnisses",
+    "Sehr geehrte/r [Frau/Herr Name]",
+    "Hiermit kündige ich mein Arbeitsverhältnis unter Einhaltung der Kündigungsfrist von [Anzahl] Monaten auf den [Datum].",
+    "Mein restliches Ferienguthaben möchte ich gerne [bis zum Austritt beziehen / nach Absprache planen]. Für eine geordnete Übergabe meiner Aufgaben stehe ich selbstverständlich zur Verfügung.",
+    "Ich bitte Sie, mir auf das Austrittsdatum ein Arbeitszeugnis auszustellen [und mir bereits jetzt ein Zwischenzeugnis zuzustellen].",
+    "Ich danke Ihnen für die gute Zusammenarbeit und die Erfahrungen, die ich bei [Firma] sammeln durfte.",
+    "Freundliche Grüsse",
+    "=SIG:[Vorname Name];"
+   ],
+   "refs": [
+    "Art. 335 OR",
+    "Art. 335b OR",
+    "Art. 335c OR",
+    "Art. 330a OR"
+   ],
+   "related": [
+    "probezeit",
+    "konkurrenzverbot",
+    "arbeitszeugnis"
+   ],
+   "tool": "kuendigung"
+  },
+  {
+   "slug": "verwarnung",
+   "title": "Verwarnung (Abmahnung)",
+   "short": "Verwarnung",
+   "seo_title": "Verwarnung Vorlage Arbeitnehmer Schweiz (Word, PDF)",
+   "description": "Kostenlose Vorlage für eine schriftliche Verwarnung im Arbeitsverhältnis nach Schweizer Recht, als Word und PDF, mit Hinweisen zu Inhalt und Androhung.",
+   "intro": "Muster für eine schriftliche Verwarnung bei Pflichtverletzungen. Eine klare Verwarnung ist oft Voraussetzung, damit bei einer Wiederholung später eine fristlose Kündigung gerechtfertigt sein kann.",
+   "wann": "Bei weniger schweren, aber wiederholten oder klaren Pflichtverletzungen, etwa unentschuldigten Absenzen, Verspätungen, Missachtung von Weisungen oder ungebührlichem Verhalten.",
+   "hinweise": [
+    "Den Vorfall konkret beschreiben: Datum, Ort, was genau passiert ist. Pauschale Vorwürfe schwächen die Verwarnung.",
+    "Die verletzte Pflicht oder Weisung benennen und klar sagen, welches Verhalten künftig erwartet wird.",
+    "Die Konsequenzen ausdrücklich androhen, bei schweren Fällen bis hin zur fristlosen Kündigung. Ohne Androhung entfaltet die Verwarnung kaum Wirkung.",
+    "Der Person Gelegenheit zur Stellungnahme geben und die Verwarnung ins Personaldossier legen.",
+    "Rasch reagieren: Eine Verwarnung Wochen nach dem Vorfall wirkt unglaubwürdig."
+   ],
+   "text": [
+    "[Firma]",
+    "[Adresse]",
+    "|",
+    "Persönlich übergeben",
+    "[Vorname Name]",
+    "|",
+    "[Ort], [Datum]",
+    "|",
+    "# Verwarnung",
+    "Sehr geehrte/r [Frau/Herr Name]",
+    "Am [Datum] haben wir mit Ihnen über folgenden Vorfall gesprochen: [konkrete Beschreibung des Vorfalls mit Datum, Uhrzeit und Ort].",
+    "Damit haben Sie gegen Ihre Pflichten aus dem Arbeitsvertrag verstossen, namentlich gegen [verletzte Pflicht, z.B. Ziffer X des Arbeitsvertrags / Weisung vom Datum / Personalreglement]. (Optional) Bereits am [Datum] haben wir Sie auf ein ähnliches Verhalten hingewiesen.",
+    "Wir fordern Sie auf, dieses Verhalten ab sofort zu unterlassen und künftig [erwartetes Verhalten konkret beschreiben].",
+    "Wir weisen Sie ausdrücklich darauf hin, dass wir bei einer erneuten Pflichtverletzung arbeitsrechtliche Massnahmen ergreifen werden, die bis zur ordentlichen oder fristlosen Kündigung des Arbeitsverhältnisses gehen können.",
+    "Sie haben die Möglichkeit, bis zum [Datum] schriftlich Stellung zu nehmen. Ihre Stellungnahme legen wir zusammen mit dieser Verwarnung in Ihr Personaldossier.",
+    "Freundliche Grüsse",
+    "[Firma]",
+    "=SIG:[Name, Funktion];[Name, Funktion]",
+    "## Kenntnisnahme",
+    "Ich habe diese Verwarnung am [Datum] erhalten und zur Kenntnis genommen. Die Unterschrift bedeutet nicht, dass ich mit dem Inhalt einverstanden bin.",
+    "=SIG:[Vorname Name];"
+   ],
+   "refs": [
+    "Art. 321a OR",
+    "Art. 321d OR",
+    "Art. 337 OR"
+   ],
+   "related": [
+    "fristlose-kuendigung",
+    "unterschied-ordentliche-fristlose-kuendigung"
+   ],
+   "tool": ""
+  },
+  {
+   "slug": "freistellung",
+   "title": "Freistellungserklärung",
+   "short": "Freistellung",
+   "seo_title": "Freistellung Vorlage Schweiz: Freistellungserklärung",
+   "description": "Kostenlose Vorlage für eine Freistellungserklärung nach der Kündigung, als Word und PDF, mit Regelung von Ferien, Überstunden und anderweitigem Verdienst.",
+   "intro": "Muster für die Freistellung einer Mitarbeiterin oder eines Mitarbeiters während der Kündigungsfrist, mit den wichtigsten Regelungen zu Ferien, Überstunden und Nebenverdienst.",
+   "wann": "Wenn der Arbeitgeber nach einer Kündigung auf die Arbeitsleistung verzichten will, etwa zum Schutz von Kundenbeziehungen oder um eine belastete Situation zu entschärfen.",
+   "hinweise": [
+    "Klar festhalten, ob die Freistellung widerruflich oder unwiderruflich ist. Bei einer widerruflichen Freistellung können Ferien in der Regel nicht als bezogen gelten.",
+    "Ausdrücklich regeln, dass Ferien und Überstunden mit der Freistellung kompensiert werden, sofern die Freistellung dafür lang genug ist.",
+    "Die Anrechnung eines anderweitigen Verdienstes regeln (Art. 324 Abs. 2 OR) und eine Meldepflicht für neue Stellen vorsehen.",
+    "Treuepflicht und Geheimhaltung gelten bis zum Ende des Arbeitsverhältnisses weiter.",
+    "Die Freistellung ändert nichts an Kündigungsfrist und Sperrfristen."
+   ],
+   "text": [
+    "[Firma]",
+    "[Adresse]",
+    "|",
+    "[Vorname Name]",
+    "[Adresse]",
+    "|",
+    "[Ort], [Datum]",
+    "|",
+    "# Freistellung",
+    "Sehr geehrte/r [Frau/Herr Name]",
+    "Wie mit Schreiben vom [Datum] mitgeteilt, endet Ihr Arbeitsverhältnis am [Datum]. Wir stellen Sie ab dem [Datum] bis zum Ende des Arbeitsverhältnisses [unwiderruflich] von Ihrer Arbeitspflicht frei.",
+    "Während der Freistellung erhalten Sie weiterhin Ihren vertraglichen Lohn [inkl. anteiligem 13. Monatslohn]. Ihr Ferienguthaben von [Anzahl] Tagen sowie allfällige Überstunden und Gleitzeitguthaben gelten mit der Freistellung als bezogen bzw. kompensiert.",
+    "Nehmen Sie während der Freistellung eine andere Erwerbstätigkeit auf, teilen Sie uns dies bitte umgehend mit. Ein anderweitiger Verdienst wird gemäss Art. 324 Abs. 2 OR an den Lohn angerechnet. Eine Tätigkeit für ein Konkurrenzunternehmen ist bis zum Ende des Arbeitsverhältnisses nicht gestattet.",
+    "Ihre Treuepflicht und die Pflicht zur Verschwiegenheit über Geschäfts- und Personendaten gelten unverändert weiter. Bitte geben Sie bis zum [Datum] sämtliche Arbeitsmittel, Schlüssel und Unterlagen zurück.",
+    "[Optional bei widerruflicher Freistellung: Wir behalten uns vor, Sie bei Bedarf für die Übergabe einzelner Aufgaben kurzfristig beizuziehen. Bitte bleiben Sie zu diesem Zweck telefonisch erreichbar.]",
+    "Freundliche Grüsse",
+    "[Firma]",
+    "=SIG:[Name, Funktion];[Name, Funktion]",
+    "## Empfangsbestätigung",
+    "=SIG:[Vorname Name, Datum];"
+   ],
+   "refs": [
+    "Art. 321a OR",
+    "Art. 324 OR",
+    "Art. 329d OR",
+    "Art. 321c OR"
+   ],
+   "related": [
+    "freistellung",
+    "unterschied-freistellung-ferien"
+   ],
+   "tool": "ferien"
+  },
+  {
+   "slug": "arbeitsbestaetigung",
+   "title": "Arbeitsbestätigung",
+   "short": "Arbeitsbestätigung",
+   "seo_title": "Arbeitsbestätigung Vorlage Schweiz (Word, PDF)",
+   "description": "Kostenlose Vorlage für eine Arbeitsbestätigung nach Art. 330a Abs. 2 OR, als Word und PDF: nur Art und Dauer der Tätigkeit, ohne Bewertung.",
+   "intro": "Muster für eine einfache Arbeitsbestätigung. Sie enthält nur Art und Dauer des Arbeitsverhältnisses und keine Beurteilung von Leistung und Verhalten.",
+   "wann": "Nur wenn die Arbeitnehmerin oder der Arbeitnehmer ausdrücklich eine Arbeitsbestätigung statt eines Arbeitszeugnisses verlangt.",
+   "hinweise": [
+    "Der Arbeitgeber darf nicht von sich aus eine Arbeitsbestätigung statt eines Vollzeugnisses ausstellen.",
+    "Keine Bewertungen, keine Austrittsgründe und keine versteckten Hinweise aufnehmen.",
+    "Funktion, Pensum und Dauer müssen korrekt sein."
+   ],
+   "text": [
+    "[Firma]",
+    "[Adresse]",
+    "|",
+    "# Arbeitsbestätigung",
+    "Wir bestätigen, dass [Frau/Herr Vorname Name], geboren am [Geburtsdatum], vom [Eintrittsdatum] bis [Austrittsdatum] in unserem Unternehmen als [Funktion] mit einem Pensum von [Prozent] tätig war.",
+    "(Optional) Zu den Aufgaben gehörten insbesondere [kurze, sachliche Aufzählung der Hauptaufgaben].",
+    "Diese Bestätigung wird auf Wunsch von [Frau/Herr Name] ausgestellt.",
+    "[Ort], [Datum]",
+    "[Firma]",
+    "=SIG:[Name, Funktion];"
+   ],
+   "refs": [
+    "Art. 330a OR"
+   ],
+   "related": [
+    "unterschied-arbeitszeugnis-arbeitsbestaetigung",
+    "arbeitszeugnis"
+   ],
+   "tool": ""
+  },
+  {
+   "slug": "aufhebungsvereinbarung",
+   "title": "Aufhebungsvereinbarung",
+   "short": "Aufhebungsvereinbarung",
+   "seo_title": "Aufhebungsvereinbarung Vorlage Schweiz (Word, PDF)",
+   "description": "Kostenlose Vorlage für eine Aufhebungsvereinbarung (Aufhebungsvertrag) nach Schweizer Recht, als Word und PDF, mit Hinweisen zu Art. 341 OR und Arbeitslosenkasse.",
+   "intro": "Muster für die einvernehmliche Beendigung eines Arbeitsverhältnisses mit den üblichen Regelungspunkten von Lohn und Ferien bis Zeugnis und Abgangsentschädigung.",
+   "wann": "Wenn Arbeitgeber und Arbeitnehmende das Arbeitsverhältnis einvernehmlich beenden und alle offenen Punkte abschliessend regeln wollen.",
+   "hinweise": [
+    "Es braucht gegenseitige Zugeständnisse. Verzichtet die Arbeitnehmerin einseitig auf zwingende Ansprüche, etwa auf den Schutz einer laufenden Sperrfrist, kann die Vereinbarung ungültig sein (Art. 341 OR).",
+    "Ausreichend Bedenkzeit gewähren, idealerweise einige Tage, und das in der Vereinbarung festhalten.",
+    "Auf mögliche Einstelltage bei der Arbeitslosenkasse hinweisen, wenn die Initiative vom Arbeitnehmer ausgeht oder er ohne triftigen Grund zustimmt.",
+    "Bei Abgangsentschädigungen die Sozialversicherungs- und Steuerfolgen klären (brutto oder netto).",
+    "Bei mehreren gleichzeitigen Aufhebungen aus wirtschaftlichen Gründen die Regeln zur Massenentlassung prüfen."
+   ],
+   "text": [
+    "# Aufhebungsvereinbarung",
+    "zwischen [Firma, Adresse] (nachfolgend «Arbeitgeberin»)",
+    "und [Vorname Name, Adresse] (nachfolgend «Arbeitnehmer/in»)",
+    "## 1. Beendigung",
+    "Die Parteien heben das Arbeitsverhältnis vom [Eintrittsdatum] im gegenseitigen Einvernehmen per [Datum] auf.",
+    "## 2. Lohn",
+    "Die Arbeitgeberin richtet den Lohn bis zum Beendigungsdatum aus, einschliesslich des anteiligen 13. Monatslohns von CHF [Betrag]. (Optional) Ein Bonus für das Jahr [Jahr] wird in der Höhe von CHF [Betrag] ausgerichtet / ist nicht geschuldet.",
+    "## 3. Freistellung, Ferien und Überstunden",
+    "(Optional) Die Arbeitnehmerin wird ab [Datum] unwiderruflich freigestellt. Ferien- und Überstundenguthaben gelten (Optional) mit der Freistellung als bezogen / werden mit CHF [Betrag] abgegolten.",
+    "## 4. Abgangsentschädigung",
+    "Die Arbeitgeberin bezahlt eine Abgangsentschädigung von CHF [Betrag] [brutto, abzüglich der Sozialversicherungsbeiträge / netto]. Sie ist zahlbar mit dem letzten Lohn.",
+    "## 5. Arbeitszeugnis",
+    "Die Arbeitnehmerin erhält ein Arbeitszeugnis gemäss dem beiliegenden, von beiden Parteien genehmigten Entwurf.",
+    "## 6. Rückgabe und Geheimhaltung",
+    "Die Arbeitnehmerin gibt bis [Datum] sämtliche Arbeitsmittel und Unterlagen zurück. Die Pflicht zur Verschwiegenheit gilt über das Ende des Arbeitsverhältnisses hinaus. [Das vertragliche Konkurrenzverbot bleibt bestehen / wird aufgehoben.]",
+    "## 7. Sozialversicherungen",
+    "Die Arbeitnehmerin nimmt zur Kenntnis, dass die Nichtberufsunfallversicherung 31 Tage nach Ende des Lohnanspruchs endet und eine Abredeversicherung möglich ist, dass die Freizügigkeitsleistung der Pensionskasse an eine neue Vorsorgeeinrichtung oder ein Freizügigkeitskonto überwiesen wird und dass die Zustimmung zu dieser Vereinbarung bei der Arbeitslosenversicherung zu Einstelltagen führen kann.",
+    "## 8. Bedenkzeit",
+    "Die Arbeitnehmerin bestätigt, dass sie den Entwurf am [Datum] erhalten hat und ausreichend Zeit hatte, ihn zu prüfen und sich beraten zu lassen.",
+    "## 9. Saldoklausel",
+    "Mit Erfüllung dieser Vereinbarung sind die Parteien aus dem Arbeitsverhältnis per Saldo aller Ansprüche auseinandergesetzt.",
+    "|",
+    "[Ort], [Datum]",
+    "=SIG:Arbeitgeberin: [Name, Funktion];Arbeitnehmer/in: [Vorname Name]"
+   ],
+   "refs": [
+    "Art. 115 OR",
+    "Art. 341 OR",
+    "Art. 3 UVG",
+    "Art. 30 AVIG"
+   ],
+   "related": [
+    "aufhebungsvertrag",
+    "unterschied-kuendigung-aufhebungsvertrag"
+   ],
+   "tool": ""
+  },
+  {
+   "slug": "rueckzahlungsvereinbarung-weiterbildung",
+   "title": "Rückzahlungsvereinbarung Weiterbildung",
+   "short": "Rückzahlung Weiterbildung",
+   "seo_title": "Weiterbildungsvereinbarung Rückzahlung Vorlage Schweiz",
+   "description": "Kostenlose Vorlage für eine Weiterbildungsvereinbarung mit Rückzahlungsklausel nach Schweizer Recht, als Word und PDF, mit degressiver Rückzahlung.",
+   "intro": "Muster für eine Vereinbarung über die Kostenübernahme einer Weiterbildung durch den Arbeitgeber mit einer fairen, zeitlich abgestuften Rückzahlungspflicht.",
+   "wann": "Wenn der Arbeitgeber eine Weiterbildung ganz oder teilweise bezahlt und sich für den Fall eines baldigen Austritts eine Rückzahlung vorbehalten will.",
+   "hinweise": [
+    "Die Vereinbarung vor Beginn der Weiterbildung schriftlich abschliessen. Eine nachträgliche Rückforderung ohne Vereinbarung ist nicht möglich.",
+    "Die Rückzahlung sollte zeitlich abgestuft abnehmen, üblich sind zwei bis drei Jahre. Zu lange Bindungen oder volle Rückzahlung bis zum Schluss sind angreifbar.",
+    "Keine Rückzahlung vorsehen, wenn der Arbeitgeber ohne begründeten Anlass in der Person des Arbeitnehmers kündigt.",
+    "Bundesbeiträge an vorbereitende Kurse berücksichtigen, die an die Teilnehmenden zurückfliessen.",
+    "Eine Verrechnung mit dem Lohn ist nur im Rahmen des pfändbaren Lohnanteils zulässig (Art. 323b Abs. 2 OR)."
+   ],
+   "text": [
+    "# Weiterbildungsvereinbarung",
+    "zwischen [Firma, Adresse] (nachfolgend «Arbeitgeberin»)",
+    "und [Vorname Name, Adresse] (nachfolgend «Arbeitnehmer/in»)",
+    "## 1. Weiterbildung",
+    "Die Arbeitnehmerin besucht vom [Datum] bis [Datum] die Weiterbildung [Bezeichnung, Anbieter, Abschluss].",
+    "## 2. Kostenbeteiligung",
+    "Die Arbeitgeberin übernimmt [Prozent] Prozent der Kurskosten, höchstens CHF [Betrag], sowie [Anzahl] Arbeitstage für Unterricht und Prüfungen. Prüfungsgebühren und Lehrmittel werden [übernommen / nicht übernommen].",
+    "## 3. Bundesbeiträge",
+    "Erhält die Arbeitnehmerin für die von der Arbeitgeberin bezahlten Kurskosten Bundesbeiträge, leitet sie diese im entsprechenden Umfang an die Arbeitgeberin weiter. Der Rückzahlungsbetrag nach Ziffer 4 reduziert sich entsprechend.",
+    "## 4. Rückzahlung",
+    "Endet das Arbeitsverhältnis innerhalb von [24] Monaten nach Abschluss der Weiterbildung durch Kündigung der Arbeitnehmerin oder durch Kündigung der Arbeitgeberin aus Gründen, welche die Arbeitnehmerin zu vertreten hat, zahlt die Arbeitnehmerin die von der Arbeitgeberin getragenen Kurskosten anteilig zurück. Der Rückzahlungsbetrag reduziert sich für jeden vollen Monat nach Abschluss der Weiterbildung um [1/24].",
+    "Bricht die Arbeitnehmerin die Weiterbildung ohne wichtigen Grund ab, zahlt sie die bis dahin angefallenen Kosten zurück.",
+    "Keine Rückzahlung ist geschuldet bei Kündigung durch die Arbeitgeberin ohne begründeten Anlass in der Person der Arbeitnehmerin, bei Nichtbestehen der Prüfung trotz ernsthafter Vorbereitung sowie bei Abbruch aus gesundheitlichen oder anderen wichtigen Gründen.",
+    "## 5. Fälligkeit",
+    "Der Rückzahlungsbetrag wird mit Ende des Arbeitsverhältnisses fällig. Eine Verrechnung mit dem Lohn erfolgt nur im Rahmen von Art. 323b Abs. 2 OR.",
+    "|",
+    "[Ort], [Datum]",
+    "=SIG:Arbeitgeberin: [Name, Funktion];Arbeitnehmer/in: [Vorname Name]"
+   ],
+   "refs": [
+    "Art. 323b OR",
+    "Art. 56a BBG"
+   ],
+   "related": [
+    "weiterbildung-hr",
+    "karriere"
+   ],
+   "tool": ""
+  }
+ ]
+}

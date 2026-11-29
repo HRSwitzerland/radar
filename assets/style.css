@@ -621,3 +621,30 @@ table.cmp td { min-width: 180px; }
 main, footer { overflow-wrap: break-word; }
 h1, h2, h3 { -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 10 4 4; }
 @media (max-width: 520px) { main p, main li, main td { -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 12 5 5; } }
+/* Vorlagen, Feiertage, Zulagen, Leitentscheide */
+.gewaehr{margin:0 0 24px;padding:14px 18px;border-radius:14px;background:#fff6e0;border-left:5px solid #d9a21b}
+.gewaehr b{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:#8a5b00}
+.gewaehr p{margin:4px 0 0;font-size:.92rem}
+.dl-box{display:flex;gap:18px;align-items:center;justify-content:space-between;margin:0 0 28px;padding:18px 20px;border-radius:16px;background:var(--paper);border:2px dashed var(--line)}
+.dl-box p{margin:4px 0 0;font-size:.95rem}
+.dl-btns{display:flex;gap:8px;flex:none}
+@media (max-width:640px){.dl-box{flex-direction:column;align-items:flex-start}}
+.vp{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px 32px;font-family:Arial,Helvetica,sans-serif;font-size:.92rem;line-height:1.5;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.vp p{margin:0 0 8px}
+.vp .vp-gap{height:12px}
+.vp .vp-subj{font-weight:700;font-size:1.05rem;margin-top:8px}
+.vp .vp-h{font-weight:700;margin-top:12px}
+.vp .vp-li{padding-left:14px}
+.vp .vp-sig{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:28px 0 12px}
+.vp .vp-sig span{border-top:1px solid #333;padding-top:4px}
+mark.ph{background:#fff200;padding:0 2px;border-radius:2px}
+@media (max-width:640px){.vp{padding:18px}.vp .vp-sig{grid-template-columns:1fr}}
+table.cmp td small,table.cmp th small{display:block;font-size:.78rem;color:var(--muted);font-weight:400;margin-top:2px}
+table.cmp small.neu{color:#1f8a62;font-weight:700}
+.we{font-size:.72rem;background:var(--line);border-radius:6px;padding:1px 5px;margin-left:4px;white-space:nowrap}
+.fn{font-size:.85rem;color:var(--muted)}
+.bge{padding:16px 18px;margin:0 0 14px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+.bge h3{margin:0 0 6px;font-size:1.05rem}
+.bge h3 span{display:block;font-weight:600;color:var(--muted);font-size:.92rem;margin-top:2px}
+.bge p{margin:0 0 6px}
+.bge-p{font-size:.94rem}
