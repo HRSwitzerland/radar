@@ -1,0 +1,11 @@
+{
+ "id": "test-kompakt-2026-11-30",
+ "type": "test",
+ "test_to": [
+  "marc.born84@gmail.com"
+ ],
+ "subject": "[TEST] HR Radar Newsletter kompakt",
+ "preheader": "Testversand mit allen Rubriken. Geht nur an marc.born84@gmail.com.",
+ "date": "2026-11-30",
+ "brevo_campaign_id": 10
+}
