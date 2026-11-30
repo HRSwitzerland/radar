@@ -7,6 +7,7 @@ Jede Rubrik ist in der E-Mail in einen Brevo-Bedingungsblock {% if contact.THEMA
 import html
 import json
 import os
+import re
 from datetime import date, datetime, timedelta
 
 e = html.escape
@@ -46,7 +47,7 @@ def _shell(site_name, site_url, preheader, inner, footer_extra="", unsubscribe=T
     unsub = f' &nbsp;·&nbsp; <a href="{{{{ unsubscribe }}}}" style="color:{MUTED};">Newsletter abbestellen</a>' if unsubscribe else ""
     return f"""<!DOCTYPE html><html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>{e(site_name)}</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-<style>@media (max-width:640px){{.pad{{padding-left:20px!important;padding-right:20px!important}}.h1{{font-size:26px!important}}}}</style></head>
+<style>@media (max-width:640px){{.pad{{padding-left:20px!important;padding-right:20px!important}}.h1{{font-size:26px!important}}.h2{{font-size:22px!important}}.cardpad{{padding:18px 16px 20px!important}}}}</style></head>
 <body style="margin:0;padding:0;background:{BG};">
 <span style="display:none;max-height:0;overflow:hidden;opacity:0;">{e(preheader)}</span>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{BG};"><tr><td align="center" style="padding:28px 12px;">
@@ -84,37 +85,121 @@ def issue_items(articles, issue_date, days=7):
     return [a for a in articles if start <= a["published"] <= issue_date and a.get("type") != "entwurf"]
 
 
+WEEKDAYS = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
+MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
+
+
+def _long_date(iso):
+    d = datetime.strptime(iso, "%Y-%m-%d")
+    return f"{WEEKDAYS[d.weekday()]}, {d.day}. {MONTHS[d.month - 1]} {d.year}"
+
+
+def _short_date(iso):
+    return f"{iso[8:10]}.{iso[5:7]}.{iso[:4]}"
+
+
+def _reading_time(a):
+    words = len(" ".join([a.get("summary", "")] + [s.get("p", "") for s in a.get("sections", [])] + a.get("takeaways", [])).split())
+    return max(2, round(words / 200))
+
+
+def _first_tip(a):
+    if not a.get("takeaways"):
+        return "", ""
+    label = "Das heisst für Legal" if a["category"] == "legal" else "Das heisst für HR"
+    tip = re.sub(r"^\s*Das heisst für (HR|Legal):\s*", "", a["takeaways"][0]).strip()
+    return label, (tip[:1].upper() + tip[1:]) if tip else ""
+
+
+def _pick_lead(items):
+    """Top-Thema der Ausgabe: wie auf der Startseite ein «featured»-Beitrag, sonst ein Hintergrundartikel,
+    sonst der neueste Beitrag. Legal-Beiträge sind nie Top-Thema (ausser es gibt nur Legal)."""
+    cand = [a for a in items if a["category"] != "legal"] or items
+    if not cand:
+        return None
+    return (next((a for a in cand if a.get("featured")), None)
+            or next((a for a in cand if a.get("type") == "hintergrund"), None)
+            or cand[0])
+
+
+def _lead_card(a, site_url, cats, palette):
+    color, soft = palette[a["category"]]
+    url = f"{site_url}artikel/{a['id']}.html"
+    label, tip = _first_tip(a)
+    tip_box = f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{soft};border-radius:18px;margin:0 0 20px;"><tr><td style="padding:14px 18px;">
+<div style="font-family:{SANS};font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:{color};margin-bottom:3px;">{label}</div>
+<div style="font-family:{SANS};font-size:15px;line-height:1.55;color:{INK};">{e(tip)}</div></td></tr></table>""" if tip else ""
+    eff = f' &nbsp;·&nbsp; gilt ab {_short_date(a["effective"])}' if a.get("effective") else ""
+    return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:26px 0 0;border:1px solid {LINE};border-radius:24px;border-collapse:separate;">
+<tr><td height="7" style="background:{color};border-radius:24px 24px 0 0;font-size:0;line-height:0;">&nbsp;</td></tr>
+<tr><td class="cardpad" style="padding:20px 24px 24px;">
+<div style="margin:0 0 12px;"><span style="display:inline-block;background:{SUN};color:{INK};font-family:{SANS};font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;">Top-Thema</span></div>
+<div style="font-family:{SANS};font-size:13px;color:{MUTED};"><span style="display:inline-block;background:{soft};color:{color};font-weight:800;padding:3px 10px;border-radius:999px;">{e(cats[a['category']][1])}</span> &nbsp;{_reading_time(a)} Min. Lesezeit{eff}</div>
+<a href="{url}" class="h2" style="display:block;font-family:{SERIF};font-size:25px;font-weight:700;color:{INK};text-decoration:none;line-height:1.22;margin:12px 0 10px;">{e(a['title'])}</a>
+<div style="font-family:{SANS};font-size:16px;line-height:1.6;color:{MUTED};margin:0 0 18px;">{e(a['teaser'])}</div>
+{tip_box}{_btn(url, 'Ganzen Beitrag lesen')}</td></tr></table>"""
+
+
+def _row(a, site_url, first=False):
+    url = f"{site_url}artikel/{a['id']}.html"
+    border = "" if first else f"border-top:1px solid {LINE};"
+    eff = f'<div style="margin:0 0 6px;"><span style="display:inline-block;background:{SUN_SOFT};color:{INK};font-family:{SANS};font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;">Gilt ab {_short_date(a["effective"])}</span></div>' if a.get("effective") else ""
+    return f"""<tr><td style="padding:14px 0;{border}">{eff}
+<a href="{url}" style="display:block;font-family:{SERIF};font-size:18px;font-weight:700;color:{INK};text-decoration:none;line-height:1.3;margin:0 0 5px;">{e(a['title'])}</a>
+<div style="font-family:{SANS};font-size:15px;line-height:1.55;color:{MUTED};">{e(a['teaser'])} <a href="{url}" style="color:{CORAL};font-weight:800;text-decoration:none;white-space:nowrap;">Weiterlesen →</a></div></td></tr>"""
+
+
+def _rubric_block(k, group, total, site_url, cats, palette):
+    color, soft = palette[k]
+    more = f'Alle {total} Beiträge →' if total > len(group) else 'Zur Rubrik →'
+    return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:26px 0 0;">
+<tr><td style="padding:0 0 6px;border-bottom:2px solid {soft};">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+<td style="font-family:{SANS};font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:{color};"><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:{color};margin-right:7px;"></span>{e(cats[k][0])}</td>
+<td align="right" style="font-family:{SANS};font-size:13px;font-weight:700;white-space:nowrap;"><a href="{site_url}rubrik/{k}.html" style="color:{MUTED};text-decoration:none;">{more}</a></td></tr></table></td></tr>
+{"".join(_row(a, site_url, i == 0) for i, a in enumerate(group))}</table>"""
+
+
 def build_issue_html(issue, articles, cats, palette, order, site_name, site_url, upcoming, personalized=True):
     items = issue_items(articles, issue["date"])
+    lead = _pick_lead(items)
+    rest = [a for a in items if a is not lead]
     sections = ""
     for k in order:
-        group = [a for a in items if a["category"] == k][:4]
-        if not group:
+        all_k = [a for a in rest if a["category"] == k]
+        if not all_k:
             continue
-        color, soft = palette[k]
-        block = f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:30px 0 0;">
-<tr><td style="padding:0 0 4px;">{_rubric_head(cats[k][0], color, soft)}</td></tr>
-{"".join(_item(a, site_url, cats, color, i == 0) for i, a in enumerate(group))}</table>"""
+        block = _rubric_block(k, all_k[:3], len(all_k), site_url, cats, palette)
         sections += f"{{% if contact.{ATTR[k]} %}}{block}{{% endif %}}" if personalized else block
+    if sections:
+        sections = f"""<div style="font-family:{SERIF};font-size:22px;font-weight:700;color:{INK};margin:38px 0 0;">Aus Ihren Rubriken</div>
+<div style="font-family:{SANS};font-size:14px;color:{MUTED};margin:2px 0 0;">Nur die Themen, die Sie gewählt haben.</div>
+{sections}"""
     hint = ""
+    upcoming = [(d, label) for d, label in (upcoming or []) if d >= issue["date"]]
     if upcoming:
-        lis = "".join(f'<tr><td style="padding:4px 12px 4px 0;font-weight:800;white-space:nowrap;vertical-align:top;color:{CORAL};">{d[8:10]}.{d[5:7]}.{d[:4]}</td><td style="padding:4px 0;vertical-align:top;">{e(label)}</td></tr>' for d, label in upcoming[:4])
-        hint = f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:32px 0 0;background:{SUN_SOFT};border-radius:20px;"><tr><td style="padding:20px 22px;">
-<div style="font-family:{SERIF};font-size:20px;font-weight:700;color:{CORAL};margin-bottom:8px;">Demnächst</div>
-<table role="presentation" cellpadding="0" cellspacing="0" style="font-size:15px;">{lis}</table>
-<div style="margin-top:10px;"><a href="{site_url}aenderungen.html" style="color:{INK};font-weight:800;text-decoration:none;">Alle Änderungen im Überblick →</a></div></td></tr></table>"""
-    d = issue["date"]
-    inner = f"""<div style="font-family:{SANS};font-size:13px;font-weight:700;color:{MUTED};">Ausgabe {e(issue['label'])} · {d[8:10]}.{d[5:7]}.{d[:4]}</div>
-<div style="font-family:{SERIF};font-size:18px;font-weight:600;color:{CORAL};margin:14px 0 4px;">Neu auf dem Radar</div>
-<h1 class="h1" style="font-family:{SERIF};font-size:30px;line-height:1.2;font-weight:700;margin:0 0 16px;color:{INK};">{e(issue.get('title') or 'Die wichtigsten HR-News der Woche')}</h1>
-<p style="margin:0 0 4px;">Guten Tag</p>
-<p style="margin:0;">{e(issue.get('intro', ''))}</p>
+        lis = "".join(f'<tr><td style="padding:5px 12px 5px 0;vertical-align:top;white-space:nowrap;"><span style="display:inline-block;background:#ffffff;color:{CORAL};font-weight:800;font-size:13px;padding:3px 10px;border-radius:999px;">{_short_date(d)}</span></td><td style="padding:6px 0;vertical-align:top;font-size:15px;line-height:1.45;">{e(label)}</td></tr>' for d, label in upcoming[:4])
+        hint = f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:36px 0 0;background:{SUN_SOFT};border-radius:22px;"><tr><td style="padding:20px 22px;">
+<div style="font-family:{SERIF};font-size:21px;font-weight:700;color:{INK};margin-bottom:2px;">Das ändert sich</div>
+<div style="font-size:14px;color:{MUTED};margin-bottom:10px;">Die nächsten Fristen und Stichtage für HR</div>
+<table role="presentation" cellpadding="0" cellspacing="0">{lis}</table>
+<div style="margin-top:12px;"><a href="{site_url}aenderungen.html" style="color:{CORAL};font-weight:800;text-decoration:none;">Alle Änderungen im Überblick →</a></div></td></tr></table>"""
+    n_cats = len({a["category"] for a in items})
+    count = f"{len(items)} neue {'Beitrag' if len(items) == 1 else 'Beiträge'} in {n_cats} {'Rubrik' if n_cats == 1 else 'Rubriken'}"
+    intro = issue.get("intro", "").strip()
+    inner = f"""<div style="font-family:{SANS};font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:{CORAL};">Neu auf dem Radar</div>
+<div style="font-family:{SANS};font-size:14px;font-weight:700;color:{MUTED};margin:3px 0 14px;">{_long_date(issue['date'])} &nbsp;·&nbsp; {e(issue['label'])}</div>
+<h1 class="h1" style="font-family:{SERIF};font-size:30px;line-height:1.18;font-weight:700;margin:0 0 16px;color:{INK};">{e(issue.get('title') or 'Die wichtigsten HR-News der Woche')}</h1>
+<p style="margin:0 0 10px;">Guten Tag</p>
+<p style="margin:0 0 10px;">{e(intro)}</p>
+<p style="margin:0;font-size:14px;color:{MUTED};">Seit der letzten Ausgabe auf HR Radar: {count}.</p>
+{_lead_card(lead, site_url, cats, palette) if lead else ""}
 {sections}
 {hint}
-<p style="margin:32px 0 0;text-align:center;">{_btn(site_url, 'Alle Beiträge auf HR Radar')}</p>
-<p style="margin:16px 0 0;font-size:13px;color:{MUTED};text-align:center;">Sie erhalten nur die Rubriken, die Sie gewählt haben.</p>
+<p style="margin:34px 0 0;text-align:center;">{_btn(site_url, 'Alle Beiträge auf HR Radar')}</p>
 {_support_box()}"""
-    return _shell(site_name, site_url, issue.get("intro", "")[:120], inner)
+    return _shell(site_name, site_url, intro[:120], inner,
+                  footer_extra=" Sie erhalten nur die Rubriken, die Sie gewählt haben.")
 
 
 def _support_box():
