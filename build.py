@@ -13,7 +13,7 @@ import os
 import random
 import shutil
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from email.utils import format_datetime
 
 import tools
@@ -36,7 +36,7 @@ _TH_PATH = os.path.join(ROOT, "data", "themen.json")
 THEMEN = json.load(open(_TH_PATH, encoding="utf-8")).get("themen", []) if os.path.exists(_TH_PATH) else []
 SITEMAP = {}   # url -> lastmod
 LASTMOD = {}   # path -> lastmod (für Artikel)
-DEFAULT_DESC = "Das Wichtigste für HR- und Legal-Verantwortliche in der Schweiz: Arbeitsrecht, Gesetze, Lohn und Sozialversicherungen, Arbeitsmarkt, HR-Tech und Rechtsänderungen für KMU. Verständlich zusammengefasst, immer mit Quellen."
+DEFAULT_DESC = "HR-News aus der Schweiz, täglich aktuell: Arbeitsrecht und Bundesgerichtsurteile, neue Gesetze, Lohn und Sozialversicherungen, Arbeitsmarkt und HR-Praxis. Für HR- und Legal-Verantwortliche, verständlich zusammengefasst und immer mit Quellen."
 
 # Rubriken: key -> (Name, Kurzname, Beschreibung)
 CATS = {
@@ -377,7 +377,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
         c = f' class="{cls}"' if cls else ""
         return f'<a href="{up}{href}"{cur}{c}>{label}</a>'
     if title == SITE_NAME:
-        full_title = f"{SITE_NAME} · News zu Arbeitsrecht, HR und Legal in der Schweiz"
+        full_title = f"HR-News Schweiz: Arbeitsrecht, Lohn und HR-Praxis · {SITE_NAME}"
     elif len(title) + len(SITE_NAME) + 3 <= 65:
         full_title = f"{title} · {SITE_NAME}"
     else:
@@ -643,11 +643,11 @@ def build_home():
             tags[t] = tags.get(t, 0) + 1
     tag_html = "".join(f'<a class="topic" href="suche.html#{e(t)}">{e(t)}<span>{n}</span></a>' for t, n in sorted(tags.items(), key=lambda x: (-x[1], x[0]))[:18])
     body = f"""<section class="hero"><div class="wrap">
-  <div class="today"><span class="hand">Neu auf dem Radar</span><span class="today-date">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</span></div>
+  <div class="today"><span class="hand">Neu auf dem Radar</span><h1 class="today-h1">HR-News Schweiz</h1><span class="today-date">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</span></div>
   <div class="hero-grid">
     <article class="lead-story" style="{cat_style(lead['category'])}">
       <a class="card-link" href="artikel/{lead['id']}.html" tabindex="-1" aria-hidden="true"></a>
-      <div class="lead-body"><div class="lead-top"><span class="sticker">Top-Thema</span></div>{meta(lead, '', tag_link=False)}<h1><a href="artikel/{lead['id']}.html">{e(lead['title'])}</a></h1><p>{e(lead['teaser'])}</p>{lead_hr(lead)}<span class="btn">Ganzen Beitrag lesen</span></div>
+      <div class="lead-body"><div class="lead-top"><span class="sticker">Top-Thema</span></div>{meta(lead, '', tag_link=False)}<h2 class="lead-title"><a href="artikel/{lead['id']}.html">{e(lead['title'])}</a></h2><p>{e(lead['teaser'])}</p>{lead_hr(lead)}<span class="btn">Ganzen Beitrag lesen</span></div>
     </article>
     <aside class="side-stories" aria-label="Weitere Top-Beiträge"><h2 class="hand">Ebenfalls wichtig</h2>{"".join(mini_row(a, "") for a in side)}</aside>
   </div>
@@ -670,6 +670,9 @@ def build_home():
   <div class="block-head"><div><span class="hand">Nach Themen stöbern</span><h2>Die Rubriken</h2></div></div>
   <div class="cat-dir">{sections}</div>
   <div class="topics-box"><h3>Beliebte Stichworte</h3><div class="topics">{tag_html}</div></div>
+  <div class="home-about"><h2>HR-News für die Schweiz, jeden Werktag</h2>
+  <p>{e(SITE_NAME)} bündelt täglich die wichtigsten Neuigkeiten für HR-Leitende, HR-Fachleute und Legal-Verantwortliche in der Schweiz: neue <a href="rubrik/arbeitsrecht.html">Urteile zum Arbeitsrecht</a> vom Bundesgericht und von kantonalen Gerichten, <a href="rubrik/gesetze.html">Gesetzesänderungen</a> und Vernehmlassungen, <a href="rubrik/lohn.html">Lohn, AHV und Pensionskasse</a>, den <a href="rubrik/arbeitsmarkt.html">Schweizer Arbeitsmarkt</a>, <a href="rubrik/gesundheit.html">Gesundheit am Arbeitsplatz</a>, <a href="rubrik/digital.html">HR-Tech und KI</a> sowie <a href="rubrik/legal.html">Rechtsänderungen für Unternehmen</a>. Jeder Beitrag fasst öffentliche Quellen wie Medienmitteilungen von Bund und Kantonen, Urteile, Studien und Medienberichte in eigenen Worten zusammen, verlinkt die Quellen und sagt, was die Neuigkeit für die HR-Praxis bedeutet.</p>
+  <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
 </div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
            "description": DEFAULT_DESC, "publisher": PUBLISHER_LD,
@@ -1542,9 +1545,18 @@ def build_404():
 def build_sitemap():
     rows = "".join(f"<url><loc>{e(u)}</loc><lastmod>{m}</lastmod></url>" for u, m in sorted(SITEMAP.items()))
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{rows}</urlset>\n')
+    # Google-News-Sitemap: Beiträge der letzten 2 Tage
+    cutoff = (datetime.strptime(DATA.get("updated", date.today().isoformat()), "%Y-%m-%d") - timedelta(days=2)).strftime("%Y-%m-%d")
+    news = "".join(
+        f'<url><loc>{e(SITE_URL)}artikel/{e(a["id"])}.html</loc><news:news><news:publication><news:name>{e(SITE_NAME)}</news:name>'
+        f'<news:language>de</news:language></news:publication><news:publication_date>{a["published"]}</news:publication_date>'
+        f'<news:title>{e(a["title"])}</news:title></news:news></url>'
+        for a in DATA["articles"] if a["published"] >= cutoff)
+    write("news-sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+          f'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">{news}</urlset>\n')
     from urllib.parse import urlparse
     base = urlparse(SITE_URL).path or "/"
-    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: {base}vorschau/\nDisallow: {base}assets/downloads/\n\nSitemap: {SITE_URL}sitemap.xml\n")
+    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: {base}vorschau/\nDisallow: {base}assets/downloads/\n\nSitemap: {SITE_URL}sitemap.xml\nSitemap: {SITE_URL}news-sitemap.xml\n")
 
 
 def check():
