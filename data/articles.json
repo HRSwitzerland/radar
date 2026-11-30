@@ -11,6 +11,76 @@
   "updated": "2026-11-30",
   "articles": [
     {
+      "id": "fairness-nein-individualbesteuerung-2032-hr",
+      "published": "2026-11-30",
+      "date": "2026-11-29",
+      "category": "lohn",
+      "tags": [
+        "Individualbesteuerung",
+        "Abstimmung",
+        "Quellensteuer",
+        "Teilzeit",
+        "Fachkräfte"
+      ],
+      "title": "Nein zur Fairness-Initiative: Die Individualbesteuerung kommt 2032, und HR sollte sie schon jetzt auf dem Radar haben",
+      "teaser": "Mit dem klaren Nein zur Mitte-Initiative ist der Systemwechsel bei der Ehepaarbesteuerung definitiv. Für Arbeitgeber geht es um mehr als Steuern: um Pensen, Fachkräfte und die Quellensteuer.",
+      "summary": "Die Stimmberechtigten haben die Fairness-Initiative am 29. November mit 58,9 Prozent Nein abgelehnt, nur Appenzell Innerrhoden, Uri und Schaffhausen stimmten knapp zu. Damit bleibt es bei der im März 2026 beschlossenen Individualbesteuerung, die der Bundesrat auf den 1. Januar 2032 in Kraft setzt. Der Bund erwartet, dass verheiratete Zweitverdienende eher mehr arbeiten; wie stark, ist umstritten. Für HR heisst das: Pensumswünsche, Lohnadministration und Quellensteuer werden sich verändern, die Details legen aber erst die Kantone fest.",
+      "sections": [
+        {
+          "h": "Was am Sonntag entschieden wurde",
+          "p": "Die Initiative «Ja zu fairen Bundessteuern auch für Ehepaare» wollte bei der direkten Bundessteuer an der gemeinsamen Veranlagung von Ehepaaren festhalten und die Heiratsstrafe über eine andere Berechnung beseitigen. Sie scheiterte mit 58,9 Prozent Nein deutlich und auch am Ständemehr; am klarsten fiel die Ablehnung in Basel-Stadt und in der Waadt aus. Damit ist der Weg für die Individualbesteuerung frei, die das Stimmvolk bereits im März 2026 angenommen hatte. Ehepaare füllen künftig je eine eigene Steuererklärung aus, und zwar beim Bund wie bei Kantonen und Gemeinden."
+        },
+        {
+          "h": "Fahrplan bis 2032",
+          "p": "Der Bundesrat hat im August 2026 entschieden, das Gesetz auf den spätestmöglichen Termin, den 1. Januar 2032, in Kraft zu setzen. So erhalten die Kantone die volle Zeit, um ihre Steuergesetze anzupassen. Wie die kantonalen Tarife und Abzüge künftig aussehen, ist noch weitgehend offen; davon hängt ab, wie stark sich die Steuerbelastung für einzelne Haushalte verändert. Für Arbeitgeber gibt es deshalb heute noch nichts umzusetzen, aber mehrere Jahre mit kantonal unterschiedlichen Zwischenschritten."
+        },
+        {
+          "h": "Mehr Pensum, mehr Fachkräfte?",
+          "p": "Das wichtigste wirtschaftliche Argument für die Reform war der Arbeitsmarkt: Wer als Zweitverdienerin oder Zweitverdiener nicht mehr mit dem Einkommen des Partners zusammen besteuert wird, behält von einem höheren Pensum mehr übrig. Der Bund schätzt den Effekt bei einer Umsetzung auf allen Staatsebenen auf 10'000 bis 44'000 zusätzlich besetzte Vollzeitstellen. Andere Studien, die nur die Bundesebene betrachten, kommen auf 12'000 bis 20'000 Stellen; Kritiker halten die Schätzungen generell für unsicher. Klar ist die Richtung: Teilzeitbeschäftigte, vor allem Frauen in Ehen mit ungleich verteilten Einkommen, dürften öfter über eine Pensumserhöhung nachdenken."
+        },
+        {
+          "h": "Was sich in der Lohnadministration ändern kann",
+          "p": "Heute hängen die Quellensteuertarife vom Zivilstand ab, mit eigenen Tarifen für verheiratete Allein- und Doppelverdienende. Mit dem Systemwechsel muss auch das Quellensteuerverfahren angepasst werden; wie genau, ist noch nicht festgelegt. Betroffen sind Arbeitgeber mit vielen quellensteuerpflichtigen Mitarbeitenden, etwa Grenzgängern oder Personen mit B-Bewilligung, sowie die Anbieter von Lohnsoftware. Am selben Sonntag wurden übrigens auch die Finanzierung der 13. AHV-Rente über die Mehrwertsteuer abgelehnt und im Wallis ein kantonaler Mindestlohn verworfen (siehe separate Beiträge); die Vorlagen zu Feuerwerk und Kriegsmaterial haben für die meisten HR-Abteilungen keine direkten Folgen."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Kurzfristig ändert sich nichts; die Individualbesteuerung gilt ab 1. Januar 2032, die kantonalen Details folgen in den nächsten Jahren.",
+        "Mit mehr Anfragen für Pensumserhöhungen rechnen und Teilzeitmitarbeitende aktiv als Fachkräftepotenzial ansprechen, etwa in Mitarbeitergesprächen und bei internen Ausschreibungen.",
+        "Bei vielen quellensteuerpflichtigen Mitarbeitenden die kantonale Umsetzung und die Anpassung des Quellensteuerverfahrens verfolgen und den Lohnsoftware-Anbieter frühzeitig darauf ansprechen.",
+        "Fragen von Mitarbeitenden zur eigenen Steuerbelastung nicht individuell beantworten, sondern auf die kantonale Steuerverwaltung oder Fachberatung verweisen."
+      ],
+      "refs": [
+        "Bundesgesetz über die Individualbesteuerung (Volksabstimmung vom 8. März 2026)"
+      ],
+      "effective": "2032-01-01",
+      "sources": [
+        {
+          "label": "SRF: Stimmvolk sagt Nein zur Initiative gegen Heiratsstrafe, 29.11.2026",
+          "url": "https://www.srf.ch/news/abstimmungssonntag-stimmvolk-sagt-nein-zur-initiative-gegen-heiratsstrafe"
+        },
+        {
+          "label": "NZZ: Fairness-Initiative – nicht einmal die konservativen Kantone sagten Ja, 29.11.2026",
+          "url": "https://www.nzz.ch/schweiz/fairness-initiative-nicht-einmal-die-konservativen-kantone-sagten-ja-ld.10076628"
+        },
+        {
+          "label": "Bundesrat: Individualbesteuerung tritt 2032 in Kraft, 19.08.2026",
+          "url": "https://www.admin.ch/de/newnsb/khPH1Sn08Zr6iGZYe4tsB"
+        },
+        {
+          "label": "EFD: FAQ Individualbesteuerung",
+          "url": "https://www.efd.admin.ch/dam/de/sd-web/Uu34t0fO306c/faq-individualbesteuerung-de.pdf"
+        },
+        {
+          "label": "SRF: Tausende Frauen mehr im Arbeitsmarkt – wie plausibel ist das?",
+          "url": "https://www.srf.ch/news/wirtschaft/individualbesteuerung-an-urne-tausende-frauen-mehr-im-arbeitsmarkt-wie-plausibel-ist-das"
+        },
+        {
+          "label": "Kanton Freiburg: Tarife und Berechnung der Quellensteuer",
+          "url": "https://www.fr.ch/de/steuern/quellensteuer/tarife-und-berechnung-der-quellensteuer"
+        }
+      ]
+    },
+    {
       "id": "jahresende-ueberstunden-ueberzeit-ferien",
       "type": "hintergrund",
       "published": "2026-11-30",

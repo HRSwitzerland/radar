@@ -537,4 +537,19 @@ DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:a-fairness-nein-individualbesteuerung-2032-hr@hr-radar.ch
+DTSTAMP:20261130T060000Z
+DTSTART;VALUE=DATE:20320101
+DTEND;VALUE=DATE:20320102
+SUMMARY:Nein zur Fairness-Initiative: Die Individualbesteuerung kommt 2032\
+ , und HR sollte sie schon jetzt auf dem Radar haben
+DESCRIPTION:Mit dem klaren Nein zur Mitte-Initiative ist der Systemwechsel 
+ bei der Ehepaarbesteuerung definitiv. Für Arbeitgeber geht es um mehr als
+  Steuern: um Pensen\, Fachkräfte und die Quellensteuer.\n\nhttps://hr-rad
+ ar.ch/artikel/fairness-nein-individualbesteuerung-2032-hr.html
+URL:https://hr-radar.ch/artikel/fairness-nein-individualbesteuerung-2032-hr
+ .html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
