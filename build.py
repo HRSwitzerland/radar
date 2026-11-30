@@ -31,6 +31,7 @@ PUBLISHER = SITE.get("publisher", "[Name, Adresse und E-Mail ergänzen]")
 HAS_PUBLISHER = bool(PUBLISHER.strip()) and not PUBLISHER.strip().startswith("[")
 CONTACT_EMAIL = SITE.get("contact_email", "")
 e = html.escape
+CONTACT_LINK = f'<a href="mailto:{e(CONTACT_EMAIL)}">{e(CONTACT_EMAIL)}</a>' if CONTACT_EMAIL else ""
 _TH_PATH = os.path.join(ROOT, "data", "themen.json")
 THEMEN = json.load(open(_TH_PATH, encoding="utf-8")).get("themen", []) if os.path.exists(_TH_PATH) else []
 SITEMAP = {}   # url -> lastmod
@@ -456,6 +457,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
     <div>
       <h2>{"Impressum" if HAS_PUBLISHER else "Aktualität"}</h2>
       {f'<p>Herausgeber: {e(PUBLISHER)}</p>' if HAS_PUBLISHER else ""}
+      {f'<p>Kontakt: {CONTACT_LINK}</p>' if HAS_PUBLISHER and CONTACT_LINK else ""}
       <p>Letzte Aktualisierung: {d_short(DATA["updated"])}</p>
     </div>
   </div>
@@ -757,7 +759,7 @@ def build_jobs():
 <p class="job-more-row" id="job-more-row" hidden><button type="button" class="btn ghost" id="job-more">Weitere Stellen anzeigen</button></p>
 <div class="job-note"><h2>So funktioniert die Liste</h2>
 <p>Wir zeigen ausschliesslich Stellen, welche die Arbeitgeber selbst auf ihren Karriereseiten veröffentlichen, und verlinken direkt auf das Originalinserat. Die Bewerbung läuft beim Arbeitgeber; {e(SITE_NAME)} erhält keine Bewerbungsdaten. Ein Teil der Stellen stammt aus der Jobsuchmaschine Jooble, der Rest direkt aus den Bewerbungssystemen der Arbeitgeber. Angaben ohne Gewähr, massgebend ist das Inserat des Arbeitgebers.</p>
-<p>Sie möchten, dass Ihre HR-Stellen hier erscheinen? <a href="ueber.html">Melden Sie sich bei uns.</a></p>
+<p>Sie möchten, dass Ihre HR-Stellen hier erscheinen? {f'Schreiben Sie uns an {CONTACT_LINK}.' if CONTACT_LINK else '<a href="ueber.html">Melden Sie sich bei uns.</a>'}</p>
 <p>Passend dazu: <a href="thema/weiterbildung-hr.html">Weiterbildung im HR</a> · <a href="thema/arbeitsvertrag.html">Arbeitsvertrag</a> · <a href="thema/probezeit.html">Probezeit</a> · <a href="thema/kuendigung.html">Kündigungsfristen</a> · <a href="rechner/index.html">Rechner</a></p></div>
 </div>
 <script>
@@ -1311,7 +1313,9 @@ def build_legal():
 <h1>Impressum</h1>
 <h2>Herausgeber und verantwortlich für den Inhalt</h2>
 <p>{e(PUBLISHER)}</p>
-<p>Kontakt: {mail}</p>
+<h2>Kontakt</h2>
+<p>E-Mail: {mail}</p>
+<p>Fragen, Hinweise auf Fehler oder Themenvorschläge? Schreiben Sie uns.</p>
 <h2>Keine Rechtsberatung</h2>
 <p>Die Beiträge dienen der allgemeinen Information und ersetzen keine Beratung im Einzelfall. Trotz sorgfältiger Prüfung wird keine Gewähr für Richtigkeit, Vollständigkeit und Aktualität übernommen. Massgebend sind die verlinkten Originalquellen.</p>
 <h2>Links auf andere Websites</h2>
@@ -1358,7 +1362,7 @@ def build_about():
 <p>Grundlage sind öffentlich zugängliche Quellen: Urteile, Medienmitteilungen von Bund und Kantonen, Studien, Fachpublikationen und Medienberichte. Die Inhalte werden mit KI-Unterstützung recherchiert, in eigenen Worten zusammengefasst und redaktionell zusammengestellt. Jeder Beitrag nennt seine Quellen, damit Sie das Original nachlesen können.</p>
 <h2>Keine Rechtsberatung</h2>
 <p>Die Beiträge dienen der allgemeinen Information und ersetzen keine Beratung im Einzelfall. Trotz sorgfältiger Prüfung wird keine Gewähr für Vollständigkeit, Richtigkeit und Aktualität übernommen.</p>
-{f"<h2>Impressum</h2><p>Herausgeber: {e(PUBLISHER)}</p>" if HAS_PUBLISHER else ""}
+{f"<h2>Kontakt und Impressum</h2><p>Herausgeber: {e(PUBLISHER)}" + (f". Kontakt: {CONTACT_LINK}" if CONTACT_LINK else "") + '. Alle Angaben im <a href="impressum.html">Impressum</a>.</p>' if HAS_PUBLISHER else ""}
 {'<h2>Datenschutz</h2><p>Alles Wichtige zum Umgang mit Ihren Daten steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>' if HAS_PUBLISHER else ""}
 {"" if HAS_PUBLISHER else "<h2>Datenschutz</h2><p>Wir zählen Seitenaufrufe anonym mit GoatCounter, um zu sehen, welche Beiträge gelesen werden. Dabei werden keine Cookies gesetzt und keine Personendaten gespeichert. Die Newsletter-Anmeldung läuft über Brevo, Beiträge zur Unterstützung über Buy Me a Coffee.</p>" if GOATCOUNTER else ""}
 </div>"""

@@ -46,7 +46,8 @@ Grundfarben in `assets/style.css` (je hell und dunkel definiert):
 - Fokusring: `--focus`. Handschrift (Caveat) nur im Logo-Untertitel; `.hand` ist ein ruhiger Kicker in Grossbuchstaben.
 
 ## Impressum und Datenschutzerklärung
-`build.py` (`build_legal`) erzeugt `impressum.html` und `datenschutz.html` erst, wenn in `data/articles.json` unter `site` die Felder `publisher` (Name und Adresse, ohne eckige Klammern) und `contact_email` ausgefüllt sind. Dann erscheinen auch die Links im Footer, auf der Über-Seite und bei der Newsletter-Einwilligung. Der Text ist ein Entwurf und muss vor dem Aktivieren rechtlich geprüft werden; bei neuen Diensten (z.B. anderes Hosting, eigene Schriften statt Google Fonts) den Text in `build_legal` anpassen.
+`build.py` (`build_legal`) erzeugt `impressum.html` und `datenschutz.html` erst, wenn in `data/articles.json` unter `site` die Felder `publisher` (ohne eckige Klammern) und `contact_email` ausgefüllt sind. Dann erscheinen auch die Links im Footer, auf der Über-Seite und bei der Newsletter-Einwilligung, und die Kontaktadresse steht im Footer, auf der Über-Seite und auf der Stellenseite.
+Aktiv seit 30.11.2026: Herausgeber «HR Radar», Kontakt `newsletter@hr-radar.ch`. Bewusst ohne Personennamen; keinen Namen ergänzen, ausser der Herausgeber verlangt es. Der Text ist ein Entwurf und muss vor dem Aktivieren rechtlich geprüft werden; bei neuen Diensten (z.B. anderes Hosting, eigene Schriften statt Google Fonts) den Text in `build_legal` anpassen.
 
 ## Fristen-Kalender
 `build.py` (`build_calendar`) erzeugt bei jedem Build `termine.ics`: alle `effective`-Daten der Artikel und alle `termine`, kommend plus die letzten 60 Tage. Abonnieren über `aenderungen.html#kalender` (webcal-Link, Google Kalender, Link zum Kopieren für Outlook). Die Startseite verlinkt im Termine-Panel dorthin.
