@@ -17,7 +17,8 @@
             {
               "t": "Neue BVG-Grenzbeträge hinterlegen",
               "d": "Eintrittsschwelle CHF 23'040, Koordinationsabzug CHF 26'880, oberer Grenzbetrag CHF 92'160 (koordinierter Lohn höchstens CHF 65'280).",
-              "a": "bvg-grenzbetraege"
+              "a": "bvg-grenzbetraege",
+              "th": "sozialversicherungen-lohn"
             },
             {
               "t": "BVG-Mindestzins 2 % berücksichtigen",
@@ -27,7 +28,8 @@
             {
               "t": "AHV-Werte prüfen",
               "d": "Die Renten steigen um rund 1,59 Prozent; der Beitragssatz für AHV/IV/EO bleibt bei 10,6 Prozent.",
-              "a": "ahv-renten-2027"
+              "a": "ahv-renten-2027",
+              "th": "sozialversicherungen-lohn"
             },
             {
               "t": "Säule-3a-Maxima kommunizieren",
@@ -37,7 +39,8 @@
             {
               "t": "Kantonale Mindestlöhne abgleichen",
               "d": "Mehrere Kantone passen ihre Mindestlöhne per 2027 an, zum Beispiel Basel-Stadt auf CHF 22.50 pro Stunde.",
-              "a": "mindestloehne-2027"
+              "a": "mindestloehne-2027",
+              "th": "mindestloehne"
             },
             {
               "t": "Lohnrunde umsetzen",
@@ -50,7 +53,8 @@
           "items": [
             {
               "t": "Lohnausweise erstellen und zustellen",
-              "d": "Üblicherweise bis Ende Januar; eine genaue Frist legen die Kantone fest. Formular 11 und die aktuelle Wegleitung der Steuerverwaltung verwenden."
+              "d": "Üblicherweise bis Ende Januar; eine genaue Frist legen die Kantone fest. Formular 11 und die aktuelle Wegleitung der Steuerverwaltung verwenden.",
+              "th": "lohnausweis"
             },
             {
               "t": "AHV-Lohndeklaration einreichen",
@@ -190,6 +194,286 @@
         ]
       },
       "pdf": "assets/downloads/hr-radar-jahreswechsel-checkliste-2027.pdf"
+    },
+    {
+      "slug": "mindestloehne",
+      "category": "lohn",
+      "short": "Mindestlöhne 2027",
+      "title": "Mindestlöhne 2027: Kantone, Städte und was Arbeitgeber beachten müssen",
+      "seo_title": "Mindestlohn 2027 Schweiz: alle Kantone und Städte",
+      "description": "Mindestlöhne 2027 in der Schweiz: Genf, Basel-Stadt, Neuenburg, Jura, Tessin sowie die Städte Zürich, Winterthur und Luzern. Beträge, Regeln, GAV-Vorrang und Abstimmung vom 28. Februar 2027.",
+      "intro": "Einen nationalen Mindestlohn gibt es in der Schweiz nicht. Dafür kennen fünf Kantone und einzelne Städte eigene Mindestlöhne, mit unterschiedlichen Beträgen und Regeln. Massgebend ist der Arbeitsort. Diese Seite zeigt die Beträge für 2027, was zum Mindestlohn zählt und was HR jetzt prüfen sollte.",
+      "compare": {
+        "h": "Mindestlöhne pro Stunde (brutto, CHF)",
+        "cols": [
+          "2026",
+          "Ab 1. Januar 2027",
+          "Hinweis"
+        ],
+        "rows": [
+          [
+            "Kanton Genf",
+            "24.59",
+            "24.73",
+            "Indexiert; 13. Monatslohn wird anteilig angerechnet"
+          ],
+          [
+            "Kanton Basel-Stadt",
+            "22.20",
+            "22.50",
+            "Jeden Monat einzuhalten; nicht bei allgemeinverbindlichem GAV"
+          ],
+          [
+            "Kanton Neuenburg",
+            "21.35",
+            "Wird angepasst",
+            "Indexiert; 13. Monatslohn im Betrag enthalten"
+          ],
+          [
+            "Kanton Jura",
+            "21.40",
+            "Beim Kanton prüfen",
+            "13. Monatslohn im Betrag enthalten"
+          ],
+          [
+            "Kanton Tessin",
+            "20.00 bis 20.50",
+            "20.50 bis 21.00",
+            "Je nach Branche; steigt bis 2029 auf 21.75 bis 22.25"
+          ],
+          [
+            "Stadt Zürich",
+            "–",
+            "23.90 (Vorlage 2023)",
+            "In Kraft ab 1.1.2027; Übergangsfrist bis Ende 2027"
+          ],
+          [
+            "Stadt Winterthur",
+            "–",
+            "23.00 (Vorlage 2023)",
+            "Vom Bundesgericht bestätigt; Inkraftsetzung offen"
+          ],
+          [
+            "Stadt Luzern",
+            "22.75",
+            "Wird angepasst",
+            "Seit 1.1.2026; wird jährlich angepasst"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "h": "Wo es Mindestlöhne gibt",
+          "p": "Kantonale Mindestlöhne gelten in Genf, Neuenburg, Jura, Tessin und Basel-Stadt. Auf Gemeindeebene hat die Stadt Luzern seit 2026 einen Mindestlohn. Die Stadt Zürich setzt ihre Verordnung per 1. Januar 2027 in Kraft, nachdem das Bundesgericht im Juni 2026 kommunale Mindestlöhne in Zürich und Winterthur für zulässig erklärt hat. Abgelehnt wurden kantonale Mindestlöhne zuletzt im Wallis (29. November 2026) und in Freiburg (November 2025). In der Waadt steht der Grundsatz seit Juni 2026 in der Verfassung, die Umsetzung ist noch offen."
+        },
+        {
+          "h": "Der Arbeitsort entscheidet",
+          "p": "Massgebend ist, wo jemand gewöhnlich arbeitet, nicht der Sitz der Firma. Ein Unternehmen aus Bern, das Mitarbeitende regelmässig in Genf oder Basel beschäftigt, muss dort den Mindestlohn einhalten. Wer nur gelegentlich im Kanton arbeitet, ist in der Regel nicht erfasst. Für Unternehmen mit mehreren Standorten heisst das: Die Regeln können je nach Kanton und Gemeinde unterschiedlich sein."
+        },
+        {
+          "h": "Was zum Mindestlohn zählt",
+          "p": "Alle Beträge sind Bruttostundenlöhne. Ob ein 13. Monatslohn angerechnet wird, regelt jeder Kanton selbst: In Genf, Neuenburg und im Jura zählt sein Anteil mit, in Basel-Stadt muss der Mindestlohn jeden Monat erreicht werden. Bei Stundenlohn kommen in der Regel Ferien- und Feiertagszuschläge zum Mindestlohn hinzu. Für die Prüfung rechnet man den Monatslohn auf die vertraglich vereinbarten Stunden um.",
+          "p2": "Ausnahmen gibt es je nach Kanton etwa für Lernende, bestimmte Praktika, Familienmitglieder oder Au-pairs. In Basel-Stadt gilt der kantonale Mindestlohn nicht in Branchen mit einem allgemeinverbindlich erklärten Gesamtarbeitsvertrag. In Genf gilt für Landwirtschaft und Blumenanbau ein tieferer Ansatz. In der Stadt Zürich folgen die Ausführungsbestimmungen spätestens im 2. Quartal 2027."
+        },
+        {
+          "h": "Abstimmung vom 28. Februar 2027: GAV-Mindestlöhne unter kantonalen Mindestlöhnen?",
+          "p": "Das Parlament hat am 19. Juni 2026 eine Änderung des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen beschlossen. Danach könnten Mindestlöhne in allgemeinverbindlich erklärten GAV auch dann gelten, wenn sie unter einem kantonalen Mindestlohn liegen. Gegen das Gesetz wurde das Referendum ergriffen, die Abstimmung findet am 28. Februar 2027 statt. Die Befürworter betonen den Vorrang der Sozialpartnerschaft und branchenspezifischer Lösungen, die Gegner befürchten, dass Beschäftigte in Tieflohnbranchen den Schutz kantonaler Mindestlöhne verlieren. Bis zur Abstimmung gilt das bisherige Recht."
+        },
+        {
+          "h": "Kontrollen und Sanktionen",
+          "p": "Die Kantone kontrollieren die Einhaltung, oft über tripartite Kommissionen. Genf veröffentlicht eine Liste der Unternehmen, die den Mindestlohn nicht einhalten, jeweils für 24 Monate. Im Tessin wurden 2025 über 4'000 Betriebe kontrolliert. Wer zu wenig bezahlt, muss mit Nachzahlungen und Verwaltungssanktionen rechnen."
+        },
+        {
+          "h": "Das heisst für HR",
+          "items": [
+            {
+              "t": "Arbeitsorte erfassen",
+              "d": "Alle Mitarbeitenden mit gewöhnlichem Arbeitsort in einem Kanton oder einer Stadt mit Mindestlohn identifizieren, auch Aussendienst und Teilzeit."
+            },
+            {
+              "t": "Stundenlöhne prüfen",
+              "d": "Monatslöhne auf die vertraglichen Stunden umrechnen und mit dem Betrag ab 1. Januar 2027 vergleichen."
+            },
+            {
+              "t": "13. Monatslohn und Zuschläge klären",
+              "d": "Je nach Kanton zählt der 13. Monatslohn mit oder nicht; bei Stundenlohn Ferien- und Feiertagszuschläge zusätzlich bezahlen."
+            },
+            {
+              "t": "GAV und Ausnahmen prüfen",
+              "d": "Gilt ein allgemeinverbindlicher GAV? Sind Lernende, Praktikantinnen oder Au-pairs betroffen?"
+            },
+            {
+              "t": "Stadt Zürich vorbereiten",
+              "d": "Die Übergangsfrist läuft bis 31. Dezember 2027; Ausführungsbestimmungen bis spätestens im 2. Quartal 2027 verfolgen."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Gibt es in der Schweiz einen nationalen Mindestlohn?",
+          "a": "Nein. Mindestlöhne gibt es in fünf Kantonen (Genf, Neuenburg, Jura, Tessin, Basel-Stadt), in einzelnen Städten sowie in vielen Gesamtarbeitsverträgen und Normalarbeitsverträgen."
+        },
+        {
+          "q": "Wie hoch ist der Mindestlohn in Genf 2027?",
+          "a": "Ab 1. Januar 2027 beträgt er CHF 24.73 brutto pro Stunde (2026: CHF 24.59). Ferien- und allfällige Feiertagsanteile kommen hinzu."
+        },
+        {
+          "q": "Wie hoch ist der Mindestlohn in Basel-Stadt 2027?",
+          "a": "Ab 1. Januar 2027 CHF 22.50 brutto pro Stunde (bisher CHF 22.20). Er muss jeden Monat erreicht werden."
+        },
+        {
+          "q": "Gilt der Mindestlohn der Stadt Zürich ab 2027?",
+          "a": "Die Verordnung tritt am 1. Januar 2027 in Kraft. Arbeitgeber haben bis 31. Dezember 2027 Zeit für die Umsetzung; Betriebe in nachweislichen finanziellen Schwierigkeiten können eine zweijährige Übergangsfrist beantragen."
+        },
+        {
+          "q": "Gilt der Mindestlohn auch für Firmen mit Sitz in einem anderen Kanton?",
+          "a": "Ja, wenn die Mitarbeitenden gewöhnlich im Kanton oder in der Stadt mit Mindestlohn arbeiten. Massgebend ist der Arbeitsort, nicht der Firmensitz."
+        }
+      ],
+      "tools": [],
+      "refs": [
+        "Art. 32d LEmpl (NE)",
+        "MiLoG (BS)",
+        "Legge sul salario minimo (TI)",
+        "Bundesgesetz über die Allgemeinverbindlicherklärung von GAV"
+      ],
+      "match": {
+        "tags": [
+          "Mindestlohn",
+          "Mindestlöhne"
+        ],
+        "words": [
+          "Mindestlohn",
+          "Mindestlöhne"
+        ]
+      },
+      "kicker": "Thema"
+    },
+    {
+      "slug": "lohnausweis",
+      "category": "lohn",
+      "short": "Lohnausweis",
+      "title": "Lohnausweis 2026 ausfüllen: Was HR im Januar 2027 beachten muss",
+      "seo_title": "Lohnausweis ausfüllen 2026: Neuerungen und Tipps",
+      "description": "Lohnausweis 2026 richtig ausfüllen: Neuerungen der Wegleitung, Geschäftsauto, Feld F und G, Spesen, Geschenke und Bemerkungen. Mit Checkliste für HR und Lohnbuchhaltung.",
+      "intro": "Jeder Arbeitgeber muss allen Mitarbeitenden einen Lohnausweis ausstellen, für das Jahr 2026 üblicherweise bis Ende Januar 2027. Massgebend ist die Wegleitung der Eidgenössischen Steuerverwaltung und der Schweizerischen Steuerkonferenz, gültig ab 1. Januar 2026. Hier stehen die Neuerungen, die häufigsten Fehlerquellen und eine Checkliste.",
+      "sections": [
+        {
+          "h": "Wer, was, bis wann",
+          "p": "Jeder Arbeitgeber stellt jedem Arbeitnehmenden einen Lohnausweis auf dem amtlichen Formular 11 aus, auch bei Austritt während des Jahres. Üblich ist die Zustellung bis Ende Januar; massgebend sind die Vorgaben des jeweiligen Kantons. Unrichtige oder fehlende Angaben können steuer- und strafrechtliche Folgen haben. Wer keine Lohnsoftware hat, kann die kostenlose Software der Steuerbehörden für den elektronischen Lohnausweis nutzen."
+        },
+        {
+          "h": "Neu in der Wegleitung 2026",
+          "items": [
+            {
+              "t": "Kilometeransatz 75 Rappen",
+              "d": "Gilt für den Arbeitsweg mit dem Geschäftsauto (Feld F), für die Bordbuch-Methode und für die Vergütung von Geschäftsfahrten mit dem Privatauto ohne Deklaration (Rz 9, 22, 23 und 52)."
+            },
+            {
+              "t": "Genehmigtes Spesenreglement",
+              "d": "Die Formulierung zu genehmigten Spesenreglementen wurde präzisiert (Rz 59)."
+            },
+            {
+              "t": "Leistungen von Dritten",
+              "d": "Naturalgeschenke und Eintrittskarten für Veranstaltungen müssen bis höchstens CHF 600 pro Jahr nicht deklariert werden (Rz 72)."
+            }
+          ]
+        },
+        {
+          "h": "Geschäftsauto",
+          "p": "Für die private Nutzung des Geschäftsautos gilt pro Monat 0,9 Prozent des Kaufpreises (ohne Mehrwertsteuer, inkl. Sonderausstattung), mindestens CHF 150 pro Monat. Der Betrag gehört in Ziffer 2.2. Zusätzlich wird in der Regel Feld F angekreuzt, weil der Arbeitsweg nicht mehr selbst bezahlt wird. Statt der Pauschale ist auch die Abrechnung über ein Bordbuch mit den privaten Kilometern möglich."
+        },
+        {
+          "h": "Feld F und Feld G",
+          "p": "Feld F wird angekreuzt, wenn die Person keine Kosten für den Arbeitsweg hat, etwa weil sie mit dem Geschäftsauto zur Arbeit fährt und dafür nicht mindestens 75 Rappen pro Kilometer bezahlt, oder bei einem Sammeltransport. Feld G wird angekreuzt bei Lunch-Checks, bei vergünstigter Kantinenverpflegung und bei Verpflegungsbeiträgen für Mitarbeitende, die 40 bis 60 Prozent ihrer Arbeitszeit ausserhalb arbeiten. Wer mehr als 60 Prozent auswärts arbeitet, erhält stattdessen den Vermerk «Mittagessen durch Arbeitgeber bezahlt» in Ziffer 15."
+        },
+        {
+          "h": "Spesen (Ziffer 13)",
+          "p": "Effektive Spesen sind grundsätzlich zu deklarieren, ausser die Voraussetzungen der Wegleitung sind erfüllt; dann wird nur das Kästchen 13.1.1 angekreuzt. Pauschalspesen sind immer mit Betrag anzugeben, auch wenn ein genehmigtes Spesenreglement besteht, und sollen ungefähr den tatsächlichen Kosten entsprechen. Ein genehmigtes Spesenreglement wird im Kanton des Arbeitgebersitzes genehmigt und in Ziffer 15 vermerkt. Erstattet der Arbeitgeber Kosten für einen externen Arbeitsplatz gegen Beleg, etwa im Homeoffice, gilt der Vermerk «Spesen für externen Arbeitsplatz»."
+        },
+        {
+          "h": "Geschenke und Vergünstigungen",
+          "p": "Übliche Naturalgeschenke zu Weihnachten, Geburtstag oder ähnlichen Anlässen müssen bis CHF 600 pro Kalenderjahr nicht deklariert werden; darüber gehört der ganze Betrag in Ziffer 2.3. Geldgeschenke sind immer Lohn und gehören in Ziffer 1. Für Rabatte auf eigenen Produkten gelten ebenfalls Grenzen (bis 20 Prozent und CHF 600 pro Jahr). Familienzulagen sind Teil des Lohns in Ziffer 1."
+        },
+        {
+          "h": "Ausblick: Wegleitung 2027",
+          "p": "Die Steuerverwaltung passt die Wegleitung in der Regel im Dezember für das folgende Jahr an, zuletzt am 9. Dezember 2025. Sobald die Fassung für 2027 vorliegt, ergänzen wir die Änderungen hier. Für die Lohnausweise des Jahres 2026 gilt die Wegleitung gültig ab 1. Januar 2026."
+        }
+      ],
+      "checklist": [
+        {
+          "h": "Vor dem Versand prüfen",
+          "items": [
+            {
+              "t": "Ziffer 1 vollständig",
+              "d": "Lohn inkl. Zulagen, Familienzulagen und Geldgeschenke."
+            },
+            {
+              "t": "Geschäftsauto",
+              "d": "0,9 Prozent des Kaufpreises pro Monat (mindestens CHF 150) in Ziffer 2.2 und Feld F ankreuzen."
+            },
+            {
+              "t": "Feld G",
+              "d": "Bei Lunch-Checks, vergünstigter Kantine oder Verpflegungsbeiträgen ankreuzen."
+            },
+            {
+              "t": "Spesen",
+              "d": "Pauschalspesen mit Betrag in Ziffer 13.2; Genehmigung des Spesenreglements in Ziffer 15 vermerken.",
+              "th": "spesen"
+            },
+            {
+              "t": "Geschenke über CHF 600",
+              "d": "Naturalgeschenke über CHF 600 pro Jahr vollständig in Ziffer 2.3 deklarieren."
+            },
+            {
+              "t": "Bemerkungen in Ziffer 15",
+              "d": "Zum Beispiel Teilzeit, Tage mit Erwerbsersatz, Mitarbeiterbeteiligungen oder «Einer von mehreren Lohnausweisen»."
+            },
+            {
+              "t": "Fristen einhalten",
+              "d": "Lohnausweise üblicherweise bis Ende Januar zustellen; kantonale Vorgaben beachten.",
+              "th": "jahreswechsel-checkliste-2027"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Bis wann muss der Lohnausweis 2026 zugestellt werden?",
+          "a": "Üblich ist die Zustellung bis Ende Januar 2027. Die genauen Vorgaben legen die Kantone fest."
+        },
+        {
+          "q": "Was ist neu beim Lohnausweis 2026?",
+          "a": "Der Kilometeransatz beträgt neu 75 Rappen, die Regeln zum genehmigten Spesenreglement wurden präzisiert, und Naturalgeschenke von Dritten sowie Eintrittskarten müssen bis CHF 600 pro Jahr nicht deklariert werden."
+        },
+        {
+          "q": "Wie wird das Geschäftsauto im Lohnausweis erfasst?",
+          "a": "Mit 0,9 Prozent des Kaufpreises ohne Mehrwertsteuer pro Monat, mindestens CHF 150, in Ziffer 2.2. Zusätzlich wird in der Regel Feld F angekreuzt."
+        },
+        {
+          "q": "Müssen Weihnachtsgeschenke im Lohnausweis stehen?",
+          "a": "Übliche Naturalgeschenke bis CHF 600 pro Kalenderjahr nicht. Geldgeschenke sind immer Lohn und gehören in Ziffer 1."
+        },
+        {
+          "q": "Gehören Familienzulagen in den Lohnausweis?",
+          "a": "Ja, sie sind Teil des Lohns in Ziffer 1. Der Betrag kann zusätzlich in Ziffer 15 angegeben werden."
+        }
+      ],
+      "tools": [],
+      "refs": [
+        "Art. 127 DBG",
+        "Formular 11",
+        "Wegleitung zum Lohnausweis (gültig ab 1.1.2026)"
+      ],
+      "match": {
+        "tags": [
+          "Lohnausweis"
+        ],
+        "words": [
+          "Lohnausweis"
+        ]
+      }
     },
     {
       "slug": "kuendigung",
@@ -1044,14 +1328,40 @@
     {
       "slug": "sozialversicherungen-lohn",
       "category": "lohn",
-      "title": "AHV, BVG und Lohn: Werte und Änderungen",
-      "seo_title": "AHV und BVG 2027: Beiträge und Grenzbeträge",
-      "description": "Alles zu AHV, BVG, Familienzulagen, Mindestlöhnen und Lohnrunde: die aktuellen Werte, die Änderungen zum Jahreswechsel und der BVG-Rechner.",
-      "intro": "Zum Jahreswechsel ändern sich in der Lohnbuchhaltung regelmässig Werte: Renten, Grenzbeträge, Mindestzinsen, Zulagen und kantonale Mindestlöhne. Hier sammeln wir alle Beiträge dazu, damit HR und Payroll nichts verpassen.",
+      "title": "Sozialversicherungen 2027: alle Werte für Lohn und HR",
+      "seo_title": "Sozialversicherungen 2027: Werte AHV, BVG, ALV, UVG",
+      "description": "Die Werte 2027 für die Lohnabrechnung: AHV/IV/EO- und ALV-Beiträge, UVG-Höchstlohn, BVG-Grenzbeträge, Koordinationsabzug, Mindestzins, Säule 3a und Familienzulagen, mit Vergleich zu 2026.",
+      "intro": "Zum Jahreswechsel ändern sich in der Lohnbuchhaltung regelmässig Werte. Für 2027 steigen die AHV-Renten und damit die BVG-Grenzbeträge und die Säule-3a-Maxima, der BVG-Mindestzins steigt auf 2 Prozent. Die Beitragssätze bleiben gleich. Hier stehen alle wichtigen Werte auf einen Blick, mit Vergleich zum Vorjahr.",
       "sections": [
         {
+          "h": "Was sich 2027 ändert",
+          "p": "Der Bundesrat erhöht die AHV/IV-Renten per 1. Januar 2027 um rund 1,59 Prozent. Weil die BVG-Grenzbeträge an die AHV-Maximalrente gekoppelt sind, steigen auch Eintrittsschwelle, Koordinationsabzug und oberer Grenzbetrag, ebenso die Säule-3a-Maxima. Den BVG-Mindestzins hebt der Bundesrat von 1,25 auf 2 Prozent an. Unverändert bleiben die Beitragssätze für AHV/IV/EO und ALV, der Höchstlohn für ALV und UVG sowie die Mindestbeträge der Familienzulagen.",
+          "p2": "Viele Kantone zahlen höhere Familienzulagen als das Bundesminimum; massgebend sind die Ansätze der Familienausgleichskasse. Pensionskassen können über das BVG-Minimum hinausgehen; massgebend ist das Reglement der eigenen Vorsorgeeinrichtung."
+        },
+        {
           "h": "Was jedes Jahr zu prüfen ist",
-          "p": "Vor dem Jahreswechsel lohnt sich ein Check der AHV/IV/EO-Beitragssätze, der BVG-Grenzbeträge und des Koordinationsabzugs, der Maximalbeiträge für die Säule 3a, der Familienzulagen und der kantonalen Mindestlöhne. Auch Änderungen bei der Kurzarbeit, der Stellenmeldepflicht oder bei Kontingenten für Drittstaaten wirken sich auf die HR-Planung aus. Die konkreten Werte finden Sie in den verlinkten Beiträgen, jeweils mit der amtlichen Quelle."
+          "p": "Vor dem Jahreswechsel lohnt sich ein Check der AHV/IV/EO-Beitragssätze, der BVG-Grenzbeträge und des Koordinationsabzugs, der Maximalbeiträge für die Säule 3a, der Familienzulagen und der kantonalen Mindestlöhne. Auch Änderungen bei der Kurzarbeit, der Stellenmeldepflicht oder bei Kontingenten für Drittstaaten wirken sich auf die HR-Planung aus.",
+          "items": [
+            {
+              "t": "Mindestlöhne 2027",
+              "u": "mindestloehne.html",
+              "d": "Kantone und Städte mit Mindestlohn und die Beträge ab 1. Januar 2027."
+            },
+            {
+              "t": "Lohnausweis 2026",
+              "u": "lohnausweis.html",
+              "d": "Neuerungen der Wegleitung und Checkliste für den Versand im Januar."
+            },
+            {
+              "t": "Jahreswechsel-Checkliste 2027",
+              "u": "jahreswechsel-checkliste-2027.html",
+              "d": "Alles, was HR, Lohn und Legal bis Ende Januar erledigen müssen."
+            }
+          ]
+        },
+        {
+          "h": "Was nach 2027 kommen könnte",
+          "p": "Nach dem Nein zur Mehrwertsteuer-Erhöhung für die 13. AHV-Rente am 29. November 2026 ist die Finanzierung offen; der Bundesrat will im ersten Quartal 2027 eine Auslegeordnung vorlegen. Für die IV schlägt der Bundesrat in der Vernehmlassung höhere Lohnbeiträge vor, voraussichtlich ab 2030. Per 1. Juli 2027 werden die EO-Leistungen für Eltern angeglichen. Für die Lohnabrechnung 2027 ändert sich dadurch noch nichts."
         },
         {
           "h": "Lohnrunde einordnen",
@@ -1060,12 +1370,24 @@
       ],
       "faq": [
         {
-          "q": "Wo finde ich die BVG-Grenzbeträge?",
-          "a": "In unserem Beitrag zu den BVG-Grenzbeträgen und im BVG-Rechner, beide mit Verweis auf die amtliche Quelle des Bundes."
+          "q": "Ändern sich die AHV-Beiträge 2027?",
+          "a": "Nein. Der Beitragssatz für AHV, IV und EO bleibt bei 10,6 Prozent, je zur Hälfte von Arbeitgeber und Arbeitnehmenden getragen. Auch der ALV-Beitrag bleibt bei 2,2 Prozent bis CHF 148'200."
         },
         {
-          "q": "Ändern sich die AHV-Beiträge?",
-          "a": "Die Beitragssätze sind gesetzlich festgelegt und ändern sich nur mit einer Gesetzesrevision. Unsere Beiträge zu den AHV-Renten und zur AHV-Finanzierung zeigen jeweils den aktuellen Stand."
+          "q": "Wie hoch ist der BVG-Koordinationsabzug 2027?",
+          "a": "CHF 26'880 (2026: CHF 26'460). Die Eintrittsschwelle steigt auf CHF 23'040, der obere Grenzbetrag auf CHF 92'160."
+        },
+        {
+          "q": "Wie hoch ist der BVG-Mindestzins 2027?",
+          "a": "2 Prozent. Der Bundesrat hat ihn am 4. November 2026 von 1,25 auf 2 Prozent angehoben."
+        },
+        {
+          "q": "Wie viel kann 2027 in die Säule 3a einbezahlt werden?",
+          "a": "Mit Pensionskasse höchstens CHF 7'373, ohne Pensionskasse höchstens 20 Prozent des Erwerbseinkommens, maximal CHF 36'864."
+        },
+        {
+          "q": "Wie hoch sind die Familienzulagen 2027?",
+          "a": "Das Bundesminimum bleibt bei CHF 215 Kinderzulage und CHF 268 Ausbildungszulage pro Monat. Viele Kantone zahlen mehr."
         }
       ],
       "tools": [
@@ -1078,7 +1400,6 @@
           "BVG",
           "Säule 3a",
           "Familienzulagen",
-          "Mindestlohn",
           "Lohnrunde",
           "13. AHV-Rente",
           "Kurzarbeit"
@@ -1086,11 +1407,96 @@
         "words": [
           "AHV",
           "BVG",
-          "Mindestl",
           "Lohnrunde",
           "Familienzulagen"
         ]
-      }
+      },
+      "short": "Sozialversicherungen 2027",
+      "compare": {
+        "h": "Die Werte 2026 und 2027 auf einen Blick (CHF)",
+        "cols": [
+          "2026",
+          "2027"
+        ],
+        "rows": [
+          [
+            "AHV/IV/EO-Beitragssatz",
+            "10,6 %",
+            "10,6 %"
+          ],
+          [
+            "ALV-Beitragssatz bis Höchstlohn",
+            "2,2 %",
+            "2,2 %"
+          ],
+          [
+            "Höchstlohn ALV und UVG pro Jahr",
+            "148'200",
+            "148'200"
+          ],
+          [
+            "AHV-Minimalrente pro Monat",
+            "1'260",
+            "1'280"
+          ],
+          [
+            "AHV-Maximalrente pro Monat",
+            "2'520",
+            "2'560"
+          ],
+          [
+            "BVG-Eintrittsschwelle",
+            "22'680",
+            "23'040"
+          ],
+          [
+            "BVG-Koordinationsabzug",
+            "26'460",
+            "26'880"
+          ],
+          [
+            "BVG oberer Grenzbetrag",
+            "90'720",
+            "92'160"
+          ],
+          [
+            "Maximaler koordinierter Lohn BVG",
+            "64'260",
+            "65'280"
+          ],
+          [
+            "Minimaler koordinierter Lohn BVG",
+            "3'780",
+            "3'840"
+          ],
+          [
+            "BVG-Mindestzins",
+            "1,25 %",
+            "2,0 %"
+          ],
+          [
+            "Säule 3a mit Pensionskasse",
+            "7'258",
+            "7'373"
+          ],
+          [
+            "Säule 3a ohne Pensionskasse",
+            "36'288",
+            "36'864"
+          ],
+          [
+            "Kinderzulage, Bundesminimum pro Monat",
+            "215",
+            "215"
+          ],
+          [
+            "Ausbildungszulage, Bundesminimum pro Monat",
+            "268",
+            "268"
+          ]
+        ]
+      },
+      "kicker": "Thema"
     },
     {
       "slug": "probezeit",

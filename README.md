@@ -47,7 +47,7 @@ Grundfarben in `assets/style.css` (je hell und dunkel definiert):
 
 ## Impressum und Datenschutzerklärung
 `build.py` (`build_legal`) erzeugt `impressum.html` und `datenschutz.html` erst, wenn in `data/articles.json` unter `site` die Felder `publisher` (ohne eckige Klammern) und `contact_email` ausgefüllt sind. Dann erscheinen auch die Links im Footer, auf der Über-Seite und bei der Newsletter-Einwilligung, und die Kontaktadresse steht im Footer, auf der Über-Seite und auf der Stellenseite.
-Aktiv seit 30.11.2026: Herausgeber «HR Radar», Kontakt `newsletter@hr-radar.ch`. Bewusst ohne Personennamen; keinen Namen ergänzen, ausser der Herausgeber verlangt es. Der Text ist ein Entwurf und muss vor dem Aktivieren rechtlich geprüft werden; bei neuen Diensten (z.B. anderes Hosting, eigene Schriften statt Google Fonts) den Text in `build_legal` anpassen.
+Aktiv seit 30.11.2026: Herausgeber «HR Radar», Kontakt `newsletter@hr-radar.ch`. Bewusst ohne Personennamen; keinen Namen ergänzen, ausser der Herausgeber verlangt es. `site.publisher_about` beschreibt den Herausgeber ohne Namen (HR-Leiter, Rechtsanwalt, Betriebswirtschafter, spezialisiert auf Arbeitsrecht und HR-Praxis); der Text erscheint im Impressum, auf der Über-Seite und auf `redaktion.html` («So arbeitet die Redaktion», `build_redaktion`). Der Text ist ein Entwurf und muss vor dem Aktivieren rechtlich geprüft werden; bei neuen Diensten (z.B. anderes Hosting, eigene Schriften statt Google Fonts) den Text in `build_legal` anpassen.
 
 ## Fristen-Kalender
 `build.py` (`build_calendar`) erzeugt bei jedem Build `termine.ics`: alle `effective`-Daten der Artikel und alle `termine`, kommend plus die letzten 60 Tage. Abonnieren über `aenderungen.html#kalender` (webcal-Link, Google Kalender, Link zum Kopieren für Outlook). Die Startseite verlinkt im Termine-Panel dorthin.
@@ -92,8 +92,45 @@ Optional ergänzt die Freitags-Ausgabe eine redaktionelle Einordnung in `weeks`:
 - Anmeldeformular: Formular-URL von Brevo in `site.newsletter_form_action` eintragen.
 
 
+## Redaktionsplan und Suchbegriffe (SEO), Stand 30.11.2026
+Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projekt-Dokument «seo-keyword-plan.md». Für jeden Artikel-Lauf gilt:
+
+**Herausgeber**
+- Den Herausgeber auf der Seite nie mit Namen nennen, auch nicht in Artikeln, Newslettern oder Bildern. Erlaubt ist nur die Beschreibung aus `site.publisher_about`.
+
+**Prioritäten bei der Themenwahl**
+1. Jahreswechsel und neue Werte (Dezember bis Ende Januar besonders wichtig): Beträge, Fristen und Pflichten ab 1. Januar, z.B. Sozialversicherungswerte, Mindestlöhne, Lohnausweis, Familienzulagen, Quellensteuer, neue Gesetze für Unternehmen.
+2. Bundesgerichtsurteile zum Arbeitsrecht: hier ist die Konkurrenz klein. Jedes relevante Urteil als eigener Beitrag.
+3. Fragen aus Sicht von Arbeitgebern und HR: Beobachter und ch.ch schreiben für Angestellte; HR Radar beantwortet die Arbeitgeberseite vollständig und kostenlos.
+
+**Titel, IDs und Tags**
+- Den wichtigsten Suchbegriff an den Anfang des Titels, so wie HR-Leute suchen (z.B. «Mindestlohn 2027», «Lohnfortzahlung bei Krankheit», «Kündigung während Sperrfrist»). Konkret, ohne Clickbait, höchstens ca. 90 Zeichen.
+- Bundesgerichtsurteile: Geschäftsnummer in Titel und ID, z.B. Titel «BGer 4A_123/2026: …», ID `4a-123-2026` oder `4a-123-2026-stichwort`. In `refs` die Geschäftsnummer und die Gesetzesartikel.
+- Jahreszahl in Titel und ID, wenn ein Wert oder eine Frist für ein bestimmtes Jahr gilt (z.B. «… 2027»).
+- Tags so wählen, dass sie zu `match.tags` einer passenden Themenseite in `data/themen.json` passen (z.B. «Mindestlohn», «Lohnausweis», «AHV», «BVG», «Kündigung», «Sperrfrist»). So verlinkt build.py den Beitrag automatisch von der Themenseite und umgekehrt.
+- Im Text auf die Arbeitgebersicht achten («Das heisst für HR» konkret und umsetzbar).
+
+**Qualität vor Menge**
+- Jeder Beitrag braucht eigenen Mehrwert: Einordnung, Folgen für HR, Beispiele oder Checkliste. Keine Beiträge, die nur eine Medienmitteilung umformulieren, und keine Serien gleichförmiger Seiten.
+- Korrekturen an veröffentlichten Beiträgen: Text anpassen und im Artikel `"updated": "JJJJ-MM-TT"` setzen.
+
+**Themenseiten pflegen und ergänzen**
+- Neue Werte (z.B. Mindestlohn eines Kantons, Wegleitung Lohnausweis 2027, neue BVG-Werte) zusätzlich auf der passenden Themenseite nachführen: `mindestloehne`, `lohnausweis`, `sozialversicherungen-lohn` (Tabelle `compare`), `jahreswechsel-checkliste-2027`.
+- Fehlende Themenseiten (die Hintergrund-Aufgabe legt freitags eine davon an und hakt sie hier ab):
+  - [ ] Kündigung älterer Mitarbeitender (erhöhte Fürsorgepflicht, BGer-Praxis)
+  - [ ] Krankentaggeldversicherung aus Arbeitgebersicht
+  - [ ] Mobbing und sexuelle Belästigung: Pflichten des Arbeitgebers
+  - [ ] Arbeitszeit, Ruhezeit, Nacht- und Sonntagsarbeit, Pikettdienst
+  - [ ] Bewerbungsgespräch: erlaubte Fragen und Referenzauskunft
+  - [ ] Personaldossier und Aufbewahrungsfristen
+  - [ ] Arbeitsbewilligungen (L, B, G) aus Arbeitgebersicht
+  - [ ] Lernende: Rechte und Pflichten im Betrieb
+  - [ ] Austritt und Offboarding (Checkliste)
+- Erledigt am 30.11.2026: `mindestloehne`, `lohnausweis`, Ausbau `sozialversicherungen-lohn` (Werte 2026/2027), Seite `redaktion.html`.
+
 ## SEO-Feinschliff
 - `SEO_OVERRIDES` in build.py setzt Suchmaschinen-Titel und -Beschreibungen für Übersichtsseiten, Rubriken und Rechner.
+- Themenseiten können mit `"kicker"` die kleine Überschrift über dem Titel setzen (sonst «Thema» bzw. «Vergleich» bei Seiten mit `compare`).
 - Titel über 65 Zeichen erhalten keinen Zusatz «· HR Radar»; Beschreibungen werden auf 158 Zeichen gekürzt.
 - Seiten ohne eigene strukturierte Daten erhalten automatisch ein WebPage-JSON-LD.
 - Rechner verlinken unter «Mehr zum Thema» auf Themenseiten, die den Rechner in `tools` führen.

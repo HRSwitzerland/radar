@@ -32,6 +32,8 @@ HAS_PUBLISHER = bool(PUBLISHER.strip()) and not PUBLISHER.strip().startswith("["
 CONTACT_EMAIL = SITE.get("contact_email", "")
 e = html.escape
 CONTACT_LINK = f'<a href="mailto:{e(CONTACT_EMAIL)}">{e(CONTACT_EMAIL)}</a>' if CONTACT_EMAIL else ""
+# Beschreibung des Herausgebers ohne Namen (site.publisher_about), z.B. auf der Redaktionsseite.
+PUBLISHER_ABOUT = SITE.get("publisher_about", "")
 _TH_PATH = os.path.join(ROOT, "data", "themen.json")
 THEMEN = json.load(open(_TH_PATH, encoding="utf-8")).get("themen", []) if os.path.exists(_TH_PATH) else []
 SITEMAP = {}   # url -> lastmod
@@ -128,6 +130,8 @@ SEO_OVERRIDES = {
                    "Durchsuchen Sie alle Beiträge von HR Radar zu Arbeitsrecht, Lohn, Sozialversicherungen, Gesetzen und Legal & Compliance in der Schweiz."),
     "ueber.html": ("Über HR Radar: News für HR und Legal in der Schweiz",
                    "Was HR Radar ist, wie die Beiträge entstehen und wer dahinter steht: werktäglich eingeordnete News zu Arbeitsrecht, HR und Legal in der Schweiz."),
+    "redaktion.html": ("So arbeitet die Redaktion · HR Radar",
+                       "Wer hinter HR Radar steht und wie die Beiträge entstehen: Quellen, Prüfung, KI-Unterstützung, Neutralität und Korrekturen."),
     "archiv.html": ("Archiv: alle HR-News und Urteile · HR Radar",
                     "Alle Beiträge von HR Radar nach Datum: Bundesgerichtsurteile, Gesetzesänderungen, Lohn und Sozialversicherungen, Arbeitsmarkt und Legal."),
     "newsletter.html": ("HR-Newsletter Schweiz: jeden Dienstag · HR Radar",
@@ -345,7 +349,10 @@ def breadcrumb(items):
 
 
 PUBLISHER_LD = {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL,
-                "logo": {"@type": "ImageObject", "url": SITE_URL + "assets/og/logo.png"}}
+                "logo": {"@type": "ImageObject", "url": SITE_URL + "assets/og/logo.png"},
+                "publishingPrinciples": SITE_URL + "redaktion.html"}
+if CONTACT_EMAIL:
+    PUBLISHER_LD["email"] = CONTACT_EMAIL
 
 
 JOBS_MIN = 15
@@ -364,7 +371,7 @@ NO_CATS_BAR = {"aenderungen", "rechner", "karriere", "newsletter", "ueber"}
 FOOT_LINKS = [("thema/index.html", "Themen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
               ("vorlagen/index.html", "Vorlagen"), ("leitentscheide.html", "Leitentscheide"), ("feiertage.html", "Feiertage"), ("familienzulagen.html", "Familienzulagen"),
               ("karriere.html", "Karriere im HR")] + ([("stellen.html", "HR-Stellen")] if JOBS_ON else []) + \
-             [("suche.html", "Suche"), ("feed.xml", "RSS-Feed"), ("ueber.html", "Über")] + ([("unterstuetzen.html", "Unterstützen")] if SUPPORT_URL else []) + \
+             [("suche.html", "Suche"), ("feed.xml", "RSS-Feed"), ("ueber.html", "Über"), ("redaktion.html", "Redaktion")] + ([("unterstuetzen.html", "Unterstützen")] if SUPPORT_URL else []) + \
              ([("impressum.html", "Impressum"), ("datenschutz.html", "Datenschutz")] if HAS_PUBLISHER else [])
 
 
@@ -452,7 +459,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
     </div>
     <div>
       <h2>Gut zu wissen</h2>
-      <p><b>Alle Angaben ohne Gewähr, keine Rechtsberatung.</b> Die Beiträge fassen öffentlich zugängliche Quellen zusammen. Massgebend sind die verlinkten Originalquellen. Inhalte werden mit KI-Unterstützung recherchiert und redaktionell zusammengestellt.</p>
+      <p><b>Alle Angaben ohne Gewähr, keine Rechtsberatung.</b> Die Beiträge fassen öffentlich zugängliche Quellen zusammen. Massgebend sind die verlinkten Originalquellen. Inhalte werden mit KI-Unterstützung recherchiert und redaktionell zusammengestellt. <a href="{up}redaktion.html">So arbeitet die Redaktion</a></p>
     </div>
     <div>
       <h2>{"Impressum" if HAS_PUBLISHER else "Aktualität"}</h2>
@@ -1316,6 +1323,7 @@ def build_legal():
 <h1>Impressum</h1>
 <h2>Herausgeber und verantwortlich für den Inhalt</h2>
 <p>{e(PUBLISHER)}</p>
+{f'<p>{e(SITE_NAME)} wird herausgegeben von {e(PUBLISHER_ABOUT)}. Mehr dazu unter <a href="redaktion.html">So arbeitet die Redaktion</a>.</p>' if PUBLISHER_ABOUT else ""}
 <h2>Kontakt</h2>
 <p>E-Mail: {mail}</p>
 <p>Fragen, Hinweise auf Fehler oder Themenvorschläge? Schreiben Sie uns.</p>
@@ -1362,7 +1370,8 @@ def build_about():
 <h2>{RUBRIK_WORT} Rubriken</h2><ul class="cat-list">{cats}</ul>
 <h2>Themenseiten</h2><p>Für die häufigsten Fragen gibt es <a href="thema/index.html">Themenseiten</a> mit den Grundlagen, häufigen Fragen, Rechnern und allen aktuellen Beiträgen.</p>
 <h2>So entstehen die Beiträge</h2>
-<p>Grundlage sind öffentlich zugängliche Quellen: Urteile, Medienmitteilungen von Bund und Kantonen, Studien, Fachpublikationen und Medienberichte. Die Inhalte werden mit KI-Unterstützung recherchiert, in eigenen Worten zusammengefasst und redaktionell zusammengestellt. Jeder Beitrag nennt seine Quellen, damit Sie das Original nachlesen können.</p>
+<p>Grundlage sind öffentlich zugängliche Quellen: Urteile, Medienmitteilungen von Bund und Kantonen, Studien, Fachpublikationen und Medienberichte. Die Inhalte werden mit KI-Unterstützung recherchiert, in eigenen Worten zusammengefasst und redaktionell zusammengestellt. Jeder Beitrag nennt seine Quellen, damit Sie das Original nachlesen können. Die Regeln dazu stehen unter <a href="redaktion.html">So arbeitet die Redaktion</a>.</p>
+{f'<h2>Wer dahinter steht</h2><p>{e(SITE_NAME)} wird herausgegeben von {e(PUBLISHER_ABOUT)}.</p>' if PUBLISHER_ABOUT else ""}
 <h2>Keine Rechtsberatung</h2>
 <p>Die Beiträge dienen der allgemeinen Information und ersetzen keine Beratung im Einzelfall. Trotz sorgfältiger Prüfung wird keine Gewähr für Vollständigkeit, Richtigkeit und Aktualität übernommen.</p>
 {f"<h2>Kontakt und Impressum</h2><p>Herausgeber: {e(PUBLISHER)}" + (f". Kontakt: {CONTACT_LINK}" if CONTACT_LINK else "") + '. Alle Angaben im <a href="impressum.html">Impressum</a>.</p>' if HAS_PUBLISHER else ""}
@@ -1370,6 +1379,50 @@ def build_about():
 {"" if HAS_PUBLISHER else "<h2>Datenschutz</h2><p>Wir zählen Seitenaufrufe anonym mit GoatCounter, um zu sehen, welche Beiträge gelesen werden. Dabei werden keine Cookies gesetzt und keine Personendaten gespeichert. Die Newsletter-Anmeldung läuft über Brevo, Beiträge zur Unterstützung über Buy Me a Coffee.</p>" if GOATCOUNTER else ""}
 </div>"""
     write("ueber.html", layout("Über", body, 0, active="ueber"))
+
+
+def build_redaktion():
+    """Seite «So arbeitet die Redaktion»: Herausgeber (ohne Namen), Arbeitsweise, Quellen, KI, Korrekturen."""
+    mail = CONTACT_LINK or "über die Kontaktadresse im Impressum"
+    who = (f"<p>{e(SITE_NAME)} wird herausgegeben von {e(PUBLISHER_ABOUT)}. "
+           "Der Herausgeber bestimmt die Ausrichtung, die Themenschwerpunkte und die Regeln, nach denen die Redaktion arbeitet.</p>") if PUBLISHER_ABOUT else ""
+    support = (f"<p>{e(SITE_NAME)} ist kostenlos und werbefrei. Wer die Arbeit unterstützen möchte, kann das freiwillig tun: "
+               '<a href="unterstuetzen.html">HR Radar unterstützen</a>.</p>') if SUPPORT_URL else ""
+    body = f"""<div class="narrow page">
+<span class="eyebrow"><span class="pill">Redaktion</span></span>
+<h1>So arbeitet die Redaktion</h1>
+<p class="lead">{e(SITE_NAME)} fasst jeden Werktag zusammen, was HR- und Legal-Verantwortliche in der Schweiz wissen müssen. Hier steht, wer dahinter steht und nach welchen Regeln die Beiträge entstehen.</p>
+<h2>Wer dahinter steht</h2>
+{who}
+<p>Fragen, Hinweise und Themenvorschläge erreichen die Redaktion unter {mail}.</p>
+<h2>Wie die Beiträge entstehen</h2>
+<p>Grundlage sind öffentlich zugängliche Quellen: Gesetze und Verordnungen, Urteile des Bundesgerichts und kantonaler Gerichte, Medienmitteilungen von Bund, Kantonen und Behörden, Studien, Fachpublikationen und Medienberichte. Die Beiträge werden mit KI-Unterstützung recherchiert und geschrieben, in eigenen Worten und nach festen Regeln:</p>
+<ul>
+<li>Zahlen, Daten, Fristen, Gesetzesartikel und Geschäftsnummern werden an der Quelle geprüft, bei Rechtsthemen möglichst an der Primärquelle (Gesetz, Urteil, Behörde).</li>
+<li>Was sich nicht an einer verlässlichen Quelle bestätigen lässt, lassen wir weg oder bezeichnen es ausdrücklich als offen.</li>
+<li>Medienberichte werden nicht nacherzählt, sondern mit weiteren Quellen zusammengeführt und für die Praxis eingeordnet.</li>
+<li>Jeder Beitrag nennt seine Quellen mit Link, damit Sie das Original nachlesen können.</li>
+</ul>
+<h2>Was Sie in jedem Beitrag finden</h2>
+<ul>
+<li><b>In 30 Sekunden:</b> das Wichtigste in wenigen Sätzen.</li>
+<li><b>Das heisst für HR</b> bzw. <b>für Legal:</b> konkrete Hinweise für die Praxis.</li>
+<li><b>Rechtsgrundlagen und Quellen:</b> Gesetzesartikel, Geschäftsnummern und Links zu den Originalen.</li>
+<li><b>Datum:</b> wann der Beitrag erschienen ist und, falls vorhanden, ab wann eine Neuerung gilt.</li>
+</ul>
+<h2>Neutral und unabhängig</h2>
+<p>Politische Vorlagen, Abstimmungen und Forderungen der Sozialpartner stellen wir sachlich dar, mit den Argumenten beider Seiten und ohne Abstimmungsempfehlung. Beiträge sind nicht gesponsert, und Unternehmen können keine Berichterstattung kaufen. Namen von Privatpersonen und Prozessparteien nennen wir nicht.</p>
+{support}
+<h2>Fehler und Korrekturen</h2>
+<p>Trotz Sorgfalt können Fehler passieren. Hinweise darauf nehmen wir gern entgegen: {mail}. Wir prüfen sie und korrigieren Beiträge rasch.</p>
+<h2>Keine Rechtsberatung</h2>
+<p>Die Beiträge dienen der allgemeinen Information und ersetzen keine Beratung im Einzelfall. Massgebend sind Gesetz, Vertrag, Gesamtarbeitsvertrag und die verlinkten Originalquellen.</p>
+<p>Weitere Angaben: <a href="ueber.html">Über {e(SITE_NAME)}</a>{' · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>' if HAS_PUBLISHER else ""}</p>
+</div>"""
+    ld = [{"@context": "https://schema.org", "@type": "AboutPage", "name": "So arbeitet die Redaktion", "url": SITE_URL + "redaktion.html",
+           "inLanguage": "de-CH", "publisher": PUBLISHER_LD}]
+    write("redaktion.html", layout("So arbeitet die Redaktion", body, 0, show_cats=False, ld=ld,
+                                   desc=f"Wer hinter {SITE_NAME} steht und wie die Beiträge entstehen: Quellen, Prüfung, KI-Unterstützung, Neutralität und Korrekturen."))
 
 
 def rss(path, title, items):
@@ -1472,7 +1525,7 @@ def build_themes():
         grid = "".join(card(a, up) for a in items[:12]) or '<p class="empty">Zu diesem Thema erscheinen laufend neue Beiträge.</p>'
         body = f"""<section class="cat-hero" style="{cat_style(k)}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS[k]}</span>
-  <div><div class="crumbs"><a href="{up}index.html">Aktuell</a> › <a href="index.html">Themen</a></div><span class="hand">{"Vergleich" if t.get("compare") else "Thema"}</span><h1>{e(t['title'])}</h1><p class="lead">{e(t['intro'])}</p>{f'<p class="count">{len(items)} {"Beitrag" if len(items) == 1 else "Beiträge"} zum Thema</p>' if items else ""}</div>
+  <div><div class="crumbs"><a href="{up}index.html">Aktuell</a> › <a href="index.html">Themen</a></div><span class="hand">{e(t.get("kicker") or ("Vergleich" if t.get("compare") else "Thema"))}</span><h1>{e(t['title'])}</h1><p class="lead">{e(t['intro'])}</p>{f'<p class="count">{len(items)} {"Beitrag" if len(items) == 1 else "Beiträge"} zum Thema</p>' if items else ""}</div>
 </div></section>
 <div class="narrow theme-body" style="{cat_style(k)}">
   <div class="body">{secs}</div>
@@ -1592,6 +1645,7 @@ def main():
     build_newsletter()
     nl.write_outbox(ROOT, DATA, articles(), CATS, PALETTE, ORDER, SITE_NAME, SITE_URL, upcoming_list())
     build_about()
+    build_redaktion()
     build_legal()
     build_support()
     build_jobs()
