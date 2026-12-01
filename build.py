@@ -432,6 +432,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
     <a class="logo" href="{up}index.html">{LOGO}<span class="logo-text">{e(SITE_NAME)}<small>Was HR heute wissen muss</small></span></a>
     <nav class="main" aria-label="Hauptnavigation">
       {nav("index.html", "Home", "home", "nav-home")}
+      {nav("news.html", "News", "news")}
       {nav("aenderungen.html", "Das ändert sich", "aenderungen")}
       {nav("rechner/index.html", "Rechner", "rechner")}
       {nav("karriere.html", "Karriere", "karriere")}
@@ -616,7 +617,8 @@ def capped(seq, n, max_damped):
     return out
 
 
-def build_home():
+def build_news():
+    """Seite «News»: alle aktuellen Beiträge (früher die Startseite)."""
     arts = articles()
     # Top-Thema: ein "featured"-Artikel nur, wenn er vom neuesten Erscheinungstag ist;
     # sonst der neueste Artikel. So bleibt kein älteres Top-Thema über neuen Beiträgen stehen.
@@ -650,7 +652,7 @@ def build_home():
             tags[t] = tags.get(t, 0) + 1
     tag_html = "".join(f'<a class="topic" href="suche.html#{e(t)}">{e(t)}<span>{n}</span></a>' for t, n in sorted(tags.items(), key=lambda x: (-x[1], x[0]))[:18])
     body = f"""<section class="hero"><div class="wrap">
-  <div class="today"><span class="hand">Neu auf dem Radar</span><h1 class="today-h1">HR-News Schweiz</h1><span class="today-date">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</span></div>
+  <div class="today"><span class="hand">Neu auf dem Radar</span><h1 class="today-h1">Alle HR-News</h1><span class="today-date">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</span></div>
   <div class="hero-grid">
     <article class="lead-story" style="{cat_style(lead['category'])}">
       <a class="card-link" href="artikel/{lead['id']}.html" tabindex="-1" aria-hidden="true"></a>
@@ -677,6 +679,70 @@ def build_home():
   <div class="block-head"><div><span class="hand">Nach Themen stöbern</span><h2>Die Rubriken</h2></div></div>
   <div class="cat-dir">{sections}</div>
   <div class="topics-box"><h3>Beliebte Stichworte</h3><div class="topics">{tag_html}</div></div>
+</div></section>"""
+    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
+           "description": DEFAULT_DESC, "publisher": PUBLISHER_LD,
+           "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": SITE_URL + "suche.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}},
+          dict({"@context": "https://schema.org"}, **PUBLISHER_LD)]
+    write("news.html", layout("Aktuelle HR-News aus der Schweiz", body, 0, active="news",
+          desc="Alle aktuellen HR-News aus der Schweiz: Arbeitsrecht und Urteile, Gesetze, Lohn und Sozialversicherungen, Arbeitsmarkt, Gesundheit, HR-Tech, Praxis und Legal. Täglich neu, immer mit Quellen."))
+
+
+def build_home():
+    """Aufgeräumte Startseite: kurzer Einstieg, die neusten Schlagzeilen, Kacheln zu den wichtigsten Funktionen."""
+    arts = articles()
+    cand = [a for a in arts if a["category"] != HOME_DAMPED] or arts
+    lead = next((a for a in cand if a.get("featured") and a["published"] == arts[0]["published"]), cand[0])
+    news = [lead] + [a for a in arts if a is not lead][:3]
+    newest_day = arts[0]["published"]
+    today_count = sum(1 for a in arts if a["published"] == newest_day)
+
+    def teaser(a, n=130):
+        t = a["teaser"]
+        return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + " …"
+
+    news_html = "".join(
+        f'''<a class="hn-item{" hn-top" if i == 0 else ""}" href="artikel/{a["id"]}.html" style="{cat_style(a["category"])}">
+  <span class="hn-meta">{'<span class="hn-pill">Top-Thema</span>' if i == 0 else ""}<span class="hn-cat">{e(CATS[a["category"]][1])}</span><time datetime="{a["published"]}">{d_short(a["published"])}</time></span>
+  <b>{e(a["title"])}</b><span class="hn-teaser">{e(teaser(a, 170 if i == 0 else 120))}</span></a>'''
+        for i, a in enumerate(news))
+    up_items = upcoming_list()[:3]
+    up_html = "".join(f'<li><time datetime="{d}">{d_short(d)}</time>{e(l if len(l) <= 70 else l[:70].rsplit(" ", 1)[0] + " …")}</li>' for d, l in up_items)
+    calc_html = "".join(f'<li>{e(t)}</li>' for k, t, _, c in tools.RECHNER)
+    n_bg = len(background_articles())
+    try:
+        vl = json.load(open(os.path.join(ROOT, "data", "vorlagen.json"), encoding="utf-8"))["vorlagen"]
+    except Exception:
+        vl = []
+    vor_html = "".join(f'<li>{e(v["title"])}</li>' for v in vl[:4])
+
+    def tile(href, kicker, title, text, extra="", accent="arbeitsrecht"):
+        return f'''<a class="hf-tile" href="{href}" style="{cat_style(accent)}"><span class="hf-kicker">{kicker}</span><h3>{title}</h3><p>{text}</p>{extra}<span class="more">Öffnen</span></a>'''
+
+    tiles = "".join([
+        tile("aenderungen.html", "Zeitleiste", "Das ändert sich", "Alle kommenden Inkrafttreten, Fristen und Stichtage für HR auf einen Blick.",
+             f'<ul class="hf-list hf-dates">{up_html}</ul>' if up_html else "", "gesetze"),
+        tile("rechner/index.html", "Werkzeuge", "Rechner", "Fristen und Ansprüche in Sekunden berechnen, mit Gesetzesgrundlage.",
+             f'<ul class="hf-list">{calc_html}</ul>', "lohn"),
+        tile("vorlagen/index.html", "Downloads", "Vorlagen", f"{len(vl) or 'Kostenlose'} Mustervorlagen und Leitfäden für den HR-Alltag, als Word und PDF.", f'<ul class="hf-list">{vor_html}</ul>' if vor_html else "", "praxis"),
+        tile("karriere.html", "Karriere", "Stellen und Weiterbildung", "Offene HR-Stellen in der Schweiz und alle Wege der HR-Weiterbildung bis zur HR-Leitung.", "", "arbeitsmarkt"),
+        tile("hintergrund.html", "Vertiefung", "Hintergrund", f"Ausführliche Beiträge zu Themen mit Tiefgang, vom Herausgeber geprüft. {n_bg} Artikel.", "", "arbeitsrecht"),
+        tile("thema/index.html", "Nachschlagen", "Themen von A bis Z", "Kündigung, Lohnfortzahlung, Sozialversicherungen und mehr: das Wichtigste pro Thema, laufend aktualisiert.", "", "digital"),
+    ])
+    body = f"""<section class="home-hero"><div class="wrap">
+  <span class="hand">Die Newsplattform für HR in der Schweiz</span>
+  <h1>HR-News Schweiz</h1>
+  <p class="lead">Arbeitsrecht, Gesetze, Lohn und Sozialversicherungen, Arbeitsmarkt und HR-Praxis: jeden Werktag das Wichtigste für HR- und Legal-Verantwortliche, kurz eingeordnet und immer mit Quellen.</p>
+  <div class="hh-actions"><a class="btn" href="news.html">Zu den News</a><a class="btn btn-ghost" href="newsletter.html">Newsletter abonnieren</a></div>
+</div></section>
+<section class="home-news"><div class="wrap">
+  <div class="block-head"><div><span class="hand">Neu auf dem Radar</span><h2>Die neusten News</h2><p class="hn-sub">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div><a class="more-link" href="news.html">Alle News →</a></div>
+  <div class="hn-grid">{news_html}</div>
+</div></section>
+<section class="home-features"><div class="wrap">
+  <div class="block-head"><div><span class="hand">Mehr auf HR Radar</span><h2>Alles für den HR-Alltag</h2></div></div>
+  <div class="hf-grid">{tiles}</div>
+  <div class="hf-nl"><div><h3>Der Newsletter</h3><p>Jede Woche die wichtigsten HR-News, nur zu den Themen, die Sie wählen. Kostenlos, jederzeit abbestellbar.</p></div><a class="btn" href="newsletter.html">Jetzt abonnieren</a></div>
   <div class="home-about"><h2>HR-News für die Schweiz, jeden Werktag</h2>
   <p>{e(SITE_NAME)} bündelt täglich die wichtigsten Neuigkeiten für HR-Leitende, HR-Fachleute und Legal-Verantwortliche in der Schweiz: neue <a href="rubrik/arbeitsrecht.html">Urteile zum Arbeitsrecht</a> vom Bundesgericht und von kantonalen Gerichten, <a href="rubrik/gesetze.html">Gesetzesänderungen</a> und Vernehmlassungen, <a href="rubrik/lohn.html">Lohn, AHV und Pensionskasse</a>, den <a href="rubrik/arbeitsmarkt.html">Schweizer Arbeitsmarkt</a>, <a href="rubrik/gesundheit.html">Gesundheit am Arbeitsplatz</a>, <a href="rubrik/digital.html">HR-Tech und KI</a> sowie <a href="rubrik/legal.html">Rechtsänderungen für Unternehmen</a>. Jeder Beitrag fasst öffentliche Quellen wie Medienmitteilungen von Bund und Kantonen, Urteile, Studien und Medienberichte in eigenen Worten zusammen, verlinkt die Quellen und sagt, was die Neuigkeit für die HR-Praxis bedeutet.</p>
   <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
@@ -685,7 +751,7 @@ def build_home():
            "description": DEFAULT_DESC, "publisher": PUBLISHER_LD,
            "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": SITE_URL + "suche.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}},
           dict({"@context": "https://schema.org"}, **PUBLISHER_LD)]
-    write("index.html", layout(SITE_NAME, body, 0, active="home", ld=ld))
+    write("index.html", layout(SITE_NAME, body, 0, active="home", ld=ld, show_cats=False))
 
 
 COFFEE = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3v3M12 3v3"/></svg>'
@@ -877,7 +943,7 @@ def build_article(a, draft=False):
     banner = '<div class="draft-banner"><b>Entwurf, nicht veröffentlicht.</b> Diese Vorschau ist nur über den direkten Link erreichbar und erscheint nirgends auf der Seite.</div>' if draft else ""
     body = f"""{banner}<article class="post" style="{cat_style(k)}">
   <div class="post-hero"><div class="narrow">
-    <div class="crumbs"><a href="{up}index.html">Aktuell</a> › <a href="{up}rubrik/{k}.html">{e(CATS[k][0])}</a></div>
+    <div class="crumbs"><a href="{up}news.html">News</a> › <a href="{up}rubrik/{k}.html">{e(CATS[k][0])}</a></div>
     {meta(a, up, True)}
     <h1>{e(a['title'])}</h1>
     <p class="lead">{e(a['teaser'])}</p>
@@ -1073,7 +1139,7 @@ def build_weeks():
         rest = f'<h2>Alle weiteren Beiträge der Woche</h2><div class="day-list">{"".join(mini_row(a, up) for a in others)}</div>' if others else ""
         title = f"Die Woche im HR: KW {int(w)}/{y}"
         body = f"""<div class="narrow page">
-<div class="crumbs"><a href="{up}index.html">Aktuell</a> › <a href="index.html">Wochenrückblicke</a></div>
+<div class="crumbs"><a href="{up}news.html">News</a> › <a href="index.html">Wochenrückblicke</a></div>
 <span class="eyebrow"><span class="pill">KW {int(w)}/{y}</span>{d_short(mon.isoformat())} bis {d_short(sun.isoformat())}</span>
 <h1>{e(ed.get('title') or 'Die Woche im HR')}</h1>
 <p class="lead">{e(intro)}</p>
@@ -1104,7 +1170,7 @@ def build_calculators():
         related_html = ("<h2>Mehr zum Thema</h2><div class=\"tool-chips\">" + "".join(f'<a class="tool-chip" href="{up}thema/{t["slug"]}.html" style="{cat_style(t.get("category", "praxis"))}">{ICONS[t.get("category", "praxis")]}{e(t["title"])}</a>' for t in related) + "</div>") if related else ""
         body = f"""<section class="cat-hero" style="{cat_style(c)}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS[c]}</span>
-  <div><div class="crumbs"><a href="{up}index.html">Aktuell</a> › <a href="index.html">Rechner</a></div><h1>{e(title)}</h1><p class="lead">{e(desc)}</p></div>
+  <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="index.html">Rechner</a></div><h1>{e(title)}</h1><p class="lead">{e(desc)}</p></div>
 </div></section>
 <div class="narrow page calc-page" style="{cat_style(c)}">
 {form}
@@ -1525,7 +1591,7 @@ def build_themes():
         grid = "".join(card(a, up) for a in items[:12]) or '<p class="empty">Zu diesem Thema erscheinen laufend neue Beiträge.</p>'
         body = f"""<section class="cat-hero" style="{cat_style(k)}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS[k]}</span>
-  <div><div class="crumbs"><a href="{up}index.html">Aktuell</a> › <a href="index.html">Themen</a></div><span class="hand">{e(t.get("kicker") or ("Vergleich" if t.get("compare") else "Thema"))}</span><h1>{e(t['title'])}</h1><p class="lead">{e(t['intro'])}</p>{f'<p class="count">{len(items)} {"Beitrag" if len(items) == 1 else "Beiträge"} zum Thema</p>' if items else ""}</div>
+  <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="index.html">Themen</a></div><span class="hand">{e(t.get("kicker") or ("Vergleich" if t.get("compare") else "Thema"))}</span><h1>{e(t['title'])}</h1><p class="lead">{e(t['intro'])}</p>{f'<p class="count">{len(items)} {"Beitrag" if len(items) == 1 else "Beiträge"} zum Thema</p>' if items else ""}</div>
 </div></section>
 <div class="narrow theme-body" style="{cat_style(k)}">
   <div class="body">{secs}</div>
@@ -1563,7 +1629,7 @@ def build_themes():
     nurl = f"{SITE_URL}thema/{neuerungen_slug()}.html"
     body = f"""<section class="cat-hero chg-hero"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS['gesetze']}</span>
-  <div><div class="crumbs"><a href="{up}index.html">Aktuell</a> › <a href="index.html">Themen</a></div><span class="hand">Jahreswechsel</span><h1>Neuerungen {y}: Was sich für HR und Unternehmen ändert</h1><p class="lead">Alle Gesetzesänderungen, neuen Werte und Fristen {y} für Arbeitgeber, HR und Legal in der Schweiz auf einen Blick, chronologisch und mit Link zum ausführlichen Beitrag.</p><p class="count">{len(entries)} Einträge</p></div>
+  <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="index.html">Themen</a></div><span class="hand">Jahreswechsel</span><h1>Neuerungen {y}: Was sich für HR und Unternehmen ändert</h1><p class="lead">Alle Gesetzesänderungen, neuen Werte und Fristen {y} für Arbeitgeber, HR und Legal in der Schweiz auf einen Blick, chronologisch und mit Link zum ausführlichen Beitrag.</p><p class="count">{len(entries)} Einträge</p></div>
 </div></section>
 <section class="block"><div class="narrow"><ul class="chg-list">{rows or '<li>Noch keine Einträge.</li>'}</ul>
 <p class="theme-note">Laufend ergänzt. Die vollständige Zeitleiste über alle Jahre finden Sie unter <a href="{up}aenderungen.html">Das ändert sich</a>.</p></div></section>"""
@@ -1629,6 +1695,7 @@ def main():
     for d in ("artikel", "rubrik", "thema", "feeds", "meldungen", "ausgaben", "woche", "rechner", "vorschau", "vorlagen", os.path.join("newsletter", "archiv")):
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
     build_home()
+    build_news()
     for a in DATA["articles"]:
         build_article(a)
     for k in ORDER:
