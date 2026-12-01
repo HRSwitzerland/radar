@@ -852,3 +852,5 @@ button.topic { font: 700 .9rem var(--font-body); cursor: pointer; }
   .hn-item.hn-top { padding: 20px 20px 22px; }
 }
 .extras.extras-one { grid-template-columns: minmax(0, 1fr); max-width: 760px; }
+.hf-kv li { display: flex; justify-content: space-between; gap: 12px; }
+.hf-kv b { color: var(--catc); white-space: nowrap; }

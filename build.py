@@ -156,6 +156,47 @@ SEO_OVERRIDES = {
 for _k, (_long, _short, _d) in CATS.items():
     SEO_OVERRIDES[f"rubrik/{_k}.html"] = (f"{_long}: aktuelle News Schweiz · {SITE_NAME}"[:70],
                                           f"{_long} – aktuelle News für HR und Legal in der Schweiz: {_d}")
+
+# Keyword-Plan (Stand 1.12.2026): jede Hauptseite zielt auf einen eigenen Suchbegriff, damit sich die Seiten
+# in Google nicht gegenseitig Konkurrenz machen. Startseite = «HR-News Schweiz», News = «HR aktuell / Personalwesen»,
+# Rubriken = Themenbegriffe (z.B. «Arbeitsrecht News Schweiz»), Werkzeuge = Aufgabe («Fristenkalender», «HR-Vorlagen»).
+# «Arbeitsrecht aktuell» bewusst nicht als Haupttitel: der Begriff ist durch arbeitsrecht-aktuell.ch besetzt.
+RUBRIK_SEO = {
+    "arbeitsrecht": ("Arbeitsrecht News Schweiz: Bundesgerichtsurteile für HR", "Arbeitsrecht: Urteile und News",
+                     "Arbeitsrecht News aus der Schweiz: neue Urteile des Bundesgerichts, kantonaler Gerichte und des EGMR, verständlich zusammengefasst und eingeordnet für Arbeitgeber und HR."),
+    "gesetze": ("Gesetzesänderungen für HR: neue Gesetze und Vorlagen · HR Radar", "Gesetze und Politik: Was sich für HR ändert",
+                "Gesetzesänderungen im Arbeitsrecht und Personalwesen: neue Gesetze, Verordnungen, Vernehmlassungen und Parlamentsentscheide mit Folgen für Arbeitgeber in der Schweiz."),
+    "lohn": ("Lohn, AHV und BVG: News zu Löhnen und Vorsorge · HR Radar", "Lohn und Vorsorge: AHV, BVG, Mindestlöhne",
+             "News zu Lohn und Sozialversicherungen in der Schweiz: Lohnrunden, Mindestlöhne, AHV, BVG und Pensionskasse, Familienzulagen und Lohnabrechnung für HR und Payroll."),
+    "arbeitsmarkt": ("Arbeitsmarkt Schweiz aktuell: Arbeitslosigkeit, Recruiting", "Arbeitsmarkt Schweiz und Recruiting",
+                     "Arbeitsmarkt Schweiz aktuell: Arbeitslosenquote, Stellenmarkt, Fachkräftemangel, Stellenabbau und Trends im Recruiting, eingeordnet für HR."),
+    "gesundheit": ("Gesundheit am Arbeitsplatz: Absenzen, BGM, Führung · HR Radar", "Gesundheit am Arbeitsplatz und Führung",
+                   "Gesundheit am Arbeitsplatz: Absenzen und Krankheitsfälle, psychische Gesundheit, betriebliches Gesundheitsmanagement (BGM), Führung und Unternehmenskultur."),
+    "digital": ("KI im HR: News zu HR-Tech und Digitalisierung · HR Radar", "HR-Tech und KI im HR",
+                "KI im HR und HR-Tech: künstliche Intelligenz im Recruiting, HR-Software, People Analytics, Datenschutz und die digitale Personalarbeit in der Schweiz."),
+    "praxis": ("HR-Praxis: Stellenmeldepflicht, Bewilligungen, Behörden · HR Radar", "HR-Praxis und Behörden",
+               "HR-Praxis in der Schweiz: Stellenmeldepflicht, Arbeitsbewilligungen und Kontingente, Massenentlassungen sowie Hinweise von SECO, EDÖB und kantonalen Ämtern."),
+    "legal": ("Wirtschaftsrecht aktuell: Compliance-News für Unternehmen", "Legal und Compliance für Unternehmen",
+              "Wirtschaftsrecht und Compliance aktuell: Rechtsänderungen für Unternehmen und KMU in der Schweiz, von Gesellschaftsrecht und Transparenzregister bis Datenschutz und Kartellrecht."),
+}
+for _k, (_t, _h, _d) in RUBRIK_SEO.items():
+    SEO_OVERRIDES[f"rubrik/{_k}.html"] = (_t, _d)
+SEO_OVERRIDES.update({
+    "news.html": ("HR aktuell: alle News aus dem Personalwesen Schweiz · HR Radar",
+                  "HR aktuell: alle News aus dem Schweizer Personalwesen an einem Ort. Arbeitsrecht und Urteile, Gesetze, Lohn, Arbeitsmarkt, Gesundheit und HR-Tech, täglich neu."),
+    "aenderungen.html": ("Fristenkalender HR 2026/2027: Inkrafttreten und Fristen",
+                         "Fristenkalender für HR und Unternehmen: alle Inkrafttreten, Fristen und Stichtage 2026/2027 in der Schweiz, nach Monat geordnet, zum Drucken und als Kalender-Abo."),
+    "karriere.html": ("HR-Weiterbildung und HR-Jobs Schweiz: Karriere im HR",
+                      "Karriere im HR in der Schweiz: HR-Weiterbildung vom HR-Assistenten über den eidg. Fachausweis bis zum Diplom und MAS, Bundesbeiträge und aktuelle HR-Jobs."),
+    "stellen.html": ("HR-Jobs Schweiz: aktuelle HR-Stellen · HR Radar",
+                     "Aktuelle HR-Jobs in der Schweiz: HR Business Partner, HR-Leitung, Payroll, Recruiting und People & Culture, direkt von den Karriereseiten der Arbeitgeber."),
+    "vorlagen/index.html": ("HR-Vorlagen kostenlos: Kündigung, Verwarnung (Word, PDF)",
+                            "Kostenlose HR-Vorlagen für die Schweiz als Word und PDF: Kündigung, Verwarnung, Freistellung, Arbeitsbestätigung, Aufhebungsvereinbarung und Gesprächsleitfaden."),
+    "hintergrund.html": ("Arbeitsrecht und HR erklärt: Hintergrund und Analysen · HR Radar",
+                         "Ausführliche Hintergrundartikel zu Arbeitsrecht, HR-Praxis und Legal in der Schweiz: Rechtslage, Rechtsprechung, Praxisbeispiele, typische Fehler und Checklisten."),
+    "newsletter.html": ("HR-Newsletter Schweiz kostenlos: jeden Dienstag · HR Radar",
+                        "Kostenloser HR-Newsletter für die Schweiz: jeden Dienstag die wichtigsten News zu Arbeitsrecht, Lohn, Gesetzen und HR-Praxis, nur aus den Themen, die Sie wählen."),
+})
 SEO_OVERRIDES["woche/index.html"] = ("Wochenrückblicke: die HR-Woche in der Schweiz · HR Radar",
                                      "Jeden Freitag der Wochenrückblick von HR Radar: die wichtigsten Urteile, Gesetzesänderungen und HR-News der Woche, kurz eingeordnet.")
 
@@ -652,7 +693,7 @@ def build_news():
             tags[t] = tags.get(t, 0) + 1
     tag_html = "".join(f'<a class="topic" href="suche.html#{e(t)}">{e(t)}<span>{n}</span></a>' for t, n in sorted(tags.items(), key=lambda x: (-x[1], x[0]))[:18])
     body = f"""<section class="hero"><div class="wrap">
-  <div class="today"><span class="hand">Neu auf dem Radar</span><h1 class="today-h1">Alle HR-News</h1><span class="today-date">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</span></div>
+  <div class="today"><span class="hand">Neu auf dem Radar</span><h1 class="today-h1">HR aktuell: alle News</h1><span class="today-date">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</span></div>
   <div class="hero-grid">
     <article class="lead-story" style="{cat_style(lead['category'])}">
       <a class="card-link" href="artikel/{lead['id']}.html" tabindex="-1" aria-hidden="true"></a>
@@ -699,6 +740,11 @@ def build_home():
         for i, a in enumerate(news))
     calc_html = "".join(f'<li>{e(t)}</li>' for k, t, _, c in tools.RECHNER)
     n_bg = len(background_articles())
+    up_html = "".join(f'<li><time datetime="{d}">{d_short(d)}</time>{e(l if len(l) <= 60 else l[:60].rsplit(" ", 1)[0] + " …")}</li>' for d, l in upcoming_list()[:2])
+    kz = DATA.get("kennzahlen") or {}
+    pick = ("AHV-Minimalrente / Monat", "BVG-Eintrittsschwelle", "Säule 3a mit PK")
+    kz_rows = [r for r in kz.get("rows", []) if r["label"] in pick][:3]
+    kz_html = "".join(f'<li><span>{e(r["label"].replace(" / Monat", ""))}</span><b>{e(r["neu"])}</b></li>' for r in kz_rows)
     try:
         vl = json.load(open(os.path.join(ROOT, "data", "vorlagen.json"), encoding="utf-8"))["vorlagen"]
     except Exception:
@@ -709,13 +755,14 @@ def build_home():
         return f'''<a class="hf-tile" href="{href}" style="{cat_style(accent)}"><span class="hf-kicker">{kicker}</span><h3>{title}</h3><p>{text}</p>{extra}<span class="more">Öffnen</span></a>'''
 
     tiles = "".join([
-        tile("aenderungen.html", "Zeitleiste", "Das ändert sich", "Alle kommenden Inkrafttreten, Fristen und Stichtage für HR, nach Monat geordnet und als Kalender zum Abonnieren.", "", "gesetze"),
-        tile("rechner/index.html", "Werkzeuge", "Rechner", "Fristen und Ansprüche in Sekunden berechnen, mit Gesetzesgrundlage.",
-             f'<ul class="hf-list">{calc_html}</ul>', "lohn"),
-        tile("vorlagen/index.html", "Downloads", "Vorlagen", f"{len(vl) or 'Kostenlose'} Mustervorlagen und Leitfäden für den HR-Alltag, als Word und PDF.", f'<ul class="hf-list">{vor_html}</ul>' if vor_html else "", "praxis"),
-        tile("karriere.html", "Karriere", "Stellen und Weiterbildung", "Offene HR-Stellen in der Schweiz und alle Wege der HR-Weiterbildung bis zur HR-Leitung.", "", "arbeitsmarkt"),
-        tile("hintergrund.html", "Vertiefung", "Hintergrund", f"Ausführliche Beiträge zu Themen mit Tiefgang, vom Herausgeber geprüft. {n_bg} Artikel.", "", "arbeitsrecht"),
-        tile("thema/index.html", "Nachschlagen", "Themen von A bis Z", "Kündigung, Lohnfortzahlung, Sozialversicherungen und mehr: das Wichtigste pro Thema, laufend aktualisiert.", "", "digital"),
+        tile("aenderungen.html", "Fristenkalender", "Das ändert sich", "Inkrafttreten, Fristen und Stichtage für HR, nach Monat geordnet.",
+             f'<ul class="hf-list hf-dates">{up_html}</ul>' if up_html else "", "gesetze"),
+        tile("thema/sozialversicherungen-lohn.html", "Zum Nachschlagen", e(kz.get("title", "Kennzahlen")).replace("Kennzahlen ab 1. Januar", "Kennzahlen"),
+             "AHV, BVG, Säule 3a und UVG: alle Werte, bisher und neu.", f'<ul class="hf-list hf-kv">{kz_html}</ul>' if kz_html else "", "lohn"),
+        tile("rechner/index.html", "Werkzeuge", "Rechner", "Kündigungs- und Sperrfrist, Lohnfortzahlung, Ferien pro rata und BVG in Sekunden berechnet.", "", "arbeitsrecht"),
+        tile("vorlagen/index.html", "Downloads", "HR-Vorlagen", f"{len(vl) or 'Kostenlose'} Muster und Leitfäden als Word und PDF, von der Kündigung bis zur Arbeitsbestätigung.", "", "praxis"),
+        tile("karriere.html", "Karriere", "Stellen und Weiterbildung", "HR-Jobs in der Schweiz und alle Wege der HR-Weiterbildung bis zur HR-Leitung.", "", "arbeitsmarkt"),
+        tile("thema/index.html", "Nachschlagen", "Themen von A bis Z", "Kündigung, Lohnfortzahlung, Arbeitszeugnis und mehr: das Wichtigste pro Thema.", "", "digital"),
     ])
     body = f"""<section class="home-hero"><div class="wrap">
   <span class="hand">Die Newsplattform für HR in der Schweiz</span>
@@ -726,10 +773,6 @@ def build_home():
 <section class="home-news"><div class="wrap">
   <div class="block-head"><div><span class="hand">Neu auf dem Radar</span><h2>Die neusten News</h2><p class="hn-sub">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div><a class="more-link" href="news.html">Alle News →</a></div>
   <div class="hn-grid">{news_html}</div>
-</div></section>
-<section class="block band home-glance"><div class="wrap">
-  <div class="block-head"><div><span class="hand">Zum Nachschlagen</span><h2>Auf einen Blick</h2></div><a class="see-all" href="aenderungen.html">Alle Änderungen</a></div>
-  <div class="two">{kennzahlen_panel()}{termine_panel(5)}</div>
 </div></section>
 <section class="home-features"><div class="wrap">
   <div class="block-head"><div><span class="hand">Mehr auf HR Radar</span><h2>Alles für den HR-Alltag</h2></div></div>
@@ -978,7 +1021,7 @@ def build_category(k):
     items = by_cat(k)
     body = f"""<section class="cat-hero" style="{cat_style(k)}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS[k]}</span>
-  <div><span class="hand">Rubrik</span><h1>{e(CATS[k][0])}</h1><p class="lead">{e(CATS[k][2])}</p><p class="count">{len(items)} Beiträge</p></div>
+  <div><span class="hand">Rubrik {e(CATS[k][1])}</span><h1>{e(RUBRIK_SEO.get(k, (0, CATS[k][0]))[1])}</h1><p class="lead">{e(CATS[k][2])}</p><p class="count">{len(items)} Beiträge</p></div>
 </div></section>
 <section class="block"><div class="wrap"><h2 class="sr-only">Alle Beiträge der Rubrik</h2><div class="grid">{"".join(card(a, up) for a in items) or '<p class="empty">Noch keine Beiträge in dieser Rubrik. Schauen Sie bald wieder vorbei.</p>'}</div></div></section>"""
     url = f"{SITE_URL}rubrik/{k}.html"
@@ -1119,7 +1162,7 @@ def build_changes():
         blocks += f'<section class="chg-month"><h2 class="hand">{MONTHS[int(m) - 1]} {y}</h2><ul class="chg-list">{rows}</ul></section>'
     body = f"""<section class="cat-hero chg-hero"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS['gesetze']}</span>
-  <div><span class="hand">Zeitleiste</span><h1>Das ändert sich</h1><p class="lead">Alle kommenden Inkrafttreten, Fristen und Termine für HR auf einen Blick, nach Monat geordnet. Zum Ausdrucken für Lohnbuchhaltung und Geschäftsleitung.</p>
+  <div><span class="hand">Fristenkalender</span><h1>Das ändert sich: Fristen und Inkrafttreten</h1><p class="lead">Alle kommenden Inkrafttreten, Fristen und Termine für HR auf einen Blick, nach Monat geordnet. Zum Ausdrucken für Lohnbuchhaltung und Geschäftsleitung.</p>
   <div class="btn-row no-print"><button class="btn" id="print-btn" type="button">Seite drucken</button><a class="btn ghost" href="rubrik/gesetze.html">Alle Gesetzesbeiträge</a></div></div>
 </div></section>
 <div class="narrow page">{cal_subscribe_box()}{blocks or '<p class="empty">Aktuell sind keine kommenden Änderungen erfasst.</p>'}
@@ -1346,7 +1389,7 @@ def build_newsletter():
     archive = f'<h2>Bisherige Ausgaben</h2>{archive_rows}' if archive_rows else ""
     body = f"""<div class="narrow page">
 <span class="eyebrow"><span class="pill">Newsletter</span>jeden Dienstag</span>
-<h1>Ihr persönlicher HR Radar</h1>
+<h1>Der kostenlose HR-Newsletter</h1>
 <p class="lead">Jeden Dienstagmorgen die wichtigsten HR-News der Woche: kompakt, mit Link zu jedem Beitrag und nur aus den Rubriken, die Sie wählen. Bei Entscheiden mit grosser Tragweite auf Wunsch sofort eine Eilmeldung.</p>
 {notice}
 <p class="nl-gift"><b>Dankeschön:</b> Nach der Bestätigung erhalten Sie die Jahreswechsel-Checkliste 2027 für HR und Legal als PDF, zum Ausdrucken und Abhaken.</p>

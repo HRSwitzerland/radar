@@ -100,7 +100,7 @@ def build_vorlagen():
              + tc(f"{up}feiertage.html", "praxis", "Feiertage 2027 nach Kanton", "Alle Feiertage und die Arbeitstage 2027 in den 26 Kantonen.", "Öffnen")
              + tc(f"{up}familienzulagen.html", "lohn", "Familienzulagen nach Kanton", "Kinder-, Ausbildungs- und Geburtszulagen und FAK-Beiträge.", "Öffnen")
              + tc(f"{up}rechner/index.html", "lohn", "Rechner", "Kündigungsfrist, Ferien, Lohnfortzahlung und mehr.", "Öffnen"))
-    body = hero("praxis", "Muster", "Vorlagen und Hilfen für HR", "Kostenlose Mustervorlagen für den HR-Alltag in der Schweiz, als Word-Datei zum Anpassen und als PDF, mit Hinweisen, worauf Sie achten müssen. Dazu Leitentscheide, Feiertage und Familienzulagen nach Kanton.",
+    body = hero("praxis", "Muster", "HR-Vorlagen und Muster", "Kostenlose Mustervorlagen für den HR-Alltag in der Schweiz, als Word-Datei zum Anpassen und als PDF, mit Hinweisen, worauf Sie achten müssen. Dazu Leitentscheide, Feiertage und Familienzulagen nach Kanton.",
                 (1, [("Aktuell", "index.html")])) + f"""
 <section class="block"><div class="wrap">{gewaehr("Mustervorlagen decken nicht jeden Fall ab; prüfen Sie Arbeitsvertrag, Reglemente und GAV.")}<h2>Mustervorlagen als Word und PDF</h2><div class="tool-grid">{cards}</div>
 <h2>Weitere Hilfen</h2><div class="tool-grid">{extra}</div></div></section>"""
