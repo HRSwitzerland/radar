@@ -12,6 +12,78 @@
   "updated": "2026-12-01",
   "articles": [
     {
+      "id": "status-s-arbeitsmarkt-staenderat-2026",
+      "published": "2026-12-01",
+      "date": "2026-12-01",
+      "category": "gesetze",
+      "tags": [
+        "Status S",
+        "Arbeitsbewilligung",
+        "Fachkräfte",
+        "Berufsbildung",
+        "Migration"
+      ],
+      "title": "Status S und Fachkräfte: Ständerat erleichtert Kantonswechsel und Zulassung nach Schweizer Ausbildung",
+      "teaser": "Der Ständerat hat der Vorlage zum leichteren Arbeitsmarktzugang für Schutzsuchende und in der Schweiz ausgebildete Drittstaatsangehörige zugestimmt. Was sich für Arbeitgeber ändert und was schon heute gilt.",
+      "summary": "Der Ständerat hat am 1. Dezember 2026 die Änderung des Ausländer- und Integrationsgesetzes (26.045) mit 42 zu 1 Stimmen angenommen. Erwerbstätige mit Schutzstatus S sollen unter Bedingungen den Kanton wechseln dürfen, Arbeitslose müssen sich bei der öffentlichen Arbeitsvermittlung anmelden. Drittstaatsangehörige mit einer höheren Berufsbildung oder einem Postdoc in der Schweiz sollen leichter zugelassen werden; hier hat der Ständerat die Voraussetzungen präzisiert, deshalb geht die Vorlage zurück an den Nationalrat. Bereits seit Dezember 2025 genügt für die Anstellung von Personen mit Status S eine Meldung statt einer Bewilligung.",
+      "sections": [
+        {
+          "h": "Was der Ständerat beschlossen hat",
+          "p": "Die Vorlage geht auf eine Botschaft zurück, die der Bundesrat am 27. Mai 2026 verabschiedet hat. Der Nationalrat stimmte ihr am 30. September 2026 mit 128 zu 65 Stimmen zu, nun hat auch der Ständerat Ja gesagt, laut Keystone-SDA mit 42 zu 1 Stimmen. Kern ist ein Anspruch auf Kantonswechsel für Erwerbstätige mit Schutzstatus S, sofern sie nicht von der Sozialhilfe abhängig sind und entweder seit mindestens zwölf Monaten an der Stelle arbeiten oder der Verbleib im bisherigen Kanton wegen Arbeitsweg oder Arbeitszeiten nicht zumutbar ist. Stellensuchende mit Status S müssen sich künftig bei der öffentlichen Arbeitsvermittlung anmelden. Beides gilt laut Bund bereits heute für vorläufig aufgenommene Personen."
+        },
+        {
+          "h": "Zulassung nach höherer Berufsbildung oder Postdoc",
+          "p": "Der zweite Teil betrifft Fachkräfte aus Drittstaaten, die in der Schweiz eine höhere Berufsbildung abgeschlossen oder als Postdoc mit Arbeitsvertrag gearbeitet haben. Sie sollen leichter zugelassen werden, wenn ihre Tätigkeit von hohem wissenschaftlichem oder wirtschaftlichem Interesse ist, und nach der Ausbildung sechs Monate Zeit für die Stellensuche erhalten, wie es heute schon für Absolventinnen und Absolventen von Schweizer Hochschulen gilt. Der Ständerat verlangt zusätzlich, dass der Abschluss der höheren Berufsbildung in der Schweiz erworben und anerkannt ist und dass Postdocs mindestens zwei Jahre in dieser Funktion tätig waren. Gemäss Kommissionssprecher bleiben die Höchstzahlen für Drittstaatsangehörige bestehen; diese würden in der Regel nicht ausgeschöpft."
+        },
+        {
+          "h": "Die Argumente beider Seiten",
+          "p": "Befürworter sehen in der Vorlage einen Beitrag gegen den Fachkräftemangel und gegen die Abhängigkeit von der Sozialhilfe: Wer arbeitet, soll nicht an einer Stelle scheitern, die im Nachbarkanton liegt. Der Bundesrat betonte im Nationalrat, die Regeln gälten für anerkannte Flüchtlinge und vorläufig Aufgenommene bereits und führten nicht zu zusätzlicher Migration. Die SVP lehnt die Vorlage ab; sie sieht darin einen Schritt vom vorübergehenden Schutz hin zu einem Bleiberecht. Im Ständerat wurde zudem befürchtet, der Weg über die höhere Berufsbildung könne missbraucht werden und Bildungsinstitutionen unter Druck setzen. Das Staatssekretariat für Migration rechnet laut Bundesrat mit einer Zunahme der Gesuche im zweistelligen Bereich pro Jahr."
+        },
+        {
+          "h": "Was für Arbeitgeber schon heute gilt",
+          "p": "Unabhängig von der neuen Vorlage hat der Bundesrat die Anstellung von Personen mit Status S bereits vereinfacht: Seit der Verordnungsänderung, die am 1. Dezember 2025 in Kraft trat, braucht es keine Arbeitsbewilligung mehr, sondern eine Meldung an die kantonale Behörde, etwa über EasyGov.swiss. Nach der Meldung kann die Arbeit ohne Wartezeit beginnen. Die neuen Gesetzesbestimmungen gelten dagegen noch nicht: Der Nationalrat muss sich zur verbliebenen Differenz äussern, danach folgen die Schlussabstimmung und die Referendumsfrist. Das Inkrafttreten legt später der Bundesrat fest."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Für die Anstellung von Personen mit Status S genügt heute eine Meldung bei der kantonalen Behörde oder über EasyGov.swiss; prüfen Sie, ob Ihre Onboarding-Prozesse noch mit der alten Bewilligungspflicht rechnen.",
+        "Das heisst für HR: Der geplante Anspruch auf Kantonswechsel erweitert den Rekrutierungsradius, etwa für Stellen mit Schichtarbeit oder langen Arbeitswegen. Bis zum Inkrafttreten gelten die bisherigen kantonalen Regeln.",
+        "Das heisst für HR: Wer Absolventinnen und Absolventen einer höheren Fachschule oder Postdocs aus Drittstaaten beschäftigt, sollte die weitere Beratung verfolgen; die erleichterte Zulassung ist an ein hohes wissenschaftliches oder wirtschaftliches Interesse geknüpft.",
+        "Das heisst für HR: Bei Status S gilt wie bei allen Anstellungen die Einhaltung der üblichen Lohn- und Arbeitsbedingungen; im Zweifel beim kantonalen Migrationsamt nachfragen."
+      ],
+      "refs": [
+        "26.045",
+        "AIG",
+        "AsylG",
+        "VZAE"
+      ],
+      "sources": [
+        {
+          "label": "nau.ch / Keystone-SDA: Parlament gewährt Personen mit Status S leichteren Jobmarkt-Zugang, 01.12.2026",
+          "url": "https://www.nau.ch/politik/bundeshaus/parlament-gewahrt-personen-mit-status-s-leichteren-jobmarkt-zugang-67209266"
+        },
+        {
+          "label": "Parlamentsdienste: Personen mit Status S sollen leichteren Zugang zum Jobmarkt kriegen (Nationalrat), 30.09.2026",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20260930193548585194158159026_bsd170.aspx"
+        },
+        {
+          "label": "cash.ch / AWP: Personen mit Status S sollen leichteren Zugang zum Jobmarkt kriegen, 30.09.2026",
+          "url": "https://www.cash.ch/news/personen-mit-status-s-sollen-leichteren-zugang-zum-jobmarkt-kriegen-973181"
+        },
+        {
+          "label": "EJPD: Botschaft zum leichteren Arbeitsmarktzugang, 27.05.2026",
+          "url": "https://www.ejpd.admin.ch/de/newnsb/CoWK1pRQ0MgU"
+        },
+        {
+          "label": "EJPD: Bundesrat fördert die Erwerbstätigkeit von Personen mit Schutzstatus S (Meldepflicht), 22.10.2025",
+          "url": "https://www.ejpd.admin.ch/de/newnsb/O1q31tESAJVk"
+        },
+        {
+          "label": "Schweizerischer Arbeitgeberverband: Meldepflicht anstelle Bewilligungspflicht, 22.10.2025",
+          "url": "https://www.arbeitgeber.ch/arbeitsmarkt/schutzstatus-s-die-arbeitgeber-begruessen-meldepflicht-anstelle-bewilligungspflicht/"
+        }
+      ]
+    },
+    {
       "id": "4a-31-2026-rachekuendigung-sicherheitsmaengel",
       "published": "2026-12-01",
       "date": "2026-09-08",
