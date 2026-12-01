@@ -1,0 +1,11 @@
+{
+ "id": "test-design-aufgeraeumt-2026-12-01",
+ "type": "test",
+ "test_to": [
+  "marc.born84@gmail.com"
+ ],
+ "subject": "[TEST] HR Radar Newsletter im aufgeräumten Design",
+ "preheader": "Testversand mit allen Rubriken. Geht nur an marc.born84@gmail.com.",
+ "date": "2026-12-01",
+ "brevo_campaign_id": 12
+}
