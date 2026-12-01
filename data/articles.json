@@ -12,6 +12,72 @@
   "updated": "2026-12-01",
   "articles": [
     {
+      "id": "designwerk-stellenabbau-massenentlassung-winterthur",
+      "published": "2026-12-01",
+      "date": "2026-12-01",
+      "category": "arbeitsmarkt",
+      "tags": [
+        "Stellenabbau",
+        "Massenentlassung",
+        "Konsultationsverfahren",
+        "Sozialplan"
+      ],
+      "title": "Stellenabbau bei Designwerk: Volvo-Tochter streicht 127 von 180 Stellen, was bei einer Massenentlassung gilt",
+      "teaser": "Der Elektro-Lastwagenbauer aus Winterthur und Seuzach baut mehr als zwei Drittel der Belegschaft ab. Der Fall zeigt, welche Schritte das Obligationenrecht bei einer Massenentlassung verlangt und wo die Grenze zur Sozialplanpflicht liegt.",
+      "summary": "Designwerk Technologies, eine Tochter der Volvo Group, streicht nach einem abgeschlossenen Konsultationsverfahren 127 von 180 Stellen an den Standorten Winterthur und Seuzach. Grund ist der Entscheid von Volvo, die Entwicklung von Elektro-Lastwagen auf eine einzige Plattform zu bündeln. Die verbleibenden gut 50 Mitarbeitenden sollen in die Organisation von Volvo Trucks integriert werden. Für HR ist der Fall ein Lehrstück zu Konsultation, Meldung ans kantonale Arbeitsamt und der Frage, ab wann ein Sozialplan Pflicht ist.",
+      "sections": [
+        {
+          "h": "Was Designwerk bekannt gegeben hat",
+          "p": "Wie 20 Minuten, Blick und das Fachportal electrive am 1. Dezember berichteten, fallen beim Schweizer Elektro-Lastwagenhersteller 127 von 180 Arbeitsplätzen weg, betroffen sind beide Zürcher Standorte. Die Personalchefin hat die Zahl gegenüber den Medien bestätigt. Hintergrund ist ein Strategiewechsel der Muttergesellschaft: Volvo will künftige E-Lastwagen auf einer konzerneigenen Plattform entwickeln, die eigenständige Fahrzeugplattform von Designwerk wird deshalb nicht weitergeführt. Volvo war 2021 mit 60 Prozent eingestiegen und hatte 2024 die restlichen Anteile übernommen. Weitere Stellenstreichungen sind laut dem Unternehmen derzeit nicht vorgesehen."
+        },
+        {
+          "h": "Ablauf: Konsultation, Meldung, Kündigungen",
+          "p": "Laut Blick wurden die Mitarbeitenden am 11. November über die Eröffnung des Konsultationsverfahrens informiert, das Verfahren wurde am 24. November abgeschlossen und das Amt für Arbeit des Kantons Zürich am 25. November über die Massenentlassung informiert. Das entspricht der gesetzlichen Reihenfolge: Zuerst sind die Arbeitnehmenden oder ihre Vertretung zu konsultieren (Art. 335f OR), danach ist die beabsichtigte Massenentlassung dem kantonalen Arbeitsamt schriftlich mit dem Ergebnis der Konsultation anzuzeigen (Art. 335g OR). Wann die einzelnen Kündigungen ausgesprochen werden, hat das Unternehmen offengelassen; die Betroffenen sollen direkt über ihre individuellen Fristen informiert werden. Unter den Angestellten herrsche entsprechend grosse Unsicherheit, berichten die Medien."
+        },
+        {
+          "h": "Sozialplan: Pflicht erst ab 250 Beschäftigten",
+          "p": "Ein Sozialplan wird in den Berichten nicht erwähnt; bluewin schreibt von finanziellen Unterstützungspaketen, die über die gesetzlichen Vorgaben hinausgehen, und von angebotenen Stellen im Volvo-Konzern. Eine gesetzliche Pflicht, über einen Sozialplan zu verhandeln, besteht nach Art. 335i OR erst, wenn ein Arbeitgeber üblicherweise mindestens 250 Personen beschäftigt und innerhalb von 30 Tagen mindestens 30 Kündigungen aussprechen will. Bei einem Betrieb mit 180 Mitarbeitenden greift diese Pflicht nach den genannten Zahlen nicht, eine Massenentlassung im Sinne von Art. 335d OR liegt dagegen klar vor. Freiwillige Leistungen wie Abfindungen, Outplacement oder interne Vermittlung bleiben möglich und prägen, wie ein Abbau intern und extern wahrgenommen wird."
+        },
+        {
+          "h": "Was der Fall für andere Unternehmen zeigt",
+          "p": "Konzernentscheide im Ausland lösen in Schweizer Tochtergesellschaften oft kurzfristig Abbauprojekte aus; die Pflichten nach Obligationenrecht treffen aber die Schweizer Arbeitgeberin. Wer die Konsultation unterlässt oder nur pro forma durchführt, riskiert, dass Kündigungen als missbräuchlich gelten, mit einer Entschädigung von bis zu zwei Monatslöhnen pro Person (Art. 336 Abs. 2 lit. c und Art. 336a Abs. 3 OR). Zudem endet ein Arbeitsverhältnis, das im Rahmen einer Massenentlassung gekündigt wird, frühestens 30 Tage nach der Anzeige beim Arbeitsamt (Art. 335g Abs. 4 OR). Unser Leitfaden «Massenentlassung Schritt für Schritt» vom 29. November beschreibt das Verfahren im Detail."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Bei absehbaren Konzernentscheiden früh prüfen, ob die Schwellen von Art. 335d OR erreicht werden, und den Zeitplan für Konsultation und Meldung ans Arbeitsamt vor der ersten Information planen.",
+        "Die Konsultation muss ergebnisoffen sein: Gründe, Zahl der Betroffenen, Zeitraum und Kriterien schriftlich mitteilen und Vorschläge der Mitarbeitenden dokumentiert beantworten.",
+        "Keine Kündigung vor Abschluss der Konsultation aussprechen und die 30-Tage-Frist ab Anzeige beim Arbeitsamt in die Austrittsdaten einrechnen.",
+        "Auch ohne Sozialplanpflicht Unsicherheit reduzieren: klarer Zeitplan, früh kommunizierte Fristen, interne Stellenangebote und Unterstützung bei der Stellensuche."
+      ],
+      "refs": [
+        "Art. 335d–335k OR",
+        "Art. 336 Abs. 2 lit. c OR",
+        "Art. 336a Abs. 3 OR"
+      ],
+      "sources": [
+        {
+          "label": "Blick: Winterthurer Volvo-Tochter Designwerk streicht 127 von 180 Jobs (1.12.2026)",
+          "url": "https://www.blick.ch/wirtschaft/winterthurer-volvo-tochter-designwerk-streicht-127-von-180-jobs/3j9tmkk"
+        },
+        {
+          "label": "bluewin: 127 von 180 Stellen weg (1.12.2026)",
+          "url": "https://www.bluewin.ch/de/news/wirtschaft/127-von-180-stellen-weg-schweizer-lastwagenbauer-baut-massiv-ab-li.3693836"
+        },
+        {
+          "label": "electrive: Volvo-Tochter Designwerk entlässt zwei Drittel ihrer Belegschaft (1.12.2026)",
+          "url": "https://www.electrive.net/2026/12/01/volvo-tochter-designwerk-entlaesst-zweidrittel-ihrer-belegschaft/"
+        },
+        {
+          "label": "20 Minuten: Designwerk streicht 127 von 180 Stellen in Winterthur und Seuzach",
+          "url": "https://www.20min.ch/story/lastwagenbauer-winterthurer-volvo-tochter-streicht-127-von-180-stellen-103676667"
+        },
+        {
+          "label": "Fedlex: Obligationenrecht (SR 220), Art. 335d ff.",
+          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+        }
+      ]
+    },
+    {
       "id": "status-s-arbeitsmarkt-staenderat-2026",
       "published": "2026-12-01",
       "date": "2026-12-01",
