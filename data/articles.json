@@ -9,8 +9,138 @@
     "support_url": "https://buymeacoffee.com/hrradar",
     "goatcounter": "hrradar"
   },
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "articles": [
+    {
+      "id": "4a-31-2026-rachekuendigung-sicherheitsmaengel",
+      "published": "2026-12-01",
+      "date": "2026-09-08",
+      "category": "arbeitsrecht",
+      "featured": true,
+      "tags": [
+        "Kündigung",
+        "Missbräuchliche Kündigung",
+        "Rachekündigung",
+        "Arbeitssicherheit",
+        "Konflikt"
+      ],
+      "title": "BGer 4A_31/2026: Kündigung nach Hinweisen auf Sicherheitsmängel ist nicht automatisch Rache",
+      "teaser": "Ein Mechaniker kritisierte Sicherheitsmängel und wurde nach Konflikten mit Vorgesetzten entlassen. Das Bundesgericht bestätigt: Ohne nachgewiesenen Zusammenhang liegt keine Rachekündigung vor. Für HR steckt im Fall trotzdem eine Warnung.",
+      "summary": "Mit Urteil 4A_31/2026 vom 8. September 2026 hat das Bundesgericht die Beschwerde eines Mechanikers gegen ein Genfer Urteil im vereinfachten Verfahren abgewiesen. Er hatte geltend gemacht, er sei wegen seiner Kritik an Sicherheitsmängeln entlassen worden, und eine Entschädigung von rund vier Monatslöhnen verlangt. Die kantonalen Gerichte sahen den wahren Grund im gestörten Arbeitsverhältnis, eine frühere konkrete Sicherheitsmeldung war nicht bewiesen. Das Bundesgericht prüfte die Beweiswürdigung nur auf Willkür und fand keine.",
+      "sections": [
+        {
+          "h": "Der Fall: Kritik, Konflikte und zwei Vermittlungsgespräche",
+          "p": "Der Arbeitnehmer war seit 2018 als Mechaniker in einem Generalunternehmen tätig und übernahm zusätzlich Arbeiten an elektrischen Anlagen. Mit seinen Vorgesetzten geriet er wiederholt aneinander; im März und April 2022 fanden deshalb zwei Vermittlungsgespräche statt. Im Mai 2022 kündigte die Arbeitgeberin ordentlich und begründete dies mit aggressivem Verhalten, missachteten Weisungen und eigenmächtig erstellten Tagesberichten. Seine fachliche Arbeit war unbestritten. Der Mechaniker sah den eigentlichen Grund in seinen Hinweisen auf Sicherheitsprobleme, etwa bei der Lagerung chemischer Produkte, und klagte wegen missbräuchlicher Kündigung."
+        },
+        {
+          "h": "Warum die Gerichte keine Rachekündigung sahen",
+          "p": "Eine Rachekündigung nach Art. 336 Abs. 1 lit. d OR liegt vor, wenn die Kündigung erfolgt, weil jemand nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht. Das verpönte Motiv muss nicht das einzige sein, aber ohne es wäre nicht gekündigt worden. Die Genfer Gerichte anerkannten zwar, dass es im Betrieb tatsächlich Sicherheitsmängel gab, konnten aber keine konkrete Beanstandung des Mechanikers vor der Kündigung feststellen. Ein gefährlicher Vorfall an einer Starkstromleitung ereignete sich erst vier Tage nach der Kündigung und konnte sie deshalb nicht ausgelöst haben. Allgemeine Kritik an Organisation und Vorgesetzten werteten sie nicht als Geltendmachung eines Anspruchs; massgeblich sei der Konflikt gewesen, der die Zusammenarbeit belastete."
+        },
+        {
+          "h": "Bundesgericht: Eigene Sachverhaltsversion genügt nicht",
+          "p": "Vor Bundesgericht stellte der Arbeitnehmer vor allem seine eigene Sicht der Ereignisse dar, ohne aufzuzeigen, weshalb die Feststellungen der Vorinstanz willkürlich sein sollten. Das reicht nicht, denn das Bundesgericht ist an den festgestellten Sachverhalt grundsätzlich gebunden. Auch einen Widerspruch zwischen Kündigungsschreiben und Zeugenaussagen sah es nicht. Die Beschwerde wurde als offensichtlich unbegründet abgewiesen, soweit darauf einzutreten war. Das Urteil bringt damit keine neue Rechtsprechung, zeigt aber, wie stark solche Fälle an Beweisen und Chronologie hängen."
+        },
+        {
+          "h": "Die Warnung für Arbeitgeber",
+          "p": "Der Fall ging für die Arbeitgeberin gut aus, weil die Reihenfolge der Ereignisse für sie sprach. Wer Sicherheitsmängel meldet, kann jedoch geschützt sein, auch ohne einen eigenen vertraglichen Anspruch zu verfolgen: Arbeitnehmende sind nach Unfallversicherungsrecht sogar verpflichtet, Mängel zu melden (Art. 82 UVG, Art. 11 VUV). Fachkommentare zum Urteil weisen darauf hin, dass ein Konflikt, der gerade aus berechtigten Hinweisen entstanden ist, eine Kündigung nicht ohne Weiteres rechtfertigt. Nach der Rechtsprechung zur Konfliktkündigung muss der Arbeitgeber zudem zuerst zumutbare Massnahmen zur Entschärfung treffen (BGE 125 III 70, BGE 132 III 115). Eine Vermittlung, die nur das Verhalten anspricht und die gemeldeten Risiken ausklammert, ist dafür ein schwaches Argument."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Hinweise auf Sicherheitsmängel sachlich und getrennt vom Verhalten der meldenden Person abklären und das Ergebnis schriftlich festhalten.",
+        "Das heisst für HR: Vor einer Kündigung in einem Konfliktfall dokumentieren, welche Massnahmen zur Entschärfung getroffen wurden (Gespräche, Vermittlung, Klärung der Sachfragen), und dabei auch die inhaltlichen Anliegen behandeln.",
+        "Das heisst für HR: Die Chronologie prüfen: Liegen Meldungen kurz vor der Kündigung, steigt das Risiko, dass ein Gericht einen Zusammenhang annimmt. Die Kündigungsgründe müssen konkret und belegbar sein.",
+        "Das heisst für HR: Bei Missbräuchlichkeit drohen bis zu sechs Monatslöhne Entschädigung (Art. 336a OR); eine saubere Dokumentation ist der beste Schutz."
+      ],
+      "refs": [
+        "BGer 4A_31/2026 vom 8.9.2026",
+        "Art. 336 Abs. 1 lit. d OR",
+        "Art. 336a OR",
+        "Art. 328 OR",
+        "Art. 82 UVG",
+        "Art. 11 VUV",
+        "BGE 125 III 70",
+        "BGE 132 III 115"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 4A_31/2026 vom 8. September 2026",
+          "url": "https://bgex.ch/bger/4a_31-2026"
+        },
+        {
+          "label": "Arbeitsrecht-Aktuell: Kündigung nach Meldung von Sicherheitsmängeln, 28.11.2026",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/11/28/kuendigung-nach-meldung-von-sicherheitsmaengeln-rachekuendigung-oder-konfliktkuendigung/"
+        },
+        {
+          "label": "Fedlex: Obligationenrecht (Art. 336 ff. OR)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+        },
+        {
+          "label": "Fedlex: Unfallversicherungsgesetz (Art. 82 UVG)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1982/1676_1676_1676/de"
+        }
+      ]
+    },
+    {
+      "id": "1c-6-2026-kuendigung-krankheit-wiedereingliederung",
+      "published": "2026-12-01",
+      "date": "2026-10-06",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Kündigung",
+        "Krankheit",
+        "Wiedereingliederung",
+        "Öffentliches Personalrecht",
+        "Mobbing"
+      ],
+      "title": "BGer 1C_6/2026: Kündigung wegen Krankheit, wie weit die Pflicht zur Wiedereingliederung geht",
+      "teaser": "Ein Spital suchte jahrelang Ersatzstellen für einen kranken Mitarbeiter und kündigte schliesslich. Das Bundesgericht schützt die Kündigung: Gefragt sind ernsthafte Bemühungen, nicht ein garantierter Erfolg.",
+      "summary": "Im Urteil 1C_6/2026 vom 6. Oktober 2026 hat das Bundesgericht die Kündigung eines langjährigen Spitalangestellten der Genfer Universitätsspitäler bestätigt. Er konnte ab 2018 nicht mehr im Operationsbereich arbeiten, erhielt über Jahre befristete Ersatzeinsätze und war ab Juni 2024 voll arbeitsunfähig. Die Wiedereingliederungspflicht verlangt ernsthafte Bemühungen, aber weder Erfolg noch eine neu geschaffene Stelle, und der Mitarbeitende muss mitwirken. Der Fall betrifft öffentliches Personalrecht, die Leitlinien sind aber auch für private Arbeitgeber nützlich.",
+      "sections": [
+        {
+          "h": "Der Fall: Jahre der Suche nach einer passenden Stelle",
+          "p": "Der Mitarbeiter war seit 2009 bei den Genfer Universitätsspitälern angestellt und arbeitete als Spitalhelfer im Operationsbereich. Ab 2018 hielt der Vertrauensarzt fest, dass er diese Funktion aus gesundheitlichen Gründen nicht mehr ausüben konnte. Das Spital bot ihm in den folgenden Jahren befristete Einsätze an, vor allem in der Administration, und spezialisierte HR-Fachleute unterstützten ihn bei der Suche nach einer dauerhaften internen Stelle. Er bewarb sich auf mehrere interne Stellen und absolvierte eine Informatikausbildung, nahm aber nicht alle Hinweise der HR auf. Ab Juni 2024 war er vollständig arbeitsunfähig; im März 2025 kündigte das Spital auf Ende Juni 2025."
+        },
+        {
+          "h": "Was das Bundesgericht verlangt und was nicht",
+          "p": "Nach dem Genfer Personalrecht kann eine dauerhafte krankheitsbedingte Unfähigkeit, die Stelle auszufüllen, ein sachlicher Kündigungsgrund sein. Vorher muss der Arbeitgeber aus Gründen der Verhältnismässigkeit Wiedereingliederungsmöglichkeiten ernsthaft prüfen. Das Bundesgericht stellt klar, dass dies eine Pflicht zum Bemühen ist: Der Arbeitgeber schuldet keinen Erfolg und muss keine Stelle eigens schaffen. Auch der Mitarbeitende muss aktiv mitwirken. Weil das Bundesgericht kantonales Recht nur auf Willkür prüft, genügte die sorgfältige und dokumentierte Suche des Spitals."
+        },
+        {
+          "h": "Mobbingvorwurf verworfen",
+          "p": "Der Mitarbeiter sah in den wiederholten Aufforderungen zur beruflichen Neuorientierung eine Mobbingstrategie. Das Bundesgericht folgte dem nicht: Die Gespräche und Abklärungen standen in einem sachlichen Zusammenhang mit der Wiedereingliederung, und die medizinische Abklärung der Arbeitsfähigkeit war im Personalrecht vorgesehen. Vor der Kündigung hatte der Mitarbeiter zudem kein internes Verfahren zum Schutz der Persönlichkeit eingeleitet. Die Beschwerde wurde abgewiesen, soweit das Gericht darauf eintrat."
+        },
+        {
+          "h": "Was private Arbeitgeber daraus lernen",
+          "p": "Im privaten Arbeitsrecht gilt die Kündigungsfreiheit, und nach Ablauf der Sperrfrist (Art. 336c OR) darf grundsätzlich auch wegen andauernder Krankheit gekündigt werden. Missbräuchlich ist eine solche Kündigung nach der Rechtsprechung nur in besonderen Fällen, etwa wenn der Arbeitgeber die Krankheit selbst verursacht hat (BGE 150 III 78). Die Fürsorgepflicht nach Art. 328 OR bleibt aber bestehen, und ein strukturiertes Vorgehen wie im Genfer Fall senkt das Risiko eines Rechtsstreits deutlich. Öffentliche Arbeitgeber brauchen zudem immer einen sachlichen Grund und müssen die Verhältnismässigkeit wahren; für sie ist das Urteil eine direkte Anleitung."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Bei langer Krankheit die Arbeitsfähigkeit ärztlich abklären lassen, und zwar für die bisherige und für eine angepasste Tätigkeit.",
+        "Das heisst für HR: Wiedereingliederung strukturiert führen: interne Stellen, Anpassungen des Arbeitsplatzes und Weiterbildung prüfen, Angebote schriftlich machen und die erwartete Mitwirkung klar benennen.",
+        "Das heisst für HR: Jeden Schritt dokumentieren und festhalten, warum eine Weiterbeschäftigung nicht möglich ist; das ist im Streitfall der entscheidende Beleg.",
+        "Das heisst für HR: Im privaten Arbeitsverhältnis erst nach Ablauf der Sperrfrist kündigen und vorher prüfen, ob die Krankheit mit dem Arbeitsplatz zusammenhängt."
+      ],
+      "refs": [
+        "BGer 1C_6/2026 vom 6.10.2026",
+        "Art. 328 OR",
+        "Art. 336 Abs. 1 lit. a OR",
+        "Art. 336c Abs. 1 lit. b OR",
+        "BGE 150 III 78"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 1C_6/2026 vom 6. Oktober 2026 (Rechtsprechungsdatenbank)",
+          "url": "https://search.bger.ch/ext/eurospider/live/fr/php/aza/http/index.php?docid=2025-04-03-1C_381-2024&from_date=&highlight_docid=2026-10-06-1C_6-2026&lang=fr&number_of_ranks=1148&page=1&rank=8&to_date=&top_subcollection_aza=all&type=highlight_simple_similar_documents&zoom=YES"
+        },
+        {
+          "label": "Arbeitsrecht-Aktuell: Kündigung wegen Krankheit, Grenzen der Wiedereingliederungspflicht, 28.11.2026",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/11/28/kuendigung-wegen-krankheit-grenzen-der-wiedereingliederungspflicht-des-arbeitgebers/"
+        },
+        {
+          "label": "Fedlex: Obligationenrecht (Art. 328, 336 und 336c OR)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+        }
+      ]
+    },
     {
       "id": "wintersession-2026-homeoffice-pflege-hr",
       "published": "2026-11-30",
@@ -275,7 +405,6 @@
       "published": "2026-11-30",
       "date": "2026-11-29",
       "category": "lohn",
-      "featured": true,
       "tags": [
         "AHV",
         "13. AHV-Rente",
@@ -3290,6 +3419,15 @@
       "id": "2026-48",
       "title": "Konzernverantwortung, Vorsorge und ein Arbeitsmarkt im Abwarten",
       "intro": "Die Woche vor der Abstimmung über die Finanzierung der 13. AHV-Rente stand im Zeichen der Vorsorge: Fast die Hälfte der Neupensionierten bezieht nur noch Kapital, und die IV-Integrationsreform soll die Lohnbeiträge erhöhen. Im Legal-Bereich legte der Bundesrat das Gesetz über die nachhaltige Unternehmensführung vor, das die Berichtspflicht auf rund 110 Firmen beschränkt; daneben rücken Fristen wie das Transparenzregister, das neue Patentrecht, die EU-Maschinenverordnung und die Verpackungsverordnung näher. Die Arbeitsmarktdaten zeigen ein gemischtes Bild: mehr Beschäftigte als vor einem Jahr, aber mehr Firmen mit Abbauplänen. Zum Wochenschluss zeigte das «Barometer Gute Arbeit», dass sich mehr als die Hälfte der Angestellten um ihre Stelle sorgt, während Homeoffice in Stelleninseraten seltener wird, obwohl es Jobsuchenden viel wert ist. Und ab dem 2. Dezember gilt in der EU die Vermutung der Anstellung für Plattformarbeit."
+    }
+  ],
+  "newsletters": [
+    {
+      "id": "2026-49",
+      "label": "KW 49/2026",
+      "date": "2026-12-01",
+      "title": "AHV-Nein, Mindestlohn 2027, Transparenzregister und zwei BGer-Urteile",
+      "intro": "Die Abstimmungen vom 29. November prägen die Woche: Das Nein zur Mehrwertsteuer für die 13. AHV-Rente rückt Lohnbeiträge wieder in den Fokus, die Individualbesteuerung kommt 2032, und der Mindestlohn startet in der Stadt Zürich 2027, während das Wallis ihn knapp ablehnt. Für Legal läuft die Zeit beim Transparenzregister, wo für viele Aktiengesellschaften die erste Meldefrist am 1. Januar 2027 endet, und die Verpackungsverordnung bringt ab 2027 neue Pflichten. Zwei neue Bundesgerichtsurteile zeigen, wann eine Kündigung nach Sicherheitshinweisen zulässig ist und wie weit die Wiedereingliederung bei langer Krankheit gehen muss. Dazu: Praxishilfen zu Massenentlassung, Überstundensaldi zum Jahresende und zweifelhaften Arztzeugnissen."
     }
   ]
 }
