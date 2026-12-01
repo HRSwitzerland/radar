@@ -692,26 +692,52 @@ def build_news():
         for t in a.get("tags", []):
             tags[t] = tags.get(t, 0) + 1
     tag_html = "".join(f'<a class="topic" href="suche.html#{e(t)}">{e(t)}<span>{n}</span></a>' for t, n in sorted(tags.items(), key=lambda x: (-x[1], x[0]))[:18])
-    body = f"""<section class="hero"><div class="wrap">
-  <div class="today"><span class="hand">Neu auf dem Radar</span><h1 class="today-h1">HR aktuell: alle News</h1><span class="today-date">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</span></div>
-  <div class="hero-grid">
-    <article class="lead-story" style="{cat_style(lead['category'])}">
-      <a class="card-link" href="artikel/{lead['id']}.html" tabindex="-1" aria-hidden="true"></a>
-      <div class="lead-body"><div class="lead-top"><span class="sticker">Top-Thema</span></div>{meta(lead, '', tag_link=False)}<h2 class="lead-title"><a href="artikel/{lead['id']}.html">{e(lead['title'])}</a></h2><p>{e(lead['teaser'])}</p>{lead_hr(lead)}<span class="btn">Ganzen Beitrag lesen</span></div>
-    </article>
-    <aside class="side-stories" aria-label="Weitere Top-Beiträge"><h2 class="hand">Ebenfalls wichtig</h2>{"".join(mini_row(a, "") for a in side)}</aside>
-  </div>
+    # Chronologische Liste nach Erscheinungstag, jeder Beitrag genau einmal.
+    from itertools import groupby
+    rest_all = [x for x in arts if x is not lead]
+    days_html, shown = "", 0
+    for day, grp in groupby(rest_all, key=lambda x: x["published"]):
+        grp = list(grp)
+        old = " nd-old" if shown >= 24 else ""
+        shown += len(grp)
+        label = d_day(day)
+        rows = "".join(
+            f'''<li class="nd-row" data-cat="{x['category']}" style="{cat_style(x['category'])}"><a href="artikel/{x['id']}.html">
+  <span class="nd-cat"><i aria-hidden="true"></i>{e(CATS[x['category']][1])}{' · Hintergrund' if x.get('type') == 'hintergrund' else ''}</span>
+  <b>{e(x['title'])}</b><span class="nd-teaser">{e(x['teaser'] if len(x['teaser']) <= 150 else x['teaser'][:150].rsplit(' ', 1)[0] + ' …')}</span></a></li>'''
+            for x in grp)
+        days_html += f'<section class="nd-day{old}"><h2 class="nd-date"><time datetime="{day}">{label}</time></h2><ul class="nd-list">{rows}</ul></section>'
+    lt = lead["teaser"]
+    body = f"""<section class="news-page"><div class="wrap">
+  <div class="np-head"><div><span class="hand">Neu auf dem Radar</span><h1>HR aktuell: alle News</h1><p class="np-sub">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div>{week_link()}</div>
+  <a class="np-top" href="artikel/{lead['id']}.html" style="{cat_style(lead['category'])}">
+    <span class="nd-cat"><span class="hn-pill">Top-Thema</span><i aria-hidden="true"></i>{e(CATS[lead['category']][1])} · {d_short(lead['published'])}</span>
+    <b>{e(lead['title'])}</b><span class="nd-teaser">{e(lt)}</span><span class="more">Weiterlesen →</span></a>
+  <div class="np-filter">{chips('.nd-row', {x['category'] for x in rest_all})}</div>
+  <div class="np-days is-collapsed" id="newsdays">{days_html}</div>
+  <p class="np-more"><button type="button" class="btn ghost" id="news-more">Ältere Beiträge anzeigen</button> <a class="more-link" href="archiv.html">Zum Archiv →</a></p>
 </div></section>
-<section class="block"><div class="wrap">
-  <div class="block-head"><div><span class="hand">Frisch eingetroffen</span><h2>Neueste Beiträge</h2></div>{chips('#latest .card', {a['category'] for a in latest})}</div>
-  <div class="grid" id="latest">{"".join(card(a, "") for a in latest)}</div>
-  <p class="latest-more-row"><button type="button" class="btn ghost latest-more" id="latest-more" hidden>Weitere {max(0, len(latest) - 6)} Beiträge anzeigen</button></p>
-</div></section>
-{week_teaser()}
-<section class="block"><div class="wrap">
-  <div class="block-head"><div><span class="hand">Nach Rubriken</span><h2>News nach Rubriken</h2></div></div>
-  <div class="cat-dir">{sections}</div>
-</div></section>"""
+<script>
+(function () {{
+  var box = document.getElementById('newsdays'), more = document.getElementById('news-more');
+  function all() {{ box.classList.remove('is-collapsed'); more.hidden = true; }}
+  if (!box.querySelector('.nd-old')) more.hidden = true;
+  var iso = function (d) {{ return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }};
+  var t = new Date(), y = new Date(); y.setDate(t.getDate() - 1);
+  box.querySelectorAll('.nd-date time').forEach(function (el) {{
+    var d = el.getAttribute('datetime');
+    if (d === iso(t)) el.textContent = 'Heute · ' + el.textContent;
+    else if (d === iso(y)) el.textContent = 'Gestern · ' + el.textContent;
+  }});
+  more.addEventListener('click', all);
+  document.querySelectorAll('.np-filter .chip').forEach(function (b) {{
+    b.addEventListener('click', function () {{
+      all();
+      setTimeout(function () {{ box.querySelectorAll('.nd-day').forEach(function (d) {{ d.hidden = !d.querySelector('.nd-row:not(.hidden)'); }}); }}, 0);
+    }});
+  }});
+}})();
+</script>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
            "description": DEFAULT_DESC, "publisher": PUBLISHER_LD,
            "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": SITE_URL + "suche.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}},
@@ -1054,6 +1080,15 @@ def home_extras():
   <div class="extra-card week-card"><span class="hand">Die Woche im HR</span><h3><a href="woche/{wid}.html">KW {int(w)}/{y}: Das Wichtigste</a></h3><ol>{lis}</ol><a class="more" href="woche/{wid}.html">Zum Wochenrückblick</a></div>
   <div class="extra-card tools-card"><span class="hand">Werkzeugkiste</span><h3>HR-Rechner</h3><p>Fristen, Lohnfortzahlung, Ferien und BVG in Sekunden berechnet.</p><div class="tool-chips">{calc}</div></div>
 </div></div></section>"""
+
+
+def week_link():
+    wm = weeks_map()
+    if not wm:
+        return ""
+    wid = max(wm)
+    y, w = wid.split("-")
+    return f'<a class="np-week" href="woche/{wid}.html"><span class="hand">Die Woche im HR</span><b>KW {int(w)}/{y}: Das Wichtigste</b><span>Zum Wochenrückblick →</span></a>'
 
 
 def week_teaser():
