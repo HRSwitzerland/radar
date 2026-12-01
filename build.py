@@ -77,6 +77,8 @@ BULB = _I + '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0
 LINK = _I + '<path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg>'
 BOOK = _I + '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7M8 11h7"/></svg>'
 SEARCH = _I + '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>'
+MOON = _I + '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>'
+SUN = _I + '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
 LOGO = '<svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--sun)"/><circle cx="20" cy="20" r="11.5" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-dasharray="3 3.2"/><path d="M20 20 L31 11" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="20" r="3" fill="var(--accent)"/><circle cx="28" cy="25" r="2.4" fill="var(--accent)"/></svg>'
 MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
 SHORT_MONTHS = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"]
@@ -464,6 +466,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
 <link rel="preload" href="{up}assets/fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{up}assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}assets/style.css">
+<script>try{{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}}catch(err){{}}</script>
 </head>
 <body>
 <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -479,6 +482,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
       {nav("karriere.html", "Karriere", "karriere")}
       <a href="{up}vorlagen/index.html" class="nav-extra"{' aria-current="page"' if active in ("vorlagen", "leitentscheide", "feiertage", "familienzulagen") else ""}>Vorlagen</a>
       {nav("newsletter.html", "Newsletter", "newsletter", "cta")}
+      <button type="button" class="icon-link theme-toggle" id="theme-toggle" aria-label="Dunkel- oder Hellmodus umschalten" title="Hell/Dunkel umschalten"><span class="t-moon">{MOON}</span><span class="t-sun">{SUN}</span></button>
       <a href="{up}suche.html" class="icon-link{' is-active' if active == 'suche' else ''}" aria-label="Suche">{SEARCH}</a>
     </nav>
   </div>
@@ -512,6 +516,16 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
   </div>
 </footer>
 <script>
+var tt = document.getElementById('theme-toggle');
+if (tt) {{
+  tt.addEventListener('click', function () {{
+    var root = document.documentElement, cur = root.getAttribute('data-theme');
+    if (!cur) cur = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try {{ localStorage.setItem('hr-theme', next); }} catch (err) {{}}
+  }});
+}}
 var pb = document.getElementById('print-btn');
 if (pb) {{ pb.addEventListener('click', function () {{ try {{ window.print(); }} catch (err) {{}} }}); }}
 var latestGrid = document.getElementById('latest'), latestMore = document.getElementById('latest-more');

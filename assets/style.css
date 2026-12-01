@@ -893,3 +893,16 @@ button.topic { font: 700 .9rem var(--font-body); cursor: pointer; }
   .np-week { min-width: 0; width: 100%; }
   .np-top { padding: 18px 18px 20px; }
 }
+
+/* Hell/Dunkel-Umschalter */
+.theme-toggle { background: transparent; border: 0; border-radius: 999px; color: var(--ink); cursor: pointer; }
+.theme-toggle:hover { background: var(--sun-soft); }
+.theme-toggle .t-sun { display: none; }
+:root[data-theme="dark"] .theme-toggle .t-moon { display: none; }
+:root[data-theme="dark"] .theme-toggle .t-sun { display: inline; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle .t-moon { display: none; }
+  :root:not([data-theme="light"]) .theme-toggle .t-sun { display: inline; }
+}
+.theme-toggle span { display: inline-grid; place-items: center; }
+@media (max-width: 520px) { nav.main .theme-toggle { position: absolute; top: 8px; right: 58px; } }

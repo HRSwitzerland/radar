@@ -41,9 +41,9 @@ def _rubric_head(title, color, soft):
 
 def _shell(site_name, site_url, preheader, inner, footer_extra="", unsubscribe=True, footer_text="Die Beiträge fassen öffentlich zugängliche Quellen zusammen und ersetzen keine Rechtsberatung."):
     logo = f"{site_url}assets/og/logo.png"
-    links = (f'<a href="{site_url}aenderungen.html" style="color:{INK};text-decoration:none;font-weight:700;">Das ändert sich</a> &nbsp;·&nbsp; '
-             f'<a href="{site_url}rechner/" style="color:{INK};text-decoration:none;font-weight:700;">Rechner</a> &nbsp;·&nbsp; '
-             f'<a href="{site_url}thema/" style="color:{INK};text-decoration:none;font-weight:700;">Themen</a>')
+    links = " &nbsp;·&nbsp; ".join(
+        f'<a href="{site_url}{href}" style="color:{INK};text-decoration:none;font-weight:700;">{label}</a>'
+        for href, label in (("news.html", "News"), ("aenderungen.html", "Das ändert sich"), ("rechner/", "Rechner"), ("vorlagen/", "Vorlagen")))
     unsub = f' &nbsp;·&nbsp; <a href="{{{{ unsubscribe }}}}" style="color:{MUTED};">Newsletter abbestellen</a>' if unsubscribe else ""
     return f"""<!DOCTYPE html><html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>{e(site_name)}</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
@@ -59,7 +59,6 @@ def _shell(site_name, site_url, preheader, inner, footer_extra="", unsubscribe=T
 <div style="font-family:{SERIF};font-size:15px;font-weight:600;color:{CORAL};line-height:1.3;">Was HR heute wissen muss</div></a></td></tr></table></td></tr>
 <tr><td style="background:#ffffff;border-radius:26px;overflow:hidden;border:1px solid {LINE};">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td class="pad" style="padding:30px 36px 34px;font-family:{SANS};font-size:16px;line-height:1.65;color:{INK};">
-<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 20px;"><tr><td width="44" height="6" style="background:{SUN};border-radius:3px;font-size:0;line-height:0;">&nbsp;</td><td width="6" style="font-size:0;">&nbsp;</td><td width="20" height="6" style="background:#ff6f59;border-radius:3px;font-size:0;line-height:0;">&nbsp;</td><td width="6" style="font-size:0;">&nbsp;</td><td width="28" height="6" style="background:{LILAC};border-radius:3px;font-size:0;line-height:0;">&nbsp;</td><td width="6" style="font-size:0;">&nbsp;</td><td width="14" height="6" style="background:#bfe8d6;border-radius:3px;font-size:0;line-height:0;">&nbsp;</td></tr></table>
 {inner}</td></tr></table>
 </td></tr>
 <tr><td class="pad" style="padding:22px 12px 0;font-family:{SANS};font-size:14px;line-height:1.6;color:{INK};text-align:center;">{links}</td></tr>
@@ -153,6 +152,17 @@ def _intro(text, max_sentences=2):
     return " ".join(_sentences(text)[:max_sentences])
 
 
+def _top_card(a, site_url, cats, palette):
+    color, soft = palette[a["category"]]
+    url = f"{site_url}artikel/{a['id']}.html"
+    return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:22px 0 0;background:{soft};border-radius:20px;border-collapse:separate;">
+<tr><td height="5" style="background:{color};border-radius:20px 20px 0 0;font-size:0;line-height:0;">&nbsp;</td></tr>
+<tr><td class="cardpad" style="padding:16px 22px 20px;">
+<div style="font-family:{SANS};font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:{color};margin:0 0 8px;"><span style="display:inline-block;background:{SUN};color:{INK};padding:3px 10px;border-radius:999px;margin-right:8px;">Top-Thema</span><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:{color};margin-right:6px;"></span>{e(cats[a['category']][1])}</div>
+<a href="{url}" class="h2" style="display:block;font-family:{SERIF};font-size:22px;font-weight:700;color:{INK};text-decoration:none;line-height:1.25;margin:0 0 6px;">{e(a['title'])}</a>
+<div style="font-family:{SANS};font-size:15px;line-height:1.5;color:{MUTED};">{e(_short(a['teaser']))} <a href="{url}" style="color:{color};font-weight:800;text-decoration:none;white-space:nowrap;">Weiterlesen →</a></div></td></tr></table>"""
+
+
 def _entry(a, site_url, first=False, top=False):
     url = f"{site_url}artikel/{a['id']}.html"
     border = "" if first else f"border-top:1px solid {LINE};"
@@ -166,7 +176,7 @@ def _entry(a, site_url, first=False, top=False):
 def _rubric_block(k, group, site_url, cats, palette):
     color, soft = palette[k]
     return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:24px 0 0;">
-<tr><td style="padding:0 0 4px;border-bottom:2px solid {soft};font-family:{SANS};font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:{color};"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:{color};margin-right:7px;"></span>{e(cats[k][1])}</td></tr>
+<tr><td style="padding:0 0 6px;border-bottom:2px solid {LINE};font-family:{SANS};font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:{color};"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:{color};margin-right:7px;"></span>{e(cats[k][1])}</td></tr>
 {"".join(_entry(a, site_url, i == 0) for i, a in enumerate(group))}</table>"""
 
 
@@ -176,7 +186,7 @@ def build_issue_html(issue, articles, cats, palette, order, site_name, site_url,
     items = issue_items(articles, issue["date"])
     lead = _pick_lead(items)
     rest = [a for a in items if a is not lead]
-    top = f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:18px 0 0;">{_entry(lead, site_url, True, True)}</table>""" if lead else ""
+    top = _top_card(lead, site_url, cats, palette) if lead else ""
     sections = ""
     for k in order:
         group = [a for a in rest if a["category"] == k][:3]
@@ -186,7 +196,7 @@ def build_issue_html(issue, articles, cats, palette, order, site_name, site_url,
         sections += f"{{% if contact.{ATTR[k]} %}}{block}{{% endif %}}" if personalized else block
     intro = _intro(issue.get("intro", ""))
     d = issue["date"]
-    inner = f"""<div style="font-family:{SANS};font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:{CORAL};">{e(issue['label'])} &nbsp;·&nbsp; {d[8:10]}.{d[5:7]}.{d[:4]}</div>
+    inner = f"""<div style="font-family:{SANS};font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:{CORAL};">Der HR-Newsletter &nbsp;·&nbsp; {e(issue['label'])}</div>
 <h1 class="h1" style="font-family:{SERIF};font-size:28px;line-height:1.2;font-weight:700;margin:8px 0 10px;color:{INK};">{e(issue.get('title') or 'Die wichtigsten HR-News der Woche')}</h1>
 <p style="margin:0;color:{MUTED};font-size:15px;line-height:1.55;">{e(intro)}</p>
 {top}
