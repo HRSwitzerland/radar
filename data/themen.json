@@ -2592,9 +2592,9 @@
       "slug": "weiterbildung-hr",
       "short": "Weiterbildung im HR",
       "category": "praxis",
-      "title": "Weiterbildung im HR: Lehrgänge, Abschlüsse und Schulen in der Schweiz",
-      "seo_title": "Weiterbildung HR Schweiz: Lehrgänge und Abschlüsse",
-      "description": "Vom HR-Assistenten über den eidg. Fachausweis bis zum MAS: alle wichtigen HR-Weiterbildungen der Schweiz, mit Anbietern, Zulassung und Bundesbeiträgen.",
+      "title": "HR-Weiterbildung in der Schweiz: Abschlüsse, Schulen und Kosten",
+      "seo_title": "HR-Weiterbildung Schweiz: Abschlüsse, Schulen und Kosten",
+      "description": "Alle HR-Weiterbildungen der Schweiz im Vergleich: HR-Assistent/in HRSE, HR-Fachfrau/-mann mit eidg. Fachausweis, Leiter/in HR mit eidg. Diplom, CAS und MAS, mit Anbietern, Kosten und Bundesbeiträgen.",
       "intro": "Wer im HR weiterkommen will, hat in der Schweiz drei Wege: die höhere Berufsbildung mit eidgenössischen Prüfungen, die Weiterbildung an Hochschulen (CAS, DAS, MAS) und kürzere Zertifikatskurse, etwa im Payroll oder Arbeitsrecht. Diese Übersicht zeigt die wichtigsten Abschlüsse, typische Anbieter und wie der Bund die Kosten mitträgt. Stand November 2026, Angaben ohne Gewähr; massgebend sind die Angaben der Prüfungsträger und Schulen.",
       "sections": [
         {
@@ -2602,9 +2602,14 @@
           "p": "Die eidgenössischen Abschlüsse sind gestuft: Das HRSE-Zertifikat HR-Assistent/in ist der Einstieg und Zulassungsvoraussetzung für die Berufsprüfung HR-Fachfrau/HR-Fachmann mit eidg. Fachausweis. Darauf baut die höhere Fachprüfung Leiter/in Human Resources mit eidg. Diplom auf. Prüfungsträgerschaft für diese drei Stufen ist HRSE (Human Resources Swiss Exams). Wer eine Berufsprüfung oder höhere Fachprüfung bestanden hat, darf seit dem 1. Oktober 2026 zusätzlich die Titelzusätze «Professional Bachelor» bzw. «Professional Master» führen, auch für früher erworbene Abschlüsse. Parallel dazu bieten Fachhochschulen und Universitäten berufsbegleitende CAS, DAS und MAS an; sie eignen sich besonders für Personen mit Hochschulabschluss oder für Spezialisierungen.",
           "items": [
             {
-              "t": "Karriere im HR: Stellen und Weiterbildung",
-              "d": "aktuelle HR-Stellen in der ganzen Schweiz und der Weg vom Einstieg bis zur HR-Leitung auf einen Blick",
+              "t": "Karriere im HR: Jobs, Weiterbildung und Studium",
+              "d": "HR-Jobs in der ganzen Schweiz und alle Wege vom Einstieg bis zur HR-Leitung",
               "u": "../karriere.html"
+            },
+            {
+              "t": "HR-Ausbildung und Studium",
+              "d": "Lehre, Bachelor und Master mit HR-Schwerpunkt an Fachhochschulen und Universitäten",
+              "u": "../ausbildung.html"
             },
             {
               "t": "HRSE – Human Resources Swiss Exams",
@@ -2707,8 +2712,13 @@
             },
             {
               "t": "MAS Human Resource Management, FHNW Hochschule für Wirtschaft (Olten)",
-              "d": "das HR-Masterprogramm mit der längsten Tradition in der Schweiz, rund zwei Jahre berufsbegleitend",
+              "d": "das HR-Masterprogramm mit der längsten Tradition in der Schweiz; 60 ECTS, Campus Olten, 2–3 Jahre HR-Praxis als Zusatzbedingung, CHF 30'500 (Factsheet 2024)",
               "u": "https://www.fhnw.ch/de/weiterbildung/wirtschaft"
+            },
+            {
+              "t": "MAS Human Resources Leadership, HWZ (Zürich)",
+              "d": "60 ECTS aus drei CAS und Master Thesis, berufsbegleitend bei 100 % Arbeitspensum möglich, Start Januar und Juli, CHF 33'550",
+              "u": "https://fh-hwz.ch/en/topic/human-resources-management-hr"
             },
             {
               "t": "CAS Human Resource Management und EMBA HRM, BFH (Bern)",
@@ -2803,6 +2813,10 @@
         {
           "q": "Darf der Arbeitgeber Weiterbildungskosten zurückfordern?",
           "a": "Ja, wenn eine Rückzahlung vorher schriftlich vereinbart wurde und die Regelung verhältnismässig ist, in der Regel mit einem zeitlichen Abbau über zwei bis drei Jahre. Ohne Vereinbarung besteht kein Rückforderungsanspruch."
+        },
+        {
+          "q": "Was kostet eine HR-Weiterbildung insgesamt?",
+          "a": "Richtwerte: Für das HRSE-Zertifikat HR-Assistent/in rechnen die meisten Schulen mit CHF 1'000 bis 4'500 Kursgeld plus CHF 540 Prüfungsgebühr. Der Vorbereitungslehrgang für den eidg. Fachausweis kostet meist CHF 9'000 bis 14'500, dazu kommt die Prüfungsgebühr von rund CHF 1'500; der Bund erstattet die Hälfte der Kursgebühren. Ein MAS an einer Fachhochschule kostet rund CHF 27'000 bis 34'000."
         }
       ],
       "tools": [],
@@ -2820,6 +2834,240 @@
         ],
         "words": [
           "Weiterbildung"
+        ]
+      },
+      "kicker": "Weiterbildung",
+      "compare": {
+        "h": "Die HR-Abschlüsse im Vergleich",
+        "cols": [
+          "Dauer (typisch)",
+          "Zulassung (vereinfacht)",
+          "Kosten (Richtwerte)",
+          "Bundesbeitrag"
+        ],
+        "rows": [
+          [
+            "HR-Assistent/in mit Zertifikat HRSE",
+            "rund 1 Semester",
+            "keine HR-Erfahrung nötig",
+            "Kurs ca. CHF 1'000–4'500, Prüfung CHF 540",
+            "nein (kein eidg. Abschluss)"
+          ],
+          [
+            "HR-Fachfrau/-mann mit eidg. Fachausweis",
+            "2–3 Semester",
+            "Sek. II, HRSE-Zertifikat, Praxis im HR",
+            "Kurs ca. CHF 9'000–14'500, Prüfung rund CHF 1'500",
+            "50 %, max. CHF 9'500"
+          ],
+          [
+            "Leiter/in HR mit eidg. Diplom",
+            "mehrere Semester, je nach Schule",
+            "Fachausweis HR o.ä., mehrjährige Praxis, davon 2 Jahre im HR",
+            "je nach Schule",
+            "50 %, max. CHF 10'500"
+          ],
+          [
+            "CAS an einer Hochschule",
+            "ca. 1 Semester, 10–15 ECTS",
+            "Hochschulabschluss oder «sur dossier»",
+            "ca. CHF 7'000–9'000",
+            "nein"
+          ],
+          [
+            "MAS an einer Hochschule",
+            "2–3 Jahre, mind. 60 ECTS",
+            "Hochschulabschluss oder «sur dossier», meist HR-Praxis",
+            "ca. CHF 27'000–34'000",
+            "nein"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "ausbildung-hr",
+      "short": "HR-Ausbildung und Studium",
+      "category": "praxis",
+      "kicker": "Ausbildung und Studium",
+      "title": "HR-Ausbildung und Studium in der Schweiz: Lehre, Bachelor und Master",
+      "seo_title": "HR-Ausbildung und HR-Studium Schweiz: Lehre, Bachelor, Master",
+      "description": "Wege ins HR: kaufmännische Lehre, Bachelor in Betriebsökonomie mit HR-Vertiefung, Psychologie mit Schwerpunkt Arbeits- und Organisationspsychologie, Master mit HR-Fokus und Recht. Mit Hochschulen und Zulassung.",
+      "intro": "Ins HR führen viele Wege: über eine kaufmännische Lehre und die höhere Berufsbildung, über ein Studium an einer Fachhochschule oder Universität oder über einen Quereinstieg mit späterer Weiterbildung. Diese Übersicht zeigt die Studiengänge mit HR-Bezug in der Schweiz, wie lange sie dauern und wer zugelassen wird. Stand Dezember 2026, Angaben ohne Gewähr; massgebend sind die Angaben der Hochschulen.",
+      "compare": {
+        "h": "Welcher Weg passt?",
+        "cols": [
+          "Dauer",
+          "Zugang (vereinfacht)",
+          "Typischer Anschluss"
+        ],
+        "rows": [
+          [
+            "Kaufmännische Lehre (EFZ)",
+            "3 Jahre",
+            "nach der obligatorischen Schule",
+            "Sachbearbeitung, HR-Assistenz, danach HRSE-Zertifikat und Fachausweis"
+          ],
+          [
+            "Bachelor FH mit HR-Vertiefung",
+            "180 ECTS, 3 Jahre Vollzeit, länger berufsbegleitend",
+            "Berufsmaturität oder gymnasiale Maturität mit Arbeitswelterfahrung",
+            "HR-Fachfunktionen, HR Business Partner, später HR-Leitung"
+          ],
+          [
+            "Bachelor/Master Psychologie mit A&O",
+            "Bachelor 180 + Master 120 ECTS",
+            "Maturität; Master setzt Bachelor in Psychologie voraus",
+            "Personalentwicklung, Diagnostik, Organisationsentwicklung, Beratung"
+          ],
+          [
+            "Master mit HR-Schwerpunkt",
+            "90–120 ECTS",
+            "Bachelorabschluss",
+            "Spezialisten- und Führungsrollen im HR"
+          ],
+          [
+            "MAS/CAS (Weiterbildung)",
+            "ca. 1 Semester bis 3 Jahre",
+            "Hochschulabschluss oder «sur dossier»",
+            "Spezialisierung oder Wechsel ins HR aus einem anderen Fach"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "h": "Ohne Studium ins HR: Lehre und Quereinstieg",
+          "p": "Ein häufiger Einstieg ins Personalwesen ist die kaufmännische Grundbildung (Kauffrau/Kaufmann EFZ), idealerweise mit Praxiseinsätzen in der Personalabteilung. Wer erste Erfahrung in der Personaladministration sammelt, startet meist mit dem HRSE-Zertifikat HR-Assistent/in und baut danach auf den eidgenössischen Fachausweis und das Diplom auf. Auch Quereinsteigerinnen und Quereinsteiger aus anderen kaufmännischen Berufen oder der Personalvermittlung wählen oft diesen Weg, weil er berufsbegleitend ist und der Bund die Kurse mitfinanziert.",
+          "items": [
+            {
+              "t": "HR-Weiterbildung: alle eidgenössischen Abschlüsse",
+              "d": "vom HR-Assistenten bis zur HR-Leitung, mit Kosten und Bundesbeiträgen",
+              "u": "../weiterbildung.html"
+            },
+            {
+              "t": "Kauffrau/Kaufmann EFZ auf berufsberatung.ch",
+              "d": "Berufsbild, Lehrstellen und Weiterbildungen",
+              "u": "https://www.berufsberatung.ch"
+            }
+          ]
+        },
+        {
+          "h": "Bachelor an einer Fachhochschule: Betriebsökonomie mit HR-Vertiefung",
+          "p": "An mehreren Fachhochschulen lässt sich das Betriebsökonomie-Studium mit einer Vertiefung in Human Resource Management abschliessen. Der Bachelor umfasst 180 ECTS; viele Schulen bieten neben dem Vollzeitstudium auch Teilzeit- oder berufsbegleitende Varianten an. Zugelassen wird in der Regel, wer eine Berufsmaturität hat oder eine gymnasiale Maturität mit einem Jahr Arbeitswelterfahrung.",
+          "items": [
+            {
+              "t": "FHNW Hochschule für Wirtschaft: Bachelor Betriebsökonomie, Vertiefung HRM & Change",
+              "d": "eine von 15 Vertiefungen; Vollzeit oder Teilzeit/berufsbegleitend; Berufsfelder wie HR-Spezialist/in, Change-Consulting und Personalentwicklung",
+              "u": "https://www.fhnw.ch/de/wirtschaft/studium/angebot/studiengaenge/hrm-change"
+            },
+            {
+              "t": "Hochschule Luzern (HSLU): Bachelor Business Administration, Major Human Resource Management",
+              "d": "Gewinnung, Entwicklung und Bindung von Personal entlang des Employee Lifecycle; Vollzeit, Teilzeit oder berufsbegleitend",
+              "u": "https://www.hslu.ch/en/lucerne-school-of-business/degree-programmes/bachelor/business-administration/human-resource-management"
+            },
+            {
+              "t": "Berner Fachhochschule (BFH): Bachelor Betriebsökonomie, Vertiefung Human Resource Management",
+              "d": "Unterricht auf Deutsch, Vollzeit oder Teilzeit in Bern",
+              "u": "https://www.bfh.ch/hafl/de/studium/bachelor/betriebsoekonomie/"
+            },
+            {
+              "t": "ZHAW School of Management and Law: Bachelor Betriebsökonomie, Vertiefung Human Centered Organization",
+              "d": "interdisziplinäre Vertiefung mit dem Menschen im Mittelpunkt der Organisation; Teilzeitstudium",
+              "u": "https://www.zhaw.ch/de/sml/studium/bachelor/betriebsoekonomie-human-centered-organization"
+            }
+          ]
+        },
+        {
+          "h": "Psychologie: Arbeits-, Organisations- und Personalpsychologie",
+          "p": "Wer sich für Personalauswahl, Personalentwicklung, Teams und Veränderung interessiert, findet in der Arbeits- und Organisationspsychologie (A&O) den wissenschaftlichen Zugang. Fachhochschulen bieten anwendungsorientierte Bachelor- und Masterstudiengänge an, Universitäten einen Master in Psychologie mit A&O-Schwerpunkt. Ein Master in Psychologie berechtigt zur Berufsbezeichnung «Psychologin/Psychologe»; der Master setzt in der Regel einen Bachelor in Psychologie voraus.",
+          "items": [
+            {
+              "t": "FHNW Hochschule für Angewandte Psychologie: Bachelor Arbeits-, Organisations- und Personalpsychologie",
+              "d": "daneben Bachelor Wirtschaftspsychologie und Master of Science in Angewandter Psychologie mit Schwerpunkt Arbeits-, Organisations- und Wirtschaftspsychologie",
+              "u": "https://www.fhnw.ch/de/studium/psychologie/master-angewandte-psychologie/media/broschuere-msc-angewandte-psychologie-fhnw.pdf"
+            },
+            {
+              "t": "Hochschule Luzern: Bachelor Business Psychology, Major Work and Organisational Psychology",
+              "d": "Arbeit, Personal und Organisation aus psychologischer Sicht; dazu Master of Science in Business Psychology",
+              "u": "https://www.hslu.ch/en/lucerne-school-of-business/about-us/institutes/institute-for-business-and-regional-economics-ibr/our-topics/corporatedevelopment-leadership-personnel/education"
+            },
+            {
+              "t": "ZHAW: Master of Science in Angewandter Psychologie",
+              "d": "120 ECTS, Vollzeit 4 Semester oder Teilzeit; Arbeits- und Organisationspsychologie als eines der Tätigkeitsfelder; Zulassung mit Bachelor in Psychologie",
+              "u": "https://www.zhaw.ch/de/psychologie/studium/master"
+            },
+            {
+              "t": "Universität Bern: Master of Science in Psychology",
+              "d": "120 ECTS, Schwerpunkt Arbeits- und Organisationspsychologie wählbar",
+              "u": "https://www.philhum.unibe.ch/studies/study_programs/master_s_in_psychology/index_eng.html"
+            },
+            {
+              "t": "Universität Freiburg: Master of Science in Psychologie, Spezialisierung Arbeits- und Organisationspsychologie",
+              "d": "Spezialisierungsprogramm mit 30 ECTS",
+              "u": "https://www.unifr.ch/psycho/de/studium/master/spezialisierungsprogramm/arbeits-und-organisationspsychologie.html"
+            }
+          ]
+        },
+        {
+          "h": "Master mit HR-Schwerpunkt",
+          "p": "Nach einem Bachelor in Wirtschaft oder Psychologie führt ein Master zu Spezialisten- und Führungsrollen. Konsekutive Master mit HR-Fokus sind in der Schweiz seltener als Weiterbildungs-Master (MAS); wer bereits im Beruf steht, wählt oft einen MAS.",
+          "items": [
+            {
+              "t": "Hochschule Luzern: Master of Science in Business Administration, Major People Management and Organisation",
+              "d": "interdisziplinär und praxisorientiert, Unterricht auf Englisch",
+              "u": "https://www.hslu.ch/en/lucerne-school-of-business/degree-programmes/master/business-administration/people-management-and-organisation/"
+            },
+            {
+              "t": "MAS in Human Resource Management",
+              "d": "berufsbegleitende Master-Weiterbildungen an ZHAW, FHNW, HWZ, Kalaidos und weiteren Schulen",
+              "u": "../weiterbildung.html"
+            }
+          ]
+        },
+        {
+          "h": "Recht studieren: der Weg ins HR-Legal",
+          "p": "Für Funktionen an der Schnittstelle von HR und Recht, etwa in Konzernen, Verbänden oder Kanzleien, führt der Weg über ein Studium der Rechtswissenschaft an einer Universität (Bachelor und Master of Law), mit Arbeitsrecht und Sozialversicherungsrecht als Wahlfächern. An Fachhochschulen gibt es zudem Studiengänge in Wirtschaftsrecht. Für HR-Fachleute ohne juristisches Studium bieten Hochschulen CAS im Arbeitsrecht an.",
+          "items": [
+            {
+              "t": "CAS im Arbeitsrecht",
+              "d": "für HR-Fachleute ohne juristisches Studium, z.B. an ZHAW und FHNW",
+              "u": "../weiterbildung.html"
+            },
+            {
+              "t": "Studienwahl auf berufsberatung.ch",
+              "d": "alle Studiengänge an Schweizer Hochschulen, nach Fach und Ort",
+              "u": "https://www.berufsberatung.ch"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Braucht man für eine Karriere im HR ein Studium?",
+          "a": "Nein. Viele HR-Fachleute und HR-Leitende kommen über eine kaufmännische Lehre und die höhere Berufsbildung (HRSE-Zertifikat, eidg. Fachausweis, eidg. Diplom). Ein Studium erleichtert den Einstieg in Spezialisten- und Beratungsrollen, ist aber keine Voraussetzung."
+        },
+        {
+          "q": "Fachhochschule oder Universität?",
+          "a": "Fachhochschulen sind praxisorientiert und bieten Betriebsökonomie mit HR-Vertiefung sowie angewandte Psychologie an. Universitäten sind stärker wissenschaftlich ausgerichtet, etwa mit einem Master in Psychologie mit Schwerpunkt Arbeits- und Organisationspsychologie oder mit Rechtswissenschaft."
+        },
+        {
+          "q": "Kann man berufsbegleitend studieren?",
+          "a": "Ja. FHNW, HSLU und BFH bieten den Bachelor in Betriebsökonomie bzw. Business Administration auch in Teilzeit oder berufsbegleitend an; die Studiendauer verlängert sich entsprechend."
+        },
+        {
+          "q": "Was ist der Unterschied zwischen einem Master (MSc) und einem MAS?",
+          "a": "Ein Master of Science ist ein konsekutiver Studienabschluss nach dem Bachelor. Ein MAS (Master of Advanced Studies) ist eine berufsbegleitende Weiterbildung mit mindestens 60 ECTS für Berufstätige; er ist kein konsekutiver Master."
+        }
+      ],
+      "refs": [],
+      "match": {
+        "tags": [
+          "Studium",
+          "Ausbildung",
+          "Lehrstellen"
+        ],
+        "words": [
+          "Studium",
+          "Studiengang"
         ]
       }
     },

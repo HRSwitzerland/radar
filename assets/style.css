@@ -906,3 +906,12 @@ button.topic { font: 700 .9rem var(--font-body); cursor: pointer; }
 }
 .theme-toggle span { display: inline-grid; place-items: center; }
 @media (max-width: 520px) { nav.main .theme-toggle { position: absolute; top: 8px; right: 58px; } }
+
+/* Karriere-Übersicht */
+.career-hub { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 6px 0 34px; }
+.hub-tile { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); background: var(--catb); border-top: 5px solid var(--catc); border-radius: 20px; padding: 20px 20px 18px; transition: transform .15s; }
+.hub-tile:hover { transform: translateY(-2px); }
+.hub-tile h2 { font-size: 1.3rem; margin: 6px 0 6px; }
+.hub-tile p { color: var(--muted); font-size: .94rem; line-height: 1.55; margin: 0 0 12px; }
+.hub-tile .more { margin-top: auto; color: var(--catc); font-weight: 800; font-size: .92rem; }
+@media (max-width: 760px) { .career-hub { grid-template-columns: minmax(0, 1fr); } }

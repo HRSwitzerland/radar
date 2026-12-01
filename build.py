@@ -188,8 +188,8 @@ SEO_OVERRIDES.update({
                   "HR aktuell: alle News aus dem Schweizer Personalwesen an einem Ort. Arbeitsrecht und Urteile, Gesetze, Lohn, Arbeitsmarkt, Gesundheit und HR-Tech, täglich neu."),
     "aenderungen.html": ("Fristenkalender HR 2026/2027: Inkrafttreten und Fristen",
                          "Fristenkalender für HR und Unternehmen: alle Inkrafttreten, Fristen und Stichtage 2026/2027 in der Schweiz, nach Monat geordnet, zum Drucken und als Kalender-Abo."),
-    "karriere.html": ("HR-Weiterbildung und HR-Jobs Schweiz: Karriere im HR",
-                      "Karriere im HR in der Schweiz: HR-Weiterbildung vom HR-Assistenten über den eidg. Fachausweis bis zum Diplom und MAS, Bundesbeiträge und aktuelle HR-Jobs."),
+    "karriere.html": ("Karriere im HR: Jobs, Weiterbildung und Studium · HR Radar",
+                      "Karriere im HR in der Schweiz: aktuelle HR-Jobs, HR-Weiterbildung vom HR-Assistenten bis zum eidg. Diplom und MAS sowie HR-Studium an Fachhochschulen und Universitäten."),
     "stellen.html": ("HR-Jobs Schweiz: aktuelle HR-Stellen · HR Radar",
                      "Aktuelle HR-Jobs in der Schweiz: HR Business Partner, HR-Leitung, Payroll, Recruiting und People & Culture, direkt von den Karriereseiten der Arbeitgeber."),
     "vorlagen/index.html": ("HR-Vorlagen kostenlos: Kündigung, Verwarnung (Word, PDF)",
@@ -413,7 +413,7 @@ NO_CATS_BAR = {"aenderungen", "rechner", "karriere", "newsletter", "ueber"}
 
 FOOT_LINKS = [("thema/index.html", "Themen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
               ("vorlagen/index.html", "Vorlagen"), ("leitentscheide.html", "Leitentscheide"), ("feiertage.html", "Feiertage"), ("familienzulagen.html", "Familienzulagen"),
-              ("karriere.html", "Karriere im HR")] + ([("stellen.html", "HR-Stellen")] if JOBS_ON else []) + \
+              ("karriere.html", "Karriere im HR")] + ([("stellen.html", "HR-Jobs")] if JOBS_ON else []) + [("weiterbildung.html", "HR-Weiterbildung"), ("ausbildung.html", "HR-Studium")] + \
              [("suche.html", "Suche"), ("feed.xml", "RSS-Feed"), ("ueber.html", "Über"), ("redaktion.html", "Redaktion")] + ([("unterstuetzen.html", "Unterstützen")] if SUPPORT_URL else []) + \
              ([("impressum.html", "Impressum"), ("datenschutz.html", "Datenschutz")] if HAS_PUBLISHER else [])
 
@@ -501,7 +501,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
     </div>
     <div class="foot-themes-col">
       <h2>Themen</h2>
-      <ul class="foot-themes">{"".join(f'<li><a href="{up}thema/{t["slug"]}.html">{e(t.get("short") or t["title"].split(":")[0])}</a></li>' for t in THEMEN if not t["slug"].startswith("unterschied-"))}<li><a href="{up}thema/{neuerungen_slug()}.html">Neuerungen {neuerungen_year()}</a></li></ul>
+      <ul class="foot-themes">{"".join(f'<li><a href="{theme_href(t, up)}">{e(t.get("short") or t["title"].split(":")[0])}</a></li>' for t in THEMEN if not t["slug"].startswith("unterschied-"))}<li><a href="{up}thema/{neuerungen_slug()}.html">Neuerungen {neuerungen_year()}</a></li></ul>
     </div>
     <div>
       <h2>Gut zu wissen</h2>
@@ -911,7 +911,7 @@ def build_jobs():
 <div class="job-note"><h2>So funktioniert die Liste</h2>
 <p>Wir zeigen ausschliesslich Stellen, welche die Arbeitgeber selbst auf ihren Karriereseiten veröffentlichen, und verlinken direkt auf das Originalinserat. Die Bewerbung läuft beim Arbeitgeber; {e(SITE_NAME)} erhält keine Bewerbungsdaten. Ein Teil der Stellen stammt aus der Jobsuchmaschine Jooble, der Rest direkt aus den Bewerbungssystemen der Arbeitgeber. Angaben ohne Gewähr, massgebend ist das Inserat des Arbeitgebers.</p>
 <p>Sie möchten, dass Ihre HR-Stellen hier erscheinen? {f'Schreiben Sie uns an {CONTACT_LINK}.' if CONTACT_LINK else '<a href="ueber.html">Melden Sie sich bei uns.</a>'}</p>
-<p>Passend dazu: <a href="thema/weiterbildung-hr.html">Weiterbildung im HR</a> · <a href="thema/arbeitsvertrag.html">Arbeitsvertrag</a> · <a href="thema/probezeit.html">Probezeit</a> · <a href="thema/kuendigung.html">Kündigungsfristen</a> · <a href="rechner/index.html">Rechner</a></p></div>
+<p>Passend dazu: <a href="weiterbildung.html">Weiterbildung im HR</a> · <a href="thema/arbeitsvertrag.html">Arbeitsvertrag</a> · <a href="thema/probezeit.html">Probezeit</a> · <a href="thema/kuendigung.html">Kündigungsfristen</a> · <a href="rechner/index.html">Rechner</a></p></div>
 </div>
 <script>
 (function () {{
@@ -947,7 +947,7 @@ def build_career():
     top = "".join(
         f'<li class="job"><a href="{e(j["u"])}" target="_blank" rel="noopener nofollow{" sponsored" if j.get("s") == "Jooble" else ""}"><span class="job-t">{e(j["t"])}</span>'
         f'<span class="job-m"><b>{e(j["c"])}</b>{(" · " + e(j["o"])) if j["o"] else ""}{(" · " + d_short(j["d"])) if j.get("d") else ""}</span></a></li>'
-        for j in jobs[:6])
+        for j in jobs[:4])
     chips = "".join(f'<a class="topic" href="stellen.html#{e(x)}">{e(x)}</a>' for x in ("Zürich", "Basel", "Bern", "Luzern", "Genf", "HR Business Partner", "Leiter HR", "Payroll", "Recruit", "Generalist"))
     jobs_block = (f"""<p class="job-count">{len(jobs)} offene HR-Stellen in der ganzen Schweiz, täglich aktualisiert.</p>
 <div class="job-chips">{chips}</div>
@@ -960,7 +960,7 @@ def build_career():
         ("3", "Diplom", "Leiter/in Human Resources mit eidg. Diplom", "Für HR-Leitung und Strategie, höhere Fachprüfung, «Professional Master»."),
         ("+", "Hochschule", "CAS, DAS und MAS in HRM oder Arbeitsrecht", "Berufsbegleitend an ZHAW, FHNW, BFH und weiteren, vor allem mit Hochschulabschluss."),
     ]
-    steps_html = "".join(f'<a class="career-step" href="thema/weiterbildung-hr.html"><span class="step-no">{n}</span><span class="step-k">{e(k)}</span><b>{e(h)}</b><span>{e(p)}</span></a>' for n, k, h, p in steps)
+    steps_html = "".join(f'<a class="career-step" href="weiterbildung.html"><span class="step-no">{n}</span><span class="step-k">{e(k)}</span><b>{e(h)}</b><span>{e(p)}</span></a>' for n, k, h, p in steps)
     faqs = [("unterschied-hr-fachfrau-leiter-hr", "HR-Fachfrau oder Leiter HR: welcher Abschluss passt?"),
             ("unterschied-arbeitszeugnis-arbeitsbestaetigung", "Arbeitszeugnis oder Arbeitsbestätigung?"),
             ("unterschied-befristet-unbefristet", "Befristeter oder unbefristeter Vertrag?"),
@@ -972,26 +972,28 @@ def build_career():
     faqs_extra = '<li><a href="vorlagen/kuendigung-arbeitnehmer.html">Vorlage: Kündigung durch den Arbeitnehmer (Word/PDF)</a></li><li><a href="vorlagen/rueckzahlungsvereinbarung-weiterbildung.html">Vorlage: Rückzahlungsvereinbarung Weiterbildung</a></li>'
     slugs = {x["slug"] for x in THEMEN}
     faq_html = "".join(f'<li><a href="thema/{s}.html">{e(lbl)}</a></li>' for s, lbl in faqs if s in slugs) + faqs_extra
+    tiles = f"""<div class="career-hub">
+  <a class="hub-tile" href="stellen.html" style="{cat_style("arbeitsmarkt")}"><span class="hf-kicker">HR-Jobs</span><h2>Stellen im HR</h2><p>{f"{len(jobs)} offene HR-Stellen in der ganzen Schweiz, täglich aktualisiert: HR Business Partner, HR-Leitung, Payroll, Recruiting." if JOBS_ON else "Offene HR-Stellen in der ganzen Schweiz, direkt von den Karriereseiten der Arbeitgeber."}</p><span class="more">Zu den HR-Jobs →</span></a>
+  <a class="hub-tile" href="weiterbildung.html" style="{cat_style("praxis")}"><span class="hf-kicker">Weiterbildung</span><h2>HR-Weiterbildung</h2><p>HR-Assistent/in, eidg. Fachausweis, eidg. Diplom, CAS und MAS: Abschlüsse, Schulen, Kosten und Bundesbeiträge im Vergleich.</p><span class="more">Zur Weiterbildung →</span></a>
+  <a class="hub-tile" href="ausbildung.html" style="{cat_style("digital")}"><span class="hf-kicker">Ausbildung und Studium</span><h2>Lehre und Studium</h2><p>Kaufmännische Lehre, Bachelor mit HR-Vertiefung, Psychologie mit Arbeits- und Organisationspsychologie, Master und Recht.</p><span class="more">Zu Ausbildung und Studium →</span></a>
+</div>"""
     body = f"""<section class="cat-hero" style="{cat_style("praxis")}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS["praxis"]}</span>
-  <div><span class="hand">Karriere</span><h1>Karriere im HR: Stellen und Weiterbildung</h1><p class="lead">Offene HR-Stellen in der ganzen Schweiz und alle Wege, sich im HR weiterzubilden: vom HR-Assistenten über den eidgenössischen Fachausweis bis zur HR-Leitung und zum MAS.</p>
-  <p><a class="btn" href="#stellen">Zu den Stellen</a> <a class="btn ghost" href="#weiterbildung">Zur Weiterbildung</a></p></div>
+  <div><span class="hand">Karriere</span><h1>Karriere im HR: Jobs, Weiterbildung und Studium</h1><p class="lead">Alles für den nächsten Schritt im HR: offene Stellen in der ganzen Schweiz, die eidgenössischen HR-Abschlüsse und Hochschul-Weiterbildungen sowie die Studiengänge mit HR-Bezug.</p></div>
 </div></section>
 <div class="narrow page career">
-<h2 id="stellen">Aktuelle HR-Stellen</h2>
-{jobs_block}
-<h2 id="weiterbildung">Weiterbildung: der Weg im HR</h2>
+{tiles}
+<h2 id="weg">Der Weg im HR</h2>
 <p>Die eidgenössischen HR-Abschlüsse bauen aufeinander auf. Daneben bieten Fachhochschulen berufsbegleitende CAS und MAS an.</p>
 <div class="career-steps">{steps_html}</div>
-<div class="pdf-cta"><div><b>Der Bund zahlt mit</b><p>Für Kurse, die auf eine eidgenössische Prüfung vorbereiten, übernimmt der Bund 50 Prozent der Kursgebühren, höchstens CHF 9'500 beim Fachausweis und CHF 10'500 beim Diplom. Voraussetzung: Sie legen die Prüfung ab.</p></div><a class="btn red" href="thema/weiterbildung-hr.html">Alle Abschlüsse, Schulen und Kosten</a></div>
+<div class="pdf-cta"><div><b>Der Bund zahlt mit</b><p>Für Kurse, die auf eine eidgenössische Prüfung vorbereiten, übernimmt der Bund 50 Prozent der Kursgebühren, höchstens CHF 9'500 beim Fachausweis und CHF 10'500 beim Diplom. Voraussetzung: Sie legen die Prüfung ab.</p></div><a class="btn red" href="weiterbildung.html">Alle Abschlüsse, Schulen und Kosten</a></div>
+<h2 id="stellen">Neue HR-Stellen</h2>
+{jobs_block}
 <h2>Häufige Fragen rund um Stelle und Karriere</h2>
 <ul class="edu-list">{faq_html}</ul>
-<h2>Auf dem Laufenden bleiben</h2>
-<p>Jeden Dienstag das Wichtigste aus Arbeitsrecht, Lohn und HR im Newsletter, kostenlos.</p>
-<p><a class="btn red" href="newsletter.html#anmelden">Newsletter abonnieren</a></p>
 </div>"""
-    write("karriere.html", layout("Karriere im HR: Stellen und Weiterbildung", body, 0, active="karriere",
-          desc="Karriere im HR in der Schweiz: aktuelle HR-Stellen, Weiterbildungen vom HR-Assistenten bis zum eidg. Diplom und MAS, Bundesbeiträge und häufige Fragen."))
+    write("karriere.html", layout("Karriere im HR: Jobs, Weiterbildung und Studium", body, 0, active="karriere",
+          desc="Karriere im HR in der Schweiz: aktuelle HR-Jobs, HR-Weiterbildung vom HR-Assistenten bis zum eidg. Diplom und MAS sowie HR-Studium an Fachhochschulen und Universitäten."))
 
 
 def build_article(a, draft=False):
@@ -1008,7 +1010,7 @@ def build_article(a, draft=False):
         related += [x for x in articles() if x["id"] != a["id"] and x not in related][:3 - len(related)]
     event = f'<p class="event">Ereignis vom {d_long(a["date"])}</p>' if a.get("date") and a["date"] != a["published"] else ""
     refs_block = f'<p class="refs-label">Rechtsgrundlagen und Stichworte</p><div class="refs">{refs}</div>' if refs else ""
-    themes_html = "".join(f'<a class="topic theme-link" href="{up}thema/{t["slug"]}.html">Themenseite: {e(t.get("short") or t["title"].split(":")[0])}</a>' for t in themes_for(a))
+    themes_html = "".join(f'<a class="topic theme-link" href="{up}{THEME_ROOT_PAGES.get(t["slug"]) or "thema/" + t["slug"] + ".html"}">Themenseite: {e(t.get("short") or t["title"].split(":")[0])}</a>' for t in themes_for(a))
     practice_h = "Das heisst für Legal" if k == "legal" else "Das heisst für HR"
     toc = ""
     if len(a.get("sections", [])) >= 4:
@@ -1264,7 +1266,7 @@ def build_calculators():
         form, js, refs = tools.CALCS[k]
         others = "".join(f'<a class="tool-chip" href="{kk}.html" style="{cat_style(cc)}">{ICONS[cc]}{e(tt)}</a>' for kk, tt, _, cc in tools.RECHNER if kk != k)
         related = [t for t in THEMEN if k in t.get("tools", [])]
-        related_html = ("<h2>Mehr zum Thema</h2><div class=\"tool-chips\">" + "".join(f'<a class="tool-chip" href="{up}thema/{t["slug"]}.html" style="{cat_style(t.get("category", "praxis"))}">{ICONS[t.get("category", "praxis")]}{e(t["title"])}</a>' for t in related) + "</div>") if related else ""
+        related_html = ("<h2>Mehr zum Thema</h2><div class=\"tool-chips\">" + "".join(f'<a class="tool-chip" href="{theme_href(t, up)}" style="{cat_style(t.get("category", "praxis"))}">{ICONS[t.get("category", "praxis")]}{e(t["title"])}</a>' for t in related) + "</div>") if related else ""
         body = f"""<section class="cat-hero" style="{cat_style(c)}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS[c]}</span>
   <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="index.html">Rechner</a></div><h1>{e(title)}</h1><p class="lead">{e(desc)}</p></div>
@@ -1326,7 +1328,7 @@ def build_search():
   <h2>Beliebte Stichworte</h2>
   <div class="topics">{"".join(f'<button type="button" class="topic" data-q="{e(t)}">{e(t)}</button>' for t in top_tags(14))}</div>
   <h2>Oder direkt zu einem Thema</h2>
-  <div class="topics">{"".join(f'<a class="topic theme-link" href="thema/{t["slug"]}.html">{e(t.get("short") or t["title"].split(":")[0])}</a>' for t in [x for x in THEMEN if not x["slug"].startswith("unterschied-")][:8])}<a class="topic" href="thema/index.html">Alle Themen</a></div>
+  <div class="topics">{"".join(f'<a class="topic theme-link" href="{theme_href(t)}">{e(t.get("short") or t["title"].split(":")[0])}</a>' for t in [x for x in THEMEN if not x["slug"].startswith("unterschied-")][:8])}<a class="topic" href="thema/index.html">Alle Themen</a></div>
 </div>
 <div id="results" class="day-list"></div>
 </div>
@@ -1637,6 +1639,16 @@ def themes_for(a):
     return (by_tag + by_word)[:3]
 
 
+# Themen, die als eigene Seite auf der ersten Ebene erscheinen (Karriere-Bereich);
+# unter thema/<slug>.html bleibt nur eine Weiterleitung.
+THEME_ROOT_PAGES = {"weiterbildung-hr": "weiterbildung.html", "ausbildung-hr": "ausbildung.html"}
+
+
+def theme_href(t, up=""):
+    root = THEME_ROOT_PAGES.get(t["slug"])
+    return f"{up}{root}" if root else f"{up}thema/{t['slug']}.html"
+
+
 def theme_articles(t):
     return [a for a in articles() if t in themes_for(a) or t["slug"] in [x["slug"] for x in themes_for(a)]]
 
@@ -1647,9 +1659,12 @@ def build_themes():
     calc = {r[0]: r for r in tools.RECHNER}
     cards = ""
     for t in THEMEN:
+        root = THEME_ROOT_PAGES.get(t["slug"])
+        up = "" if root else "../"
+        tp = "thema/" if root else ""
         k = t.get("category", "praxis")
         items = theme_articles(t)
-        url = f"{SITE_URL}thema/{t['slug']}.html"
+        url = f"{SITE_URL}{root}" if root else f"{SITE_URL}thema/{t['slug']}.html"
         def _items(x):
             if not x.get("items"):
                 return ""
@@ -1672,7 +1687,7 @@ def build_themes():
                 if it.get("a") in art_ids:
                     links.append(f'<a href="{up}artikel/{it["a"]}.html">Zum Beitrag</a>')
                 if it.get("th") in theme_slugs:
-                    links.append(f'<a href="{it["th"]}.html">Zum Thema</a>')
+                    links.append(f'<a href="{tp}{it["th"]}.html">Zum Thema</a>')
                 more = f' <span class="cl-links">{" · ".join(links)}</span>' if links else ""
                 lis += f'<li><label><input type="checkbox"><span><b>{e(it["t"])}</b>{(" – " + e(it["d"])) if it.get("d") else ""}{more}</span></label></li>'
             secs += f'<h2>{e(grp["h"])}</h2><ul class="checklist">{lis}</ul>'
@@ -1684,11 +1699,13 @@ def build_themes():
         faq = "".join(f'<details class="faq-item"><summary>{e(f["q"])}</summary><p>{e(f["a"])}</p></details>' for f in t.get("faq", []))
         tools_html = "".join(f'<a class="tool-card" href="{up}rechner/{c}.html" style="{cat_style(calc[c][3])}"><span class="mini-ico" aria-hidden="true">{ICONS[calc[c][3]]}</span><h3>{e(calc[c][1])}</h3><p>{e(calc[c][2])}</p><span class="more">Rechner öffnen</span></a>' for c in t.get("tools", []) if c in calc)
         refs = "".join(f'<span class="ref">{e(r)}</span>' for r in t.get("refs", []))
-        others = "".join(f'<a class="topic" href="{x["slug"]}.html">{e(x.get("short") or x["title"].split(":")[0])}</a>' for x in THEMEN if x is not t and not x["slug"].startswith("unterschied-"))
+        others = "".join(f'<a class="topic" href="{(up + THEME_ROOT_PAGES[x["slug"]]) if x["slug"] in THEME_ROOT_PAGES else tp + x["slug"] + ".html"}">{e(x.get("short") or x["title"].split(":")[0])}</a>' for x in THEMEN if x is not t and not x["slug"].startswith("unterschied-"))
+        if root:
+            secs = secs.replace('href="../', 'href="')
         grid = "".join(card(a, up) for a in items[:12]) or '<p class="empty">Zu diesem Thema erscheinen laufend neue Beiträge.</p>'
         body = f"""<section class="cat-hero" style="{cat_style(k)}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS[k]}</span>
-  <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="index.html">Themen</a></div><span class="hand">{e(t.get("kicker") or ("Vergleich" if t.get("compare") else "Thema"))}</span><h1>{e(t['title'])}</h1><p class="lead">{e(t['intro'])}</p>{f'<p class="count">{len(items)} {"Beitrag" if len(items) == 1 else "Beiträge"} zum Thema</p>' if items else ""}</div>
+  <div><div class="crumbs">{f'<a href="index.html">Home</a> › <a href="karriere.html">Karriere</a>' if root else f'<a href="{up}index.html">Home</a> › <a href="index.html">Themen</a>'}</div><span class="hand">{e(t.get("kicker") or ("Vergleich" if t.get("compare") else "Thema"))}</span><h1>{e(t['title'])}</h1><p class="lead">{e(t['intro'])}</p>{f'<p class="count">{len(items)} {"Beitrag" if len(items) == 1 else "Beiträge"} zum Thema</p>' if items else ""}</div>
 </div></section>
 <div class="narrow theme-body" style="{cat_style(k)}">
   <div class="body">{secs}</div>
@@ -1705,8 +1722,14 @@ def build_themes():
                "dateModified": DATA["updated"], "publisher": PUBLISHER_LD, "about": t.get("refs", [])}, breadcrumb([("Aktuell", SITE_URL), ("Themen", SITE_URL + "thema/"), (t["title"], url)])]
         if t.get("faq"):
             ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in t["faq"]]})
-        write(f"thema/{t['slug']}.html", layout(t.get("seo_title", t["title"]), body, 1, desc=t["description"], active="themen", ld=ld, cat=k))
-        cards += f'<a class="tool-card" href="{t["slug"]}.html" style="{cat_style(k)}"><span class="mini-ico" aria-hidden="true">{ICONS[k]}</span><h3>{e(t["title"])}</h3><p>{e(t["description"])}</p><span class="more">{(str(len(items)) + (" Beitrag" if len(items) == 1 else " Beiträge") + " · ") if items else ""}Thema öffnen</span></a>'
+        if root:
+            ld[1] = breadcrumb([("Home", SITE_URL), ("Karriere", SITE_URL + "karriere.html"), (t["title"], url)])
+            write(root, layout(t.get("seo_title", t["title"]), body, 0, desc=t["description"], active="karriere", ld=ld, cat=k))
+            write(f"thema/{t['slug']}.html", f'<!DOCTYPE html><html lang="de-CH"><head><meta charset="utf-8"><title>{e(t["title"])}</title><link rel="canonical" href="{url}"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url=../{root}"></head><body><p>Diese Seite ist umgezogen: <a href="../{root}">{e(t["title"])}</a></p></body></html>\n')
+        else:
+            write(f"thema/{t['slug']}.html", layout(t.get("seo_title", t["title"]), body, 1, desc=t["description"], active="themen", ld=ld, cat=k))
+        cards += f'<a class="tool-card" href="{("../" + root) if root else t["slug"] + ".html"}" style="{cat_style(k)}"><span class="mini-ico" aria-hidden="true">{ICONS[k]}</span><h3>{e(t["title"])}</h3><p>{e(t["description"])}</p><span class="more">{(str(len(items)) + (" Beitrag" if len(items) == 1 else " Beiträge") + " · ") if items else ""}Thema öffnen</span></a>'
+    up = "../"
     # Neuerungen des kommenden Jahres
     y = str(neuerungen_year())
     entries = []
