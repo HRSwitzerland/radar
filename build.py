@@ -961,7 +961,7 @@ def build_career():
         ("+", "Hochschule", "CAS, DAS und MAS in HRM oder Arbeitsrecht", "Berufsbegleitend an ZHAW, FHNW, BFH und weiteren, vor allem mit Hochschulabschluss."),
     ]
     steps_html = "".join(f'<a class="career-step" href="weiterbildung.html"><span class="step-no">{n}</span><span class="step-k">{e(k)}</span><b>{e(h)}</b><span>{e(p)}</span></a>' for n, k, h, p in steps)
-    faqs = [("unterschied-hr-fachfrau-leiter-hr", "HR-Fachfrau oder Leiter HR: welcher Abschluss passt?"),
+    faqs = [("unterschied-leiter-hr-mas-hrm", "Leiter/in HR mit eidg. Diplom oder MAS HRM?"),
             ("unterschied-arbeitszeugnis-arbeitsbestaetigung", "Arbeitszeugnis oder Arbeitsbestätigung?"),
             ("unterschied-befristet-unbefristet", "Befristeter oder unbefristeter Vertrag?"),
             ("unterschied-temporaer-festanstellung", "Temporärstelle oder Festanstellung?"),
@@ -1642,6 +1642,8 @@ def themes_for(a):
 # Themen, die als eigene Seite auf der ersten Ebene erscheinen (Karriere-Bereich);
 # unter thema/<slug>.html bleibt nur eine Weiterleitung.
 THEME_ROOT_PAGES = {"weiterbildung-hr": "weiterbildung.html", "ausbildung-hr": "ausbildung.html"}
+# Frühere Themenadressen, die auf eine neue Seite weiterleiten.
+THEME_REDIRECTS = {"unterschied-hr-fachfrau-leiter-hr": "unterschied-leiter-hr-mas-hrm.html"}
 
 
 def theme_href(t, up=""):
@@ -1730,6 +1732,8 @@ def build_themes():
             write(f"thema/{t['slug']}.html", layout(t.get("seo_title", t["title"]), body, 1, desc=t["description"], active="themen", ld=ld, cat=k))
         cards += f'<a class="tool-card" href="{("../" + root) if root else t["slug"] + ".html"}" style="{cat_style(k)}"><span class="mini-ico" aria-hidden="true">{ICONS[k]}</span><h3>{e(t["title"])}</h3><p>{e(t["description"])}</p><span class="more">{(str(len(items)) + (" Beitrag" if len(items) == 1 else " Beiträge") + " · ") if items else ""}Thema öffnen</span></a>'
     up = "../"
+    for old, target in THEME_REDIRECTS.items():
+        write(f"thema/{old}.html", f'<!DOCTYPE html><html lang="de-CH"><head><meta charset="utf-8"><title>Weitergeleitet</title><link rel="canonical" href="{SITE_URL}thema/{target}"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url={target}"></head><body><p>Diese Seite ist umgezogen: <a href="{target}">zur neuen Seite</a></p></body></html>\n')
     # Neuerungen des kommenden Jahres
     y = str(neuerungen_year())
     entries = []

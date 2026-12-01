@@ -3143,8 +3143,8 @@
           "h": "Weiterbildung",
           "items": [
             {
-              "t": "HR-Fachfrau/-mann oder Leiter/in HR",
-              "u": "unterschied-hr-fachfrau-leiter-hr.html"
+              "t": "Leiter/in HR (eidg. Diplom) oder MAS HRM",
+              "u": "unterschied-leiter-hr-mas-hrm.html"
             }
           ]
         }
@@ -4207,62 +4207,85 @@
       }
     },
     {
-      "slug": "unterschied-hr-fachfrau-leiter-hr",
-      "short": "HR-Fachfrau vs. Leiter HR",
+      "slug": "unterschied-leiter-hr-mas-hrm",
+      "short": "Leiter HR (eidg. Diplom) vs. MAS HRM",
       "category": "praxis",
-      "title": "HR-Fachfrau/-mann oder Leiter/in HR: welcher Abschluss passt?",
-      "seo_title": "HR-Fachfrau vs. Leiter HR: Abschlüsse im Vergleich",
-      "description": "Eidg. Fachausweis HR-Fachleute und eidg. Diplom Leiter/in Human Resources im Vergleich: Stufe, Zulassung, Inhalte, Zielfunktion und Bundesbeiträge.",
-      "intro": "Die beiden wichtigsten eidgenössischen HR-Abschlüsse bauen aufeinander auf. Der Fachausweis qualifiziert für operative und fachliche HR-Aufgaben, das Diplom für strategische und leitende Funktionen.",
+      "title": "Leiter/in HR mit eidg. Diplom oder MAS in HRM: was passt für die HR-Leitung?",
+      "seo_title": "Leiter HR eidg. Diplom oder MAS HRM: der Vergleich",
+      "description": "Höhere Fachprüfung Leiter/in Human Resources oder MAS in Human Resource Management: Zulassung, Dauer, Kosten, Bundesbeiträge, Ausrichtung und Anerkennung im Vergleich.",
+      "intro": "Wer eine HR-Abteilung führen will, steht oft vor derselben Frage: das eidgenössische Diplom als Leiter/in Human Resources oder ein MAS in Human Resource Management an einer Fachhochschule? Beide Abschlüsse zielen auf HR-Führungsfunktionen, unterscheiden sich aber bei Zulassung, Kosten, Prüfung und Ausrichtung. Fachausweis und Diplom bauen dagegen aufeinander auf und sind keine Alternativen. Stand Dezember 2026, Angaben ohne Gewähr.",
       "compare": {
         "cols": [
-          "HR-Fachfrau/-mann mit eidg. Fachausweis",
-          "Leiter/in HR mit eidg. Diplom"
+          "Leiter/in HR mit eidg. Diplom",
+          "MAS in Human Resource Management"
         ],
         "rows": [
           [
-            "Stufe",
-            "Berufsprüfung (Professional Bachelor)",
-            "Höhere Fachprüfung (Professional Master)"
+            "Art des Abschlusses",
+            "Höhere Fachprüfung der höheren Berufsbildung; seit 1. Oktober 2026 mit Titelzusatz «Professional Master»",
+            "Weiterbildung einer Hochschule (Master of Advanced Studies), mindestens 60 ECTS; kein konsekutiver Master"
           ],
           [
-            "Zielfunktion",
-            "HR-Generalist/in, HR Business Partner, Personalberatung",
-            "HR-Leitung, HR-Strategie, Mitglied der Geschäftsleitung"
+            "Prüfung",
+            "eidgenössische Prüfung von HRSE, für alle Kandidierenden gleich, unabhängig von der Schule",
+            "Leistungsnachweise und Masterarbeit der jeweiligen Hochschule"
           ],
           [
             "Zulassung",
-            "Abschluss Sekundarstufe II, HRSE-Zertifikat HR-Assistent/in, HR-Praxis",
-            "In der Regel Fachausweis im HR und mehrjährige Berufserfahrung, davon mindestens 2 Jahre in einer HR-Funktion"
+            "in der Regel Fachausweis im HR und mehrjährige Praxis; mit Hochschulabschluss z.B. mindestens 6 Jahre Berufserfahrung, davon 4 Jahre qualifizierte HR-Praxis",
+            "Hochschulabschluss oder Aufnahme «sur dossier», etwa mit eidg. Fachausweis; meist HR-Praxis (z.B. FHNW: 2–3 Jahre)"
           ],
           [
-            "Inhalte",
-            "HR-Prozesse, Arbeitsrecht, Sozialversicherungen, Rekrutierung, Personaladministration",
-            "HR-Strategie, Organisation, Change, Führung, Personalpolitik"
+            "Dauer",
+            "Vorbereitung mehrere Semester berufsbegleitend",
+            "2–3 Jahre berufsbegleitend, meist aus mehreren CAS plus Masterarbeit"
           ],
           [
-            "Fachrichtungen",
-            "Betriebliches HRM, öffentliche Personalvermittlung, private Personalvermittlung und -verleih",
-            "Keine"
+            "Kosten",
+            "Kurs je nach Schule, z.B. NBW CHF 6'480 pro Semester, plus Prüfungsgebühr",
+            "rund CHF 27'000–34'000 (z.B. ZHAW ab CHF 27'280, FHNW CHF 30'500, HWZ CHF 33'550)"
           ],
           [
-            "Bundesbeitrag an Kurskosten",
-            "50 Prozent, max. CHF 9'500",
-            "50 Prozent, max. CHF 10'500"
+            "Bundesbeitrag",
+            "50 Prozent der Kursgebühren, höchstens CHF 10'500, wenn die Prüfung abgelegt wird",
+            "keiner"
+          ],
+          [
+            "Ausrichtung",
+            "Berufsbild der HR-Leitung: HR-Strategie, Organisation, Führung, Personalpolitik",
+            "je nach Schule unterschiedlich, z.B. psychologischer Schwerpunkt (ZHAW IAP) oder Leadership (HWZ); wissenschaftlich fundiert"
+          ],
+          [
+            "Typische Zielfunktion",
+            "HR-Leitung in einem KMU oder HR-Verantwortung für einen Teilbereich eines Grossunternehmens",
+            "HR-Leitung, HR Business Partner auf Kaderstufe, HR-Beratung, Projekte und Organisationsentwicklung"
+          ],
+          [
+            "Weiterführend",
+            "Aufnahme in CAS/MAS «sur dossier» möglich; viele Hochschulen lassen Abschlüsse der höheren Berufsbildung zu",
+            "z.B. MBA oder EMBA; mit dem MAS HRM der FHNW gelten erleichterte Bedingungen für deren MBA"
           ]
         ]
       },
       "sections": [
         {
           "h": "Welcher Weg passt?",
-          "p": "Wer HR-Prozesse selbständig betreut und Linienvorgesetzte berät, ist mit dem Fachausweis gut ausgerüstet. Wer eine HR-Abteilung führt oder HR strategisch mitgestaltet, profitiert vom Diplom. Für Personen mit Hochschulabschluss kann auch ein MAS in Human Resource Management eine Alternative sein. Alle Wege, Anbieter und Kosten stehen auf der Seite Weiterbildung im HR."
+          "p": "Das eidgenössische Diplom ist die naheliegende Wahl für HR-Fachleute mit Fachausweis, die in die Leitung wollen: Der Abschluss ist breit bekannt, schweizweit einheitlich geprüft und der Bund trägt die Hälfte der Kurskosten. Der MAS eignet sich besonders für Personen mit Hochschulabschluss, für Quereinsteigende aus anderen Fachgebieten und für alle, die einen bestimmten Schwerpunkt vertiefen oder später einen MBA anhängen wollen. Wer bereits ein eidgenössisches Diplom hat, kann sich mit einzelnen CAS gezielt weiterbilden, etwa im Arbeitsrecht oder in HR-Analytics."
+        },
+        {
+          "h": "Und der Fachausweis?",
+          "p": "Die Berufsprüfung HR-Fachfrau/HR-Fachmann mit eidg. Fachausweis (Professional Bachelor) ist keine Alternative zum Diplom, sondern die Stufe davor. Sie qualifiziert für operative und fachliche HR-Aufgaben, etwa als HR-Generalist/in oder HR Business Partner, und ist in der Regel Voraussetzung für die höhere Fachprüfung. Alle Stufen, Schulen und Kosten stehen auf der Seite HR-Weiterbildung."
         },
         {
           "h": "Weiterlesen",
           "items": [
             {
-              "t": "Weiterbildung im HR: alle Abschlüsse und Anbieter",
-              "u": "weiterbildung-hr.html"
+              "t": "HR-Weiterbildung: alle Abschlüsse, Schulen und Kosten",
+              "u": "../weiterbildung.html"
+            },
+            {
+              "t": "HR-Ausbildung und Studium",
+              "u": "../ausbildung.html"
             },
             {
               "t": "Alle Unterschiede im Überblick",
@@ -4273,16 +4296,20 @@
       ],
       "faq": [
         {
-          "q": "Kann ich direkt die höhere Fachprüfung Leiter/in HR machen?",
-          "a": "Mit einem Hochschulabschluss oder langjähriger Führungserfahrung gibt es eigene Zulassungswege. Massgebend ist die Prüfungsordnung von HRSE."
+          "q": "Ist das eidgenössische Diplom gleichwertig mit einem MAS?",
+          "a": "Die Abschlüsse gehören zu verschiedenen Bildungssystemen: das Diplom zur höheren Berufsbildung, der MAS zur Hochschulweiterbildung. Beide zielen auf Führungsfunktionen im HR. Das Diplom trägt seit 1. Oktober 2026 den Titelzusatz «Professional Master», ist aber kein Hochschulmaster; der MAS ist ebenfalls kein konsekutiver Master."
         },
         {
-          "q": "Wie lange dauern die Vorbereitungslehrgänge?",
-          "a": "Für den Fachausweis meist zwei bis drei Semester, für das Diplom ähnlich lange, jeweils berufsbegleitend."
+          "q": "Kann man ohne Fachausweis direkt das Diplom Leiter/in HR machen?",
+          "a": "Mit einem Hochschulabschluss gibt es einen eigenen Zulassungsweg; verlangt wird dann zum Beispiel mehrjährige Berufserfahrung, davon mehrere Jahre qualifizierte HR-Praxis. Massgebend ist die Prüfungsordnung von HRSE."
         },
         {
-          "q": "Wer führt die Prüfungen durch?",
-          "a": "Beide Prüfungen führt HRSE (Human Resources Swiss Exams) durch."
+          "q": "Kann man mit eidgenössischem Diplom einen MAS machen?",
+          "a": "Oft ja. Viele Fachhochschulen nehmen Personen mit Abschluss der höheren Berufsbildung (eidg. Fachausweis, eidg. Diplom oder Diplom HF) auch ohne Hochschulabschluss in CAS und MAS auf, teilweise mit Zulassungsgespräch."
+        },
+        {
+          "q": "Welche Variante ist günstiger?",
+          "a": "In der Regel das eidgenössische Diplom: Die Kurskosten sind tiefer und der Bund übernimmt die Hälfte, höchstens CHF 10'500. Für einen MAS rechnen Sie mit rund CHF 27'000 bis 34'000 ohne Bundesbeitrag; viele Arbeitgeber beteiligen sich aber an den Kosten."
         }
       ],
       "tools": [],
