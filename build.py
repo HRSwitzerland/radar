@@ -661,24 +661,15 @@ def build_news():
     <aside class="side-stories" aria-label="Weitere Top-Beiträge"><h2 class="hand">Ebenfalls wichtig</h2>{"".join(mini_row(a, "") for a in side)}</aside>
   </div>
 </div></section>
-{WAVE}
-<section class="block band"><div class="wrap">
-  <div class="block-head"><div><span class="hand">Zum Nachschlagen</span><h2>Auf einen Blick</h2></div><a class="see-all" href="aenderungen.html">Alle Änderungen</a></div>
-  <div class="two">{kennzahlen_panel()}{termine_panel(6)}</div>
-</div></section>
-{WAVE_FLIP}
 <section class="block"><div class="wrap">
   <div class="block-head"><div><span class="hand">Frisch eingetroffen</span><h2>Neueste Beiträge</h2></div>{chips('#latest .card', {a['category'] for a in latest})}</div>
   <div class="grid" id="latest">{"".join(card(a, "") for a in latest)}</div>
   <p class="latest-more-row"><button type="button" class="btn ghost latest-more" id="latest-more" hidden>Weitere {max(0, len(latest) - 6)} Beiträge anzeigen</button></p>
 </div></section>
-{nl_inline()}
-{home_extras()}
-{home_background(bg_items)}
+{week_teaser()}
 <section class="block"><div class="wrap">
-  <div class="block-head"><div><span class="hand">Nach Themen stöbern</span><h2>Die Rubriken</h2></div></div>
+  <div class="block-head"><div><span class="hand">Nach Rubriken</span><h2>News nach Rubriken</h2></div></div>
   <div class="cat-dir">{sections}</div>
-  <div class="topics-box"><h3>Beliebte Stichworte</h3><div class="topics">{tag_html}</div></div>
 </div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
            "description": DEFAULT_DESC, "publisher": PUBLISHER_LD,
@@ -706,8 +697,6 @@ def build_home():
   <span class="hn-meta">{'<span class="hn-pill">Top-Thema</span>' if i == 0 else ""}<span class="hn-cat">{e(CATS[a["category"]][1])}</span><time datetime="{a["published"]}">{d_short(a["published"])}</time></span>
   <b>{e(a["title"])}</b><span class="hn-teaser">{e(teaser(a, 170 if i == 0 else 120))}</span></a>'''
         for i, a in enumerate(news))
-    up_items = upcoming_list()[:3]
-    up_html = "".join(f'<li><time datetime="{d}">{d_short(d)}</time>{e(l if len(l) <= 70 else l[:70].rsplit(" ", 1)[0] + " …")}</li>' for d, l in up_items)
     calc_html = "".join(f'<li>{e(t)}</li>' for k, t, _, c in tools.RECHNER)
     n_bg = len(background_articles())
     try:
@@ -720,8 +709,7 @@ def build_home():
         return f'''<a class="hf-tile" href="{href}" style="{cat_style(accent)}"><span class="hf-kicker">{kicker}</span><h3>{title}</h3><p>{text}</p>{extra}<span class="more">Öffnen</span></a>'''
 
     tiles = "".join([
-        tile("aenderungen.html", "Zeitleiste", "Das ändert sich", "Alle kommenden Inkrafttreten, Fristen und Stichtage für HR auf einen Blick.",
-             f'<ul class="hf-list hf-dates">{up_html}</ul>' if up_html else "", "gesetze"),
+        tile("aenderungen.html", "Zeitleiste", "Das ändert sich", "Alle kommenden Inkrafttreten, Fristen und Stichtage für HR, nach Monat geordnet und als Kalender zum Abonnieren.", "", "gesetze"),
         tile("rechner/index.html", "Werkzeuge", "Rechner", "Fristen und Ansprüche in Sekunden berechnen, mit Gesetzesgrundlage.",
              f'<ul class="hf-list">{calc_html}</ul>', "lohn"),
         tile("vorlagen/index.html", "Downloads", "Vorlagen", f"{len(vl) or 'Kostenlose'} Mustervorlagen und Leitfäden für den HR-Alltag, als Word und PDF.", f'<ul class="hf-list">{vor_html}</ul>' if vor_html else "", "praxis"),
@@ -738,6 +726,10 @@ def build_home():
 <section class="home-news"><div class="wrap">
   <div class="block-head"><div><span class="hand">Neu auf dem Radar</span><h2>Die neusten News</h2><p class="hn-sub">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div><a class="more-link" href="news.html">Alle News →</a></div>
   <div class="hn-grid">{news_html}</div>
+</div></section>
+<section class="block band home-glance"><div class="wrap">
+  <div class="block-head"><div><span class="hand">Zum Nachschlagen</span><h2>Auf einen Blick</h2></div><a class="see-all" href="aenderungen.html">Alle Änderungen</a></div>
+  <div class="two">{kennzahlen_panel()}{termine_panel(5)}</div>
 </div></section>
 <section class="home-features"><div class="wrap">
   <div class="block-head"><div><span class="hand">Mehr auf HR Radar</span><h2>Alles für den HR-Alltag</h2></div></div>
@@ -1018,6 +1010,19 @@ def home_extras():
     return f"""<section class="block"><div class="wrap"><div class="extras">
   <div class="extra-card week-card"><span class="hand">Die Woche im HR</span><h3><a href="woche/{wid}.html">KW {int(w)}/{y}: Das Wichtigste</a></h3><ol>{lis}</ol><a class="more" href="woche/{wid}.html">Zum Wochenrückblick</a></div>
   <div class="extra-card tools-card"><span class="hand">Werkzeugkiste</span><h3>HR-Rechner</h3><p>Fristen, Lohnfortzahlung, Ferien und BVG in Sekunden berechnet.</p><div class="tool-chips">{calc}</div></div>
+</div></div></section>"""
+
+
+def week_teaser():
+    wm = weeks_map()
+    if not wm:
+        return ""
+    wid = max(wm)
+    top = week_top(wm[wid], len(wm[wid]))[:3]
+    lis = "".join(f'<li><a href="artikel/{a["id"]}.html">{e(a["title"])}</a></li>' for a in top)
+    y, w = wid.split("-")
+    return f"""<section class="block"><div class="wrap"><div class="extras extras-one">
+  <div class="extra-card week-card"><span class="hand">Die Woche im HR</span><h3><a href="woche/{wid}.html">KW {int(w)}/{y}: Das Wichtigste</a></h3><ol>{lis}</ol><a class="more" href="woche/{wid}.html">Zum Wochenrückblick</a> · <a class="more" href="woche/index.html">Alle Wochenrückblicke</a></div>
 </div></div></section>"""
 
 

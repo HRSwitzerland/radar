@@ -851,3 +851,4 @@ button.topic { font: 700 .9rem var(--font-body); cursor: pointer; }
   .hn-grid, .hf-grid { grid-template-columns: minmax(0, 1fr); }
   .hn-item.hn-top { padding: 20px 20px 22px; }
 }
+.extras.extras-one { grid-template-columns: minmax(0, 1fr); max-width: 760px; }
