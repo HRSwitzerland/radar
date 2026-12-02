@@ -9,8 +9,78 @@
     "support_url": "https://buymeacoffee.com/hrradar",
     "goatcounter": "hrradar"
   },
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "articles": [
+    {
+      "id": "1c-505-2025-pikettdienst-personalwohnung",
+      "published": "2026-12-02",
+      "date": "2026-08-24",
+      "category": "arbeitsrecht",
+      "featured": true,
+      "tags": [
+        "Pikettdienst",
+        "Arbeitszeit",
+        "Überzeit",
+        "Ruhezeit",
+        "Gesundheitswesen"
+      ],
+      "title": "BGer 1C_505/2025: Pikettdienst in der Personalwohnung zählt voll als Arbeitszeit",
+      "teaser": "Eine Rettungssanitäterin leistete Pikett in einer Personalwohnung ausserhalb des Spitals, mit wenigen Minuten Ausrückzeit. Das Bundesgericht bestätigt: Die ganze Pikettzeit ist Arbeitszeit. Der Arbeitgeber muss rund CHF 79'000 nachzahlen.",
+      "summary": "Mit Urteil 1C_505/2025 vom 24. August 2026 hat das Bundesgericht die Beschwerde eines Bündner Spitals abgewiesen. Eine Rettungssanitäterin hatte Pikett in einer vom Arbeitgeber gestellten, gemeinsam genutzten Personalwohnung geleistet und musste in Uniform innert 2 bis 10 Minuten ausrücken. Entscheidend ist nicht, ob die Wohnung ausserhalb des Betriebs liegt, sondern wie frei die Mitarbeiterin über ihre Zeit verfügen konnte. Weil das kaum der Fall war, zählt die gesamte Pikettzeit als Arbeitszeit, samt Folgen für Überzeit und Ruhezeiten.",
+      "sections": [
+        {
+          "h": "Der Fall: Pikett mit zwei Minuten Ausrückzeit",
+          "p": "Die Arbeitnehmerin arbeitete seit Juni 2018 als diplomierte Rettungssanitäterin in einem Pensum von 80 Prozent bei einem Spital im Kanton Graubünden. Für den Pikettdienst stellte ihr der Arbeitgeber eine Personalwohnung ausserhalb des Spitalgeländes zur Verfügung, die sie mit anderen Mitarbeitenden teilte. Sie musste Uniform tragen und tagsüber innert 5, nachts innert 10 Minuten ausrücken können; nach einer Zertifizierung des Rettungsdienstes im September 2021 waren es noch 2 beziehungsweise 5 Minuten. Rückwirkend forderte sie die Anrechnung von rund 2'000 Pikettstunden aus den Jahren 2018 bis 2021 als Arbeitszeit, teilweise als Überzeit mit Zuschlag. Das Obergericht Graubünden gab ihr recht und sprach netto CHF 79'285.60 plus 5 Prozent Verzugszins zu."
+        },
+        {
+          "h": "Die Regel: Pikett im Betrieb oder ausserhalb",
+          "p": "Das Arbeitsgesetz unterscheidet zwei Formen. Wird Pikett im Betrieb geleistet, gilt die gesamte zur Verfügung gestellte Zeit als Arbeitszeit (Art. 15 Abs. 1 ArGV 1). Ausserhalb des Betriebs zählen grundsätzlich nur die tatsächlichen Einsätze und der Arbeitsweg (Art. 15 Abs. 2 ArGV 1). Für Spitäler und Kliniken gilt zusätzlich Art. 8a ArGV 2: Die Interventionszeit soll grundsätzlich mindestens 30 Minuten betragen; ist sie aus zwingenden Gründen kürzer, gibt es eine Zeitgutschrift von 10 Prozent der inaktiven Pikettzeit. Zwingt die kurze Interventionszeit dazu, sich faktisch im Betrieb aufzuhalten, ist die ganze Zeit Arbeitszeit (Art. 8a Abs. 3 ArGV 2)."
+        },
+        {
+          "h": "Warum die Personalwohnung nicht als Zuhause gilt",
+          "p": "Das Spital argumentierte, die Mitarbeiterin habe in der Wohnung Serien schauen, soziale Medien nutzen oder Zeit mit Kolleginnen und Kollegen verbringen können. Das Bundesgericht liess das nicht gelten: Massgebend seien die objektiven Möglichkeiten zur Erholung und Freizeitgestaltung, nicht die Aktivitäten, die der Arbeitgeber für zumutbar hält. Eine gemeinsam genutzte Personalwohnung biete nicht die Privatsphäre der eigenen Wohnung, Kontakt mit Arbeitskollegen ersetze nicht Familie und Freunde, und digitaler Kontakt nicht persönliche Begegnungen. Wegen der sehr kurzen Ausrückzeiten war die Wohnung deshalb einem Aufenthalt im Betrieb gleichzustellen. Die 10-Prozent-Gutschrift genügte nicht, weil sie echten Pikett ausserhalb des Betriebs voraussetzt."
+        },
+        {
+          "h": "Einordnung: Was das Urteil für andere Betriebe bedeutet",
+          "p": "Das Urteil betrifft ein öffentlich-rechtliches Arbeitsverhältnis, die Auslegung von Art. 15 ArGV 1 und Art. 8a ArGV 2 gilt aber auch für private Arbeitgeber, die dem Arbeitsgesetz unterstehen, etwa private Spitäler, Heime, Rettungsdienste oder technische Bereitschaftsdienste. Öffentliche Verwaltungen sind von den Arbeits- und Ruhezeitvorschriften des Arbeitsgesetzes grundsätzlich ausgenommen, ausser ihr Personalrecht verweist darauf oder die Einrichtung ist privatrechtlich organisiert. Zu unterscheiden ist ausserdem die Frage der Bezahlung: Dass Pikett als Arbeitszeit gilt, verlangt nicht automatisch den vollen Stundenlohn, ein tieferer Pikettansatz kann vereinbart werden. Wird aber die Höchstarbeitszeit überschritten, greifen die Regeln zu Überzeit und Zuschlag, und inaktive Pikettstunden können nicht gleichzeitig als gesetzliche Ruhezeit gelten. Politisch ist der Pikettdienst ebenfalls ein Thema: In der Wintersession berät das Parlament über eine gesetzliche Regelung für die Pflege."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Pikettregelungen mit Interventionszeiten unter 30 Minuten überprüfen. Je kürzer die Ausrückzeit, desto eher gilt die ganze Pikettzeit als Arbeitszeit, auch wenn der Aufenthaltsort ausserhalb des Betriebs liegt.",
+        "Das heisst für HR: Eine Personalwohnung, ein Bereitschaftszimmer oder ein vorgegebener Radius ersetzt nicht die eigene Wohnung. Massgebend sind die tatsächliche Bewegungsfreiheit, Privatsphäre, Kleidervorschriften und Erholungsmöglichkeiten.",
+        "Das heisst für HR: Pikett- und Einsatzzeiten getrennt und vollständig erfassen und gegen Höchstarbeitszeit, Überzeit und die 11-stündige tägliche Ruhezeit prüfen. Nachforderungen über mehrere Jahre können sonst schnell fünfstellig werden.",
+        "Das heisst für HR: Die Pikettentschädigung im Vertrag oder Reglement klar regeln. Eine pauschale oder tiefere Pikettzulage befreit nicht von gesetzlichen Überzeitregeln."
+      ],
+      "refs": [
+        "BGer 1C_505/2025 vom 24.08.2026",
+        "Art. 14 und 15 ArGV 1",
+        "Art. 8a ArGV 2",
+        "Art. 9, 12 und 13 ArG",
+        "Art. 15a ArG"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht, Urteil 1C_505/2025 vom 24. August 2026",
+          "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://24-08-2026-1C_505-2025&lang=de&zoom=&type=show_document"
+        },
+        {
+          "label": "Arbeitsrecht-Aktuell: Pikettdienst in einer Personalwohnung, 2. Dezember 2026",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/12/02/pikettdienst-in-einer-personalwohnung-wann-gilt-die-gesamte-pikettzeit-als-arbeitszeit/"
+        },
+        {
+          "label": "Öffentliches Personal Schweiz: Pikettdienst in der Personalwohnung, November 2026",
+          "url": "https://oeffentlichespersonal.ch/arbeit/2026/11/pikettdienst-in-der-personalwohnung-wann-zaehlt-die-wartezeit-als-arbeitszeit"
+        },
+        {
+          "label": "SECO: Pikettdienst",
+          "url": "https://www.seco.admin.ch/de/pikettdienst"
+        },
+        {
+          "label": "SECO: Wegleitung zu Art. 8a ArGV 2",
+          "url": "https://www.seco.admin.ch/dam/de/sd-web/HGckQGGgpIei/ArGV2-Artikel-08a-SECO-AB-2017-DE.pdf"
+        }
+      ]
+    },
     {
       "id": "designwerk-stellenabbau-massenentlassung-winterthur",
       "published": "2026-12-01",
@@ -154,7 +224,6 @@
       "published": "2026-12-01",
       "date": "2026-09-08",
       "category": "arbeitsrecht",
-      "featured": true,
       "tags": [
         "Kündigung",
         "Missbräuchliche Kündigung",
