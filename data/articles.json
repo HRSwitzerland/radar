@@ -12,6 +12,140 @@
   "updated": "2026-12-02",
   "articles": [
     {
+      "id": "8c-731-2024-kurzarbeit-familienunternehmen",
+      "published": "2026-12-02",
+      "date": "2026-11-05",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Kurzarbeit",
+        "Bundesgericht",
+        "Familienunternehmen",
+        "AVIG"
+      ],
+      "title": "BGer 8C_731/2024: Kurzarbeit im Familienbetrieb, Verkauf an die Tochter genügt nicht",
+      "teaser": "Ein Firmeninhaber verkaufte seine Anteile an eine Gesellschaft seiner Tochter und liess sich danach als Angestellter erneut Kurzarbeitsentschädigung auszahlen. Das Bundesgericht bestätigt die Rückforderung von über 92'000 Franken.",
+      "summary": "Personen in arbeitgeberähnlicher Stellung und ihre mitarbeitenden Ehegatten haben keinen Anspruch auf Kurzarbeitsentschädigung (Art. 31 Abs. 3 lit. c AVIG). Im Urteil 8C_731/2024 vom 5. November 2026 hält das Bundesgericht fest, dass ein formeller Verkauf der Firmenanteile innerhalb der Familie diesen Ausschluss nicht automatisch beseitigt, wenn der frühere Inhaber faktisch weiter Einfluss nehmen kann. Die Arbeitslosenkasse durfte rund CHF 92'945 zurückfordern. Für KMU und Familienunternehmen ist das ein Warnsignal, gerade jetzt, wo wieder mehr Betriebe Kurzarbeit beantragen.",
+      "sections": [
+        {
+          "h": "Der Fall: Firmenübergabe mitten in der Pandemie",
+          "p": "Eine GmbH bezog im Frühling 2020 Kurzarbeitsentschädigung für ihren Geschäftsführer und Gesellschafter sowie für dessen mitarbeitende Ehefrau. Diese Ausnahme für Personen in arbeitgeberähnlicher Stellung galt nur befristet und endete am 1. Juni 2020. Im Oktober 2020 verkaufte der Gesellschafter alle Anteile an eine GmbH, die seiner Tochter gehört und von ihr geführt wird; sie übernahm auch die Geschäftsführung. Ab November 2020 waren beide Eltern als Angestellte zu je 100 Prozent tätig, und die Firma beantragte für Dezember 2020 bis Oktober 2021 erneut Kurzarbeitsentschädigung. Nach einer Überprüfung forderte die Arbeitslosenkasse 2023 rund CHF 92'945 zurück."
+        },
+        {
+          "h": "Was das Bundesgericht entschieden hat",
+          "p": "Wie zuvor das Sozialversicherungsgericht des Kantons Zürich bestätigt das Bundesgericht die Rückforderung und weist die Beschwerde im vereinfachten Verfahren ab. Entscheidend ist nicht, ob ein konkreter Missbrauch nachgewiesen ist, sondern ob eine Person die Entscheide des Arbeitgebers bestimmen oder massgeblich beeinflussen kann. Die Vorinstanz hatte dafür eine ganze Reihe von Indizien gewürdigt: enge familiäre und geschäftliche Verflechtung, gemeinsamer Wohn- und Firmensitz, hohe Löhne trotz finanzieller Schwierigkeiten, ein Lohnanstieg nach dem Verlust der Leitungsfunktion, fehlende Belege für tatsächliche Lohnzahlungen und nachträglich angepasste Arbeitszeitrapporte. Das Bundesgericht stellt klar, dass Verwandtschaft allein (ausser bei Ehegatten) keinen Ausschluss begründet, aber bei der Frage nach dem tatsächlichen Einfluss mitberücksichtigt werden darf."
+        },
+        {
+          "h": "Rückforderung auch Jahre später",
+          "p": "Die Rückforderung stützt sich auf Art. 95 AVIG in Verbindung mit Art. 25 ATSG. Weil die ursprüngliche Auszahlung zweifellos unrichtig war, durfte die Kasse auf ihre Verfügung zurückkommen (Wiedererwägung nach Art. 53 ATSG), und die Rückforderung erfolgte nach Ansicht des Gerichts rechtzeitig. Fragen des guten Glaubens oder einer grossen Härte gehören nicht in dieses Verfahren, sondern in ein allfälliges separates Erlassgesuch. Zudem hatte die Firma für die Zeit ab Juni 2021 die verlangten Umsatzzahlen für Ausfälle von über 50 Prozent nicht eingereicht. Der Fall zeigt, dass Kassen Kurzarbeitsabrechnungen auch lange nach der Auszahlung prüfen."
+        },
+        {
+          "h": "Warum das über die Pandemie hinaus zählt",
+          "p": "Kurzarbeit ist in der Industrie wieder ein Thema, und die verlängerte Höchstbezugsdauer läuft Ende Januar 2027 aus; ab 2027 fällt zudem die Gleitzeit-Toleranz weg (siehe unseren Beitrag zur Kurzarbeit 2027). Gerade in Familien- und Kleinbetrieben arbeiten oft Inhaber, Ehepartner und Kinder mit. Wer Kurzarbeit voranmeldet, muss deshalb sauber trennen, wer anspruchsberechtigt ist und wer nicht. Umstrukturierungen wie Anteilsverkäufe oder Wechsel in der Geschäftsführung schaffen nur dann einen neuen Anspruch, wenn der Einfluss auch tatsächlich aufgegeben wird."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Vor jeder Voranmeldung prüfen, ob Gesellschafter, Mitglieder von Geschäftsleitung oder Verwaltungsrat und ihre mitarbeitenden Ehegatten auf der Liste stehen; sie sind grundsätzlich vom Anspruch ausgeschlossen.",
+        "Das heisst für HR: Bei Nachfolgelösungen in der Familie dokumentieren, dass der frühere Inhaber keine Entscheidungsbefugnis mehr hat (Handelsregister, Zeichnungsrechte, Organigramm, Lohnhöhe).",
+        "Das heisst für HR: Lohnzahlungen und Arbeitszeitrapporte zeitnah und unverändert ablegen; nachträglich angepasste Rapporte schwächen die Position bei einer Kontrolle erheblich.",
+        "Das heisst für HR: Rückforderungen sind auch Jahre nach der Auszahlung möglich; Kurzarbeitsunterlagen mindestens bis zum Ablauf der Rückforderungsfristen aufbewahren."
+      ],
+      "refs": [
+        "BGer 8C_731/2024 vom 5.11.2026",
+        "Art. 31 Abs. 3 lit. c AVIG",
+        "Art. 95 Abs. 1 AVIG",
+        "Art. 25 und 53 ATSG",
+        "Art. 109 BGG"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 8C_731/2024 vom 5. November 2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/fr/php/aza/http/index.php?docid=2002-03-19-C_373-00&highlight_docid=2026-11-05-8C_731-2024&lang=fr"
+        },
+        {
+          "label": "Arbeitsrecht-Aktuell: Kurzarbeitsentschädigung, arbeitgeberähnliche Stellung trotz Unternehmensübertragung, 30.11.2026",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/11/30/kurzarbeitsentschaedigung-arbeitgeberaehnliche-stellung-trotz-unternehmensuebertragung/"
+        },
+        {
+          "label": "SECO: AVIG-Praxis Kurzarbeitsentschädigung (Weisung)",
+          "url": "https://www.arbeit.swiss/dam/secoalv/de/dokumente/publikationen/kreisschreiben/kreisschreiben2/Weisung%20AVIG%20KAE.pdf.download.pdf/Weisung%20AVIG%20KAE.pdf"
+        },
+        {
+          "label": "KMU-Portal des Bundes: Die Kurzarbeitsentschädigung (KAE)",
+          "url": "https://www.kmu.admin.ch/de/die-kurzarbeitsentschaedigung-kae"
+        }
+      ]
+    },
+    {
+      "id": "unternehmensabgabe-radio-tv-2027-schwelle",
+      "published": "2026-12-02",
+      "date": "2026-12-01",
+      "category": "legal",
+      "tags": [
+        "Unternehmensabgabe",
+        "Radio- und TV-Abgabe",
+        "Mehrwertsteuer",
+        "KMU"
+      ],
+      "title": "Unternehmensabgabe Radio und TV 2027: Schwelle steigt auf 1,2 Millionen Umsatz",
+      "teaser": "Ab 1. Januar 2027 zahlen Unternehmen mit weniger als 1,2 Millionen Franken Umsatz keine Radio- und TV-Abgabe mehr. Mehr als 60'000 Firmen erhalten keine Rechnung mehr, für 2028 ist ein neuer Tarif geplant.",
+      "summary": "Die ESTV hat am 1. Dezember bestätigt, dass die Umsatzschwelle für die Unternehmensabgabe für Radio und Fernsehen per 1. Januar 2027 von CHF 500'000 auf CHF 1,2 Millionen steigt. Die zwei tiefsten Tarifstufen fallen weg, es bleiben 16; mehr als 60'000 Unternehmen erhalten ab der Abgabeperiode 2027 keine Rechnung mehr. Ab 2028 will der Bundesrat zudem einen progressiven Tarif mit 60 Umsatzstufen einführen, nachdem das Bundesgericht den heutigen Tarif als rechtsungleich beurteilt hatte.",
+      "sections": [
+        {
+          "h": "Was sich am 1. Januar 2027 ändert",
+          "p": "Abgabepflichtig sind heute alle mehrwertsteuerpflichtigen Unternehmen mit Sitz, Wohnsitz oder Betriebsstätte in der Schweiz, deren weltweiter Gesamtumsatz mindestens CHF 500'000 erreicht. Ab der Abgabeperiode 2027 liegt diese Schwelle bei CHF 1,2 Millionen. Gleichzeitig streicht die ESTV die zwei untersten Tarifstufen, das Tarifsystem umfasst dann noch 16 statt 18 Stufen. Laut ESTV werden damit mehr als 60'000 Unternehmen keine Rechnung mehr erhalten. Die Behörde setzt damit einen Entscheid des Bundesrates um, der Teil seines Gegenvorschlags zur im März 2026 abgelehnten Initiative «200 Franken sind genug» war."
+        },
+        {
+          "h": "Welcher Umsatz zählt",
+          "p": "Massgebend ist nicht der steuerbare, sondern der gesamte Umsatz gemäss Ziffer 200 der Mehrwertsteuerabrechnung, abzüglich Entgeltsminderungen. Dazu gehören auch Exporte, Leistungen im Ausland, von der Steuer ausgenommene Umsätze, im Meldeverfahren übertragene Werte und Liegenschaftsverkäufe. Eine Firma mit kleinem Inlandsumsatz, aber viel Exportgeschäft, kann also weiterhin über der Schwelle liegen. Grundlage ist jeweils der Umsatz des Vorjahres; eine Anmeldung ist nicht nötig, die ESTV stellt die Rechnung automatisch aus. Korrigiert ein Unternehmen seinen Umsatz, folgt automatisch eine Nachbelastung oder Gutschrift."
+        },
+        {
+          "h": "Rückerstattung für gewinnschwache Firmen fällt faktisch weg",
+          "p": "Bisher konnten Unternehmen mit geringem Gewinn unter bestimmten Voraussetzungen eine Rückerstattung der Abgabe verlangen. Diese Möglichkeit entfällt laut ESTV mit der neuen Schwelle de facto, weil die betroffenen Firmen ohnehin nicht mehr abgabepflichtig sind. Wer bisher Rückerstattungen beantragt hat, sollte prüfen, ob der Umsatz 2026 unter CHF 1,2 Millionen liegt. Unternehmen unter einheitlicher Leitung können weiterhin eine Unternehmensabgabegruppe bilden; dann zählt der Umsatz der Gruppe."
+        },
+        {
+          "h": "Ausblick: progressiver Tarif ab 2028",
+          "p": "Im November 2024 hat das Bundesgericht den heutigen degressiven Tarif als Verstoss gegen die Rechtsgleichheit beurteilt; für die Rechtssicherheit bleibt er bis zur nächsten Verordnungsänderung in Kraft. Der Bundesrat hat deshalb im Juni 2026 eine Vernehmlassung zu einem progressiven Tarif mit 60 statt 18 Umsatzstufen eröffnet, die bis 27. Oktober 2026 lief. Kleine und mittlere Unternehmen würden danach weniger zahlen, Firmen ab rund CHF 111 Millionen Umsatz mehr; die Einnahmen sollen bei rund CHF 180 Millionen pro Jahr bleiben. Der neue Tarif soll am 1. Januar 2028 in Kraft treten; die konkreten Beträge legt der Bundesrat mit dem definitiven Entscheid fest."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für Legal: Den Gesamtumsatz 2026 (Ziffer 200 MWST-Abrechnung, weltweit) mit der neuen Schwelle von CHF 1,2 Millionen abgleichen und Budgets für 2027 entsprechend anpassen.",
+        "Das heisst für Legal: In Konzernen prüfen, ob eine Unternehmensabgabegruppe besteht oder sinnvoll ist, denn dann zählt der Gruppenumsatz und nicht jener der einzelnen Gesellschaft.",
+        "Das heisst für Legal: Grössere Unternehmen (ab rund CHF 111 Millionen Umsatz) sollten den Entscheid des Bundesrates zum Tarif 2028 verfolgen und mit höheren Abgaben rechnen.",
+        "Das heisst für Legal: Rechnungen der ESTV für 2027 auf die richtige Tarifstufe prüfen; bei falscher Einstufung rechtzeitig reagieren."
+      ],
+      "refs": [
+        "Art. 70 ff. RTVG (SR 784.40)",
+        "Radio- und Fernsehverordnung (RTVV, SR 784.401)"
+      ],
+      "effective": "2027-01-01",
+      "sources": [
+        {
+          "label": "ESTV: Unternehmensabgabe für Radio und Fernsehen, Anpassungen per 1. Januar 2027 (Medienmitteilung, 01.12.2026)",
+          "url": "https://www.admin.ch/de/newnsb/YatCxeY0TljI"
+        },
+        {
+          "label": "ESTV: Abgabepflicht und Befreiung Unternehmensabgabe Radio TV",
+          "url": "https://www.estv.admin.ch/de/abgabepflicht-und-befreiung-unternehmensabgabe-radio-tv"
+        },
+        {
+          "label": "ESTV: Unternehmensabgabe Radio TV (Rechnung, Rückerstattung, Gruppen)",
+          "url": "https://www.estv.admin.ch/de/unternehmensabgabe-radio-tv"
+        },
+        {
+          "label": "Bundesrat: Vernehmlassung zum neuen Tarif der Unternehmensabgabe (19.06.2026)",
+          "url": "https://www.admin.ch/de/newnsb/WgnBSSnQ5Z9jWgMFaWx5R"
+        },
+        {
+          "label": "cash.ch / AWP: Bundesrat will Empfangsgebühr-Tarifmodell für Unternehmen anpassen (19.06.2026)",
+          "url": "https://www.cash.ch/news/bundesrat-will-empfangsgebuhr-tarifmodell-fur-unternehmen-anpassen-946786"
+        },
+        {
+          "label": "PCtipp: Angepasste Unternehmensabgabe für Radio und TV (19.06.2026)",
+          "url": "https://pctipp.ch/themen/news/angepasste-unternehmensabgabe-fuer-radio-und-tv"
+        }
+      ]
+    },
+    {
       "id": "datenschutzverletzung-melden-dsg-cyber-meldepflicht",
       "type": "hintergrund",
       "published": "2026-12-02",
@@ -3670,6 +3804,10 @@
     {
       "date": "2027-01-01",
       "label": "Stadt Zürich: Mindestlohn-Verordnung tritt in Kraft (Übergangsfrist für Arbeitgeber bis 31.12.2027)"
+    },
+    {
+      "date": "2027-01-01",
+      "label": "Unternehmensabgabe Radio/TV: Umsatzschwelle steigt auf CHF 1,2 Mio."
     },
     {
       "date": "2027-01-20",

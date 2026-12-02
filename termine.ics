@@ -324,6 +324,33 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-unternehmensabgabe-radio-tv-2027-schwelle@hr-radar.ch
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Unternehmensabgabe Radio und TV 2027: Schwelle steigt auf 1\,2 Mill
+ ionen Umsatz
+DESCRIPTION:Ab 1. Januar 2027 zahlen Unternehmen mit weniger als 1\,2 Milli
+ onen Franken Umsatz keine Radio- und TV-Abgabe mehr. Mehr als 60'000 Firme
+ n erhalten keine Rechnung mehr\, für 2028 ist ein neuer Tarif geplant.\n\
+ nhttps://hr-radar.ch/artikel/unternehmensabgabe-radio-tv-2027-schwelle.htm
+ l
+URL:https://hr-radar.ch/artikel/unternehmensabgabe-radio-tv-2027-schwelle.h
+ tml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-b6cffdf73e38d67c@hr-radar.ch
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Unternehmensabgabe Radio/TV: Umsatzschwelle steigt auf CHF 1\,2 Mio
+ .
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-8d245b63b9557f76@hr-radar.ch
 DTSTAMP:20261202T060000Z
 DTSTART;VALUE=DATE:20270120
