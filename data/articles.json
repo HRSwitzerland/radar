@@ -12,6 +12,109 @@
   "updated": "2026-12-02",
   "articles": [
     {
+      "id": "datenschutzverletzung-melden-dsg-cyber-meldepflicht",
+      "type": "hintergrund",
+      "published": "2026-12-02",
+      "category": "legal",
+      "tags": [
+        "Datenschutz",
+        "DSG",
+        "EDÖB",
+        "Cybersicherheit",
+        "Meldepflicht"
+      ],
+      "title": "Datenschutzverletzung melden: Was Unternehmen nach DSG und Cyber-Meldepflicht tun müssen",
+      "teaser": "Ransomware, gehackte Mailbox oder eine Lohnliste im falschen Verteiler: Bei einem Datenvorfall laufen in der Schweiz zwei Meldepflichten nebeneinander. Wer sie verwechselt oder zu lange abwartet, verliert Zeit und riskiert Verfügungen und Bussen.",
+      "summary": "Nach Art. 24 DSG muss jedes Unternehmen eine Verletzung der Datensicherheit dem EDÖB so rasch als möglich melden, wenn sie voraussichtlich zu einem hohen Risiko für die Betroffenen führt; dokumentieren muss es jeden Vorfall. Betreiberinnen kritischer Infrastrukturen müssen Cyberangriffe zusätzlich innert 24 Stunden dem Bundesamt für Cybersicherheit (BACS) melden; seit dem 1. Oktober 2025 kann die Missachtung von BACS-Verfügungen mit bis zu CHF 100'000 gebüsst werden. Die beiden Pflichten haben unterschiedliche Auslöser, Fristen und Adressaten. Wer vorbereitet ist, entscheidet im Ernstfall in Stunden statt Tagen.",
+      "sections": [
+        {
+          "h": "Ausgangslage: Zwei Meldepflichten, zwei Behörden",
+          "p": "Im ersten Halbjahr 2026 gingen beim BACS rund 27'000 freiwillige Meldungen und 200 Pflichtmeldungen von Betreiberinnen kritischer Infrastrukturen ein; dazu kamen 79 gemeldete Ransomware-Fälle. Die Zahlen zeigen: Ein Datenvorfall ist für Schweizer Unternehmen kein Ausnahmeszenario mehr. Rechtlich treffen im Ernstfall zwei Regime aufeinander. Das revidierte Datenschutzgesetz (DSG) verpflichtet seit September 2023 alle privaten Verantwortlichen, bestimmte Verletzungen der Datensicherheit dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) zu melden. Das Informationssicherheitsgesetz (ISG) verlangt seit dem 1. April 2025 von Betreiberinnen kritischer Infrastrukturen, Cyberangriffe dem BACS zu melden. Beide Pflichten können durch denselben Vorfall ausgelöst werden, sie verfolgen aber verschiedene Zwecke: Der EDÖB schützt die betroffenen Personen, das BACS will Angriffsmuster früh erkennen und andere warnen."
+        },
+        {
+          "h": "DSG: Wann eine Verletzung an den EDÖB gemeldet werden muss",
+          "p": "Eine Verletzung der Datensicherheit liegt vor, wenn Personendaten unbeabsichtigt oder widerrechtlich verloren gehen, gelöscht, vernichtet oder verändert werden oder Unbefugten offengelegt werden (Art. 5 lit. h DSG). Das umfasst den Hackerangriff ebenso wie den verlorenen Laptop oder die E-Mail an den falschen Empfänger. Melden muss der Verantwortliche aber nur, wenn die Verletzung voraussichtlich zu einem hohen Risiko für die Persönlichkeit oder die Grundrechte der Betroffenen führt (Art. 24 Abs. 1 DSG). Der EDÖB beurteilt dies in seinem Leitfaden in zwei Schritten: Wie schwer wären die Folgen (Art und Sensibilität der Daten, Menge, Täterkreis, verletzliche Personengruppen) und wie wahrscheinlich treten sie ein? Sofortmassnahmen, die vor der Meldung greifen, dürfen berücksichtigt werden. Bei Ransomware geht der EDÖB in einer ersten Analyse oft von einem hohen Risiko aus, ebenso wenn Daten im Darknet auftauchen. Waren die Daten wirksam verschlüsselt und ist der Schlüssel nicht betroffen, entfällt die Meldepflicht in der Regel. Eine feste Stundenfrist wie die 72 Stunden der EU-Datenschutz-Grundverordnung kennt das DSG nicht; verlangt ist eine Meldung «so rasch als möglich». Wer zweifelt, soll nach dem EDÖB nicht abwarten. Gemeldet wird über das Meldeportal des EDÖB. Die Meldung enthält nach Art. 15 DSV unter anderem Art, Zeitpunkt und Umfang der Verletzung, Kategorien und ungefähre Zahl der Betroffenen, Folgen, Massnahmen und eine Ansprechperson; fehlende Angaben werden nachgereicht. Ein Auftragsbearbeiter, etwa ein externer Lohn- oder Cloud-Anbieter, muss den Verantwortlichen über jede Verletzung informieren, ohne eigene Risikoprüfung (Art. 24 Abs. 3 DSG)."
+        },
+        {
+          "h": "Betroffene informieren und jeden Vorfall dokumentieren",
+          "p": "Unabhängig von der Meldung an den EDÖB müssen die betroffenen Personen informiert werden, wenn es zu ihrem Schutz erforderlich ist oder der EDÖB es verlangt (Art. 24 Abs. 4 DSG). Typisch ist das, wenn Betroffene selbst etwas tun können: Passwörter ändern, Kreditkarten sperren, bei verdächtigen Anrufen misstrauisch sein. Die Information erfolgt in einfacher, verständlicher Sprache und grundsätzlich individuell; eine öffentliche Bekanntmachung ist nur ausnahmsweise zulässig, etwa wenn die individuelle Information einen unverhältnismässigen Aufwand erfordert (Art. 24 Abs. 5 DSG). Oft übersehen wird die Dokumentationspflicht: Nach Art. 15 Abs. 4 DSV muss der Verantwortliche jede Verletzung mit Sachverhalt, Auswirkungen und Massnahmen festhalten, auch wenn sie nicht meldepflichtig war, und diese Dokumentation ab der Meldung mindestens zwei Jahre aufbewahren. Ein schlankes internes Vorfallregister genügt, wenn es die eigene Risikobeurteilung nachvollziehbar macht."
+        },
+        {
+          "h": "Cyber-Meldepflicht: Wer dem BACS innert 24 Stunden melden muss",
+          "p": "Die Meldepflicht nach Art. 74a ff. ISG trifft nicht jedes Unternehmen, sondern die in Art. 74b ISG genannten Behörden und Organisationen. Dazu gehören unter anderem Energieunternehmen, Wasserversorger, Spitäler und medizinische Labore, Banken, Versicherungen und Finanzmarktinfrastrukturen, Organisationen der Sozialversicherungen, Bahn-, Post- und Luftfahrtunternehmen, Telekom- und Registrardienste, Hersteller von Arzneimitteln, Versorger mit unentbehrlichen Gütern, Cloud- und Rechenzentrumsanbieter mit Sitz in der Schweiz sowie Hersteller von Hard- oder Software mit Fernwartungszugang zu kritischen Systemen. Der Bundesrat hat in der Cybersicherheitsverordnung Ausnahmen für Organisationen mit geringer Bedeutung vorgesehen (Art. 74c ISG). Wer unsicher ist, kann beim BACS nachfragen; dieses gibt Auskunft und kann die Meldepflicht verfügen. Meldepflichtig ist ein Angriff, wenn er die Funktionsfähigkeit der Infrastruktur gefährdet, zu Manipulation oder Abfluss von Informationen geführt hat, über längere Zeit unentdeckt blieb oder mit Erpressung, Drohung oder Nötigung verbunden ist (Art. 74d ISG). Die Meldung ist innert 24 Stunden nach Entdeckung zu erstatten; fehlende Angaben werden nachgereicht, nach dem Merkblatt des BACS innert 14 Tagen (Art. 74e ISG). Eine Ausnahme für Wochenenden oder Feiertage sieht das Gesetz nicht vor. Niemand muss sich mit der Meldung selbst strafrechtlich belasten."
+        },
+        {
+          "h": "Sanktionen: Wo es teuer werden kann",
+          "p": "Wer die DSG-Meldung an den EDÖB unterlässt, macht sich dadurch allein nicht strafbar; der EDÖB kann aber eine Untersuchung eröffnen und die Meldung oder die Information der Betroffenen verfügen. Strafbar ist nach Art. 61 lit. c DSG die vorsätzliche Missachtung der Mindestanforderungen an die Datensicherheit, mit Busse bis CHF 250'000 auf Antrag. In der Lehre ist allerdings umstritten, wie weit die Datenschutzverordnung solche Mindestanforderungen überhaupt konkret festlegt; Urteile dazu sind noch rar. Pflichtmeldungen an den EDÖB dürfen in einem Strafverfahren nur mit Einverständnis des Meldepflichtigen verwendet werden (Art. 24 Abs. 6 DSG). Beim ISG ist die Sanktion zweistufig: Stellt das BACS Anzeichen einer verpassten Meldung fest, setzt es zuerst eine Frist und erlässt danach eine Verfügung mit Strafandrohung (Art. 74g ISG). Erst wer dieser rechtskräftigen Verfügung vorsätzlich nicht nachkommt, riskiert eine Busse bis CHF 100'000 (Art. 74h ISG, anwendbar seit dem 1. Oktober 2025). Neben den Bussen zählen in der Praxis oft andere Folgen mehr: Haftung gegenüber Kundinnen und Mitarbeitenden, Vertragsstrafen aus Kundenverträgen, Auflagen von Cyber-Versicherern und der Reputationsschaden, wenn ein Vorfall verspätet oder widersprüchlich kommuniziert wird."
+        },
+        {
+          "h": "Typische Fälle aus HR und Personalwesen",
+          "p": "Personaldaten gehören zu den heikelsten Daten eines Unternehmens: Lohn, Gesundheitsangaben, Arztzeugnisse, Sozialversicherungsnummern, Strafregisterauszüge, Bewerbungsunterlagen. Typische Vorfälle sind eine Lohnliste im falschen E-Mail-Verteiler, ein Personaldossier auf einem frei zugänglichen Laufwerk, eine per Phishing übernommene HR-Mailbox oder ein Angriff auf den externen Lohnbuchhalter oder das HR-Informationssystem. Ob ein hohes Risiko besteht, hängt vom Einzelfall ab: Die Lohnabrechnung einer einzelnen Person an einen vertrauenswürdigen internen Empfänger, der sie sofort löscht, ist anders zu beurteilen als ein Datenabfluss mit Gesundheitsdaten der ganzen Belegschaft. Arbeitsrechtlich ist der Arbeitgeber nach Art. 328b OR ohnehin verpflichtet, Personaldaten nur im nötigen Umfang zu bearbeiten und angemessen zu schützen. HR spielt zudem eine Doppelrolle: Es ist oft selbst betroffen und zugleich gefragt, wenn die Belegschaft informiert oder Mitarbeitende nach einem Fehler arbeitsrechtlich angesprochen werden müssen. Über Weisungen (Art. 321d OR) kann der Arbeitgeber verlangen, dass Mitarbeitende Vorfälle sofort intern melden; wer aus Angst vor Konsequenzen schweigt, verzögert die Frist, die bei Entdeckung zu laufen beginnt."
+        },
+        {
+          "h": "Typische Fehler",
+          "p": "Erstens: Die Risikoprüfung wird so lange verfeinert, bis aus «so rasch als möglich» eine Woche wird. Besser ist eine frühe Meldung mit dem Vermerk, dass Angaben nachgereicht werden. Zweitens: Man geht davon aus, mit der Meldung an eine Behörde sei alles erledigt. EDÖB, BACS und bei beaufsichtigten Instituten die FINMA haben je eigene Pflichten; das Meldesystem des BACS erlaubt zwar die Weiterleitung an andere Behörden, ersetzt deren Meldepflichten aber nicht ohne Weiteres. Drittens: Verträge mit Lohnbüros, Cloud- und IT-Dienstleistern regeln nicht, wie schnell sie Vorfälle melden müssen. Viertens: Nicht meldepflichtige Vorfälle werden nicht dokumentiert. Fünftens: Schweizer Unternehmen, die Waren oder Dienstleistungen in der EU anbieten oder dort Personen beobachten, vergessen, dass für sie zusätzlich die DSGVO mit ihrer 72-Stunden-Frist gelten kann."
+        },
+        {
+          "h": "Vorgehen in sechs Schritten",
+          "p": "1. Zuständigkeit klären: Ein kleines Krisenteam aus IT-Sicherheit, Legal, Datenschutz, Kommunikation und HR mit Stellvertretungen, erreichbar auch über die Feiertage. 2. Meldepflichten vorab bestimmen: Prüfen und festhalten, ob das Unternehmen unter Art. 74b ISG fällt, ob die DSGVO anwendbar ist und ob FINMA-Pflichten bestehen; die Zugänge zum Meldeportal des EDÖB und zum Cyber Security Hub des BACS vorbereiten. 3. Entscheidungsraster für das hohe Risiko erstellen, gestützt auf die Kriterien des EDÖB-Leitfadens, mit Beispielen aus dem eigenen Betrieb. 4. Verträge prüfen: Auftragsbearbeiter verpflichten, Vorfälle unverzüglich zu melden und bei der Aufklärung mitzuwirken. 5. Vorlagen bereitstellen: Erstmeldung an Behörden, Information der Betroffenen, interne Mitteilung an die Belegschaft. 6. Üben und dokumentieren: Ein Planspiel pro Jahr, ein Vorfallregister für alle Verletzungen und eine Nachbesprechung nach jedem Ernstfall."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für Legal: Jetzt verbindlich klären und schriftlich festhalten, ob das Unternehmen oder eine Gruppengesellschaft unter die Cyber-Meldepflicht nach Art. 74b ISG fällt; im Zweifel beim BACS nachfragen.",
+        "Das heisst für Legal: Die 24-Stunden-Frist beim BACS läuft auch über Weihnachten und Neujahr – Pikett und Stellvertretungen für das Krisenteam vor den Feiertagen regeln.",
+        "Das heisst für Legal: Für die DSG-Meldung lieber früh und unvollständig melden als spät und perfekt; Angaben können nachgereicht werden.",
+        "Das heisst für Legal: Jeden Vorfall dokumentieren, auch nicht meldepflichtige, und die Dokumentation mindestens zwei Jahre aufbewahren.",
+        "Das heisst für Legal: Verträge mit Lohnbüros, HR-Software- und Cloud-Anbietern auf klare Meldefristen und Mitwirkungspflichten prüfen.",
+        "Das heisst für HR: Mitarbeitende per Weisung verpflichten, Vorfälle sofort zu melden, und eine Fehlerkultur pflegen, in der früh gemeldet statt vertuscht wird."
+      ],
+      "refs": [
+        "Art. 5 lit. h, Art. 8, Art. 24 DSG",
+        "Art. 61 lit. c DSG",
+        "Art. 15 DSV",
+        "Art. 74a bis 74h ISG",
+        "Art. 328b und 321d OR"
+      ],
+      "sources": [
+        {
+          "label": "EDÖB: Leitfaden zur Meldung von Datensicherheitsverletzungen und Information der Betroffenen nach Art. 24 DSG, Version 1.2 vom 23.04.2025",
+          "url": "https://www.edoeb.admin.ch/dam/de/sd-web/T64CAUyvAMcF/1_2%20Leitfaden%20des%20ED%C3%96B%20betreffend%20die%20Meldung%20von%20Datensicherheitsverletzungen%20und%20Information%20der%20Betroffenen%20nach%20Art.%2024%20DSG_DE.pdf"
+        },
+        {
+          "label": "Fedlex: Bundesgesetz über die Informationssicherheit beim Bund (ISG), Stand 01.10.2025",
+          "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/232/20251001/de/html/fedlex-data-admin-ch-eli-cc-2022-232-20251001-de-html.html"
+        },
+        {
+          "label": "Fedlex: Bundesgesetz über den Datenschutz (DSG)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/2022/491/de"
+        },
+        {
+          "label": "BACS: Merkblatt zur Meldepflicht für Cyberangriffe",
+          "url": "https://www.ncsc.admin.ch/dam/ncsc/de/dokumente/meldepflicht/Merkblatt-BACS-Meldepflicht-de.pdf.download.pdf/Merkblatt-BACS-Meldepflicht-de.pdf"
+        },
+        {
+          "label": "BACS: Wer muss melden? (meldepflichtige Organisationen)",
+          "url": "https://www.ncsc.admin.ch/ncsc/en/home/meldepflicht/meldepflichtige-organisationen.html"
+        },
+        {
+          "label": "Bundesrat/BACS: Medienmitteilung zum Halbjahresbericht 2026/1, 24.08.2026",
+          "url": "https://www.admin.ch/de/newnsb/vzO9wG1V7K0D-m73EJw8W"
+        },
+        {
+          "label": "EDÖB: Strafbestimmungen im Datenschutzrecht",
+          "url": "https://www.edoeb.admin.ch/en/criminal-law"
+        },
+        {
+          "label": "CMS: Failure to report cyberattacks on critical infrastructure, 01.07.2025",
+          "url": "https://cms.law/en/che/legal-updates/failure-to-report-cyberattacks-on-critical-infrastructure-legal-obligations-and-criminal-consequences"
+        },
+        {
+          "label": "datenrecht.ch: DSV – keine Mindestanforderungen an die Datensicherheit, keine entsprechende Strafbarkeit",
+          "url": "https://datenrecht.ch/en/dsv-keine-mindestanforderungen-an-die-datensicherheit-keine-entsprechende-strafbarkeit-weitere-anmerkungen/"
+        }
+      ]
+    },
+    {
       "id": "1c-505-2025-pikettdienst-personalwohnung",
       "published": "2026-12-02",
       "date": "2026-08-24",
