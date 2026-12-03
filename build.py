@@ -38,7 +38,7 @@ _TH_PATH = os.path.join(ROOT, "data", "themen.json")
 THEMEN = json.load(open(_TH_PATH, encoding="utf-8")).get("themen", []) if os.path.exists(_TH_PATH) else []
 SITEMAP = {}   # url -> lastmod
 LASTMOD = {}   # path -> lastmod (für Artikel)
-DEFAULT_DESC = "HR-News aus der Schweiz, täglich aktuell: Arbeitsrecht und Bundesgerichtsurteile, neue Gesetze, Lohn und Sozialversicherungen, Arbeitsmarkt und HR-Praxis. Für HR- und Legal-Verantwortliche, verständlich zusammengefasst und immer mit Quellen."
+DEFAULT_DESC = "HR Radar ist die Plattform für HR in der Schweiz: tägliche News zu Arbeitsrecht, Lohn und Sozialversicherungen, dazu Fristenkalender, Rechner, Vorlagen, Themenseiten und Karriere. Für HR- und Legal-Verantwortliche, immer mit Quellen."
 
 # Rubriken: key -> (Name, Kurzname, Beschreibung)
 CATS = {
@@ -184,8 +184,8 @@ RUBRIK_SEO = {
 for _k, (_t, _h, _d) in RUBRIK_SEO.items():
     SEO_OVERRIDES[f"rubrik/{_k}.html"] = (_t, _d)
 SEO_OVERRIDES.update({
-    "news.html": ("HR aktuell: alle News aus dem Personalwesen Schweiz · HR Radar",
-                  "HR aktuell: alle News aus dem Schweizer Personalwesen an einem Ort. Arbeitsrecht und Urteile, Gesetze, Lohn, Arbeitsmarkt, Gesundheit und HR-Tech, täglich neu."),
+    "news.html": ("HR-News Schweiz: aktuell aus dem Personalwesen · HR Radar",
+                  "HR-News aus der Schweiz, täglich aktuell: Arbeitsrecht und Bundesgerichtsurteile, neue Gesetze, Lohn und Sozialversicherungen, Arbeitsmarkt, Gesundheit und HR-Tech. Verständlich zusammengefasst, immer mit Quellen."),
     "aenderungen.html": ("Fristenkalender HR 2026/2027: Inkrafttreten und Fristen",
                          "Fristenkalender für HR und Unternehmen: alle Inkrafttreten, Fristen und Stichtage 2026/2027 in der Schweiz, nach Monat geordnet, zum Drucken und als Kalender-Abo."),
     "karriere.html": ("Karriere im HR: Jobs, Weiterbildung und Studium · HR Radar",
@@ -427,7 +427,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
         c = f' class="{cls}"' if cls else ""
         return f'<a href="{up}{href}"{cur}{c}>{label}</a>'
     if title == SITE_NAME:
-        full_title = f"HR-News Schweiz: Arbeitsrecht, Lohn und HR-Praxis · {SITE_NAME}"
+        full_title = f"{SITE_NAME}: Wissen, News und Werkzeuge für HR in der Schweiz"
     elif len(title) + len(SITE_NAME) + 3 <= 65:
         full_title = f"{title} · {SITE_NAME}"
     else:
@@ -723,7 +723,7 @@ def build_news():
         days_html += f'<section class="nd-day{old}"><h2 class="nd-date"><time datetime="{day}">{label}</time></h2><ul class="nd-list">{rows}</ul></section>'
     lt = lead["teaser"]
     body = f"""<section class="news-page"><div class="wrap">
-  <div class="np-head"><div><span class="hand">Neu auf dem Radar</span><h1>HR aktuell: alle News</h1><p class="np-sub">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div>{week_link()}</div>
+  <div class="np-head"><div><span class="hand">Neu auf dem Radar</span><h1>HR-News Schweiz</h1><p class="np-sub">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div>{week_link()}</div>
   <a class="np-top" href="artikel/{lead['id']}.html" style="{cat_style(lead['category'])}">
     <span class="nd-cat"><span class="hn-pill">Top-Thema</span><i aria-hidden="true"></i>{e(CATS[lead['category']][1])} · {d_short(lead['published'])}</span>
     <b>{e(lead['title'])}</b><span class="nd-teaser">{e(lt)}</span><span class="more">Weiterlesen →</span></a>
@@ -805,9 +805,9 @@ def build_home():
         tile("thema/index.html", "Nachschlagen", "Themen von A bis Z", "Kündigung, Lohnfortzahlung, Arbeitszeugnis und mehr: das Wichtigste pro Thema.", "", "digital"),
     ])
     body = f"""<section class="home-hero"><div class="wrap">
-  <span class="hand">Die Newsplattform für HR in der Schweiz</span>
-  <h1>HR-News Schweiz</h1>
-  <p class="lead">Arbeitsrecht, Gesetze, Lohn und Sozialversicherungen, Arbeitsmarkt und HR-Praxis: jeden Werktag das Wichtigste für HR- und Legal-Verantwortliche, kurz eingeordnet und immer mit Quellen.</p>
+  <span class="hand">Die Plattform für HR in der Schweiz</span>
+  <h1>Alles, was HR wissen muss</h1>
+  <p class="lead">Jeden Werktag die wichtigsten News zu Arbeitsrecht, Lohn und Sozialversicherungen, dazu Fristenkalender, Rechner, Vorlagen und Karriere-Infos. Für HR- und Legal-Verantwortliche, kurz eingeordnet und immer mit Quellen.</p>
   <div class="hh-actions"><a class="btn" href="news.html">Zu den News</a><a class="btn btn-ghost" href="newsletter.html">Newsletter abonnieren</a></div>
 </div></section>
 <section class="home-news"><div class="wrap">
@@ -818,9 +818,9 @@ def build_home():
   <div class="block-head"><div><span class="hand">Mehr auf HR Radar</span><h2>Alles für den HR-Alltag</h2></div></div>
   <div class="hf-grid">{tiles}</div>
   <div class="hf-nl"><div><h3>Der Newsletter</h3><p>Jede Woche die wichtigsten HR-News, nur zu den Themen, die Sie wählen. Kostenlos, jederzeit abbestellbar.</p></div><a class="btn" href="newsletter.html">Jetzt abonnieren</a></div>
-  <div class="home-about"><h2>HR-News für die Schweiz, jeden Werktag</h2>
-  <p>{e(SITE_NAME)} bündelt täglich die wichtigsten Neuigkeiten für HR-Leitende, HR-Fachleute und Legal-Verantwortliche in der Schweiz: neue <a href="rubrik/arbeitsrecht.html">Urteile zum Arbeitsrecht</a> vom Bundesgericht und von kantonalen Gerichten, <a href="rubrik/gesetze.html">Gesetzesänderungen</a> und Vernehmlassungen, <a href="rubrik/lohn.html">Lohn, AHV und Pensionskasse</a>, den <a href="rubrik/arbeitsmarkt.html">Schweizer Arbeitsmarkt</a>, <a href="rubrik/gesundheit.html">Gesundheit am Arbeitsplatz</a>, <a href="rubrik/digital.html">HR-Tech und KI</a> sowie <a href="rubrik/legal.html">Rechtsänderungen für Unternehmen</a>. Jeder Beitrag fasst öffentliche Quellen wie Medienmitteilungen von Bund und Kantonen, Urteile, Studien und Medienberichte in eigenen Worten zusammen, verlinkt die Quellen und sagt, was die Neuigkeit für die HR-Praxis bedeutet.</p>
-  <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
+  <div class="home-about"><h2>Über HR Radar</h2>
+  <p>{e(SITE_NAME)} ist eine unabhängige Plattform für HR in der Schweiz. Die <a href="news.html">HR-News</a> bündeln täglich die wichtigsten Neuigkeiten für HR-Leitende, HR-Fachleute und Legal-Verantwortliche in der Schweiz: neue <a href="rubrik/arbeitsrecht.html">Urteile zum Arbeitsrecht</a> vom Bundesgericht und von kantonalen Gerichten, <a href="rubrik/gesetze.html">Gesetzesänderungen</a> und Vernehmlassungen, <a href="rubrik/lohn.html">Lohn, AHV und Pensionskasse</a>, den <a href="rubrik/arbeitsmarkt.html">Schweizer Arbeitsmarkt</a>, <a href="rubrik/gesundheit.html">Gesundheit am Arbeitsplatz</a>, <a href="rubrik/digital.html">HR-Tech und KI</a> sowie <a href="rubrik/legal.html">Rechtsänderungen für Unternehmen</a>. Jeder Beitrag fasst öffentliche Quellen wie Medienmitteilungen von Bund und Kantonen, Urteile, Studien und Medienberichte in eigenen Worten zusammen, verlinkt die Quellen und sagt, was die Neuigkeit für die HR-Praxis bedeutet.</p>
+  <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien, <a href="thema/index.html">Themenseiten von A bis Z</a>, <a href="vorlagen/index.html">HR-Vorlagen</a>, Informationen zu <a href="karriere.html">Jobs, Weiterbildung und Studium im HR</a> sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
 </div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
            "description": DEFAULT_DESC, "publisher": PUBLISHER_LD,
