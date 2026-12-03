@@ -480,7 +480,6 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
       {nav("aenderungen.html", "Das ändert sich", "aenderungen")}
       {nav("rechner/index.html", "Rechner", "rechner")}
       {nav("karriere.html", "Karriere", "karriere")}
-      <a href="{up}vorlagen/index.html" class="nav-extra"{' aria-current="page"' if active in ("vorlagen", "leitentscheide", "feiertage", "familienzulagen") else ""}>Vorlagen</a>
       {nav("newsletter.html", "Newsletter", "newsletter", "cta")}
       <button type="button" class="icon-link theme-toggle" id="theme-toggle" aria-label="Dunkel- oder Hellmodus umschalten" title="Hell/Dunkel umschalten"><span class="t-moon">{MOON}</span><span class="t-sun">{SUN}</span></button>
       <a href="{up}suche.html" class="icon-link{' is-active' if active == 'suche' else ''}" aria-label="Suche">{SEARCH}</a>
@@ -800,7 +799,7 @@ def build_home():
         tile("thema/sozialversicherungen-lohn.html", "Zum Nachschlagen", e(kz.get("title", "Kennzahlen")).replace("Kennzahlen ab 1. Januar", "Kennzahlen"),
              "AHV, BVG, Säule 3a und UVG: alle Werte, bisher und neu.", f'<ul class="hf-list hf-kv">{kz_html}</ul>' if kz_html else "", "lohn"),
         tile("rechner/index.html", "Werkzeuge", "Rechner", "Kündigungs- und Sperrfrist, Lohnfortzahlung, Ferien pro rata und BVG in Sekunden berechnet.", "", "arbeitsrecht"),
-        tile("vorlagen/index.html", "Downloads", "HR-Vorlagen", f"{len(vl) or 'Kostenlose'} Muster und Leitfäden als Word und PDF, von der Kündigung bis zur Arbeitsbestätigung.", "", "praxis"),
+        tile("hintergrund.html", "Vertiefung", "Hintergrund", "Ausführliche Beiträge zu Arbeitsrecht, HR-Praxis und Legal, vom Herausgeber geprüft.", "", "praxis"),
         tile("karriere.html", "Karriere", "Stellen und Weiterbildung", "HR-Jobs in der Schweiz und alle Wege der HR-Weiterbildung bis zur HR-Leitung.", "", "arbeitsmarkt"),
         tile("thema/index.html", "Nachschlagen", "Themen von A bis Z", "Kündigung, Lohnfortzahlung, Arbeitszeugnis und mehr: das Wichtigste pro Thema.", "", "digital"),
     ])
@@ -820,7 +819,7 @@ def build_home():
   <div class="hf-nl"><div><h3>Der Newsletter</h3><p>Jede Woche die wichtigsten HR-News, nur zu den Themen, die Sie wählen. Kostenlos, jederzeit abbestellbar.</p></div><a class="btn" href="newsletter.html">Jetzt abonnieren</a></div>
   <div class="home-about"><h2>Über HR Radar</h2>
   <p>{e(SITE_NAME)} ist eine unabhängige Plattform für HR in der Schweiz. Die <a href="news.html">HR-News</a> bündeln täglich die wichtigsten Neuigkeiten für HR-Leitende, HR-Fachleute und Legal-Verantwortliche in der Schweiz: neue <a href="rubrik/arbeitsrecht.html">Urteile zum Arbeitsrecht</a> vom Bundesgericht und von kantonalen Gerichten, <a href="rubrik/gesetze.html">Gesetzesänderungen</a> und Vernehmlassungen, <a href="rubrik/lohn.html">Lohn, AHV und Pensionskasse</a>, den <a href="rubrik/arbeitsmarkt.html">Schweizer Arbeitsmarkt</a>, <a href="rubrik/gesundheit.html">Gesundheit am Arbeitsplatz</a>, <a href="rubrik/digital.html">HR-Tech und KI</a> sowie <a href="rubrik/legal.html">Rechtsänderungen für Unternehmen</a>. Jeder Beitrag fasst öffentliche Quellen wie Medienmitteilungen von Bund und Kantonen, Urteile, Studien und Medienberichte in eigenen Worten zusammen, verlinkt die Quellen und sagt, was die Neuigkeit für die HR-Praxis bedeutet.</p>
-  <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien, <a href="thema/index.html">Themenseiten von A bis Z</a>, <a href="vorlagen/index.html">HR-Vorlagen</a>, Informationen zu <a href="karriere.html">Jobs, Weiterbildung und Studium im HR</a> sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
+  <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien, <a href="thema/index.html">Themenseiten von A bis Z</a>, <a href="hintergrund.html">Hintergrundartikel</a>, Informationen zu <a href="karriere.html">Jobs, Weiterbildung und Studium im HR</a> sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
 </div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
            "description": DEFAULT_DESC, "publisher": PUBLISHER_LD,
