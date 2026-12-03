@@ -915,34 +915,3 @@ button.topic { font: 700 .9rem var(--font-body); cursor: pointer; }
 .hub-tile p { color: var(--muted); font-size: .94rem; line-height: 1.55; margin: 0 0 12px; }
 .hub-tile .more { margin-top: auto; color: var(--catc); font-weight: 800; font-size: .92rem; }
 @media (max-width: 760px) { .career-hub { grid-template-columns: minmax(0, 1fr); } }
-
-/* ---------- Kurz & knapp (Schnellansicht) ---------- */
-.quick-toggle { display: inline-flex; align-items: center; gap: 8px; flex: none; border: 2px solid var(--line); background: var(--paper); color: var(--ink); font: inherit; font-weight: 800; font-size: .88rem; border-radius: 999px; padding: 6px 14px 6px 8px; cursor: pointer; white-space: nowrap; }
-.quick-toggle .qt-dot { width: 30px; height: 18px; border-radius: 999px; background: var(--line); position: relative; transition: background .15s; }
-.quick-toggle .qt-dot::after { content: ""; position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 50%; background: #fff; transition: left .15s; box-shadow: 0 1px 2px rgba(0,0,0,.2); }
-.quick-toggle[aria-pressed="true"] { border-color: var(--accent); }
-.quick-toggle[aria-pressed="true"] .qt-dot { background: var(--accent); }
-.quick-toggle[aria-pressed="true"] .qt-dot::after { left: 14px; }
-.np-filter-in { display: flex; align-items: center; gap: 12px; }
-.np-filter-in .chips { flex: 1 1 auto; min-width: 0; }
-.hn-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
-.nd-quick, .hn-quick { display: none; }
-.quick-on .nd-row .nd-teaser, .quick-on .np-top > .nd-teaser, .quick-on .hn-item .hn-teaser { display: none; }
-.quick-on .hn-quick { display: block; color: var(--ink); font-size: .95rem; line-height: 1.55; }
-.quick-on .nd-quick { display: block; }
-.nd-row .nd-quick { margin: -4px 0 0 192px; padding: 0 4px 16px; border-bottom: 1px solid var(--line); }
-.quick-on .nd-row a { border-bottom: 0; padding-bottom: 6px; }
-.nd-quick p { margin: 0 0 8px; line-height: 1.6; font-size: .97rem; }
-.nd-quick .nq-tip { background: var(--catb); border-radius: 12px; padding: 10px 14px; font-size: .93rem; }
-
-.nq-more { font-weight: 800; color: var(--catc); text-decoration: none; font-size: .92rem; }
-.nq-more:hover { text-decoration: underline; }
-.np-quick { margin-top: 4px; }
-.np-quick .nq-tip { background: var(--paper); }
-@media (max-width: 700px) {
-  .nd-row .nd-quick { margin-left: 0; }
-  .np-filter-in { flex-wrap: wrap; }
-}
-.nd-quick .nq-label { font-weight: 800; color: var(--catc); font-family: inherit; font-size: inherit; }
-.nd-row .nd-quick a.nq-more { display: inline; padding: 0; border: 0; color: var(--catc); }
-.np-top .nd-quick p { font-size: 1rem; }

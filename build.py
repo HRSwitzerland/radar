@@ -717,18 +717,16 @@ def build_news():
         rows = "".join(
             f'''<li class="nd-row" data-cat="{x['category']}" style="{cat_style(x['category'])}"><a href="artikel/{x['id']}.html">
   <span class="nd-cat"><i aria-hidden="true"></i>{e(CATS[x['category']][1])}{' · Hintergrund' if x.get('type') == 'hintergrund' else ''}</span>
-  <b>{e(x['title'])}</b><span class="nd-teaser">{e(x['teaser'] if len(x['teaser']) <= 150 else x['teaser'][:150].rsplit(' ', 1)[0] + ' …')}</span></a>{quick_block(x)}</li>'''
+  <b>{e(x['title'])}</b><span class="nd-teaser">{e(x['teaser'] if len(x['teaser']) <= 150 else x['teaser'][:150].rsplit(' ', 1)[0] + ' …')}</span></a></li>'''
             for x in grp)
         days_html += f'<section class="nd-day{old}"><h2 class="nd-date"><time datetime="{day}">{label}</time></h2><ul class="nd-list">{rows}</ul></section>'
     lt = lead["teaser"]
-    ql, qt = quick_tip(lead)
-    lead_quick = f'<div class="nd-quick np-quick"><p>{e(lead.get("summary", ""))}</p>' + (f'<p class="nq-tip"><span class="nq-label">{ql}:</span> {e(qt)}</p>' if qt else "") + "</div>"
     body = f"""<section class="news-page"><div class="wrap">
   <div class="np-head"><div><span class="hand">Neu auf dem Radar</span><h1>HR-News Schweiz</h1><p class="np-sub">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div>{week_link()}</div>
   <a class="np-top" href="artikel/{lead['id']}.html" style="{cat_style(lead['category'])}">
     <span class="nd-cat"><span class="hn-pill">Top-Thema</span><i aria-hidden="true"></i>{e(CATS[lead['category']][1])} · {d_short(lead['published'])}</span>
-    <b>{e(lead['title'])}</b><span class="nd-teaser">{e(lt)}</span>{lead_quick}<span class="more">Weiterlesen →</span></a>
-  <div class="np-filter"><div class="np-filter-in">{chips('.nd-row', {x['category'] for x in rest_all})}{QUICK_BTN}</div></div>
+    <b>{e(lead['title'])}</b><span class="nd-teaser">{e(lt)}</span><span class="more">Weiterlesen →</span></a>
+  <div class="np-filter">{chips('.nd-row', {x['category'] for x in rest_all})}</div>
   <div class="np-days is-collapsed" id="newsdays">{days_html}</div>
   <p class="np-more"><button type="button" class="btn ghost" id="news-more">Ältere Beiträge anzeigen</button> <a class="more-link" href="archiv.html">Zum Archiv →</a></p>
 </div></section>
@@ -752,8 +750,7 @@ def build_news():
     }});
   }});
 }})();
-</script>
-{QUICK_JS}"""
+</script>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
            "description": DEFAULT_DESC, "publisher": PUBLISHER_LD,
            "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": SITE_URL + "suche.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}},
@@ -778,7 +775,7 @@ def build_home():
     news_html = "".join(
         f'''<a class="hn-item{" hn-top" if i == 0 else ""}" href="artikel/{a["id"]}.html" style="{cat_style(a["category"])}">
   <span class="hn-meta">{'<span class="hn-pill">Top-Thema</span>' if i == 0 else ""}<span class="hn-cat">{e(CATS[a["category"]][1])}</span><time datetime="{a["published"]}">{d_short(a["published"])}</time></span>
-  <b>{e(a["title"])}</b><span class="hn-teaser">{e(teaser(a, 170 if i == 0 else 120))}</span><span class="hn-quick">{e(a.get("summary", ""))}</span></a>'''
+  <b>{e(a["title"])}</b><span class="hn-teaser">{e(teaser(a, 170 if i == 0 else 120))}</span></a>'''
         for i, a in enumerate(news))
     calc_html = "".join(f'<li>{e(t)}</li>' for k, t, _, c in tools.RECHNER)
     n_bg = len(background_articles())
@@ -813,7 +810,7 @@ def build_home():
   <div class="hh-actions"><a class="btn" href="news.html">Zu den News</a><a class="btn btn-ghost" href="newsletter.html">Newsletter abonnieren</a></div>
 </div></section>
 <section class="home-news"><div class="wrap">
-  <div class="block-head"><div><span class="hand">Neu auf dem Radar</span><h2>Die neusten News</h2><p class="hn-sub">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div><div class="hn-actions">{QUICK_BTN}<a class="more-link" href="news.html">Alle News →</a></div></div>
+  <div class="block-head"><div><span class="hand">Neu auf dem Radar</span><h2>Die neusten News</h2><p class="hn-sub">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div><a class="more-link" href="news.html">Alle News →</a></div>
   <div class="hn-grid">{news_html}</div>
 </div></section>
 <section class="home-features"><div class="wrap">
@@ -823,8 +820,7 @@ def build_home():
   <div class="home-about"><h2>Über HR Radar</h2>
   <p>{e(SITE_NAME)} ist eine unabhängige Plattform für HR in der Schweiz. Die <a href="news.html">HR-News</a> bündeln täglich die wichtigsten Neuigkeiten für HR-Leitende, HR-Fachleute und Legal-Verantwortliche in der Schweiz: neue <a href="rubrik/arbeitsrecht.html">Urteile zum Arbeitsrecht</a> vom Bundesgericht und von kantonalen Gerichten, <a href="rubrik/gesetze.html">Gesetzesänderungen</a> und Vernehmlassungen, <a href="rubrik/lohn.html">Lohn, AHV und Pensionskasse</a>, den <a href="rubrik/arbeitsmarkt.html">Schweizer Arbeitsmarkt</a>, <a href="rubrik/gesundheit.html">Gesundheit am Arbeitsplatz</a>, <a href="rubrik/digital.html">HR-Tech und KI</a> sowie <a href="rubrik/legal.html">Rechtsänderungen für Unternehmen</a>. Jeder Beitrag fasst öffentliche Quellen wie Medienmitteilungen von Bund und Kantonen, Urteile, Studien und Medienberichte in eigenen Worten zusammen, verlinkt die Quellen und sagt, was die Neuigkeit für die HR-Praxis bedeutet.</p>
   <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien, <a href="thema/index.html">Themenseiten von A bis Z</a>, <a href="hintergrund.html">Hintergrundartikel</a>, Informationen zu <a href="karriere.html">Jobs, Weiterbildung und Studium im HR</a> sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
-</div></section>
-{QUICK_JS}"""
+</div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
            "description": DEFAULT_DESC, "publisher": PUBLISHER_LD,
            "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": SITE_URL + "suche.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}},
@@ -1099,38 +1095,6 @@ def home_extras():
   <div class="extra-card week-card"><span class="hand">Die Woche im HR</span><h3><a href="woche/{wid}.html">KW {int(w)}/{y}: Das Wichtigste</a></h3><ol>{lis}</ol><a class="more" href="woche/{wid}.html">Zum Wochenrückblick</a></div>
   <div class="extra-card tools-card"><span class="hand">Werkzeugkiste</span><h3>HR-Rechner</h3><p>Fristen, Lohnfortzahlung, Ferien und BVG in Sekunden berechnet.</p><div class="tool-chips">{calc}</div></div>
 </div></div></section>"""
-
-
-def quick_block(x, up=""):
-    ql, qt = quick_tip(x)
-    tip = f'<p class="nq-tip"><span class="nq-label">{ql}:</span> {e(qt)}</p>' if qt else ""
-    return f'<div class="nd-quick"><p>{e(x.get("summary", ""))}</p>{tip}<a class="nq-more" href="{up}artikel/{x["id"]}.html">Ganzen Beitrag lesen →</a></div>'
-
-
-def quick_tip(a):
-    """Erster Praxishinweis ohne Einleitung «Das heisst für HR:»."""
-    if not a.get("takeaways"):
-        return "", ""
-    import re as _re
-    label = "Das heisst für Legal" if a["category"] == "legal" else "Das heisst für HR"
-    tip = _re.sub(r"^\s*Das heisst für (HR|Legal)\s*:\s*", "", a["takeaways"][0]).strip()
-    return label, (tip[:1].upper() + tip[1:]) if tip else ""
-
-
-QUICK_BTN = '<button type="button" class="quick-toggle" aria-pressed="false" data-quick-toggle><span class="qt-dot" aria-hidden="true"></span>Kurz &amp; knapp</button>'
-QUICK_JS = """<script>
-(function () {
-  var root = document.documentElement, on = false;
-  try { on = localStorage.getItem('hr-quick') === '1'; } catch (err) {}
-  function set(v) {
-    on = v; root.classList.toggle('quick-on', on);
-    document.querySelectorAll('[data-quick-toggle]').forEach(function (b) { b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
-    try { localStorage.setItem('hr-quick', on ? '1' : '0'); } catch (err) {}
-  }
-  set(on);
-  document.querySelectorAll('[data-quick-toggle]').forEach(function (b) { b.addEventListener('click', function () { set(!on); }); });
-})();
-</script>"""
 
 
 def week_link():
