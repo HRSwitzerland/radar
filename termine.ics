@@ -232,6 +232,17 @@ URL:https://hr-radar.ch/artikel/bvg-grenzbetraege.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:t-4909985c827d4875@hr-radar.ch
+DTSTAMP:20261203T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Neue Liste der meldepflichtigen Berufsarten gilt\, u.a. Verkaufsper
+ sonal im Detailhandel
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-60b742b05244a4e4@hr-radar.ch
 DTSTAMP:20261203T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -283,6 +294,22 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-stellenmeldepflicht-2027-definitive-liste@hr-radar.ch
+DTSTAMP:20261203T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Stellenmeldepflicht 2027: Liste ist definitiv\, Verkaufspersonal ab
+  Januar ans RAV melden
+DESCRIPTION:Das WBF hat die meldepflichtigen Berufsarten für 2027 bestäti
+ gt. Neu fallen 14\,7 Prozent der Erwerbstätigen unter die Meldepflicht\, 
+ vor allem weil das Verkaufspersonal im Detailhandel dazukommt. Was Arbeitg
+ eber jetzt für Inserate ab 1. Januar vorbereiten sollten.\n\nhttps://hr-r
+ adar.ch/artikel/stellenmeldepflicht-2027-definitive-liste.html
+URL:https://hr-radar.ch/artikel/stellenmeldepflicht-2027-definitive-liste.h
+ tml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-stellenmeldepflicht-2027@hr-radar.ch
 DTSTAMP:20261203T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -290,10 +317,11 @@ DTEND;VALUE=DATE:20270102
 SUMMARY:Stellenmeldepflicht 2027: Neu auch Detailhandel
 DESCRIPTION:Gemäss provisorischer Liste fallen 2027 rund 14\,7 % der Erwer
  bstätigen unter meldepflichtige Berufsarten (2026: 10\,8 %). Neu dazu kom
- men unter anderem Detailhandel\, Sicherheitspersonal\, Baristas\, Fachleut
- e für strategische Planung sowie Regie und Produktion. Das WBF legt die d
- efinitive Liste Ende November 2026 fest.\n\nhttps://hr-radar.ch/artikel/st
- ellenmeldepflicht-2027.html
+ men unter anderem Detailhandel\, Sicherheitspersonal\, Barkeeperinnen und 
+ Barkeeper\, Fachleute für strategische Planung sowie Regie und Produktion
+ . Das WBF hat die Liste am 2. Dezember 2026 unverändert bestätigt (siehe
+  Folgebeitrag).\n\nhttps://hr-radar.ch/artikel/stellenmeldepflicht-2027.ht
+ ml
 URL:https://hr-radar.ch/artikel/stellenmeldepflicht-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
