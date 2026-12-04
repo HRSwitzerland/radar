@@ -9,8 +9,73 @@
     "support_url": "https://buymeacoffee.com/hrradar",
     "goatcounter": "hrradar"
   },
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "articles": [
+    {
+      "id": "lohnentwicklung-2026-nominalloehne-reallohn",
+      "published": "2026-12-04",
+      "date": "2026-12-03",
+      "category": "lohn",
+      "tags": [
+        "Lohnrunde",
+        "Lohnentwicklung",
+        "Reallohn",
+        "Teuerung"
+      ],
+      "title": "Lohnentwicklung 2026: Nominallöhne nur 0,4 Prozent höher, Reallöhne dürften sinken",
+      "teaser": "Das Bundesamt für Statistik bestätigt seine Schätzung: Die Löhne sind 2026 kaum gestiegen, nach dem kräftigen Plus von 2025. Warum andere Lohnzahlen höher liegen und was das für die Lohnrunde 2027 und die Kommunikation mit den Mitarbeitenden bedeutet.",
+      "summary": "Laut einer neuen Schätzung des Bundesamts für Statistik (BFS) sind die Nominallöhne in der Schweiz 2026 um 0,4 Prozent gestiegen; damit bestätigt das BFS seine erste Schätzung vom September. Weil Ökonominnen und Ökonomen für 2026 mit einer durchschnittlichen Teuerung von 0,6 bis 0,8 Prozent rechnen, dürften die Reallöhne leicht sinken. 2025 waren die Nominallöhne noch um 1,8 und die Reallöhne um 1,6 Prozent gestiegen. Für die Lohnrunde 2027 planen die Firmen laut Umfragen rund 1 Prozent.",
+      "sections": [
+        {
+          "h": "Was das BFS gemeldet hat",
+          "p": "Das BFS schätzt das Wachstum der Nominallöhne für 2026 auf 0,4 Prozent, gestützt auf kumulierte Lohndaten; diese Zahl hatte es bereits Anfang September als erste Schätzung nach dem ersten Halbjahr veröffentlicht. Die definitive Auswertung des Schweizerischen Lohnindex folgt wie üblich im Frühling des Folgejahres. Für die Teuerung 2026 erwarten Ökonominnen und Ökonomen im Durchschnitt 0,6 bis 0,8 Prozent, das BFS selbst ging in seiner Auswertung der GAV-Lohnabschlüsse von 0,6 Prozent aus. Liegt die Teuerung über dem Lohnanstieg, sinkt die Kaufkraft der Löhne, also der Reallohn. Eine offizielle Reallohnzahl für 2026 gibt es erst mit der definitiven Teuerung."
+        },
+        {
+          "h": "Der Kontrast zu 2025",
+          "p": "Im Vorjahr sah das Bild deutlich besser aus: Der Nominallohnindex stieg 2025 um 1,8 Prozent, bei einer Teuerung von nur 0,2 Prozent. Daraus ergab sich ein Reallohnplus von 1,6 Prozent, laut BFS der deutlichste Anstieg seit 2009. Frauenlöhne legten 2025 nominal mit 2,3 Prozent stärker zu als Männerlöhne mit 1,5 Prozent, und die Spannweite zwischen den Branchen war gross, von 0,4 Prozent im Gesundheits- und Sozialwesen bis 3,3 Prozent in der öffentlichen Verwaltung. 2026 bremsten tiefere Lohnrunden in einem schwächeren wirtschaftlichen Umfeld das Wachstum. Schon die Auswertung der grossen Gesamtarbeitsverträge zeigte für 2026 nur ein Plus der Effektivlöhne von durchschnittlich 0,5 Prozent und der Mindestlöhne von 0,8 Prozent."
+        },
+        {
+          "h": "Warum die Lohnzahlen auseinandergehen",
+          "p": "Wer Lohnstatistiken vergleicht, stösst auf unterschiedliche Werte: Die UBS-Lohnumfrage kam für 2026 auf effektiv 1,1 Prozent, das BFS auf 0,4 Prozent. Das ist kein Widerspruch, denn die Zahlen messen Verschiedenes. Umfragen bei Unternehmen erfassen meist die budgetierten Lohnerhöhungen der befragten Firmen. Der Lohnindex des BFS zeigt dagegen die Lohnentwicklung für die Gesamtwirtschaft, und die GAV-Erhebung betrifft nur Abschlüsse in grossen Gesamtarbeitsverträgen. Für die Lohnpolitik im eigenen Betrieb lohnt es sich deshalb, die Quelle genau zu benennen und Gleiches mit Gleichem zu vergleichen."
+        },
+        {
+          "h": "Was das für die Lohnrunde 2027 heisst",
+          "p": "Für 2027 planen die Unternehmen laut UBS-Umfrage im Durchschnitt rund 1,0 Prozent mehr Lohn, die KOF-Umfrage kommt auf 1,2 Prozent; Gewerkschaften fordern 2 bis 2,5 Prozent, wie HR Radar im Beitrag zur Lohnrunde 2027 berichtet hat. Nach einem Jahr mit stagnierenden oder leicht sinkenden Reallöhnen dürfte die Erwartung der Mitarbeitenden steigen, dass zumindest die Teuerung ausgeglichen wird. Arbeitgeber argumentieren dagegen mit dem schwierigen Umfeld, dem starken Franken und dem Wunsch, die Mittel gezielt für Leistungsträger und gesuchte Profile einzusetzen. Wie stark die Teuerung 2027 ausfällt, ist offen; die definitive Jahresteuerung 2026 publiziert das BFS Anfang Januar."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Rechnen Sie bei der Kommunikation der Lohnrunde mit Nachfragen zur Kaufkraft. Erklären Sie, wie sich die Erhöhung zusammensetzt (generell, individuell, Beförderungen) und wie sie im Vergleich zur Teuerung steht.",
+        "Das heisst für HR: Vergleichen Sie Ihre Lohnentwicklung mit der passenden Messgrösse: Budgetumfragen mit Budgetumfragen, den BFS-Lohnindex mit der Entwicklung bei unveränderter Belegschaft.",
+        "Das heisst für HR: Prüfen Sie, ob Sie GAV-Mindestlöhne oder kantonale Mindestlöhne einhalten müssen, die per 1. Januar 2027 angepasst werden; diese gehen jeder freiwilligen Lohnpolitik vor.",
+        "Das heisst für HR: Wenn das Budget knapp ist, können gezielte Erhöhungen bei tiefen Löhnen oder bei grossen Abweichungen in der Lohngleichheitsanalyse besonders wirksam sein."
+      ],
+      "sources": [
+        {
+          "label": "watson / Keystone-SDA: Nominallöhne 2026 laut neuer Schätzung um 0,4 Prozent gestiegen, 03.12.2026",
+          "url": "https://www.watson.ch/schweiz/arbeitswelt/128415706-nominalloehne-2026-laut-neuer-schaetzung-um-0-4-prozent-gestiegen"
+        },
+        {
+          "label": "nau.ch: Nominallöhne 2026 laut neuer Schätzung um 0,4 Prozent gestiegen, 03.12.2026",
+          "url": "https://www.nau.ch/news/wirtschaft/nominallohne-2026-laut-neuer-schatzung-um-04-prozent-gestiegen-67210520"
+        },
+        {
+          "label": "cash.ch / AWP: Nominallöhne sind 2026 laut erster Schätzung leicht gestiegen, 03.09.2026",
+          "url": "https://www.cash.ch/news/nominallohne-sind-2026-laut-erster-schatzung-leicht-gestiegen-965701"
+        },
+        {
+          "label": "BFS: Die Reallöhne sind im Jahr 2025 um 1,6% gestiegen, 21.04.2026",
+          "url": "https://www.admin.ch/de/newnsb/Eh5oOnuiTBX189E3wK0yM"
+        },
+        {
+          "label": "BFS: Effektiv- und Mindestlöhne sind 2026 um durchschnittlich 0,5% bzw. 0,8% gestiegen, 26.10.2026",
+          "url": "https://www.admin.ch/de/newnsb/YixWlGRiCIXF"
+        },
+        {
+          "label": "UBS: Lohnumfrage 2027, 03.11.2026",
+          "url": "https://www.ubs.com/global/de/media/display-page-ndp/de-20261103-ubs-outlook-2027.html"
+        }
+      ]
+    },
     {
       "id": "ilo-uebereinkommen-190-belaestigung-staenderat",
       "published": "2026-12-03",
@@ -4208,6 +4273,11 @@
     }
   ],
   "weeks": [
+    {
+      "id": "2026-49",
+      "title": "Arztzeugnisse, Pikettdienst und eine magere Lohnbilanz",
+      "intro": "Die erste Woche der Wintersession brachte gleich mehrere Entscheide mit Folgen für HR: Das Parlament will das Arztgeheimnis gegenüber Arbeitgebern lockern, um Gefälligkeitszeugnissen zu begegnen, und der Ständerat sagt im zweiten Anlauf Ja zum ILO-Übereinkommen gegen Belästigung am Arbeitsplatz. Für den Jahreswechsel stehen nun die definitive Liste der meldepflichtigen Berufe 2027 und die unveränderten Drittstaatenkontingente fest, im Legal-Bereich steigt die Umsatzschwelle der Unternehmensabgabe für Radio und TV. Das Bundesgericht lieferte eine Serie praxisrelevanter Urteile, etwa zum Pikettdienst in der Personalwohnung, zur Kündigung bei Krankheit und zur Kurzarbeit im Familienbetrieb. Nach den Abstimmungen vom 29. November rücken Lohnbeiträge, Mindestlöhne und die Individualbesteuerung in den Fokus, und zum Wochenschluss bestätigt das BFS, dass die Nominallöhne 2026 nur um 0,4 Prozent gestiegen sind."
+    },
     {
       "id": "2026-48",
       "title": "Konzernverantwortung, Vorsorge und ein Arbeitsmarkt im Abwarten",
