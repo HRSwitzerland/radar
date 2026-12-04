@@ -105,6 +105,7 @@ Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projek
 
 **Titel, IDs und Tags**
 - Den wichtigsten Suchbegriff an den Anfang des Titels, so wie HR-Leute suchen (z.B. «Mindestlohn 2027», «Lohnfortzahlung bei Krankheit», «Kündigung während Sperrfrist»). Konkret, ohne Clickbait, höchstens ca. 90 Zeichen.
+- Ist der Titel länger als 60 Zeichen, zusätzlich `"seo_title"` setzen: höchstens 60 Zeichen, Suchbegriff zuerst (z.B. «BGer 4A_223/2026: Fristlose nach Arztzeugnis ist Retorsion»). Er erscheint in Google und im Browser-Tab; die Überschrift auf der Seite bleibt der volle Titel. build.py meldet fehlende Suchtitel.
 - Bundesgerichtsurteile: Geschäftsnummer in Titel und ID, z.B. Titel «BGer 4A_123/2026: …», ID `4a-123-2026` oder `4a-123-2026-stichwort`. In `refs` die Geschäftsnummer und die Gesetzesartikel.
 - Jahreszahl in Titel und ID, wenn ein Wert oder eine Frist für ein bestimmtes Jahr gilt (z.B. «… 2027»).
 - Tags so wählen, dass sie zu `match.tags` einer passenden Themenseite in `data/themen.json` passen (z.B. «Mindestlohn», «Lohnausweis», «AHV», «BVG», «Kündigung», «Sperrfrist»). So verlinkt build.py den Beitrag automatisch von der Themenseite und umgekehrt.
