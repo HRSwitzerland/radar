@@ -217,6 +217,7 @@ def seo_postprocess(path, content):
         t, d = SEO_OVERRIDES[path]
         content = re.sub(r"<title>.*?</title>", f"<title>{e(t)}</title>", content, count=1, flags=re.S)
         content = re.sub(r'(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")[^"]*"', lambda m: m.group(1) + e(d) + '"', content)
+    content = re.sub(r'(<a [^>]*href="[^"]*assets/downloads/[^"]*"[^>]*?) download>', r'\1 download rel="nofollow">', content)
     content = re.sub(r'(<meta name="description" content=")([^"]*)"', lambda m: m.group(1) + e(_short_desc(html.unescape(m.group(2)))) + '"', content, count=1)
     if "application/ld+json" not in content and 'content="noindex' not in content and "</head>" in content:
         t = re.search(r"<title>(.*?)</title>", content, re.S)
@@ -752,8 +753,7 @@ def build_news():
 }})();
 </script>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
-           "description": DEFAULT_DESC, "publisher": PUBLISHER_LD,
-           "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": SITE_URL + "suche.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}},
+           "description": DEFAULT_DESC, "publisher": PUBLISHER_LD},
           dict({"@context": "https://schema.org"}, **PUBLISHER_LD)]
     write("news.html", layout("Aktuelle HR-News aus der Schweiz", body, 0, active="news",
           desc="Alle aktuellen HR-News aus der Schweiz: Arbeitsrecht und Urteile, Gesetze, Lohn und Sozialversicherungen, Arbeitsmarkt, Gesundheit, HR-Tech, Praxis und Legal. Täglich neu, immer mit Quellen."))
@@ -822,8 +822,7 @@ def build_home():
   <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien, <a href="thema/index.html">Themenseiten von A bis Z</a>, <a href="hintergrund.html">Hintergrundartikel</a>, Informationen zu <a href="karriere.html">Jobs, Weiterbildung und Studium im HR</a> sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
 </div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
-           "description": DEFAULT_DESC, "publisher": PUBLISHER_LD,
-           "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": SITE_URL + "suche.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}},
+           "description": DEFAULT_DESC, "publisher": PUBLISHER_LD},
           dict({"@context": "https://schema.org"}, **PUBLISHER_LD)]
     write("index.html", layout(SITE_NAME, body, 0, active="home", ld=ld, show_cats=False))
 
@@ -1368,7 +1367,7 @@ def build_search():
   }}).catch(function () {{ status.textContent = 'Die Suche konnte nicht geladen werden. Bitte laden Sie die Seite neu.'; }});
 }})();
 </script>"""
-    write("suche.html", layout("Suche", body, 0, active="suche"))
+    write("suche.html", layout("Suche", body, 0, active="suche", noindex=True))
 
 
 def background_articles():

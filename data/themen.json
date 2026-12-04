@@ -1006,7 +1006,7 @@
       "slug": "lohnfortzahlung-krankheit",
       "category": "gesundheit",
       "title": "Lohnfortzahlung bei Krankheit und Unfall",
-      "seo_title": "Lohnfortzahlung bei Krankheit: Skalen und Taggeld",
+      "seo_title": "Lohnfortzahlung bei Krankheit und Unfall: Skalen, Taggeld",
       "description": "Wie lange der Arbeitgeber bei Krankheit den Lohn zahlen muss, was Berner, Zürcher und Basler Skala bedeuten und wann eine Krankentaggeldversicherung gleichwertig ist.",
       "intro": "Wird eine Mitarbeiterin oder ein Mitarbeiter ohne eigenes Verschulden krank oder verunfallt, muss der Arbeitgeber den Lohn für eine beschränkte Zeit weiterzahlen. Wie lange, hängt von Dienstjahren, Region und allfälligen Versicherungslösungen ab.",
       "sections": [
@@ -1035,6 +1035,14 @@
         {
           "q": "Ersetzt eine Krankentaggeldversicherung die Lohnfortzahlung?",
           "a": "Ja, wenn sie mindestens gleichwertig ist und schriftlich vereinbart wurde, etwa im Arbeitsvertrag oder Personalreglement."
+        },
+        {
+          "q": "Wie viel Lohn erhalten Mitarbeitende bei einem Unfall?",
+          "a": "Bei einem Unfall zahlt die Unfallversicherung ab dem dritten Tag nach dem Unfalltag ein Taggeld von 80 Prozent des versicherten Verdienstes, höchstens bis zum UVG-Höchstlohn (Art. 16 und 17 UVG). Für den Unfalltag und die zwei folgenden Tage muss der Arbeitgeber 80 Prozent des Lohnes bezahlen (Art. 324b Abs. 3 OR). Viele Arbeitgeber stocken das Taggeld vertraglich auf 100 Prozent auf."
+        },
+        {
+          "q": "Ist ein Unfall auf dem Arbeitsweg ein Berufsunfall?",
+          "a": "In der Regel nicht. Für Mitarbeitende mit mindestens acht Stunden pro Woche gilt ein Unfall auf dem Arbeitsweg als Nichtberufsunfall und ist über die Nichtberufsunfallversicherung gedeckt. Wer weniger als acht Stunden pro Woche arbeitet, ist nur gegen Berufsunfälle versichert; für diese Personen gilt der Arbeitsweg als Berufsunfall (Art. 7 Abs. 2 UVG)."
         }
       ],
       "tools": [
@@ -1062,7 +1070,7 @@
       "slug": "ferien",
       "category": "lohn",
       "title": "Ferien im Arbeitsrecht: Anspruch, Kürzung und Auszahlung",
-      "seo_title": "Ferienanspruch Schweiz: 4 oder 5 Wochen, Auszahlung",
+      "seo_title": "Ferienanspruch Schweiz: ab 50/60, Teilzeit, Auszahlung",
       "description": "Wie viele Ferien Mitarbeitende mindestens haben, wann der Arbeitgeber Ferien kürzen darf, ob Ferien ausbezahlt werden dürfen und wie Ferien pro rata berechnet werden.",
       "intro": "Ferien dienen der Erholung und sind deshalb im Gesetz besonders geschützt. Mindestanspruch, Bezug und Kürzung sind im Obligationenrecht geregelt; Abweichungen zuungunsten der Mitarbeitenden sind nicht zulässig.",
       "sections": [
@@ -1091,6 +1099,14 @@
         {
           "q": "Werden Ferien bei Krankheit gekürzt?",
           "a": "Erst wenn die unverschuldete Abwesenheit im Dienstjahr mehr als einen Monat dauert, und dann um einen Zwölftel für jeden weiteren vollen Monat."
+        },
+        {
+          "q": "Haben Mitarbeitende ab 50 oder 60 Jahren mehr Ferien?",
+          "a": "Nicht von Gesetzes wegen. Das Obligationenrecht gibt nur Jugendlichen bis 20 Jahre fünf Wochen, allen anderen mindestens vier Wochen (Art. 329a OR). Mehr Ferien ab 45, 50 oder 60 Jahren gibt es nur, wenn Arbeitsvertrag, Personalreglement oder GAV das vorsehen; viele GAV und grössere Arbeitgeber kennen solche Altersstufen."
+        },
+        {
+          "q": "Wie berechnet sich der Ferienanspruch bei Teilzeit, z.B. 80 Prozent?",
+          "a": "Teilzeitangestellte haben gleich viele Ferienwochen wie Vollzeitangestellte. In Tagen umgerechnet wird anteilig: Bei vier Wochen Ferien und einem 80-Prozent-Pensum an vier Tagen pro Woche sind es 16 Arbeitstage, bei fünf Wochen 20 Arbeitstage. Wechselt das Pensum während des Jahres, wird der Anspruch für jede Periode zeitanteilig berechnet. Unregelmässig Beschäftigte im Stundenlohn erhalten statt Ferientagen einen Ferienlohnzuschlag von 8,33 Prozent (4 Wochen) bzw. 10,64 Prozent (5 Wochen)."
         }
       ],
       "tools": [
@@ -1221,7 +1237,7 @@
       "slug": "lohngleichheit",
       "category": "gesetze",
       "title": "Lohngleichheit: Analysepflicht und EU-Lohntransparenz",
-      "seo_title": "Lohngleichheitsanalyse Schweiz: Pflicht ab 100 MA",
+      "seo_title": "Lohngleichheitsanalyse Schweiz: Pflicht, Prüfung, Audit",
       "description": "Wer eine Lohngleichheitsanalyse machen muss, wie sie überprüft und kommuniziert wird und was die EU-Lohntransparenzrichtlinie für Schweizer Arbeitgeber bedeutet.",
       "intro": "Frauen und Männer haben Anspruch auf gleichen Lohn für gleichwertige Arbeit. Seit 2020 müssen grössere Arbeitgeber das mit einer Lohngleichheitsanalyse belegen. Gleichzeitig verschärft die EU die Regeln zur Lohntransparenz, was Schweizer Firmen mit EU-Standorten direkt betrifft.",
       "sections": [
@@ -1250,6 +1266,14 @@
         {
           "q": "Gilt die EU-Lohntransparenzrichtlinie für Schweizer Firmen?",
           "a": "Direkt nur für Mitarbeitende in EU-Staaten. Für Schweizer Standorte gilt weiterhin das Gleichstellungsgesetz."
+        },
+        {
+          "q": "Was ist der Unterschied zwischen Lohngleichheitsanalyse, Lohngleichheitsprüfung und Lohngleichheitsaudit?",
+          "a": "Die Lohngleichheitsanalyse ist die interne Auswertung der Löhne nach einer wissenschaftlichen und rechtskonformen Methode, etwa mit dem Standard-Analysetool Logib des Bundes (Art. 13a GlG). Die Prüfung, oft auch Audit genannt, ist die anschliessende Kontrolle dieser Analyse durch eine unabhängige Stelle: ein zugelassenes Revisionsunternehmen, eine anerkannte Organisation oder die Arbeitnehmervertretung (Art. 13d GlG). Daneben gibt es freiwillige Zertifizierungen, z.B. Fair-ON-Pay oder EQUAL-SALARY, die über die gesetzliche Pflicht hinausgehen."
+        },
+        {
+          "q": "Was regelt die Revision des Lohngleichheitsgesetzes?",
+          "a": "Seit 1. Juli 2020 verpflichtet das revidierte Gleichstellungsgesetz (GlG) Arbeitgeber mit mindestens 100 Mitarbeitenden, ohne Lernende gezählt, zur Lohngleichheitsanalyse, zur unabhängigen Überprüfung und zur Information der Mitarbeitenden und, bei börsenkotierten Gesellschaften, der Aktionärinnen und Aktionäre. Die Bestimmungen sind befristet und gelten bis 30. Juni 2032. Fällt die Analyse ohne Befund aus, entfällt die Pflicht zur Wiederholung."
         }
       ],
       "tools": [],
@@ -1388,6 +1412,10 @@
         {
           "q": "Wie hoch sind die Familienzulagen 2027?",
           "a": "Das Bundesminimum bleibt bei CHF 215 Kinderzulage und CHF 268 Ausbildungszulage pro Monat. Viele Kantone zahlen mehr."
+        },
+        {
+          "q": "Wie hoch ist der BVG-Mindestzinssatz 2026?",
+          "a": "1,25 Prozent. Für 2027 hat der Bundesrat den BVG-Mindestzinssatz auf 2 Prozent erhöht. Er gilt nur für das obligatorische Altersguthaben; für den überobligatorischen Teil legt jede Pensionskasse den Zins selbst fest."
         }
       ],
       "tools": [
@@ -2106,12 +2134,20 @@
           "a": "Ja, wenn dies im Vertrag oder Reglement so geregelt ist oder im Einzelfall angeordnet wird. Das Gesetz kennt keine feste Karenz."
         },
         {
+          "q": "Was bedeutet «Arztzeugnis ab dem 3. Tag»?",
+          "a": "Viele Arbeitsverträge und Personalreglemente verlangen ein Arztzeugnis erst ab dem dritten Abwesenheitstag; die ersten zwei Krankheitstage gelten dann ohne Zeugnis. Das Gesetz schreibt keinen Tag vor. Der Arbeitgeber kann deshalb im Einzelfall oder per Weisung auch schon ab dem ersten Tag ein Zeugnis verlangen, sofern der Vertrag nichts anderes festhält."
+        },
+        {
           "q": "Muss die Diagnose auf dem Arztzeugnis stehen?",
           "a": "Nein. Das Zeugnis nennt Dauer und Grad der Arbeitsunfähigkeit, aber keine Diagnose. Der Arbeitgeber hat darauf keinen Anspruch."
         },
         {
           "q": "Wer bezahlt den Vertrauensarzt?",
           "a": "Verlangt der Arbeitgeber eine vertrauensärztliche Untersuchung, trägt er die Kosten. Der Vertrauensarzt teilt ihm nur das Ergebnis zur Arbeitsfähigkeit mit, nicht die Diagnose."
+        },
+        {
+          "q": "Darf der Arbeitgeber beim Arzt nachfragen?",
+          "a": "Heute nur mit Einwilligung der betroffenen Person, denn das Arztgeheimnis gilt auch gegenüber dem Arbeitgeber. Möglich sind ein arbeitsplatzbezogenes Zeugnis mit beigelegtem Stellenbeschrieb oder eine vertrauensärztliche Untersuchung. Das Parlament hat im Dezember 2026 eine Motion angenommen, die das Arztgeheimnis gegenüber Arbeitgebern begrenzt lockern will; bis zur Umsetzung gilt das heutige Recht."
         }
       ],
       "tools": [
