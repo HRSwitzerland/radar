@@ -12,6 +12,105 @@
   "updated": "2026-12-04",
   "articles": [
     {
+      "id": "interne-untersuchung-belaestigung-mobbing",
+      "type": "hintergrund",
+      "published": "2026-12-04",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Belästigung",
+        "Mobbing",
+        "Persönlichkeitsschutz",
+        "Interne Untersuchung",
+        "Kündigung"
+      ],
+      "title": "Interne Untersuchung bei Belästigung: Wie HR Vorwürfe fair, rasch und rechtssicher klärt",
+      "teaser": "Eine Meldung wegen sexueller Belästigung oder Mobbing bringt HR in eine Zwickmühle: Die meldende Person braucht Schutz, die beschuldigte ein faires Verfahren, und bei einer fristlosen Kündigung läuft die Zeit. Was das Bundesgericht von einer internen Untersuchung verlangt und was nicht.",
+      "summary": "Der Arbeitgeber muss Vorwürfe von Belästigung und Mobbing abklären und dabei die Persönlichkeit beider Seiten schützen (Art. 328 OR). Das Bundesgericht hat im Urteil 4A_368/2023 klargestellt, dass für interne Untersuchungen keine strafprozessualen Garantien gelten: Es genügt, die beschuldigte Person mit den Vorwürfen zu konfrontieren, ihr das Protokoll zur Korrektur vorzulegen und eine Stellungnahme zu ermöglichen. Missbräuchlich wird eine Kündigung erst, wenn der Arbeitgeber leichtfertig, ohne ernsthafte Anhaltspunkte oder ohne genügende Abklärung handelt. Wer fristlos kündigen will, muss die Untersuchung sofort beginnen und zügig abschliessen.",
+      "sections": [
+        {
+          "h": "Ausgangslage: Viele Fälle, wenige Meldungen an HR",
+          "p": "Sexuelle Belästigung am Arbeitsplatz ist in der Schweiz verbreitet. In der Studie, die das Eidgenössische Büro für die Gleichstellung von Frau und Mann (EBG) und das SECO im Dezember 2024 veröffentlicht haben, gaben 30 Prozent der befragten Beschäftigten an, im Berufsleben schon sexuell belästigt worden zu sein, 12 Prozent in den letzten zwölf Monaten; bei den Frauen waren es knapp 44 Prozent über das ganze Berufsleben. Bemerkenswert für HR: Nur 9 Prozent der Betroffenen wandten sich an die Personalabteilung, 13 Prozent an eine Vertrauensperson, rund 40 Prozent reagierten gar nicht. Etwa jedes fünfte befragte Unternehmen hatte keine Massnahmen gegen Belästigung. Das Thema ist auch politisch aktuell: Am 3. Dezember 2026 hat der Ständerat der Ratifikation des ILO-Übereinkommens 190 gegen Gewalt und Belästigung in der Arbeitswelt zugestimmt (siehe unseren Beitrag vom 3. Dezember). Neue Pflichten entstehen dadurch nach Einschätzung des Bundesrats nicht. Umso wichtiger ist, dass Unternehmen die bestehenden Pflichten sauber umsetzen, und dazu gehört vor allem eine korrekt geführte interne Untersuchung, wenn tatsächlich ein Vorwurf eingeht."
+        },
+        {
+          "h": "Rechtslage: Schutzpflicht in zwei Richtungen",
+          "p": "Nach Art. 328 OR muss der Arbeitgeber die Persönlichkeit der Mitarbeitenden schützen und namentlich dafür sorgen, dass sie nicht sexuell belästigt werden. Das Gleichstellungsgesetz qualifiziert sexuelle Belästigung als Diskriminierung (Art. 4 GlG). Kann der Arbeitgeber nicht beweisen, dass er die nach der Erfahrung notwendigen und angemessenen Massnahmen zur Verhinderung getroffen hat, kann das Gericht eine Entschädigung von bis zu sechs Monatslöhnen zusprechen, berechnet auf dem schweizerischen Durchschnittslohn (Art. 5 Abs. 3 und 4 GlG). Für Mobbing gibt es kein Spezialgesetz; die Pflicht zum Einschreiten folgt ebenfalls aus Art. 328 OR und aus dem Gesundheitsschutz nach Art. 6 ArG. Die Schutzpflicht gilt aber auch gegenüber der beschuldigten Person: Ihr Ruf und ihre berufliche Zukunft stehen auf dem Spiel, und unbelegte Vorwürfe können selbst eine Persönlichkeitsverletzung sein. Wer eine innerbetriebliche Beschwerde wegen Diskriminierung erhebt, ist zudem vor Rachekündigungen geschützt: Eine Kündigung ohne begründeten Anlass ist während des Beschwerdeverfahrens und sechs Monate darüber hinaus anfechtbar (Art. 10 GlG)."
+        },
+        {
+          "h": "Was das Bundesgericht verlangt und was nicht",
+          "p": "Leitentscheid ist das Urteil 4A_368/2023 vom 19. Januar 2024. Eine Mitarbeiterin hatte einen Kollegen bei der internen Ombudsstelle wegen sexueller Belästigung gemeldet. Das Unternehmen befragte sie, weitere Personen aus dem Umfeld und den Beschuldigten, sichtete einen Teil seiner elektronischen Kommunikation und kündigte ihm ordentlich. Das Zürcher Obergericht hielt die Kündigung für missbräuchlich, weil dem Mitarbeiter strafprozessuale Verteidigungsrechte gefehlt hätten. Das Bundesgericht hob diesen Entscheid auf. Strafprozessuale Garantien gelten in internen Untersuchungen eines privaten Arbeitgebers nicht direkt. Die beschuldigte Person muss mit den Vorwürfen konfrontiert werden, eine abstrahierte, anonymisierte Schilderung genügt aber. Sie muss das Thema der ersten Befragung nicht im Voraus kennen. Dass keine Vertrauensperson anwesend war, obwohl eine interne Weisung dies vorsah, machte die Kündigung nicht missbräuchlich, zumal der Mitarbeiter das Protokoll korrigieren und eine schriftliche Stellungnahme einreichen konnte. Die Identität der meldenden Person musste nicht offengelegt werden. Massstab ist: Eine Kündigung wegen eines Verdachts ist missbräuchlich, wenn der Arbeitgeber den Vorwurf leichtfertig und ohne vernünftigen Grund erhebt, die nötigen Abklärungen unterlässt oder diese den Verdacht nicht stützen. Ein früheres Urteil (4A_694/2015) war in der Lehre teilweise so gelesen worden, dass bei schweren Vorwürfen strafprozessähnliche Garantien nötig seien; dieser Lehrmeinung will das Bundesgericht ausdrücklich nicht folgen."
+        },
+        {
+          "h": "Zeitdruck bei der fristlosen Kündigung",
+          "p": "Soll die Untersuchung in eine fristlose Entlassung nach Art. 337 OR münden, kommt ein zweites Problem dazu: Der Arbeitgeber muss rasch handeln, sonst gilt die Fortsetzung des Arbeitsverhältnisses als zumutbar. Nach der Rechtsprechung des Bundesgerichts stehen ihm, sobald er den Sachverhalt kennt, in der Regel zwei bis drei Arbeitstage Bedenkzeit zu. Die Zeit für die Abklärung des Sachverhalts zählt nicht dazu und darf in komplexen Fällen länger sein. Die Untersuchung muss aber sofort beginnen und zügig vorangetrieben werden; ist sie abgeschlossen, muss der Entscheid ohne weiteres Zuwarten fallen. Längere Fristen anerkennt die Praxis vor allem, wenn ein Gremium wie der Verwaltungsrat entscheiden muss. Den rechtzeitigen Entscheid muss der Arbeitgeber beweisen. Praktisch heisst das: Wer eine fristlose Kündigung nicht ausschliessen will, dokumentiert ab dem ersten Tag, wann welche Information vorlag und welcher Schritt folgte. Ob ein Fehlverhalten so schwer wiegt, dass eine fristlose Entlassung ohne vorherige Verwarnung gerechtfertigt ist, hängt vom Einzelfall ab; bei weniger gravierenden Vorfällen ist eine Verwarnung mit klarer Kündigungsandrohung oft der sicherere Weg."
+        },
+        {
+          "h": "Ablauf in der Praxis: sieben Schritte",
+          "p": "Erstens: Meldung entgegennehmen, ernst nehmen und festhalten, ohne die Sache sofort zu bewerten. Zweitens: Sofortmassnahmen zum Schutz prüfen, etwa räumliche oder organisatorische Trennung, angepasste Einsatzpläne oder, wenn nötig, eine Freistellung; diese ist als Schutzmassnahme zu kommunizieren, nicht als Vorverurteilung. Drittens: Untersuchungsauftrag festlegen, mit Fragestellung, Zuständigkeit und Zeitplan. Ist eine vorgesetzte Person, jemand aus der Geschäftsleitung oder aus HR selbst betroffen, ist eine externe Untersuchung meist die bessere Wahl. Viertens: Befragungen der meldenden Person, der beschuldigten Person und der Auskunftspersonen, je mit Protokoll, das die Befragten gegenlesen und korrigieren können. Die beschuldigte Person erhält die Gelegenheit zu einer schriftlichen Stellungnahme und zu Beweisanträgen. Fünftens: Weitere Beweise nur so weit erheben, wie es für die Abklärung nötig ist; bei E-Mails und Chats gelten die datenschutzrechtlichen Schranken und Art. 328b OR. Sechstens: Ein Bericht hält Sachverhalt, Vorgehen, Würdigung und Empfehlungen fest. Siebtens: Die zuständige Stelle entscheidet über Massnahmen, informiert die Beteiligten über das Ergebnis und sorgt für Nachbetreuung im Team."
+        },
+        {
+          "h": "Datenschutz und Vertraulichkeit",
+          "p": "Untersuchungsakten enthalten heikle Personendaten, oft auch über unbeteiligte Dritte. Der Kreis der Eingeweihten ist deshalb klein zu halten, die Akten gehören nicht ins allgemeine Personaldossier, sondern in ein separates, zugriffsbeschränktes Dossier. Beteiligte Personen haben grundsätzlich ein Auskunftsrecht über ihre Daten nach Art. 25 DSG. Der Arbeitgeber darf die Auskunft aber einschränken oder aufschieben, soweit überwiegende Interessen Dritter es erfordern (Art. 26 DSG), zum Beispiel um meldende Personen und Zeugen zu schützen. Wer Vertraulichkeit zusichert, sollte dies nur in dem Umfang tun, den er später auch einhalten kann; eine absolute Anonymität ist mit einem fairen Verfahren selten vereinbar. Für die Aufbewahrung gilt: so lange wie nötig, etwa bis mögliche Ansprüche verjährt sind, danach löschen."
+        },
+        {
+          "h": "Typische Fehler",
+          "p": "Häufig scheitern Arbeitgeber nicht an fehlendem Willen, sondern am Vorgehen: Eine Meldung bleibt liegen, weil unklar ist, wer zuständig ist. Die direkte Vorgesetzte der beschuldigten Person führt die Befragungen selbst. Gespräche werden nicht protokolliert oder Protokolle nicht zum Gegenlesen vorgelegt. Die beschuldigte Person erfährt die Vorwürfe erst aus dem Kündigungsschreiben. Interne Reglemente versprechen Verfahrensrechte, die im Ernstfall niemand kennt, oder sie sind so starr formuliert, dass jede Abweichung als Verfahrensfehler erscheint. Die meldende Person wird nach der Meldung versetzt oder gekündigt, was den Verdacht einer Rachekündigung weckt. Und bei einer geplanten fristlosen Entlassung vergehen Wochen, bis überhaupt jemand mit der Abklärung beginnt."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Legen Sie im Reglement gegen Belästigung und Mobbing fest, wer Meldungen entgegennimmt, wer untersucht und wann eine externe Stelle beigezogen wird. Formulieren Sie Verfahrensrechte so, dass Sie sie im Ernstfall einhalten können.",
+        "Das heisst für HR: Konfrontieren Sie die beschuldigte Person mit konkreten Vorwürfen, legen Sie jedes Protokoll zum Gegenlesen vor und ermöglichen Sie eine schriftliche Stellungnahme. Das ist nach 4A_368/2023 der Kern eines fairen Verfahrens.",
+        "Das heisst für HR: Steht eine fristlose Kündigung im Raum, beginnen Sie die Abklärung sofort, treiben Sie sie ohne Unterbruch voran und dokumentieren Sie jeden Schritt mit Datum. Nach Abschluss bleiben in der Regel nur zwei bis drei Arbeitstage für den Entscheid.",
+        "Das heisst für HR: Schützen Sie die meldende Person vor Nachteilen. Versetzungen oder Kündigungen während und bis sechs Monate nach einem Beschwerdeverfahren brauchen einen klar dokumentierten, sachlichen Grund (Art. 10 GlG).",
+        "Das heisst für HR: Führen Sie Untersuchungsakten getrennt vom Personaldossier, beschränken Sie den Zugriff und prüfen Sie Auskunftsbegehren mit Blick auf den Schutz von Zeugen und meldenden Personen (Art. 25 und 26 DSG).",
+        "Das heisst für HR: Schulen Sie Führungskräfte und Vertrauenspersonen und halten Sie Präventionsmassnahmen schriftlich fest; das ist Ihre Entlastung nach Art. 5 Abs. 3 GlG."
+      ],
+      "refs": [
+        "Art. 328 OR",
+        "Art. 328b OR",
+        "Art. 336 OR",
+        "Art. 337 OR",
+        "Art. 4, 5 und 10 GlG",
+        "Art. 6 ArG",
+        "Art. 25 und 26 DSG",
+        "BGer 4A_368/2023 vom 19.01.2024",
+        "BGer 4A_694/2015"
+      ],
+      "sources": [
+        {
+          "label": "Bundesrat: Sexuelle Belästigung am Arbeitsplatz ist weit verbreitet (EBG und SECO), 03.12.2024",
+          "url": "https://www.admin.ch/gov/de/start/dokumentation/medienmitteilungen.msg-id-103407.html"
+        },
+        {
+          "label": "EBG/SECO: Sexuelle Belästigung am Arbeitsplatz, Kurzversion des Schlussberichts (BASS), 2025",
+          "url": "https://www.ebg.admin.ch/dam/de/sd-web/Fcrl0FWZyT51/Kurzversion%20des%20Schlussberichts%20zu%20sexueller%20Bel%C3%A4stigung%20am%20Arbeitsplatz_07.04.2025.pdf"
+        },
+        {
+          "label": "Swissmem: Anforderungen an einen betriebsinternen Untersuchungsprozess (BGer 4A_368/2023)",
+          "url": "https://www.swissmem.ch/de/wissen/personalwesen/arbeitsrecht/anforderungen-an-einen-betriebsinternen-untersuchungsprozess.html"
+        },
+        {
+          "label": "arbeitsrecht-aktuell.ch: Keine strafprozessualen Garantien bei internen Untersuchungen, 12.02.2024",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/2024/02/12/keine-strafprozessualen-garantien-bei-internen-untersuchungen/"
+        },
+        {
+          "label": "Centre de droit bancaire et financier (Universität Genf): Kommentar zu 4A_368/2023",
+          "url": "https://cdbf.ch/de/1331/"
+        },
+        {
+          "label": "Swissmem: Reaktionszeit des Arbeitgebers für das Aussprechen einer fristlosen Kündigung",
+          "url": "https://www.swissmem.ch/de/wissen/personalwesen/arbeitsrecht/reaktionszeit-des-arbeitgebers-fuer-das-aussprechen-einer-fristlosen-kuendigung.html"
+        },
+        {
+          "label": "Fedlex: Gleichstellungsgesetz (GlG, SR 151.1)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1996/1498_1498_1498/de"
+        },
+        {
+          "label": "SRF: Sexuelle Belästigung am Arbeitsplatz ist weit verbreitet, 03.12.2024",
+          "url": "https://www.srf.ch/news/schweiz/buero-fuer-gleichstellung-sexuelle-belaestigung-am-arbeitsplatz-ist-weit-verbreitet"
+        }
+      ]
+    },
+    {
       "id": "lohnentwicklung-2026-nominalloehne-reallohn",
       "published": "2026-12-04",
       "date": "2026-12-03",
