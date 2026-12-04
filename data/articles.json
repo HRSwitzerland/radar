@@ -12,6 +12,127 @@
   "updated": "2026-12-04",
   "articles": [
     {
+      "id": "2c-240-2026-mindestlohn-genf-reitzentrum",
+      "published": "2026-12-04",
+      "date": "2026-11-03",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Mindestlohn",
+        "Genf",
+        "Lohnkontrolle",
+        "Landwirtschaft"
+      ],
+      "title": "BGer 2C_240/2026: Mindestlohn Genf, ein Reitzentrum ist kein Landwirtschaftsbetrieb",
+      "teaser": "Ein Genfer Reitzentrum zahlte seinen Angestellten nur den tieferen Mindestlohn für die Landwirtschaft. Zu Unrecht, sagt das Bundesgericht: Es bleibt bei einer Nachforderung von rund CHF 175'000 und einer Busse von CHF 20'000.",
+      "summary": "Mit Urteil 2C_240/2026 vom 3. November 2026 hat das Bundesgericht die Beschwerde eines Reitzentrums gegen das Genfer Arbeitsinspektorat abgewiesen. Der Betrieb hatte 13 Angestellten von 2022 bis 2024 nur den tieferen Mindestlohn für landwirtschaftliche Betriebe bezahlt; die Lohnunterschreitung belief sich auf CHF 174'792. Massgebend ist, ob die Tierhaltung der landwirtschaftlichen Urproduktion dient, also der Herstellung von Nahrungsmitteln. Bei Sportpferden, Pensionspferden und Reitveranstaltungen ist das nicht der Fall, deshalb gilt der ordentliche Mindestlohn.",
+      "sections": [
+        {
+          "h": "Der Fall: Pferdepflege zum Landwirtschaftstarif",
+          "p": "Eine Aktiengesellschaft betreibt im Kanton Genf ein Reitzentrum mit Pensionspferden, Reitbetrieb und Veranstaltungen. Bei einer Kontrolle, die im Juli 2023 begann, stellte das kantonale Arbeitsinspektorat (OCIRT) fest, dass 13 Angestellte, vor allem Pferdepflegerinnen und Pferdepfleger, unter dem Genfer Mindestlohn bezahlt worden waren. Das Amt bezifferte die Unterschreitung für 2022 bis 2024 auf CHF 174'792, verhängte eine Busse von CHF 24'400 und kündigte an, die Firma auf die öffentliche Liste sanktionierter Unternehmen zu setzen. Die Genfer Cour de justice senkte die Busse im März 2026 auf CHF 20'000, bestätigte aber im Übrigen den Entscheid. Die Firma machte geltend, sie sei ein Landwirtschaftsbetrieb und schulde nur den tieferen Vorzugslohn."
+        },
+        {
+          "h": "Zwei Mindestlöhne in Genf",
+          "p": "Das Genfer Gesetz kennt einen ordentlichen Mindestlohn (im Gesetz 23 Franken pro Stunde, jährlich indexiert; 2026 sind es CHF 24.59, ab Januar 2027 CHF 24.73) und einen tieferen Vorzugslohn für die Landwirtschaft. Dieser lag laut Urteil 2020 bei CHF 16.90 und beträgt seit 1. Januar 2026 CHF 18.07 pro Stunde. Welche Betriebe als landwirtschaftlich gelten, bestimmt sich nach der Ausnahme im Arbeitsgesetz (Art. 2 Abs. 1 lit. d ArG) und der Umschreibung in Art. 5 ArGV 1, die Genf als kantonales Recht übernimmt. Danach ist Tierhaltung nur landwirtschaftlich, wenn sie zur landwirtschaftlichen Urproduktion gehört."
+        },
+        {
+          "h": "Was das Bundesgericht entschieden hat",
+          "p": "Das Bundesgericht prüfte die Auslegung des kantonalen Rechts nur auf Willkür und fand keine. Ein Reitzentrum verfolge offensichtlich nicht das Ziel, Nahrungsmittel herzustellen; daran änderten weder das Ausbringen von Gülle noch die Geburt von Fohlen etwas. Auch die Rüge, ein Mindestlohn von 23 Franken verletze die Wirtschaftsfreiheit, blieb erfolglos: Die Firma hatte keine Zahlen zu ihren Margen vorgelegt, und das Gericht verwies auf ein früheres Urteil (2C_28/2025), wonach ein Mindestlohn nahe am Existenzminimum keinen unverhältnismässigen Eingriff darstellt. Weitere Rügen zu Beweisanträgen, Rechtsgleichheit und Höhe der Busse waren ungenügend begründet. Die Firma trägt die Gerichtskosten von CHF 2'500."
+        },
+        {
+          "h": "Einordnung für Arbeitgeber",
+          "p": "Das Urteil zeigt, wie teuer eine falsche Einstufung werden kann: Die Nachzahlung läuft über mehrere Jahre auf, dazu kommen Busse und die mögliche Nennung auf einer öffentlichen Liste. Sonderregeln und tiefere Ansätze in kantonalen Mindestlohngesetzen werden eng ausgelegt; entscheidend ist die tatsächliche Tätigkeit des Betriebs, nicht die Nähe zur Landwirtschaft oder einzelne landwirtschaftliche Nebenarbeiten. Betroffen sind ähnliche Mischbetriebe wie Pferdepensionen, Reitschulen, Hofläden mit Gastronomie oder Gartenbaubetriebe mit Dienstleistungen. Weil Mindestlöhne in Genf, Neuenburg, Jura, Tessin, Basel-Stadt und mehreren Städten gelten, lohnt sich ein Abgleich vor dem Jahreswechsel, wenn die neuen Ansätze 2027 ohnehin eingepflegt werden müssen."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Wer sich auf eine Ausnahme oder einen tieferen Mindestlohn stützt, sollte die Einstufung schriftlich begründen und an der tatsächlichen Haupttätigkeit des Betriebs messen.",
+        "Das heisst für HR: Bei Mischbetrieben (Tierhaltung, Pension, Freizeit, Verkauf) im Zweifel den ordentlichen Mindestlohn anwenden oder vorab bei der kantonalen Behörde nachfragen.",
+        "Das heisst für HR: Lohnunterschreitungen werden rückwirkend über mehrere Jahre eingefordert; Stundenlöhne und Lohnbestandteile für 2027 jetzt mit den neuen kantonalen Ansätzen abgleichen.",
+        "Das heisst für HR: In Genf drohen neben der Nachzahlung Bussen und der Eintrag auf einer öffentlichen Liste sanktionierter Firmen, also auch ein Reputationsrisiko."
+      ],
+      "refs": [
+        "BGer 2C_240/2026",
+        "Art. 39K LIRT/GE",
+        "Art. 2 Abs. 1 lit. d ArG",
+        "Art. 5 ArGV 1",
+        "Art. 27 BV"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 2C_240/2026 vom 3. November 2026 (bgex.ch)",
+          "url": "https://bgex.ch/bger/2c_240-2026"
+        },
+        {
+          "label": "Bundesgericht, Rechtsprechungsdatenbank: Urteil 2C_240/2026",
+          "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://03-11-2026-2C_240-2026&lang=de&zoom=&type=show_document"
+        },
+        {
+          "label": "caselaw.info, Neue Bundesgerichtsentscheide",
+          "url": "https://www.caselaw.info/bger/news"
+        }
+      ]
+    },
+    {
+      "id": "kritische-infrastrukturen-gesetz-meldepflicht-2026",
+      "published": "2026-12-04",
+      "date": "2026-12-04",
+      "category": "legal",
+      "tags": [
+        "Kritische Infrastrukturen",
+        "Cybersicherheit",
+        "Meldepflicht",
+        "Compliance"
+      ],
+      "title": "Kritische Infrastrukturen: Bundesrat plant Gesetz mit Meldepflicht und Personenprüfung",
+      "teaser": "Betreiber von Strom-, Bahn- oder Telekomnetzen sollen künftig verbindliche Standards erfüllen, Sicherheitsvorfälle melden und Schlüsselpersonal vom Bund prüfen lassen. Der Bundesrat hat die Eckwerte für ein neues Gesetz beschlossen.",
+      "summary": "Der Bundesrat hat am 4. Dezember 2026 die Eckwerte für ein eigenständiges Bundesgesetz zum Schutz kritischer Infrastrukturen verabschiedet. Geplant sind verbindliche Standards im Risiko-, Krisen- und Kontinuitätsmanagement, eine Meldepflicht für Sicherheitsvorfälle wie Drohnenüberflüge oder gravierende Betriebsstörungen und eine Vertrauenswürdigkeitsprüfung des Bundes für Personen mit Zugang zu hochkritischen Netzsteuerungssystemen. Das VBS soll bis Anfang 2028 eine Vernehmlassungsvorlage ausarbeiten; neue Pflichten gelten also frühestens in einigen Jahren.",
+      "sections": [
+        {
+          "h": "Was der Bundesrat beschlossen hat",
+          "p": "Grundlage ist die Motion 23.3001 der Sicherheitspolitischen Kommission des Ständerats, die verbindliche Bundesvorgaben zur Versorgungssicherheit und zur Behebung von Störungen verlangt. Bereits im Februar 2026 hatte der Bundesrat angekündigt, dafür Eckwerte und eine Regulierungsfolgenabschätzung erarbeiten zu lassen. Nun steht fest: Es soll ein neues, eigenständiges Gesetz geben, nicht eine Ergänzung bestehender Sektorgesetze. Als Beispiele kritischer Infrastrukturen nennt der Bund die Stromversorgung, den Bahnverkehr und die Telekommunikation. Für Kernkraftwerke bestehen solche Vorgaben bereits, in vielen anderen Bereichen fehlen sie."
+        },
+        {
+          "h": "Die geplanten Pflichten",
+          "p": "Die wichtigsten Betreiber sollen besonders relevante Risiken analysieren und Massnahmen zur Stärkung ihrer Widerstandsfähigkeit treffen müssen. Standards im Risiko-, Kontinuitäts- und Krisenmanagement sollen verbindlich werden. Sicherheitsvorfälle sollen gemeldet werden, etwa Drohnenüberflüge oder gravierende Betriebsstörungen. Neu ist zudem eine Vertrauenswürdigkeitsprüfung durch den Bund für Personen, die Zugriff auf hochkritische Netzsteuerungssysteme haben. Welche Betreiber genau erfasst werden, welche Schwellenwerte gelten und welche Sanktionen drohen, ist noch offen und Gegenstand der Vernehmlassungsvorlage."
+        },
+        {
+          "h": "Verhältnis zur bestehenden Cyber-Meldepflicht",
+          "p": "Schon heute müssen Betreiber kritischer Infrastrukturen Cyberangriffe innert 24 Stunden nach Entdeckung dem Bundesamt für Cybersicherheit (BACS) melden; die Pflicht gilt seit 1. April 2025, Verstösse sind seit 1. Oktober 2025 bussenbewehrt. Kleine Unternehmen mit weniger als 50 Beschäftigten und unter CHF 10 Millionen Umsatz oder Bilanzsumme sind davon ausgenommen. Das neue Gesetz zielt breiter: auf physische Gefahren, Sabotage, Naturereignisse und Betriebsstörungen, nicht nur auf Cyberangriffe. Wie die beiden Meldewege abgestimmt werden, lässt die Mitteilung des Bundesrats offen; Unternehmen sollten mit zwei parallelen Pflichten rechnen, bis die Vorlage Klarheit schafft."
+        },
+        {
+          "h": "Was das für Unternehmen und Zulieferer bedeutet",
+          "p": "Direkt betroffen sein werden vor allem grössere Betreiber in Energie, Verkehr und Telekommunikation. Indirekt trifft es auch Zulieferer, IT-Dienstleister und Wartungsfirmen, denn Betreiber werden Standards und Meldepflichten vertraglich weitergeben. Die geplante Vertrauenswürdigkeitsprüfung hat zudem eine personalrechtliche Seite: Stellen mit Zugriff auf Steuerungssysteme müssten künftig vor oder während der Anstellung geprüft werden, was Rekrutierung, Datenschutz und Arbeitsverträge berührt. Bis Anfang 2028 bleibt Zeit, bestehende Business-Continuity- und Krisenpläne zu überprüfen und sich in der Vernehmlassung einzubringen."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für Legal: Prüfen, ob das Unternehmen als Betreiber oder als wichtiger Zulieferer kritischer Infrastrukturen gilt, und die Vernehmlassung ab Anfang 2028 einplanen.",
+        "Das heisst für Legal: Die bestehende Cyber-Meldepflicht (24 Stunden an das BACS) ist schon heute einzuhalten; Meldeprozess, Zuständigkeiten und Vorlagen jetzt testen.",
+        "Das heisst für Legal: Lieferanten- und Dienstleistungsverträge auf Klauseln zu Vorfallmeldungen, Sicherheitsstandards und Zugriffsrechten durchsehen, da Betreiber diese künftig weitergeben werden.",
+        "Das heisst für Legal: Gemeinsam mit HR klären, welche Funktionen Zugriff auf kritische Steuerungssysteme haben, damit eine spätere Vertrauenswürdigkeitsprüfung in Rekrutierung und Verträgen abgebildet werden kann."
+      ],
+      "refs": [
+        "Motion 23.3001",
+        "Motion 23.3002"
+      ],
+      "sources": [
+        {
+          "label": "Bundesrat: Bundesrat will den Schutz kritischer Infrastrukturen verstärken, 4.12.2026",
+          "url": "https://www.admin.ch/de/newnsb/2igXsftrC3ov"
+        },
+        {
+          "label": "cash.ch (AWP): Schutz kritischer Infrastrukturen soll im Gesetz verankert werden, 4.12.2026",
+          "url": "https://www.cash.ch/news/schutz-kritischer-infrastrukturen-soll-im-gesetz-verankert-werden-990486"
+        },
+        {
+          "label": "Bundesrat: Besserer Schutz der kritischen Infrastrukturen in der Schweiz, 18.2.2026",
+          "url": "https://www.admin.ch/de/newnsb/M1eT-ofdo4P6tmr2AnUXO"
+        },
+        {
+          "label": "KMU-Portal: Cyberangriffe gegen kritische Infrastrukturen müssen gemeldet werden",
+          "url": "https://www.kmu.admin.ch/de/cyberangriffe-gegen-kritische-infrastrukturen-muessen-kuenftig-gemeldet-werden"
+        }
+      ]
+    },
+    {
       "id": "interne-untersuchung-belaestigung-mobbing",
       "type": "hintergrund",
       "published": "2026-12-04",
