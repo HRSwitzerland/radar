@@ -6,23 +6,24 @@ import re
 from urllib.parse import quote
 
 THEMEN_ORDER = [
-    "Kündigung und Kündigungsschutz", "Fristlose Kündigung", "Krankheit und Sperrfristen",
-    "Lohn, Bonus und Gratifikation", "Arbeitszeit, Ferien und Freistellung", "Persönlichkeitsschutz und Überwachung",
+    "Kündigung und Kündigungsschutz", "Fristlose Kündigung", "Probezeit, Fristen und Zugang", "Sperrfristen, Krankheit und Schwangerschaft",
+    "Lohn, Bonus und Spesen", "Arbeitszeit, Ferien und Freistellung", "Persönlichkeitsschutz und Überwachung",
     "Arbeitszeugnis", "Konkurrenzverbot und Treuepflicht", "Massenentlassung", "Sozialversicherungen",
     "Sozialpartnerschaft und GAV", "Weitere Urteile",
 ]
 
 # Schlagwort (Tag des Artikels) -> Thema; die erste Übereinstimmung gewinnt
 TAG_THEMA = [
-    ("Fristlose Kündigung", "Fristlose Kündigung"),
-    ("Sperrfrist", "Krankheit und Sperrfristen"), ("Krankentaggeld", "Krankheit und Sperrfristen"),
+    ("Fristlose Kündigung", "Fristlose Kündigung"), ("Probezeit", "Probezeit, Fristen und Zugang"),
+    ("Schwangerschaft", "Sperrfristen, Krankheit und Schwangerschaft"), ("Homeoffice", "Lohn, Bonus und Spesen"),
+    ("Sperrfrist", "Sperrfristen, Krankheit und Schwangerschaft"), ("Krankentaggeld", "Sperrfristen, Krankheit und Schwangerschaft"),
     ("Arbeitszeugnis", "Arbeitszeugnis"),
     ("Kündigung", "Kündigung und Kündigungsschutz"), ("Änderungskündigung", "Kündigung und Kündigungsschutz"),
-    ("Krankheit", "Krankheit und Sperrfristen"),
+    ("Krankheit", "Sperrfristen, Krankheit und Schwangerschaft"),
     ("Pikettdienst", "Arbeitszeit, Ferien und Freistellung"), ("Arbeitszeit", "Arbeitszeit, Ferien und Freistellung"),
     ("Überzeit", "Arbeitszeit, Ferien und Freistellung"), ("Ferien", "Arbeitszeit, Ferien und Freistellung"),
-    ("Mindestlohn", "Lohn, Bonus und Gratifikation"), ("Lohn", "Lohn, Bonus und Gratifikation"), ("Bonus", "Lohn, Bonus und Gratifikation"),
-    ("Lohngleichheit", "Lohn, Bonus und Gratifikation"), ("Spesen", "Lohn, Bonus und Gratifikation"), ("Darlehen", "Lohn, Bonus und Gratifikation"),
+    ("Mindestlohn", "Lohn, Bonus und Spesen"), ("Lohn", "Lohn, Bonus und Spesen"), ("Bonus", "Lohn, Bonus und Spesen"),
+    ("Lohngleichheit", "Lohn, Bonus und Spesen"), ("Spesen", "Lohn, Bonus und Spesen"), ("Darlehen", "Lohn, Bonus und Spesen"),
     ("Datenschutz", "Persönlichkeitsschutz und Überwachung"), ("Mobbing", "Persönlichkeitsschutz und Überwachung"),
     ("Belästigung", "Persönlichkeitsschutz und Überwachung"), ("Überwachung", "Persönlichkeitsschutz und Überwachung"),
     ("Konkurrenzverbot", "Konkurrenzverbot und Treuepflicht"),
@@ -153,14 +154,14 @@ def build(B):
             rows += (f'<a class="list-row ur-row" href="{up}{d["href"]}" data-q="{e((d["az"] + " " + d["titel"] + " " + d["kern"]).lower())}">'
                      f'<div class="meta"><span class="pill-s">{e(d["az"])}</span>{date_txt}{new}</div>'
                      f'<h3>{e(d["titel"])}</h3><p>{e(d["kern"][:220].rsplit(" ", 1)[0] + " …" if len(d["kern"]) > 220 else d["kern"])}</p></a>')
-        secs += f'<section class="ur-group" id="g{i}" data-g="g{i}"><h2>{e(g)} <span class="ur-count">{len(gi)}</span></h2>{rows}</section>'
+        secs += f'<section class="ur-group" id="g{i}" data-g="g{i}"><h2>{e(g)}</h2>{rows}</section>'
     n_auto = sum(1 for d in items if d["auto"])
     body = f"""<section class="cat-hero" style="{B.cat_style('arbeitsrecht')}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{B.ICONS['arbeitsrecht']}</span>
   <div><div class="crumbs"><a href="{up}index.html">Home</a> › Urteile</div><span class="hand">Rechtsprechung</span>
   <h1>Bundesgerichtsurteile zum Arbeitsrecht</h1>
   <p class="lead">Die wichtigsten Entscheide des Bundesgerichts für HR, nach Thema geordnet: was entschieden wurde, was das für die Praxis heisst und der Link zum Originalentscheid. Neue Urteile aus den News kommen laufend dazu.</p>
-  <p class="count">{len(items)} Urteile, davon {n_auto} aus den News</p></div>
+</div>
 </div></section>
 <div class="narrow page ur-list">
   <label class="sr-only" for="ur-q">Urteile durchsuchen</label>

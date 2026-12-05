@@ -91,7 +91,7 @@
     },
     {
       "az": "BGE 129 III 276",
-      "thema": "Lohn, Bonus und Gratifikation",
+      "thema": "Lohn, Bonus und Spesen",
       "titel": "Gratifikation oder Lohn",
       "kern": "Eine Gratifikation hängt in einem gewissen Mass vom Willen des Arbeitgebers ab. Wird sie regelmässig ausgerichtet, kann ein Vorbehalt der Freiwilligkeit bei langjähriger Wiederholung zur blossen Floskel werden. Der Entscheid äussert sich auch zur Gleichbehandlung.",
       "praxis": "Freiwilligkeitsvorbehalte nicht nur formelhaft wiederholen, sondern Höhe und Ausrichtung tatsächlich variieren lassen.",
@@ -101,7 +101,7 @@
     },
     {
       "az": "BGE 139 III 155",
-      "thema": "Lohn, Bonus und Gratifikation",
+      "thema": "Lohn, Bonus und Spesen",
       "titel": "Akzessorietät der Gratifikation",
       "kern": "Eine Gratifikation darf neben dem Lohn nur zweitrangige Bedeutung haben. Ist sie im Verhältnis zum Lohn zu hoch, gilt sie ganz oder teilweise als geschuldeter Lohn.",
       "praxis": "Bei tiefen und mittleren Einkommen darauf achten, dass ein freiwilliger Bonus deutlich kleiner bleibt als der Fixlohn.",
@@ -111,7 +111,7 @@
     },
     {
       "az": "BGE 141 III 407",
-      "thema": "Lohn, Bonus und Gratifikation",
+      "thema": "Lohn, Bonus und Spesen",
       "titel": "Bonus bei sehr hohem Einkommen",
       "kern": "Erreicht die jährliche Gesamtvergütung mindestens den fünffachen Medianlohn der Privatwirtschaft, gilt ein ins Ermessen des Arbeitgebers gestellter Bonus als Gratifikation; die Akzessorietät wird dann nicht geprüft.",
       "praxis": "Bei Topverdienenden ist ein klar freiwillig ausgestalteter Bonus als Gratifikation zulässig; Vertragswortlaut sorgfältig formulieren.",
@@ -121,7 +121,7 @@
     },
     {
       "az": "BGE 142 III 456",
-      "thema": "Lohn, Bonus und Gratifikation",
+      "thema": "Lohn, Bonus und Spesen",
       "titel": "Massgebendes Einkommen",
       "kern": "Für die Frage, ob ein sehr hohes Einkommen vorliegt, ist das tatsächliche Entgelt massgebend, in der Regel das während eines Jahres erzielte Einkommen.",
       "praxis": "Für die Abgrenzung das effektiv ausbezahlte Jahreseinkommen heranziehen, nicht nur den vertraglichen Fixlohn.",
@@ -175,7 +175,7 @@
     {
       "az": "BGer 1C_595/2023",
       "date": "2024-03-26",
-      "thema": "Krankheit und Sperrfristen",
+      "thema": "Sperrfristen, Krankheit und Schwangerschaft",
       "titel": "Keine Sperrfrist bei arbeitsplatzbezogener Arbeitsunfähigkeit",
       "kern": "Ist eine Person nur für ihren konkreten Arbeitsplatz arbeitsunfähig, etwa wegen eines Konflikts, könnte sie aber eine neue Stelle antreten, löst das keine Sperrfrist nach Art. 336c OR aus. Dass die Arbeitsunfähigkeit nur arbeitsplatzbezogen ist, muss der Arbeitgeber nachweisen.",
       "praxis": "Bei Arbeitsunfähigkeit im Konflikt beim Arzt nachfragen lassen, ob sie nur den aktuellen Arbeitsplatz betrifft, und bei Zweifeln einen Vertrauensarzt beiziehen. Das Ergebnis schriftlich festhalten, bevor gekündigt wird.",
@@ -188,7 +188,7 @@
     {
       "az": "BGer 4A_549/2024",
       "date": "2025-08-04",
-      "thema": "Krankheit und Sperrfristen",
+      "thema": "Sperrfristen, Krankheit und Schwangerschaft",
       "titel": "Mehrere Krankheiten, mehrere Sperrfristen",
       "kern": "Eine Krankheit ist neu und löst eine eigene Sperrfrist aus, wenn sie keinen Zusammenhang mit einer früheren Erkrankung hat. Ein Rückfall derselben Krankheit startet dagegen keine neue Sperrfrist.",
       "praxis": "Bei wiederholten Absenzen klären, ob es sich um dieselbe oder eine neue Krankheit handelt, und die Sperrfristen getrennt berechnen.",
@@ -233,7 +233,7 @@
     },
     {
       "az": "BGE 130 III 145",
-      "thema": "Lohn, Bonus und Gratifikation",
+      "thema": "Lohn, Bonus und Spesen",
       "titel": "Lohngleichheit: Vergleich mit Vorgänger und Nachfolger",
       "kern": "Eine Lohndiskriminierung kann auch durch den Vergleich mit dem Vorgänger oder Nachfolger auf derselben Stelle glaubhaft gemacht werden. Dann muss der Arbeitgeber beweisen, dass der Unterschied sachlich gerechtfertigt ist, etwa durch Ausbildung, Dienstalter, Qualifikation, Erfahrung, Aufgabenbereich oder Leistung (Art. 6 GlG).",
       "praxis": "Lohnentscheide bei jeder Anstellung mit objektiven Kriterien begründen und dokumentieren, auch bei Nachfolgeregelungen.",
@@ -273,6 +273,252 @@
       "themen": [
         "massenentlassung"
       ]
+    },
+    {
+      "az": "BGE 136 III 513",
+      "thema": "Kündigung und Kündigungsschutz",
+      "titel": "Rachekündigung nur bei Kausalität",
+      "kern": "Eine Rachekündigung nach Art. 336 Abs. 1 lit. d OR liegt nur vor, wenn die gutgläubig geltend gemachten Ansprüche für den Kündigungsentscheid ursächlich waren. Die Fürsorgepflicht verlangt angemessene Schutzmassnahmen, aber nicht, dass der Arbeitgeber konfliktförderndes Verhalten auf Dauer hinnimmt.",
+      "praxis": "Kündigungsgründe sauber dokumentieren, vor allem wenn die Person kurz zuvor Ansprüche gestellt hat. Bei Konflikten zuerst Massnahmen ergreifen und festhalten.",
+      "themen": [
+        "missbraeuchliche-kuendigung",
+        "kuendigung"
+      ]
+    },
+    {
+      "az": "BGer 4A_396/2022",
+      "thema": "Kündigung und Kündigungsschutz",
+      "titel": "Kündigung nach Ablauf der Sperrfrist trotz Krankheit",
+      "kern": "Ist die Sperrfrist abgelaufen, darf auch während einer weiter andauernden Krankheit gekündigt werden. Hat ein Konflikt am Arbeitsplatz zur psychischen Erkrankung geführt, ist die Kündigung grundsätzlich nicht missbräuchlich. Missbräuchlich ist sie nur ausnahmsweise, etwa wenn der Arbeitgeber die Krankheit unmittelbar verursacht hat.",
+      "praxis": "Vor einer Kündigung nach langer Krankheit prüfen, ob die Sperrfrist abgelaufen ist und ob der Arbeitgeber zur Krankheit beigetragen hat, etwa durch fehlenden Schutz vor Mobbing.",
+      "themen": [
+        "missbraeuchliche-kuendigung",
+        "sperrfristen",
+        "lohnfortzahlung-krankheit"
+      ],
+      "date": "2023-10-07"
+    },
+    {
+      "az": "BGE 133 III 512",
+      "thema": "Sozialpartnerschaft und GAV",
+      "titel": "Kündigung eines gewählten Arbeitnehmervertreters",
+      "kern": "Art. 336 Abs. 2 lit. b OR schützt gewählte Arbeitnehmervertreter vor Kündigungen, die auf Missfallen an ihrer Tätigkeit beruhen. Eine Kündigung aus wirtschaftlichen Gründen ist grundsätzlich zulässig, wenn sie nicht mit der Vertretungstätigkeit zusammenhängt. Den begründeten Anlass muss der Arbeitgeber beweisen.",
+      "praxis": "Bei Kündigungen von Mitgliedern der Personalkommission den sachlichen, insbesondere wirtschaftlichen Grund besonders gut belegen.",
+      "themen": [
+        "missbraeuchliche-kuendigung"
+      ],
+      "date": "2007-06-26"
+    },
+    {
+      "az": "BGE 138 III 359",
+      "thema": "Sozialpartnerschaft und GAV",
+      "titel": "Arbeitnehmervertreter: wirtschaftliche Gründe bleiben zulässig",
+      "kern": "Das Bundesgericht hielt trotz Kritik an seiner Rechtsprechung fest: Auch gegenüber einem gewählten Arbeitnehmervertreter kann ein wirtschaftlicher Grund einen begründeten Anlass zur Kündigung darstellen.",
+      "praxis": "Bei Restrukturierungen nachvollziehbar begründen, warum gerade die Stelle der Arbeitnehmervertretung betroffen ist.",
+      "themen": [
+        "missbraeuchliche-kuendigung",
+        "massenentlassung"
+      ]
+    },
+    {
+      "az": "BGer 4A_105/2018",
+      "thema": "Fristlose Kündigung",
+      "titel": "Fristlose Entlassung wegen sexueller Belästigung",
+      "kern": "Das Bundesgericht bestätigte die fristlose Entlassung eines Arbeitnehmers wegen sexueller Belästigung am Arbeitsplatz. Sexuelle Belästigung kann eine fristlose Kündigung rechtfertigen.",
+      "praxis": "Vorwürfe rasch und fair abklären, die betroffene Person schützen und nach Abschluss der Abklärung unverzüglich entscheiden.",
+      "themen": [
+        "fristlose-kuendigung",
+        "datenschutz-arbeitsverhaeltnis"
+      ],
+      "date": "2018-10-10"
+    },
+    {
+      "az": "BGE 120 II 124",
+      "thema": "Sperrfristen, Krankheit und Schwangerschaft",
+      "titel": "Jede Krankheit hat ihre eigene Sperrfrist",
+      "kern": "Die Sperrfrist wird für jede Krankheit und jeden Unfall gesondert berechnet. Eine Krankheit gilt als neu, wenn sie keinen Zusammenhang mit einer früheren Erkrankung hat. Die Sperrfristen verschiedener Krankheiten werden nicht zu einem Gesamtguthaben pro Jahr zusammengezählt.",
+      "praxis": "Bei wiederholten Absenzen für jede Krankheit separat prüfen, ob eine neue Sperrfrist läuft.",
+      "themen": [
+        "sperrfristen",
+        "unterschied-sperrfrist-kuendigungsfrist"
+      ]
+    },
+    {
+      "az": "BGE 143 III 21",
+      "thema": "Sperrfristen, Krankheit und Schwangerschaft",
+      "titel": "Schwangerschaft beginnt mit der Befruchtung",
+      "kern": "Für den Kündigungsschutz nach Art. 336c OR beginnt die Schwangerschaft mit der Befruchtung der Eizelle. Im entschiedenen Fall erfolgte die Befruchtung kurz vor Mitternacht und damit vor dem Zugang der Kündigung, weshalb die Kündigung in die Sperrfrist fiel. Offen blieb, was bei künstlicher Befruchtung gilt.",
+      "praxis": "Bei einer Kündigung kurz vor einer bekannt gewordenen Schwangerschaft damit rechnen, dass die Kündigung nichtig sein kann, auch wenn die Mitarbeiterin selbst noch nichts wusste.",
+      "themen": [
+        "sperrfristen",
+        "mutterschaft-vaterschaft"
+      ]
+    },
+    {
+      "az": "BGE 134 III 108",
+      "thema": "Probezeit, Fristen und Zugang",
+      "titel": "Missbräuchliche Kündigung auch in der Probezeit",
+      "kern": "Der Schutz vor missbräuchlicher Kündigung nach Art. 336 OR gilt grundsätzlich auch während der Probezeit. Dabei ist aber der Zweck der Probezeit zu berücksichtigen: Was sonst missbräuchlich wäre, kann in der Probezeit zulässig sein, wenn es mit dem Zweck des gegenseitigen Kennenlernens zusammenhängt.",
+      "praxis": "Auch Probezeitkündigungen sachlich begründen können, besonders wenn ein heikles Motiv wie Krankheit oder Schwangerschaft im Raum steht.",
+      "themen": [
+        "probezeit",
+        "missbraeuchliche-kuendigung"
+      ]
+    },
+    {
+      "az": "BGE 148 III 126",
+      "thema": "Probezeit, Fristen und Zugang",
+      "titel": "Verlängerung der Probezeit bei Krankheit",
+      "kern": "Fällt eine Person in der Probezeit wegen Krankheit, Unfall oder obligatorischem Dienst aus, verlängert sich die Probezeit entsprechend (Art. 335b Abs. 3 OR). Das Bundesgericht hat geklärt, dass die Verlängerung nach den ausgefallenen Arbeitstagen berechnet wird.",
+      "praxis": "Absenzen in der Probezeit genau erfassen und das neue Ende der Probezeit berechnen, bevor mit der kurzen Probezeitfrist gekündigt wird.",
+      "themen": [
+        "probezeit"
+      ]
+    },
+    {
+      "az": "BGE 134 III 354",
+      "thema": "Probezeit, Fristen und Zugang",
+      "titel": "Verlängerte Kündigungsfrist: Rückrechnung vom Endtermin",
+      "kern": "Wird die Kündigungsfrist durch eine Sperrfrist unterbrochen, berechnet man sie vom geplanten Ende des Arbeitsverhältnisses rückwärts. Die Tage der Kündigungsfrist, die wegen der Sperrfrist nicht abgelaufen sind, werden am Ende angehängt, danach verschiebt sich das Ende auf den nächsten Endtermin.",
+      "praxis": "Bei Krankheit während der Kündigungsfrist das neue Austrittsdatum mit der Rückrechnungsmethode bestimmen, zum Beispiel mit dem Kündigungsfrist-Rechner.",
+      "themen": [
+        "sperrfristen",
+        "kuendigung",
+        "unterschied-sperrfrist-kuendigungsfrist"
+      ]
+    },
+    {
+      "az": "BGE 137 III 208",
+      "thema": "Probezeit, Fristen und Zugang",
+      "titel": "Wann eine Kündigung zugegangen ist",
+      "kern": "Eine Kündigung wird wirksam, sobald sie in den Machtbereich der Empfängerin gelangt und diese nach dem gewöhnlichen Lauf der Dinge davon Kenntnis nehmen kann. Auf die tatsächliche Kenntnisnahme kommt es nicht an.",
+      "praxis": "Kündigungen so zustellen, dass der Zugang beweisbar ist, und genügend Zeit bis zum Monatsende einplanen.",
+      "themen": [
+        "kuendigung"
+      ]
+    },
+    {
+      "az": "BGE 129 III 171",
+      "thema": "Arbeitszeit, Ferien und Freistellung",
+      "titel": "Überstunden bei leitenden Angestellten",
+      "kern": "Leitende Angestellte, für die keine bestimmte Arbeitszeit vereinbart ist, haben nur ausnahmsweise Anspruch auf Überstundenentschädigung: wenn ihnen zusätzliche Aufgaben über den Vertrag hinaus übertragen werden oder wenn die ganze Belegschaft während längerer Zeit in wesentlichem Umfang Überstunden leistet.",
+      "praxis": "In Kaderverträgen klar regeln, ob eine Arbeitszeit gilt und ob Mehrarbeit mit dem Lohn abgegolten ist (schriftlich).",
+      "themen": [
+        "ueberstunden-ueberzeit",
+        "arbeitsvertrag"
+      ]
+    },
+    {
+      "az": "BGE 126 III 337",
+      "thema": "Arbeitszeit, Ferien und Freistellung",
+      "titel": "Wer ist höherer leitender Angestellter?",
+      "kern": "Der Begriff des höheren leitenden Angestellten, für den das Arbeitsgesetz nicht gilt, ist eng auszulegen. Die leitende Mitarbeiterin einer Werbeagentur galt nicht als höhere leitende Angestellte, obwohl sie zur erweiterten Direktion gehörte. Titel und Organigramm allein entscheiden nicht, massgebend ist die Befugnis, wesentliche Entscheide zu treffen.",
+      "praxis": "Nicht vorschnell davon ausgehen, dass Kaderleute vom Arbeitsgesetz ausgenommen sind. Arbeitszeit und Überzeit im Zweifel erfassen.",
+      "themen": [
+        "ueberstunden-ueberzeit",
+        "arbeitszeiterfassung"
+      ]
+    },
+    {
+      "az": "BGE 116 II 69",
+      "thema": "Arbeitszeit, Ferien und Freistellung",
+      "titel": "GAV-Regeln für Überstunden gehen vor",
+      "kern": "Regelt ein Gesamtarbeitsvertrag die Entschädigung von Überstunden, können Arbeitgeber und Arbeitnehmer nicht gültig etwas Ungünstigeres vereinbaren.",
+      "praxis": "Bei GAV-Betrieben die Überstundenregeln des GAV in Verträgen und Reglementen übernehmen statt eigene Lösungen zu treffen.",
+      "themen": [
+        "ueberstunden-ueberzeit",
+        "unterschied-gav-nav-arbeitsvertrag"
+      ]
+    },
+    {
+      "az": "BGE 123 III 84",
+      "thema": "Arbeitszeit, Ferien und Freistellung",
+      "titel": "Überstunden abbauen nur mit Einverständnis",
+      "kern": "Überstunden dürfen nur durch Freizeit ausgeglichen werden, wenn sich Arbeitgeber und Arbeitnehmer darüber einig sind, auch über den Zeitpunkt. Ohne Einigung sind sie grundsätzlich auszuzahlen.",
+      "praxis": "Kompensation von Überstunden schriftlich vereinbaren, mit Zeitraum. Bei Freistellung die Zustimmung zur Kompensation ausdrücklich einholen.",
+      "themen": [
+        "ueberstunden-ueberzeit",
+        "freistellung"
+      ],
+      "date": "1997-01-20"
+    },
+    {
+      "az": "BGer 4A_381/2020",
+      "thema": "Arbeitszeit, Ferien und Freistellung",
+      "titel": "Ferien und Überstunden in der Kündigungsfrist",
+      "kern": "Überstunden können während der Kündigungsfrist grundsätzlich nur mit Zustimmung der Arbeitnehmerin durch Freizeit ausgeglichen werden. Ferien dürfen während einer Freistellung nur teilweise als bezogen gelten, weil die Freistellung auch der Stellensuche dient.",
+      "praxis": "Bei einer Freistellung ausdrücklich festhalten, ob und in welchem Umfang Ferien und Überstunden als kompensiert gelten, und die Zustimmung zu den Überstunden einholen.",
+      "themen": [
+        "freistellung",
+        "ferien",
+        "unterschied-freistellung-ferien"
+      ],
+      "date": "2020-10-22"
+    },
+    {
+      "az": "BGE 129 III 493",
+      "thema": "Arbeitszeit, Ferien und Freistellung",
+      "titel": "«Ferienlohn inbegriffen» nur ausnahmsweise",
+      "kern": "Ferien dürfen während des Arbeitsverhältnisses nicht mit Geld abgegolten werden. Ausnahmsweise darf der Ferienlohn mit dem laufenden Lohn bezahlt werden, wenn die Tätigkeit unregelmässig ist und der Ferienlohnanteil im Vertrag und auf jeder Lohnabrechnung als Betrag oder Prozentsatz ausgewiesen ist. Wer am Ende den Ferienlohn verlangt, handelt nicht rechtsmissbräuchlich.",
+      "praxis": "Bei Stundenlohn den Ferienzuschlag im Vertrag und auf jeder Abrechnung separat ausweisen. Bei regelmässiger Arbeit Ferien tatsächlich gewähren statt auszuzahlen.",
+      "themen": [
+        "ferien"
+      ]
+    },
+    {
+      "az": "BGer 4A_533/2018",
+      "thema": "Lohn, Bonus und Spesen",
+      "titel": "Homeoffice: Entschädigung für das private Arbeitszimmer",
+      "kern": "Stellt der Arbeitgeber keinen geeigneten Arbeitsplatz zur Verfügung, muss er für die Nutzung eines privaten Zimmers als Arbeitszimmer eine Entschädigung zahlen. Das gilt auch, wenn das Zimmer nicht eigens dafür gemietet wurde. Im Fall wurden 150 Franken pro Monat zugesprochen.",
+      "praxis": "Bei angeordnetem Homeoffice eine Pauschale regeln. Bei freiwilligem Homeoffice festhalten, dass im Büro ein Arbeitsplatz zur Verfügung steht.",
+      "themen": [
+        "homeoffice",
+        "spesen"
+      ],
+      "date": "2019-04-23"
+    },
+    {
+      "az": "BGE 130 III 353",
+      "thema": "Konkurrenzverbot und Treuepflicht",
+      "titel": "Abwerbeverbot und Wegfall des Konkurrenzverbots",
+      "kern": "Ein Verbot, Kunden abzuwerben, unterliegt denselben Regeln wie ein Konkurrenzverbot. Das Konkurrenzverbot fällt dahin, wenn der Arbeitgeber ohne begründeten Anlass kündigt. Ein begründeter Anlass muss keine Vertragsverletzung sein; massgebend ist der tatsächliche Grund für das Ende des Arbeitsverhältnisses.",
+      "praxis": "Vor einer Arbeitgeberkündigung prüfen, ob ein Konkurrenzverbot besteht und ob es durch die Kündigung wegfällt. Kündigungsgründe dokumentieren.",
+      "themen": [
+        "konkurrenzverbot"
+      ],
+      "date": "2004-02-20"
+    },
+    {
+      "az": "BGE 101 II 69",
+      "thema": "Arbeitszeugnis",
+      "titel": "Negative Aussagen im Zeugnis und Haftung",
+      "kern": "Negative Aussagen im Arbeitszeugnis sind zulässig, wenn sie wahr und für das Arbeitsverhältnis wesentlich sind. Wer ein geschöntes Zeugnis ausstellt, kann gegenüber dem neuen Arbeitgeber haften: Im Fall einer verschwiegenen Veruntreuung haftete neben der Arbeitgeberin auch der Präsident des Verwaltungsrats, der das Zeugnis unterschrieben hatte.",
+      "praxis": "Zeugnisse wahr formulieren. Schwere Verfehlungen, die für die Gesamtbeurteilung wesentlich sind, nicht verschweigen.",
+      "themen": [
+        "arbeitszeugnis"
+      ]
+    },
+    {
+      "az": "BGE 137 III 162",
+      "thema": "Massenentlassung",
+      "titel": "Massenentlassung: was die Konsultation verlangt",
+      "kern": "Bei der Konsultation vor einer Massenentlassung muss der Arbeitgeber die zweckdienlichen Auskünfte erteilen. Die Arbeitnehmenden können Vorschläge machen, der Arbeitgeber muss sie ernsthaft prüfen, ist aber nicht verpflichtet, sie umzusetzen.",
+      "praxis": "Im Konsultationsverfahren alle nötigen Informationen schriftlich geben und auf jeden Vorschlag der Belegschaft begründet antworten.",
+      "themen": [
+        "massenentlassung"
+      ],
+      "date": "2011-03-17"
+    },
+    {
+      "az": "BGE 149 III 98",
+      "thema": "Massenentlassung",
+      "titel": "Massenentlassung: Was als Betrieb zählt",
+      "kern": "Das Bundesgericht hat geklärt, was als Betrieb im Sinne von Art. 335d OR gilt. Davon hängt ab, ob die Schwellenwerte für eine Massenentlassung erreicht sind, denn diese werden pro Betrieb und nicht für das ganze Unternehmen berechnet.",
+      "praxis": "Bei Stellenabbau an mehreren Standorten für jeden Betrieb einzeln prüfen, ob die Schwellenwerte erreicht werden.",
+      "themen": [
+        "massenentlassung"
+      ],
+      "date": "2022-07-18"
     }
   ]
 }
