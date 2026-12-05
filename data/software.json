@@ -1,0 +1,723 @@
+{
+ "stand": "2026-12",
+ "tools": [
+  {
+   "n": "Abacus Umantis",
+   "v": "Abacus Umantis AG, St. Gallen",
+   "c": [
+    "ats",
+    "suite"
+   ],
+   "s": [
+    "m",
+    "g"
+   ],
+   "p": "auf Anfrage",
+   "d": "Bewerber- und Talentmanagement aus St. Gallen, seit 2023 Teil der Abacus-Gruppe; deckt den ganzen Mitarbeiterzyklus ab. Eher für höhere Rekrutierungsvolumen, Einführung mit Projektaufwand.",
+   "u": "https://www.abacus.ch",
+   "host": "CH oder DE",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "coveto",
+   "v": "coveto ATS GmbH, Nidda (DE)",
+   "c": [
+    "ats",
+    "stellen"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "ab € 119 pro Monat",
+   "d": "Recruiting-Software mit Multiposting, Talentpool, KI-Stellenanzeigen-Editor und automatischer Überwachung von Löschfristen.",
+   "u": "https://www.coveto.de",
+   "host": "DE",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "Dualoo",
+   "v": "Dualoo, Schweiz",
+   "c": [
+    "ats"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "ab ca. CHF 18 pro Monat (laut Anbieter)",
+   "d": "Schlankes E-Recruiting für KMU und Lehrbetriebe; einfache Bedienung, kein vollständiges HR-System.",
+   "u": "https://www.dualoo.com",
+   "host": "CH",
+   "sd": false,
+   "l": [
+    "de",
+    "fr"
+   ]
+  },
+  {
+   "n": "Infoniqa",
+   "v": "Infoniqa, DACH",
+   "c": [
+    "ats",
+    "suite"
+   ],
+   "s": [
+    "m",
+    "g"
+   ],
+   "p": "auf Anfrage",
+   "d": "HR- und Finanzsuite mit Bewerbermanagement, Workflows und Vertragsprozessen; eher Gesamtlösung als reines Recruiting-Tool.",
+   "u": "https://www.infoniqa.com",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "jobalino",
+   "v": "jobalino, Schweiz",
+   "c": [
+    "ats"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "ab ca. CHF 100 pro Monat (gemäss Marktübersicht)",
+   "d": "Schweizer Recruiting-Suite für einen schnellen Start mit einfachem Prozess; bei wenigen Einstellungen relativ teuer.",
+   "u": "https://www.jobalino.ch",
+   "host": "CH",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "JOIN",
+   "v": "JOIN Solutions AG, Zürich",
+   "c": [
+    "ats",
+    "stellen"
+   ],
+   "s": [
+    "k"
+   ],
+   "p": "Gratis-Einstieg, kostenpflichtige Pläne",
+   "d": "Stellenanzeigen mit KI-Unterstützung erstellen und auf viele Jobbörsen verteilen (Multiposting); einfaches Bewerbermanagement für kleine Teams.",
+   "u": "https://join.com/de",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "Ostendis",
+   "v": "Ostendis AG, Schweiz",
+   "c": [
+    "ats"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "ab ca. CHF 150 pro Monat und Nutzer (gemäss Marktübersicht)",
+   "d": "Schweizer E-Recruiting mit nutzungsabhängigem Preismodell; bei häufigen Einstellungen kann ein Fixpreis-Modell günstiger sein.",
+   "u": "https://www.ostendis.com",
+   "host": "CH",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "Recruitee (Tellent)",
+   "v": "Tellent, Niederlande",
+   "c": [
+    "ats"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "keine öffentlichen Preise; Mindestlaufzeit ein Jahr",
+   "d": "Bewerbermanagement mit Fokus auf Karriereseite und Zusammenarbeit im Team; Preis richtet sich nach Firmengrösse.",
+   "u": "https://recruitee.com",
+   "host": "EU",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "Refline",
+   "v": "Refline AG, Schweiz",
+   "c": [
+    "ats"
+   ],
+   "s": [
+    "m",
+    "g"
+   ],
+   "p": "ab ca. CHF 99 pro Monat für eine aktive Stelle (gemäss Marktübersicht)",
+   "d": "Schweizer E-Recruiting, verbreitet bei Verwaltungen und grösseren KMU; Preis nach Anzahl aktiver Stellen.",
+   "u": "https://www.refline.ch",
+   "host": "CH",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "rexx systems",
+   "v": "rexx systems GmbH, Hamburg (DE)",
+   "c": [
+    "ats",
+    "suite"
+   ],
+   "s": [
+    "m",
+    "g"
+   ],
+   "p": "Recruiting ab ca. € 2.10 pro Mitarbeitende und Monat (Beispiel 100 MA)",
+   "d": "Modulare HR-Suite mit Recruiting, Talent- und Personalmanagement; eher ab rund 100 Mitarbeitenden.",
+   "u": "https://www.rexx-systems.com",
+   "host": "DE",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "softgarden",
+   "v": "softgarden e-recruiting GmbH, Berlin (DE)",
+   "c": [
+    "ats"
+   ],
+   "s": [
+    "m",
+    "g"
+   ],
+   "p": "ab € 179 pro Monat bei Jahreszahlung",
+   "d": "Recruiting-Software mit Schwerpunkt Karriereseite, Reichweite und Bewerbererlebnis.",
+   "u": "https://softgarden.com/de/",
+   "host": "DE",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "Factorial",
+   "v": "Factorial, Barcelona (ES)",
+   "c": [
+    "suite",
+    "zeit"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "ab € 8 pro Mitarbeitende und Monat",
+   "d": "HR-Plattform für KMU: Personalakten, Abwesenheiten, Zeiterfassung, Onboarding, Recruiting und Beurteilungen.",
+   "u": "https://factorialhr.de",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "jacando",
+   "v": "jacando AG, Basel",
+   "c": [
+    "suite",
+    "ats",
+    "zeit"
+   ],
+   "s": [
+    "m",
+    "g"
+   ],
+   "p": "ab ca. € 4.70 pro Mitarbeitende und Monat (gemäss Vergleichsportal)",
+   "d": "Modulare HR-Software aus Basel: Recruiting, Personaladministration, Talent- und Performance-Management, Zeiterfassung; Daten wahlweise in der Schweiz oder der EU.",
+   "u": "https://www.jacando.com",
+   "host": "CH oder EU",
+   "sd": false,
+   "l": [
+    "de",
+    "fr"
+   ]
+  },
+  {
+   "n": "Personio",
+   "v": "Personio SE, München (DE)",
+   "c": [
+    "suite",
+    "ats"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "auf Anfrage",
+   "d": "All-in-one-HR-Software für KMU mit Recruiting, Personalakten, Abwesenheiten und Workflows; Lohnabrechnung für die Schweiz über Schnittstellen.",
+   "u": "https://www.personio.de",
+   "host": "EU",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "SAP SuccessFactors",
+   "v": "SAP, Walldorf (DE)",
+   "c": [
+    "suite"
+   ],
+   "s": [
+    "g"
+   ],
+   "p": "Core HR ab CHF 5.16 pro Nutzer und Monat (Listenpreis)",
+   "d": "Umfassende HR-Suite für Grossunternehmen und Konzerne; Einführung meist mit Integrationspartner.",
+   "u": "https://www.sap.com/swiss/products/hcm/employee-central-hris/pricing.html",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "Workday",
+   "v": "Workday, USA",
+   "c": [
+    "suite"
+   ],
+   "s": [
+    "g"
+   ],
+   "p": "auf Anfrage",
+   "d": "HR-, Finanz- und Planungsplattform für internationale Grossunternehmen.",
+   "u": "https://www.workday.com/de-ch/",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "Abacus Lohn und HR",
+   "v": "Abacus Research AG, Wittenbach SG",
+   "c": [
+    "lohn",
+    "suite",
+    "zeit"
+   ],
+   "s": [
+    "m",
+    "g"
+   ],
+   "p": "auf Anfrage, über Vertriebspartner",
+   "d": "Verbreitete Schweizer Lohn- und HR-Software; über 10'000 Unternehmen und monatlich über 1,5 Millionen Lohnabrechnungen (Herstellerangabe). Swissdec-zertifiziert, mit Zeiterfassung und Mitarbeiterportal.",
+   "u": "https://www.abacus.ch",
+   "host": "",
+   "sd": true,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "bexio Lohn",
+   "v": "bexio AG, Rapperswil-Jona",
+   "c": [
+    "lohn",
+    "zeit"
+   ],
+   "s": [
+    "k"
+   ],
+   "p": "CHF 7 pro Monat für 1 MA oder CHF 25 für bis 5 MA, zusätzlich zum bexio-Paket",
+   "d": "Lohnbuchhaltung in der Business-Software bexio für Kleinunternehmen; Swissdec 5.3 zertifiziert. Ab 25 Mitarbeitenden individuelles Angebot.",
+   "u": "https://www.bexio.com/de-CH/lohnbuchhaltung",
+   "host": "",
+   "sd": true,
+   "l": [
+    "de",
+    "fr"
+   ]
+  },
+  {
+   "n": "Crésus Salaires",
+   "v": "Epsitec SA, Yverdon-les-Bains",
+   "c": [
+    "lohn"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "siehe Anbieter",
+   "d": "Lohnprogramm aus der Romandie, als erstes Westschweizer Programm nach dem Lohnstandard ELM zertifiziert; Abonnement Crésus+ für Updates.",
+   "u": "https://www.cresus.ch",
+   "host": "",
+   "sd": true,
+   "l": [
+    "fr",
+    "de"
+   ]
+  },
+  {
+   "n": "Europa3000",
+   "v": "Europa3000 AG, Schweiz",
+   "c": [
+    "lohn"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "auf Anfrage",
+   "d": "Schweizer ERP mit Swissdec-zertifiziertem Lohnmodul.",
+   "u": "https://www.europa3000.ch",
+   "host": "",
+   "sd": true,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "KLARA Lohn",
+   "v": "KLARA Business AG, Luzern",
+   "c": [
+    "lohn",
+    "zeit"
+   ],
+   "s": [
+    "k"
+   ],
+   "p": "Lohnmodul ab ca. CHF 3.90 pro Lohnabrechnung, zusätzlich zum Business-Paket",
+   "d": "Cloud-Business-Software für Kleinbetriebe mit Lohnbuchhaltung und Swissdec-Anbindung; Daten in der Schweiz.",
+   "u": "https://www.klara.ch",
+   "host": "CH",
+   "sd": true,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "SelectLine Lohn",
+   "v": "SelectLine, Schweiz",
+   "c": [
+    "lohn"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "auf Anfrage",
+   "d": "Lohnmodul der KMU-Software SelectLine, Swissdec-zertifiziert.",
+   "u": "https://www.selectline.ch",
+   "host": "",
+   "sd": true,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "Sorba Lohn",
+   "v": "Sorba, Schweiz",
+   "c": [
+    "lohn"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "auf Anfrage",
+   "d": "Schweizer KMU-ERP mit Swissdec-zertifizierter Lohnbuchhaltung.",
+   "u": "https://www.sorba.ch",
+   "host": "",
+   "sd": true,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "SwissSalary",
+   "v": "SwissSalary Ltd., Schweiz",
+   "c": [
+    "lohn",
+    "zeit"
+   ],
+   "s": [
+    "k",
+    "m",
+    "g"
+   ],
+   "p": "auf Anfrage",
+   "d": "Lohnsoftware für Microsoft Dynamics 365 Business Central; nach Herstellerangabe rund 1800 Kunden und über 600'000 Lohnabrechnungen pro Monat.",
+   "u": "https://www.swisssalary.ch",
+   "host": "",
+   "sd": true,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "Topal Lohn",
+   "v": "Topal Solutions AG, Schweiz",
+   "c": [
+    "lohn"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "auf Anfrage",
+   "d": "Schweizer Buchhaltungs- und Lohnsoftware für KMU, Swissdec-zertifiziert.",
+   "u": "https://www.topal.ch",
+   "host": "",
+   "sd": true,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "Clockify",
+   "v": "CAKE.com, USA",
+   "c": [
+    "zeit"
+   ],
+   "s": [
+    "k"
+   ],
+   "p": "Gratis-Plan; bezahlte Pläne ab USD 5.49 pro Nutzer und Monat (jährlich)",
+   "d": "Einfache Zeiterfassung für Projekte und Arbeitszeit; Schweizer Vorgaben zu Pausen und Überzeit selbst prüfen.",
+   "u": "https://clockify.me/de/",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "dormakaba",
+   "v": "dormakaba, Rümlang",
+   "c": [
+    "zeit"
+   ],
+   "s": [
+    "g"
+   ],
+   "p": "auf Anfrage",
+   "d": "Zutritt und Zeiterfassung mit Terminals und Workforce-Management für grössere Betriebe.",
+   "u": "https://www.dormakaba.com",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "GFOS.Workforce Management",
+   "v": "GFOS Schweiz AG",
+   "c": [
+    "zeit"
+   ],
+   "s": [
+    "g"
+   ],
+   "p": "auf Anfrage",
+   "d": "Workforce-Management mit Zeiterfassung, Personaleinsatzplanung und Zutritt.",
+   "u": "https://www.gfos.ch",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "Interflex IF-6040",
+   "v": "Interflex, Schweiz",
+   "c": [
+    "zeit"
+   ],
+   "s": [
+    "m",
+    "g"
+   ],
+   "p": "auf Anfrage",
+   "d": "Branchenunabhängige Zeiterfassung, die zahlreiche Schweizer Gesamtarbeitsverträge abbildet.",
+   "u": "https://www.interflex.com",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "TimeStatement",
+   "v": "TimeStatement AG, Baar",
+   "c": [
+    "zeit"
+   ],
+   "s": [
+    "k"
+   ],
+   "p": "kostenlose Version für Einzelfirmen, Pro-Version kostenpflichtig",
+   "d": "Schweizer Zeit- und Leistungserfassung mit Absenzen und Rechnungen; Schnittstelle zu bexio, Daten in der Schweiz.",
+   "u": "https://timestatement.com",
+   "host": "CH",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "TimeTac",
+   "v": "TimeTac GmbH, Graz (AT)",
+   "c": [
+    "zeit"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "siehe Anbieter",
+   "d": "Online-Zeiterfassung per Web, App oder Terminal, mit Projektzeiten und Abwesenheiten.",
+   "u": "https://www.timetac.com",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "tipee",
+   "v": "tipee AG, Lausanne",
+   "c": [
+    "zeit",
+    "suite"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "auf Anfrage",
+   "d": "Arbeitszeiterfassung mit modularem HR-Portal (Dokumente, Beurteilungen, Spesen, HR-Prozesse); in der Schweiz entwickelt und gehostet, seit 2026 mit Büro in Bern.",
+   "u": "https://www.tipee.ch",
+   "host": "CH",
+   "sd": false,
+   "l": [
+    "fr",
+    "de"
+   ]
+  },
+  {
+   "n": "Haufe Zeugnis Manager",
+   "v": "Haufe, Freiburg (DE)",
+   "c": [
+    "zeugnis"
+   ],
+   "s": [
+    "m",
+    "g"
+   ],
+   "p": "auf Anfrage",
+   "d": "Zeugnisgenerator mit über 12'000 Musterformulierungen, Rollen und Freigaben; auf deutsche Praxis ausgerichtet, Formulierungen für die Schweiz prüfen.",
+   "u": "https://www.haufe.de/hr/arbeitszeugnisgenerator",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "HR WORKS Arbeitszeugnis",
+   "v": "HR WORKS GmbH, Freiburg (DE)",
+   "c": [
+    "zeugnis",
+    "suite"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "Modul der HR-Suite",
+   "d": "Zeugnisgenerator als Modul der HR-Software HR WORKS, mit automatischen Formulierungsvorschlägen.",
+   "u": "https://www.hrworks.de/produkt/arbeitszeugnis-generator/",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "verlingo Zeugnisgenerator",
+   "v": "verlingo, Deutschland",
+   "c": [
+    "zeugnis"
+   ],
+   "s": [
+    "k",
+    "m",
+    "g"
+   ],
+   "p": "ab € 228 pro Jahr",
+   "d": "Zeugnisgenerator mit digitalen Workflows für Anforderung und Freigabe.",
+   "u": "https://www.verlingo.de",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "WEKA ZeugnisManager NOVO",
+   "v": "WEKA Business Media AG, Zürich",
+   "c": [
+    "zeugnis"
+   ],
+   "s": [
+    "k",
+    "m",
+    "g"
+   ],
+   "p": "siehe Anbieter",
+   "d": "Schweizer Zeugnistool für HR und Geschäftsleitung, digitalisiert den Prozess von der Anforderung bis zum fertigen Zeugnis; Hosting in einem Rechenzentrum in der Schweiz.",
+   "u": "https://www.weka.ch/personal/kuendigung-und-arbeitszeugnis/zeugnismanager.html",
+   "host": "CH",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "WEKA Download-Paket Anforderungsprofil und Stellenbeschreibung",
+   "v": "WEKA Business Media AG, Zürich",
+   "c": [
+    "stellen"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "siehe Anbieter",
+   "d": "Vorlagen und Musterbeispiele für Stellenbeschreibungen (Sachbearbeitung, Führung) und ein Excel-Tool für Anforderungsprofile.",
+   "u": "https://www.weka.ch/personal/personalplanung-und-rekrutierung/download-paket-anforderungsprofil-und-stellenbeschreibung.html",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  }
+ ]
+}
