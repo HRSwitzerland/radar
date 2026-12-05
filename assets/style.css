@@ -618,11 +618,11 @@ table.cmp td { min-width: 180px; }
 
 /* Rubrikenleiste als eigene, beschriftete Ebene (nicht als Untermenü des Hauptmenüs) */
 .cats-band { background: var(--paper); background: color-mix(in srgb, var(--lilac) 24%, var(--bg)); border-top: 1.5px solid var(--line); }
-.site-head .cats-band .wrap { min-height: 0; padding-top: 0; padding-bottom: 0; justify-content: flex-start; flex-wrap: nowrap; gap: 18px; }
+.cats-band .wrap { display: flex; align-items: center; min-height: 0; padding-top: 0; padding-bottom: 0; justify-content: flex-start; flex-wrap: nowrap; gap: 18px; }
 .cats-label { flex: none; font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-right: 16px; border-right: 1.5px solid var(--line); line-height: 1.6; }
 .cats-band nav.cats { flex: 1 1 auto; min-width: 0; padding: 9px 0 7px; }
 @media (max-width: 520px) {
-  .site-head .cats-band .wrap { gap: 12px; padding-top: 0; padding-bottom: 0; }
+  .cats-band .wrap { gap: 12px; padding-top: 0; padding-bottom: 0; }
   .cats-label { font-size: .75rem; padding-right: 10px; }
   .cats-band nav.cats { gap: 2px 18px; }
 }
@@ -969,3 +969,24 @@ body.sf-on .tsec:not([data-sec]) { display: none; }
 .np-days .nl-box, .grid-span .nl-box { margin: 18px 0 26px; }
 .np-days.is-collapsed .nd-old ~ .nl-box { display: none; }
 @media (max-width: 640px) { .nl-nudge { flex-direction: column; align-items: flex-start; } }
+
+/* Mitscrollender Header: nur die Hauptzeile bleibt stehen, wird beim Scrollen schmaler; auf dem Handy beim Runterscrollen ausgeblendet */
+.site-head { position: sticky; top: 0; z-index: 20; transition: transform .25s ease, box-shadow .2s; }
+.site-head .head-row { transition: min-height .2s; }
+.site-head .logo-text small, .site-head .logo-mark { transition: all .2s; }
+.site-head.is-scrolled { box-shadow: 0 4px 18px rgba(20, 16, 40, .08); }
+.site-head.is-scrolled .head-row { min-height: 60px; }
+.site-head.is-scrolled .logo-text small { display: none; }
+.site-head.is-scrolled .logo-mark { width: 32px; height: 32px; }
+.site-head.is-hidden { transform: translateY(-105%); box-shadow: none; }
+html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
+.np-filter { top: var(--sticky-top, 0px); transition: top .25s ease; }
+@media (max-width: 760px) { .site-head.is-scrolled .head-row { min-height: 0; } }
+@media (prefers-reduced-motion: reduce) { .site-head, .np-filter { transition: none; } }
+/* Handy: Newsletter-Knopf in die Logo-Zeile, damit er nicht in der scrollbaren Navigation verschwindet */
+@media (max-width: 520px) {
+  .site-head .logo-text small { display: none; }
+  nav.main a.cta { position: absolute; top: 12px; right: 104px; min-height: 36px !important; padding: 6px 13px !important; font-size: .82rem; }
+}
+@media (max-width: 360px) { nav.main a.cta { right: 104px; padding: 6px 10px !important; font-size: .78rem; } .logo-text { font-size: 1.15rem; } }
+@media (max-width: 340px) { .site-head .logo-text { display: none; } }

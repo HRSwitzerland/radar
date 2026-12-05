@@ -54,8 +54,9 @@
       <a href="../suche.html" class="icon-link" aria-label="Suche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></a>
     </nav>
   </div>
-  <div class="cats-band"><div class="wrap"><span class="cats-label" aria-hidden="true">Rubriken</span><nav class="cats" aria-label="Rubriken"><a href="../rubrik/arbeitsrecht.html" style="--catc:var(--cc-arbeitsrecht);--catb:var(--cb-arbeitsrecht);">Arbeitsrecht</a><a href="../rubrik/gesetze.html" style="--catc:var(--cc-gesetze);--catb:var(--cb-gesetze);">Gesetze</a><a href="../rubrik/lohn.html" style="--catc:var(--cc-lohn);--catb:var(--cb-lohn);">Lohn</a><a href="../rubrik/arbeitsmarkt.html" style="--catc:var(--cc-arbeitsmarkt);--catb:var(--cb-arbeitsmarkt);">Arbeitsmarkt</a><a href="../rubrik/gesundheit.html" style="--catc:var(--cc-gesundheit);--catb:var(--cb-gesundheit);">Gesundheit</a><a href="../rubrik/digital.html" style="--catc:var(--cc-digital);--catb:var(--cb-digital);">HR-Tech</a><a href="../rubrik/praxis.html" style="--catc:var(--cc-praxis);--catb:var(--cb-praxis);">Praxis</a><a href="../rubrik/legal.html" style="--catc:var(--cc-legal);--catb:var(--cb-legal);">Legal</a><span class="cats-sep" aria-hidden="true"></span><a href="../hintergrund.html" class="plain">Hintergrund</a><a href="../thema/" class="plain">Themen</a></nav></div></div>
 </header>
+  <div class="cats-band"><div class="wrap"><span class="cats-label" aria-hidden="true">Rubriken</span><nav class="cats" aria-label="Rubriken"><a href="../rubrik/arbeitsrecht.html" style="--catc:var(--cc-arbeitsrecht);--catb:var(--cb-arbeitsrecht);">Arbeitsrecht</a><a href="../rubrik/gesetze.html" style="--catc:var(--cc-gesetze);--catb:var(--cb-gesetze);">Gesetze</a><a href="../rubrik/lohn.html" style="--catc:var(--cc-lohn);--catb:var(--cb-lohn);">Lohn</a><a href="../rubrik/arbeitsmarkt.html" style="--catc:var(--cc-arbeitsmarkt);--catb:var(--cb-arbeitsmarkt);">Arbeitsmarkt</a><a href="../rubrik/gesundheit.html" style="--catc:var(--cc-gesundheit);--catb:var(--cb-gesundheit);">Gesundheit</a><a href="../rubrik/digital.html" style="--catc:var(--cc-digital);--catb:var(--cb-digital);">HR-Tech</a><a href="../rubrik/praxis.html" style="--catc:var(--cc-praxis);--catb:var(--cb-praxis);">Praxis</a><a href="../rubrik/legal.html" style="--catc:var(--cc-legal);--catb:var(--cb-legal);">Legal</a><span class="cats-sep" aria-hidden="true"></span><a href="../hintergrund.html" class="plain">Hintergrund</a><a href="../thema/" class="plain">Themen</a></nav></div></div>
+
 <main id="inhalt" tabindex="-1">
 <article class="post" style="--catc:var(--cc-lohn);--catb:var(--cb-lohn);">
   <div class="post-hero"><div class="narrow">
@@ -123,6 +124,21 @@
   </div>
 </footer>
 <script>
+(function () {
+  var h = document.querySelector('.site-head'); if (!h) return;
+  var mq = window.matchMedia('(max-width: 760px)'), last = window.scrollY, ticking = false;
+  function upd() {
+    var y = window.scrollY, down = y > last;
+    h.classList.toggle('is-scrolled', y > 40);
+    var hide = mq.matches && down && y > h.offsetHeight + 60 && !h.contains(document.activeElement);
+    if (mq.matches && !down && last - y > 4) hide = false;
+    if (Math.abs(y - last) > 4 || y < 10) { h.classList.toggle('is-hidden', y >= 10 && hide); last = y; }
+    document.documentElement.style.setProperty('--sticky-top', (h.classList.contains('is-hidden') ? 0 : h.offsetHeight) + 'px');
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
+  window.addEventListener('resize', upd); upd();
+})();
 var tt = document.getElementById('theme-toggle');
 if (tt) {
   tt.addEventListener('click', function () {

@@ -49,6 +49,7 @@
     </nav>
   </div>
 </header>
+
 <main id="inhalt" tabindex="-1">
 <div class="narrow page">
 <span class="eyebrow"><span class="pill">Newsletter</span>kostenlos, jeden Dienstag</span>
@@ -106,6 +107,21 @@
   </div>
 </footer>
 <script>
+(function () {
+  var h = document.querySelector('.site-head'); if (!h) return;
+  var mq = window.matchMedia('(max-width: 760px)'), last = window.scrollY, ticking = false;
+  function upd() {
+    var y = window.scrollY, down = y > last;
+    h.classList.toggle('is-scrolled', y > 40);
+    var hide = mq.matches && down && y > h.offsetHeight + 60 && !h.contains(document.activeElement);
+    if (mq.matches && !down && last - y > 4) hide = false;
+    if (Math.abs(y - last) > 4 || y < 10) { h.classList.toggle('is-hidden', y >= 10 && hide); last = y; }
+    document.documentElement.style.setProperty('--sticky-top', (h.classList.contains('is-hidden') ? 0 : h.offsetHeight) + 'px');
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
+  window.addEventListener('resize', upd); upd();
+})();
 var tt = document.getElementById('theme-toggle');
 if (tt) {
   tt.addEventListener('click', function () {

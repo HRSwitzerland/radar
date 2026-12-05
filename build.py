@@ -489,8 +489,9 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
       <a href="{up}suche.html" class="icon-link{' is-active' if active == 'suche' else ''}" aria-label="Suche">{SEARCH}</a>
     </nav>
   </div>
+</header>
 {f'''  <div class="cats-band"><div class="wrap"><span class="cats-label" aria-hidden="true">Rubriken</span><nav class="cats" aria-label="Rubriken">{cats_nav}</nav></div></div>
-''' if show_cats else ""}</header>
+''' if show_cats else ""}
 <main id="inhalt" tabindex="-1">
 {body}
 </main>
@@ -519,6 +520,21 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
   </div>
 </footer>
 <script>
+(function () {{
+  var h = document.querySelector('.site-head'); if (!h) return;
+  var mq = window.matchMedia('(max-width: 760px)'), last = window.scrollY, ticking = false;
+  function upd() {{
+    var y = window.scrollY, down = y > last;
+    h.classList.toggle('is-scrolled', y > 40);
+    var hide = mq.matches && down && y > h.offsetHeight + 60 && !h.contains(document.activeElement);
+    if (mq.matches && !down && last - y > 4) hide = false;
+    if (Math.abs(y - last) > 4 || y < 10) {{ h.classList.toggle('is-hidden', y >= 10 && hide); last = y; }}
+    document.documentElement.style.setProperty('--sticky-top', (h.classList.contains('is-hidden') ? 0 : h.offsetHeight) + 'px');
+    ticking = false;
+  }}
+  window.addEventListener('scroll', function () {{ if (!ticking) {{ ticking = true; requestAnimationFrame(upd); }} }}, {{ passive: true }});
+  window.addEventListener('resize', upd); upd();
+}})();
 var tt = document.getElementById('theme-toggle');
 if (tt) {{
   tt.addEventListener('click', function () {{
