@@ -39,13 +39,6 @@ CATS = [
       "Workflow: Anforderung durch HR, Entwurf durch Vorgesetzte, Freigabe und Unterschrift in einem Ablauf.",
       "Sprachen: Zeugnisse auch auf Französisch, Italienisch oder Englisch?",
       "Datenschutz: Zeugnisse enthalten Beurteilungen, also besonders schützenswerte Personendaten."]),
-    ("stellen", "stellenbeschreibung", "Stellenbeschreibungen und Stelleninserate", "Stellenbeschreibung erstellen: Tools und Vorlagen",
-     "Vorlagen und Tools für Stellen- und Funktionsbeschreibungen sowie für Stelleninserate. Eigenständige Software dafür ist selten; meist sind es Module in HR-Suiten oder KI-Assistenten in Recruiting-Tools.",
-     ["Stellenbeschreibung und Inserat trennen: Die Beschreibung ist ein internes Dokument, das Inserat Werbung für die Stelle.",
-      "Inhalt: Ziel der Stelle, Hauptaufgaben, Kompetenzen, Stellvertretung, Einordnung in der Organisation.",
-      "Aktualität: Stellenbeschreibungen bei Reorganisationen und im Mitarbeitergespräch überprüfen.",
-      "Lohngleichheit: Einheitliche Funktionsbeschreibungen sind eine Grundlage für Funktionsbewertung und Lohnsystem.",
-      "KI-Assistenten: Entwürfe immer prüfen, besonders auf diskriminierende Formulierungen."]),
 ]
 CAT = {c[0]: c for c in CATS}
 SIZE = {"k": "Kleinbetriebe", "m": "KMU", "g": "Grossunternehmen"}
@@ -129,7 +122,7 @@ def build(B):
             + '<p class="sf-count" id="sw-count" aria-live="polite"></p></div>')
     links = " · ".join(f'<a href="{c[1]}.html">{e(c[3])}</a>' for c in CATS)
     body = hero("HR-Software Schweiz: die wichtigsten Tools im Überblick",
-                "Bewerbermanagement, Personaladministration, Lohn, Zeiterfassung, Zeugnisse und Stellenbeschreibungen: Welche Tools es gibt, für welche Firmengrösse sie passen, was sie ungefähr kosten und worauf Sie in der Schweiz achten sollten.",
+                "Bewerbermanagement, Personaladministration, Lohn, Zeiterfassung, und Zeugnisse: Welche Tools es gibt, für welche Firmengrösse sie passen, was sie ungefähr kosten und worauf Sie in der Schweiz achten sollten.",
                 "HR-Software") + f"""
 <div class="wrap page sw-page">
   {filt}
