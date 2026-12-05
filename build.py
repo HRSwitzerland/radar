@@ -1681,6 +1681,57 @@ def themes_for(a):
 
 # Themen, die als eigene Seite auf der ersten Ebene erscheinen (Karriere-Bereich);
 # unter thema/<slug>.html bleibt nur eine Weiterleitung.
+SCHOOL_REG = {"zh": "Zürich", "be": "Bern", "bs": "Basel", "ag": "Aargau/Solothurn", "zs": "Zentralschweiz", "os": "Ostschweiz", "ro": "Romandie"}
+SCHOOL_FORM = {"p": "Präsenz", "b": "Blended", "o": "Online"}
+SCHOOL_ABS = {"ass": "HR-Assistent/in", "fa": "HR-Fachleute", "sv": "Sozialversicherungen", "hfp": "Leiter/in HR", "hs": "Hochschule (CAS/MAS)"}
+
+
+def school_attrs(sec, i):
+    if not sec.get("filter") or "r" not in i:
+        return ' data-nof="1"' if sec.get("filter") else ""
+    a = i.get("a") or [sec["filter"]]
+    return (f' class="sch" data-a="{" ".join(a)}" data-r="{" ".join(i["r"])}" data-f="{" ".join(i.get("f", []))}"'
+            f' data-l="{" ".join(i.get("l", ["de"]))}" data-n="{e(i["t"].lower())}"')
+
+
+def school_tags(i):
+    if "r" not in i:
+        return ""
+    regs = ["schweizweit" if r == "ch" else SCHOOL_REG.get(r, r) for r in i["r"]]
+    if len(i["r"]) >= 6:
+        regs = ["viele Standorte"]
+    tags = regs + [SCHOOL_FORM[f] for f in i.get("f", [])] + (["Französisch"] if "fr" in i.get("l", []) else [])
+    return '<span class="sch-tags">' + "".join(f"<span>{e(x)}</span>" for x in tags) + "</span>" if tags else ""
+
+
+def _chipgroup(name, label, opts):
+    b = f'<button type="button" class="chip" data-k="{name}" data-v="" aria-pressed="true">Alle</button>'
+    b += "".join(f'<button type="button" class="chip" data-k="{name}" data-v="{k}" aria-pressed="false">{e(v)}</button>' for k, v in opts.items())
+    return f'<div class="sf-row"><span class="sf-label">{label}</span><div class="chips" role="group" aria-label="{label}">{b}</div></div>'
+
+
+SCHOOL_FILTER = ('<div class="school-filter" id="schulfinder"><h2>Schule finden</h2>'
+    '<p>Filtern Sie die Schulen nach Abschluss, Region, Unterrichtsform und Sprache. Online-Angebote erscheinen bei jeder Region.</p>'
+    '<input type="search" id="sf-q" class="ur-search" placeholder="Schule suchen, z.B. KV, NBW, Feusi">'
+    + _chipgroup("a", "Abschluss", SCHOOL_ABS) + _chipgroup("r", "Region", SCHOOL_REG)
+    + _chipgroup("f", "Unterricht", SCHOOL_FORM) + _chipgroup("l", "Sprache", {"de": "Deutsch", "fr": "Französisch"})
+    + '<p class="sf-count" id="sf-count" aria-live="polite"></p></div>')
+
+SCHOOL_FILTER_JS = r"""<script>(function(){var st={a:'',r:'',f:'',l:''},q=document.getElementById('sf-q'),cnt=document.getElementById('sf-count');
+function has(el,k,v){return (' '+(el.getAttribute('data-'+k)||'')+' ').indexOf(' '+v+' ')>=0;}
+function run(){var t=(q.value||'').trim().toLowerCase(),act=t||st.a||st.r||st.f||st.l,n=0;
+document.body.classList.toggle('sf-on',!!act);
+document.querySelectorAll('.tsec[data-sec]').forEach(function(s){var m=0;
+s.querySelectorAll('li').forEach(function(li){var ok;
+if(!li.classList.contains('sch')){ok=!act;}else{ok=(!st.a||has(li,'a',st.a))&&(!st.r||has(li,'r',st.r)||has(li,'r','ch'))&&(!st.f||has(li,'f',st.f))&&(!st.l||has(li,'l',st.l))&&(!t||li.getAttribute('data-n').indexOf(t)>=0||li.textContent.toLowerCase().indexOf(t)>=0);}
+li.hidden=!ok;if(ok){m++;if(li.classList.contains('sch'))n++;}});
+s.hidden=act&&!m;});
+cnt.textContent=act?(n===1?'1 Schule gefunden':n+' Schulen gefunden'):'';}
+document.querySelectorAll('.school-filter .chip').forEach(function(c){c.addEventListener('click',function(){var k=c.dataset.k;st[k]=c.dataset.v;
+document.querySelectorAll('.school-filter .chip[data-k="'+k+'"]').forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false');});run();});});
+q.addEventListener('input',run);run();})();</script>"""
+
+
 THEME_ROOT_PAGES = {"weiterbildung-hr": "weiterbildung.html", "ausbildung-hr": "ausbildung.html"}
 # Frühere Themenadressen, die auf eine neue Seite weiterleiten.
 THEME_REDIRECTS = {"unterschied-hr-fachfrau-leiter-hr": "unterschied-leiter-hr-mas-hrm.html"}
@@ -1712,10 +1763,12 @@ def build_themes():
             if not x.get("items"):
                 return ""
             li = "".join(
-                f'<li><b>{(f"<a href=\"{e(i[chr(117)])}\"" + (" target=\"_blank\" rel=\"noopener\"" if i[chr(117)].startswith("http") else "") + f">{e(i[chr(116)])}</a>") if i.get("u") else e(i["t"])}</b>{(" – " + e(i["d"])) if i.get("d") else ""}</li>'
+                f'<li{school_attrs(x, i)}><b>{(f"<a href=\"{e(i[chr(117)])}\"" + (" target=\"_blank\" rel=\"noopener\"" if i[chr(117)].startswith("http") else "") + f">{e(i[chr(116)])}</a>") if i.get("u") else e(i["t"])}</b>{(" – " + e(i["d"])) if i.get("d") else ""}{school_tags(i)}</li>'
                 for i in x["items"])
             return f'<ul class="edu-list">{li}</ul>'
-        secs = "".join(f"<h2>{e(x['h'])}</h2>" + (f"<p>{e(x['p'])}</p>" if x.get("p") else "") + _items(x) + (f"<p>{e(x['p2'])}</p>" if x.get("p2") else "") for x in t.get("sections", []))
+        secs = "".join((f'<section class="tsec" data-sec="{x["filter"]}">' if x.get("filter") else '<section class="tsec">') + f"<h2>{e(x['h'])}</h2>" + (f"<p>{e(x['p'])}</p>" if x.get("p") else "") + _items(x) + (f"<p>{e(x['p2'])}</p>" if x.get("p2") else "") + "</section>" for x in t.get("sections", []))
+        if any(x.get("filter") for x in t.get("sections", [])):
+            secs = SCHOOL_FILTER + secs + SCHOOL_FILTER_JS
         if t.get("compare"):
             c = t["compare"]
             head = "".join(f"<th scope=\"col\">{e(h)}</th>" for h in c["cols"])

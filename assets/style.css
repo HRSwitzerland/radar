@@ -950,3 +950,13 @@ button.topic { font: 700 .9rem var(--font-body); cursor: pointer; }
 .ur-theme { padding-left: 1.2em; display: grid; gap: 6px; }
 .ur-theme b { white-space: nowrap; }
 .ur-kt { font-weight: 700; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+/* Schulfinder Weiterbildung */
+.school-filter { background: var(--paper); border: 1.5px solid var(--line); border-radius: 18px; padding: 18px 20px 8px; margin: 24px 0 8px; }
+.school-filter h2 { margin-top: 0; }
+.sf-row { display: flex; gap: 12px; align-items: flex-start; margin: 10px 0; }
+.sf-label { font: 700 .85rem var(--font-body); text-transform: uppercase; letter-spacing: .04em; color: var(--muted, #666); min-width: 92px; padding-top: 9px; }
+.sf-count { font-weight: 700; min-height: 1.4em; margin: 10px 0; }
+.sch-tags { display: inline-flex; flex-wrap: wrap; gap: 5px; margin-left: 8px; vertical-align: middle; }
+.sch-tags span { font: 600 .74rem var(--font-body); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; color: var(--muted, #666); white-space: nowrap; }
+body.sf-on .tsec:not([data-sec]) { display: none; }
+@media (max-width: 640px) { .sf-row { flex-direction: column; gap: 4px; } .sf-label { padding-top: 0; } }
