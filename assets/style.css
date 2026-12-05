@@ -960,3 +960,12 @@ button.topic { font: 700 .9rem var(--font-body); cursor: pointer; }
 .sch-tags span { font: 600 .74rem var(--font-body); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; color: var(--muted, #666); white-space: nowrap; }
 body.sf-on .tsec:not([data-sec]) { display: none; }
 @media (max-width: 640px) { .sf-row { flex-direction: column; gap: 4px; } .sf-label { padding-top: 0; } }
+/* Newsletter-Hinweis im Inhalt */
+.nl-nudge { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 28px 0; padding: 16px 20px; border: 1.5px solid var(--line); border-left: 5px solid var(--red, #d6322b); border-radius: 14px; background: var(--paper); }
+.nl-nudge b { display: block; font-size: 1.05rem; margin-bottom: 2px; }
+.nl-nudge span { display: block; line-height: 1.45; color: var(--muted, #555); font-size: .95rem; }
+.nl-nudge .btn { white-space: nowrap; flex-shrink: 0; }
+.grid-span { grid-column: 1 / -1; }
+.np-days .nl-box, .grid-span .nl-box { margin: 18px 0 26px; }
+.np-days.is-collapsed .nd-old ~ .nl-box { display: none; }
+@media (max-width: 640px) { .nl-nudge { flex-direction: column; align-items: flex-start; } }

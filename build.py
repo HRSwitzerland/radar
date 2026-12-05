@@ -712,7 +712,7 @@ def build_news():
     # Chronologische Liste nach Erscheinungstag, jeder Beitrag genau einmal.
     from itertools import groupby
     rest_all = [x for x in arts if x is not lead]
-    days_html, shown = "", 0
+    days_html, shown, n_days = "", 0, 0
     for day, grp in groupby(rest_all, key=lambda x: x["published"]):
         grp = list(grp)
         old = " nd-old" if shown >= 24 else ""
@@ -724,6 +724,9 @@ def build_news():
   <b>{e(x['title'])}</b><span class="nd-teaser">{e(x['teaser'] if len(x['teaser']) <= 150 else x['teaser'][:150].rsplit(' ', 1)[0] + ' …')}</span></a></li>'''
             for x in grp)
         days_html += f'<section class="nd-day{old}"><h2 class="nd-date"><time datetime="{day}">{label}</time></h2><ul class="nd-list">{rows}</ul></section>'
+        n_days += 1
+        if n_days == 2:
+            days_html += nl_inline("", "Möchten Sie auf dem Laufenden bleiben?", "Jeden Dienstag die wichtigsten HR-News der Woche, kompakt und mit Quellen im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)
     lt = lead["teaser"]
     body = f"""<section class="news-page"><div class="wrap">
   <div class="np-head"><div><span class="hand">Neu auf dem Radar</span><h1>HR-News Schweiz</h1><p class="np-sub">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div>{week_link()}</div>
@@ -854,7 +857,7 @@ def nl_inline(up="", heading="Das Wichtigste der Woche im Postfach",
         return ""
     topics = "".join(f'<input type="hidden" name="{nl.ATTR[k]}" value="1">' for k in CATS)
     dse = f" <a href='{up}datenschutz.html'>Datenschutz</a>" if HAS_PUBLISHER else ""
-    box = f"""<div class="nl-box{' nl-box-narrow' if narrow else ''}">
+    box = f"""<div class="nl-box{' nl-box-narrow' if narrow else ''}" id="newsletter">
   <div><span class="hand">Newsletter · jeden Dienstag</span><h2>{e(heading)}</h2><p>{e(text)}</p></div>
   <form class="nl-inline" action="{e(NL_ACTION)}" method="post">
     <div class="nl-row"><label class="sr-only" for="nl-email-inline">E-Mail-Adresse</label><input type="email" id="nl-email-inline" name="EMAIL" required autocomplete="email" placeholder="vorname.name@firma.ch"><button class="btn" type="submit">Abonnieren</button></div>
@@ -866,6 +869,15 @@ def nl_inline(up="", heading="Das Wichtigste der Woche im Postfach",
   </form>
 </div>"""
     return box if narrow else f'<section class="nl-band"><div class="wrap">{box}</div></section>'
+
+
+def nl_nudge(up="", href=None, text="Jeden Dienstag die wichtigsten HR-News der Woche kompakt im Postfach. Kostenlos und jederzeit abbestellbar."):
+    """Kurzer Newsletter-Hinweis mitten im Inhalt (eine Zeile, Button zur Anmeldung)."""
+    if not NL_ACTION:
+        return ""
+    href = href or f"{up}newsletter.html#anmelden"
+    return (f'<aside class="nl-nudge" aria-label="Newsletter"><div><b>Möchten Sie auf dem Laufenden bleiben?</b> '
+            f'<span>{e(text)}</span></div><a class="btn" href="{href}">Newsletter abonnieren</a></aside>')
 
 
 def support_box(up, heading="Hat Ihnen dieser Beitrag geholfen?"):
@@ -1005,7 +1017,8 @@ def build_article(a, draft=False):
         print(f"Hinweis: {a['id']} hat einen Titel über 60 Zeichen ohne seo_title")
     up = "../"
     k = a["category"]
-    secs = "".join(f"<h2 id=\"abschnitt-{i + 1}\">{e(s['h'])}</h2><p>{e(s['p'])}</p>" for i, s in enumerate(a.get("sections", [])))
+    _sl = a.get("sections", [])
+    secs = "".join(f"<h2 id=\"abschnitt-{i + 1}\">{e(s['h'])}</h2><p>{e(s['p'])}</p>" + (nl_nudge(up, "#newsletter") if not draft and i == 1 and len(_sl) >= 3 else "") for i, s in enumerate(_sl))
     tldr = f'<div class="tldr"><span class="hand">In 30 Sekunden</span><p>{e(a["summary"])}</p></div>' if a.get("sections") else f'<div class="body"><p>{e(a["summary"])}</p></div>'
     takeaways = "".join(f"<li>{e(t)}</li>" for t in a.get("takeaways", []))
     refs = "".join(f'<span class="ref">{e(r)}</span>' for r in a.get("refs", []))
@@ -1071,7 +1084,7 @@ def build_category(k):
   <span class="cat-big" aria-hidden="true">{ICONS[k]}</span>
   <div><span class="hand">Rubrik {e(CATS[k][1])}</span><h1>{e(RUBRIK_SEO.get(k, (0, CATS[k][0]))[1])}</h1><p class="lead">{e(CATS[k][2])}</p><p class="count">{len(items)} Beiträge</p></div>
 </div></section>
-<section class="block"><div class="wrap"><h2 class="sr-only">Alle Beiträge der Rubrik</h2><div class="grid">{"".join(card(a, up) for a in items) or '<p class="empty">Noch keine Beiträge in dieser Rubrik. Schauen Sie bald wieder vorbei.</p>'}</div></div></section>"""
+<section class="block"><div class="wrap"><h2 class="sr-only">Alle Beiträge der Rubrik</h2><div class="grid">{"".join(card(a, up) + (f'<div class="grid-span">{nl_inline(up, "Möchten Sie auf dem Laufenden bleiben?", f"Neues zu {CATS[k][0]} und den anderen HR-Themen jeden Dienstag kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>' if i == 5 and len(items) > 8 else "") for i, a in enumerate(items)) or '<p class="empty">Noch keine Beiträge in dieser Rubrik. Schauen Sie bald wieder vorbei.</p>'}</div></div></section>"""
     url = f"{SITE_URL}rubrik/{k}.html"
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": CATS[k][0], "description": CATS[k][2], "url": url, "inLanguage": "de-CH",
            "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE_URL}artikel/{a['id']}.html"} for i, a in enumerate(items[:20])]}},
