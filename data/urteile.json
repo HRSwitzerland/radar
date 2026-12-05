@@ -1,0 +1,278 @@
+{
+  "_hinweis": "Kuratierte Leitentscheide. Neue BGer-Urteile aus den News (Artikel-ID wie 4a-123-2026) werden beim Build automatisch ergänzt. Felder: az, date (optional), thema, titel, kern, praxis, themen (slugs).",
+  "stand": "Dezember 2026",
+  "items": [
+    {
+      "az": "BGE 132 III 115",
+      "thema": "Kündigung und Kündigungsschutz",
+      "titel": "Alterskündigung nach 44 Dienstjahren",
+      "kern": "Die Kündigung eines 63-jährigen Arbeitnehmers nach 44 Dienstjahren, kurz vor der Pensionierung und ohne zureichende Gründe, ist missbräuchlich. Gegenüber älteren, langjährigen Mitarbeitenden besteht eine erhöhte Fürsorgepflicht.",
+      "praxis": "Ältere langjährige Mitarbeitende frühzeitig informieren, anhören und mildere Lösungen prüfen, bevor gekündigt wird; das Vorgehen dokumentieren.",
+      "themen": [
+        "kuendigung",
+        "missbraeuchliche-kuendigung",
+        "kuendigung-aeltere-mitarbeitende"
+      ]
+    },
+    {
+      "az": "BGE 125 III 70",
+      "thema": "Kündigung und Kündigungsschutz",
+      "titel": "Kündigung in Konfliktsituationen",
+      "kern": "Mobbing macht eine Kündigung nicht ohne Weiteres missbräuchlich. Eine Störung des Betriebsklimas rechtfertigt eine Kündigung wegen persönlicher Eigenschaften aber nur, wenn der Arbeitgeber vorher alle zumutbaren Massnahmen ergriffen hat, um die Lage zu entspannen.",
+      "praxis": "Bei Konflikten zuerst Gespräche, Mediation, klare Zuständigkeiten oder Versetzung prüfen und dokumentieren; erst danach kündigen.",
+      "themen": [
+        "kuendigung",
+        "missbraeuchliche-kuendigung"
+      ]
+    },
+    {
+      "az": "BGE 132 III 257",
+      "thema": "Kündigung und Kündigungsschutz",
+      "titel": "Kündigung wegen Rauchallergie",
+      "kern": "Die Kündigung einer Arbeitnehmerin wegen ihrer Rauchallergie ist missbräuchlich, wenn der Arbeitgeber nicht das zum Schutz der Gesundheit billigerweise Zumutbare unternommen hat.",
+      "praxis": "Gesundheitsbedingte Probleme am Arbeitsplatz erst mit Schutzmassnahmen angehen; eine Kündigung wegen der Folgen eigener Versäumnisse ist riskant.",
+      "themen": [
+        "kuendigung",
+        "missbraeuchliche-kuendigung"
+      ]
+    },
+    {
+      "az": "BGE 125 III 277",
+      "thema": "Kündigung und Kündigungsschutz",
+      "titel": "Kündigung wegen Streikteilnahme",
+      "kern": "Bildet die Teilnahme an einem rechtmässigen Streik das ausschlaggebende Motiv für die Kündigung, ist diese missbräuchlich.",
+      "praxis": "Bei Arbeitskämpfen keine Kündigungen wegen Streikbeteiligung aussprechen; die Rechtmässigkeit eines Streiks rechtlich prüfen lassen.",
+      "themen": [
+        "kuendigung",
+        "missbraeuchliche-kuendigung"
+      ]
+    },
+    {
+      "az": "BGE 123 III 246",
+      "thema": "Kündigung und Kündigungsschutz",
+      "titel": "Änderungskündigung",
+      "kern": "Das Bundesgericht befasst sich mit der Änderungskündigung und den Folgen missbräuchlicher Kündigungen. Nach der Rechtsprechung kann eine Änderungskündigung missbräuchlich sein, wenn mit ihr eine unbillige Vertragsänderung durchgesetzt werden soll.",
+      "praxis": "Vertragsänderungen sachlich begründen, die Kündigungsfrist einhalten und Verschlechterungen erst nach deren Ablauf wirksam werden lassen.",
+      "themen": [
+        "kuendigung",
+        "missbraeuchliche-kuendigung",
+        "aenderungskuendigung"
+      ]
+    },
+    {
+      "az": "BGE 142 III 579",
+      "thema": "Fristlose Kündigung",
+      "titel": "Nur schwere Verfehlungen oder Wiederholung nach Verwarnung",
+      "kern": "Eine fristlose Kündigung ist nur bei besonders schweren Verfehlungen gerechtfertigt. Weniger schwere Verfehlungen rechtfertigen sie erst, wenn sie trotz Verwarnung wiederholt werden.",
+      "praxis": "Bei weniger gravierenden Pflichtverletzungen zuerst schriftlich verwarnen und Konsequenzen androhen.",
+      "themen": [
+        "fristlose-kuendigung"
+      ]
+    },
+    {
+      "az": "BGE 130 III 28",
+      "thema": "Fristlose Kündigung",
+      "titel": "Heimliche Umleitung von E-Mails, rasches Handeln",
+      "kern": "Die fristlose Entlassung eines Arbeitnehmers, der ohne Wissen seines Vorgesetzten dessen gesamte E-Mails in sein eigenes Postfach umgeleitet hatte, war gerechtfertigt. Der Entscheid hält zudem fest, dass der Kündigende nach Kenntnis des Grundes rasch handeln muss.",
+      "praxis": "Nach Kenntnis eines wichtigen Grundes innert weniger Arbeitstage entscheiden; in der Praxis gelten meist zwei bis drei Arbeitstage.",
+      "themen": [
+        "fristlose-kuendigung"
+      ]
+    },
+    {
+      "az": "BGE 138 I 113",
+      "thema": "Fristlose Kündigung",
+      "titel": "Verdacht unverzüglich abklären",
+      "kern": "Liegt ein konkreter Verdacht vor, müssen die nötigen Abklärungen unverzüglich veranlasst werden. Wer damit zuwartet, verwirkt das Recht zur fristlosen Kündigung. Der Entscheid betrifft ein öffentlich-rechtliches Arbeitsverhältnis, wird aber auch im Privatrecht herangezogen.",
+      "praxis": "Bei Verdacht sofort eine faire interne Abklärung mit Anhörung der betroffenen Person starten und den Zeitablauf dokumentieren.",
+      "themen": [
+        "fristlose-kuendigung"
+      ]
+    },
+    {
+      "az": "BGE 129 III 276",
+      "thema": "Lohn, Bonus und Gratifikation",
+      "titel": "Gratifikation oder Lohn",
+      "kern": "Eine Gratifikation hängt in einem gewissen Mass vom Willen des Arbeitgebers ab. Wird sie regelmässig ausgerichtet, kann ein Vorbehalt der Freiwilligkeit bei langjähriger Wiederholung zur blossen Floskel werden. Der Entscheid äussert sich auch zur Gleichbehandlung.",
+      "praxis": "Freiwilligkeitsvorbehalte nicht nur formelhaft wiederholen, sondern Höhe und Ausrichtung tatsächlich variieren lassen.",
+      "themen": [
+        "dreizehnter-monatslohn-bonus"
+      ]
+    },
+    {
+      "az": "BGE 139 III 155",
+      "thema": "Lohn, Bonus und Gratifikation",
+      "titel": "Akzessorietät der Gratifikation",
+      "kern": "Eine Gratifikation darf neben dem Lohn nur zweitrangige Bedeutung haben. Ist sie im Verhältnis zum Lohn zu hoch, gilt sie ganz oder teilweise als geschuldeter Lohn.",
+      "praxis": "Bei tiefen und mittleren Einkommen darauf achten, dass ein freiwilliger Bonus deutlich kleiner bleibt als der Fixlohn.",
+      "themen": [
+        "dreizehnter-monatslohn-bonus"
+      ]
+    },
+    {
+      "az": "BGE 141 III 407",
+      "thema": "Lohn, Bonus und Gratifikation",
+      "titel": "Bonus bei sehr hohem Einkommen",
+      "kern": "Erreicht die jährliche Gesamtvergütung mindestens den fünffachen Medianlohn der Privatwirtschaft, gilt ein ins Ermessen des Arbeitgebers gestellter Bonus als Gratifikation; die Akzessorietät wird dann nicht geprüft.",
+      "praxis": "Bei Topverdienenden ist ein klar freiwillig ausgestalteter Bonus als Gratifikation zulässig; Vertragswortlaut sorgfältig formulieren.",
+      "themen": [
+        "dreizehnter-monatslohn-bonus"
+      ]
+    },
+    {
+      "az": "BGE 142 III 456",
+      "thema": "Lohn, Bonus und Gratifikation",
+      "titel": "Massgebendes Einkommen",
+      "kern": "Für die Frage, ob ein sehr hohes Einkommen vorliegt, ist das tatsächliche Entgelt massgebend, in der Regel das während eines Jahres erzielte Einkommen.",
+      "praxis": "Für die Abgrenzung das effektiv ausbezahlte Jahreseinkommen heranziehen, nicht nur den vertraglichen Fixlohn.",
+      "themen": [
+        "dreizehnter-monatslohn-bonus"
+      ]
+    },
+    {
+      "az": "BGE 138 III 67",
+      "thema": "Konkurrenzverbot und Treuepflicht",
+      "titel": "Konkurrenzverbot bei persönlicher Kundenbindung",
+      "kern": "Ein auf den Einblick in den Kundenkreis gestütztes Konkurrenzverbot ist unverbindlich, wenn die Kunden vor allem die persönlichen Fähigkeiten des Arbeitnehmers schätzen, wie im beurteilten Fall eines Coachs. Die Treuepflicht endet mit dem Arbeitsverhältnis; der Entscheid umschreibt zudem den Begriff des Geschäftsgeheimnisses.",
+      "praxis": "Konkurrenzverbote nur dort vereinbaren, wo Kunden an das Unternehmen und nicht an die Person gebunden sind; Geltungsbereich eng fassen.",
+      "themen": [
+        "konkurrenzverbot"
+      ]
+    },
+    {
+      "az": "BGE 123 III 469",
+      "thema": "Arbeitszeit, Ferien und Freistellung",
+      "titel": "Gleitzeitguthaben sind keine Überstunden",
+      "kern": "Ein Gleitzeitüberhang ist grundsätzlich mit Freizeit zu kompensieren und gilt nicht automatisch als entschädigungspflichtige Überstunde.",
+      "praxis": "Gleitzeitreglement mit Obergrenzen und Kompensationsregeln versehen und Saldi vor dem Austritt abbauen lassen.",
+      "themen": [
+        "ueberstunden-ueberzeit",
+        "arbeitszeiterfassung"
+      ]
+    },
+    {
+      "az": "BGE 128 III 271",
+      "thema": "Arbeitszeit, Ferien und Freistellung",
+      "titel": "Beweis von Überstunden, Ferien bei Freistellung",
+      "kern": "Der Entscheid betrifft Ferien- und Freitageansprüche bei Freistellung sowie den Beweis von Überstunden. Lässt sich deren Umfang nicht genau beziffern, ist eine Schätzung in analoger Anwendung von Art. 42 Abs. 2 OR möglich.",
+      "praxis": "Arbeitszeit sauber erfassen; ohne Zeiterfassung riskiert der Arbeitgeber, dass das Gericht Überstunden schätzt.",
+      "themen": [
+        "ueberstunden-ueberzeit",
+        "freistellung",
+        "ferien"
+      ]
+    },
+    {
+      "az": "BGE 136 III 94",
+      "thema": "Arbeitszeit, Ferien und Freistellung",
+      "titel": "Verjährung des Ferienanspruchs",
+      "kern": "Der Anspruch auf Ferien bzw. deren Abgeltung verjährt nach fünf Jahren.",
+      "praxis": "Ferienguthaben laufend abbauen lassen und Saldi transparent führen; alte Guthaben können noch Jahre später geltend gemacht werden.",
+      "themen": [
+        "ferien"
+      ]
+    },
+    {
+      "az": "BGer 1C_595/2023",
+      "date": "2024-03-26",
+      "thema": "Krankheit und Sperrfristen",
+      "titel": "Keine Sperrfrist bei arbeitsplatzbezogener Arbeitsunfähigkeit",
+      "kern": "Ist eine Person nur für ihren konkreten Arbeitsplatz arbeitsunfähig, etwa wegen eines Konflikts, könnte sie aber eine neue Stelle antreten, löst das keine Sperrfrist nach Art. 336c OR aus. Dass die Arbeitsunfähigkeit nur arbeitsplatzbezogen ist, muss der Arbeitgeber nachweisen.",
+      "praxis": "Bei Arbeitsunfähigkeit im Konflikt beim Arzt nachfragen lassen, ob sie nur den aktuellen Arbeitsplatz betrifft, und bei Zweifeln einen Vertrauensarzt beiziehen. Das Ergebnis schriftlich festhalten, bevor gekündigt wird.",
+      "themen": [
+        "sperrfristen",
+        "arztzeugnis",
+        "unterschied-sperrfrist-kuendigungsfrist"
+      ]
+    },
+    {
+      "az": "BGer 4A_549/2024",
+      "date": "2025-08-04",
+      "thema": "Krankheit und Sperrfristen",
+      "titel": "Mehrere Krankheiten, mehrere Sperrfristen",
+      "kern": "Eine Krankheit ist neu und löst eine eigene Sperrfrist aus, wenn sie keinen Zusammenhang mit einer früheren Erkrankung hat. Ein Rückfall derselben Krankheit startet dagegen keine neue Sperrfrist.",
+      "praxis": "Bei wiederholten Absenzen klären, ob es sich um dieselbe oder eine neue Krankheit handelt, und die Sperrfristen getrennt berechnen.",
+      "themen": [
+        "sperrfristen",
+        "lohnfortzahlung-krankheit"
+      ]
+    },
+    {
+      "az": "BGE 136 III 510",
+      "date": "2010-09-06",
+      "thema": "Arbeitszeugnis",
+      "titel": "Krankheit im Arbeitszeugnis",
+      "kern": "Ein Arbeitszeugnis muss wahr und vollständig sein. Eine längere krankheitsbedingte Absenz darf erwähnt werden, wenn sie im Verhältnis zur Dauer der Anstellung so stark ins Gewicht fällt, dass sonst ein falscher Eindruck über die erworbene Berufserfahrung entstünde. Geheilte Krankheiten ohne Einfluss auf Leistung und Verhalten gehören nicht ins Zeugnis.",
+      "praxis": "Absenzen nur erwähnen, wenn sie im Verhältnis zur Anstellungsdauer erheblich sind, und dann neutral formulieren, ohne Diagnose.",
+      "themen": [
+        "arbeitszeugnis",
+        "unterschied-arbeitszeugnis-arbeitsbestaetigung"
+      ]
+    },
+    {
+      "az": "BGE 130 II 425",
+      "thema": "Persönlichkeitsschutz und Überwachung",
+      "titel": "GPS-Überwachung von Geschäftsfahrzeugen",
+      "kern": "Art. 26 ArGV 3 verbietet nicht jede technische Überwachung. Ein GPS-System kann zulässig sein, wenn es aus anderen Gründen nötig ist, etwa für Organisation oder Sicherheit, und verhältnismässig eingesetzt wird. Eine Ortung ausserhalb der Arbeitszeit greift schwer in die Privatsphäre ein und kommt einer Ausspionierung gleich.",
+      "praxis": "Zweck der Ortung festlegen, Mitarbeitende vorgängig informieren, die Ortung auf die Arbeitszeit beschränken und die Regeln in einem Reglement festhalten.",
+      "themen": [
+        "datenschutz-arbeitsverhaeltnis"
+      ]
+    },
+    {
+      "az": "BGE 139 II 7",
+      "date": "2013-01-17",
+      "thema": "Persönlichkeitsschutz und Überwachung",
+      "titel": "Spionageprogramm auf dem Arbeitscomputer",
+      "kern": "Ein Arbeitgeber liess heimlich ein Überwachungsprogramm auf dem Computer eines Mitarbeiters laufen, um die private Nutzung von Internet und E-Mail zu belegen. Das war eine unzulässige Verhaltensüberwachung. Die so gewonnenen Beweise durften nicht verwertet werden, und die darauf gestützte Kündigung war ungültig.",
+      "praxis": "Private Nutzung in einem Reglement regeln. Bei Verdacht zuerst anonymisierte oder pseudonymisierte Auswertungen machen und die Mitarbeitenden informieren, statt heimlich zu überwachen.",
+      "themen": [
+        "datenschutz-arbeitsverhaeltnis",
+        "homeoffice"
+      ]
+    },
+    {
+      "az": "BGE 130 III 145",
+      "thema": "Lohn, Bonus und Gratifikation",
+      "titel": "Lohngleichheit: Vergleich mit Vorgänger und Nachfolger",
+      "kern": "Eine Lohndiskriminierung kann auch durch den Vergleich mit dem Vorgänger oder Nachfolger auf derselben Stelle glaubhaft gemacht werden. Dann muss der Arbeitgeber beweisen, dass der Unterschied sachlich gerechtfertigt ist, etwa durch Ausbildung, Dienstalter, Qualifikation, Erfahrung, Aufgabenbereich oder Leistung (Art. 6 GlG).",
+      "praxis": "Lohnentscheide bei jeder Anstellung mit objektiven Kriterien begründen und dokumentieren, auch bei Nachfolgeregelungen.",
+      "themen": [
+        "lohngleichheit"
+      ]
+    },
+    {
+      "az": "BGE 124 III 249",
+      "thema": "Arbeitszeit, Ferien und Freistellung",
+      "titel": "Bereitschaftsdienst muss entschädigt werden",
+      "kern": "Wer im Betrieb auf Arbeit wartet, leistet normale Arbeitszeit. Auch Bereitschaftsdienst ausserhalb des Betriebs ist zu entschädigen, aber nicht zwingend gleich hoch wie die eigentliche Arbeit. Fehlt eine Vereinbarung, schuldet der Arbeitgeber die übliche Entschädigung.",
+      "praxis": "Pikett- und Bereitschaftsdienst im Vertrag oder Reglement klar regeln: Erreichbarkeit, Reaktionszeit und Höhe der Entschädigung.",
+      "themen": [
+        "ueberstunden-ueberzeit",
+        "arbeitszeiterfassung"
+      ]
+    },
+    {
+      "az": "BGE 118 II 58",
+      "thema": "Kündigung und Kündigungsschutz",
+      "titel": "Aufhebungsvertrag statt Kündigung",
+      "kern": "Die Sperrfristen nach Art. 336c OR gelten nur für Kündigungen durch den Arbeitgeber, nicht für einen Aufhebungsvertrag. Weil Arbeitnehmende auf zwingende Ansprüche nicht verzichten können (Art. 341 OR), ist ein Aufhebungsvertrag aber nur gültig, wenn beide Seiten angemessene Zugeständnisse machen.",
+      "praxis": "Aufhebungsverträge nicht als Umweg um Sperrfristen nutzen. Echte Gegenleistungen vereinbaren, etwa eine Entschädigung oder Outplacement, und der Person Bedenkzeit geben.",
+      "themen": [
+        "aufhebungsvertrag",
+        "unterschied-kuendigung-aufhebungsvertrag"
+      ]
+    },
+    {
+      "az": "BGE 123 III 176",
+      "date": "1997-04-21",
+      "thema": "Massenentlassung",
+      "titel": "Konsultation vor dem Entscheid",
+      "kern": "Bei einer Massenentlassung muss der Arbeitgeber die Konsultation der Arbeitnehmenden so früh einleiten, dass sie abgeschlossen ist, bevor er endgültig entscheidet. Die Arbeitnehmenden brauchen genug Zeit für Abklärungen und Vorschläge. Die Regeln gelten auch bei einer Nachlassliquidation, und Verbände können klagen.",
+      "praxis": "Konsultation starten, solange der Entscheid noch offen ist, eine angemessene Frist setzen und Vorschläge der Belegschaft schriftlich beantworten.",
+      "themen": [
+        "massenentlassung"
+      ]
+    }
+  ]
+}

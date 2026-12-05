@@ -411,11 +411,11 @@ JOBS_ON = JOBS_N >= JOBS_MIN
 
 # Seiten (Hauptmenü-Bereiche), auf denen die Rubrikenleiste nicht erscheint,
 # damit sie nicht wie ein Untermenü dieser Bereiche wirkt.
-NO_CATS_BAR = {"aenderungen", "rechner", "praxis", "karriere", "newsletter", "ueber"}
+NO_CATS_BAR = {"aenderungen", "rechner", "praxis", "urteile", "karriere", "newsletter", "ueber"}
 
 
 FOOT_LINKS = [("thema/index.html", "Themen"), ("praxis/index.html", "Praxisfragen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
-              ("vorlagen/index.html", "Vorlagen"), ("leitentscheide.html", "Leitentscheide"), ("feiertage.html", "Feiertage"), ("familienzulagen.html", "Familienzulagen"),
+              ("vorlagen/index.html", "Vorlagen"), ("urteile/index.html", "Urteile"), ("feiertage.html", "Feiertage"), ("familienzulagen.html", "Familienzulagen"),
               ("karriere.html", "Karriere im HR")] + ([("stellen.html", "HR-Jobs")] if JOBS_ON else []) + [("weiterbildung.html", "HR-Weiterbildung"), ("ausbildung.html", "HR-Studium")] + \
              [("suche.html", "Suche"), ("feed.xml", "RSS-Feed"), ("ueber.html", "Über"), ("redaktion.html", "Redaktion")] + ([("unterstuetzen.html", "Unterstützen")] if SUPPORT_URL else []) + \
              ([("impressum.html", "Impressum"), ("datenschutz.html", "Datenschutz")] if HAS_PUBLISHER else [])
@@ -482,6 +482,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
       {nav("news.html", "News", "news")}
       {nav("aenderungen.html", "Das ändert sich", "aenderungen")}
       {nav("rechner/index.html", "Rechner", "rechner")}
+      {nav("urteile/index.html", "Urteile", "urteile")}
       {nav("karriere.html", "Karriere", "karriere")}
       {nav("newsletter.html", "Newsletter", "newsletter", "cta")}
       <button type="button" class="icon-link theme-toggle" id="theme-toggle" aria-label="Dunkel- oder Hellmodus umschalten" title="Hell/Dunkel umschalten"><span class="t-moon">{MOON}</span><span class="t-sun">{SUN}</span></button>
@@ -824,7 +825,7 @@ def build_home():
   <div class="hf-nl"><div><h3>Der Newsletter</h3><p>Jede Woche die wichtigsten HR-News, nur zu den Themen, die Sie wählen. Kostenlos, jederzeit abbestellbar.</p></div><a class="btn" href="newsletter.html">Jetzt abonnieren</a></div>
   <div class="home-about"><h2>Über HR Radar</h2>
   <p>{e(SITE_NAME)} ist eine unabhängige Plattform für HR in der Schweiz. Die <a href="news.html">HR-News</a> bündeln täglich die wichtigsten Neuigkeiten für HR-Leitende, HR-Fachleute und Legal-Verantwortliche in der Schweiz: neue <a href="rubrik/arbeitsrecht.html">Urteile zum Arbeitsrecht</a> vom Bundesgericht und von kantonalen Gerichten, <a href="rubrik/gesetze.html">Gesetzesänderungen</a> und Vernehmlassungen, <a href="rubrik/lohn.html">Lohn, AHV und Pensionskasse</a>, den <a href="rubrik/arbeitsmarkt.html">Schweizer Arbeitsmarkt</a>, <a href="rubrik/gesundheit.html">Gesundheit am Arbeitsplatz</a>, <a href="rubrik/digital.html">HR-Tech und KI</a> sowie <a href="rubrik/legal.html">Rechtsänderungen für Unternehmen</a>. Jeder Beitrag fasst öffentliche Quellen wie Medienmitteilungen von Bund und Kantonen, Urteile, Studien und Medienberichte in eigenen Worten zusammen, verlinkt die Quellen und sagt, was die Neuigkeit für die HR-Praxis bedeutet.</p>
-  <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Brutto-Netto-Lohn, Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien, <a href="thema/index.html">Themenseiten von A bis Z</a>, wöchentliche <a href="praxis/index.html">Praxisfragen</a>, <a href="hintergrund.html">Hintergrundartikel</a>, Informationen zu <a href="karriere.html">Jobs, Weiterbildung und Studium im HR</a> sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
+  <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Brutto-Netto-Lohn, Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien, <a href="thema/index.html">Themenseiten von A bis Z</a>, wöchentliche <a href="praxis/index.html">Praxisfragen</a>, eine Sammlung der wichtigsten <a href="urteile/index.html">Bundesgerichtsurteile</a>, <a href="hintergrund.html">Hintergrundartikel</a>, Informationen zu <a href="karriere.html">Jobs, Weiterbildung und Studium im HR</a> sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
 </div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
            "description": DEFAULT_DESC, "publisher": PUBLISHER_LD},
@@ -1697,6 +1698,7 @@ def theme_articles(t):
 def build_themes():
     up = "../"
     import tools
+    import urteile
     calc = {r[0]: r for r in tools.RECHNER}
     cards = ""
     for t in THEMEN:
@@ -1753,6 +1755,7 @@ def build_themes():
   {f'<p class="refs-label">Rechtsgrundlagen</p><div class="refs">{refs}</div>' if refs else ''}
   {f'<h2>Häufige Fragen</h2><div class="faq">{faq}</div>' if faq else ''}
   {f'<h2>Passender Rechner</h2><div class="tool-grid">{tools_html}</div>' if tools_html else ''}
+  {urteile.theme_block(sys.modules[__name__], t["slug"], "" if root else up)}
   <p class="theme-note">Ohne Gewähr. Allgemeine Information, keine Rechtsberatung. Massgebend sind Gesetz, Vertrag, GAV und die Umstände des Einzelfalls. Stand: {d_short(DATA['updated'])}.</p>
   {nl_inline(up, "Änderungen zu diesem Thema nicht verpassen", "Jeden Dienstag die neuen Urteile, Gesetzesänderungen und Fristen für HR, kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}
 </div>
@@ -1806,7 +1809,7 @@ def build_themes():
   <div><span class="hand">Wissen kompakt</span><h1>Themen für HR und Legal</h1><p class="lead">Die Grundlagen zu den wichtigsten Fragen aus dem Alltag von HR- und Legal-Verantwortlichen, mit häufigen Fragen, Rechnern und allen aktuellen Beiträgen zum Thema.</p></div>
 </div></section>
 <section class="block"><div class="wrap"><h2 class="sr-only">Alle Themen</h2><div class="tool-grid">{cards}</div>
-<p class="theme-note">Praktische Hilfen: <a href="{up}vorlagen/index.html">Mustervorlagen als Word und PDF</a> · <a href="{up}leitentscheide.html">Leitentscheide des Bundesgerichts</a> · <a href="{up}feiertage.html">Feiertage nach Kanton</a> · <a href="{up}familienzulagen.html">Familienzulagen nach Kanton</a></p></div></section>"""
+<p class="theme-note">Praktische Hilfen: <a href="{up}vorlagen/index.html">Mustervorlagen als Word und PDF</a> · <a href="{up}urteile/index.html">Urteile des Bundesgerichts</a> · <a href="{up}feiertage.html">Feiertage nach Kanton</a> · <a href="{up}familienzulagen.html">Familienzulagen nach Kanton</a></p></div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Themen für HR und Legal", "url": SITE_URL + "thema/", "inLanguage": "de-CH"},
           breadcrumb([("Aktuell", SITE_URL), ("Themen", SITE_URL + "thema/")])]
     write("thema/index.html", layout("Themen: Arbeitsrecht, Lohn und Legal kompakt erklärt", body, 1,
@@ -1932,7 +1935,7 @@ def check():
 def main():
     check()
     check_contrast()
-    for d in ("artikel", "rubrik", "thema", "feeds", "meldungen", "ausgaben", "woche", "rechner", "praxis", "vorschau", "vorlagen", os.path.join("newsletter", "archiv")):
+    for d in ("artikel", "rubrik", "thema", "feeds", "meldungen", "ausgaben", "woche", "rechner", "praxis", "urteile", "vorschau", "vorlagen", os.path.join("newsletter", "archiv")):
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
     build_home()
     build_news()
@@ -1962,6 +1965,8 @@ def main():
     build_praxis()
     import wissen
     wissen.build_all(sys.modules[__name__])
+    import urteile
+    urteile.build(sys.modules[__name__])
     build_404()
     build_sitemap()
     print(f"OK: {len(DATA['articles'])} Artikel in {len(CATS)} Rubriken, {drafts} Entwürfe")
