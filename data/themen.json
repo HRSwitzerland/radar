@@ -2716,9 +2716,19 @@
               "u": "https://www.fhnw.ch/de/weiterbildung/wirtschaft/personalassistenten"
             },
             {
+              "t": "fswi Fachschule für Wirtschaft und Informatik",
+              "d": "Winterthur, ein Semester",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/fswi-fachschule-fuer-wirtschaft-informatik/hr-assistent-in-hrse"
+            },
+            {
               "t": "GET Kaderschule Zug",
               "d": "online, rund 5 Monate",
               "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/get-kaderschule-zug/hr-assistent-in-hrse"
+            },
+            {
+              "t": "IFA – ipso! Bildung",
+              "d": "ein Semester, auch als Fernstudium",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/ifa-ipso-bildung/hr-assistent-in-hrse"
             },
             {
               "t": "IFAGE Genève",
@@ -2736,9 +2746,24 @@
               "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-luzern-berufsakademie/hr-assistent-in"
             },
             {
+              "t": "kv pro",
+              "d": "Basel, Präsenzunterricht",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-pro/hr-assistent-in"
+            },
+            {
               "t": "Lernwerkstatt Olten",
               "d": "100 % online, gemeinsames Angebot mit dem ZbW St. Gallen",
               "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/lernwerkstatt-olten/hr-assistent-in-hrse"
+            },
+            {
+              "t": "Minerva Basel",
+              "d": "Lehrgang HR-Assistent/in VSH; laut Anbieter nötig für die Zulassung zur Berufsprüfung",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/minerva-basel/hr-assistent-in-vsh"
+            },
+            {
+              "t": "MKS AG",
+              "d": "ein Semester, berufsbegleitend",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/mks-ag/hr-assistent-in-hrse"
             },
             {
               "t": "NBW Bern",
@@ -2803,6 +2828,16 @@
           "p": "Vorbereitungslehrgänge auf die Berufsprüfung von HRSE, meist für die Fachrichtung A (betriebliches HRM); einzelne Schulen bieten auch die Fachrichtung C (private Personalvermittlung) an. Auswahl in alphabetischer Reihenfolge, ohne Wertung und ohne Gewähr; viele Schulen bieten den Lehrgang an mehreren Standorten und online an. Die vollständige, laufend aktualisierte Liste aller Anbieter findet sich auf berufsberatung.ch.",
           "items": [
             {
+              "t": "Art of Formation – Weiterbildung WBA",
+              "d": "mehrere Standorte und geführter Online-Unterricht",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/weiterbildung-wba-ag/hr-fachmann-frau-bp"
+            },
+            {
+              "t": "BBS/BVS Business School Zürich",
+              "d": "Zürich, alle drei Fachrichtungen",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/bbs-bvs-business-school-zuerich/hr-fachmann-frau-bp"
+            },
+            {
               "t": "BVS Business-School Bern",
               "d": "Bern",
               "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/bvs-business-school-bern/hr-fachmann-frau-bp"
@@ -2833,6 +2868,11 @@
               "u": "https://www.fhnw.ch/de/weiterbildung/wirtschaft/vorbereitung-hr-fachperson"
             },
             {
+              "t": "fswi Fachschule für Wirtschaft und Informatik",
+              "d": "online",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/fswi-fachschule-fuer-wirtschaft-und-informatik/hr-fachmann-frau-bp"
+            },
+            {
               "t": "Handelsschule KV Aarau",
               "d": "Aarau, Fachrichtungen A und C",
               "u": "https://www.hkvaarau.ch"
@@ -2858,6 +2898,11 @@
               "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-luzern-berufsakademie/hr-fachmann-frau"
             },
             {
+              "t": "kv pro",
+              "d": "Basel, Fachrichtung A; Präsenz (3 Semester) oder 70 % online (2 Semester)",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-pro/hr-fachmann-frau-bp"
+            },
+            {
               "t": "Lernwerkstatt Olten",
               "d": "an vielen Standorten und online",
               "u": "https://www.lernwerkstatt.ch"
@@ -2876,6 +2921,21 @@
               "t": "SIMAKOM Managementschule",
               "d": "Luzern",
               "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/simakom-managementschule/hr-fachmann-frau-mit-eidg-fachausweis"
+            },
+            {
+              "t": "SWS Schulen für Wirtschaft und Sprachen",
+              "d": "in drei Stufen, inklusive HR-Assistent/in HRSE",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/sws-schulen-fuer-wirtschaft-sprachen/hr-fachmann-frau-bp"
+            },
+            {
+              "t": "Wirtschaftsschule KV Winterthur",
+              "d": "Winterthur, Präsenzunterricht, rund 15 Monate",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/wirtschaftsschule-kv-winterthur/hr-fachmann-frau-bp"
+            },
+            {
+              "t": "Wirtschaftsschule Thun",
+              "d": "gemeinsames Angebot mit der WKS KV Bildung",
+              "u": "https://www.berufsberatung.ch/dyn/show/2886?id=8740"
             },
             {
               "t": "WKS KV Bildung",
@@ -2954,6 +3014,11 @@
               "t": "GET Kaderschule Winterthur",
               "d": "modular aufgebaut, deckt die gesamte Prüfungsvorbereitung ab",
               "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/get-kaderschule-winterthur/leiter-in-human-resources-hfp"
+            },
+            {
+              "t": "GET Kaderschule Zug",
+              "d": "Zug, mit Abschluss auch als Professional Master in Human Resources",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/get-kaderschule-zug/leiter-leiterin-human-resources"
             },
             {
               "t": "IFAGE Genève und CVPC Sion",
