@@ -2701,6 +2701,16 @@
               "u": "https://www.berufsberatung.ch/dyn/show/2886?id=11628"
             },
             {
+              "t": "BVS Business-School Bern",
+              "d": "Bern, Blended Learning",
+              "u": "https://www.orientation.ch/fr/de/aus-weiterbildungen/bvs-business-school-bern/hr-assistent-in-hrse"
+            },
+            {
+              "t": "Feusi Bildungszentrum",
+              "d": "Bern und Solothurn; Lehrgang HR-Assistent/in VSH, die bestandene Zertifikatsprüfung gilt als Zulassung zur Berufsprüfung",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/feusi-bildungszentrum-bern/hr-assistent-in-vsh"
+            },
+            {
               "t": "FHNW Hochschule für Wirtschaft",
               "d": "Vorbereitungskurs am Campus Olten",
               "u": "https://www.fhnw.ch/de/weiterbildung/wirtschaft/personalassistenten"
@@ -2729,6 +2739,16 @@
               "t": "Lernwerkstatt Olten",
               "d": "100 % online, gemeinsames Angebot mit dem ZbW St. Gallen",
               "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/lernwerkstatt-olten/hr-assistent-in-hrse"
+            },
+            {
+              "t": "NBW Bern",
+              "d": "Urtenen-Schönbühl, Blended Learning, mit HRSE-Anerkennung",
+              "u": "https://www.berufsberatung.ch/dyn/show/2886?id=6526"
+            },
+            {
+              "t": "NBW Zürich",
+              "d": "Zürich, auch als Intensivkurs",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/nbw-zuerich/hr-assistent-in-intensivkurs"
             },
             {
               "t": "SIMAKOM Managementschule",
@@ -2783,9 +2803,19 @@
           "p": "Vorbereitungslehrgänge auf die Berufsprüfung von HRSE, meist für die Fachrichtung A (betriebliches HRM); einzelne Schulen bieten auch die Fachrichtung C (private Personalvermittlung) an. Auswahl in alphabetischer Reihenfolge, ohne Wertung und ohne Gewähr; viele Schulen bieten den Lehrgang an mehreren Standorten und online an. Die vollständige, laufend aktualisierte Liste aller Anbieter findet sich auf berufsberatung.ch.",
           "items": [
             {
+              "t": "BVS Business-School Bern",
+              "d": "Bern",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/bvs-business-school-bern/hr-fachmann-frau-bp"
+            },
+            {
               "t": "BVS Business-School Luzern",
               "d": "Luzern",
               "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/bvs-business-school-luzern/hr-fachmann-frau"
+            },
+            {
+              "t": "EBZ Erwachsenenbildungszentrum Olten",
+              "d": "Blended Learning",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/erwachsenenbildungszentrum-ebz-olten/hr-fachmann-frau-bp"
             },
             {
               "t": "eFachausweis",
@@ -2793,9 +2823,9 @@
               "u": "https://www.efachausweis.ch"
             },
             {
-              "t": "EBZ Erwachsenenbildungszentrum Olten",
-              "d": "Blended Learning",
-              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/erwachsenenbildungszentrum-ebz-olten/hr-fachmann-frau-bp"
+              "t": "Feusi Bildungszentrum",
+              "d": "Bern und Solothurn, Blended Learning",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/feusi-bildungszentrum-bern/hr-fachmann-frau-bp"
             },
             {
               "t": "FHNW Hochschule für Wirtschaft",
@@ -2813,6 +2843,11 @@
               "u": "https://www.orientation.ch/fr/formations/ifage-fondation-pour-la-formation-des-adultes-a-geneve/specialiste-rh-option-a-gestion"
             },
             {
+              "t": "KAIROS Academy of Art and Science",
+              "d": "online",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kairos-academy-of-art-and-science/hr-fachmann-frau-bp"
+            },
+            {
               "t": "KV Business School Zürich",
               "d": "Zürich, Präsenz oder Blended Learning, zwei Semester",
               "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-business-school-zuerich/hr-fachmann-frau-bp"
@@ -2826,6 +2861,16 @@
               "t": "Lernwerkstatt Olten",
               "d": "an vielen Standorten und online",
               "u": "https://www.lernwerkstatt.ch"
+            },
+            {
+              "t": "NBW Bern",
+              "d": "Urtenen-Schönbühl, Blended Learning",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/nbw-bern/hr-fachmann-frau-bp"
+            },
+            {
+              "t": "NBW Zürich",
+              "d": "Zürich, alle drei Fachrichtungen A, B und C",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/nbw-zuerich/hr-fachmann-frau-bp"
             },
             {
               "t": "SIMAKOM Managementschule",
@@ -2929,6 +2974,11 @@
               "t": "NBW Zürich",
               "d": "Zürich, zwei Semester, Präsenz und Online gleichzeitig",
               "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/nbw-zuerich/leiter-in-human-resources-hfp"
+            },
+            {
+              "t": "SIB Schweizerisches Institut für Betriebsökonomie",
+              "d": "Alternative: Dipl. HR-Leiter/in NDS HF, ein Nachdiplomstudium der höheren Fachschule (kein eidg. Diplom), zwei Semester, Blended Learning",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/sib-schweizerisches-institut-fuer-betriebsoekonomie/hr-leiter-in-nds-hf"
             }
           ]
         },
