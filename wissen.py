@@ -96,11 +96,11 @@ def build_vorlagen():
         cards += f'<a class="tool-card" href="{v["slug"]}.html" style="{B.cat_style("praxis")}"><span class="mini-ico" aria-hidden="true">{B.ICONS["praxis"]}</span><h3>{B.e(v["title"])}</h3><p>{B.e(v["description"])}</p><span class="more">Word und PDF</span></a>'
     def tc(href, k, h, p, more):
         return f'<a class="tool-card" href="{href}" style="{B.cat_style(k)}"><span class="mini-ico" aria-hidden="true">{B.ICONS[k]}</span><h3>{B.e(h)}</h3><p>{B.e(p)}</p><span class="more">{more}</span></a>'
-    extra = (tc(f"{up}urteile/index.html", "arbeitsrecht", "Urteile des Bundesgerichts", "Die wichtigsten Bundesgerichtsurteile zum Arbeitsrecht nach Thema, mit Praxistipp.", "Öffnen")
+    extra = (tc(f"{up}urteile/index.html", "arbeitsrecht", "Urteile zum Arbeitsrecht", "Wichtige Urteile des Bundesgerichts und kantonaler Gerichte nach Thema, mit Praxistipp.", "Öffnen")
              + tc(f"{up}feiertage.html", "praxis", "Feiertage 2027 nach Kanton", "Alle Feiertage und die Arbeitstage 2027 in den 26 Kantonen.", "Öffnen")
              + tc(f"{up}familienzulagen.html", "lohn", "Familienzulagen nach Kanton", "Kinder-, Ausbildungs- und Geburtszulagen und FAK-Beiträge.", "Öffnen")
              + tc(f"{up}rechner/index.html", "lohn", "Rechner", "Kündigungsfrist, Ferien, Lohnfortzahlung und mehr.", "Öffnen"))
-    body = hero("praxis", "Muster", "HR-Vorlagen und Muster", "Kostenlose Mustervorlagen für den HR-Alltag in der Schweiz, als Word-Datei zum Anpassen und als PDF, mit Hinweisen, worauf Sie achten müssen. Dazu Leitentscheide, Feiertage und Familienzulagen nach Kanton.",
+    body = hero("praxis", "Muster", "HR-Vorlagen und Muster", "Kostenlose Mustervorlagen für den HR-Alltag in der Schweiz, als Word-Datei zum Anpassen und als PDF, mit Hinweisen, worauf Sie achten müssen. Dazu wichtige Urteile, Feiertage und Familienzulagen nach Kanton.",
                 (1, [("Aktuell", "index.html")])) + f"""
 <section class="block"><div class="wrap">{gewaehr("Mustervorlagen decken nicht jeden Fall ab; prüfen Sie Arbeitsvertrag, Reglemente und GAV.")}<h2>Mustervorlagen als Word und PDF</h2><div class="tool-grid">{cards}</div>
 <h2>Weitere Hilfen</h2><div class="tool-grid">{extra}</div></div></section>"""

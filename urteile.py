@@ -133,7 +133,7 @@ def build(B):
 {f'<h2>Mehr zum Thema</h2><div class="tool-chips">{themes}</div>' if themes else ''}
 {f'<h2>Weitere Urteile: {e(d["thema"])}</h2><ul class="ur-theme">{rel}</ul>' if rel else ''}
 <p class="theme-note">Vereinfachte Zusammenfassung, keine Rechtsberatung. Massgebend ist der Originalentscheid; spätere Rechtsprechung kann die Praxis präzisiert haben.</p>
-{B.nl_inline(up, "Neue Urteile nicht verpassen", "Jeden Dienstag die neuen Bundesgerichtsurteile und Gesetzesänderungen für HR, kurz eingeordnet. Kostenlos und jederzeit abbestellbar.", narrow=True)}
+{B.nl_inline(up, "Neue Urteile nicht verpassen", "Jeden Dienstag die neuen Urteile und Gesetzesänderungen für HR, kurz eingeordnet. Kostenlos und jederzeit abbestellbar.", narrow=True)}
 </div>"""
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": f'{d["az"]}: {d["titel"]}', "description": d["kern"][:300], "url": url,
                "inLanguage": "de-CH", "dateModified": B.DATA["updated"], "publisher": B.PUBLISHER_LD, "author": B.PUBLISHER_LD,
@@ -171,7 +171,7 @@ def build(B):
   {secs}
   <p class="ur-empty" hidden>Keine Urteile gefunden.</p>
   <p class="theme-note">Vereinfachte Zusammenfassungen, keine Rechtsberatung. Massgebend sind die Originalentscheide. Stand: {B.d_short(B.DATA['updated'])}.</p>
-  {B.nl_inline(up, "Neue Urteile jeden Dienstag", "Die neuen Bundesgerichtsurteile und Gesetzesänderungen für HR, kurz eingeordnet. Kostenlos und jederzeit abbestellbar.", narrow=True)}
+  {B.nl_inline(up, "Neue Urteile jeden Dienstag", "Die neuen Urteile und Gesetzesänderungen für HR, kurz eingeordnet. Kostenlos und jederzeit abbestellbar.", narrow=True)}
 </div>
 <script>(function(){{var q=document.getElementById('ur-q'),cur='alle';
 function run(){{var t=(q.value||'').toLowerCase().trim(),any=false;
@@ -183,8 +183,8 @@ document.querySelectorAll('.ur-list .chip').forEach(function(c){{c.addEventListe
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Wichtige Urteile zum Arbeitsrecht", "url": B.SITE_URL + "urteile/", "inLanguage": "de-CH",
            "dateModified": B.DATA["updated"], "publisher": B.PUBLISHER_LD},
           B.breadcrumb([("Home", B.SITE_URL), ("Urteile", B.SITE_URL + "urteile/")])]
-    B.write("urteile/index.html", B.layout("Bundesgericht Arbeitsrecht: die wichtigsten Urteile für HR", body, 1,
+    B.write("urteile/index.html", B.layout("Urteile Arbeitsrecht Schweiz: Bundesgericht und Kantone", body, 1,
             desc="Die wichtigsten Urteile des Bundesgerichts und kantonaler Obergerichte zum Arbeitsrecht nach Thema: Kündigung, Sperrfristen, Bonus, Überstunden, Überwachung, Arbeitszeugnis. Mit Praxistipp und Link zum Entscheid.",
             active="urteile", ld=ld, cat="arbeitsrecht"))
     # alte Seite umleiten
-    B.write("leitentscheide.html", f'<!DOCTYPE html><html lang="de-CH"><head><meta charset="utf-8"><title>Urteile</title><link rel="canonical" href="{B.SITE_URL}urteile/"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url=urteile/index.html"></head><body><p>Diese Seite ist umgezogen: <a href="urteile/index.html">Bundesgerichtsurteile zum Arbeitsrecht</a></p></body></html>\n')
+    B.write("leitentscheide.html", f'<!DOCTYPE html><html lang="de-CH"><head><meta charset="utf-8"><title>Urteile</title><link rel="canonical" href="{B.SITE_URL}urteile/"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url=urteile/index.html"></head><body><p>Diese Seite ist umgezogen: <a href="urteile/index.html">Urteile zum Arbeitsrecht</a></p></body></html>\n')

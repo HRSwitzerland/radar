@@ -42,7 +42,7 @@ DEFAULT_DESC = "HR Radar ist die Plattform für HR in der Schweiz: tägliche New
 
 # Rubriken: key -> (Name, Kurzname, Beschreibung)
 CATS = {
-    "arbeitsrecht": ("Arbeitsrecht & Urteile", "Arbeitsrecht", "Neue Urteile des Bundesgerichts und des EGMR, eingeordnet für die HR-Praxis."),
+    "arbeitsrecht": ("Arbeitsrecht & Urteile", "Arbeitsrecht", "Neue Urteile des Bundesgerichts, kantonaler Gerichte und des EGMR, eingeordnet für die HR-Praxis."),
     "gesetze": ("Gesetze & Politik", "Gesetze", "Gesetzesänderungen, Vernehmlassungen, Parlamentsentscheide und EU-Recht mit Wirkung auf die Schweiz."),
     "lohn": ("Lohn & Vorsorge", "Lohn", "Lohnrunden, AHV, BVG, Mindestlöhne, Familienzulagen und alles rund um die Lohnabrechnung."),
     "arbeitsmarkt": ("Arbeitsmarkt & Recruiting", "Arbeitsmarkt", "Arbeitslosigkeit, Fachkräftemangel, Stellenmarkt und Trends in der Personalgewinnung."),
@@ -199,7 +199,7 @@ SEO_OVERRIDES.update({
     "hintergrund.html": ("Arbeitsrecht und HR erklärt: Hintergrund und Analysen · HR Radar",
                          "Ausführliche Hintergrundartikel zu Arbeitsrecht, HR-Praxis und Legal in der Schweiz: Rechtslage, Rechtsprechung, Praxisbeispiele, typische Fehler und Checklisten."),
     "newsletter.html": ("HR-Newsletter Schweiz: Arbeitsrecht kostenlos, jeden Dienstag",
-                        "Kostenloser HR- und Arbeitsrecht-Newsletter für die Schweiz: jeden Dienstag Bundesgerichtsurteile, neue Gesetze, Lohn und Sozialversicherungen. Themen frei wählbar."),
+                        "Kostenloser HR- und Arbeitsrecht-Newsletter für die Schweiz: jeden Dienstag neue Urteile, neue Gesetze, Lohn und Sozialversicherungen. Themen frei wählbar."),
 })
 SEO_OVERRIDES["woche/index.html"] = ("Wochenrückblicke: die HR-Woche in der Schweiz · HR Radar",
                                      "Jeden Freitag der Wochenrückblick von HR Radar: die wichtigsten Urteile, Gesetzesänderungen und HR-News der Woche, kurz eingeordnet.")
@@ -825,7 +825,7 @@ def build_home():
   <div class="hf-nl"><div><h3>Der Newsletter</h3><p>Jede Woche die wichtigsten HR-News, nur zu den Themen, die Sie wählen. Kostenlos, jederzeit abbestellbar.</p></div><a class="btn" href="newsletter.html">Jetzt abonnieren</a></div>
   <div class="home-about"><h2>Über HR Radar</h2>
   <p>{e(SITE_NAME)} ist eine unabhängige Plattform für HR in der Schweiz. Die <a href="news.html">HR-News</a> bündeln täglich die wichtigsten Neuigkeiten für HR-Leitende, HR-Fachleute und Legal-Verantwortliche in der Schweiz: neue <a href="rubrik/arbeitsrecht.html">Urteile zum Arbeitsrecht</a> vom Bundesgericht und von kantonalen Gerichten, <a href="rubrik/gesetze.html">Gesetzesänderungen</a> und Vernehmlassungen, <a href="rubrik/lohn.html">Lohn, AHV und Pensionskasse</a>, den <a href="rubrik/arbeitsmarkt.html">Schweizer Arbeitsmarkt</a>, <a href="rubrik/gesundheit.html">Gesundheit am Arbeitsplatz</a>, <a href="rubrik/digital.html">HR-Tech und KI</a> sowie <a href="rubrik/legal.html">Rechtsänderungen für Unternehmen</a>. Jeder Beitrag fasst öffentliche Quellen wie Medienmitteilungen von Bund und Kantonen, Urteile, Studien und Medienberichte in eigenen Worten zusammen, verlinkt die Quellen und sagt, was die Neuigkeit für die HR-Praxis bedeutet.</p>
-  <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Brutto-Netto-Lohn, Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien, <a href="thema/index.html">Themenseiten von A bis Z</a>, wöchentliche <a href="praxis/index.html">Praxisfragen</a>, eine Sammlung der wichtigsten <a href="urteile/index.html">Bundesgerichtsurteile</a>, <a href="hintergrund.html">Hintergrundartikel</a>, Informationen zu <a href="karriere.html">Jobs, Weiterbildung und Studium im HR</a> sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
+  <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Brutto-Netto-Lohn, Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien, <a href="thema/index.html">Themenseiten von A bis Z</a>, wöchentliche <a href="praxis/index.html">Praxisfragen</a>, eine Sammlung wichtiger <a href="urteile/index.html">Urteile des Bundesgerichts und kantonaler Gerichte</a>, <a href="hintergrund.html">Hintergrundartikel</a>, Informationen zu <a href="karriere.html">Jobs, Weiterbildung und Studium im HR</a> sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
 </div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
            "description": DEFAULT_DESC, "publisher": PUBLISHER_LD},
@@ -1448,7 +1448,7 @@ NL_FAQ = [
     ("Wie oft erscheint der Newsletter?", "Einmal pro Woche, jeweils am Dienstagmorgen. Eilmeldungen verschicken wir nur bei sehr wichtigen Entscheiden, höchstens wenige Male pro Jahr, und nur, wenn Sie das wünschen."),
     ("Ist das auch ein Arbeitsrecht-Newsletter?", "Ja. Arbeitsrecht ist der Schwerpunkt: neue Urteile des Bundesgerichts mit Geschäftsnummer, Gesetzesänderungen und Vernehmlassungen, jeweils mit dem Abschnitt «Das heisst für HR». Wer nur Arbeitsrecht möchte, wählt bei der Anmeldung nur diese Rubrik."),
     ("Für wen ist der Newsletter gedacht?", "Für HR-Fachleute, HR-Leitungen, Payroll, Führungskräfte, Legal und Compliance in Schweizer Unternehmen sowie für alle, die sich auf eine HR-Weiterbildung vorbereiten."),
-    ("Welche Themen kommen vor?", "Arbeitsrecht und Bundesgerichtsurteile, neue Gesetze und Parlamentsentscheide, Lohn, AHV, BVG und Sozialversicherungen, Arbeitsmarkt, Gesundheit am Arbeitsplatz, HR-Tech und KI, HR-Praxis sowie Wirtschaftsrecht. Sie wählen selbst, welche Rubriken Sie erhalten."),
+    ("Welche Themen kommen vor?", "Arbeitsrecht und Urteile, neue Gesetze und Parlamentsentscheide, Lohn, AHV, BVG und Sozialversicherungen, Arbeitsmarkt, Gesundheit am Arbeitsplatz, HR-Tech und KI, HR-Praxis sowie Wirtschaftsrecht. Sie wählen selbst, welche Rubriken Sie erhalten."),
     ("Wer steht hinter dem Newsletter?", "HR Radar wird von einem HR-Leiter herausgegeben, der Rechtsanwalt und Betriebswirtschafter ist. Alle Beiträge nennen ihre Quellen. Wie wir arbeiten, steht auf der Seite «So arbeitet die Redaktion»."),
 ]
 NL_FAQ_HTML = '<h2>Häufige Fragen zum HR-Newsletter</h2>' + "".join(
@@ -1457,7 +1457,7 @@ NL_FAQ_LD = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity":
     {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in NL_FAQ]}
 NL_INFO = """<h2>Das bekommen Sie jeden Dienstag</h2>
 <ul class="edu-list">
-<li><b>Arbeitsrecht und Bundesgerichtsurteile.</b> – Neue Entscheide kurz erklärt, mit Geschäftsnummer und dem, was sie für Arbeitgeber bedeuten.</li>
+<li><b>Arbeitsrecht und Urteile.</b> – Neue Entscheide kurz erklärt, mit Geschäftsnummer und dem, was sie für Arbeitgeber bedeuten.</li>
 <li><b>Gesetze und Politik.</b> – Was das Parlament beschliesst, was in Kraft tritt und welche Fristen laufen.</li>
 <li><b>Lohn und Sozialversicherungen.</b> – AHV, BVG, Familienzulagen, Mindestlöhne und neue Werte zum Jahreswechsel.</li>
 <li><b>HR-Praxis.</b> – Checklisten, Vorlagen und Hintergrundartikel, die Sie direkt anwenden können.</li>
@@ -1479,7 +1479,7 @@ def build_newsletter():
     body = f"""<div class="narrow page">
 <span class="eyebrow"><span class="pill">Newsletter</span>kostenlos, jeden Dienstag</span>
 <h1>HR-Newsletter Schweiz: Arbeitsrecht, Lohn und HR-News</h1>
-<p class="lead">Der kostenlose Newsletter für HR und Arbeitsrecht in der Schweiz: jeden Dienstagmorgen die wichtigsten Bundesgerichtsurteile, Gesetzesänderungen, Sozialversicherungswerte und HR-News der Woche. Kompakt, mit Link zu jedem Beitrag und nur aus den Rubriken, die Sie wählen.</p>
+<p class="lead">Der kostenlose Newsletter für HR und Arbeitsrecht in der Schweiz: jeden Dienstagmorgen die wichtigsten Urteile, Gesetzesänderungen, Sozialversicherungswerte und HR-News der Woche. Kompakt, mit Link zu jedem Beitrag und nur aus den Rubriken, die Sie wählen.</p>
 {notice}
 <p class="nl-gift"><b>Dankeschön:</b> Nach der Bestätigung erhalten Sie die Jahreswechsel-Checkliste 2027 für HR und Legal als PDF, zum Ausdrucken und Abhaken.</p>
 <form class="nl" id="anmelden" {action}>
@@ -1809,7 +1809,7 @@ def build_themes():
   <div><span class="hand">Wissen kompakt</span><h1>Themen für HR und Legal</h1><p class="lead">Die Grundlagen zu den wichtigsten Fragen aus dem Alltag von HR- und Legal-Verantwortlichen, mit häufigen Fragen, Rechnern und allen aktuellen Beiträgen zum Thema.</p></div>
 </div></section>
 <section class="block"><div class="wrap"><h2 class="sr-only">Alle Themen</h2><div class="tool-grid">{cards}</div>
-<p class="theme-note">Praktische Hilfen: <a href="{up}vorlagen/index.html">Mustervorlagen als Word und PDF</a> · <a href="{up}urteile/index.html">Urteile des Bundesgerichts</a> · <a href="{up}feiertage.html">Feiertage nach Kanton</a> · <a href="{up}familienzulagen.html">Familienzulagen nach Kanton</a></p></div></section>"""
+<p class="theme-note">Praktische Hilfen: <a href="{up}vorlagen/index.html">Mustervorlagen als Word und PDF</a> · <a href="{up}urteile/index.html">Wichtige Urteile zum Arbeitsrecht</a> · <a href="{up}feiertage.html">Feiertage nach Kanton</a> · <a href="{up}familienzulagen.html">Familienzulagen nach Kanton</a></p></div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Themen für HR und Legal", "url": SITE_URL + "thema/", "inLanguage": "de-CH"},
           breadcrumb([("Aktuell", SITE_URL), ("Themen", SITE_URL + "thema/")])]
     write("thema/index.html", layout("Themen: Arbeitsrecht, Lohn und Legal kompakt erklärt", body, 1,

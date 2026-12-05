@@ -604,6 +604,116 @@
       ],
       "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_999_AN230056_2025-07-07.pdf",
       "date": "2025-07-07"
+    },
+    {
+      "az": "OGer SO ZKBER.2016.71",
+      "gericht": "Obergericht Solothurn",
+      "thema": "Fristlose Kündigung",
+      "titel": "Heimliche Tonaufnahme eines Mitarbeitergesprächs",
+      "kern": "Ein Arbeitnehmer hatte ein Gespräch heimlich aufgenommen, was der Arbeitgeber erst später entdeckte. Das Obergericht verneinte nach den Umständen des Falls, dass die unerlaubte Tonaufnahme einen wichtigen Grund für eine fristlose Kündigung darstellte.",
+      "praxis": "Heimliche Aufnahmen nicht automatisch als Grund für eine fristlose Entlassung betrachten. Den Einzelfall prüfen und im Zweifel ordentlich kündigen oder verwarnen.",
+      "themen": [
+        "fristlose-kuendigung",
+        "datenschutz-arbeitsverhaeltnis"
+      ],
+      "url": "https://www.arbeitsrecht-aktuell.ch/de/2019/07/08/heimliche-tonbandaufnahme-von-mitarbeitergespraechen-fristlose-kuendigung/",
+      "date": "2017-06-07"
+    },
+    {
+      "az": "OGer ZH LA180031",
+      "gericht": "Obergericht Zürich",
+      "thema": "Fristlose Kündigung",
+      "titel": "Fristlose Kündigung gestützt auf heimlich beschaffte Screenshots",
+      "kern": "Die Arbeitgeberin stützte eine fristlose Kündigung auf Screenshots, die illegal beschafft worden waren. Die Zürcher Gerichte verneinten, dass dies die fristlose Kündigung rechtfertigte.",
+      "praxis": "Beweise für Fehlverhalten nur auf rechtmässigem Weg sammeln. Unrechtmässig beschaffte Daten können vor Gericht wertlos sein und die Kündigung zu Fall bringen.",
+      "themen": [
+        "fristlose-kuendigung",
+        "datenschutz-arbeitsverhaeltnis"
+      ],
+      "url": "https://www.arbeitsrecht-aktuell.ch/de/2019/10/05/illegal-beschaffte-screenshots/",
+      "date": "2019-03-20"
+    },
+    {
+      "az": "AppGer BS ZB.2025.41",
+      "gericht": "Appellationsgericht Basel-Stadt",
+      "thema": "Kündigung und Kündigungsschutz",
+      "titel": "Einsprache gegen die Kündigung: zu spät behauptet",
+      "kern": "Ein Arbeitnehmer verlangte eine Entschädigung wegen missbräuchlicher Kündigung. Erst in der Berufung behauptete er, er habe an der Schlichtungsverhandlung mündlich Einsprache erhoben. Das Appellationsgericht wies die Berufung ab: Die Behauptung kam zu spät.",
+      "praxis": "Einsprachen gegen Kündigungen sorgfältig ablegen. Wer sich auf eine fehlende Einsprache beruft, muss das im ersten Verfahren klar vorbringen und belegen.",
+      "themen": [
+        "missbraeuchliche-kuendigung"
+      ],
+      "url": "https://www.arbeitsrecht-aktuell.ch/de/?p=5240",
+      "date": "2026-03-09"
+    },
+    {
+      "az": "OGer BE ZK 18 152",
+      "gericht": "Obergericht Bern",
+      "thema": "Persönlichkeitsschutz und Überwachung",
+      "titel": "Rachekündigung nach Beschwerde wegen Diskriminierung",
+      "kern": "Nach dem Gleichstellungsgesetz ist eine Kündigung anfechtbar, wenn sie ohne begründeten Anlass auf eine innerbetriebliche Beschwerde über Diskriminierung folgt (Art. 10 GlG). Vorausgesetzt ist ein Kausalzusammenhang. Der Arbeitgeber kann die Vermutung nur mit einem begründeten Anlass widerlegen. Das Obergericht bejahte im Fall eines Spitals eine Rachekündigung.",
+      "praxis": "Nach einer Diskriminierungsbeschwerde mit Kündigungen besonders zurückhaltend sein und jeden Kündigungsgrund unabhängig und schriftlich belegen.",
+      "themen": [
+        "lohngleichheit",
+        "missbraeuchliche-kuendigung"
+      ],
+      "url": "https://files.entscheidsuche.ch/chunks/BE/OG/001/ZK-2018-152_2018-07-02.pdf",
+      "date": "2018-07-02"
+    },
+    {
+      "az": "KGer SG BZ.2006.90",
+      "gericht": "Kantonsgericht St. Gallen",
+      "thema": "Arbeitszeit, Ferien und Freistellung",
+      "titel": "Ferienbezug während der Freistellung",
+      "kern": "Wer freigestellt ist und keine neue Stelle sucht, dem ist zuzumuten, die noch offenen Ferien während der Freistellung zu beziehen. Das Urteil äussert sich zudem zur Abgrenzung von Bonus und Lohn.",
+      "praxis": "Bei Freistellungen klären und festhalten, ob die Person eine neue Stelle sucht, und die Anrechnung der Ferien ausdrücklich anordnen.",
+      "themen": [
+        "freistellung",
+        "ferien",
+        "unterschied-freistellung-ferien"
+      ],
+      "url": "https://entscheidsuche.ch/docs/SG_Gerichte/SG_KG_002_BZ-2006-90_2008-02-11.pdf",
+      "date": "2008-02-11"
+    },
+    {
+      "az": "KGer SG BZ.2005.99",
+      "gericht": "Kantonsgericht St. Gallen",
+      "thema": "Arbeitszeit, Ferien und Freistellung",
+      "titel": "Bekannte Überstunden sind zu entschädigen",
+      "kern": "Überstunden, die dem Arbeitgeber bekannt sind oder bekannt sein müssen, sind zu entschädigen, auch wenn sie nicht ausdrücklich angeordnet wurden. Das Bundesgericht bestätigte das Urteil (4C.20/2007).",
+      "praxis": "Überstunden nicht stillschweigend laufen lassen: Wer sie kennt und nicht einschreitet, muss sie bezahlen. Mehrarbeit aktiv steuern.",
+      "themen": [
+        "ueberstunden-ueberzeit",
+        "arbeitszeiterfassung"
+      ],
+      "url": "https://entscheidsuche.ch/docs/SG_Publikationen/SG_KGN_001_BZ-2005-99_2006-11-24.pdf",
+      "date": "2006-11-24"
+    },
+    {
+      "az": "KGer SG BO.2014.32",
+      "gericht": "Kantonsgericht St. Gallen",
+      "thema": "Konkurrenzverbot und Treuepflicht",
+      "titel": "Konkurrenzverbot fällt mit der Arbeitgeberkündigung dahin",
+      "kern": "Das Kantonsgericht bejahte das Dahinfallen eines nachvertraglichen Konkurrenzverbots nach Art. 340c OR. Ein begründeter Anlass muss keine Vertragsverletzung sein, massgebend ist der tatsächliche Grund für das Ende des Arbeitsverhältnisses.",
+      "praxis": "Vor einer Arbeitgeberkündigung prüfen, ob ein Konkurrenzverbot besteht, und den Kündigungsgrund dokumentieren, wenn das Verbot weiter gelten soll.",
+      "themen": [
+        "konkurrenzverbot"
+      ],
+      "url": "https://entscheidsuche.ch/docs/SG_Gerichte/SG_KG_002_BO-2014-32_2015-03-19.pdf",
+      "date": "2015-03-19"
+    },
+    {
+      "az": "KGer LU 1B 24 50",
+      "gericht": "Kantonsgericht Luzern",
+      "thema": "Sperrfristen, Krankheit und Schwangerschaft",
+      "titel": "Lohnfortzahlung bei Alkoholabhängigkeit",
+      "kern": "Ein alkoholkranker Mitarbeiter wurde zur stationären Behandlung seiner Abhängigkeit eingewiesen und konnte deshalb nicht arbeiten. Das Kantonsgericht bejahte den Anspruch auf Lohnfortzahlung, weil die Arbeitsverhinderung krankheitsbedingt war. Das Bundesgericht bestätigte den Entscheid (4A_221/2025).",
+      "praxis": "Suchterkrankungen wie andere Krankheiten behandeln: Lohnfortzahlung prüfen, Krankentaggeldversicherung informieren und Unterstützung anbieten.",
+      "themen": [
+        "lohnfortzahlung-krankheit"
+      ],
+      "url": "https://www.arbeitsrecht-aktuell.ch/de/?p=4813",
+      "date": "2025-03-25"
     }
   ]
 }
