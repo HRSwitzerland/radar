@@ -949,3 +949,4 @@ button.topic { font: 700 .9rem var(--font-body); cursor: pointer; }
 .ur-new { font-weight: 800; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--accent-ink); }
 .ur-theme { padding-left: 1.2em; display: grid; gap: 6px; }
 .ur-theme b { white-space: nowrap; }
+.ur-kt { font-weight: 700; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }

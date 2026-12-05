@@ -519,6 +519,91 @@
         "massenentlassung"
       ],
       "date": "2022-07-18"
+    },
+    {
+      "az": "OGer ZH LA200039",
+      "gericht": "Obergericht Zürich",
+      "thema": "Kündigung und Kündigungsschutz",
+      "titel": "Einsprache gegen missbräuchliche Kündigung nur schriftlich",
+      "kern": "Wer eine Entschädigung wegen missbräuchlicher Kündigung will, muss spätestens bis zum Ende der Kündigungsfrist schriftlich Einsprache erheben. Eine bloss mündliche Erklärung, mit der Kündigung nicht einverstanden zu sein, genügt nicht. Im Fall war der Anspruch deshalb verwirkt, ohne dass das Gericht prüfen musste, ob die Kündigung missbräuchlich war.",
+      "praxis": "Mündliche Einwände gegen eine Kündigung nicht als Einsprache behandeln, aber dokumentieren. Bei Probezeitkündigungen beachten, dass die Einsprachefrist entsprechend kurz ist.",
+      "themen": [
+        "missbraeuchliche-kuendigung",
+        "kuendigung",
+        "probezeit"
+      ],
+      "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_LA200039_2021-11-09.pdf",
+      "date": "2021-11-09"
+    },
+    {
+      "az": "OGer AG ZOR.2024.18",
+      "gericht": "Obergericht Aargau",
+      "thema": "Fristlose Kündigung",
+      "titel": "Fristlose Kündigung im bereits gekündigten Arbeitsverhältnis",
+      "kern": "Das Obergericht beurteilte eine fristlose Kündigung, die nach einer ordentlichen Kündigung ausgesprochen wurde. Ohne besonders schwere Verfehlung und ohne vorgängige konkrete Verwarnung oder andere Massnahmen lag kein wichtiger Grund vor.",
+      "praxis": "Eine fristlose Kündigung nicht nutzen, um ein ohnehin endendes Arbeitsverhältnis abzukürzen. Bei weniger schweren Verfehlungen zuerst schriftlich verwarnen.",
+      "themen": [
+        "fristlose-kuendigung",
+        "unterschied-ordentliche-fristlose-kuendigung"
+      ],
+      "url": "https://decwork.ag.ch/api/main/v1/de/decrees_pdf/9674",
+      "date": "2024-09-09"
+    },
+    {
+      "az": "OGer AR ERV 22 38",
+      "gericht": "Obergericht Appenzell Ausserrhoden",
+      "thema": "Sperrfristen, Krankheit und Schwangerschaft",
+      "titel": "Arbeitsplatzbezogene Arbeitsunfähigkeit und Krankentaggeld",
+      "kern": "Das Obergericht hielt fest, dass der Lohnanspruch nach Art. 324a OR auch bei einer bloss arbeitsplatzbezogenen Arbeitsunfähigkeit besteht, und behandelte diese als versichertes Risiko der Krankentaggeldversicherung. Anders als bei der Sperrfrist kommt es also nicht darauf an, ob die Person anderswo arbeiten könnte. Auch das Obergericht Bern kam 2021 zu einem ähnlichen Ergebnis, wenn eine gesundheitliche Einschränkung der Grund ist.",
+      "praxis": "Bei arbeitsplatzbezogener Arbeitsunfähigkeit die Lohnfortzahlung weiterführen und den Fall der Krankentaggeldversicherung melden. Für die Kündigung gilt dagegen keine Sperrfrist.",
+      "themen": [
+        "lohnfortzahlung-krankheit",
+        "arztzeugnis",
+        "sperrfristen"
+      ],
+      "url": "https://files.entscheidsuche.ch/chunks/AR/KG/999/ERV-22-38_nodate.pdf",
+      "date": "2023-07-12"
+    },
+    {
+      "az": "KGer BL 810 20 27",
+      "gericht": "Kantonsgericht Basel-Landschaft",
+      "thema": "Arbeitszeugnis",
+      "titel": "Zwischenzeugnis bindet nicht wortwörtlich, keine versteckte Codierung",
+      "kern": "Aus den Formulierungen von Zwischenzeugnissen lässt sich kein Anspruch auf dieselben Formulierungen im Schlusszeugnis ableiten. Im gerügten Satzteil sah das Gericht keine unzulässige Codierung und kein qualifiziertes Schweigen.",
+      "praxis": "Zwischen- und Schlusszeugnis inhaltlich stimmig halten, Abweichungen begründen können und auf zweideutige Formulierungen verzichten.",
+      "themen": [
+        "arbeitszeugnis"
+      ],
+      "url": "https://www.arbeitsrecht-aktuell.ch/de/2021/07/15/zeugnisinhalt-verhalten-gegenueber-kunden-mitarbeitenden-und-vorgesetzten/",
+      "date": "2020-08-12"
+    },
+    {
+      "az": "KGer NE CDP.2024.36",
+      "gericht": "Kantonsgericht Neuenburg",
+      "thema": "Arbeitszeit, Ferien und Freistellung",
+      "titel": "Ausstempeln für den Gang zur Toilette",
+      "kern": "Das Kantonsgericht Neuenburg gab einer Uhrenfirma recht, die ihre Angestellten für WC-Pausen ausstempeln liess. Der Begriff der Pause sei im Gesetz nicht klar definiert, das Gesetz verbiete eine solche Regelung nicht ausdrücklich. Das Gericht wies aber auf mögliche Probleme mit dem Verbot der Geschlechterdiskriminierung hin. Der Entscheid ist umstritten und politisch diskutiert.",
+      "praxis": "Von einer solchen Regelung eher absehen: Sie ist umstritten, belastet das Betriebsklima und kann diskriminierend wirken. Pausen und Zeiterfassung klar im Reglement regeln.",
+      "themen": [
+        "arbeitszeiterfassung",
+        "ueberstunden-ueberzeit"
+      ],
+      "url": "https://www.arbeitsrecht-aktuell.ch/de/2025/01/23/ausstempeln-fuer-toilettenpausen/",
+      "date": "2024-06-27"
+    },
+    {
+      "az": "AGer ZH AN230056",
+      "gericht": "Arbeitsgericht Zürich",
+      "thema": "Arbeitszeit, Ferien und Freistellung",
+      "titel": "Excel-Saldi an HR gelten als genehmigte Mehrarbeit",
+      "kern": "Ein Leiter IT, der fünf von 500 Mitarbeitenden direkt führte, galt nicht als höherer leitender Angestellter. Weil er der HR-Administration jährlich eine Übersicht seiner Zeitsaldi aus einer im Einverständnis der Arbeitgeberin geführten Excel-Tabelle schickte, hatte die Arbeitgeberin Kenntnis von der Mehrarbeit. Die Stunden galten deshalb als genehmigt.",
+      "praxis": "Gemeldete Zeitsaldi nicht einfach ablegen: Wer sie entgegennimmt und nicht widerspricht, riskiert, die Mehrarbeit zu genehmigen. Überstunden aktiv bewilligen oder ablehnen.",
+      "themen": [
+        "ueberstunden-ueberzeit",
+        "arbeitszeiterfassung"
+      ],
+      "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_999_AN230056_2025-07-07.pdf",
+      "date": "2025-07-07"
     }
   ]
 }

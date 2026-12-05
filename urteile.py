@@ -70,7 +70,8 @@ def all_items(B):
         d = dict(it)
         d["slug"] = slugify(d["az"])
         d["href"] = f"urteile/{d['slug']}.html"
-        d["url"] = bger_url(d["az"])
+        d["url"] = d.get("url") or bger_url(d["az"])
+        d.setdefault("gericht", "Bundesgericht")
         d["auto"] = False
         out.append(d)
     known = {d["az"].replace("BGer ", "") for d in out}
@@ -124,11 +125,11 @@ def build(B):
         date_txt = f' · {B.d_short(d["date"])}' if d.get("date") else ""
         body = f"""<div class="narrow page ur-page" style="{B.cat_style('arbeitsrecht')}">
 <div class="crumbs"><a href="{up}index.html">Home</a> › <a href="index.html">Urteile</a></div>
-<span class="eyebrow"><span class="pill">{e(d["thema"])}</span>Bundesgericht{date_txt}</span>
+<span class="eyebrow"><span class="pill">{e(d["thema"])}</span>{e(d["gericht"])}{date_txt}</span>
 <h1>{e(d["az"])}: {e(d["titel"])}</h1>
-<div class="pf-short"><span class="pf-label">Das hat das Bundesgericht entschieden</span><p>{e(d["kern"])}</p></div>
+<div class="pf-short"><span class="pf-label">{"Das hat das Bundesgericht entschieden" if d["gericht"] == "Bundesgericht" else "Das hat das Gericht entschieden"}</span><p>{e(d["kern"])}</p></div>
 {f'<div class="pf-box pf-do"><h2>Das heisst für HR</h2><p>{e(d["praxis"])}</p></div>' if d.get("praxis") else ''}
-<p><a class="btn ghost" href="{d['url']}" target="_blank" rel="noopener">Originalentscheid auf bger.ch</a></p>
+<p><a class="btn ghost" href="{d['url']}" target="_blank" rel="noopener">{"Originalentscheid auf bger.ch" if d["gericht"] == "Bundesgericht" else "Zum Entscheid"}</a></p>
 {f'<h2>Mehr zum Thema</h2><div class="tool-chips">{themes}</div>' if themes else ''}
 {f'<h2>Weitere Urteile: {e(d["thema"])}</h2><ul class="ur-theme">{rel}</ul>' if rel else ''}
 <p class="theme-note">Vereinfachte Zusammenfassung, keine Rechtsberatung. Massgebend ist der Originalentscheid; spätere Rechtsprechung kann die Praxis präzisiert haben.</p>
@@ -136,7 +137,7 @@ def build(B):
 </div>"""
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": f'{d["az"]}: {d["titel"]}', "description": d["kern"][:300], "url": url,
                "inLanguage": "de-CH", "dateModified": B.DATA["updated"], "publisher": B.PUBLISHER_LD, "author": B.PUBLISHER_LD,
-               "about": {"@type": "Legislation", "name": d["az"]}, "isBasedOn": d["url"]},
+               "about": {"@type": "Legislation", "name": d["az"], "legislationJurisdiction": d["gericht"]}, "isBasedOn": d["url"]},
               B.breadcrumb([("Home", B.SITE_URL), ("Urteile", B.SITE_URL + "urteile/"), (d["az"], url)])]
         desc = (d["kern"][:150].rsplit(" ", 1)[0] + " …") if len(d["kern"]) > 155 else d["kern"]
         B.write(f"urteile/{d['slug']}.html", B.layout(f'{d["az"]}: {d["titel"]}', body, 1, desc=desc, active="urteile", ld=ld, cat="arbeitsrecht"))
@@ -149,7 +150,7 @@ def build(B):
             [d for d in items if d["thema"] == g and not d["auto"]]
         rows = ""
         for d in gi:
-            new = '<span class="ur-new">Neu</span>' if d["auto"] else ""
+            new = '<span class="ur-new">Neu</span>' if d["auto"] else (f'<span class="ur-kt">{e(d["gericht"])}</span>' if d.get("gericht", "Bundesgericht") != "Bundesgericht" else "")
             date_txt = f'<span>{B.d_short(d["date"])}</span>' if d.get("date") else ""
             rows += (f'<a class="list-row ur-row" href="{up}{d["href"]}" data-q="{e((d["az"] + " " + d["titel"] + " " + d["kern"]).lower())}">'
                      f'<div class="meta"><span class="pill-s">{e(d["az"])}</span>{date_txt}{new}</div>'
@@ -159,8 +160,8 @@ def build(B):
     body = f"""<section class="cat-hero" style="{B.cat_style('arbeitsrecht')}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{B.ICONS['arbeitsrecht']}</span>
   <div><div class="crumbs"><a href="{up}index.html">Home</a> › Urteile</div><span class="hand">Rechtsprechung</span>
-  <h1>Bundesgerichtsurteile zum Arbeitsrecht</h1>
-  <p class="lead">Die wichtigsten Entscheide des Bundesgerichts für HR, nach Thema geordnet: was entschieden wurde, was das für die Praxis heisst und der Link zum Originalentscheid. Neue Urteile aus den News kommen laufend dazu.</p>
+  <h1>Wichtige Urteile zum Arbeitsrecht</h1>
+  <p class="lead">Die wichtigsten Entscheide des Bundesgerichts und ausgewählte Urteile kantonaler Gerichte für HR, nach Thema geordnet: was entschieden wurde, was das für die Praxis heisst und der Link zum Entscheid.</p>
 </div>
 </div></section>
 <div class="narrow page ur-list">
@@ -179,11 +180,11 @@ document.querySelector('.ur-empty').hidden=any;}}
 q.addEventListener('input',run);
 document.querySelectorAll('.ur-list .chip').forEach(function(c){{c.addEventListener('click',function(){{cur=c.dataset.g;document.querySelectorAll('.ur-list .chip').forEach(function(x){{x.setAttribute('aria-pressed',x===c?'true':'false');}});run();}});}});
 }})();</script>"""
-    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Bundesgerichtsurteile zum Arbeitsrecht", "url": B.SITE_URL + "urteile/", "inLanguage": "de-CH",
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Wichtige Urteile zum Arbeitsrecht", "url": B.SITE_URL + "urteile/", "inLanguage": "de-CH",
            "dateModified": B.DATA["updated"], "publisher": B.PUBLISHER_LD},
           B.breadcrumb([("Home", B.SITE_URL), ("Urteile", B.SITE_URL + "urteile/")])]
     B.write("urteile/index.html", B.layout("Bundesgericht Arbeitsrecht: die wichtigsten Urteile für HR", body, 1,
-            desc="Die wichtigsten Bundesgerichtsurteile zum Arbeitsrecht nach Thema: Kündigung, Sperrfristen, Bonus, Überstunden, Überwachung, Arbeitszeugnis. Mit Praxistipp, Link zum Entscheid und laufend neuen Urteilen.",
+            desc="Die wichtigsten Urteile des Bundesgerichts und kantonaler Obergerichte zum Arbeitsrecht nach Thema: Kündigung, Sperrfristen, Bonus, Überstunden, Überwachung, Arbeitszeugnis. Mit Praxistipp und Link zum Entscheid.",
             active="urteile", ld=ld, cat="arbeitsrecht"))
     # alte Seite umleiten
     B.write("leitentscheide.html", f'<!DOCTYPE html><html lang="de-CH"><head><meta charset="utf-8"><title>Urteile</title><link rel="canonical" href="{B.SITE_URL}urteile/"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url=urteile/index.html"></head><body><p>Diese Seite ist umgezogen: <a href="urteile/index.html">Bundesgerichtsurteile zum Arbeitsrecht</a></p></body></html>\n')
