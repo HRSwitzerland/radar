@@ -1,0 +1,91 @@
+{
+  "_hinweis": "Praxisfragen («Frage der Woche»). Neueste zuerst. Fragen aus der Leserschaft werden anonymisiert. Felder: id, date, title (die Frage), category, kurz (Kurzantwort, 2-3 Sätze), sections [{h, p}], checklist, fehler, refs, themen (slugs), tools (Rechner-Keys), herkunft ('leser' oder 'praxis').",
+  "fragen": [
+    {
+      "id": "kuendigung-waehrend-krankheit",
+      "date": "2026-12-05",
+      "title": "Darf ich einer Mitarbeiterin kündigen, die krankgeschrieben ist?",
+      "category": "arbeitsrecht",
+      "herkunft": "praxis",
+      "kurz": "Nach der Probezeit nur mit Vorsicht. Während der Sperrfrist ist eine Kündigung durch den Arbeitgeber nichtig, also wirkungslos. Die Sperrfrist dauert im 1. Dienstjahr 30 Tage, im 2. bis 5. Dienstjahr 90 Tage und ab dem 6. Dienstjahr 180 Tage. Wurde schon vor der Krankheit gekündigt, steht die Kündigungsfrist still und läuft danach weiter.",
+      "sections": [
+        {"h": "Was die Sperrfrist bewirkt", "p": "Wird die Mitarbeiterin nach Ablauf der Probezeit ohne eigenes Verschulden ganz oder teilweise arbeitsunfähig, darf der Arbeitgeber während der Sperrfrist nicht kündigen. Eine Kündigung, die in dieser Zeit zugeht, ist nichtig: Sie entfaltet keine Wirkung und muss nach Ablauf der Sperrfrist neu ausgesprochen werden. Massgebend ist der Zeitpunkt, in dem die Kündigung bei der Mitarbeiterin eintrifft, nicht das Versanddatum."},
+        {"h": "Wenn die Kündigung schon vorher ausgesprochen wurde", "p": "Erkrankt die Mitarbeiterin erst nach Zugang der Kündigung, ist die Kündigung gültig. Die Kündigungsfrist wird aber für die Dauer der Arbeitsunfähigkeit, höchstens bis zum Ende der Sperrfrist, unterbrochen und läuft danach weiter. Gilt ein Endtermin wie das Monatsende, verlängert sich das Arbeitsverhältnis bis zum nächsten solchen Termin. In der Praxis verschiebt sich das Austrittsdatum deshalb oft um einen oder mehrere Monate."},
+        {"h": "Teilweise Arbeitsunfähigkeit und neue Krankheiten", "p": "Auch eine teilweise Arbeitsunfähigkeit löst die Sperrfrist aus. Eine neue, von der ersten unabhängige Krankheit oder ein Unfall kann eine neue Sperrfrist auslösen. Nach der Rechtsprechung kann der Kündigungsschutz entfallen, wenn sich die Arbeitsunfähigkeit nur auf den konkreten Arbeitsplatz bezieht, etwa wegen eines Konflikts, und die Person sonst voll einsatzfähig ist. Das muss im Einzelfall gut belegt sein."},
+        {"h": "Was nicht gesperrt ist", "p": "Die Sperrfrist schützt nur vor der ordentlichen Kündigung durch den Arbeitgeber. Nicht erfasst sind die Kündigung durch die Mitarbeiterin selbst, die fristlose Kündigung aus wichtigem Grund, Kündigungen während der Probezeit und das Ende eines befristeten Vertrags. Ein Aufhebungsvertrag ist möglich, wird von den Gerichten aber nur anerkannt, wenn beide Seiten Zugeständnisse machen und die Mitarbeiterin nicht einfach auf ihren Schutz verzichtet."}
+      ],
+      "checklist": [
+        "Dienstjahr am Beginn der Arbeitsunfähigkeit bestimmen und Sperrfrist ausrechnen.",
+        "Beginn, Dauer und Grad der Arbeitsunfähigkeit mit dem Arztzeugnis festhalten.",
+        "Kündigung erst nach Ablauf der Sperrfrist zustellen, wenn die Mitarbeiterin bereits krank ist.",
+        "Bei einer früheren Kündigung das neue Austrittsdatum berechnen und schriftlich mitteilen.",
+        "Lohnfortzahlung bzw. Krankentaggeld separat prüfen: Sie folgt eigenen Regeln."
+      ],
+      "fehler": [
+        "Eine nichtige Kündigung nicht wiederholen und davon ausgehen, sie sei gültig.",
+        "Beim Verlängern der Kündigungsfrist den Endtermin (Monatsende) vergessen.",
+        "Sperrfrist und Lohnfortzahlung verwechseln: Die Dauer ist nicht dieselbe."
+      ],
+      "refs": ["Art. 336c OR", "Art. 335b OR", "Art. 337 OR"],
+      "themen": ["sperrfristen", "kuendigung", "unterschied-sperrfrist-kuendigungsfrist"],
+      "tools": ["kuendigung"]
+    },
+    {
+      "id": "ueberstunden-auszahlen-oder-ausschliessen",
+      "date": "2026-12-05",
+      "title": "Müssen wir Überstunden auszahlen oder dürfen wir sie im Vertrag ausschliessen?",
+      "category": "lohn",
+      "herkunft": "praxis",
+      "kurz": "Überstunden sind grundsätzlich mit dem Lohn plus 25 % Zuschlag zu bezahlen oder, wenn die Mitarbeitenden einverstanden sind, mit Freizeit gleicher Dauer auszugleichen. Mit einer schriftlichen Abrede darf die Entschädigung ganz oder teilweise ausgeschlossen werden. Für Überzeit nach dem Arbeitsgesetz gilt das nicht: Dort ist der Zuschlag zwingend.",
+      "sections": [
+        {"h": "Überstunden und Überzeit sind nicht dasselbe", "p": "Überstunden sind Stunden über der vertraglich vereinbarten Arbeitszeit. Überzeit sind Stunden über der gesetzlichen Höchstarbeitszeit des Arbeitsgesetzes: 45 Stunden pro Woche für Büropersonal, technische Angestellte, industrielle Betriebe und das Verkaufspersonal in Grossbetrieben, 50 Stunden für die übrigen Arbeitnehmenden. Wer vertraglich 42 Stunden arbeitet und 47 Stunden leistet, hat 3 Überstunden und 2 Stunden Überzeit."},
+        {"h": "Überstunden: Ausschluss nur schriftlich", "p": "Ohne besondere Abrede schuldet der Arbeitgeber für Überstunden den Normallohn plus mindestens 25 %. Der Ausgleich durch Freizeit von gleicher Dauer ist nur mit dem Einverständnis der Mitarbeitenden möglich. Die Entschädigung kann im Arbeitsvertrag, in einem Normalarbeitsvertrag oder in einem GAV ausgeschlossen werden, etwa mit der Formel, dass Überstunden mit dem Lohn abgegolten sind. Diese Abrede muss schriftlich sein. Das gilt auch für Kaderleute: Ohne schriftliche Regelung haben auch sie Anspruch auf Entschädigung."},
+        {"h": "Überzeit: Zuschlag zwingend", "p": "Für Überzeit ist ein Zuschlag von 25 % zwingend geschuldet, ausser sie wird im Einverständnis mit den Mitarbeitenden durch Freizeit gleicher Dauer ausgeglichen. Bei Büropersonal, technischen Angestellten und dem Verkaufspersonal in Grossbetrieben ist der Zuschlag erst ab der 61. Überzeitstunde im Kalenderjahr geschuldet. Für höhere leitende Angestellte gelten die Höchstarbeitszeiten des Arbeitsgesetzes nicht."},
+        {"h": "Wann überhaupt Überstunden vorliegen", "p": "Überstunden müssen vom Arbeitgeber angeordnet oder betrieblich notwendig sein. Sind sie für den Arbeitgeber nicht erkennbar, müssen die Mitarbeitenden sie rechtzeitig melden. Im Streitfall müssen die Mitarbeitenden die Überstunden beweisen; eine saubere Arbeitszeiterfassung hilft beiden Seiten. Forderungen aus Überstunden verjähren nach fünf Jahren."}
+      ],
+      "checklist": [
+        "Arbeitsverträge und Reglemente prüfen: Ist die Entschädigung schriftlich ausgeschlossen?",
+        "Überstunden und Überzeit getrennt erfassen und abrechnen.",
+        "Arbeitszeiterfassung nach Arbeitsgesetz sicherstellen oder die Voraussetzungen für den Verzicht dokumentieren.",
+        "Überstundensaldi laufend tief halten und Kompensation mit Freizeit vereinbaren.",
+        "Beim Austritt den Saldo vollständig abrechnen."
+      ],
+      "fehler": [
+        "Annehmen, Kaderleute hätten nie Anspruch auf Überstundenentschädigung.",
+        "Den Ausschluss nur mündlich oder im Stelleninserat regeln.",
+        "Auch Überzeit vertraglich «wegbedingen»: Das ist nicht gültig."
+      ],
+      "refs": ["Art. 321c OR", "Art. 9 ArG", "Art. 12 und 13 ArG", "Art. 46 ArG", "Art. 128 OR"],
+      "themen": ["ueberstunden-ueberzeit", "arbeitszeiterfassung", "arbeitsvertrag"],
+      "tools": []
+    },
+    {
+      "id": "arztzeugnis-ab-erstem-tag",
+      "date": "2026-12-05",
+      "title": "Ab welchem Tag dürfen wir ein Arztzeugnis verlangen?",
+      "category": "gesundheit",
+      "herkunft": "praxis",
+      "kurz": "Das Gesetz legt keinen bestimmten Tag fest. Der Arbeitgeber darf im Vertrag, im Personalreglement oder per Weisung bestimmen, ab wann ein Arztzeugnis vorzulegen ist, auch ab dem ersten Tag. Üblich ist eine Regel ab dem dritten oder vierten Abwesenheitstag.",
+      "sections": [
+        {"h": "Warum der Arbeitgeber das regeln darf", "p": "Wer wegen Krankheit nicht arbeiten kann und Lohn verlangt, muss die Arbeitsunfähigkeit beweisen. Der Arbeitgeber kann gestützt auf sein Weisungsrecht festlegen, wie dieser Nachweis zu erbringen ist. Eine Pflicht ab dem ersten Tag ist zulässig, verursacht aber Aufwand und Kosten. Viele Betriebe wählen deshalb eine allgemeine Regel ab dem dritten oder vierten Tag und behalten sich vor, im Einzelfall früher ein Zeugnis zu verlangen, etwa bei häufigen Kurzabsenzen."},
+        {"h": "Was im Arztzeugnis steht", "p": "Das Arztzeugnis nennt Beginn, voraussichtliche Dauer und Grad der Arbeitsunfähigkeit sowie, ob es sich um Krankheit oder Unfall handelt. Die Diagnose gehört nicht hinein. Der Arbeitgeber darf nur Daten bearbeiten, die er für das Arbeitsverhältnis braucht; Arztzeugnisse sind deshalb vertraulich und getrennt vom übrigen Personaldossier aufzubewahren."},
+        {"h": "Wenn Zweifel bestehen", "p": "Ein Arztzeugnis ist ein wichtiges Beweismittel, aber nicht unumstösslich. Zweifel können etwa entstehen, wenn das Zeugnis stark rückdatiert ist, nur auf den Angaben der Patientin beruht, unmittelbar nach einer Kündigung ausgestellt wird oder das Verhalten der Person nicht zur bescheinigten Arbeitsunfähigkeit passt. Dann kann der Arbeitgeber eine Untersuchung durch einen Vertrauensarzt auf eigene Kosten verlangen. Weigert sich die Person ohne guten Grund, kann das bei der Lohnfortzahlung gegen sie sprechen."}
+      ],
+      "checklist": [
+        "Regel schriftlich im Arbeitsvertrag oder Personalreglement festhalten.",
+        "Die Regel für alle gleich anwenden und Ausnahmen begründen.",
+        "Meldepflicht separat regeln: Abwesenheit sofort, spätestens bei Arbeitsbeginn melden.",
+        "Vorbehalt für Vertrauensarzt-Untersuchungen aufnehmen.",
+        "Arztzeugnisse vertraulich und getrennt aufbewahren."
+      ],
+      "fehler": [
+        "Eine Diagnose verlangen oder beim Arzt nachfragen.",
+        "Ab dem ersten Tag ein Zeugnis verlangen, ohne dass das geregelt oder angekündigt ist.",
+        "Ein zweifelhaftes Zeugnis einfach ignorieren statt einen Vertrauensarzt beizuziehen."
+      ],
+      "refs": ["Art. 321d OR", "Art. 324a OR", "Art. 328b OR", "Art. 8 ZGB"],
+      "themen": ["arztzeugnis", "lohnfortzahlung-krankheit", "unterschied-krankheit-unfall"],
+      "tools": ["lohnfortzahlung"]
+    }
+  ]
+}

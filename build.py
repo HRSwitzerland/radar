@@ -144,8 +144,10 @@ SEO_OVERRIDES = {
                            "HR Radar ist kostenlos und werbefrei. Mit einem freiwilligen Beitrag unterstützen Sie die Newsplattform für HR und Legal in der Schweiz."),
     "aenderungen.html": ("Das ändert sich 2026/2027: Fristen für HR und KMU",
                          "Zeitleiste aller Inkrafttreten und Fristen für HR, Lohn und Unternehmen in der Schweiz: Gesetze, Sozialversicherungen, Register und Meldepflichten."),
-    "rechner/index.html": ("HR-Rechner Schweiz: Kündigungsfrist, Lohnfortzahlung, BVG",
-                           "Kostenlose HR-Rechner für die Schweiz: Kündigungsfrist und Sperrfrist, Lohnfortzahlung bei Krankheit, Ferien pro rata und BVG-Check."),
+    "rechner/index.html": ("HR-Rechner Schweiz: Lohn, Kündigungsfrist, Lohnfortzahlung",
+                           "Kostenlose HR-Rechner für die Schweiz: Brutto-Netto-Lohn und Arbeitgeberkosten, Kündigungsfrist und Sperrfrist, Lohnfortzahlung bei Krankheit, Ferien pro rata und BVG-Check."),
+    "rechner/brutto-netto.html": ("Brutto-Netto-Rechner Schweiz 2027: Lohn und Arbeitgeberkosten",
+                                  "Nettolohn und Lohnnebenkosten berechnen: AHV/IV/EO, ALV, NBU/BU, Krankentaggeld, FAK nach Kanton und BVG, mit den Werten 2026 und 2027. Kostenlos, ohne Anmeldung."),
     "rechner/kuendigung.html": ("Kündigungsfrist-Rechner Schweiz mit Sperrfrist (OR)",
                                 "Kündigungsfrist berechnen: Enddatum des Arbeitsverhältnisses mit Probezeit, Dienstjahren und Verlängerung durch Krankheit oder Unfall (Art. 335c, 336c OR)."),
     "rechner/lohnfortzahlung.html": ("Lohnfortzahlung bei Krankheit berechnen: Berner Skala",
@@ -409,10 +411,10 @@ JOBS_ON = JOBS_N >= JOBS_MIN
 
 # Seiten (Hauptmenü-Bereiche), auf denen die Rubrikenleiste nicht erscheint,
 # damit sie nicht wie ein Untermenü dieser Bereiche wirkt.
-NO_CATS_BAR = {"aenderungen", "rechner", "karriere", "newsletter", "ueber"}
+NO_CATS_BAR = {"aenderungen", "rechner", "praxis", "karriere", "newsletter", "ueber"}
 
 
-FOOT_LINKS = [("thema/index.html", "Themen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
+FOOT_LINKS = [("thema/index.html", "Themen"), ("praxis/index.html", "Praxisfragen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
               ("vorlagen/index.html", "Vorlagen"), ("leitentscheide.html", "Leitentscheide"), ("feiertage.html", "Feiertage"), ("familienzulagen.html", "Familienzulagen"),
               ("karriere.html", "Karriere im HR")] + ([("stellen.html", "HR-Jobs")] if JOBS_ON else []) + [("weiterbildung.html", "HR-Weiterbildung"), ("ausbildung.html", "HR-Studium")] + \
              [("suche.html", "Suche"), ("feed.xml", "RSS-Feed"), ("ueber.html", "Über"), ("redaktion.html", "Redaktion")] + ([("unterstuetzen.html", "Unterstützen")] if SUPPORT_URL else []) + \
@@ -790,6 +792,8 @@ def build_home():
         vl = []
     vor_html = "".join(f'<li>{e(v["title"])}</li>' for v in vl[:4])
 
+    pf = praxisfragen()
+
     def tile(href, kicker, title, text, extra="", accent="arbeitsrecht"):
         return f'''<a class="hf-tile" href="{href}" style="{cat_style(accent)}"><span class="hf-kicker">{kicker}</span><h3>{title}</h3><p>{text}</p>{extra}<span class="more">Öffnen</span></a>'''
 
@@ -798,10 +802,11 @@ def build_home():
              f'<ul class="hf-list hf-dates">{up_html}</ul>' if up_html else "", "gesetze"),
         tile("thema/sozialversicherungen-lohn.html", "Zum Nachschlagen", e(kz.get("title", "Kennzahlen")).replace("Kennzahlen ab 1. Januar", "Kennzahlen"),
              "AHV, BVG, Säule 3a und UVG: alle Werte, bisher und neu.", f'<ul class="hf-list hf-kv">{kz_html}</ul>' if kz_html else "", "lohn"),
-        tile("rechner/index.html", "Werkzeuge", "Rechner", "Kündigungs- und Sperrfrist, Lohnfortzahlung, Ferien pro rata und BVG in Sekunden berechnet.", "", "arbeitsrecht"),
+        tile("rechner/index.html", "Werkzeuge", "Rechner", "Brutto-Netto-Lohn, Kündigungs- und Sperrfrist, Lohnfortzahlung, Ferien pro rata und BVG in Sekunden berechnet.", "", "arbeitsrecht"),
         tile("hintergrund.html", "Vertiefung", "Hintergrund", "Ausführliche Beiträge zu Arbeitsrecht, HR-Praxis und Legal, vom Herausgeber geprüft.", "", "praxis"),
         tile("karriere.html", "Karriere", "Stellen und Weiterbildung", "HR-Jobs in der Schweiz und alle Wege der HR-Weiterbildung bis zur HR-Leitung.", "", "arbeitsmarkt"),
-        tile("thema/index.html", "Nachschlagen", "Themen von A bis Z", "Kündigung, Lohnfortzahlung, Arbeitszeugnis und mehr: das Wichtigste pro Thema.", "", "digital"),
+        (tile(f"praxis/{pf[0]['id']}.html", "Frage der Woche", e(pf[0]["title"]), e(pf[0]["kurz"][:120].rsplit(" ", 1)[0]) + " …", "", "gesundheit") if pf else
+         tile("thema/index.html", "Nachschlagen", "Themen von A bis Z", "Kündigung, Lohnfortzahlung, Arbeitszeugnis und mehr: das Wichtigste pro Thema.", "", "digital")),
     ])
     body = f"""<section class="home-hero"><div class="wrap">
   <span class="hand">Die Plattform für HR in der Schweiz</span>
@@ -819,7 +824,7 @@ def build_home():
   <div class="hf-nl"><div><h3>Der Newsletter</h3><p>Jede Woche die wichtigsten HR-News, nur zu den Themen, die Sie wählen. Kostenlos, jederzeit abbestellbar.</p></div><a class="btn" href="newsletter.html">Jetzt abonnieren</a></div>
   <div class="home-about"><h2>Über HR Radar</h2>
   <p>{e(SITE_NAME)} ist eine unabhängige Plattform für HR in der Schweiz. Die <a href="news.html">HR-News</a> bündeln täglich die wichtigsten Neuigkeiten für HR-Leitende, HR-Fachleute und Legal-Verantwortliche in der Schweiz: neue <a href="rubrik/arbeitsrecht.html">Urteile zum Arbeitsrecht</a> vom Bundesgericht und von kantonalen Gerichten, <a href="rubrik/gesetze.html">Gesetzesänderungen</a> und Vernehmlassungen, <a href="rubrik/lohn.html">Lohn, AHV und Pensionskasse</a>, den <a href="rubrik/arbeitsmarkt.html">Schweizer Arbeitsmarkt</a>, <a href="rubrik/gesundheit.html">Gesundheit am Arbeitsplatz</a>, <a href="rubrik/digital.html">HR-Tech und KI</a> sowie <a href="rubrik/legal.html">Rechtsänderungen für Unternehmen</a>. Jeder Beitrag fasst öffentliche Quellen wie Medienmitteilungen von Bund und Kantonen, Urteile, Studien und Medienberichte in eigenen Worten zusammen, verlinkt die Quellen und sagt, was die Neuigkeit für die HR-Praxis bedeutet.</p>
-  <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien, <a href="thema/index.html">Themenseiten von A bis Z</a>, <a href="hintergrund.html">Hintergrundartikel</a>, Informationen zu <a href="karriere.html">Jobs, Weiterbildung und Studium im HR</a> sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
+  <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Brutto-Netto-Lohn, Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien, <a href="thema/index.html">Themenseiten von A bis Z</a>, wöchentliche <a href="praxis/index.html">Praxisfragen</a>, <a href="hintergrund.html">Hintergrundartikel</a>, Informationen zu <a href="karriere.html">Jobs, Weiterbildung und Studium im HR</a> sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
 </div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
            "description": DEFAULT_DESC, "publisher": PUBLISHER_LD},
@@ -1286,7 +1291,7 @@ def build_calculators():
   <div><span class="hand">Werkzeugkiste</span><h1>HR-Rechner</h1><p class="lead">Die häufigsten Fragen aus dem HR-Alltag in Sekunden beantwortet, mit Erklärung jedes Rechenschritts und den gesetzlichen Grundlagen.</p></div>
 </div></section>
 <section class="block"><div class="wrap"><h2 class="sr-only">Alle Rechner</h2><div class="tool-grid">{cards}</div></div></section>"""
-    write("rechner/index.html", layout("HR-Rechner", body, 1, desc="Kostenlose HR-Rechner für die Schweiz: Kündigungsfrist und Sperrfrist, Lohnfortzahlung, Ferien pro rata, BVG.", active="rechner"))
+    write("rechner/index.html", layout("HR-Rechner", body, 1, desc="Kostenlose HR-Rechner für die Schweiz: Brutto-Netto-Lohn, Kündigungsfrist und Sperrfrist, Lohnfortzahlung, Ferien pro rata, BVG.", active="rechner"))
 
 
 def build_archive():
@@ -1808,6 +1813,83 @@ def build_themes():
           desc="Kündigung, Sperrfristen, Massenentlassung, Lohnfortzahlung, Ferien, Arbeitszeugnis, Datenschutz, Lohngleichheit, Transparenzregister: die Grundlagen mit FAQ und aktuellen Beiträgen.", active="themen", ld=ld))
 
 
+# ---------- Praxisfragen («Frage der Woche») ----------
+_PF_PATH = os.path.join(ROOT, "data", "praxisfragen.json")
+
+
+def praxisfragen():
+    if not os.path.exists(_PF_PATH):
+        return []
+    fs = json.load(open(_PF_PATH, encoding="utf-8")).get("fragen", [])
+    return [f for f in fs if f.get("date", "") <= date.today().isoformat()]
+
+
+def build_praxis():
+    import tools
+    from urllib.parse import quote
+    fs = praxisfragen()
+    if not fs:
+        return
+    up = "../"
+    calc = {r[0]: r for r in tools.RECHNER}
+    th = {t["slug"]: t for t in THEMEN}
+    mail = ""
+    if CONTACT_EMAIL:
+        mail = f'mailto:{CONTACT_EMAIL}?subject={quote("Frage für HR Radar")}&body={quote("Meine Frage (wird anonymisiert veröffentlicht):")}'
+    ask = (f'<div class="pf-ask"><div><h3>Ihre Frage an HR Radar</h3><p>Sie haben eine Frage aus dem HR-Alltag? Schicken Sie sie uns. Ausgewählte Fragen beantworten wir hier, '
+           f'anonymisiert und ohne Angaben zu Personen oder Firmen. Keine Beratung im Einzelfall.</p></div><a class="btn red" href="{mail}">Frage einreichen</a></div>') if mail else ""
+    latest = fs[0]
+    for i, f in enumerate(fs):
+        k = f.get("category", "arbeitsrecht")
+        url = f"{SITE_URL}praxis/{f['id']}.html"
+        secs = "".join(f'<h2>{e(s["h"])}</h2><p>{e(s["p"])}</p>' for s in f.get("sections", []))
+        chk = "".join(f"<li>{e(x)}</li>" for x in f.get("checklist", []))
+        err = "".join(f"<li>{e(x)}</li>" for x in f.get("fehler", []))
+        refs = "".join(f'<span class="ref">{e(r)}</span>' for r in f.get("refs", []))
+        themes = "".join(f'<a class="tool-chip" href="{theme_href(th[s], up)}" style="{cat_style(th[s].get("category", "praxis"))}">{ICONS[th[s].get("category", "praxis")]}{e(th[s].get("short") or th[s]["title"].split(":")[0])}</a>' for s in f.get("themen", []) if s in th)
+        tl = "".join(f'<a class="tool-chip" href="{up}rechner/{c}.html" style="{cat_style(calc[c][3])}">{ICONS[calc[c][3]]}{e(calc[c][1])}</a>' for c in f.get("tools", []) if c in calc)
+        others = "".join(f'<li><a href="{o["id"]}.html">{e(o["title"])}</a></li>' for o in fs if o is not f)[:4000]
+        badge = "Frage der Woche" if i == 0 else "Praxisfrage"
+        origin = "Frage aus der Leserschaft" if f.get("herkunft") == "leser" else "Typische Frage aus der Praxis"
+        body = f"""<div class="narrow page pf-page" style="{cat_style(k)}">
+<div class="crumbs"><a href="{up}index.html">Home</a> › <a href="index.html">Praxisfragen</a></div>
+<span class="eyebrow"><span class="pill">{badge}</span>{origin} · {d_short(f["date"])}</span>
+<h1>{e(f["title"])}</h1>
+<div class="pf-short"><span class="pf-label">Kurz gesagt</span><p>{e(f["kurz"])}</p></div>
+<div class="body">{secs}</div>
+{f'<div class="pf-box pf-do"><h2>Was HR jetzt tun sollte</h2><ul>{chk}</ul></div>' if chk else ''}
+{f'<div class="pf-box pf-dont"><h2>Typische Fehler</h2><ul>{err}</ul></div>' if err else ''}
+{f'<p class="refs-label">Rechtsgrundlagen</p><div class="refs">{refs}</div>' if refs else ''}
+{f'<h2>Mehr zum Thema</h2><div class="tool-chips">{themes}{tl}</div>' if (themes or tl) else ''}
+<p class="theme-note">Allgemeine Information, keine Rechtsberatung. Massgebend sind Gesetz, Vertrag, GAV und die Umstände des Einzelfalls.</p>
+{ask}
+{f'<h2>Weitere Praxisfragen</h2><ul class="pf-more">{others}</ul>' if others else ''}
+{nl_inline(up, "Jede Woche eine neue Praxisfrage", "Die Frage der Woche und die wichtigsten HR-News jeden Dienstag im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}
+</div>"""
+        ld = [{"@context": "https://schema.org", "@type": "QAPage", "mainEntity": {"@type": "Question", "name": f["title"], "text": f["title"], "answerCount": 1,
+               "datePublished": f["date"], "author": PUBLISHER_LD,
+               "acceptedAnswer": {"@type": "Answer", "text": f["kurz"] + " " + " ".join(s["p"] for s in f.get("sections", [])), "datePublished": f["date"], "url": url, "author": PUBLISHER_LD}}},
+              breadcrumb([("Home", SITE_URL), ("Praxisfragen", SITE_URL + "praxis/"), (f["title"], url)])]
+        write(f"praxis/{f['id']}.html", layout(f.get("seo_title", f["title"]), body, 1, desc=f["kurz"][:158], active="praxis", ld=ld, cat=k))
+    rows = "".join(
+        f'<a class="list-row pf-row" href="{f["id"]}.html" style="{cat_style(f.get("category", "arbeitsrecht"))}"><div class="meta">'
+        f'<span class="pill-s">{"Frage der Woche" if i == 0 else e(CATS[f.get("category", "arbeitsrecht")][1])}</span><span>{d_short(f["date"])}</span></div>'
+        f'<h3>{e(f["title"])}</h3><p>{e(f["kurz"][:200].rsplit(" ", 1)[0] + " …" if len(f["kurz"]) > 200 else f["kurz"])}</p></a>'
+        for i, f in enumerate(fs))
+    body = f"""<div class="narrow page">
+<span class="eyebrow"><span class="pill">Praxisfragen</span></span>
+<h1>HR-Praxisfragen: kurz und klar beantwortet</h1>
+<p class="lead">Jede Woche eine Frage aus dem HR-Alltag in der Schweiz: zuerst die kurze Antwort, dann die Rechtslage, was HR jetzt tun sollte und welche Fehler häufig passieren.</p>
+{ask}
+<h2 class="sr-only">Alle Praxisfragen</h2>
+{rows}
+</div>"""
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "HR-Praxisfragen", "url": SITE_URL + "praxis/", "inLanguage": "de-CH"},
+          breadcrumb([("Home", SITE_URL), ("Praxisfragen", SITE_URL + "praxis/")])]
+    write("praxis/index.html", layout("HR-Praxisfragen Schweiz: Frage der Woche", body, 1,
+          desc="Fragen aus dem HR-Alltag kurz und klar beantwortet: Kündigung, Überstunden, Arztzeugnis und mehr, mit Rechtslage, Checkliste und typischen Fehlern. Jede Woche neu.", active="praxis", ld=ld))
+
+
 def build_404():
     body = f"""<div class="narrow page"><span class="eyebrow"><span class="pill">404</span></span>
 <h1>Diese Seite gibt es nicht (mehr)</h1>
@@ -1850,7 +1932,7 @@ def check():
 def main():
     check()
     check_contrast()
-    for d in ("artikel", "rubrik", "thema", "feeds", "meldungen", "ausgaben", "woche", "rechner", "vorschau", "vorlagen", os.path.join("newsletter", "archiv")):
+    for d in ("artikel", "rubrik", "thema", "feeds", "meldungen", "ausgaben", "woche", "rechner", "praxis", "vorschau", "vorlagen", os.path.join("newsletter", "archiv")):
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
     build_home()
     build_news()
@@ -1877,6 +1959,7 @@ def main():
     build_career()
     build_feeds()
     build_themes()
+    build_praxis()
     import wissen
     wissen.build_all(sys.modules[__name__])
     build_404()

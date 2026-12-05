@@ -2,6 +2,7 @@
 from datetime import date, datetime, timedelta
 
 RECHNER = [
+    ("brutto-netto", "Brutto-Netto-Lohnrechner", "Vom Bruttolohn zum Nettolohn und zu den Arbeitgeberkosten: AHV/IV/EO, ALV, Unfall, Krankentaggeld, FAK und BVG, mit den Werten 2026 und 2027.", "lohn"),
     ("kuendigung", "Kündigungsfrist & Sperrfrist", "Wann endet das Arbeitsverhältnis? Mit Probezeit, Dienstjahren und Verlängerung durch Krankheit oder Unfall (Art. 335b, 335c, 336c OR).", "arbeitsrecht"),
     ("lohnfortzahlung", "Lohnfortzahlung bei Krankheit", "Wie lange muss der Lohn weiterbezahlt werden? Nach Berner, Zürcher oder Basler Skala (Art. 324a OR).", "lohn"),
     ("ferien", "Ferienanspruch pro rata", "Ferientage bei Ein- oder Austritt unter dem Jahr und bei Teilzeit (Art. 329a OR).", "gesundheit"),
@@ -187,7 +188,85 @@ $('f').addEventListener('submit',function(ev){ev.preventDefault();
 });
 """
 
+# ---------- Brutto-Netto- und Arbeitgeberkosten-Rechner ----------
+import json as _json, os as _os
+_FZ = _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "data", "familienzulagen.json"), encoding="utf-8"))
+_KT_OPTS = "".join(
+    f'<option value="{r["fak"].replace(",", ".")}"{" selected" if r["k"] == "ZH" else ""}>{r["name"]} ({r["fak"]} %)</option>'
+    for r in sorted(_FZ["rows"], key=lambda r: r["name"]))
+
+LOHN_FORM = f"""
+<form class="calc" id="f" novalidate>
+  <div class="calc-grid">
+    <div class="field"><label for="brutto">Bruttolohn (CHF)</label><input type="number" id="brutto" min="0" step="50" value="6500" required></div>
+    <div class="field"><label for="per">Betrag ist</label><select id="per"><option value="m" selected>Monatslohn</option><option value="j">Jahreslohn</option></select></div>
+    <div class="field"><label for="anz">Anzahl Monatslöhne</label><select id="anz"><option value="12">12</option><option value="13" selected>13</option></select><small>Nur relevant, wenn ein Monatslohn eingegeben wird.</small></div>
+    <div class="field"><label for="alter">Alter im Kalenderjahr</label><input type="number" id="alter" min="15" max="75" step="1" value="40" required><small>Wichtig für BVG-Altersgutschrift und AHV-Rentnerfreibetrag.</small></div>
+    <div class="field"><label for="kt">Kanton (Familienausgleichskasse)</label><select id="kt">{_KT_OPTS}</select><small>Satz der kantonalen Kasse 2026. Verbandskassen haben eigene Sätze.</small></div>
+    <div class="field"><label for="jahr">Jahr</label><select id="jahr"><option value="2027" selected>2027</option><option value="2026">2026</option></select></div>
+  </div>
+  <details class="calc-opt calc-more"><summary>Sätze anpassen (Unfall, Krankentaggeld, Pensionskasse)</summary>
+    <p class="hint">Die Werte sind Beispielsätze. Für ein genaues Ergebnis die Sätze aus Ihren Policen und dem Pensionskassenreglement eintragen.</p>
+    <div class="calc-grid">
+      <div class="field"><label for="nbu">NBU in % (Arbeitnehmer)</label><input type="number" id="nbu" min="0" max="5" step="0.01" value="1.00"><small>Nichtberufsunfall, je nach Versicherer und Branche sehr unterschiedlich.</small></div>
+      <div class="field"><label for="bu">BU in % (Arbeitgeber)</label><input type="number" id="bu" min="0" max="10" step="0.01" value="0.30"><small>Berufsunfall, je nach Risiko des Betriebs.</small></div>
+      <div class="field"><label for="ktg">Krankentaggeld in % (total)</label><input type="number" id="ktg" min="0" max="5" step="0.01" value="1.00"><small>Freiwillig. Im Rechner hälftig aufgeteilt; 0 eingeben, wenn keine Versicherung besteht.</small></div>
+      <div class="field"><label for="fak">FAK in % (Arbeitgeber)</label><input type="number" id="fak" min="0" max="5" step="0.001" value="1.025"><small>Wird mit dem Kanton gesetzt und lässt sich überschreiben.</small></div>
+      <div class="field"><label for="bvgmode">Pensionskasse</label><select id="bvgmode"><option value="min" selected>gesetzliches Minimum (Altersgutschrift)</option><option value="own">eigene Sätze gemäss Reglement</option></select></div>
+      <div class="field bvg-own" hidden><label for="bvgan">PK-Beitrag Arbeitnehmer in % vom koordinierten Lohn</label><input type="number" id="bvgan" min="0" max="30" step="0.1" value="6"></div>
+      <div class="field bvg-own" hidden><label for="bvgag">PK-Beitrag Arbeitgeber in % vom koordinierten Lohn</label><input type="number" id="bvgag" min="0" max="30" step="0.1" value="7"></div>
+    </div>
+  </details>
+  <button class="btn red" type="submit">Berechnen</button>
+</form>
+<div class="calc-result" id="res" hidden aria-live="polite"></div>
+"""
+
+LOHN_JS = r"""
+var BV={2026:{e:22680,k:26460,o:90720,m:3780},2027:{e:23040,k:26880,o:92160,m:3840}};
+var UVGMAX=148200,FREI=16800;
+$('kt').addEventListener('change',function(){$('fak').value=$('kt').value;});
+$('bvgmode').addEventListener('change',function(){var own=$('bvgmode').value==='own';document.querySelectorAll('.bvg-own').forEach(function(x){x.hidden=!own;});});
+function pc(n){return n.toFixed(2).replace('.',',')+' %';}
+$('f').addEventListener('submit',function(ev){ev.preventDefault();
+  var b=+$('brutto').value,per=$('per').value,n=+$('anz').value,a=+$('alter').value,j=$('jahr').value,v=BV[j];
+  if(!(b>0)||!(a>=15&&a<=75)){out('res','<p class="warn">Bitte einen Bruttolohn und ein Alter zwischen 15 und 75 eingeben.</p>');return;}
+  var G=per==='m'?b*n:b, rent=a>=65, jung=a<18;
+  var ahvBase=jung?0:Math.max(0,G-(rent?FREI:0)), alvBase=(rent||jung)?0:Math.min(G,UVGMAX), uvBase=Math.min(G,UVGMAX);
+  var rows=[],notes=[];
+  function row(l,an,ag,info){rows.push([l,an,ag,info||'']);}
+  row('AHV/IV/EO',ahvBase*0.053,ahvBase*0.053,'je 5,3 %');
+  row('ALV',alvBase*0.011,alvBase*0.011,'je 1,1 % bis '+chf(UVGMAX));
+  row('Nichtberufsunfall (NBU)',uvBase*(+$('nbu').value)/100,0,pc(+$('nbu').value)+' bis '+chf(UVGMAX));
+  row('Berufsunfall (BU)',0,uvBase*(+$('bu').value)/100,pc(+$('bu').value));
+  var ktg=+$('ktg').value; if(ktg>0)row('Krankentaggeld',uvBase*ktg/200,uvBase*ktg/200,'je '+pc(ktg/2));
+  row('Familienausgleichskasse (FAK)',0,G*(+$('fak').value)/100,String(+$('fak').value).replace('.',',')+' %');
+  var k=0,bvan=0,bvag=0,bvinfo='';
+  if(G>v.e&&a>=18){k=Math.min(G,v.o)-v.k;if(k<v.m)k=v.m;}
+  if(k>0){
+    if($('bvgmode').value==='own'){bvan=k*(+$('bvgan').value)/100;bvag=k*(+$('bvgag').value)/100;bvinfo='gemäss Ihren Sätzen';}
+    else if(a>=25&&!rent){var r=a<=34?7:(a<=44?10:(a<=54?15:18));bvan=k*r/200;bvag=k*r/200;bvinfo='Altersgutschrift '+r+' %, hälftig';}
+    else{bvinfo=a<25?'nur Risiko (unter 25)':'nach Referenzalter keine Altersgutschrift';}
+  }
+  row('Pensionskasse (BVG)',bvan,bvag,k>0?'koord. Lohn '+chf(k)+(bvinfo?', '+bvinfo:''):'nicht BVG-pflichtig');
+  var san=0,sag=0;rows.forEach(function(r){san+=r[1];sag+=r[2];});
+  var net=G-san, cost=G+sag;
+  var tr=rows.map(function(r){return '<tr><th scope="row">'+r[0]+'<small>'+r[3]+'</small></th><td>'+(r[1]?'– '+chf(r[1]):'–')+'</td><td>'+(r[2]?chf(r[2]):'–')+'</td></tr>';}).join('');
+  if(rent)notes.push('Ab Referenzalter: AHV nur auf dem Lohn über dem Freibetrag von '+chf(FREI)+' pro Jahr, keine ALV. Das Referenzalter der Frauen steigt bis 2028 schrittweise auf 65; bei Jahrgängen mit tieferem Referenzalter bitte selbst prüfen.');
+  if(jung)notes.push('AHV-Beiträge beginnen am 1. Januar nach dem 17. Geburtstag. Vorher sind Lohnbeiträge nur in Ausnahmefällen geschuldet; hier sind keine AHV- und ALV-Beiträge gerechnet.');
+  if(a>=18&&a<25&&k>0&&$('bvgmode').value==='min')notes.push('Unter 25 Jahren ist nur das Risiko Tod und Invalidität versichert. Den Risikobeitrag legt die Pensionskasse fest; er ist hier nicht enthalten.');
+  notes.push('Nicht enthalten: Quellensteuer, Verwaltungskosten der AHV-Ausgleichskasse (Arbeitgeber), Risiko- und Verwaltungsbeiträge der Pensionskasse, Lohnzulagen und Spesen.');
+  if(per==='m'&&n===13)notes.push('Pro Monat gerechnet als Jahreswert geteilt durch '+n+'. In der Praxis wird der PK-Beitrag oft auf 12 Monate verteilt, deshalb kann der Nettolohn einzelner Monate abweichen.');
+  out('res','<p class="big">Nettolohn: <b>'+chf(net/(per==='m'?n:12))+'</b> pro '+(per==='m'?'Monatslohn':'Monat')+'</p>'+
+   '<p>Jahr: Brutto '+chf(G)+', Abzüge '+chf(san)+' ('+pc(san/G*100)+'), Netto <b>'+chf(net)+'</b>.<br>Arbeitgeberkosten: <b>'+chf(cost)+'</b> pro Jahr, also '+pc(sag/G*100)+' Lohnnebenkosten auf dem Bruttolohn.</p>'+
+   '<div class="calc-table-wrap"><table class="calc-table"><thead><tr><th scope="col">Pro Jahr</th><th scope="col">Arbeitnehmer</th><th scope="col">Arbeitgeber</th></tr></thead><tbody>'+tr+
+   '<tr class="sum"><th scope="row">Total</th><td>– '+chf(san)+'</td><td>'+chf(sag)+'</td></tr></tbody></table></div>'+
+   '<ul>'+notes.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ul>');
+});
+"""
+
 CALCS = {
+    "brutto-netto": (LOHN_FORM, LOHN_JS, ["Art. 5 AHVG", "Art. 6quater AHVV", "Art. 3 AVIG", "Art. 91 UVG", "Art. 8 und 16 BVG", "kant. Familienzulagengesetze"]),
     "kuendigung": (KUENDIGUNG_FORM, KUENDIGUNG_JS, ["Art. 335b OR", "Art. 335c OR", "Art. 336c OR", "BGE 134 III 354"]),
     "lohnfortzahlung": (LOHNF_FORM, LOHNF_JS, ["Art. 324a OR", "Art. 324b OR"]),
     "ferien": (FERIEN_FORM, FERIEN_JS, ["Art. 329a OR", "Art. 329b OR"]),

@@ -915,3 +915,28 @@ button.topic { font: 700 .9rem var(--font-body); cursor: pointer; }
 .hub-tile p { color: var(--muted); font-size: .94rem; line-height: 1.55; margin: 0 0 12px; }
 .hub-tile .more { margin-top: auto; color: var(--catc); font-weight: 800; font-size: .92rem; }
 @media (max-width: 760px) { .career-hub { grid-template-columns: minmax(0, 1fr); } }
+
+/* Brutto-Netto-Rechner */
+.calc-more summary { cursor: pointer; font-weight: 800; }
+.calc-more[open] summary { margin-bottom: 10px; }
+.calc-table-wrap { overflow-x: auto; margin: 14px 0; }
+.calc-table { width: 100%; border-collapse: collapse; background: var(--paper); border-radius: 14px; overflow: hidden; font-size: .95rem; }
+.calc-table th, .calc-table td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: top; }
+.calc-table th[scope="row"], .calc-table thead th:first-child { text-align: left; }
+.calc-table th[scope="row"] small { display: block; color: var(--muted); font-weight: 500; font-size: .8rem; }
+.calc-table thead th { font-size: .82rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.calc-table tr.sum th, .calc-table tr.sum td { font-weight: 800; border-bottom: 0; }
+
+/* Praxisfragen */
+.pf-short { background: var(--catb); border-left: 5px solid var(--catc); border-radius: var(--radius); padding: 18px 22px; margin: 18px 0 8px; }
+.pf-short p { margin: 0; font-size: 1.08rem; line-height: 1.55; }
+.pf-label { display: block; font-weight: 800; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--catc); margin-bottom: 6px; }
+.pf-box { border-radius: var(--radius); padding: 18px 22px; margin: 22px 0; background: var(--paper); box-shadow: var(--shadow); }
+.pf-box h2 { margin-top: 0; font-size: 1.15rem; }
+.pf-box ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.pf-do { border-top: 4px solid #2e8b57; }
+.pf-dont { border-top: 4px solid var(--accent-ink); }
+.pf-ask { display: flex; gap: 18px; align-items: center; justify-content: space-between; flex-wrap: wrap; background: var(--paper); border: 1.5px dashed var(--line); border-radius: var(--radius); padding: 18px 22px; margin: 26px 0; }
+.pf-ask h3 { margin: 0 0 4px; }
+.pf-ask p { margin: 0; color: var(--muted); max-width: 52ch; }
+.pf-more { padding-left: 1.2em; display: grid; gap: 6px; }
