@@ -2631,7 +2631,7 @@
       "category": "praxis",
       "title": "HR-Weiterbildung in der Schweiz: Abschlüsse, Schulen und Kosten",
       "seo_title": "HR-Weiterbildung Schweiz: Abschlüsse, Schulen und Kosten",
-      "description": "Alle HR-Weiterbildungen der Schweiz im Vergleich: HR-Assistent/in HRSE, HR-Fachfrau/-mann mit eidg. Fachausweis, Leiter/in HR mit eidg. Diplom, CAS und MAS, mit Anbietern, Kosten und Bundesbeiträgen.",
+      "description": "Alle HR-Weiterbildungen der Schweiz im Vergleich: HR-Assistent/in HRSE, HR-Fachfrau/-mann mit eidg. Fachausweis, Leiter/in HR mit eidg. Diplom, CAS und MAS, mit Schulen pro Abschluss, Kosten und Bundesbeiträgen.",
       "intro": "Wer im HR weiterkommen will, hat in der Schweiz drei Wege: die höhere Berufsbildung mit eidgenössischen Prüfungen, die Weiterbildung an Hochschulen (CAS, DAS, MAS) und kürzere Zertifikatskurse, etwa im Payroll oder Arbeitsrecht. Diese Übersicht zeigt die wichtigsten Abschlüsse, typische Anbieter und wie der Bund die Kosten mitträgt. Stand November 2026, Angaben ohne Gewähr; massgebend sind die Angaben der Prüfungsträger und Schulen.",
       "sections": [
         {
@@ -2692,6 +2692,67 @@
           ]
         },
         {
+          "h": "Schulen für HR-Assistent/in HRSE",
+          "p": "Diese Schulen bereiten auf die Zertifikatsprüfung HR-Assistent/in von HRSE vor. Auswahl in alphabetischer Reihenfolge, ohne Wertung und ohne Gewähr; viele Schulen bieten den Lehrgang an mehreren Standorten und online an. Die vollständige, laufend aktualisierte Liste aller Anbieter findet sich auf berufsberatung.ch.",
+          "items": [
+            {
+              "t": "BVS Business School St. Gallen",
+              "d": "Präsenz, Blended Learning oder online",
+              "u": "https://www.berufsberatung.ch/dyn/show/2886?id=11628"
+            },
+            {
+              "t": "FHNW Hochschule für Wirtschaft",
+              "d": "Vorbereitungskurs am Campus Olten",
+              "u": "https://www.fhnw.ch/de/weiterbildung/wirtschaft/personalassistenten"
+            },
+            {
+              "t": "GET Kaderschule Zug",
+              "d": "online, rund 5 Monate",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/get-kaderschule-zug/hr-assistent-in-hrse"
+            },
+            {
+              "t": "IFAGE Genève",
+              "d": "Certificat d'assistant-e en gestion du personnel HRSE, auf Französisch",
+              "u": "https://www.orientation.ch/fr/formations/ifage-fondation-pour-la-formation-des-adultes-a-geneve/assistant-assistante-en-gestion"
+            },
+            {
+              "t": "KV Business School Zürich",
+              "d": "Zürich, auch kompakt im Blended Learning",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-business-school-zuerich/hr-assistentin-hr-assistent"
+            },
+            {
+              "t": "KV Luzern Berufsakademie",
+              "d": "Luzern",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-luzern-berufsakademie/hr-assistent-in"
+            },
+            {
+              "t": "Lernwerkstatt Olten",
+              "d": "100 % online, gemeinsames Angebot mit dem ZbW St. Gallen",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/lernwerkstatt-olten/hr-assistent-in-hrse"
+            },
+            {
+              "t": "SIMAKOM Managementschule",
+              "d": "Luzern und Sursee",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/simakom-managementschule/hr-assistent-in-hrse-human-resources-swiss-exams"
+            },
+            {
+              "t": "WBZ Weiterbildungszentrum Kanton Luzern",
+              "d": "mehrere Standorte im Kanton Luzern",
+              "u": "https://www.berufsberatung.ch/dyn/show/2886?id=12846"
+            },
+            {
+              "t": "WKS KV Bildung",
+              "d": "Bern, Blended Learning",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/wks-kv-bildung-weiterbildung/hr-assistent-in-hrse"
+            },
+            {
+              "t": "WSF Wirtschaftsschule Five",
+              "d": "zahlreiche Standorte von Bern bis St. Gallen, auch online",
+              "u": "https://www.wirtschaftsschule-five.ch"
+            }
+          ]
+        },
+        {
           "h": "Eidgenössischer Fachausweis (Berufsprüfung)",
           "p": "Die Berufsprüfung HR-Fachfrau/HR-Fachmann mit eidg. Fachausweis ist der zentrale Berufsabschluss im HR. Sie wird in drei Fachrichtungen abgelegt: betriebliches Human Resource Management, öffentliche Personalvermittlung und -beratung sowie private Personalvermittlung und -verleih. Zulassungsvoraussetzung sind ein Abschluss auf Sekundarstufe II (z.B. EFZ oder Maturität), das HRSE-Zertifikat als HR-Assistent/in und Berufspraxis im HR. Die Vorbereitungslehrgänge dauern meist zwei bis drei Semester. Für Sozialversicherungen, Personalvorsorge und betriebliche Ausbildung gibt es angrenzende Fachausweise.",
           "items": [
@@ -2718,6 +2779,108 @@
           ]
         },
         {
+          "h": "Schulen für HR-Fachfrau/HR-Fachmann mit eidg. Fachausweis",
+          "p": "Vorbereitungslehrgänge auf die Berufsprüfung von HRSE, meist für die Fachrichtung A (betriebliches HRM); einzelne Schulen bieten auch die Fachrichtung C (private Personalvermittlung) an. Auswahl in alphabetischer Reihenfolge, ohne Wertung und ohne Gewähr; viele Schulen bieten den Lehrgang an mehreren Standorten und online an. Die vollständige, laufend aktualisierte Liste aller Anbieter findet sich auf berufsberatung.ch.",
+          "items": [
+            {
+              "t": "BVS Business-School Luzern",
+              "d": "Luzern",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/bvs-business-school-luzern/hr-fachmann-frau"
+            },
+            {
+              "t": "eFachausweis",
+              "d": "online, alle Fachrichtungen, selbstgesteuert oder mit Mentoring",
+              "u": "https://www.efachausweis.ch"
+            },
+            {
+              "t": "EBZ Erwachsenenbildungszentrum Olten",
+              "d": "Blended Learning",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/erwachsenenbildungszentrum-ebz-olten/hr-fachmann-frau-bp"
+            },
+            {
+              "t": "FHNW Hochschule für Wirtschaft",
+              "d": "Campus Olten, mit Testat der FHNW",
+              "u": "https://www.fhnw.ch/de/weiterbildung/wirtschaft/vorbereitung-hr-fachperson"
+            },
+            {
+              "t": "Handelsschule KV Aarau",
+              "d": "Aarau, Fachrichtungen A und C",
+              "u": "https://www.hkvaarau.ch"
+            },
+            {
+              "t": "IFAGE Genève",
+              "d": "Spécialiste RH avec brevet fédéral, Optionen A und C, auf Französisch",
+              "u": "https://www.orientation.ch/fr/formations/ifage-fondation-pour-la-formation-des-adultes-a-geneve/specialiste-rh-option-a-gestion"
+            },
+            {
+              "t": "KV Business School Zürich",
+              "d": "Zürich, Präsenz oder Blended Learning, zwei Semester",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-business-school-zuerich/hr-fachmann-frau-bp"
+            },
+            {
+              "t": "KV Luzern Berufsakademie",
+              "d": "Luzern, zwei Semester",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-luzern-berufsakademie/hr-fachmann-frau"
+            },
+            {
+              "t": "Lernwerkstatt Olten",
+              "d": "an vielen Standorten und online",
+              "u": "https://www.lernwerkstatt.ch"
+            },
+            {
+              "t": "SIMAKOM Managementschule",
+              "d": "Luzern",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/simakom-managementschule/hr-fachmann-frau-mit-eidg-fachausweis"
+            },
+            {
+              "t": "WKS KV Bildung",
+              "d": "Präsenz in Bern, mit hohem Online-Anteil in Zürich",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/wks-kv-bildung-weiterbildung/hr-fachmann-frau-bp"
+            },
+            {
+              "t": "WSF Wirtschaftsschule Five",
+              "d": "zahlreiche Standorte, vor Ort, Blended oder komplett online",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/wirtschaftsschule-five-wsf/hr-fachmann-frau-bp"
+            },
+            {
+              "t": "zB. Zentrum Bildung",
+              "d": "Baden und Brugg, Fachrichtungen A und C",
+              "u": "https://www.zentrumbildung.ch/hr-fachleute"
+            }
+          ]
+        },
+        {
+          "h": "Schulen für Sozialversicherungs-Fachleute mit eidg. Fachausweis",
+          "p": "Angrenzender Fachausweis, der für Lohn- und Sozialversicherungsverantwortliche im HR besonders nützlich ist. Auswahl in alphabetischer Reihenfolge, ohne Wertung und ohne Gewähr; viele Schulen bieten den Lehrgang an mehreren Standorten und online an. Die vollständige, laufend aktualisierte Liste aller Anbieter findet sich auf berufsberatung.ch.",
+          "items": [
+            {
+              "t": "eFachausweis",
+              "d": "online, selbstgesteuert oder mit Mentoring",
+              "u": "https://www.efachausweis.ch"
+            },
+            {
+              "t": "EBZ Erwachsenenbildungszentrum Solothurn",
+              "d": "Solothurn",
+              "u": "https://ebzsolothurn.so.ch/fileadmin/ebzsolothurn/pdf/Detailbroschueren/Sozialversicherungsfachleute_eidg._FA.pdf"
+            },
+            {
+              "t": "KV Business School Zürich",
+              "d": "Zürich",
+              "u": "https://www.kv-business-school.ch"
+            },
+            {
+              "t": "NBW Bern",
+              "d": "Urtenen-Schönbühl",
+              "u": "https://www.berufsberatung.ch/dyn/show/2886?id=16352"
+            },
+            {
+              "t": "SWS Schulen für Wirtschaft und Sprachen",
+              "d": "online, 14 Monate, in zwei Stufen",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/sws-schulen-fuer-wirtschaft-sprachen/sozialversicherungs-fachmann-frau-bp"
+            }
+          ]
+        },
+        {
           "h": "Eidgenössisches Diplom (höhere Fachprüfung)",
           "p": "Die höchste Stufe der höheren Berufsbildung richtet sich an HR-Verantwortliche mit Führungs- und Strategieaufgaben. Für die höhere Fachprüfung Leiter/in Human Resources verlangt die Prüfungsordnung in der Regel einen Fachausweis im HR oder einen gleichwertigen Abschluss sowie mehrjährige Berufserfahrung, davon mindestens zwei Jahre in einer HR-Funktion; Personen mit Hochschulabschluss oder langjähriger Führungserfahrung haben eigene Zulassungswege. Die Details stehen in der Prüfungsordnung von HRSE.",
           "items": [
@@ -2730,6 +2893,42 @@
               "t": "Sozialversicherungs-Experte/-Expertin mit eidg. Diplom",
               "d": "Zulassung mit eidg. Fachausweis Sozialversicherung und einem Jahr Praxis seit dem Fachausweis",
               "u": "https://www.berufsberatung.ch"
+            }
+          ]
+        },
+        {
+          "h": "Schulen für Leiter/in Human Resources mit eidg. Diplom",
+          "p": "Vorbereitungslehrgänge auf die höhere Fachprüfung von HRSE. Auswahl in alphabetischer Reihenfolge, ohne Wertung und ohne Gewähr; viele Schulen bieten den Lehrgang an mehreren Standorten und online an. Die vollständige, laufend aktualisierte Liste aller Anbieter findet sich auf berufsberatung.ch.",
+          "items": [
+            {
+              "t": "AKAD Zürich",
+              "d": "Präsenzunterricht",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/akad-zuerich/hr-leiter-in-hfp"
+            },
+            {
+              "t": "GET Kaderschule Winterthur",
+              "d": "modular aufgebaut, deckt die gesamte Prüfungsvorbereitung ab",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/get-kaderschule-winterthur/leiter-in-human-resources-hfp"
+            },
+            {
+              "t": "IFAGE Genève und CVPC Sion",
+              "d": "gemeinsamer Lehrgang Directeur/trice des ressources humaines, auf Französisch",
+              "u": "https://www.orientation.ch/dyn/show/2886?id=67534"
+            },
+            {
+              "t": "Kairos Academy of Art and Science",
+              "d": "Vorbereitung auf die höhere Fachprüfung",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kairos-academy-of-art-and-science/leiter-in-human-resources-hfp"
+            },
+            {
+              "t": "NBW Bern",
+              "d": "Urtenen-Schönbühl, Blended Learning",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/nbw-bern/leiter-in-human-resources-hfp"
+            },
+            {
+              "t": "NBW Zürich",
+              "d": "Zürich, zwei Semester, Präsenz und Online gleichzeitig",
+              "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/nbw-zuerich/leiter-in-human-resources-hfp"
             }
           ]
         },
