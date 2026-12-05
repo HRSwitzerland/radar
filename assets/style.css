@@ -1013,3 +1013,6 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 .sw-flag.ch { border-color: var(--ink); color: var(--ink); }
 .sw-link { margin-top: auto; font-weight: 700; font-size: .92rem; }
 .sw-tips { background: var(--paper); border: 1.5px solid var(--line); border-radius: 18px; padding: 6px 22px 10px; margin-top: 24px; }
+.tools-jump { font-weight: 700; margin-top: 10px; }
+.tools-sec .block-head { align-items: flex-end; }
+.tools-sec .np-sub { margin: 4px 0 0; }

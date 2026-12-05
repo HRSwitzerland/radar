@@ -411,10 +411,11 @@ JOBS_ON = JOBS_N >= JOBS_MIN
 
 # Seiten (Hauptmenü-Bereiche), auf denen die Rubrikenleiste nicht erscheint,
 # damit sie nicht wie ein Untermenü dieser Bereiche wirkt.
-NO_CATS_BAR = {"aenderungen", "rechner", "praxis", "urteile", "software", "karriere", "newsletter", "ueber"}
+TOOLS_GROUP = {"rechner", "vorlagen", "software", "feiertage", "familienzulagen"}
+NO_CATS_BAR = {"aenderungen", "tools", "rechner", "praxis", "urteile", "software", "karriere", "newsletter", "ueber"}
 
 
-FOOT_LINKS = [("thema/index.html", "Themen"), ("praxis/index.html", "Praxisfragen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
+FOOT_LINKS = [("tools.html", "Tools"), ("thema/index.html", "Themen"), ("praxis/index.html", "Praxisfragen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
               ("vorlagen/index.html", "Vorlagen"), ("urteile/index.html", "Urteile"), ("software/index.html", "HR-Software"), ("feiertage.html", "Feiertage"), ("familienzulagen.html", "Familienzulagen"),
               ("karriere.html", "Karriere im HR")] + ([("stellen.html", "HR-Jobs")] if JOBS_ON else []) + [("weiterbildung.html", "HR-Weiterbildung"), ("ausbildung.html", "HR-Studium")] + \
              [("suche.html", "Suche"), ("feed.xml", "RSS-Feed"), ("ueber.html", "Über"), ("redaktion.html", "Redaktion")] + ([("unterstuetzen.html", "Unterstützen")] if SUPPORT_URL else []) + \
@@ -426,7 +427,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
     if show_cats is None:
         show_cats = active not in NO_CATS_BAR
     def nav(href, label, key, cls=""):
-        cur = ' aria-current="page"' if key == active else ""
+        cur = ' aria-current="page"' if key == active or (key == "tools" and active in TOOLS_GROUP) else ""
         c = f' class="{cls}"' if cls else ""
         return f'<a href="{up}{href}"{cur}{c}>{label}</a>'
     if title == SITE_NAME:
@@ -481,7 +482,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
       {nav("index.html", "Home", "home", "nav-home")}
       {nav("news.html", "News", "news")}
       {nav("aenderungen.html", "Das ändert sich", "aenderungen")}
-      {nav("rechner/index.html", "Rechner", "rechner")}
+      {nav("tools.html", "Tools", "tools")}
       {nav("urteile/index.html", "Urteile", "urteile")}
       {nav("karriere.html", "Karriere", "karriere")}
       {nav("newsletter.html", "Newsletter", "newsletter", "cta")}
@@ -1294,6 +1295,37 @@ def build_weeks():
     write("woche/index.html", layout("Wochenrückblicke", body, 1, active="woche"))
 
 
+def build_tools_hub():
+    """Seite «Tools»: Rechner, Vorlagen, HR-Software und Nachschlagewerke an einem Ort."""
+    import json as _json
+    import software
+    V = _json.load(open(os.path.join(ROOT, "data", "vorlagen.json"), encoding="utf-8"))["vorlagen"]
+    def card(href, k, title, desc, more):
+        return f'<a class="tool-card" href="{href}" style="{cat_style(k)}"><span class="mini-ico" aria-hidden="true">{ICONS[k]}</span><h3>{e(title)}</h3><p>{e(desc)}</p><span class="more">{more}</span></a>'
+    rechner = "".join(card(f"rechner/{k}.html", c, t, d, "Rechner öffnen") for k, t, d, c in tools.RECHNER)
+    vorl = "".join(card(f"vorlagen/{v['slug']}.html", "praxis", v["title"], v.get("description", "")[:150], "Vorlage öffnen") for v in V)
+    n_sw = len(software.load(sys.modules[__name__])["tools"])
+    sw = "".join(card(f"software/{slug}.html", "digital", name, intro[:150].rsplit(" ", 1)[0] + " …" if len(intro) > 150 else intro, "Tools vergleichen")
+                 for _, slug, name, _, intro, _ in software.CATS)
+    ref = card("feiertage.html", "praxis", "Feiertage nach Kanton", "Alle gesetzlichen und kantonalen Feiertage mit Arbeitstagen pro Monat.", "Feiertage ansehen") + \
+        card("familienzulagen.html", "lohn", "Familienzulagen nach Kanton", "Kinder- und Ausbildungszulagen aller Kantone im Überblick.", "Zulagen ansehen")
+    sec = lambda id_, h, p, cards, link: f'<section class="block tools-sec" id="{id_}"><div class="wrap"><div class="block-head"><div><h2>{h}</h2><p class="np-sub">{p}</p></div>{link}</div><div class="tool-grid">{cards}</div></div></section>'
+    body = f"""<section class="cat-hero chg-hero"><div class="wrap">
+  <span class="cat-big" aria-hidden="true">{ICONS['digital']}</span>
+  <div><span class="hand">Werkzeugkiste</span><h1>Tools für HR</h1><p class="lead">Rechner, Vorlagen, eine Übersicht über HR-Software und Nachschlagewerke für den HR-Alltag in der Schweiz, alles kostenlos.</p>
+  <p class="tools-jump"><a href="#rechner">Rechner</a> · <a href="#vorlagen">Vorlagen</a> · <a href="#software">HR-Software</a> · <a href="#nachschlagen">Nachschlagen</a></p></div>
+</div></section>
+{sec("rechner", "Rechner", "Fristen, Lohn und Ferien in Sekunden berechnet, mit Rechtsgrundlagen.", rechner, '<a class="more-link" href="rechner/index.html">Alle Rechner →</a>')}
+{sec("vorlagen", "Vorlagen", "Muster als Word und PDF, mit Hinweisen zur Verwendung.", vorl, '<a class="more-link" href="vorlagen/index.html">Alle Vorlagen →</a>')}
+{sec("software", "HR-Software", f"{n_sw} Tools für Recruiting, Personaladministration, Lohn, Zeiterfassung und Zeugnisse, mit Preisrahmen und Tipps.", sw, '<a class="more-link" href="software/index.html">Alle Tools mit Filter →</a>')}
+{sec("nachschlagen", "Nachschlagen", "Werte und Daten, die im HR immer wieder gebraucht werden.", ref, "")}
+{nl_inline("", "Möchten Sie auf dem Laufenden bleiben?", "Neue Rechner, Vorlagen und die wichtigsten HR-News jeden Dienstag im Postfach. Kostenlos und jederzeit abbestellbar.")}"""
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Tools für HR", "url": SITE_URL + "tools.html", "inLanguage": "de-CH", "publisher": PUBLISHER_LD},
+          breadcrumb([("Home", SITE_URL), ("Tools", SITE_URL + "tools.html")])]
+    write("tools.html", layout("Tools für HR: Rechner, Vorlagen und HR-Software", body, 0, active="tools", ld=ld,
+          desc="Kostenlose HR-Tools für die Schweiz: Brutto-Netto- und Fristenrechner, Vorlagen als Word und PDF, Übersicht über HR-Software, Feiertage und Familienzulagen."))
+
+
 def build_calculators():
     up = "../"
     cards = ""
@@ -2051,6 +2083,7 @@ def main():
     urteile.build(sys.modules[__name__])
     import software
     software.build(sys.modules[__name__])
+    build_tools_hub()
     build_404()
     build_sitemap()
     print(f"OK: {len(DATA['articles'])} Artikel in {len(CATS)} Rubriken, {drafts} Entwürfe")

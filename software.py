@@ -102,7 +102,7 @@ def build(B):
     up = "../"
     hero = lambda h1, lead, crumb: f"""<section class="cat-hero" style="{B.cat_style('digital')}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{B.ICONS['digital']}</span>
-  <div><div class="crumbs"><a href="{up}index.html">Home</a> › {crumb}</div><span class="hand">HR-Software Schweiz</span>
+  <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="{up}tools.html">Tools</a> › {crumb}</div><span class="hand">HR-Software Schweiz</span>
   <h1>{e(h1)}</h1><p class="lead">{e(lead)}</p></div>
 </div></section>"""
     # Übersicht
