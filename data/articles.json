@@ -9,8 +9,80 @@
     "support_url": "https://buymeacoffee.com/hrradar",
     "goatcounter": "hrradar"
   },
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "articles": [
+    {
+      "id": "asylsuchende-anstellen-meldeverfahren-asylstrategie-2027",
+      "published": "2026-12-05",
+      "date": "2026-12-04",
+      "category": "gesetze",
+      "tags": [
+        "Arbeitsbewilligung",
+        "Asyl",
+        "Status S",
+        "Fachkräfte",
+        "Migration"
+      ],
+      "title": "Asylsuchende anstellen: Bundesrat will die Bewilligung durch eine Meldung ersetzen",
+      "seo_title": "Asylsuchende anstellen: Meldung statt Bewilligung",
+      "teaser": "Mit der Asylstrategie 2027 schlägt der Bundesrat vor, dass Arbeitgeber Asylsuchende künftig nur noch melden statt bewilligen lassen müssen. Dazu kommen neue Namen für Status F und S. Was gilt heute, was könnte sich ändern?",
+      "summary": "Der Bundesrat hat am 4. Dezember 2026 ein Gesetzespaket zur Asylstrategie 2027 in die Vernehmlassung geschickt, die bis im März 2027 dauert. Für Arbeitgeber zentral: Wer Asylsuchende oder Personen anstellt, die einem Kanton zugeteilt sind und um kollektiven Schutz ersuchen, soll die Stelle nur noch der Behörde melden; eine Bewilligung wäre nicht mehr nötig. Die vorläufige Aufnahme soll neu «individueller Schutz» heissen, der Status S «kollektiver Schutz». In Kraft ist davon noch nichts, bis auf Weiteres gilt das heutige Bewilligungsverfahren.",
+      "sections": [
+        {
+          "h": "Was der Bundesrat vorschlägt",
+          "p": "Das Paket trägt den Titel «Bundesgesetz über die Stärkung der Sicherheit und der Integration sowie über die Beschleunigung der Verfahren im Asyl- und Ausländerbereich» und wird von einer Änderung der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) begleitet. Es setzt Massnahmen um, auf die sich Bund, Kantone, Städte und Gemeinden im Rahmen der Asylstrategie 2027 verständigt haben. Neben Verschärfungen bei Verfahren und Sicherheit, etwa einer Testphase für eine Vorprüfung der Zuständigkeit frühestens ab 2029, enthält es mehrere Punkte zur Integration in den Arbeitsmarkt. Laut Staatssekretariat für Migration (SEM) soll es künftig genügen, wenn der Arbeitgeber die Erwerbstätigkeit einer asylsuchenden Person den Behörden meldet. Gemäss SRF gilt das auch für Personen, die um kollektiven Schutz ersuchen und bereits einem Kanton zugeteilt sind."
+        },
+        {
+          "h": "Was heute gilt",
+          "p": "Asylsuchende mit Ausweis N dürfen während des Aufenthalts in einem Bundesasylzentrum nicht arbeiten. Nach der Zuteilung an einen Kanton muss der Arbeitgeber bei der kantonalen Arbeitsmarkt- oder Migrationsbehörde ein Gesuch stellen; bewilligt wird nur, wenn die Arbeitsmarktlage es erlaubt, die orts- und branchenüblichen Lohn- und Arbeitsbedingungen eingehalten sind und der Vorrang inländischer Arbeitskräfte beachtet ist. Kantone können die Bewilligungen auf bestimmte Branchen beschränken, auch ein Stellen- oder Berufswechsel braucht eine neue Bewilligung. Für anerkannte Flüchtlinge und vorläufig Aufgenommene (Ausweis B oder F) gilt dagegen schon ein Meldeverfahren über EasyGov.swiss oder ein Formular, und seit dem 1. Dezember 2025 auch für Personen mit Status S. Die Meldung muss vor Arbeitsbeginn erfolgen, Beginn und Ende der Stelle sind zu melden."
+        },
+        {
+          "h": "Neue Namen für Status F und S",
+          "p": "Die vorläufige Aufnahme soll neu «individueller Schutz» heissen, der vorübergehende Schutz (Status S) «kollektiver Schutz». Der Bundesrat begründet das damit, dass das Wort «vorläufig» die Stellensuche erschwere, obwohl viele Betroffene lange in der Schweiz bleiben. An den Voraussetzungen für die Gewährung und Beendigung des Schutzes soll sich laut SEM nichts ändern. In der VZAE soll zudem eine eigene Bestimmung regeln, unter welchen Voraussetzungen der individuelle Schutz in eine ordentliche Aufenthaltsbewilligung umgewandelt werden kann. Die Kantone sollen Asylsuchende ab der Zuteilung fördern und dafür früher Bundesbeiträge erhalten."
+        },
+        {
+          "h": "Reaktionen und weiterer Fahrplan",
+          "p": "Die Reaktionen fallen gemischt aus. Laut SRF begrüssen die GLP und die linken Parteien die bessere Arbeitsmarktintegration, die Linke und die Schweizerische Flüchtlingshilfe kritisieren aber die geplante Vorprüfung scharf. Die SVP bezweifelt, dass die Vorprüfung viel bringt, weil weiterhin Rechtsmittel möglich wären; aus bürgerlichen Kreisen wird seit Längerem eine strengere Asylpolitik verlangt. Nach der Vernehmlassung wertet der Bundesrat die Stellungnahmen aus und legt dem Parlament eine Botschaft vor. Ob für Asylsuchende im Meldeverfahren weiterhin ein Inländervorrang oder eine Prüfung der Lohnbedingungen gilt, lässt sich aus den bisher veröffentlichten Zusammenfassungen nicht im Detail ablesen."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Bis zu einem Inkrafttreten bleibt es bei der Bewilligungspflicht für Asylsuchende mit Ausweis N. Arbeiten erst nach dem positiven Entscheid der kantonalen Behörde beginnen lassen, sonst drohen Sanktionen wegen Beschäftigung ohne Bewilligung.",
+        "Das heisst für HR: Für Personen mit Ausweis B (Flüchtlinge), F und S genügt schon heute eine Meldung vor Arbeitsbeginn über EasyGov.swiss; prüfen Sie, ob Ihre Onboarding-Checklisten die verschiedenen Ausweise korrekt unterscheiden und auch das Austrittsdatum melden.",
+        "Das heisst für HR: Wer regelmässig Geflüchtete rekrutiert, etwa in Gastronomie, Logistik, Reinigung oder Pflege, kann sich über den Arbeitgeberverband oder die Branche an der Vernehmlassung bis im März 2027 beteiligen.",
+        "Das heisst für HR: Die neuen Bezeichnungen «individueller» und «kollektiver Schutz» kommen erst mit der Gesetzesänderung; HR-Systeme und Formulare müssen jetzt noch nicht angepasst werden."
+      ],
+      "refs": [
+        "Art. 43 AsylG",
+        "Art. 85a AIG",
+        "VZAE"
+      ],
+      "sources": [
+        {
+          "label": "SEM: Asylstrategie 2027, 4.12.2026",
+          "url": "https://www.sem.admin.ch/de/asylstrategie-2027"
+        },
+        {
+          "label": "Bundesrat: Vernehmlassungseröffnung EJPD Asylstrategie 2027, 4.12.2026",
+          "url": "https://www.admin.ch/de/newnsb/WeVdZgavONE0"
+        },
+        {
+          "label": "SRF: Beat Jans legt Asylpaket vor, 4.12.2026",
+          "url": "https://www.srf.ch/news/schweiz/asylstrategie-2027-verfahren-sicherheit-integration-beat-jans-legt-asylpaket-vor"
+        },
+        {
+          "label": "Bote der Urschweiz (CH Media): Das sind die wichtigsten Punkte der Asyl-Reform, 4.12.2026",
+          "url": "https://www.bote.ch/nachrichten/schweizundwelt/jans-setzt-zur-grossen-asyl-reform-an-das-sind-die-wichtigsten-punkte-art-1735721"
+        },
+        {
+          "label": "SEM: Erwerbstätige aus dem Asylbereich",
+          "url": "https://www.sem.admin.ch/sem/de/home/themen/arbeit/erwerbstaetige_asylbereich.html"
+        },
+        {
+          "label": "SEM: FAQ Erwerbstätige aus dem Asylbereich",
+          "url": "https://www.sem.admin.ch/de/faq-erwerbstaetige-asylbereich"
+        }
+      ]
+    },
     {
       "id": "2c-240-2026-mindestlohn-genf-reitzentrum",
       "published": "2026-12-04",
