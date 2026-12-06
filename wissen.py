@@ -74,7 +74,7 @@ def build_vorlagen():
                 c = calc[v["tool"]]
                 tool = f'<p>Passend dazu: <a href="{up}rechner/{c[0]}.html">{B.e(c[1])}</a></p>'
         others = "".join(f'<a class="topic" href="{x["slug"]}.html">{B.e(x["short"])}</a>' for x in V if x is not v)
-        body = hero("praxis", "Muster", v["title"], v["intro"], (1, [("Aktuell", "index.html"), ("Vorlagen & Hilfen", "vorlagen/index.html")])) + f"""
+        body = hero("praxis", "Muster", v["title"], v["intro"], (1, [("Home", "index.html"), ("Tools", "tools.html"), ("Vorlagen", "vorlagen/index.html")])) + f"""
 <div class="narrow page vorlage">
 {gewaehr("Die Vorlage muss vor der Verwendung an den Einzelfall angepasst werden.")}
 <div class="dl-box"><div><b>Vorlage herunterladen</b><p>Gelb markierte Stellen ergänzen, Optionen streichen, Unpassendes löschen.</p></div>
@@ -101,7 +101,7 @@ def build_vorlagen():
              + tc(f"{up}familienzulagen.html", "lohn", "Familienzulagen nach Kanton", "Kinder-, Ausbildungs- und Geburtszulagen und FAK-Beiträge.", "Öffnen")
              + tc(f"{up}rechner/index.html", "lohn", "Rechner", "Kündigungsfrist, Ferien, Lohnfortzahlung und mehr.", "Öffnen"))
     body = hero("praxis", "Muster", "HR-Vorlagen und Muster", "Kostenlose Mustervorlagen für den HR-Alltag in der Schweiz, als Word-Datei zum Anpassen und als PDF, mit Hinweisen, worauf Sie achten müssen. Dazu wichtige Urteile, Feiertage und Familienzulagen nach Kanton.",
-                (1, [("Aktuell", "index.html")])) + f"""
+                (1, [("Home", "index.html"), ("Tools", "tools.html")])) + f"""
 <section class="block"><div class="wrap">{gewaehr("Mustervorlagen decken nicht jeden Fall ab; prüfen Sie Arbeitsvertrag, Reglemente und GAV.")}<h2>Mustervorlagen als Word und PDF</h2><div class="tool-grid">{cards}</div>
 <h2>Weitere Hilfen</h2><div class="tool-grid">{extra}</div></div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Vorlagen für HR", "url": B.SITE_URL + "vorlagen/", "inLanguage": "de-CH"},
@@ -132,7 +132,7 @@ def build_feiertage():
         on_wd = [h for h in hs if dt.date.fromisoformat(h["d"]).weekday() < 5]
         krows += f'<tr><th scope="row">{k}</th><td data-l="Feiertage">{len(hs)}</td><td data-l="davon Mo–Fr">{len(on_wd)}</td><td data-l="Arbeitstage">{weekdays - len(on_wd)}</td></tr>'
     body = hero("praxis", "Kalender", f"Feiertage {jahr} in der Schweiz nach Kanton", f"Alle gesetzlichen und den Sonntagen gleichgestellten Feiertage {jahr} in den 26 Kantonen, mit Wochentag und der Zahl der Arbeitstage pro Kanton für Planung und Lohn.",
-                (0, [("Aktuell", "index.html"), ("Vorlagen & Hilfen", "vorlagen/index.html")])) + f"""
+                (0, [("Home", "index.html"), ("Tools", "tools.html")])) + f"""
 <div class="narrow page">
 {gewaehr("Regionale und kommunale Abweichungen sind möglich; massgebend sind die kantonalen Erlasse und das Verzeichnis des Bundesamts für Justiz.")}
 <h2>Die Feiertage {jahr}</h2>
@@ -166,7 +166,7 @@ def build_zulagen():
         rows += (f'<tr><th scope="row">{r["k"]}<small>{B.e(r["name"])}</small>{neu}</th><td data-l="Kinderzulage">{B.e(r["kz"])}</td><td data-l="Ausbildungszulage">{B.e(r["az"])}</td>'
                  f'<td data-l="Geburtszulage">{B.e(r["gz"])}</td><td data-l="Beitrag FAK in %">{B.e(r["fak"])}</td></tr>')
     body = hero("lohn", "Lohn", "Familienzulagen nach Kanton: Kinder- und Ausbildungszulagen", "Die Ansätze der Kinder-, Ausbildungs- und Geburtszulagen in allen 26 Kantonen und die Beitragssätze der kantonalen Familienausgleichskassen, mit den bereits bekannten Änderungen 2027.",
-                (0, [("Aktuell", "index.html"), ("Vorlagen & Hilfen", "vorlagen/index.html")])) + f"""
+                (0, [("Home", "index.html"), ("Tools", "tools.html")])) + f"""
 <div class="narrow page">
 {gewaehr("Die Beitragssätze gelten für die kantonalen Familienausgleichskassen; Verbandskassen haben eigene Sätze. Die Übersicht 2027 des BSV erscheint im Dezember.")}
 <h2>Die Ansätze pro Monat in CHF</h2>
@@ -212,7 +212,7 @@ def build_urteile():
                       f'<p>{B.e(it["kern"])}</p><p class="bge-p"><b>Für die Praxis:</b> {B.e(it["praxis"])}</p></article>')
         secs += f'<h2 id="g{i}">{B.e(g)}</h2>{cards}'
     body = hero("arbeitsrecht", "Rechtsprechung", "Leitentscheide des Bundesgerichts zum Arbeitsrecht", "Die wichtigsten Bundesgerichtsentscheide für HR nach Thema: Kündigungsschutz, fristlose Kündigung, Bonus und Gratifikation, Konkurrenzverbot, Ferien und Überstunden. Kurz erklärt, mit Praxistipp und Link zum Urteil.",
-                (0, [("Aktuell", "index.html"), ("Vorlagen & Hilfen", "vorlagen/index.html")])) + f"""
+                (0, [("Home", "index.html"), ("Tools", "tools.html")])) + f"""
 <div class="narrow page">
 {gewaehr("Die Zusammenfassungen sind vereinfacht; massgebend ist der Originalentscheid. Spätere Rechtsprechung kann die Praxis präzisiert haben.")}
 <div class="topics">{toc}</div>

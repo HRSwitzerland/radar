@@ -616,7 +616,9 @@ def meta(a, up, long=False, rt=True, tag_link=True):
     bg = '<span class="bg-badge">Hintergrund</span>' if a.get("type") == "hintergrund" else ""
     alert = '<span class="alert-badge">Eilmeldung</span>' if a.get("alert") else ""
     t = tag(a["category"], up) if tag_link else tag_label(a["category"])
-    return f'<div class="meta">{alert}{bg}{t}<time datetime="{a["published"]}">{when}</time>{eff}{rts}</div>'
+    upd = (f'<span class="dot-sep upd">aktualisiert am <time datetime="{a["updated"][:10]}">{d_short(a["updated"][:10])}</time></span>'
+           if long and a.get("updated") and a["updated"][:10] > a["published"][:10] else "")
+    return f'<div class="meta">{alert}{bg}{t}<time datetime="{a["published"]}">{when}</time>{upd}{eff}{rts}</div>'
 
 
 def card(a, up, size=""):
@@ -823,7 +825,8 @@ def build_home():
              f'<ul class="hf-list hf-dates">{up_html}</ul>' if up_html else "", "gesetze"),
         tile("thema/sozialversicherungen-lohn.html", "Zum Nachschlagen", e(kz.get("title", "Kennzahlen")).replace("Kennzahlen ab 1. Januar", "Kennzahlen"),
              "AHV, BVG, Säule 3a und UVG: alle Werte, bisher und neu.", f'<ul class="hf-list hf-kv">{kz_html}</ul>' if kz_html else "", "lohn"),
-        tile("rechner/index.html", "Werkzeuge", "Rechner", "Brutto-Netto-Lohn, Kündigungs- und Sperrfrist, Lohnfortzahlung, Ferien pro rata und BVG in Sekunden berechnet.", "", "arbeitsrecht"),
+        tile("tools.html", "Werkzeuge", "Tools für HR", "Rechner für Lohn, Fristen und Ferien, Vorlagen als Word und PDF und eine Übersicht über HR-Software für die Schweiz.",
+             '<ul class="hf-list"><li>Brutto-Netto- und Fristenrechner</li><li>Vorlagen: Kündigung, Verwarnung</li><li>HR-Software im Vergleich</li></ul>', "arbeitsrecht"),
         tile("hintergrund.html", "Vertiefung", "Hintergrund", "Ausführliche Beiträge zu Arbeitsrecht, HR-Praxis und Legal, vom Herausgeber geprüft.", "", "praxis"),
         tile("karriere.html", "Karriere", "Stellen und Weiterbildung", "HR-Jobs in der Schweiz und alle Wege der HR-Weiterbildung bis zur HR-Leitung.", "", "arbeitsmarkt"),
         (tile(f"praxis/{pf[0]['id']}.html", "Frage der Woche", e(pf[0]["title"]), e(pf[0]["kurz"][:120].rsplit(" ", 1)[0]) + " …", "", "gesundheit") if pf else
@@ -1007,7 +1010,7 @@ def build_career():
     faq_html = "".join(f'<li><a href="thema/{s}.html">{e(lbl)}</a></li>' for s, lbl in faqs if s in slugs) + faqs_extra
     tiles = f"""<div class="career-hub">
   <a class="hub-tile" href="stellen.html" style="{cat_style("arbeitsmarkt")}"><span class="hf-kicker">HR-Jobs</span><h2>Stellen im HR</h2><p>{f"{len(jobs)} offene HR-Stellen in der ganzen Schweiz, täglich aktualisiert: HR Business Partner, HR-Leitung, Payroll, Recruiting." if JOBS_ON else "Offene HR-Stellen in der ganzen Schweiz, direkt von den Karriereseiten der Arbeitgeber."}</p><span class="more">Zu den HR-Jobs →</span></a>
-  <a class="hub-tile" href="weiterbildung.html" style="{cat_style("praxis")}"><span class="hf-kicker">Weiterbildung</span><h2>HR-Weiterbildung</h2><p>HR-Assistent/in, eidg. Fachausweis, eidg. Diplom, CAS und MAS: Abschlüsse, Schulen, Kosten und Bundesbeiträge im Vergleich.</p><span class="more">Zur Weiterbildung →</span></a>
+  <a class="hub-tile" href="weiterbildung.html" style="{cat_style("praxis")}"><span class="hf-kicker">Weiterbildung</span><h2>HR-Weiterbildung</h2><p>HR-Assistent/in, eidg. Fachausweis, eidg. Diplom, CAS und MAS: Abschlüsse, Kosten, Bundesbeiträge und ein Schulfinder mit über 60 Schulen.</p><span class="more">Zur Weiterbildung →</span></a>
   <a class="hub-tile" href="ausbildung.html" style="{cat_style("digital")}"><span class="hf-kicker">Ausbildung und Studium</span><h2>Lehre und Studium</h2><p>Kaufmännische Lehre, Bachelor mit HR-Vertiefung, Psychologie mit Arbeits- und Organisationspsychologie, Master und Recht.</p><span class="more">Zu Ausbildung und Studium →</span></a>
 </div>"""
     body = f"""<section class="cat-hero" style="{cat_style("praxis")}"><div class="wrap">
@@ -1295,6 +1298,33 @@ def build_weeks():
     write("woche/index.html", layout("Wochenrückblicke", body, 1, active="woche"))
 
 
+THEME_TOOL_LINKS = {
+    "arbeitszeugnis": [("software/zeugnisgenerator.html", "Zeugnisgeneratoren für die Schweiz", "Tools, die Zeugnisse aus Textbausteinen erstellen, mit Preisrahmen und Tipps.")],
+    "unterschied-arbeitszeugnis-arbeitsbestaetigung": [("software/zeugnisgenerator.html", "Zeugnisgeneratoren für die Schweiz", "Tools für Arbeitszeugnisse und Arbeitsbestätigungen.")],
+    "arbeitszeiterfassung": [("software/zeiterfassung.html", "Zeiterfassung: Software im Überblick", "Apps und Systeme für die Arbeitszeiterfassung in der Schweiz.")],
+    "ueberstunden-ueberzeit": [("software/zeiterfassung.html", "Zeiterfassung: Software im Überblick", "Überstunden und Überzeit sauber erfassen.")],
+    "sozialversicherungen-lohn": [("software/lohnsoftware.html", "Lohnsoftware Schweiz", "Swissdec-zertifizierte Programme für die Lohnbuchhaltung.")],
+    "lohnausweis": [("software/lohnsoftware.html", "Lohnsoftware Schweiz", "Programme, die den Lohnausweis automatisch erstellen und per ELM übermitteln.")],
+    "quellensteuer": [("software/lohnsoftware.html", "Lohnsoftware Schweiz", "Quellensteuer für alle Kantone automatisch abrechnen.")],
+    "dreizehnter-monatslohn-bonus": [("software/lohnsoftware.html", "Lohnsoftware Schweiz", "Programme für die Lohnbuchhaltung im Überblick.")],
+    "jahreswechsel-checkliste-2027": [("software/lohnsoftware.html", "Lohnsoftware Schweiz", "Swissdec-zertifizierte Programme für den Lohnabschluss.")],
+    "datenschutz-arbeitsverhaeltnis": [("software/bewerbermanagement.html", "Bewerbermanagement-Software", "Systeme mit Hosting in der Schweiz und automatischen Löschfristen.")],
+    "probezeit": [("software/hr-suite.html", "HR-Software und Personaladministration", "Onboarding, Personaldossier und Mitarbeiterportal.")],
+    "arbeitsvertrag": [("software/hr-suite.html", "HR-Software und Personaladministration", "Personaldossier und Vertragsprozesse digital führen.")],
+    "stellenmeldepflicht": [("software/bewerbermanagement.html", "Bewerbermanagement-Software", "Stellen ausschreiben und Bewerbungen verwalten.")],
+    "ausbildung-hr": [("weiterbildung.html#schulfinder", "Schulfinder HR-Weiterbildung", "Schulen für HR-Assistent/in, HR-Fachleute und Leiter/in HR nach Region filtern.")],
+    "unterschied-leiter-hr-mas-hrm": [("weiterbildung.html#schulfinder", "Schulfinder HR-Weiterbildung", "Alle Schulen für Leiter/in HR und die Hochschulen mit CAS und MAS.")],
+}
+
+
+def theme_tool_links(slug, up):
+    links = THEME_TOOL_LINKS.get(slug)
+    if not links:
+        return ""
+    cards = "".join(f'<a class="tool-card" href="{up}{h}" style="{cat_style("digital")}"><span class="mini-ico" aria-hidden="true">{ICONS["digital"]}</span><h3>{e(t)}</h3><p>{e(d)}</p><span class="more">Ansehen</span></a>' for h, t, d in links)
+    return f'<h2>Passende Tools</h2><div class="tool-grid">{cards}</div>'
+
+
 def build_tools_hub():
     """Seite «Tools»: Rechner, Vorlagen, HR-Software und Nachschlagewerke an einem Ort."""
     import json as _json
@@ -1336,7 +1366,7 @@ def build_calculators():
         related_html = ("<h2>Mehr zum Thema</h2><div class=\"tool-chips\">" + "".join(f'<a class="tool-chip" href="{theme_href(t, up)}" style="{cat_style(t.get("category", "praxis"))}">{ICONS[t.get("category", "praxis")]}{e(t["title"])}</a>' for t in related) + "</div>") if related else ""
         body = f"""<section class="cat-hero" style="{cat_style(c)}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS[c]}</span>
-  <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="index.html">Rechner</a></div><h1>{e(title)}</h1><p class="lead">{e(desc)}</p></div>
+  <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="{up}tools.html">Tools</a> › <a href="index.html">Rechner</a></div><h1>{e(title)}</h1><p class="lead">{e(desc)}</p></div>
 </div></section>
 <div class="narrow page calc-page" style="{cat_style(c)}">
 {form}
@@ -1912,6 +1942,7 @@ def build_themes():
   {f'<p class="refs-label">Rechtsgrundlagen</p><div class="refs">{refs}</div>' if refs else ''}
   {f'<h2>Häufige Fragen</h2><div class="faq">{faq}</div>' if faq else ''}
   {f'<h2>Passender Rechner</h2><div class="tool-grid">{tools_html}</div>' if tools_html else ''}
+  {theme_tool_links(t["slug"], "" if root else up)}
   {urteile.theme_block(sys.modules[__name__], t["slug"], "" if root else up)}
   <p class="theme-note">Ohne Gewähr. Allgemeine Information, keine Rechtsberatung. Massgebend sind Gesetz, Vertrag, GAV und die Umstände des Einzelfalls. Stand: {d_short(DATA['updated'])}.</p>
   {nl_inline(up, "Änderungen zu diesem Thema nicht verpassen", "Jeden Dienstag die neuen Urteile, Gesetzesänderungen und Fristen für HR, kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}

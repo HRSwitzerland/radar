@@ -107,6 +107,51 @@ def theme_block(B, slug, up):
     return f'<h2>Urteile zum Thema</h2><ul class="ur-theme">{lis}</ul><p class="theme-note"><a href="{up}urteile/index.html">Alle Urteile zum Arbeitsrecht</a></p>'
 
 
+MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
+
+
+def month_label(ym):
+    y, m = ym.split("-")
+    return f"{MONATE[int(m) - 1]} {y}"
+
+
+def build_months(B, items):
+    """Monatsübersichten «BGer-Urteile Arbeitsrecht <Monat>»: Urteile, die im jeweiligen Monat auf HR Radar besprochen wurden."""
+    auto = [d for d in items if d["auto"]]
+    months = sorted({d["published"][:7] for d in auto}, reverse=True)
+    up = "../"
+    nav = lambda cur: " · ".join(f'<a href="bger-arbeitsrecht-{m}.html"{" aria-current=\"page\"" if m == cur else ""}>{month_label(m)}</a>' for m in months)
+    for m in months:
+        ds = sorted([d for d in auto if d["published"][:7] == m], key=lambda d: d["published"], reverse=True)
+        lab = month_label(m)
+        rows = "".join(
+            f'<article class="list-row ur-row"><div class="meta"><span class="pill-s">{B.e(d["az"])}</span>'
+            f'{f"<span>Urteil vom {B.d_short(d[chr(100)+chr(97)+chr(116)+chr(101)])}</span>" if d.get("date") else ""}<span class="ur-kt">{B.e(d["thema"])}</span></div>'
+            f'<h3><a href="{up}{d["href"]}">{B.e(d["titel"])}</a></h3><p>{B.e(d["kern"])}</p>'
+            f'<p class="ur-links"><a href="{up}{d["href"]}">Beitrag lesen</a> · <a href="{B.e(d["url"])}" target="_blank" rel="noopener">Entscheid auf bger.ch</a></p></article>'
+            for d in ds)
+        body = f"""<section class="cat-hero" style="{B.cat_style('arbeitsrecht')}"><div class="wrap">
+  <span class="cat-big" aria-hidden="true">{B.ICONS['arbeitsrecht']}</span>
+  <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="index.html">Urteile</a> › {lab}</div><span class="hand">Monatsübersicht</span>
+  <h1>Bundesgerichtsurteile zum Arbeitsrecht: {lab}</h1>
+  <p class="lead">{len(ds)} {"Urteil" if len(ds) == 1 else "Urteile"} des Bundesgerichts, die HR Radar im {lab} für HR eingeordnet hat: worum es ging, wie entschieden wurde und was das für die Praxis heisst.</p></div>
+</div></section>
+<div class="narrow page ur-list">
+  {rows}
+  <p class="theme-note">Weitere Monate: {nav(m)}</p>
+  <p class="theme-note"><a href="index.html">Alle wichtigen Urteile nach Thema</a>. Vereinfachte Zusammenfassungen, keine Rechtsberatung; massgebend sind die Originalentscheide.</p>
+  {B.nl_inline(up, "Neue Urteile jeden Dienstag", "Die neuen Bundesgerichtsurteile und Gesetzesänderungen für HR, kurz eingeordnet. Kostenlos und jederzeit abbestellbar.", narrow=True)}
+</div>"""
+        url = f"{B.SITE_URL}urteile/bger-arbeitsrecht-{m}.html"
+        ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": f"Bundesgerichtsurteile Arbeitsrecht {lab}", "url": url,
+               "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f'{d["az"]}: {d["titel"]}', "url": B.SITE_URL + d["href"]} for i, d in enumerate(ds)]},
+              B.breadcrumb([("Home", B.SITE_URL), ("Urteile", B.SITE_URL + "urteile/"), (lab, url)])]
+        B.write(f"urteile/bger-arbeitsrecht-{m}.html", B.layout(f"BGer-Urteile Arbeitsrecht {lab}", body, 1,
+                desc=f"Bundesgericht und Arbeitsrecht im {lab}: {len(ds)} neue Urteile für HR kurz erklärt, " + ", ".join(d["az"] for d in ds[:3]) + ("…" if len(ds) > 3 else "."),
+                active="urteile", ld=ld, cat="arbeitsrecht"))
+    return months
+
+
 def build(B):
     e = B.e
     up = "../"
@@ -157,6 +202,8 @@ def build(B):
                      f'<h3>{e(d["titel"])}</h3><p>{e(d["kern"][:220].rsplit(" ", 1)[0] + " …" if len(d["kern"]) > 220 else d["kern"])}</p></a>')
         secs += f'<section class="ur-group" id="g{i}" data-g="g{i}"><h2>{e(g)}</h2>{rows}</section>'
     n_auto = sum(1 for d in items if d["auto"])
+    months = build_months(B, items)
+    months_box = (f'<p class="ur-months"><b>Monatsübersichten:</b> ' + " · ".join(f'<a href="bger-arbeitsrecht-{m}.html">{month_label(m)}</a>' for m in months) + "</p>") if months else ""
     body = f"""<section class="cat-hero" style="{B.cat_style('arbeitsrecht')}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{B.ICONS['arbeitsrecht']}</span>
   <div><div class="crumbs"><a href="{up}index.html">Home</a> › Urteile</div><span class="hand">Rechtsprechung</span>
@@ -167,6 +214,7 @@ def build(B):
 <div class="narrow page ur-list">
   <label class="sr-only" for="ur-q">Urteile durchsuchen</label>
   <input type="search" id="ur-q" class="ur-search" placeholder="Suchen, z.B. Sperrfrist, Bonus, 4A_445/2025">
+  {months_box}
   <div class="chips" role="group" aria-label="Nach Thema filtern">{chips}</div>
   {secs}
   <p class="ur-empty" hidden>Keine Urteile gefunden.</p>
