@@ -178,7 +178,7 @@ RUBRIK_SEO = {
                    "Gesundheit am Arbeitsplatz: Absenzen und Krankheitsfälle, psychische Gesundheit, betriebliches Gesundheitsmanagement (BGM), Führung und Unternehmenskultur."),
     "digital": ("KI im HR: News zu HR-Tech und Digitalisierung · HR Radar", "HR-Tech und KI im HR",
                 "KI im HR und HR-Tech: künstliche Intelligenz im Recruiting, HR-Software, People Analytics, Datenschutz und die digitale Personalarbeit in der Schweiz."),
-    "praxis": ("HR-Praxis: Stellenmeldepflicht, Bewilligungen, Behörden · HR Radar", "HR-Praxis und Behörden",
+    "praxis": ("HR-Praxis: Stellenmeldepflicht, Bewilligungen, Behörden", "HR-Praxis und Behörden",
                "HR-Praxis in der Schweiz: Stellenmeldepflicht, Arbeitsbewilligungen und Kontingente, Massenentlassungen sowie Hinweise von SECO, EDÖB und kantonalen Ämtern."),
     "legal": ("Wirtschaftsrecht aktuell: Compliance-News für Unternehmen", "Legal und Compliance für Unternehmen",
               "Wirtschaftsrecht und Compliance aktuell: Rechtsänderungen für Unternehmen und KMU in der Schweiz, von Gesellschaftsrecht und Transparenzregister bis Datenschutz und Kartellrecht."),
@@ -1381,15 +1381,55 @@ def top_tags(n):
     return [t for t, _ in sorted(tags.items(), key=lambda x: (-x[1], x[0]))[:n]]
 
 
+def search_pages():
+    """Weitere Seiten für die Suche: Themen, Urteile, Rechner, Vorlagen, HR-Software, Schulen, Übersichten."""
+    import urteile
+    import software
+    me = sys.modules[__name__]
+    P = []
+    def add(u, t, x, c, cn, g=()):
+        P.append({"u": u, "t": t, "x": (x or "")[:220], "c": c if c in PALETTE else "praxis", "cn": cn, "g": list(g), "r": [], "d": ""})
+    for t in THEMEN:
+        add(theme_href(t), t.get("seo_title") or t["title"], t.get("description"), t.get("category", "praxis"), "Thema", t.get("match", [])[:8] if isinstance(t.get("match"), list) else [])
+    for k, t, d, c in tools.RECHNER:
+        add(f"rechner/{k}.html", t, d, c, "Rechner", ["Rechner"])
+    for v in json.load(open(os.path.join(ROOT, "data", "vorlagen.json"), encoding="utf-8"))["vorlagen"]:
+        add(f"vorlagen/{v['slug']}.html", v["title"], v.get("description"), "praxis", "Vorlage", ["Vorlage", "Muster"])
+    for u in urteile.all_items(me):
+        if u.get("auto"):
+            continue
+        add(u["href"], f'{u["az"]}: {u["titel"]}', u.get("kern"), "arbeitsrecht", "Urteil", [u.get("thema", ""), u.get("gericht", "")])
+    cats = {c[0]: c for c in software.CATS}
+    for s in software.load(me)["tools"]:
+        add(f"software/{cats[s['c'][0]][1]}.html", s["n"], s["d"], "digital", "HR-Software", [cats[c][2] for c in s["c"]] + ["Software", "Tool"])
+    wb = [x for x in THEMEN if x["slug"] == "weiterbildung-hr"]
+    if wb:
+        for sec in wb[0].get("sections", []):
+            if sec.get("filter"):
+                for i in sec.get("items", []):
+                    add(theme_href(wb[0]) + "#schulfinder", i["t"], f'{sec["h"]}: {i.get("d", "")}', "karriere" if "karriere" in PALETTE else "praxis", "Schule", ["Weiterbildung", "Schule"])
+    for u, t, x, c in [("tools.html", "Tools für HR", "Rechner, Vorlagen, HR-Software und Nachschlagewerke", "digital"),
+                       ("software/index.html", "HR-Software Schweiz", "Bewerbermanagement, HR-Suiten, Lohnsoftware, Zeiterfassung, Zeugnisgeneratoren im Überblick", "digital"),
+                       ("urteile/index.html", "Wichtige Urteile zum Arbeitsrecht", "Bundesgericht und kantonale Gerichte, nach Thema", "arbeitsrecht"),
+                       ("feiertage.html", "Feiertage nach Kanton", "Gesetzliche und kantonale Feiertage mit Arbeitstagen", "praxis"),
+                       ("familienzulagen.html", "Familienzulagen nach Kanton", "Kinder- und Ausbildungszulagen aller Kantone", "lohn"),
+                       ("stellen.html", "HR-Jobs Schweiz", "Aktuelle Stellen im HR", "karriere" if "karriere" in PALETTE else "praxis"),
+                       ("newsletter.html", "Newsletter", "Jeden Dienstag die wichtigsten HR-News", "praxis"),
+                       ("aenderungen.html", "Das ändert sich: Fristenkalender HR", "Inkrafttreten und Fristen", "gesetze")]:
+        add(u, t, x, c, "Übersicht")
+    return P
+
+
 def build_search():
     index = [{"id": a["id"], "t": a["title"], "x": a["teaser"], "c": a["category"], "cn": CATS[a["category"]][1],
               "g": a.get("tags", []), "r": a.get("refs", []), "d": a["published"]} for a in articles()]
+    index = search_pages() + index
     write("search.json", json.dumps(index, ensure_ascii=False))
     colors = json.dumps({k: [f"var(--cc-{k})", f"var(--cb-{k})"] for k in PALETTE})
     body = f"""<div class="narrow page">
 <span class="eyebrow"><span class="pill">Suche</span></span>
 <h1>Was suchen Sie?</h1>
-<div class="search-box">{SEARCH}<input type="search" id="q" placeholder="z.B. Kündigung, BVG, KI, Art. 336 OR" aria-label="Beiträge durchsuchen" autocomplete="off"></div>
+<div class="search-box">{SEARCH}<input type="search" id="q" placeholder="z.B. Kündigung, BVG, KI, Art. 336 OR" aria-label="Website durchsuchen" autocomplete="off"></div>
 <p class="search-status" id="status" aria-live="polite"></p>
 <div class="search-suggest" id="suggest">
   <h2>Beliebte Stichworte</h2>
@@ -1408,15 +1448,19 @@ def build_search():
   function render() {{
     var q = input.value.trim().toLowerCase();
     out.textContent = '';
-    if (!q) {{ status.textContent = data.length + ' Beiträge durchsuchbar.'; suggest.hidden = false; return; }}
-    var hits = data.filter(function (a) {{
-      return [a.t, a.x, a.cn, a.g.join(' '), a.r.join(' ')].join(' ').toLowerCase().indexOf(q) !== -1;
-    }});
+    if (!q) {{ status.textContent = data.length + ' Seiten durchsuchbar: Beiträge, Themen, Urteile, Rechner, Vorlagen, HR-Software und Schulen.'; suggest.hidden = false; return; }}
+    var words = q.split(/\\s+/).filter(Boolean);
+    var hits = data.map(function (a) {{
+      var hay = [a.t, a.x, a.cn, a.g.join(' '), a.r.join(' ')].join(' ').toLowerCase(), tl = a.t.toLowerCase();
+      if (!words.every(function (w) {{ return hay.indexOf(w) !== -1; }})) return null;
+      var s = (words.every(function (w) {{ return tl.indexOf(w) !== -1; }}) ? 4 : 0) + (a.u ? 2 : 0) + (tl.indexOf(q) === 0 ? 2 : 0);
+      return {{ a: a, s: s }};
+    }}).filter(Boolean).sort(function (x, y) {{ return y.s - x.s; }}).slice(0, 60).map(function (h) {{ return h.a; }});
     status.textContent = hits.length ? hits.length + ' Treffer' : 'Keine Treffer für «' + input.value.trim() + '». Versuchen Sie einen anderen Begriff oder eines dieser Stichworte:';
     suggest.hidden = hits.length > 0;
     hits.forEach(function (a) {{
       var link = document.createElement('a');
-      link.className = 'mini-row'; link.href = 'artikel/' + a.id + '.html';
+      link.className = 'mini-row'; link.href = a.u || ('artikel/' + a.id + '.html');
       link.style.setProperty('--catc', COLORS[a.c][0]); link.style.setProperty('--catb', COLORS[a.c][1]);
       var wrap = document.createElement('span');
       var cat = document.createElement('span'); cat.className = 'mini-cat'; cat.textContent = a.cn;
@@ -2031,7 +2075,7 @@ def build_sitemap():
           f'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">{news}</urlset>\n')
     from urllib.parse import urlparse
     base = urlparse(SITE_URL).path or "/"
-    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: {base}vorschau/\nDisallow: {base}assets/downloads/\n\nSitemap: {SITE_URL}sitemap.xml\nSitemap: {SITE_URL}news-sitemap.xml\n")
+    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: {base}vorschau/\nDisallow: {base}assets/downloads/\nDisallow: {base}newsletter/vorlagen/\n\nSitemap: {SITE_URL}sitemap.xml\nSitemap: {SITE_URL}news-sitemap.xml\n")
 
 
 def check():

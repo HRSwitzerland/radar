@@ -140,7 +140,7 @@ def build(B):
                "about": {"@type": "Legislation", "name": d["az"], "legislationJurisdiction": d["gericht"]}, "isBasedOn": d["url"]},
               B.breadcrumb([("Home", B.SITE_URL), ("Urteile", B.SITE_URL + "urteile/"), (d["az"], url)])]
         desc = (d["kern"][:150].rsplit(" ", 1)[0] + " …") if len(d["kern"]) > 155 else d["kern"]
-        B.write(f"urteile/{d['slug']}.html", B.layout(f'{d["az"]}: {d["titel"]}', body, 1, desc=desc, active="urteile", ld=ld, cat="arbeitsrecht"))
+        B.write(f"urteile/{d['slug']}.html", B.layout(f'{d["az"]}: {d.get("seo") or d["titel"]}', body, 1, desc=desc, active="urteile", ld=ld, cat="arbeitsrecht"))
     # Übersicht
     chips = '<button type="button" class="chip" data-g="alle" aria-pressed="true">Alle</button>' + "".join(
         f'<button type="button" class="chip" data-g="g{i}" aria-pressed="false">{e(g)}</button>' for i, g in enumerate(groups))

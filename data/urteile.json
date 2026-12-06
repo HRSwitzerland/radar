@@ -67,7 +67,8 @@
       "praxis": "Bei weniger gravierenden Pflichtverletzungen zuerst schriftlich verwarnen und Konsequenzen androhen.",
       "themen": [
         "fristlose-kuendigung"
-      ]
+      ],
+      "seo": "Fristlose nur bei schwerem Fehlverhalten"
     },
     {
       "az": "BGE 130 III 28",
@@ -183,7 +184,8 @@
         "sperrfristen",
         "arztzeugnis",
         "unterschied-sperrfrist-kuendigungsfrist"
-      ]
+      ],
+      "seo": "Keine Sperrfrist bei Krankheit am Arbeitsplatz"
     },
     {
       "az": "BGer 4A_549/2024",
@@ -239,7 +241,8 @@
       "praxis": "Lohnentscheide bei jeder Anstellung mit objektiven Kriterien begründen und dokumentieren, auch bei Nachfolgeregelungen.",
       "themen": [
         "lohngleichheit"
-      ]
+      ],
+      "seo": "Lohngleichheit: Vergleich mit Vorgänger"
     },
     {
       "az": "BGE 124 III 249",
@@ -296,7 +299,8 @@
         "sperrfristen",
         "lohnfortzahlung-krankheit"
       ],
-      "date": "2023-10-07"
+      "date": "2023-10-07",
+      "seo": "Kündigung nach Ablauf der Sperrfrist"
     },
     {
       "az": "BGE 133 III 512",
@@ -318,7 +322,8 @@
       "themen": [
         "missbraeuchliche-kuendigung",
         "massenentlassung"
-      ]
+      ],
+      "seo": "Kündigung von Arbeitnehmervertretern"
     },
     {
       "az": "BGer 4A_105/2018",
@@ -330,7 +335,8 @@
         "fristlose-kuendigung",
         "datenschutz-arbeitsverhaeltnis"
       ],
-      "date": "2018-10-10"
+      "date": "2018-10-10",
+      "seo": "Fristlose Entlassung wegen Belästigung"
     },
     {
       "az": "BGE 120 II 124",
@@ -385,7 +391,8 @@
         "sperrfristen",
         "kuendigung",
         "unterschied-sperrfrist-kuendigungsfrist"
-      ]
+      ],
+      "seo": "Verlängerte Kündigungsfrist berechnen"
     },
     {
       "az": "BGE 137 III 208",
@@ -475,7 +482,8 @@
         "homeoffice",
         "spesen"
       ],
-      "date": "2019-04-23"
+      "date": "2019-04-23",
+      "seo": "Homeoffice: Entschädigung für Arbeitszimmer"
     },
     {
       "az": "BGE 130 III 353",
@@ -533,7 +541,8 @@
         "probezeit"
       ],
       "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_LA200039_2021-11-09.pdf",
-      "date": "2021-11-09"
+      "date": "2021-11-09",
+      "seo": "Einsprache gegen Kündigung nur schriftlich"
     },
     {
       "az": "OGer AG ZOR.2024.18",
@@ -547,7 +556,8 @@
         "unterschied-ordentliche-fristlose-kuendigung"
       ],
       "url": "https://decwork.ag.ch/api/main/v1/de/decrees_pdf/9674",
-      "date": "2024-09-09"
+      "date": "2024-09-09",
+      "seo": "Fristlose Kündigung während Kündigungsfrist"
     },
     {
       "az": "OGer AR ERV 22 38",
@@ -562,7 +572,8 @@
         "sperrfristen"
       ],
       "url": "https://files.entscheidsuche.ch/chunks/AR/KG/999/ERV-22-38_nodate.pdf",
-      "date": "2023-07-12"
+      "date": "2023-07-12",
+      "seo": "Arbeitsplatzbezogene Arbeitsunfähigkeit"
     },
     {
       "az": "KGer BL 810 20 27",
@@ -575,7 +586,8 @@
         "arbeitszeugnis"
       ],
       "url": "https://www.arbeitsrecht-aktuell.ch/de/2021/07/15/zeugnisinhalt-verhalten-gegenueber-kunden-mitarbeitenden-und-vorgesetzten/",
-      "date": "2020-08-12"
+      "date": "2020-08-12",
+      "seo": "Zwischenzeugnis bindet nicht wortwörtlich"
     },
     {
       "az": "KGer NE CDP.2024.36",
@@ -603,7 +615,8 @@
         "arbeitszeiterfassung"
       ],
       "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_999_AN230056_2025-07-07.pdf",
-      "date": "2025-07-07"
+      "date": "2025-07-07",
+      "seo": "Excel-Saldi gelten als genehmigte Mehrarbeit"
     },
     {
       "az": "OGer SO ZKBER.2016.71",
@@ -617,7 +630,8 @@
         "datenschutz-arbeitsverhaeltnis"
       ],
       "url": "https://www.arbeitsrecht-aktuell.ch/de/2019/07/08/heimliche-tonbandaufnahme-von-mitarbeitergespraechen-fristlose-kuendigung/",
-      "date": "2017-06-07"
+      "date": "2017-06-07",
+      "seo": "Heimliche Tonaufnahme im Gespräch"
     },
     {
       "az": "OGer ZH LA180031",
@@ -631,7 +645,8 @@
         "datenschutz-arbeitsverhaeltnis"
       ],
       "url": "https://www.arbeitsrecht-aktuell.ch/de/2019/10/05/illegal-beschaffte-screenshots/",
-      "date": "2019-03-20"
+      "date": "2019-03-20",
+      "seo": "Kündigung wegen heimlicher Screenshots"
     },
     {
       "az": "AppGer BS ZB.2025.41",
@@ -644,7 +659,8 @@
         "missbraeuchliche-kuendigung"
       ],
       "url": "https://www.arbeitsrecht-aktuell.ch/de/?p=5240",
-      "date": "2026-03-09"
+      "date": "2026-03-09",
+      "seo": "Einsprache gegen Kündigung zu spät"
     },
     {
       "az": "OGer BE ZK 18 152",
@@ -658,7 +674,8 @@
         "missbraeuchliche-kuendigung"
       ],
       "url": "https://files.entscheidsuche.ch/chunks/BE/OG/001/ZK-2018-152_2018-07-02.pdf",
-      "date": "2018-07-02"
+      "date": "2018-07-02",
+      "seo": "Rachekündigung nach Diskriminierungsbeschwerde"
     },
     {
       "az": "KGer SG BZ.2006.90",
@@ -700,7 +717,8 @@
         "konkurrenzverbot"
       ],
       "url": "https://entscheidsuche.ch/docs/SG_Gerichte/SG_KG_002_BO-2014-32_2015-03-19.pdf",
-      "date": "2015-03-19"
+      "date": "2015-03-19",
+      "seo": "Konkurrenzverbot nach Arbeitgeberkündigung"
     },
     {
       "az": "KGer LU 1B 24 50",

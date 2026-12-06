@@ -55,7 +55,7 @@
 <div class="narrow page">
 <span class="eyebrow"><span class="pill">Suche</span></span>
 <h1>Was suchen Sie?</h1>
-<div class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><input type="search" id="q" placeholder="z.B. Kündigung, BVG, KI, Art. 336 OR" aria-label="Beiträge durchsuchen" autocomplete="off"></div>
+<div class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><input type="search" id="q" placeholder="z.B. Kündigung, BVG, KI, Art. 336 OR" aria-label="Website durchsuchen" autocomplete="off"></div>
 <p class="search-status" id="status" aria-live="polite"></p>
 <div class="search-suggest" id="suggest">
   <h2>Beliebte Stichworte</h2>
@@ -74,15 +74,19 @@
   function render() {
     var q = input.value.trim().toLowerCase();
     out.textContent = '';
-    if (!q) { status.textContent = data.length + ' Beiträge durchsuchbar.'; suggest.hidden = false; return; }
-    var hits = data.filter(function (a) {
-      return [a.t, a.x, a.cn, a.g.join(' '), a.r.join(' ')].join(' ').toLowerCase().indexOf(q) !== -1;
-    });
+    if (!q) { status.textContent = data.length + ' Seiten durchsuchbar: Beiträge, Themen, Urteile, Rechner, Vorlagen, HR-Software und Schulen.'; suggest.hidden = false; return; }
+    var words = q.split(/\s+/).filter(Boolean);
+    var hits = data.map(function (a) {
+      var hay = [a.t, a.x, a.cn, a.g.join(' '), a.r.join(' ')].join(' ').toLowerCase(), tl = a.t.toLowerCase();
+      if (!words.every(function (w) { return hay.indexOf(w) !== -1; })) return null;
+      var s = (words.every(function (w) { return tl.indexOf(w) !== -1; }) ? 4 : 0) + (a.u ? 2 : 0) + (tl.indexOf(q) === 0 ? 2 : 0);
+      return { a: a, s: s };
+    }).filter(Boolean).sort(function (x, y) { return y.s - x.s; }).slice(0, 60).map(function (h) { return h.a; });
     status.textContent = hits.length ? hits.length + ' Treffer' : 'Keine Treffer für «' + input.value.trim() + '». Versuchen Sie einen anderen Begriff oder eines dieser Stichworte:';
     suggest.hidden = hits.length > 0;
     hits.forEach(function (a) {
       var link = document.createElement('a');
-      link.className = 'mini-row'; link.href = 'artikel/' + a.id + '.html';
+      link.className = 'mini-row'; link.href = a.u || ('artikel/' + a.id + '.html');
       link.style.setProperty('--catc', COLORS[a.c][0]); link.style.setProperty('--catb', COLORS[a.c][1]);
       var wrap = document.createElement('span');
       var cat = document.createElement('span'); cat.className = 'mini-cat'; cat.textContent = a.cn;

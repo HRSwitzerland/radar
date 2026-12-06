@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /vorschau/
 Disallow: /assets/downloads/
+Disallow: /newsletter/vorlagen/
 
 Sitemap: https://hr-radar.ch/sitemap.xml
 Sitemap: https://hr-radar.ch/news-sitemap.xml

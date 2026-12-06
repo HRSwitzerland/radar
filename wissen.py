@@ -192,7 +192,7 @@ def build_zulagen():
     url = B.SITE_URL + "familienzulagen.html"
     ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": "Familienzulagen nach Kanton", "url": url, "inLanguage": "de-CH", "dateModified": B.DATA["updated"], "publisher": B.PUBLISHER_LD},
           B.breadcrumb([("Aktuell", B.SITE_URL), ("Familienzulagen", url)])]
-    B.write("familienzulagen.html", B.layout("Familienzulagen 2026/2027 nach Kanton: Kinder- und Ausbildungszulagen", body, 0, active="familienzulagen", ld=ld, cat="lohn",
+    B.write("familienzulagen.html", B.layout("Familienzulagen 2026/2027 nach Kanton: Kinder- und Ausbildung", body, 0, active="familienzulagen", ld=ld, cat="lohn",
             desc="Kinderzulage, Ausbildungszulage, Geburtszulage und FAK-Beitragssatz in allen 26 Kantonen, mit den bekannten Änderungen 2027 (SO, JU)."))
 
 

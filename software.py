@@ -135,7 +135,7 @@ def build(B):
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "HR-Software Schweiz", "url": url, "inLanguage": "de-CH", "publisher": B.PUBLISHER_LD,
            "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": t["n"], "url": t["u"]} for i, t in enumerate(tools)]}},
           B.breadcrumb([("Home", B.SITE_URL), ("HR-Software", url)])]
-    B.write("software/index.html", B.layout("HR-Software Schweiz: Bewerbermanagement, Lohn, Zeiterfassung im Vergleich", body, 1,
+    B.write("software/index.html", B.layout("HR-Software Schweiz: Recruiting, Lohn, Zeiterfassung im Vergleich", body, 1,
             desc="Die wichtigsten HR-Tools für die Schweiz: Bewerbermanagement, HR-Suiten, Swissdec-Lohnsoftware, Zeiterfassung, Zeugnisgeneratoren. Mit Firmengrösse, Preisrahmen, Hosting und Links.",
             ld=ld, cat="digital", active="software"))
     # Kategorieseiten
@@ -154,5 +154,5 @@ def build(B):
         ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": h1, "url": u,
                "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": t["n"], "url": t["u"]} for i, t in enumerate(items)]},
               B.breadcrumb([("Home", B.SITE_URL), ("HR-Software", B.SITE_URL + "software/"), (name, u)])]
-        B.write(f"software/{slug}.html", B.layout(f"{h1}: Tools, Preise und Tipps", body, 1,
+        B.write(f"software/{slug}.html", B.layout(f"{h1}: Tools, Preise, Tipps" if len(h1) < 45 else h1, body, 1,
                 desc=f"{intro[:120].rsplit(' ', 1)[0]} … Die wichtigsten Anbieter für die Schweiz mit Preisrahmen, Firmengrösse und Checkliste.", ld=ld, cat="digital", active="software"))
