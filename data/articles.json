@@ -9,8 +9,80 @@
     "support_url": "https://buymeacoffee.com/hrradar",
     "goatcounter": "hrradar"
   },
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "articles": [
+    {
+      "id": "cyberangriffe-ki-agenten-bacs-massnahmen-2026",
+      "published": "2026-12-06",
+      "date": "2026-12-06",
+      "category": "legal",
+      "tags": [
+        "Cybersicherheit",
+        "KI",
+        "Datenschutz",
+        "Meldepflicht",
+        "Compliance"
+      ],
+      "title": "Cyberangriffe mit KI-Agenten: BACS verlangt Patches innert 24 Stunden und prüfbare Verschlüsselung",
+      "seo_title": "Cyberangriffe mit KI-Agenten: Was das BACS verlangt",
+      "teaser": "Seit Ende November bestätigt das Bundesamt für Cybersicherheit erste Angriffe mit KI-Agenten in der Schweiz, die Fallzahl steigt. Parallel melden Avaloq, eine Zürcher Privatbank und Roche Vorfälle. Was Geschäftsleitung und Legal jetzt veranlassen sollten.",
+      "summary": "Das Bundesamt für Cybersicherheit (BACS) hat am 24. November 2026 die ersten Cyberangriffe mit KI-Agenten in der Schweiz bestätigt; Anfang Dezember waren laut SRF bereits zehn Institutionen aus vier Sektoren betroffen, in drei Fällen erfolgreich. Das BACS empfiehlt unter anderem, kritische Sicherheitsupdates für internetverbundene Systeme innert 24 Stunden einzuspielen und Mehrfaktor-Authentifizierung ohne Ausnahme durchzusetzen. Mit einer Technologiebetrachtung vom 1. Dezember ruft es Unternehmen zudem auf, ihre Verschlüsselung zu überprüfen. Die Sonntagspresse greift das Thema am 6. Dezember erneut auf; für Legal geht es um Meldepflichten, Lieferantenverträge und die Verantwortung des Verwaltungsrats.",
+      "sections": [
+        {
+          "h": "Was das BACS festgestellt hat",
+          "p": "Am 24. November 2026 meldete das BACS die ersten bestätigten Angriffe in der Schweiz, bei denen die Täter sogenannte Agentic Offensive Frameworks einsetzten: KI-Agenten, die selbständig Schwachstellen suchen, Angriffswerkzeuge wählen, Ergebnisse auswerten und die nächsten Schritte planen. In allen damals bekannten Fällen gelang die Kompromittierung; betroffen waren Organisationen und Betreiber kritischer Infrastrukturen aus mindestens zwei Sektoren. Die Agenten nutzen vor allem schwache oder voreingestellte Passwörter und bekannte, nicht behobene Lücken in Systemen, die aus dem Internet erreichbar sind, und sie brauchen dafür nur einen Bruchteil der Zeit eines menschlichen Angreifers. Die Zahl frei verfügbarer Werkzeuge dieser Art hat sich laut BACS seit Oktober 2026 fast verdoppelt. Gegenüber SRF bestätigte das Amt am 1. Dezember zehn betroffene Institutionen, darunter sechs kantonale Behörden, zwei Finanzunternehmen, die den Angriff abwehrten, einen IT-Dienstleister und eine Bildungsinstitution; die Universität Lugano hat einen Datenabfluss mit rund 8'000 Betroffenen selbst öffentlich gemacht."
+        },
+        {
+          "h": "Die sechs Sofortmassnahmen und der Blick auf die Verschlüsselung",
+          "p": "Das BACS fordert Unternehmen auf, ohne Verzug zu handeln, und nennt sechs Massnahmen. Erstens die Zahl der aus dem Internet erreichbaren Systeme verringern und den Zugang etwa mit Geoblocking oder Freigabelisten einschränken. Zweitens kritische Sicherheitsupdates für internetverbundene Systeme innert 24 Stunden nach Erscheinen installieren. Drittens Mehrfaktor-Authentifizierung oder Passkeys für alle aus dem Internet zugänglichen Dienste wie Webmail und VPN, ohne Ausnahmen. Viertens Zugriffsrechte auf das Nötigste beschränken, fünftens Abweichungen bei Identitäten, Anwendungen und Datenvolumen überwachen und sechstens regelmässig Penetrationstests durchführen. In einer Technologiebetrachtung vom 1. Dezember 2026 hält das BACS zudem fest, dass KI auch die Kryptologie verändert, besonders die asymmetrischen Verfahren hinter sicheren Verbindungen und digitalen Signaturen. Es empfiehlt, die kryptografischen Grundlagen zu überprüfen und Verfahren bei Bedarf rasch austauschen oder kombinieren zu können (Krypto-Agilität)."
+        },
+        {
+          "h": "Aktuelle Vorfälle zeigen das Lieferkettenrisiko",
+          "p": "Mehrere Fälle der letzten Tage betreffen nicht das angegriffene Unternehmen selbst, sondern seine Dienstleister. Die Zürcher Privatbank Maerki Baumann informierte am 1. Dezember über einen Angriff auf einen externen IT-Dienstleister, bei dem archivierte Daten zu Kunden und Mitarbeitenden abflossen; laut Bank hatten die Täter keinen Zugriff auf Konten, Finma und Polizei wurden informiert. Der Bankensoftware-Hersteller Avaloq bestätigte einen unbefugten Zugriff auf eine interne Softwareablage; nach eigenen Angaben waren weder Quellcode des Kernbankensystems noch Kundendaten betroffen, die Behörden wurden informiert. Bei Roche prüft das Unternehmen Behauptungen einer Hackergruppe über gestohlene Daten; bestätigt ist bisher nur, dass Roche von Berichten über einen möglichen Vorfall Kenntnis hat und Abklärungen eingeleitet hat. Ob in diesen Fällen KI-Agenten im Spiel waren, ist öffentlich nicht belegt. Sie zeigen aber, dass Personal- und Kundendaten oft bei Dritten liegen und dort angegriffen werden."
+        },
+        {
+          "h": "Rechtliche Einordnung für Unternehmen",
+          "p": "Neue Pflichten schafft die BACS-Warnung nicht, sie verschärft aber den Massstab, an dem bestehende Pflichten gemessen werden. Nach Art. 8 DSG muss jedes Unternehmen eine dem Risiko angemessene Datensicherheit gewährleisten; was angemessen ist, richtet sich auch nach dem Stand der Technik und der Bedrohungslage. Kommt es zu einer Verletzung der Datensicherheit mit voraussichtlich hohem Risiko, ist sie dem EDÖB so rasch als möglich zu melden (Art. 24 DSG). Betreiberinnen kritischer Infrastrukturen müssen Cyberangriffe zusätzlich innert 24 Stunden dem BACS melden (Art. 74a ff. ISG). Für den Verwaltungsrat gehört die Informationssicherheit zur Oberleitung und zur Ausgestaltung des Risikomanagements (Art. 716a OR); eine öffentlich bekannte Warnung mit konkreten Empfehlungen ist ein Anlass, den Stand der Umsetzung dokumentiert zu prüfen. Wer Systeme ungepatcht lässt, obwohl die Behörde eine 24-Stunden-Frist empfiehlt, wird sich bei einem Vorfall gegenüber Kundinnen, Mitarbeitenden, Versicherern und Aufsicht schwer erklären können."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für Legal: Den Stand der sechs BACS-Massnahmen, besonders 24-Stunden-Patching und Mehrfaktor-Authentifizierung ohne Ausnahmen, mit der IT abfragen und das Ergebnis für Geschäftsleitung und Verwaltungsrat festhalten.",
+        "Das heisst für Legal: Verträge mit IT-, Cloud-, Lohn- und HR-Software-Anbietern auf Patch-Fristen, Meldepflichten bei Vorfällen, Auditrechte und Datenrückgabe prüfen und Lücken bei der nächsten Verlängerung schliessen.",
+        "Das heisst für Legal: Meldeprozess für EDÖB und gegebenenfalls BACS mit Pikett über die Feiertage regeln; die 24-Stunden-Frist des ISG kennt keine Ausnahme für Wochenenden.",
+        "Das heisst für Legal: Die Überprüfung der Verschlüsselung (Inventar der eingesetzten Verfahren, Austauschbarkeit) als Projekt einplanen; die neuen BACS-Methoden CSRM und CyRA eignen sich als Einstieg für eine strukturierte Selbstbeurteilung."
+      ],
+      "refs": [
+        "Art. 8 und Art. 24 DSG",
+        "Art. 74a bis 74h ISG",
+        "Art. 716a OR"
+      ],
+      "sources": [
+        {
+          "label": "BACS (NCSC): Cyberangriffe mit KI-Agenten – erste bestätigte Fälle in der Schweiz, 24.11.2026",
+          "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
+        },
+        {
+          "label": "BACS (NCSC): Technologiebetrachtung – KI verändert auch die Kryptologie, 01.12.2026",
+          "url": "https://www.bacs.admin.ch/en/26-tb-ki-kryptologie-en"
+        },
+        {
+          "label": "BACS (NCSC): Neue Methoden CSRM und CyRA zur Stärkung der Cyberresilienz, 03.12.2026",
+          "url": "https://www.bacs.admin.ch/en/26-csrm-cyra-en"
+        },
+        {
+          "label": "SRF: Zehn gemeldete Fälle – KI hackt sich in Schweizer Systeme, 02.12.2026",
+          "url": "https://srf.ch/news/wirtschaft/cyberangriffe-zehn-gemeldete-faelle-ki-hackt-sich-in-schweizer-systeme"
+        },
+        {
+          "label": "finews.ch: Cyberangriff trifft Zürcher Privatbank Maerki Baumann, 01.12.2026",
+          "url": "https://www.finews.ch/news/banken/74749-maerki-baumann-cyberangriff-datenabfluss-privatbank-zuerich-it-dienstleister"
+        },
+        {
+          "label": "Inside IT: Avaloq meldet Cybervorfall, 02.12.2026",
+          "url": "https://www.inside-it.ch/avaloq-meldet-cybervorfall-20261202"
+        }
+      ]
+    },
     {
       "id": "asylsuchende-anstellen-meldeverfahren-asylstrategie-2027",
       "published": "2026-12-05",
