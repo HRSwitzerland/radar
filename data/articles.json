@@ -12,6 +12,79 @@
   "updated": "2026-12-06",
   "articles": [
     {
+      "id": "streik-sozialplan-stellenabbau-just-eat",
+      "published": "2026-12-06",
+      "date": "2026-12-05",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Sozialplan",
+        "Massenentlassung",
+        "Streik",
+        "Stellenabbau",
+        "Plattformarbeit"
+      ],
+      "title": "Streik beim Stellenabbau: Was der Konflikt bei Just Eat über Sozialplan und Arbeitskampf zeigt",
+      "seo_title": "Streik und Sozialplan: Was der Fall Just Eat zeigt",
+      "teaser": "Am Samstag haben Just-Eat-Kuriere in Zürich und im Glattal erneut die Arbeit niedergelegt, diesmal mit einem Protest vor einem Partnerrestaurant. Der Konflikt um 373 Stellen zeigt, wann ein Sozialplan Pflicht ist, was bei einem Streik gilt und welche Rolle Personalverleiher spielen.",
+      "summary": "Just Eat stellt sein Liefermodell in der Deutschschweiz auf selbständige Kuriere um und baut 373 Stellen ab: 193 der rund 700 direkt angestellten Kuriere und 180 Beschäftigte externer Personaldienstleister. Seit November streiken Kuriere mit der Gewerkschaft Syndicom wiederholt; am 5. Dezember beteiligten sich laut Syndicom über 50 Kuriere in Zürich und im Glattal. Sie fordern Sozialplanverhandlungen, sechs Monatslöhne Abgangsentschädigung und einen Fonds von über einer Million Franken. Für HR zeigt der Fall, wie eng Massenentlassung, Sozialplanpflicht und Streikrecht zusammenhängen.",
+      "sections": [
+        {
+          "h": "Was bisher geschah",
+          "p": "Just Eat begründete die Umstellung im Oktober damit, dass die Bestellungen über den ganzen Tag bis in die Nacht verteilt seien und fest angestellte Kuriere mit zwei Wochen im Voraus geplanten Einsätzen diese Flexibilität nicht bieten könnten. Künftig sollen in Zürich, Bern, Basel und Winterthur vermehrt selbständige Kuriere liefern; in der Westschweiz bleiben die Kuriere wegen eines Gerichtsentscheids angestellt. Betroffen sind laut Agenturmeldungen Standorte in Zürich, Winterthur, Bern, Biel, Freiburg und St. Gallen. Ein erster ganztägiger Streik fand am 8. November statt, weitere folgten Ende November und am 5. Dezember, als die Kuriere symbolisch vor einer McDonald's-Filiale in Zürich-Oerlikon protestierten, die Syndicom als wichtigen Partner von Just Eat bezeichnet. Ende November war das Konsultationsverfahren nach Angaben der Medien abgeschlossen, Just Eat hatte eine Frist für Vorschläge zum Sozialplan gesetzt und den definitiven Sozialplan angekündigt. Eine öffentliche Stellungnahme des Unternehmens zu den Streiks und zu den Forderungen liegt in den Berichten nicht vor."
+        },
+        {
+          "h": "Wann ein Sozialplan Pflicht ist",
+          "p": "Das Obligationenrecht unterscheidet zwei Stufen. Für jede Massenentlassung nach Art. 335d OR gelten Konsultation der Belegschaft und Anzeige an das kantonale Arbeitsamt; die Kündigungen enden frühestens 30 Tage nach dieser Anzeige. Eine Pflicht, über einen Sozialplan zu verhandeln, besteht nach Art. 335i OR zusätzlich, wenn ein Arbeitgeber normalerweise mindestens 250 Personen beschäftigt und innert 30 Tagen mindestens 30 Kündigungen aus Gründen aussprechen will, die nicht in der Person der Betroffenen liegen; gestaffelte Kündigungen aus demselben Entscheid werden zusammengezählt. Verhandelt wird mit den Gewerkschaften, die einem Gesamtarbeitsvertrag angehören, sonst mit der Arbeitnehmervertretung oder direkt mit der Belegschaft. Einigen sich die Parteien nicht, stellt ein Schiedsgericht den Sozialplan verbindlich auf (Art. 335j OR); der Plan darf das Weiterbestehen des Betriebs aber nicht gefährden (Art. 335h OR). Eine einseitig erlassene Abfindungsregel ersetzt diese Verhandlung nicht."
+        },
+        {
+          "h": "Streik: Was erlaubt ist und was er für das Arbeitsverhältnis bedeutet",
+          "p": "Die Bundesverfassung erlaubt Streiks, wenn sie Arbeitsbeziehungen betreffen und keine Pflicht zur Wahrung des Arbeitsfriedens oder zu Schlichtungsverhandlungen entgegensteht (Art. 28 Abs. 3 BV). Nach der Rechtsprechung muss ein Streik zudem von einer Organisation getragen sein, die Gesamtarbeitsverträge abschliessen kann, Ziele verfolgen, die sich vertraglich regeln lassen, und verhältnismässig sein, also erst nach gescheiterten Verhandlungen als letztes Mittel eingesetzt werden. Während eines rechtmässigen Streiks ruhen die Hauptpflichten: Die Streikenden müssen nicht arbeiten, der Arbeitgeber schuldet für diese Zeit keinen Lohn. Wer sich an einem rechtmässigen Streik beteiligt, verletzt seine Arbeitspflicht nicht, eine fristlose Entlassung deswegen ist daher nicht gerechtfertigt; bei einem unrechtmässigen Streik kann das anders sein. Ob ein konkreter Streik diese Voraussetzungen erfüllt, ist eine Frage des Einzelfalls und im Streitfall Sache der Gerichte."
+        },
+        {
+          "h": "Personalverleih und Partner: die oft übersehenen Akteure",
+          "p": "Rund die Hälfte der betroffenen Stellen bei Just Eat entfällt auf Personal externer Dienstleister. Beim Personalverleih ist der Verleiher Arbeitgeber; er muss die Pflichten bei einer Massenentlassung gegenüber seinen Leuten selbst einhalten, auch wenn der Entscheid beim Einsatzbetrieb fällt. Für Einsatzbetriebe heisst das: Wer einen Abbau plant, der auch verliehenes Personal trifft, sollte den Zeitplan mit dem Verleiher abstimmen, damit Konsultation und Anzeige korrekt und rechtzeitig laufen. Der Fall zeigt zudem, dass Arbeitskonflikte heute auch über Geschäftspartner und die Öffentlichkeit ausgetragen werden: Syndicom hat McDonald's Schweiz und GastroSuisse aufgefordert, auf Just Eat einzuwirken, und Politikerinnen und Politiker haben sich öffentlich geäussert. Die Gewerkschaften werfen dem neuen Modell Scheinselbständigkeit vor, Just Eat begründet es mit der Nachfrage über den ganzen Tag; wie die Behörden die Selbständigkeit der Kuriere beurteilen, ist offen."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Vor jedem grösseren Abbau prüfen, ob neben Konsultation und Anzeige auch die Sozialplanpflicht nach Art. 335i OR greift (ab 250 Beschäftigten und 30 Kündigungen innert 30 Tagen, gestaffelte Kündigungen zusammengezählt).",
+        "Das heisst für HR: Sozialplan echt verhandeln und den Ablauf dokumentieren; ohne Einigung entscheidet ein Schiedsgericht verbindlich.",
+        "Das heisst für HR: Für den Streikfall vorsorgen: Lohn für Streikzeiten aussetzen ist zulässig, Sanktionen gegen Teilnehmende eines rechtmässigen Streiks dagegen riskant; vor jeder Massnahme rechtlich prüfen lassen.",
+        "Das heisst für HR: Verliehenes Personal in die Abbauplanung einbeziehen und Fristen mit dem Verleiher abstimmen; zudem Kommunikation gegenüber Partnern, Kundschaft und Medien vorbereiten."
+      ],
+      "refs": [
+        "Art. 28 Abs. 3 BV",
+        "Art. 335d–335g OR",
+        "Art. 335h–335j OR",
+        "Art. 336 OR"
+      ],
+      "sources": [
+        {
+          "label": "watson/SDA: Just-Eat-Kuriere streiken vor McDonald's in Zürich-Oerlikon (5.12.2026)",
+          "url": "https://www.watson.ch/wirtschaft/zuerich/650088790-just-eat-kuriere-streiken-vor-mcdonald-s-in-zuerich-oerlikon"
+        },
+        {
+          "label": "Tages-Anzeiger: Just-Eat-Streik, Kuriere protestieren bei McDonald's Zürich (5.12.2026)",
+          "url": "https://www.tagesanzeiger.ch/just-eat-streik-kuriere-protestieren-bei-mcdonalds-zuerich-752353394532"
+        },
+        {
+          "label": "swissinfo/SDA: Just-Eat-Kuriere streiken erneut in Zürich (29.11.2026)",
+          "url": "https://www.swissinfo.ch/ger/just-eat-kuriere-streiken-erneut-in-z%C3%BCrich/92457198"
+        },
+        {
+          "label": "SRF: Zürcher Just-Eat-Kuriere legen ihre Arbeit nieder (8.11.2026)",
+          "url": "https://www.srf.ch/news/schweiz/essenslieferant-zuercher-just-eat-kuriere-legen-ihre-arbeit-nieder"
+        },
+        {
+          "label": "Fedlex: Obligationenrecht, Art. 335d–335k",
+          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+        },
+        {
+          "label": "Fedlex: Bundesverfassung, Art. 28",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de"
+        }
+      ]
+    },
+    {
       "id": "cyberangriffe-ki-agenten-bacs-massnahmen-2026",
       "published": "2026-12-06",
       "date": "2026-12-06",
