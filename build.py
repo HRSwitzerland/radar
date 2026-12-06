@@ -1536,7 +1536,7 @@ def build_newsletter():
         action = 'action="#" onsubmit="return false"'
         notice = '<p class="notice">Der Newsletter startet in Kürze. Bis dahin finden Sie alle Beiträge hier auf der Seite und im <a href="feed.xml">RSS-Feed</a>.</p>'
         disabled = " disabled"
-    archive = f'<h2>Bisherige Ausgaben</h2>{archive_rows}' if archive_rows else ""
+    archive = ''  # Liste bisheriger Ausgaben auf Wunsch entfernt; Archivseiten bleiben für Links aus den Mails erreichbar
     body = f"""<div class="narrow page">
 <span class="eyebrow"><span class="pill">Newsletter</span>kostenlos, jeden Dienstag</span>
 <h1>HR-Newsletter Schweiz: Arbeitsrecht, Lohn und HR-News</h1>
@@ -1558,7 +1558,6 @@ def build_newsletter():
 </form>
 {NL_INFO}
 {support_box("", "Gefällt Ihnen HR Radar?")}
-{archive}
 {NL_FAQ_HTML}
 </div>"""
     write("newsletter.html", layout("Newsletter", body, 0, active="newsletter", ld=[NL_FAQ_LD], desc="Der HR Radar Newsletter: jeden Dienstag die wichtigsten News zu Arbeitsrecht, HR und Legal in der Schweiz, nur aus den Rubriken, die Sie wählen. Kostenlos, jederzeit abbestellbar."))
