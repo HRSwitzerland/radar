@@ -184,7 +184,7 @@ def build_issue_html(issue, articles, cats, palette, order, site_name, site_url,
     """Kompakte Ausgabe: Titel, kurzes Editorial, Top-Thema, pro gewählter Rubrik höchstens 3 Beiträge
     (je Titel, ein Satz Übersicht, Weiterlesen)."""
     items = issue_items(articles, issue["date"])
-    lead = _pick_lead(items)
+    lead = next((a for a in items if a["id"] == issue.get("lead")), None) or _pick_lead(items)
     rest = [a for a in items if a is not lead]
     top = _top_card(lead, site_url, cats, palette) if lead else ""
     sections = ""
