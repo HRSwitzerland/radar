@@ -226,14 +226,14 @@
           [
             "Kanton Neuenburg",
             "21.35",
-            "Wird angepasst",
-            "Indexiert; 13. Monatslohn im Betrag enthalten"
+            "21.52",
+            "Indexiert; 13. Monatslohn im Betrag enthalten; Landwirtschaft 18.30"
           ],
           [
             "Kanton Jura",
             "21.40",
-            "Beim Kanton prüfen",
-            "13. Monatslohn im Betrag enthalten"
+            "21.40 (unverändert)",
+            "13. Monatslohn im Betrag enthalten; keine automatische Indexierung"
           ],
           [
             "Kanton Tessin",
@@ -256,8 +256,8 @@
           [
             "Stadt Luzern",
             "22.75",
-            "Wird angepasst",
-            "Seit 1.1.2026; wird jährlich angepasst"
+            "23.00",
+            "Seit 1.1.2026; jährlich angepasst (Teuerung und Nominallöhne)"
           ]
         ]
       },
