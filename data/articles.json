@@ -12,6 +12,127 @@
   "updated": "2026-12-07",
   "articles": [
     {
+      "id": "sbb-lohnverhandlungen-2027-schiedsgericht",
+      "published": "2026-12-07",
+      "date": "2026-12-07",
+      "category": "lohn",
+      "tags": [
+        "Lohnrunde",
+        "GAV",
+        "Sozialpartner",
+        "Lohnerhöhung"
+      ],
+      "title": "Lohnverhandlungen 2027 bei der SBB gescheitert: Was ein GAV-Schiedsgericht für Arbeitgeber bedeutet",
+      "seo_title": "Lohnverhandlungen 2027: SBB-Streit geht ans Schiedsgericht",
+      "teaser": "Die SBB und die Personalverbände haben sich nicht auf die Löhne 2027 geeinigt, nun entscheidet ein Schiedsgericht bis Mitte April. Was der Fall über Lohnrunden unter einem Gesamtarbeitsvertrag zeigt und worauf HR achten sollte.",
+      "summary": "Die Lohnverhandlungen 2027 für über 30'000 GAV-Angestellte von SBB und SBB Cargo Schweiz sind nach zwei Runden gescheitert. Die SBB boten insgesamt 1,5 Prozent, die Gewerkschaften verlangten zuletzt 2,1 Prozent der Lohnsumme. Gemäss GAV entscheidet nun ein Schiedsgericht, spätestens bis 15. April 2027. Der Fall zeigt, wie Streitbeilegung und Friedenspflicht unter einem GAV funktionieren und warum Lohnrunden 2027 besonders umstritten sind.",
+      "sections": [
+        {
+          "h": "Die Positionen im Lohnstreit",
+          "p": "Wie die SBB am Montag mitteilten, konnten sich die Sozialpartner in zwei Verhandlungsrunden nicht auf die Lohnmassnahmen 2027 einigen. Betroffen sind über 30'000 Mitarbeitende, die dem Gesamtarbeitsvertrag (GAV) von SBB und SBB Cargo Schweiz unterstehen. Die SBB boten Lohnmassnahmen von insgesamt 1,5 Prozent für individuelle und generelle Erhöhungen an; das würde die jährliche Lohnsumme laut Unternehmen dauerhaft um rund 45 Millionen Franken erhöhen. Die SBB bezeichnen das Angebot angesichts ihrer finanziellen Lage als marktgerecht und verantwortbar. Die Gewerkschaften und Personalverbände, angeführt vom SEV, forderten ursprünglich 3 Prozent und zuletzt 2,1 Prozent: 1,1 Prozent für die individuellen Lohnaufstiege im Lohnsystem und 1,0 Prozent für den vollen Ausgleich der Teuerung. Sie halten das Angebot für ungenügend, um beides zu finanzieren."
+        },
+        {
+          "h": "Schiedsgericht statt Streik",
+          "p": "Für den Fall, dass die Verhandlungen scheitern, sieht der GAV der SBB ein Schiedsgericht vor, das nun angerufen wird und bis spätestens 15. April 2027 über die Lohnmassnahmen entscheidet. Solche Mechanismen sind in grossen GAV verbreitet: Bei der Post entschied Anfang 2025 nach gescheiterten Verhandlungen eine paritätisch zusammengesetzte Schlichtungskommission mit unabhängigem Vorsitz, die Massnahmen galten dort ab 1. April und bei einem späteren Entscheid rückwirkend. Rechtlich wichtig ist die Friedenspflicht nach Art. 357a Abs. 2 OR: Die GAV-Parteien müssen sich jeder Kampfmassnahme enthalten, soweit es um Gegenstände geht, die im GAV geregelt sind. Auch die Bundesverfassung erlaubt Streiks nur, wenn keine Verpflichtung entgegensteht, den Arbeitsfrieden zu wahren oder Schlichtungsverhandlungen zu führen (Art. 28 Abs. 3 BV). Ein vertragliches Schiedsverfahren kanalisiert den Konflikt deshalb in ein geordnetes Verfahren."
+        },
+        {
+          "h": "Einordnung in die Lohnrunde 2027",
+          "p": "Das SBB-Angebot liegt über dem, was Unternehmen im Durchschnitt planen: Die UBS-Lohnumfrage kam für 2027 auf rund 1,0 Prozent, die KOF-Umfrage auf 1,2 Prozent, während die Gewerkschaften 2 bis 2,5 Prozent fordern, wie HR Radar im November berichtete. Die Differenz entsteht vor allem bei der Frage, ob die Teuerung generell ausgeglichen oder das Geld gezielt über individuelle Erhöhungen verteilt wird. Zusätzlich belastet hat das Verhältnis bei der SBB, dass laut den Gewerkschaften bereits die Verhandlungen über Zulagen im November abgebrochen wurden; sie werfen den SBB vor, Verbesserungen an weitreichende Gegenforderungen geknüpft zu haben. Die SBB bedauern das Scheitern und verweisen auf ihre finanziellen Herausforderungen. Wie das Schiedsgericht entscheidet, ist offen."
+        },
+        {
+          "h": "Was Arbeitgeber daraus mitnehmen",
+          "p": "Für Unternehmen mit eigenem Firmen-GAV lohnt sich ein Blick in die Bestimmungen zur Lohnverhandlung: Wer entscheidet bei einer Nichteinigung, innert welcher Frist, und gelten die Massnahmen rückwirkend? Fehlt eine klare Regelung, drohen lange Phasen ohne Lohnentscheid, was Budget und Mitarbeiterkommunikation erschwert. Bei Unternehmen ohne GAV entscheidet die Arbeitgeberin über generelle Lohnerhöhungen allein, sofern nichts anderes vereinbart ist; eine Pflicht zum Teuerungsausgleich besteht nicht. Gerade in einem Jahr mit tiefen Lohnbudgets ist es aber wichtig, die Kriterien für die Verteilung transparent zu machen und auch die Lohngleichheit im Blick zu behalten."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Bei einem Firmen-GAV prüfen, was bei gescheiterten Lohnverhandlungen gilt (Schiedsgericht oder Schlichtung, Fristen, Rückwirkung) und den Zeitplan der Lohnrunde darauf ausrichten.",
+        "Das heisst für HR: Während eines laufenden GAV gilt für die darin geregelten Themen die Friedenspflicht (Art. 357a Abs. 2 OR); Kampfmassnahmen sind für diese Themen ausgeschlossen.",
+        "Das heisst für HR: Ohne GAV gibt es keinen gesetzlichen Anspruch auf Teuerungsausgleich; wer individuell statt generell erhöht, sollte die Kriterien klar kommunizieren und auf Lohngleichheit prüfen.",
+        "Das heisst für HR: Ist ein Lohnentscheid offen, früh informieren, wann er erwartet wird und ob er rückwirkend gilt, um Unsicherheit im Team zu vermeiden."
+      ],
+      "refs": [
+        "Art. 357a OR",
+        "Art. 28 Abs. 3 BV"
+      ],
+      "sources": [
+        {
+          "label": "watson (SDA): SBB-Lohnverhandlungen sind gescheitert, 07.12.2026",
+          "url": "https://www.watson.ch/schweiz/sbb/593781477-sbb-lohnverhandlungen-sind-gescheitert"
+        },
+        {
+          "label": "Nau.ch: SBB-Lohnverhandlungen sind gescheitert, 07.12.2026",
+          "url": "https://www.nau.ch/news/schweiz/sbb-lohnverhandlungen-sind-gescheitert-67212430"
+        },
+        {
+          "label": "finanzen.ch: SBB-Lohnverhandlungen sind gescheitert, 07.12.2026",
+          "url": "https://www.finanzen.ch/nachrichten/konjunktur/sbb-lohnverhandlungen-sind-gescheitert-1036829186"
+        },
+        {
+          "label": "Blick: Post-Lohnverhandlungen 2025 gescheitert, 15.01.2025",
+          "url": "https://www.blick.ch/schweiz/post-lohnstreit-eskaliert-post-lohnverhandlungen-2025-sind-gescheitert-id20494745.html"
+        }
+      ]
+    },
+    {
+      "id": "4a-56-2026-fristlose-kuendigung-nachschieben-gruende",
+      "published": "2026-12-07",
+      "date": "2026-04-23",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Fristlose Kündigung",
+        "Fristlose Entlassung",
+        "Kündigung"
+      ],
+      "title": "BGer 4A_56/2026: Fristlose Kündigung, warum nachgeschobene Gründe meist nicht zählen",
+      "seo_title": "BGer 4A_56/2026: Fristlose und nachgeschobene Gründe",
+      "teaser": "Eine Arbeitgeberin entliess eine Managerin fristlos, die bereits selbst gekündigt hatte, und muss nun fünf Monatslöhne Entschädigung zahlen. Das Urteil zeigt, welche Gründe nachträglich noch zählen und warum das Wissen von Vorgesetzten der Firma angerechnet wird.",
+      "summary": "Das Bundesgericht hat eine fristlose Kündigung wegen des Beizugs von Freelancern als ungerechtfertigt bestätigt: Ein früherer Co-CEO wusste davon, dieses Wissen muss sich die Firma anrechnen lassen. Gründe dürfen nur nachgeschoben werden, wenn sie vor der Kündigung entstanden und damals weder bekannt waren noch bekannt sein konnten. Die Entschädigung von fünf Monatslöhnen blieb bestehen, obwohl das Arbeitsverhältnis wegen der eigenen Kündigung der Angestellten nur noch wenige Wochen gedauert hätte. Ausschlaggebend war das harte Vorgehen der Arbeitgeberin.",
+      "sections": [
+        {
+          "h": "Der Fall",
+          "p": "Eine Digital E-Commerce Managerin war seit März 2021 bei einem Unternehmen im Kanton Zug angestellt. Mitte November 2022 kündigte sie selbst ordentlich auf Ende Dezember 2022. Gut eine Woche später sprach die Arbeitgeberin die fristlose Kündigung aus und begründete sie im Kündigungsschreiben im Kern damit, dass die Managerin Freelancer beigezogen habe. Das Kantonsgericht Zug erklärte die Entlassung für ungerechtfertigt, sprach den Lohn bis Ende Dezember und eine Entschädigung von fünf Monatslöhnen zu; das Obergericht bestätigte. Das Bundesgericht wies die Beschwerde der Arbeitgeberin mit Urteil vom 23. April 2026 ab."
+        },
+        {
+          "h": "Was die Führung weiss, weiss die Firma",
+          "p": "Der Hauptvorwurf trug nicht, weil der Beizug der Freelancer mit Wissen eines damaligen Co-CEO erfolgt war. Was zuständige Führungspersonen kennen und dulden, muss sich das Unternehmen anrechnen lassen; massgebend sind Funktion und Zuständigkeit der Person. Ein Verhalten, das die Geschäftsleitung toleriert hat, kann später kaum als so schwere Pflichtverletzung gelten, dass die Fortsetzung des Arbeitsverhältnisses unzumutbar wäre, wie es Art. 337 OR verlangt. Für HR heisst das: Vor einer fristlosen Kündigung ist zu klären, wer intern was wusste und ob ein Vorgehen allenfalls genehmigt oder geduldet wurde."
+        },
+        {
+          "h": "Nachschieben von Gründen nur eng zulässig",
+          "p": "Die Arbeitgeberin versuchte, im Verfahren weitere Vorwürfe nachzuschieben. Das ist nach der Rechtsprechung nur möglich, wenn der Umstand bereits vor der Kündigung bestand und der kündigenden Partei damals weder bekannt war noch bekannt sein konnte. Vorwürfe, die schon bekannt waren oder nicht genügend belegt wurden, blieben deshalb unberücksichtigt. Ein angeblicher Entzug von Firmeneigentum fiel ausser Betracht, weil er sich erst nach der Kündigung ereignet haben soll und die Entlassung damit nicht rechtfertigen konnte. Zudem scheiterte die Arbeitgeberin teilweise schon prozessual, weil sich ihre Berufung zu wenig mit dem erstinstanzlichen Urteil auseinandersetzte (Art. 311 Abs. 1 ZPO)."
+        },
+        {
+          "h": "Fünf Monatslöhne trotz kurzer Restdauer",
+          "p": "Bei einer ungerechtfertigten fristlosen Entlassung schuldet die Arbeitgeberin den Lohn bis zum Ende der ordentlichen Kündigungsfrist und kann zusätzlich zu einer Entschädigung von bis zu sechs Monatslöhnen verpflichtet werden (Art. 337c Abs. 1 und 3 OR). Das Bundesgericht griff in die Bemessung der Vorinstanzen nicht ein. Es gewichtete das Vorgehen der Arbeitgeberin schwer: Sperrung der Zugänge, eine verhörartige Befragung, die Drohung mit der Polizei und die Kontaktaufnahme mit der neuen Arbeitgeberin. Dass die Angestellte ohnehin wenige Wochen später ausgetreten wäre und rasch eine neue Stelle hatte, führte nicht automatisch zu einer tieferen Entschädigung. Das Urteil zeigt: Die Strafkomponente der Entschädigung richtet sich stark danach, wie die Arbeitgeberin bei der Trennung auftritt."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Vor einer fristlosen Kündigung intern klären, ob Vorgesetzte oder die Geschäftsleitung das beanstandete Verhalten kannten, genehmigt oder geduldet haben.",
+        "Das heisst für HR: Alle bekannten Gründe von Anfang an im Kündigungsschreiben bzw. Dossier festhalten und belegen; nachschieben lassen sich nur Gründe, die vorher bestanden und unbekannt waren.",
+        "Das heisst für HR: Auch bei einer bereits laufenden Kündigungsfrist ist eine fristlose Entlassung riskant; oft ist eine Freistellung bis zum Austritt die sicherere Lösung.",
+        "Das heisst für HR: Befragungen fair und sachlich führen, keine Drohungen und keinen Kontakt zum neuen Arbeitgeber; ein hartes Vorgehen erhöht die Entschädigung."
+      ],
+      "refs": [
+        "BGer 4A_56/2026",
+        "Art. 337 OR",
+        "Art. 337c OR",
+        "Art. 311 Abs. 1 ZPO"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 4A_56/2026 vom 23.04.2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F23-04-2026-4A_56-2026&lang=de&zoom=&type=show_document"
+        },
+        {
+          "label": "Arbeitsrecht-Aktuell: Besprechung 4A_56/2026, 19.05.2026",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/?p=5087"
+        },
+        {
+          "label": "bger-update.ch: Zusammenfassung 4A_56/2026",
+          "url": "https://bger-update.ch/zusammenfassung/31200/"
+        }
+      ]
+    },
+    {
       "id": "arbeitslosenquote-november-2026",
       "published": "2026-12-07",
       "date": "2026-12-07",
