@@ -43,7 +43,7 @@ def _shell(site_name, site_url, preheader, inner, footer_extra="", unsubscribe=T
     logo = f"{site_url}assets/og/logo.png"
     links = " &nbsp;·&nbsp; ".join(
         f'<a href="{site_url}{href}" style="color:{INK};text-decoration:none;font-weight:700;">{label}</a>'
-        for href, label in (("news.html", "News"), ("aenderungen.html", "Das ändert sich"), ("rechner/", "Rechner"), ("karriere.html", "Karriere")))
+        for href, label in (("news.html", "News"), ("aenderungen.html", "Das ändert sich"), ("tools.html", "Tools"), ("karriere.html", "Karriere")))
     unsub = f' &nbsp;·&nbsp; <a href="{{{{ unsubscribe }}}}" style="color:{MUTED};">Newsletter abbestellen</a>' if unsubscribe else ""
     return f"""<!DOCTYPE html><html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>{e(site_name)}</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
