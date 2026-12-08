@@ -23,7 +23,7 @@ REGELN = {
     "9C": r"berufliche Vorsorge|BVG|Pensionskasse|Vorsorgeeinrichtung|Freizügigkeit|AHV-Beitr|Beitragspflicht|Familienzulage|Erwerbsersatz|Mutterschaft|Vaterschaft|Mehrwertsteuer",
     "2C": ARBEIT + r"|Mehrwertsteuer|Kartell|Wettbewerbskommission|Datenschutz|Arbeitsbewilligung|Grenzgänger",
     "1C": ARBEIT + r"|Datenschutz|Öffentlichkeitsprinzip",
-    "8D": ARBEIT, "2D": ARBEIT, "1D": ARBEIT,
+    "8D": ARBEIT,
 }
 
 def suche(von):
@@ -75,7 +75,10 @@ def main():
         if not m or m.group(1) not in REGELN:
             continue
         inhalt = text_bereinigen((s.get("attachment") or {}).get("content", ""))
-        if not inhalt or not re.search(REGELN[m.group(1)], inhalt):
+        geg = gegenstand(inhalt)
+        if not inhalt or not re.search(REGELN[m.group(1)], geg + "\n" + inhalt[:4000]):
+            continue
+        if re.match(r"(Miet|Pacht|Bail|Locazione|Affitto)", geg) and not re.search(r"Arbeit|travail|lavoro", geg):
             continue
         datei = ref.replace("/", "-") + ".txt"
         if ref not in alt:
@@ -84,7 +87,7 @@ def main():
             "ref": ref, "date": s.get("date", ""), "abteilung": m.group(1),
             "sprache": s.get("language", ""),
             "titel": (s.get("title") or {}).get("de", ""),
-            "gegenstand": gegenstand(inhalt), "ergebnis": ergebnis(inhalt),
+            "gegenstand": geg, "ergebnis": ergebnis(inhalt),
             "volltext": "data/urteile/" + datei,
             "quelle": (s.get("attachment") or {}).get("content_url", ""),
             "bger_url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F"
