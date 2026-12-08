@@ -1046,7 +1046,13 @@ def build_article(a, draft=False):
     refs = "".join(f'<span class="ref">{e(r)}</span>' for r in a.get("refs", []))
     srcs = "".join(f'<li><a href="{e(s["url"])}" rel="noopener">{e(s["label"])}</a></li>' for s in a.get("sources", []))
     tags_html = "".join(f'<a class="topic" href="{up}suche.html#{e(t)}">{e(t)}</a>' for t in a.get("tags", []))
-    related = [x for x in by_cat(k) if x["id"] != a["id"]][:3]
+    _all = {x["id"]: x for x in articles()}
+    see = [_all[i] for i in a.get("see_also", []) if i in _all and i != a["id"]]
+    if see:
+        secs += '<div class="see-also"><span class="hand">Lesen Sie auch</span><ul>' + "".join(
+            f'<li><a href="{up}artikel/{x["id"]}.html">{e(x["title"])}</a></li>' for x in see) + "</ul></div>"
+    related = see + [x for x in by_cat(k) if x["id"] != a["id"] and x not in see]
+    related = related[:3]
     if len(related) < 3:
         related += [x for x in articles() if x["id"] != a["id"] and x not in related][:3 - len(related)]
     event = f'<p class="event">Ereignis vom {d_long(a["date"])}</p>' if a.get("date") and a["date"] != a["published"] else ""
