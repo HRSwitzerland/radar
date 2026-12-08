@@ -90,6 +90,94 @@
       ]
     },
     {
+      "id": "weihnachtsfeier-frueher-schluss-minusstunden-nacharbeiten",
+      "published": "2026-12-08",
+      "date": "2026-12-08",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Arbeitszeit",
+        "Minusstunden",
+        "Annahmeverzug",
+        "Gleitzeit",
+        "Weihnachtsessen"
+      ],
+      "title": "Weihnachtsfeier und früher Feierabend: Gibt es Minusstunden, und muss man sie nacharbeiten?",
+      "seo_title": "Weihnachtsfeier: Arbeitszeit, Minusstunden, Nacharbeiten",
+      "teaser": "Schliesst der Betrieb für die Weihnachtsfeier früher, landen in vielen Zeiterfassungen plötzlich Minusstunden. Rechtlich ist die Lage meist klar: Wer auf Anordnung des Arbeitgebers früher aufhört, muss nichts nachholen. Anders ist es, wenn jemand auf eigenen Wunsch geht oder das Vorholen vorher geregelt wurde.",
+      "summary": "Findet die Weihnachtsfeier während der Arbeitszeit statt und ist die Teilnahme angeordnet oder erwartet, zählt sie als Arbeitszeit. Schickt der Arbeitgeber alle früher nach Hause, etwa weil der Betrieb für den Anlass schliesst, gerät er in Annahmeverzug (Art. 324 OR): Der Lohn ist geschuldet, die ausgefallenen Stunden müssen nicht nachgearbeitet und dürfen weder mit Ferien noch mit Überstunden verrechnet werden. Das lässt sich vertraglich nicht wegbedingen. Vorholen ist nur zulässig, wenn es vorher vereinbart und rechtzeitig angekündigt wurde. Wer dagegen auf eigenen Wunsch früher geht, baut eigene Minusstunden auf und gleicht sie im Rahmen der Gleitzeit aus.",
+      "sections": [
+        {
+          "h": "Wann die Weihnachtsfeier Arbeitszeit ist",
+          "p": "Als Arbeitszeit gilt die Zeit, während der sich Mitarbeitende zur Verfügung des Arbeitgebers halten müssen (Art. 13 ArGV 1). Liegt die Feier in der normalen Arbeitszeit, kann der Arbeitgeber die Teilnahme gestützt auf sein Weisungsrecht anordnen (Art. 321d OR); diese Zeit ist dann normale, bezahlte Arbeitszeit. Findet der Anlass nach Feierabend statt, ist die Teilnahme grundsätzlich freiwillig und keine Arbeitszeit. Verlangt der Arbeitgeber trotzdem die Teilnahme, etwa von Organisatorinnen, Führungskräften oder Mitarbeitenden, die Kundschaft betreuen, handelt es sich um Überstunden (Art. 321c OR). Für Teilzeitangestellte gilt dasselbe: Fällt die Feier auf ihren freien Tag, ist die Teilnahme freiwillig; wird sie angeordnet, zählt sie als Arbeitszeit. Die übrigen Fragen rund um den Anlass, also Unfall, Belästigung und Geschenke, behandelt der Beitrag «Weihnachtsessen und Firmenanlass: Was HR zu Arbeitszeit, Unfall und Belästigung wissen muss»."
+        },
+        {
+          "h": "Der Betrieb schliesst früher: keine Minusstunden",
+          "p": "Häufig endet der Arbeitstag am Tag der Feier früher, damit alle rechtzeitig am Anlass sind, oder der Nachmittag wird gleich ganz freigegeben. Entscheidet der Arbeitgeber, dass nicht mehr gearbeitet wird, nimmt er die Arbeitsleistung nicht an und gerät in Annahmeverzug. Nach Art. 324 OR bleibt er dann zur Lohnzahlung verpflichtet, ohne dass die Mitarbeitenden die Arbeit nachholen müssen. Die ausgefallenen Stunden dürfen auch nicht mit Ferien oder Überstunden verrechnet werden. Das gilt auch für jene, die nicht an die Feier gehen: Wenn der Betrieb schliesst, können sie nicht arbeiten, und das Risiko liegt beim Arbeitgeber. Von dieser Regel darf nicht zum Nachteil der Mitarbeitenden abgewichen werden (Art. 362 OR); eine Klausel im Arbeitsvertrag oder im Personalreglement, wonach solche Stunden als Minusstunden gelten, ist unwirksam. Bucht die Zeiterfassung die frühe Schliessung automatisch als Minus, sollte HR die Stunden korrigieren, etwa mit einem eigenen Abwesenheitscode «Firmenanlass». Mitarbeitende können zu Unrecht belastete Stunden noch Jahre später geltend machen, spätestens beim Austritt."
+        },
+        {
+          "h": "Vorholen geht, aber nur mit Vorlauf",
+          "p": "Möchte ein Betrieb die Stunden nicht schenken, kann er sie vorholen lassen, wie das bei Brückentagen verbreitet ist. Voraussetzung ist eine klare Grundlage, etwa im Arbeitsvertrag, im Gleitzeit- oder Personalreglement, und eine rechtzeitige Ankündigung: Die Mitarbeitenden müssen vorher wissen, wie viele Stunden sie bis wann zusätzlich leisten sollen. Das Arbeitsgesetz erlaubt, für ausfallende Arbeitszeit die wöchentliche Höchstarbeitszeit zu überschreiten, höchstens zwei Stunden pro Tag ausser an freien Tagen (Art. 11 ArG); der Ausgleich ist unmittelbar vor oder nach dem Ausfall innert 14 Wochen vorzunehmen, mit Vereinbarung innert längstens zwölf Monaten (Art. 24 ArGV 1). Diese Regeln betreffen aber nur die Höchstarbeitszeit. Ob Mitarbeitende nacharbeiten müssen, richtet sich nach dem Vertrag. Nachträglich, also erst nach der Feier, Minusstunden zu belasten und Nacharbeit zu verlangen, ist ohne solche Grundlage nicht zulässig. Wer vorgeholt hat und das Arbeitsverhältnis vor dem freien Nachmittag beendet, hat Anspruch auf Abgeltung der vorgeholten Zeit."
+        },
+        {
+          "h": "Wer auf eigenen Wunsch früher geht",
+          "p": "Anders ist es, wenn Mitarbeitende selber früher gehen wollen, etwa weil sie nicht an die Feier gehen und den freien Nachmittag nicht erhalten, oder weil sie sich vor dem Anlass umziehen möchten. Dann liegt der Grund bei ihnen, und es entstehen eigene Minusstunden. In der Gleitzeit gleichen sie diese im Rahmen des Reglements aus, also vor oder nach dem Anlass mit längeren Arbeitstagen oder mit vorhandenen Überstunden. Bei fester Arbeitszeit braucht es eine Absprache mit der vorgesetzten Person. «Auffüllen» dürfen Mitarbeitende also eigene Minusstunden, und das ist im Interesse beider Seiten; zu Unrecht belastete Minusstunden aus einer Schliessung durch den Arbeitgeber müssen sie dagegen gar nicht erst ausgleichen. Findet die Feier während der Arbeitszeit statt, der Betrieb bleibt aber offen, müssen Nichtteilnehmende grundsätzlich weiterarbeiten oder die Zeit mit Gleitzeit, Überstunden oder Ferien beziehen."
+        },
+        {
+          "h": "Was in der Praxis üblich ist",
+          "p": "In vielen Betrieben gilt eine einfache Faustregel: Was bis zum normalen Ende der Arbeitszeit an der Feier verbracht wird, zählt als Arbeitszeit, der Abendteil ist Freizeit. Schliesst der Betrieb früher, wird der freie Nachmittag als Geschenk des Arbeitgebers verbucht, ohne Minusstunden und ohne Vorholen. Teilzeitangestellte, die am Tag der Feier nicht arbeiten, erhalten in der Regel keine Gutschrift, ausser ihre Teilnahme ist angeordnet; manche Betriebe schreiben ihnen aus Gründen der Gleichbehandlung trotzdem die Zeit gut. Wer arbeiten muss, während andere feiern, etwa im Verkauf, im Schichtbetrieb oder im Kundendienst, erhält häufig eine Zeitgutschrift oder einen anderen freien Halbtag. Rechtlich geschuldet ist das nicht, es vermeidet aber Ärger. Entscheidend ist, dass die Regel vor dem Anlass in der Einladung steht und die Zeiterfassung dazu passt."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Wenn der Betrieb für die Feier früher schliesst, die Stunden nicht als Minus buchen, sondern als bezahlte Abwesenheit, zum Beispiel mit einem Code «Firmenanlass»; das gilt auch für Nichtteilnehmende.",
+        "Das heisst für HR: Soll vorgeholt werden, das vorher im Reglement verankern und mit Stundenzahl und Zeitraum ankündigen; nachträglich Minusstunden zu belasten ist nicht zulässig.",
+        "Das heisst für HR: In der Einladung sagen, ob der Anlass in der Arbeitszeit liegt, bis wann die Zeit als Arbeitszeit zählt und wie Teilzeitangestellte und Mitarbeitende im Dienst behandelt werden.",
+        "Das heisst für HR: Die Zeiterfassung vor dem Anlass prüfen, damit automatische Buchungen nicht zu Minusstunden führen, die später korrigiert werden müssen."
+      ],
+      "refs": [
+        "Art. 321c OR",
+        "Art. 321d OR",
+        "Art. 324 OR",
+        "Art. 362 OR",
+        "Art. 11 ArG",
+        "Art. 13 ArGV 1",
+        "Art. 24 ArGV 1"
+      ],
+      "sources": [
+        {
+          "label": "SRF Espresso: Darf mich mein Chef ans Weihnachtsessen zwingen?",
+          "url": "https://www.srf.ch/sendungen/kassensturz-espresso/rechtsfragen/arbeitsrecht/weihnachtsessen-als-zwang-darf-mich-mein-chef-ans-weihnachtsessen-zwingen"
+        },
+        {
+          "label": "SRF Espresso: Darf der Chef meine Minusstunden mit Ferientagen verrechnen?",
+          "url": "https://www.srf.ch/sendungen/kassensturz-espresso/rechtsfragen/arbeitsrecht/minusstunden-darf-der-chef-meine-minusstunden-mit-ferientagen-verrechnen"
+        },
+        {
+          "label": "Beobachter: Ein Hackerangriff ist kein Grund für einen Lohnabzug (Minusstunden bei Annahmeverzug)",
+          "url": "https://www.beobachter.ch/gesetze-recht/ein-hackerangriff-ist-kein-grund-fur-einen-lohnabzug-854299"
+        },
+        {
+          "label": "Mobiliar: Annahmeverzug des Arbeitgebers",
+          "url": "https://www.mobiliar.ch/ratgeber/annahmeverzug"
+        },
+        {
+          "label": "Swissmem: Minusstunden bei Beendigung des Arbeitsverhältnisses",
+          "url": "https://www.swissmem.ch/de/minusstunden-bei-beendigung-des-arbeitsverhaeltnisses.html"
+        },
+        {
+          "label": "Swissmem: Vorholzeit",
+          "url": "https://www.swissmem.ch/de/wissen/personalwesen/arbeitsrecht/vorholzeit.html"
+        },
+        {
+          "label": "Fedlex: Verordnung 1 zum Arbeitsgesetz (ArGV 1), Art. 13 und 24",
+          "url": "https://www.fedlex.admin.ch/eli/cc/2000/570/de"
+        },
+        {
+          "label": "Fedlex: Arbeitsgesetz (ArG), Art. 11",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1966/57_57_57/de"
+        }
+      ]
+    },
+    {
       "id": "sbb-lohnverhandlungen-2027-schiedsgericht",
       "published": "2026-12-07",
       "date": "2026-12-07",
