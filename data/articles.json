@@ -12,6 +12,74 @@
   "updated": "2026-12-08",
   "articles": [
     {
+      "id": "lohnunterschied-frauen-maenner-erwerbserfahrung-seco-studie",
+      "published": "2026-12-08",
+      "date": "2026-12-08",
+      "category": "lohn",
+      "tags": [
+        "Lohngleichheit",
+        "Gleichstellung",
+        "Lohnanalyse",
+        "Studie"
+      ],
+      "title": "Lohnunterschied Frauen und Männer: Erwerbserfahrung erklärt rund 40 Prozent der unerklärten Lücke",
+      "seo_title": "Lohnunterschied Frauen Männer: SECO-Studie zur Erwerbserfahrung",
+      "teaser": "Eine neue Studie im Auftrag des SECO verknüpft erstmals Lohndaten mit AHV-Erwerbsverläufen. Ergebnis: Ein grosser Teil des bisher unerklärten Lohnunterschieds hängt mit weniger Erwerbsjahren zusammen. Was das für Lohnanalysen in Unternehmen bedeutet.",
+      "summary": "Forschende von BSS und KOF haben die Lohnstrukturerhebung 2022 mit individuellen AHV-Konten verknüpft und so die tatsächliche Erwerbserfahrung gemessen. Berücksichtigt man Erwerbsjahre in Vollzeitäquivalenten, Unterbrüche und Arbeitslosigkeit, sinkt der unerklärte Lohnunterschied zwischen Frauen und Männern im Modell von 7,4 auf 4,3 Prozent. Die Autoren betonen, dass auch der verbleibende Rest kein direktes Mass für Diskriminierung ist und Benachteiligungen bei Anstellung oder Beförderung nicht erfasst werden. Die Studie liefert die Grundlage, die der Bundesrat 2025 in seinem Bericht zu den Ursachen der Lohnunterschiede angekündigt hatte.",
+      "sections": [
+        {
+          "h": "Was die Studie neu misst",
+          "p": "Bisher fehlte in der Lohnstrukturerhebung (LSE) des Bundesamts für Statistik eine zentrale Grösse: wie viele Jahre jemand tatsächlich erwerbstätig war. Die Autoren von BSS Volkswirtschaftliche Beratung und der KOF an der ETH Zürich haben deshalb die LSE 2022 mit den individuellen AHV-Konten sowie weiteren Registern verknüpft. Für rund 69 Prozent der Erwerbsbevölkerung lässt sich so der Erwerbsverlauf über bis zu 24 Jahre (1999 bis 2022) nachzeichnen, inklusive Bezug von Arbeitslosengeld. Das Arbeitspensum ist in den AHV-Daten nicht enthalten und wurde aus früheren Erhebungen übernommen oder geschätzt. Die Ergebnisse haben die Autoren am 8. Dezember 2026 im SECO-Magazin «Die Volkswirtschaft» vorgestellt."
+        },
+        {
+          "h": "Die wichtigsten Zahlen",
+          "p": "Im Standardmodell des BFS beträgt der unerklärte Lohnunterschied für 2022 in der untersuchten Gruppe 7,4 Prozent (ohne Grenzgänger und seit 2018 Zugewanderte). Nimmt man die Zahl der Erwerbsjahre dazu, sinkt er auf 6,7 Prozent, mit Erwerbsjahren in Vollzeitäquivalenten auf 5,2 Prozent und unter Einbezug von Unterbrüchen und Arbeitslosigkeit auf 4,3 Prozent. Frauen waren im Schnitt rund ein Jahr weniger erwerbstätig als Männer, in Vollzeitäquivalenten beträgt der Abstand aber 4,1 Jahre. Ein zusätzliches Vollzeit-Erwerbsjahr bringt Frauen und Männern etwa gleich viel Lohnzuwachs, wobei jüngere Erwerbsjahre stärker zählen. Der Effekt zeigt sich vor allem bei Verheirateten und Eltern; bei Ledigen und Kinderlosen erklärt die Erwerbserfahrung kaum etwas."
+        },
+        {
+          "h": "Einordnung: Was die Zahlen aussagen und was nicht",
+          "p": "Gemäss BFS verdienten Frauen 2024 auf Vollzeitbasis im Schnitt 15,7 Prozent weniger als Männer; nach Berücksichtigung von Merkmalen wie Ausbildung, Alter und Branche blieben 6,5 Prozent unerklärt. Der Bundesrat hatte im August 2025 in seinem Bericht zum Postulat 22.4500 festgehalten, dass die tatsächliche Erwerbserfahrung in der LSE fehlt, und eine explorative Studie des SECO in Aussicht gestellt. Arbeitgebervertreter sehen in den neuen Zahlen eine Bestätigung, dass der unerklärte Anteil kein Mass für Diskriminierung ist. Die Autoren selbst weisen darauf hin, dass auch der Rest von 4,3 Prozent nicht als gemessene Diskriminierung gilt, umgekehrt aber Benachteiligungen bei Anstellung, Beförderung oder Aufgabenzuteilung in solchen Modellen gar nicht sichtbar werden. Zudem hängen Erwerbsunterbrüche ihrerseits oft mit der Aufteilung von Familienarbeit zusammen."
+        },
+        {
+          "h": "Was das für die Lohngleichheitsanalyse im Unternehmen heisst",
+          "p": "Für die gesetzliche Lohngleichheitsanalyse nach Art. 13a ff. GlG ändert die Studie unmittelbar nichts. Das Standard-Analyse-Tool Logib des Bundes arbeitet weiterhin mit der potenziellen Erwerbserfahrung, berechnet aus Alter minus Ausbildungsjahre minus sechs, sowie mit den Dienstjahren im Unternehmen; massgebend bleibt die Toleranzschwelle von 5 Prozent. Die Studie zeigt aber, wie stark die potenzielle Erfahrung bei Teilzeitarbeit und Unterbrüchen von der tatsächlichen abweichen kann. Für Arbeitgeber heisst das: Wer anrechenbare Berufserfahrung in seinem Lohnsystem berücksichtigt, sollte sie nachvollziehbar und geschlechtsneutral erfassen und begründen können, etwa bei Wiedereinstieg nach einer Familienpause. Der Bundesrat will den Bericht zur Wirkung der Analysepflicht Ende 2027 vorlegen."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Für die Lohngleichheitsanalyse mit Logib gilt weiterhin die potenzielle Erwerbserfahrung; die Studie ändert an der gesetzlichen Methode nichts.",
+        "Das heisst für HR: Wer im Lohnsystem tatsächliche Berufserfahrung anrechnet, braucht klare, schriftlich festgehaltene Regeln, etwa wie Teilzeitjahre und Familienpausen zählen.",
+        "Das heisst für HR: Lohnunterschiede entstehen nicht nur beim Lohn selbst; Einstiegslöhne, Beförderungen und Pensenwünsche nach dem Wiedereinstieg regelmässig mitprüfen.",
+        "Das heisst für HR: Unterstützung bei höheren Pensen (z.B. Kinderbetreuung, flexible Arbeitszeit) wirkt laut den Ergebnissen direkt auf die Erwerbserfahrung und damit auf spätere Löhne."
+      ],
+      "refs": [
+        "Art. 8 Abs. 3 BV",
+        "Art. 3 GlG",
+        "Art. 13a–13i GlG",
+        "Postulat 22.4500"
+      ],
+      "sources": [
+        {
+          "label": "Die Volkswirtschaft (SECO): Gender Pay Gap, Erwerbserfahrung schafft mehr Klarheit (8.12.2026)",
+          "url": "https://dievolkswirtschaft.ch/de/2026/12/gender-pay-gap-erwerbserfahrung-schafft-mehr-klarheit/"
+        },
+        {
+          "label": "Bundesrat: Bericht zu den Ursachen der Lohnunterschiede (Postulat 22.4500, 27.8.2025)",
+          "url": "https://cms.news.admin.ch/dam/de/der-schweizerische-bundesrat/Zvp79wgPsvY8/250827+Bericht+BFS+Loehne+DE.pdf"
+        },
+        {
+          "label": "BSS: Lohnunterschiede zwischen Frauen und Männern, Analyse LSE 2024 im Auftrag des BFS",
+          "url": "https://www.bss.swiss/aktuell/die-lohnunterschiede-zwischen-frauen-und-maennern-bleiben-bestehen-sie-nehmen-aber-weiter-ab"
+        },
+        {
+          "label": "EBG: Methodenbeschrieb Logib Modul 1 und 2",
+          "url": "https://www.ebg.admin.ch/dam/de/sd-web/bDfMeZREzhjY/Methodenbeschrieb_Logib_M1_M2.pdf"
+        },
+        {
+          "label": "Schweizerischer Arbeitgeberverband: Fakten statt Pauschalurteile in der Debatte um Lohngleichheit",
+          "url": "https://www.arbeitgeber.ch/arbeitsmarkt/fakten-statt-pauschalurteile-in-der-debatte-um-lohngleichheit/"
+        }
+      ]
+    },
+    {
       "id": "sanktionen-russland-1569-neue-listungen-dezember-2026",
       "published": "2026-12-08",
       "date": "2026-12-08",
