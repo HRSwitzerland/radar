@@ -37,6 +37,12 @@ Jeden Tag ergänzt eine geplante Aufgabe neue Artikel, führt `build.py` aus und
 ## Rubrik Legal & Compliance
 `legal`: Gesetzes- und Verordnungsänderungen für Unternehmen und KMU ausserhalb des Arbeitsrechts, z.B. Gesellschaftsrecht, Handels- und Transparenzregister, Vertrags- und Haftpflichtrecht, Datenschutz, Wettbewerbs- und Kartellrecht, Geldwäscherei, Immaterialgüterrecht, Mehrwertsteuer-Verfahren, Digitalisierung (E-ID), Lieferketten und Nachhaltigkeit sowie EU-Recht mit Wirkung auf Schweizer Firmen. Arbeitsrechtliche Gesetzgebung bleibt in `gesetze`.
 
+## Urteils-Feed (Bundesgericht)
+- `.github/workflows/urteile.yml` ruft dreimal täglich `scripts/urteile_feed.py` auf (ca. 05:20, 11:50 und 15:50 Uhr Zürcher Winterzeit). Das Skript holt die Bundesgerichtsentscheide der letzten 21 Tage im Volltext von entscheidsuche.ch (offene Daten, Elasticsearch-Schnittstelle `_search.php`) und speichert die für HR und Legal relevanten unter `data/urteile/` (Volltext `<Nummer>.txt`, Übersicht `index.json` mit Nummer, Datum, Gegenstand, Ergebnis, Link zum Bundesgericht und Feld `erfasst` = erstmals aufgetaucht). Einträge älter als 60 Tage fallen weg.
+- Grund: bger.ch, search.bger.ch, relevancy.bger.ch und bger.li blockieren automatische Abrufe (Bot-Schutz bzw. robots.txt). Diese Seiten nicht direkt abrufen und den Schutz nicht umgehen.
+- entscheidsuche.ch übernimmt neue Urteile mit einigen Tagen Verzögerung. Ganz frische Urteile (z.B. nur bei caselaw.info gemeldet) deshalb als «noch zu prüfen» führen, bis der Volltext da ist.
+- `data/urteile/` nur über die Action ändern; Auswahl der Abteilungen und Stichwörter in `REGELN` im Skript.
+
 ## Farben und Lesbarkeit
 Jede Rubrik hat in `build.py` (`PALETTE`) eine Akzent- und eine Hintergrundfarbe. `build.py` leitet daraus automatisch eine helle und eine dunkle Variante (Dunkelmodus) ab und prüft bei jedem Build den Kontrast nach WCAG AA (mindestens 4,5:1) für Titel und Akzenttext auf dem Rubrik-Hintergrund. Ist ein Wert zu tief, bricht der Build mit «FEHLER Kontrast» ab. Farben nie direkt in HTML oder Artikeltexte schreiben, sondern nur über `PALETTE`.
 
