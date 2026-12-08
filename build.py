@@ -464,7 +464,9 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
 <meta name="twitter:description" content="{e(desc)}">
 <meta name="twitter:image" content="{og or og_image(cat)}">
 <meta name="theme-color" content="#ffd76e">
-<link rel="icon" href="{up}assets/og/favicon.png" type="image/png">
+<link rel="icon" href="{up}assets/og/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="{up}assets/og/favicon.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="{up}apple-touch-icon.png">
 {extra_head}{palette_css()}{ld_html}
 <link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{up}feed.xml">
 <link rel="preload" href="{up}assets/fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
