@@ -1,0 +1,98 @@
+{
+  "stand": "2026-12-08",
+  "quelle": "entscheidsuche.ch (offene Daten, Volltexte des Bundesgerichts)",
+  "hinweis": "Automatisch erzeugt von scripts/urteile_feed.py. 'erfasst' = Tag, an dem das Urteil hier erstmals auftauchte.",
+  "urteile": [
+    {
+      "ref": "2D_31/2026",
+      "date": "2026-11-19",
+      "abteilung": "2D",
+      "sprache": "de",
+      "titel": "Bundesgericht II. Offentlich-rechtliche Abteilung 19.11.2026 2D_31/2026",
+      "gegenstand": "Beschwerde gegen Art. 72 Abs. 3 der Bundesverfassung.",
+      "ergebnis": "",
+      "volltext": "data/urteile/2D_31-2026.txt",
+      "quelle": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2D-31-2026_2026-11-19.html",
+      "bger_url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F19-11-2026-2D_31-2026",
+      "erfasst": "2026-12-08"
+    },
+    {
+      "ref": "2D_30/2026",
+      "date": "2026-11-19",
+      "abteilung": "2D",
+      "sprache": "de",
+      "titel": "Bundesgericht II. Offentlich-rechtliche Abteilung 19.11.2026 2D_30/2026",
+      "gegenstand": "Beschwerde gegen Art. 10a der Bundesverfassung.",
+      "ergebnis": "",
+      "volltext": "data/urteile/2D_30-2026.txt",
+      "quelle": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2D-30-2026_2026-11-19.html",
+      "bger_url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F19-11-2026-2D_30-2026",
+      "erfasst": "2026-12-08"
+    },
+    {
+      "ref": "4A_558/2026",
+      "date": "2026-11-19",
+      "abteilung": "4A",
+      "sprache": "de",
+      "titel": "Bundesgericht I. Zivilrechtliche Abteilung 19.11.2026 4A_558/2026",
+      "gegenstand": "Mietvertrag; missbräuchliche Beschwerdeführung",
+      "ergebnis": "",
+      "volltext": "data/urteile/4A_558-2026.txt",
+      "quelle": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-558-2026_2026-11-19.html",
+      "bger_url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F19-11-2026-4A_558-2026",
+      "erfasst": "2026-12-08"
+    },
+    {
+      "ref": "8C_292/2025",
+      "date": "2026-11-18",
+      "abteilung": "8C",
+      "sprache": "de",
+      "titel": "Bundesgericht III. Öffentlich-rechtliche Abteilung (I. Sozialrechtliche Abteilung) 18.11.2026 8C_292/2025",
+      "gegenstand": "Unfallversicherung (Prozessvoraussetzung)",
+      "ergebnis": "",
+      "volltext": "data/urteile/8C_292-2025.txt",
+      "quelle": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-292-2025_2026-11-18.html",
+      "bger_url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F18-11-2026-8C_292-2025",
+      "erfasst": "2026-12-08"
+    },
+    {
+      "ref": "8C_446/2026",
+      "date": "2026-11-18",
+      "abteilung": "8C",
+      "sprache": "de",
+      "titel": "Bundesgericht III. Öffentlich-rechtliche Abteilung (I. Sozialrechtliche Abteilung) 18.11.2026 8C_446/2026",
+      "gegenstand": "Arbeitslosenversicherung (Vermittlungsfähigkeit)",
+      "ergebnis": "1. Die Beschwerde wird gutgeheissen. Der Entscheid des Kantonsgerichts Basel-Landschaft, Abteilung (...), vom 5. Mai 2026 wird aufgehoben und der Einspracheentscheid der Öffentlichen Arbeitslosenkasse Baselland vom 28. Mai 2025 bestätigt. 2. Die Gerichtskosten von Fr. 500.- werden dem Beschwerdegegn",
+      "volltext": "data/urteile/8C_446-2026.txt",
+      "quelle": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-446-2026_2026-11-18.html",
+      "bger_url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F18-11-2026-8C_446-2026",
+      "erfasst": "2026-12-08"
+    },
+    {
+      "ref": "1C_628/2026",
+      "date": "2026-11-18",
+      "abteilung": "1C",
+      "sprache": "de",
+      "titel": "Bundesgericht I. Öffentlich-rechtliche Abteilung 18.11.2026 1C_628/2026",
+      "gegenstand": "Eidgenössische Volksabstimmung vom 29. November 2026 über die Volksinitiative \"Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!\"",
+      "ergebnis": "",
+      "volltext": "data/urteile/1C_628-2026.txt",
+      "quelle": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-628-2026_2026-11-18.html",
+      "bger_url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F18-11-2026-1C_628-2026",
+      "erfasst": "2026-12-08"
+    },
+    {
+      "ref": "2C_665/2026",
+      "date": "2026-11-17",
+      "abteilung": "2C",
+      "sprache": "de",
+      "titel": "Bundesgericht II. Offentlich-rechtliche Abteilung 17.11.2026 2C_665/2026",
+      "gegenstand": "Niveaubestätigung diplomierter Gebäudereiniger HFP",
+      "ergebnis": "",
+      "volltext": "data/urteile/2C_665-2026.txt",
+      "quelle": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-665-2026_2026-11-17.html",
+      "bger_url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F17-11-2026-2C_665-2026",
+      "erfasst": "2026-12-08"
+    }
+  ]
+}
