@@ -1,18 +1,44 @@
 name: Bundesgerichtsurteile holen
 
+# Holt neue BGer-Urteile im Volltext (entscheidsuche.ch) nach data/urteile/,
+# kurz vor den Redaktionsläufen (Zeiten in UTC: 05:20, 11:50, 15:50 Uhr Zürcher Winterzeit).
 on:
+  schedule:
+    - cron: "20 4 * * *"
+    - cron: "50 10 * * *"
+    - cron: "50 14 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: urteile
+  cancel-in-progress: false
 
 jobs:
-  probe:
+  update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Quellen testen
-        run: python scripts/urteile_probe.py
+      - name: Urteile holen
+        run: python scripts/urteile_feed.py
+      - name: Speichern
+        run: |
+          rm -rf /tmp/urteile && cp -r data/urteile /tmp/urteile
+          git config user.name "HR Radar Urteile"
+          git config user.email "HRSwitzerland@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            rm -rf data/urteile && cp -r /tmp/urteile data/urteile
+            if [ -z "$(git status --porcelain data/urteile)" ]; then echo "Keine neuen Urteile"; exit 0; fi
+            git add data/urteile
+            git commit -q -m "Urteile aktualisiert"
+            if git push -q origin HEAD:main; then exit 0; fi
+            sleep 20
+          done
+          exit 1
