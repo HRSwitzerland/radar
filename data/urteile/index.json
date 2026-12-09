@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-08",
+  "stand": "2026-12-09",
   "quelle": "entscheidsuche.ch (offene Daten, Volltexte des Bundesgerichts)",
   "hinweis": "Automatisch erzeugt von scripts/urteile_feed.py. 'erfasst' = Tag, an dem das Urteil hier erstmals auftauchte.",
   "urteile": [
