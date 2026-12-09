@@ -73,6 +73,66 @@
       ]
     },
     {
+      "id": "obergericht-zh-la250008-arbeitnehmerhaftung-kyc",
+      "published": "2026-12-09",
+      "date": "2026-06-29",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Arbeitnehmerhaftung",
+        "Fristlose Kündigung",
+        "Treuepflicht",
+        "Konkurrenzverbot"
+      ],
+      "title": "Arbeitnehmerhaftung nach Art. 321e OR: Berater muss CHF 70'000 Compliance-Strafe ersetzen",
+      "seo_title": "Arbeitnehmerhaftung: CHF 70'000 für falsche KYC-Bestätigung",
+      "teaser": "Ein Kundenberater hatte bestätigt, Originalpässe gesehen zu haben, was nicht stimmte. Die Strafe gegen die Depotbank landete am Ende bei ihm. Gleichzeitig scheiterte der Arbeitgeber mit seiner fristlosen Kündigung und einer Forderung von über CHF 700'000 wegen Kundenabwerbung.",
+      "summary": "Das Obergericht Zürich hat einen Vermögensverwalter-Angestellten verpflichtet, seinem Arbeitgeber CHF 70'000 zu ersetzen: So viel musste der Arbeitgeber der Depotbank für eine Vertragsstrafe wegen mangelhafter Kundenidentifikation weiterbelasten. Der Berater hatte auf Passkopien wahrheitswidrig bestätigt, die Originale gesehen zu haben, was das Gericht als vorsätzlich wertete. Die fristlose Kündigung war dagegen ungerechtfertigt, weil der Arbeitgeber die behauptete Abwerbung von 38 Kunden nicht konkret belegen konnte. Das Urteil vom 29. Juni 2026 kann ans Bundesgericht weitergezogen werden.",
+      "sections": [
+        {
+          "h": "Der Fall",
+          "p": "Ein Ehepaar arbeitete bei einem unabhängigen Vermögensverwalter in Zürich, er als Senior Relationship Manager, sie als Managing Director. Im Mai 2022 kündigten beide ordentlich. Wenige Tage später entliess der Arbeitgeber den Mann fristlos und warf ihm Fehler bei der Kundenidentifikation sowie die Abwerbung von Kunden vor. Vor Gericht verlangte der Arbeitgeber von beiden zusammen rund CHF 700'000 Schadenersatz, weil 38 Kunden mit ihnen gegangen seien. Das Arbeitsgericht Zürich entschied im Februar 2025 weitgehend gegen den Arbeitgeber, sprach ihm aber CHF 70'000 gegen den Mann zu. Das Obergericht bestätigte dieses Urteil am 29. Juni 2026 bis auf einen Nebenpunkt."
+        },
+        {
+          "h": "Falsche Bestätigung kostet CHF 70'000",
+          "p": "Der Berater hatte für vier Kunden auf Passkopien zuhanden der Depotbank unterschrieben, die Originale geprüft zu haben, teilweise mit Ort und Datum, obwohl er sie nie gesehen hatte. Die Aufsichtskommission nach der Vereinbarung über die Sorgfaltspflicht der Banken (VSB) belegte die Bank im März 2023 dafür mit einer Vertragsstrafe von CHF 60'000 und Verfahrenskosten von CHF 10'000. Die Bank forderte den Betrag gestützt auf eine Schadloshaltungsklausel im Vertrag mit dem Vermögensverwalter zurück, und dieser belangte den Berater. Nach Art. 321e OR haftet der Arbeitnehmer für Schaden, den er absichtlich oder fahrlässig verursacht; das Gericht bejahte hier Vorsatz und verneinte ein Mitverschulden von Bank oder Arbeitgeber, die sich auf die Bestätigungen verlassen durften. Wichtig: Der Schaden entstand bereits mit der Forderung der Bank, auch wenn der Arbeitgeber sie rund eineinhalb Jahre später noch nicht bezahlt hatte, und eine Verbuchung in der Buchhaltung war nicht Voraussetzung."
+        },
+        {
+          "h": "Kein Verzicht durch vorbehaltlose Schlusszahlung",
+          "p": "Der Berater machte geltend, der Arbeitgeber habe mit der vorbehaltlosen Auszahlung des letzten Lohns auf weitere Forderungen verzichtet. Ein solcher stillschweigender Verzicht (Art. 115 OR) ist nach der Rechtsprechung möglich, wenn ein Arbeitgeber bekannte Ansprüche bis zum Ende des Arbeitsverhältnisses nicht geltend macht. Hier war die Strafe der Bank bei der Schlussabrechnung im Mai 2022 aber noch gar nicht absehbar. Wer von einer Pflichtverletzung weiss, kennt damit noch nicht den daraus entstehenden Schaden. Der Verzicht scheiterte deshalb, zumal der Arbeitnehmer ihn hätte beweisen müssen."
+        },
+        {
+          "h": "Abwerbung behauptet, aber nicht belegt",
+          "p": "Mit der viel grösseren Forderung wegen Kundenabwerbung scheiterte der Arbeitgeber vollständig. Er konnte nicht konkret darlegen, wann, durch wen und wie die 38 Kunden abgeworben worden sein sollen, und schloss vor allem aus den zeitlich gehäuften Kündigungen auf eine Abwerbung; die Gerichte nannten das Spekulation. Dass Kunden ihrem Berater folgen, verletzt für sich allein die Treuepflicht nach Art. 321a OR nicht. Eine künftige Konkurrenztätigkeit vorzubereiten ist grundsätzlich erlaubt, aktives Abwerben während des Arbeitsverhältnisses dagegen nicht. Weil die Abwerbung nicht bewiesen war, fiel auch der Grund für die fristlose Kündigung weg: Der Arbeitgeber muss rund CHF 53'700 brutto Lohnersatz zahlen. Eine Forderung der Frau auf Umsatzbeteiligung von noch CHF 127'481 scheiterte ebenfalls, weil eine E-Mail mit einer Berechnung keine verbindliche Schuldanerkennung war."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Arbeitnehmerhaftung nach Art. 321e OR ist kein Papiertiger. Bei vorsätzlichen Verstössen gegen Compliance-Pflichten können auch hohe Folgekosten wie Vertragsstrafen auf Mitarbeitende überwälzt werden.",
+        "Das heisst für HR: Schlussabrechnungen bei Austritten mit einem Vorbehalt für noch unbekannte oder laufende Forderungen versehen, besonders wenn interne Untersuchungen oder Aufsichtsverfahren hängig sind.",
+        "Das heisst für HR: Vorwürfe wie Kundenabwerbung vor einer fristlosen Kündigung konkret belegen (wer, wann, wie). Zeitliche Zusammenhänge und abgewanderte Kunden allein genügen vor Gericht nicht.",
+        "Das heisst für HR: Variable Vergütungen wie Umsatzbeteiligungen schriftlich und eindeutig regeln; E-Mails mit Beispielrechnungen werden schnell zum Streitpunkt."
+      ],
+      "refs": [
+        "OGer ZH LA250008-O/U vom 29.06.2026",
+        "Art. 321a OR",
+        "Art. 321e OR",
+        "Art. 337c OR",
+        "Art. 115 OR"
+      ],
+      "see_also": [
+        "4a-56-2026-fristlose-kuendigung-nachschieben-gruende"
+      ],
+      "sources": [
+        {
+          "label": "Obergericht des Kantons Zürich, Urteil LA250008-O/U vom 29. Juni 2026",
+          "url": "https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/LA250008-O9.pdf"
+        },
+        {
+          "label": "arbeitsrecht-aktuell.ch, Fallbesprechung, 5. Dezember 2026",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/12/05/ungerechtfertigt-fristlos-entlassen-und-trotzdem-chf-70000-schadenersatz/"
+        }
+      ]
+    },
+    {
       "id": "lohnunterschied-frauen-maenner-erwerbserfahrung-seco-studie",
       "published": "2026-12-08",
       "date": "2026-12-08",
@@ -582,6 +642,9 @@
           "label": "bger-update.ch: Zusammenfassung 4A_56/2026",
           "url": "https://bger-update.ch/zusammenfassung/31200/"
         }
+      ],
+      "see_also": [
+        "obergericht-zh-la250008-arbeitnehmerhaftung-kyc"
       ]
     },
     {
