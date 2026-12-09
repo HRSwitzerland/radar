@@ -12,6 +12,74 @@
   "updated": "2026-12-09",
   "articles": [
     {
+      "id": "arbeitsbedingungen-schweiz-seco-ewcs-2026-ruhezeit",
+      "published": "2026-12-09",
+      "date": "2026-12-09",
+      "category": "gesundheit",
+      "tags": [
+        "Arbeitszeit",
+        "Überzeit",
+        "Psychische Gesundheit",
+        "Mobbing"
+      ],
+      "title": "Arbeitsbedingungen Schweiz: Jeder Vierte unterschreitet die Ruhezeit, zeigt eine SECO-Erhebung",
+      "seo_title": "Arbeitsbedingungen Schweiz: Ruhezeit oft verletzt (SECO)",
+      "teaser": "Schweizer Angestellte fühlen sich gesünder als der europäische Durchschnitt, arbeiten aber häufiger lang, in der Freizeit und mit verkürzter Ruhezeit. Auch Mobbing und Beleidigungen nehmen zu. Was das für Arbeitszeitkontrolle und Gesundheitsschutz bedeutet.",
+      "summary": "Das SECO hat am 9. Dezember 2026 die Schweizer Ergebnisse der Europäischen Erhebung über die Arbeitsbedingungen (EWCS 2024) veröffentlicht. 87 Prozent der Angestellten schätzen ihre Gesundheit als gut ein, doch 24 Prozent unterschreiten mindestens einmal im Monat die elfstündige Ruhezeit und ein Viertel arbeitet mehrmals im Monat in der Freizeit, deutlich mehr als in Europa. Der Anteil der Beschäftigten, die mehrere negative Verhaltensweisen wie Beleidigungen oder Mobbing erleben, stieg seit 2005 von 9 auf 12 Prozent. Für HR sind das klare Hinweise, wo Arbeitszeiterfassung und Gesundheitsschutz genauer hinschauen sollten.",
+      "sections": [
+        {
+          "h": "Was erhoben wurde",
+          "p": "Die Europäische Erhebung über die Arbeitsbedingungen (EWCS) befragte 2024 über 36'000 Erwerbstätige in 35 Ländern. Die Schweiz nahm zusammen mit der Eidgenössischen Koordinationskommission für Arbeitssicherheit (EKAS) zum dritten Mal teil; die repräsentative Schweizer Stichprobe umfasst 1'010 Erwerbstätige. Der Bericht des SECO stützt sich auf 910 nichtlandwirtschaftliche Angestellte, die dem Arbeitsgesetz unterstehen. Weil vergleichbare Daten aus den Jahren 2005, 2015 und 2024 vorliegen, lassen sich Entwicklungen über fast zwei Jahrzehnte verfolgen. Es handelt sich um Selbstauskünfte der Befragten, nicht um gemessene Arbeitszeiten."
+        },
+        {
+          "h": "Gute Gesundheit, hohes Tempo",
+          "p": "87 Prozent der Schweizer Angestellten bezeichnen ihren Gesundheitszustand als gut oder sehr gut, in Europa sind es 80 Prozent. Nur 20 Prozent sagen, die Arbeit wirke sich negativ auf ihre Gesundheit aus (Europa: 26 Prozent). Gleichzeitig ist die Arbeitsintensität hoch: 74 Prozent berichten von hohem Arbeitstempo und 70 Prozent von Termindruck, je gegenüber 64 Prozent in Europa; diese Werte sind seit 2005 unverändert. Deutlich verbessert haben sich die Ressourcen, die Belastungen abfedern: Die zeitliche Selbstbestimmung stieg von 69 auf 84 Prozent, die Möglichkeit, Kompetenzen zu entwickeln, von 82 auf 89 Prozent und die soziale Unterstützung durch Kolleginnen, Kollegen und Vorgesetzte von 51 auf 63 Prozent."
+        },
+        {
+          "h": "Lange Tage, Freizeitarbeit und verkürzte Ruhezeit",
+          "p": "Bei den langen Arbeitszeiten hebt sich die Schweiz negativ ab, und laut SECO haben sie hier bei praktisch allen Indikatoren zugenommen, anders als im europäischen Durchschnitt. 10 Prozent arbeiten mindestens 48 Stunden pro Woche (Europa: knapp 7 Prozent), 16 Prozent an mindestens fünf Tagen im Monat mehr als zehn Stunden (Europa: 10 Prozent). 24 Prozent unterschreiten mindestens einmal im Monat die elfstündige Ruhezeit (Europa: 18 Prozent), und 25 Prozent arbeiten mehrmals im Monat in ihrer Freizeit (Europa: 16 Prozent). Freizeitarbeit ist in der öffentlichen Verwaltung und im Unterrichtswesen mit 35 Prozent am häufigsten, bei Finanz- und Versicherungsdienstleistungen und weiteren Diensten liegt sie bei 31 Prozent, in Industrie und Bau bei 15 Prozent. Rechtlich ist der Rahmen klar: Das Arbeitsgesetz verlangt grundsätzlich eine tägliche Ruhezeit von mindestens elf aufeinanderfolgenden Stunden; für Erwachsene darf sie einmal pro Woche auf acht Stunden verkürzt werden, wenn im Durchschnitt von zwei Wochen elf Stunden eingehalten sind (Art. 15a ArG). Wer abends noch Mails beantwortet, kann diese Regel schnell verletzen, auch ohne es zu merken."
+        },
+        {
+          "h": "Mehr Mobbing und Beleidigungen, Einordnung zur Politik",
+          "p": "Der Anteil der Angestellten, die mehrere negative Verhaltensweisen wie verbale Beleidigungen, Demütigungen oder Mobbing erleben, stieg von 9 auf 12 Prozent und liegt damit über dem europäischen Wert von 9 Prozent. Bei körperlichen Belastungen steht die Schweiz dagegen besser da: 40 Prozent sind während mindestens eines Viertels der Arbeitszeit mindestens zwei Belastungen des Bewegungsapparats ausgesetzt (Europa: 47 Prozent). Die Zahlen fallen in eine laufende Debatte: Der Ständerat berät in der Wintersession die parlamentarische Initiative 16.484, die für Homeoffice einen längeren Tagesrahmen vorsieht. Befürworter verweisen auf die gewachsene Zeitautonomie und den Wunsch nach Flexibilität, Kritiker auf die Zunahme langer Arbeitszeiten und der Arbeit in der Freizeit. Die Erhebung selbst nimmt dazu keine Stellung."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Arbeitszeiterfassung nicht nur auf Wochenstunden prüfen, sondern gezielt auf Ruhezeitverletzungen (unter elf Stunden) und Spätarbeit nach Feierabend auswerten, etwa mit einem Bericht pro Team und Monat.",
+        "Das heisst für HR: Klare Regeln zur Erreichbarkeit festlegen, z.B. keine Antwortpflicht auf Mails nach einer bestimmten Uhrzeit, und Führungskräfte anweisen, selbst keine späten Aufträge zu verschicken.",
+        "Das heisst für HR: Den Anstieg negativer Verhaltensweisen ernst nehmen: Meldestelle, Verhaltenskodex und ein geregeltes Vorgehen bei Vorwürfen gehören zur Fürsorgepflicht (Art. 328 OR, Art. 6 ArG).",
+        "Das heisst für HR: Die Ergebnisse eignen sich als Vergleichswert für eigene Mitarbeiterbefragungen; Fragen zu Arbeitstempo, Termindruck und Freizeitarbeit ähnlich formulieren, um Abweichungen zu erkennen."
+      ],
+      "refs": [
+        "Art. 15a ArG (tägliche Ruhezeit)",
+        "Art. 9 ArG (wöchentliche Höchstarbeitszeit)",
+        "Art. 6 ArG und Art. 328 OR (Gesundheitsschutz, Fürsorgepflicht)",
+        "Art. 46 ArG und Art. 73 ArGV 1 (Arbeitszeiterfassung)"
+      ],
+      "see_also": [
+        "wintersession-2026-homeoffice-pflege-hr",
+        "interne-untersuchung-belaestigung-mobbing"
+      ],
+      "sources": [
+        {
+          "label": "SECO: Medienmitteilung «In der Schweiz wird viel gearbeitet, aber unter guten Bedingungen» (9.12.2026)",
+          "url": "https://www.seco.admin.ch/de/newnsb/ZFYmFgfPVIb5"
+        },
+        {
+          "label": "cash.ch (AWP): Schweizer Arbeitnehmende schätzen Arbeitsbedingungen gut ein (9.12.2026)",
+          "url": "https://www.cash.ch/news/schweizer-arbeitnehmende-schatzen-arbeitsbedingungen-gut-ein-991689"
+        },
+        {
+          "label": "SECO: Informationen zu Arbeits- und Ruhezeiten",
+          "url": "https://www.seco.admin.ch/de/arbeits-und-ruhezeiten"
+        },
+        {
+          "label": "Fedlex: Arbeitsgesetz (ArG, SR 822.11)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1966/57_57_57/de"
+        }
+      ]
+    },
+    {
       "id": "arztbesuch-arbeitszeit-freizeit",
       "type": "hintergrund",
       "published": "2026-12-09",
