@@ -9,8 +9,69 @@
     "support_url": "https://buymeacoffee.com/hrradar",
     "goatcounter": "hrradar"
   },
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "articles": [
+    {
+      "id": "8c-446-2026-arztzeugnis-rueckwirkend",
+      "published": "2026-12-09",
+      "date": "2026-11-18",
+      "category": "gesundheit",
+      "featured": true,
+      "tags": [
+        "Arztzeugnis",
+        "Krankheit",
+        "Arbeitslosigkeit",
+        "Gefälligkeitszeugnis",
+        "Wiedereingliederung"
+      ],
+      "title": "BGer 8C_446/2026: Nachträglich geändertes Arztzeugnis verliert seine Beweiskraft",
+      "seo_title": "BGer 8C_446/2026: Rückwirkend geändertes Arztzeugnis",
+      "teaser": "Ein Arzt hatte ein Zeugnis zwei Monate später rückwirkend angepasst, damit sein Patient Arbeitslosengeld erhält. Das Bundesgericht lässt das nicht gelten: Ohne neuen medizinischen Befund zählt das erste Zeugnis.",
+      "summary": "Das Bundesgericht hat ein Arztzeugnis verworfen, das rund zwei Monate nach Behandlungsende rückwirkend geändert worden war, nachdem die Arbeitslosenkasse Leistungen abgelehnt hatte. Wird die Arbeitsfähigkeit nicht wegen einer Besserung oder neuen Erkenntnis angepasst, sondern um ein versicherungsrechtliches Ergebnis zu erreichen, verliert das Attest seine Funktion als objektives Beweismittel. Zudem hält das Gericht fest: Ein therapeutischer Arbeitsversuch ist keine Arbeitsfähigkeit. Für HR ist das Urteil eine Bestätigung, dass auch Arztzeugnisse kritisch gewürdigt werden dürfen.",
+      "sections": [
+        {
+          "h": "Der Fall",
+          "p": "Ein Mann verlor seine Stelle Ende Januar 2024 nach mehrmonatiger krankheitsbedingter Abwesenheit und meldete sich beim RAV. Im Frühling 2024 war er mehrere Wochen in einer Klinik, die Leistungsdauer seiner Krankentaggeldversicherung lief in dieser Zeit ab. Der behandelnde Arzt bescheinigte ihm volle Arbeitsunfähigkeit bis Mitte Juni 2024 und hielt für diese Zeit lediglich einen therapeutischen Arbeitsversuch von 20 bis 25 Prozent für möglich. Die Arbeitslosenkasse verneinte deshalb für die erste Junihälfte die Vermittlungsfähigkeit. Erst danach suchte der Mann den Arzt erneut auf, der im August 2024 ein geändertes Zeugnis ausstellte: Die 20-prozentige Arbeitsfähigkeit sollte nun schon ab 5. Juni gelten."
+        },
+        {
+          "h": "Was das Bundesgericht entschieden hat",
+          "p": "Das Kantonsgericht Basel-Landschaft hatte das zweite Zeugnis als massgebend betrachtet, weil der Arzt den Patienten gut kenne. Das Bundesgericht hiess die Beschwerde der Arbeitslosenkasse mit Urteil vom 18. November 2026 gut und nannte diese Beweiswürdigung willkürlich. Neue medizinische Gründe für die Änderung wurden nie geltend gemacht, und der Mann hatte sich selbst gegenüber RAV und Kasse mehrfach schriftlich als arbeitsunfähig bis Mitte Juni bezeichnet. Passt ein Arzt die Arbeitsfähigkeit auf Wunsch des Patienten im Nachhinein an, um ein versicherungsrechtliches Ergebnis zu beeinflussen, verliert das Attest laut Bundesgericht seine Funktion als objektives Beweismittel. Massgebend blieb das erste Zeugnis, das bei Abschluss der Behandlung ausgestellt worden war."
+        },
+        {
+          "h": "Arbeitsversuch ist keine Arbeitsfähigkeit",
+          "p": "Grundsätzlich muss die Arbeitslosenversicherung vorleisten, wenn jemand bei der IV angemeldet und nicht offensichtlich vermittlungsunfähig ist (Art. 70 Abs. 2 lit. b ATSG, Art. 15 Abs. 3 AVIV). Damit sollen Lücken im Erwerbsersatz vermieden werden, etwa wenn das Krankentaggeld ausgelaufen ist und die IV noch abklärt. Vermittlungsfähig ist aber nur, wer eine zumutbare Arbeit von mindestens 20 Prozent eines Normalpensums annehmen kann. Ein therapeutischer Arbeitsversuch dient gerade dazu, die Belastbarkeit erst abzuklären, und ist laut Bundesgericht nicht mit einer Arbeitsfähigkeit auf dem ersten Arbeitsmarkt gleichzusetzen. Wer nur einen solchen Versuch machen kann und sich selbst als arbeitsunfähig bezeichnet, gilt als offensichtlich vermittlungsunfähig."
+        },
+        {
+          "h": "Warum das Urteil für Arbeitgeber zählt",
+          "p": "Der Entscheid betrifft die Arbeitslosenversicherung, die Überlegungen zur Beweiskraft lassen sich aber auf den Arbeitsalltag übertragen. Auch im Arbeitsrecht ist ein Arztzeugnis ein wichtiges, aber kein unwiderlegbares Beweismittel: Rückwirkende Atteste, Änderungen ohne neuen Befund oder Widersprüche zum eigenen Verhalten der Mitarbeitenden schwächen es. Zugleich zeigt das Urteil, wie wichtig klare Formulierungen sind, etwa die Unterscheidung zwischen Arbeitsunfähigkeit, Teilarbeitsfähigkeit und Arbeitsversuch im Rahmen einer Wiedereingliederung. Für HR lohnt es sich deshalb, bei Teilzeugnissen nachzufragen, was genau bescheinigt wird, und Zweifel über einen Vertrauensarzt klären zu lassen, statt eigenmächtig zu entscheiden."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Rückwirkend ausgestellte oder nachträglich geänderte Arztzeugnisse nicht ungeprüft übernehmen, sondern nach dem medizinischen Grund der Änderung fragen und Zweifel über den Vertrauensarzt klären.",
+        "Das heisst für HR: Bei Wiedereingliederungen klar festhalten, ob es sich um einen therapeutischen Arbeitsversuch oder um eine bescheinigte Teilarbeitsfähigkeit handelt; das hat Folgen für Lohn, Taggeld und Pensum.",
+        "Das heisst für HR: Widersprüche zwischen Zeugnis und eigenen Angaben der Mitarbeitenden (z.B. Meldungen, Absenzformulare) sauber dokumentieren; sie können die Beweiskraft eines Attests entscheidend schwächen.",
+        "Das heisst für HR: Mitarbeitende, deren Krankentaggeld ausläuft, auf die Anmeldung bei RAV und IV hinweisen; die Arbeitslosenversicherung leistet nur vor, wenn keine offensichtliche Vermittlungsunfähigkeit besteht."
+      ],
+      "refs": [
+        "BGer 8C_446/2026 vom 18.11.2026",
+        "Art. 8 Abs. 1 lit. f und Art. 15 AVIG",
+        "Art. 15 Abs. 3 AVIV",
+        "Art. 70 Abs. 2 lit. b ATSG"
+      ],
+      "see_also": [
+        "gefaelschte-arztzeugnisse"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht, Urteil 8C_446/2026 vom 18. November 2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F18-11-2026-8C_446-2026"
+        },
+        {
+          "label": "entscheidsuche.ch, Volltext 8C_446/2026",
+          "url": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-446-2026_2026-11-18.html"
+        }
+      ]
+    },
     {
       "id": "lohnunterschied-frauen-maenner-erwerbserfahrung-seco-studie",
       "published": "2026-12-08",
@@ -228,7 +289,6 @@
       "published": "2026-12-08",
       "date": "2026-12-08",
       "category": "praxis",
-      "featured": true,
       "tags": [
         "Arbeitszeit",
         "Überstunden",
@@ -2918,7 +2978,10 @@
           "url": "https://www.bundesarbeitsgericht.de/en/entscheidung/2-azr-13-25/"
         }
       ],
-      "seo_title": "Gefälschte Arztzeugnisse: Was Arbeitgeber tun dürfen"
+      "seo_title": "Gefälschte Arztzeugnisse: Was Arbeitgeber tun dürfen",
+      "see_also": [
+        "8c-446-2026-arztzeugnis-rueckwirkend"
+      ]
     },
     {
       "id": "homeoffice-inserate-benefits-2026",
@@ -5554,6 +5617,10 @@
     {
       "date": "2026-12-08",
       "label": "Sanktionen Russland: 1'569 neue Einträge in Anhang 8 der Ukraine-Verordnung gelten ab 23 Uhr"
+    },
+    {
+      "date": "2026-12-10",
+      "label": "Nationalrat entscheidet voraussichtlich über den Lohnschutz im Paket Schweiz-EU, inkl. Kündigungsschutz für Arbeitnehmervertretungen (Massnahme 14)"
     },
     {
       "date": "2027-01-01",
