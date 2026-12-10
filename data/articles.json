@@ -9,8 +9,76 @@
     "support_url": "https://buymeacoffee.com/hrradar",
     "goatcounter": "hrradar"
   },
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "articles": [
+    {
+      "id": "obergericht-zh-la260001-rachekuendigung-spesen",
+      "published": "2026-12-10",
+      "date": "2026-07-08",
+      "category": "arbeitsrecht",
+      "featured": true,
+      "tags": [
+        "Missbräuchliche Kündigung",
+        "Rachekündigung",
+        "Kündigung",
+        "Freistellung",
+        "Spesen"
+      ],
+      "title": "Rachekündigung nach Spesenstreit: Zwei Monatslöhne Entschädigung, aber keine Genugtuung",
+      "seo_title": "Rachekündigung nach Spesenstreit: OGer ZH LA260001",
+      "teaser": "Ein Lehrer verlangte Geld für Wegzeit und Fahrtspesen und erhielt kurz darauf die Kündigung. Das Obergericht Zürich bestätigt eine Rachekündigung, weist aber fast alle weiteren Forderungen ab. Was der Entscheid über Entschädigung, Genugtuung und Freistellung sagt.",
+      "summary": "Mit Urteil LA260001 vom 8. Juli 2026 hat das Obergericht des Kantons Zürich die Berufung eines Lehrers abgewiesen. Das Arbeitsgericht hatte seine Kündigung nach einem Streit um Wegzeit und Fahrtspesen als Rachekündigung beurteilt und zwei Monatslöhne Entschädigung zugesprochen. Genugtuung, Schadenersatz und weitere Begehren blieben erfolglos, auch die Freistellung war zulässig. Weil der Lehrer mit den meisten Forderungen unterlag, muss er der Arbeitgeberin mehr Parteientschädigung zahlen, als er an Entschädigung erhält.",
+      "sections": [
+        {
+          "h": "Der Fall: Forderung gestellt, Kündigung erhalten",
+          "p": "Ein rund 60-jähriger Lehrer arbeitete ab Juni 2022 an einer als Aktiengesellschaft organisierten Schule. Er machte geltend, die Wegzeit und die Fahrtspesen würden ihm nicht korrekt vergütet. Mitte Juli 2024 kündigte die Schule auf Ende August 2024 und stellte ihn bis zum Ende der Kündigungsfrist frei. Der Lehrer klagte unter anderem auf Lohn für Arbeitszeit und Spesen, Schadenersatz, Genugtuung sowie eine Entschädigung von drei Monatslöhnen wegen missbräuchlicher Kündigung. Das Arbeitsgericht Zürich wertete die Kündigung im November 2025 als Rachekündigung und sprach ihm zwei Monatslöhne zu, insgesamt CHF 1'603.20 netto; alle übrigen Forderungen wies es ab oder trat nicht darauf ein. Weitergezogen hatte nur der Lehrer, das Obergericht bestätigte den Entscheid in allen Punkten."
+        },
+        {
+          "h": "Die Entschädigung deckt in der Regel auch die Kränkung ab",
+          "p": "Eine Rachekündigung nach Art. 336 Abs. 1 lit. d OR liegt vor, wenn gekündigt wird, weil jemand nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht; der Schutz greift auch, wenn sich die Forderung später als unbegründet erweist. Die Sanktion ist eine Entschädigung von höchstens sechs Monatslöhnen nach Art. 336a OR, die das Gericht nach allen Umständen festsetzt. Das Obergericht hielt zwei Monatslöhne für angemessen: Die Anstellung dauerte nur gut zwei Jahre, die Kündigung enthielt keine herabsetzenden Formulierungen, und das Arbeitszeugnis war gut; das Alter des Lehrers sprach dagegen für eine höhere Entschädigung. Eine zusätzliche Genugtuung nach Art. 49 OR lehnte das Gericht unter Verweis auf BGE 135 III 405 ab, weil die Entschädigung den immateriellen Schaden grundsätzlich mit abgilt und nur eine besonders schwere, eigenständige Persönlichkeitsverletzung mehr rechtfertigen würde. Auch eine Erhöhung aus präventiven Gründen wegen des tiefen Lohns lehnte es ab, weil der Gesetzgeber die Entschädigung bewusst an den Monatslohn gekoppelt und begrenzt hat."
+        },
+        {
+          "h": "Freistellung zulässig, Schaden muss belegt sein",
+          "p": "Der Lehrer sah auch in der sofortigen Freistellung und darin, dass er sich nicht von Schülerinnen und Schülern verabschieden konnte, eine Persönlichkeitsverletzung. Das Obergericht verneinte dies: Arbeitnehmende haben grundsätzlich keinen Anspruch darauf, tatsächlich beschäftigt zu werden, und eine der anerkannten Ausnahmen lag nicht vor. Den geltend gemachten Aufwand von rund 120 Stunden für die Auseinandersetzung musste die Arbeitgeberin nicht ersetzen, weil der Schaden nicht beziffert und belegt war; vorprozessualer Aufwand wird grundsätzlich über die Parteientschädigung abgegolten. Ein Arztzeugnis über eine Behandlung einige Monate nach der Kündigung genügte nicht, um eine höhere Entschädigung zu begründen, da Dauer und Folgen nicht dargelegt waren. Das Begehren, die Schule müsse Mitarbeitende und Schüler über das Urteil informieren, scheiterte mangels Rechtsgrundlage."
+        },
+        {
+          "h": "Kostenfrei heisst nicht ohne Kostenrisiko",
+          "p": "Bei Arbeitsstreitigkeiten bis CHF 30'000 Streitwert werden keine Gerichtskosten erhoben (Art. 114 lit. c ZPO). Eine Parteientschädigung an die Gegenseite ist trotzdem möglich: Weil der Lehrer mit den meisten Begehren unterlag, muss er der anwaltlich vertretenen Schule CHF 3'131 zahlen. Unter dem Strich bleibt ihm damit ein Minus von gut CHF 1'500, wie die Fachplattform Arbeitsrecht-Aktuell vorrechnet. Für Arbeitgeber ist das kein Freipass: Die Rachekündigung wurde festgestellt, und bei höheren Löhnen fällt dieselbe Zahl Monatslöhne deutlich stärker ins Gewicht. Der Entscheid war bei Erlass noch nicht rechtskräftig und konnte beim Bundesgericht angefochten werden. Einen ähnlichen Fall mit anderem Ausgang behandelt der Beitrag zu BGer 4A_31/2026, wo der Zusammenhang zwischen Kritik und Kündigung nicht nachgewiesen war."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Macht jemand Lohn-, Spesen- oder Zeitansprüche geltend, die Forderung sachlich prüfen und beantworten; eine Kündigung kurz danach braucht einen davon unabhängigen, dokumentierten Grund.",
+        "Das heisst für HR: Spesen- und Wegzeitregeln (z.B. Fahrten zwischen Einsatzorten) im Reglement klar festhalten, damit solche Konflikte gar nicht entstehen.",
+        "Das heisst für HR: Eine Freistellung nach der Kündigung ist grundsätzlich zulässig, sollte aber respektvoll kommuniziert werden; herabsetzende Äusserungen gegenüber dem Team können die Entschädigung erhöhen.",
+        "Das heisst für HR: Im Streitfall realistisch einschätzen, welche Forderungen tragen; auch im kostenlosen Verfahren entscheidet das Ergebnis über die Parteientschädigung."
+      ],
+      "refs": [
+        "OGer ZH LA260001-O vom 8.7.2026",
+        "Art. 336 Abs. 1 lit. d OR",
+        "Art. 336a OR",
+        "Art. 49 OR",
+        "Art. 328 OR",
+        "Art. 114 lit. c ZPO",
+        "BGE 135 III 405"
+      ],
+      "see_also": [
+        "4a-31-2026-rachekuendigung-sicherheitsmaengel"
+      ],
+      "sources": [
+        {
+          "label": "Obergericht des Kantons Zürich, LA260001-O, Urteil vom 8. Juli 2026 (PDF)",
+          "url": "https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/LA260001-O2.pdf"
+        },
+        {
+          "label": "Arbeitsrecht-Aktuell: Rachekündigung, Recht bekommen und trotzdem draufzahlen (4.12.2026)",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/12/04/rachekuendigung-recht-bekommen-und-trotzdem-draufzahlen/"
+        },
+        {
+          "label": "Obligationenrecht (OR), Fedlex",
+          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+        }
+      ]
+    },
     {
       "id": "arbeitsbedingungen-schweiz-seco-ewcs-2026-ruhezeit",
       "published": "2026-12-09",
@@ -188,7 +256,6 @@
       "published": "2026-12-09",
       "date": "2026-11-18",
       "category": "gesundheit",
-      "featured": true,
       "tags": [
         "Arztzeugnis",
         "Krankheit",
@@ -2521,7 +2588,10 @@
           "url": "https://www.fedlex.admin.ch/eli/cc/1982/1676_1676_1676/de"
         }
       ],
-      "seo_title": "BGer 4A_31/2026: Rachekündigung nach Sicherheitshinweis?"
+      "seo_title": "BGer 4A_31/2026: Rachekündigung nach Sicherheitshinweis?",
+      "see_also": [
+        "obergericht-zh-la260001-rachekuendigung-spesen"
+      ]
     },
     {
       "id": "1c-6-2026-kuendigung-krankheit-wiedereingliederung",
