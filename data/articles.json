@@ -12,6 +12,78 @@
   "updated": "2026-12-10",
   "articles": [
     {
+      "id": "quellensteuertarife-2027-lohnlauf-januar",
+      "published": "2026-12-10",
+      "date": "2026-12-03",
+      "category": "lohn",
+      "tags": [
+        "Quellensteuer",
+        "Jahreswechsel",
+        "2027",
+        "Grenzgänger",
+        "Lohnbuchhaltung"
+      ],
+      "title": "Quellensteuertarife 2027: Erst zehn Kantone sind publiziert, was HR vor dem Januar-Lohnlauf tun muss",
+      "seo_title": "Quellensteuertarife 2027: Was HR vor dem Januarlohn tun muss",
+      "teaser": "Die ESTV hat die ersten Quellensteuertarife 2027 aufgeschaltet, doch Zürich, Bern, Waadt und weitere grosse Kantone fehlen noch. Neu sind vier Tarifcodes im Tessin. Eine Checkliste für den ersten Lohnlauf im neuen Jahr.",
+      "summary": "Seit dem 3. Dezember 2026 stehen bei der Eidgenössischen Steuerverwaltung (ESTV) die Quellensteuertarife 2027 für zehn Kantone bereit: AR, BS, FR, GE, GL, JU, NW, SO, UR und VS. Für die übrigen 16 Kantone, darunter Zürich, Bern, Waadt, Aargau und Tessin, waren am 10. Dezember 2026 erst die Tarife 2026 abrufbar. Ab 1. Januar 2027 gelten im Kanton Tessin die neuen Tarifcodes W, X, Y und Z. Arbeitgeber sollten die Tarifdateien vor dem Januar-Lohnlauf einspielen und die Stammdaten ihrer quellensteuerpflichtigen Mitarbeitenden prüfen.",
+      "sections": [
+        {
+          "h": "Was die ESTV publiziert hat",
+          "p": "Die ESTV veröffentlicht jedes Jahr Anfang Dezember die Quellensteuertarife der Kantone als Dateien für den Import in Lohnbuchhaltungs- und ERP-Systeme, getrennt nach Löhnen und übrigen Einkünften. Am 3. Dezember 2026 hat sie die Tarife 2027 von Appenzell Ausserrhoden, Basel-Stadt, Freiburg, Genf, Glarus, Jura, Nidwalden, Solothurn, Uri und Wallis aufgeschaltet. Für Aargau, Appenzell Innerrhoden, Basel-Landschaft, Bern, Graubünden, Luzern, Neuenburg, Obwalden, St. Gallen, Schaffhausen, Schwyz, Tessin, Thurgau, Waadt, Zug und Zürich verweist die Übersicht (Stand 10. Dezember 2026) noch auf die Dateien von 2026; einen Termin für die übrigen Kantone nennt die ESTV nicht. Wichtig: Die ESTV prüft die Dateien nur formal, etwa auf Vollständigkeit der Tarifcodes und Anzahl Datensätze. Für den Inhalt sind die kantonalen Steuerverwaltungen verantwortlich, und Fachfragen beantworten sie, nicht die ESTV."
+        },
+        {
+          "h": "Neu ab 2027: vier zusätzliche Tarifcodes im Tessin",
+          "p": "Laut der technischen Beschreibung der ESTV zu den Tarifdateien (gültig ab 1. Januar 2027) gibt es neu die Tarifcodes W, X, Y und Z. Sie gelten nur im Kanton Tessin und betreffen quellensteuerpflichtige Personen mit Wohnsitz im Ausland, die nicht unter das Grenzgängerabkommen zwischen der Schweiz und Italien fallen. Inhaltlich entsprechen sie den bekannten Codes A (alleinstehend), B (verheiratet, Alleinverdienst), C (verheiratet, Doppelverdienst) und H (alleinstehend mit Kindern). Bereits seit 2024 bestehen in Graubünden, Tessin und Wallis die Codes R bis V für Grenzgänger aus Italien nach dem neuen Abkommen, für Grenzgänger aus Deutschland gelten weiterhin L, M, N, P und Q. Wer Mitarbeitende im Tessin beschäftigt, sollte mit dem Softwareanbieter klären, ob die neuen Codes im Lohnsystem hinterlegt sind, und die betroffenen Personen vor dem Januarlohn richtig zuordnen."
+        },
+        {
+          "h": "Warum der Januar-Lohnlauf heikel ist",
+          "p": "Der Arbeitgeber ist bei der Quellensteuer Steuereinzieher: Er muss den richtigen Tarif anwenden, die Steuer vom Lohn abziehen und mit dem Kanton abrechnen, und er haftet für zu wenig abgezogene Beträge (Art. 88 DBG). Seit 2021 regelt das Kreisschreiben Nr. 45 der ESTV die Berechnung in allen Kantonen einheitlich. Werden im Januar noch die Tarife 2026 angewendet, stimmen die Abzüge unter Umständen nicht, und die Differenz muss später korrigiert werden, mit Mehraufwand für Lohnbuchhaltung und Mitarbeitende. Fehler entstehen zudem oft bei den Stammdaten: Heirat, Geburt eines Kindes, Wechsel zur Niederlassungsbewilligung C oder ein Umzug in einen anderen Kanton verändern Tarif oder Zuständigkeit. Neueintritte müssen je nach Kanton rasch gemeldet werden, in St. Gallen etwa innert acht Tagen nach Stellenantritt."
+        },
+        {
+          "h": "Einordnung für die Planung",
+          "p": "Dass im Dezember nicht alle Kantone gleichzeitig publizieren, ist nicht ungewöhnlich; die ESTV gibt die Dateien in der Regel Anfang Dezember frei, sobald die Kantone sie geliefert haben. Für Arbeitgeber mit Personal in mehreren Kantonen heisst das: Den Import nicht einmalig, sondern bis zum Lohnlauf mehrmals prüfen. Viele Lohnsoftware-Anbieter liefern die Tarife per Update; trotzdem lohnt sich eine Stichprobe, ob für jeden Kanton der Jahrgang 2027 aktiv ist. Wer auch Grenzgänger aus Frankreich beschäftigt, hat 2027 zusätzlich neue Meldepflichten zu Homeoffice-Tagen und Lohndaten zu beachten."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Vor dem Januar-Lohnlauf für jeden Kanton prüfen, ob die Quellensteuertarife 2027 im Lohnsystem aktiv sind; für die noch fehlenden Kantone (u.a. ZH, BE, VD, AG, TI) die ESTV-Seite bis Ende Dezember im Auge behalten.",
+        "Das heisst für HR: Stammdaten aller quellensteuerpflichtigen Mitarbeitenden aktualisieren (Zivilstand, Kinder, Konfession, Partnereinkommen, Bewilligung, Wohnkanton) und sich Änderungen schriftlich bestätigen lassen.",
+        "Das heisst für HR: Bei Mitarbeitenden mit Wohnsitz im Ausland, die im Tessin arbeiten, die neuen Tarifcodes W, X, Y und Z mit dem Softwareanbieter klären.",
+        "Das heisst für HR: Bei Unklarheiten zur Tarifanwendung die kantonale Steuerverwaltung kontaktieren; die ESTV haftet nicht für den Inhalt der Tarifdateien, der Arbeitgeber aber für korrekte Abzüge."
+      ],
+      "refs": [
+        "Art. 83 ff. DBG",
+        "Art. 88 DBG",
+        "Kreisschreiben ESTV Nr. 45"
+      ],
+      "effective": "2027-01-01",
+      "see_also": [
+        "grenzgaenger-frankreich"
+      ],
+      "sources": [
+        {
+          "label": "ESTV: Quellensteuertarife 2027 (Fachmitteilung, 3.12.2026)",
+          "url": "https://www.estv.admin.ch/de/newnsb/hgxaVVjiHCUE"
+        },
+        {
+          "label": "ESTV: Quellensteuertarife für den Import in Lohnbuchhaltungssysteme",
+          "url": "https://www.estv.admin.ch/de/quellensteuertarife-import-in-lohnbuchhaltungssysteme"
+        },
+        {
+          "label": "ESTV: Aufbau und Recordformate der Quellensteuer-Tarife, gültig ab 1.1.2027 (PDF)",
+          "url": "https://www.estv.admin.ch/dam/de/sd-web/RstQtKFUkAUH/qst-tarife-recordformate-loehne-2027-de.pdf"
+        },
+        {
+          "label": "Kanton St. Gallen: Quellensteuer (Pflichten der Arbeitgeber)",
+          "url": "https://www.sg.ch/steuern-finanzen/steuern/steuerarten/quellensteuer.html"
+        },
+        {
+          "label": "Kanton Zürich: Quellensteuer-Tarife",
+          "url": "https://www.zh.ch/de/steuern-finanzen/steuern/quellensteuer/quellensteuer-tarife.html"
+        }
+      ]
+    },
+    {
       "id": "kuendigungsschutz-personalvertreter-nationalrat-ja-massnahme-14",
       "published": "2026-12-10",
       "date": "2026-12-10",
@@ -5591,7 +5663,10 @@
         }
       ],
       "effective": "2027-01-01",
-      "seo_title": "Grenzgänger Frankreich: Homeoffice-Tage meldepflichtig"
+      "seo_title": "Grenzgänger Frankreich: Homeoffice-Tage meldepflichtig",
+      "see_also": [
+        "quellensteuertarife-2027-lohnlauf-januar"
+      ]
     },
     {
       "id": "gav-mindestlohn-referendum",

@@ -348,6 +348,22 @@ URL:https://hr-radar.ch/artikel/patentrecht-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-quellensteuertarife-2027-lohnlauf-januar@hr-radar.ch
+DTSTAMP:20261210T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Quellensteuertarife 2027: Erst zehn Kantone sind publiziert\, was H
+ R vor dem Januar-Lohnlauf tun muss
+DESCRIPTION:Die ESTV hat die ersten Quellensteuertarife 2027 aufgeschaltet\
+ , doch Zürich\, Bern\, Waadt und weitere grosse Kantone fehlen noch. Neu 
+ sind vier Tarifcodes im Tessin. Eine Checkliste für den ersten Lohnlauf i
+ m neuen Jahr.\n\nhttps://hr-radar.ch/artikel/quellensteuertarife-2027-lohn
+ lauf-januar.html
+URL:https://hr-radar.ch/artikel/quellensteuertarife-2027-lohnlauf-januar.ht
+ ml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-5ad1d73d883a5a21@hr-radar.ch
 DTSTAMP:20261210T060000Z
 DTSTART;VALUE=DATE:20270101
