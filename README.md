@@ -127,7 +127,7 @@ Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projek
 - Neue Werte (z.B. Mindestlohn eines Kantons, Wegleitung Lohnausweis 2027, neue BVG-Werte) zusätzlich auf der passenden Themenseite nachführen: `mindestloehne`, `lohnausweis`, `sozialversicherungen-lohn` (Tabelle `compare`), `jahreswechsel-checkliste-2027`.
 - Fehlende Themenseiten (die Hintergrund-Aufgabe legt freitags eine davon an und hakt sie hier ab):
   - [x] Kündigung älterer Mitarbeitender (erhöhte Fürsorgepflicht, BGer-Praxis) – erledigt am 04.12.2026: `kuendigung-aeltere-mitarbeitende`
-  - [ ] Krankentaggeldversicherung aus Arbeitgebersicht
+  - [x] Krankentaggeldversicherung aus Arbeitgebersicht – erledigt am 11.12.2026: `krankentaggeldversicherung`
   - [ ] Mobbing und sexuelle Belästigung: Pflichten des Arbeitgebers
   - [ ] Arbeitszeit, Ruhezeit, Nacht- und Sonntagsarbeit, Pikettdienst
   - [ ] Bewerbungsgespräch: erlaubte Fragen und Referenzauskunft

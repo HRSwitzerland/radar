@@ -5450,6 +5450,143 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "krankentaggeldversicherung",
+      "category": "gesundheit",
+      "short": "Krankentaggeldversicherung",
+      "title": "Krankentaggeldversicherung aus Arbeitgebersicht: Pflichten, Gleichwertigkeit und Haftungsfallen",
+      "seo_title": "Krankentaggeldversicherung: Was Arbeitgeber wissen müssen",
+      "description": "Wann eine Krankentaggeldversicherung die Lohnfortzahlung ersetzt, wo Arbeitgeber haften und wie HR Police, Vertrag und Austritt abstimmt.",
+      "intro": "Eine kollektive Krankentaggeldversicherung ist für viele Arbeitgeber das wichtigste Instrument gegen das Kostenrisiko langer Krankheitsfälle. Gesetzlich vorgeschrieben ist sie nicht, sie entlastet den Arbeitgeber aber nur, wenn sie richtig aufgesetzt ist. Wer Police, Arbeitsvertrag und Personalreglement nicht aufeinander abstimmt oder Austretende nicht informiert, haftet am Ende selbst. Diese Seite fasst die Rechtslage und die wichtigsten Punkte aus Arbeitgebersicht zusammen.",
+      "sections": [
+        {
+          "h": "Keine Pflicht, aber oft die bessere Lösung",
+          "p": "Das Obligationenrecht verpflichtet Arbeitgeber nicht, eine Krankentaggeldversicherung abzuschliessen. Ohne Versicherung gilt die Lohnfortzahlung nach Art. 324a OR: im ersten Dienstjahr drei Wochen, danach je nach Skala und Dienstjahren länger, jeweils zu 100 Prozent des Lohnes. Viele Gesamtarbeitsverträge schreiben eine Taggeldlösung aber vor. Auch ohne GAV lohnt sie sich meist: Der Arbeitgeber tauscht die schwer planbare Lohnfortzahlung gegen eine kalkulierbare Prämie, und bei langen Krankheiten zahlt die Versicherung bis zu 720 Tage statt nur einige Wochen oder Monate. Kollektive Taggeldversicherungen werden fast immer nach dem Versicherungsvertragsgesetz (VVG) abgeschlossen; die freiwillige Taggeldversicherung nach KVG spielt in der Praxis eine kleine Rolle, weil sie häufig nur tiefe Taggelder vorsieht."
+        },
+        {
+          "h": "Gleichwertigkeit: wann die Versicherung die Lohnfortzahlung ersetzt",
+          "p": "Eine Taggeldlösung ersetzt die gesetzliche Lohnfortzahlung nur, wenn sie für die Mitarbeitenden mindestens gleichwertig ist und schriftlich vereinbart wurde, im Arbeitsvertrag, im Personalreglement, in einem NAV oder GAV (Art. 324a Abs. 4 OR). Nach verbreiteter Praxis gilt als gleichwertig: Taggeld von 80 Prozent des Lohnes während 720 Tagen innerhalb von 900 Tagen, Prämie höchstens zur Hälfte zulasten der Mitarbeitenden, und während der Wartefrist zahlt der Arbeitgeber mindestens 80 Prozent des Lohnes. Ist die Lösung gleichwertig, endet die Pflicht des Arbeitgebers mit diesen Leistungen, auch wenn eine Skala im Einzelfall kurzfristig mehr ergeben hätte. Ist sie es nicht, bleibt die gesetzliche Lohnfortzahlung als Untergrenze bestehen."
+        },
+        {
+          "h": "Wartefrist und Prämie: wo Arbeitgeber Spielraum haben",
+          "p": "Die Wartefrist ist der grösste Hebel bei der Prämie. Eine lange Wartefrist von 30, 60 oder 90 Tagen senkt die Kosten deutlich; während dieser Zeit trägt der Arbeitgeber das Risiko selbst und zahlt den Lohn nach Vertrag, für die Gleichwertigkeit mindestens 80 Prozent. Für KMU mit wenigen Mitarbeitenden ist eine kurze Wartefrist oft sicherer, grössere Arbeitgeber können mehr Risiko selbst tragen. Die Prämie darf bis zur Hälfte vom Lohn abgezogen werden, wenn dies vereinbart ist. Gegenüber dem Versicherer bleibt aber der Arbeitgeber Schuldner der ganzen Prämie: Gerät der Vertrag wegen ausstehender Prämien in Verzug und erkrankt jemand in der ungedeckten Zeit, haftet der Arbeitgeber für das entgangene Taggeld."
+        },
+        {
+          "h": "Vertrag und Police müssen übereinstimmen",
+          "p": "Eine der häufigsten Haftungsfallen: Arbeitsvertrag oder Reglement versprechen mehr, als die Police deckt, etwa 90 statt 80 Prozent, Taggeld ab dem ersten Tag oder volle Deckung trotz Vorbehalt. Die Differenz schuldet dann der Arbeitgeber. Verträge und Reglemente sollten deshalb auf die jeweils geltende Police verweisen, statt Leistungen selbst festzuschreiben. Vorsicht auch bei Vorbehalten: VVG-Versicherer dürfen bestehende Krankheiten ausschliessen. Zahlt die Versicherung wegen eines Vorbehalts nicht, ist die Lösung für diese Person nicht gleichwertig, und der Arbeitgeber muss nach verbreiteter Auffassung mindestens die gesetzliche Lohnfortzahlung nach Skala leisten. Wichtig im Streitfall: Die versicherten Mitarbeitenden haben gegenüber dem Versicherer ein eigenes Forderungsrecht (Art. 87 VVG) und können das Taggeld selbst einklagen."
+        },
+        {
+          "h": "Schadenminderung: wann das Taggeld endet",
+          "p": "Mitarbeitende müssen den Schaden möglichst gering halten. Ist jemand nur am bisherigen Arbeitsplatz arbeitsunfähig, etwa wegen eines Konflikts, in einer anderen Stelle oder einem anderen Beruf aber arbeitsfähig, kann der Versicherer zum Stellen- oder Berufswechsel auffordern und das Taggeld danach einstellen. Er muss dafür aber eine angemessene Übergangsfrist gewähren; die Praxis nennt drei bis fünf Monate. Das Bundesgericht hat eine Klausel in Versicherungsbedingungen, die bei einem blossen Stellenwechsel jedes Übergangstaggeld ausschloss, als unzulässig beurteilt und im konkreten Fall eine Frist von zwei Monaten bestätigt (BGer 4A_193/2025). Für den Arbeitgeber heisst das: Er kann ein Case Management und vertrauensärztliche Abklärungen der Versicherung aktiv nutzen, um lange, unklare Absenzen zu klären."
+        },
+        {
+          "h": "Austritt: Nachleistung und Übertrittsrecht",
+          "p": "Bei VVG-Versicherungen läuft ein bereits laufendes Taggeld nach dem Austritt meist weiter; Umfang und Dauer der Nachleistung regeln die Versicherungsbedingungen, die sie auch befristen können. Bei der KVG-Taggeldversicherung endet die Deckung dagegen mit dem Austritt. Austretende haben je nach Police das Recht, in eine Einzelversicherung überzutreten, oft ohne neue Gesundheitsprüfung und innert einer Frist von 30 Tagen bis drei Monaten. Bei der KVG-Versicherung informiert der Versicherer, bei der VVG-Versicherung muss der Arbeitgeber aus seiner Fürsorgepflicht selbst über das Übertrittsrecht informieren. Unterlässt er das, kann er für das entgangene Taggeld haften (so das Bundesgericht im Urteil 4A_348/2007). Ein standardisiertes Austrittsschreiben ist die einfachste Absicherung."
+        },
+        {
+          "h": "Kündigung und Sperrfrist bleiben getrennt",
+          "p": "Die Taggeldversicherung ändert nichts am Kündigungsschutz. Wer krank ist, ist während der Sperrfristen nach Art. 336c OR vor einer ordentlichen Kündigung geschützt, auch wenn die Versicherung zahlt. Umgekehrt darf der Arbeitgeber nach Ablauf der Sperrfrist kündigen, obwohl das Taggeld weiterläuft. Die Leistungen der Versicherung sind keine Lohnzahlungen: Taggelder aus Krankenversicherung sind nicht AHV-beitragspflichtig, Lohnfortzahlungen des Arbeitgebers während der Wartefrist und freiwillige Aufstockungen dagegen schon."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Muss ein Arbeitgeber eine Krankentaggeldversicherung abschliessen?",
+          "a": "Gesetzlich nein. Ohne Versicherung gilt die Lohnfortzahlung nach Art. 324a OR. Viele Gesamtarbeitsverträge verlangen aber eine Taggeldversicherung, und wer eine solche im Arbeitsvertrag zusagt, muss sie auch abschliessen und aufrechterhalten."
+        },
+        {
+          "q": "Wann ersetzt die Krankentaggeldversicherung die Lohnfortzahlung?",
+          "a": "Wenn sie mindestens gleichwertig ist und schriftlich vereinbart wurde (Art. 324a Abs. 4 OR). Nach verbreiteter Praxis heisst das: 80 Prozent des Lohnes während 720 Tagen innerhalb von 900 Tagen, Prämie höchstens zur Hälfte zulasten der Mitarbeitenden und Lohnzahlung von mindestens 80 Prozent während der Wartefrist."
+        },
+        {
+          "q": "Darf ich die Prämie vom Lohn abziehen?",
+          "a": "Ja, bis zur Hälfte, wenn das vereinbart ist. Gegenüber der Versicherung schuldet der Arbeitgeber trotzdem die ganze Prämie und haftet, wenn die Deckung wegen ausstehender Prämien entfällt."
+        },
+        {
+          "q": "Was gilt, wenn die Versicherung wegen eines Vorbehalts nicht zahlt?",
+          "a": "Dann ist die Lösung für diese Person nicht gleichwertig. Der Arbeitgeber muss nach verbreiteter Auffassung mindestens die gesetzliche Lohnfortzahlung nach der anwendbaren Skala leisten."
+        },
+        {
+          "q": "Muss ich Austretende über das Übertrittsrecht informieren?",
+          "a": "Bei VVG-Versicherungen ja, aus der Fürsorgepflicht. Fehlt die Information und entgeht der Person deshalb ein Taggeld, kann der Arbeitgeber haften (BGer 4A_348/2007). Bei KVG-Versicherungen informiert der Versicherer."
+        },
+        {
+          "q": "Darf ich während des Taggeldbezugs kündigen?",
+          "a": "Ja, aber erst nach Ablauf der Sperrfrist nach Art. 336c OR. Ein bereits laufendes Taggeld wird bei VVG-Versicherungen je nach Versicherungsbedingungen auch nach dem Austritt weiterbezahlt."
+        }
+      ],
+      "refs": [
+        "Art. 324a OR",
+        "Art. 336c OR",
+        "Art. 87 VVG",
+        "Art. 38a VVG",
+        "Art. 67 ff. KVG",
+        "Art. 71 KVG",
+        "BGer 4A_193/2025",
+        "BGer 4A_348/2007",
+        "Art. 6 Abs. 2 lit. b AHVV"
+      ],
+      "match": {
+        "tags": [
+          "Krankentaggeldversicherung",
+          "Krankentaggeld",
+          "KTG"
+        ],
+        "words": [
+          "Krankentaggeldversicherung",
+          "Krankentaggeld",
+          "Taggeldversicherung"
+        ]
+      },
+      "tools": [
+        "lohnfortzahlung"
+      ],
+      "checklist": [
+        {
+          "h": "Krankentaggeldversicherung richtig aufsetzen",
+          "items": [
+            {
+              "t": "GAV prüfen",
+              "d": "Klären, ob ein Gesamtarbeitsvertrag eine Taggeldversicherung und bestimmte Leistungen vorschreibt."
+            },
+            {
+              "t": "Gleichwertigkeit sicherstellen",
+              "d": "80 Prozent während 720 Tagen innerhalb von 900 Tagen, Prämie höchstens hälftig zulasten der Mitarbeitenden, Lohn während der Wartefrist.",
+              "th": "lohnfortzahlung-krankheit"
+            },
+            {
+              "t": "Wartefrist bewusst wählen",
+              "d": "Prämienersparnis gegen das selbst getragene Risiko abwägen."
+            },
+            {
+              "t": "Vertrag und Reglement abgleichen",
+              "d": "Auf die geltende Police verweisen statt Leistungen selbst festzuschreiben; schriftliche Abrede sicherstellen."
+            },
+            {
+              "t": "Prämien pünktlich zahlen",
+              "d": "Zahlungsverzug kann die Deckung gefährden und den Arbeitgeber haftbar machen."
+            },
+            {
+              "t": "Vorbehalte im Blick behalten",
+              "d": "Bei Ausschlüssen für einzelne Personen die Lohnfortzahlung nach Skala einplanen."
+            },
+            {
+              "t": "Case Management nutzen",
+              "d": "Bei längeren Absenzen früh mit dem Versicherer zusammenarbeiten und vertrauensärztliche Abklärungen anstossen.",
+              "th": "arztzeugnis"
+            },
+            {
+              "t": "Austritte sauber abwickeln",
+              "d": "Im Austrittsschreiben über Nachleistung und Übertrittsrecht informieren und die Frist nennen."
+            },
+            {
+              "t": "Sperrfristen beachten",
+              "d": "Kündigungen während Krankheit erst nach Ablauf der Sperrfrist aussprechen.",
+              "th": "sperrfristen"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

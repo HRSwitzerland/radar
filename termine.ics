@@ -209,6 +209,24 @@ URL:https://hr-radar.ch/artikel/grenzgaenger-frankreich.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-grenzgaenger-homeoffice-lohndatenaustausch-2027@hr-radar.ch
+DTSTAMP:20261211T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Grenzgänger im Homeoffice: Was der Lohndatenaustausch ab 2027 von 
+ Arbeitgebern verlangt
+DESCRIPTION:Am 1. Januar 2027 tritt das Bundesgesetz über den automatische
+ n Austausch von Lohndaten (AIALG) in Kraft. Für Mitarbeitende mit Wohnsit
+ z in Frankreich melden Arbeitgeber erstmals Telearbeitsquote und Bruttoloh
+ n für 2026\, und bis Ende Februar müssen sie die Betroffenen informieren
+ . Was jetzt zu tun ist und wie Arbeitgeber das Homeoffice im Ausland steue
+ rn.\n\nhttps://hr-radar.ch/artikel/grenzgaenger-homeoffice-lohndatenaustau
+ sch-2027.html
+URL:https://hr-radar.ch/artikel/grenzgaenger-homeoffice-lohndatenaustausch-
+ 2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-mindestloehne-2027@hr-radar.ch
 DTSTAMP:20261211T060000Z
 DTSTART;VALUE=DATE:20270101

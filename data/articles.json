@@ -12,6 +12,117 @@
   "updated": "2026-12-11",
   "articles": [
     {
+      "id": "grenzgaenger-homeoffice-lohndatenaustausch-2027",
+      "type": "hintergrund",
+      "published": "2026-12-11",
+      "category": "legal",
+      "tags": [
+        "Grenzgänger",
+        "Homeoffice",
+        "Quellensteuer",
+        "Jahreswechsel",
+        "Datenschutz"
+      ],
+      "title": "Grenzgänger im Homeoffice: Was der Lohndatenaustausch ab 2027 von Arbeitgebern verlangt",
+      "seo_title": "Grenzgänger Homeoffice 2027: Pflichten für Arbeitgeber",
+      "teaser": "Am 1. Januar 2027 tritt das Bundesgesetz über den automatischen Austausch von Lohndaten (AIALG) in Kraft. Für Mitarbeitende mit Wohnsitz in Frankreich melden Arbeitgeber erstmals Telearbeitsquote und Bruttolohn für 2026, und bis Ende Februar müssen sie die Betroffenen informieren. Was jetzt zu tun ist und wie Arbeitgeber das Homeoffice im Ausland steuern.",
+      "summary": "Mit dem AIALG erhält der Austausch von Lohndaten mit Frankreich und Italien ab 1. Januar 2027 eine eigene bundesgesetzliche Grundlage. Arbeitgeber in allen Kantonen müssen für Mitarbeitende mit Wohnsitz in Frankreich die Telearbeitsquote 2026 und den Bruttolohn an die kantonale Steuerverwaltung melden, in Genf bereits im Januar, in der Waadt bis 28. Februar 2027. Die Betroffenen sind spätestens bis 28. Februar des Jahres der ersten Übermittlung über den Austausch zu informieren. Wer das Homeoffice im Ausland klar begrenzt und sauber erfasst, behält Steuer- und Sozialversicherungsfolgen im Griff.",
+      "sections": [
+        {
+          "h": "Ausgangslage: Homeoffice über die Grenze wird transparent",
+          "p": "Seit der Pandemie arbeiten viele Grenzgängerinnen und Grenzgänger einen Teil der Woche zu Hause in Frankreich oder Italien. Die Schweiz hat dafür mit beiden Staaten dauerhafte Steuerregeln vereinbart und im Gegenzug einen automatischen Austausch von Lohndaten zugesagt. Das Parlament hat das Bundesgesetz über den internationalen automatischen Informationsaustausch betreffend Lohndaten (AIALG) am 19. Dezember 2025 verabschiedet, der Bundesrat setzt es zusammen mit einer Verordnung auf den 1. Januar 2027 in Kraft. Das Gesetz regelt vor allem den Weg der Daten von den Arbeitgebern über die kantonalen Steuerverwaltungen und die Eidgenössische Steuerverwaltung (ESTV) ins Ausland. Für Arbeitgeber bringt es aber auch eigene Pflichten: melden, informieren, aufbewahren. HR Radar hat die Meldepflicht für Grenzgänger aus Frankreich bereits als News aufgegriffen; dieser Beitrag ordnet die Rechtslage ein und zeigt, wie Arbeitgeber das Thema steuern."
+        },
+        {
+          "h": "Frankreich: 40-Prozent-Regel und Meldung für das Jahr 2026",
+          "p": "Das Zusatzabkommen zum Doppelbesteuerungsabkommen vom 27. Juni 2023 gilt seit 1. Januar 2026. Es erlaubt, dass Mitarbeitende mit Wohnsitz in Frankreich bis zu 40 Prozent ihrer Arbeitszeit pro Kalenderjahr im Homeoffice im Wohnsitzstaat arbeiten, ohne dass die Schweiz das Besteuerungsrecht für diesen Lohnanteil verliert; die Schweiz leitet dafür einen Teil der Steuer an Frankreich weiter. Für Grenzgänger nach der Vereinbarung von 1983, die in Frankreich besteuert werden, gelten eigene Regeln; in den Lohndatenaustausch fallen sie trotzdem. Bis zu zehn Tage pro Jahr mit Geschäftsreisen nach Frankreich oder in Drittstaaten werden dabei wie Telearbeit behandelt und zählen mit. Gemeldet werden pro Person Identifikationsangaben, Kalenderjahr, Anzahl Telearbeitstage oder Telearbeitsquote und die gesamte Bruttovergütung. Betroffen sind Arbeitgeber in allen Kantonen, nicht nur in Grenzregionen, und auch Mitarbeitende ohne jedes Homeoffice: Dann ist eine Quote von 0 Prozent zu melden. Form und Frist bestimmen die Kantone. Genf verlangt die Quote auf der Quellensteuer-Jahresabrechnung im Januar 2027, die Waadt eine Bescheinigung bis 28. Februar 2027 mit Kopie an die Mitarbeitenden; andere Kantone arbeiten mit der elektronischen Lohnmeldung (ELM), Portalen oder einem Formular der ESTV. Die Kantone liefern die Daten bis 30. September an die ESTV, Frankreich erhält sie bis 30. November 2027."
+        },
+        {
+          "h": "Italien und die Sozialversicherung: andere Schwellen",
+          "p": "Mit Italien werden Lohndaten von Grenzgängern in Graubünden, Tessin und Wallis bereits seit dem Steuerjahr 2024 ausgetauscht, jeweils bis 20. März des Folgejahres; das AIALG überführt dies ins Bundesrecht. Steuerlich dürfen Grenzgänger aus Italien bis 25 Prozent ihrer Arbeitszeit im Homeoffice leisten, ohne dass sich ihre Besteuerung oder ihr Status ändert; das entsprechende Änderungsprotokoll ist am 9. Februar 2026 in Kraft getreten und gilt rückwirkend ab 2024. Unabhängig davon gelten für die Sozialversicherung eigene Regeln: Nach dem multilateralen Rahmenübereinkommen zur Telearbeit bleibt eine Person bis 49,9 Prozent Telearbeit im Wohnsitzstaat in der Schweiz versichert, sofern der Arbeitgeber dafür über die Ausgleichskasse (Plattform ALPS) eine A1-Bescheinigung beantragt. Ohne diese Bescheinigung gilt ab 25 Prozent Tätigkeit im Wohnsitzstaat grundsätzlich dessen Sozialversicherungsrecht, mit Beitragspflichten des Schweizer Arbeitgebers im Ausland. Wer die Schwellen verwechselt, riskiert also auf zwei Ebenen Folgen."
+        },
+        {
+          "h": "Neue Pflichten nach dem AIALG",
+          "p": "Das Gesetz verpflichtet Arbeitgeber, den kantonalen Steuerbehörden jährlich die Lohndaten der betroffenen Personen zu bescheinigen; die Kantone können die elektronische Übermittlung vorschreiben. Neu ist die Informationspflicht nach Art. 9 AIALG: Arbeitgeber müssen die Mitarbeitenden bei Beginn des Arbeitsverhältnisses, spätestens aber bis 28. Februar des Jahres der ersten Übermittlung, über das anwendbare Abkommen, die übermittelten Daten, den Partnerstaat, die zulässige Verwendung und ihre Rechte nach Datenschutzgesetz und AIALG informieren. Für Mitarbeitende mit Wohnsitz in Frankreich, deren Daten 2027 erstmals fliessen, läuft diese Frist damit Ende Februar 2027 ab. Die Unterlagen sind so aufzubewahren, dass Korrekturen möglich bleiben; die Aufbewahrungsregel von Art. 958f OR (zehn Jahre) gilt sinngemäss. Ein Widerspruchsrecht gegen die Übermittlung haben die Mitarbeitenden nicht, wohl aber Auskunfts- und Berichtigungsrechte. Die Strafbestimmung lehnt sich an Art. 174 DBG an, der für Verletzungen von Verfahrenspflichten Bussen bis 1'000 Franken und in schweren Fällen oder im Wiederholungsfall bis 10'000 Franken vorsieht; strafbar ist auch die fahrlässige Nichtübermittlung, zuständig ist die ESTV."
+        },
+        {
+          "h": "Spielräume des Arbeitgebers nutzen",
+          "p": "Das Schweizer Recht kennt keinen Anspruch auf Homeoffice, schon gar nicht im Ausland. Ob, wie oft und von wo aus gearbeitet wird, legt der Arbeitgeber im Arbeitsvertrag, im Reglement oder mit Weisungen fest (Art. 321d OR). Er darf das Homeoffice im Ausland deshalb unter die massgebende Schwelle begrenzen, etwa auf höchstens 40 Prozent für Frankreich, 25 Prozent für Italien oder unter 25 Prozent, wenn er keine A1-Bescheinigung beantragen will. Er darf verlangen, dass Mitarbeitende jeden Telearbeits- und Reisetag laufend und wahrheitsgetreu erfassen, und eine Bewilligung unter den Vorbehalt des Widerrufs stellen. Die Pflicht zur korrekten Erfassung folgt aus der Treuepflicht (Art. 321a OR); falsche Angaben können arbeitsrechtlich geahndet werden, von der Verwarnung bis zur Kündigung. Auch bei den Kosten bleibt der Arbeitgeber in einer guten Position: Arbeitet jemand freiwillig zu Hause, obwohl im Betrieb ein Arbeitsplatz bereitsteht, schuldet der Arbeitgeber in der Regel keinen Beitrag an Miete oder Infrastruktur. Eine Entschädigung hat das Bundesgericht dagegen zugesprochen, als kein Arbeitsplatz zur Verfügung stand (BGer 4A_533/2018)."
+        },
+        {
+          "h": "Typische Fehler",
+          "p": "Häufig erfasst nur die Lohnbuchhaltung, was Linienvorgesetzte mündlich bewilligt haben, und am Jahresende fehlen verlässliche Zahlen. Ebenso oft werden Dienstreisen nach Frankreich oder in Drittstaaten vergessen, obwohl sie bis zu zehn Tage in die Quote einfliessen, oder für Mitarbeitende ohne Homeoffice wird gar nichts gemeldet statt 0 Prozent. Ein weiterer Klassiker ist das Vermischen der Schwellen: 40 Prozent ist eine Steuergrenze für Frankreich, nicht für die Sozialversicherung. Beim Datenschutz gilt Augenmass: Arbeitgeber dürfen nur bearbeiten, was für die Durchführung des Arbeitsverhältnisses und die gesetzlichen Meldungen nötig ist (Art. 328b OR). Eine Selbstdeklaration mit Plausibilitätskontrollen genügt in aller Regel; eine systematische technische Standortüberwachung ist dagegen heikel, weil Überwachungssysteme zur Verhaltenskontrolle unzulässig sind (Art. 26 ArGV 3). Schliesslich wird beim Austritt vor Jahresende oft vergessen, dass Mitarbeitende eine Bescheinigung über bisherige Telearbeitstage für den nächsten Arbeitgeber verlangen können."
+        },
+        {
+          "h": "Vorgehen in sechs Schritten",
+          "p": "Erstens alle Mitarbeitenden mit Wohnsitz in Frankreich oder Italien aus den Stammdaten ziehen, inklusive Teilzeitpensen und Austritte 2026. Zweitens die Telearbeits- und Reisetage 2026 abschliessen und je Person die Quote berechnen; wo Angaben fehlen, jetzt schriftlich bestätigen lassen. Drittens beim eigenen Kanton Form und Frist klären und prüfen, ob die Lohnsoftware die Felder liefert (Swissdec ELM). Viertens die Information nach Art. 9 AIALG bis spätestens 28. Februar 2027 an alle Betroffenen versenden und künftig in Arbeitsvertrag oder Personalreglement aufnehmen. Fünftens die Homeoffice-Regelung für das Ausland mit klaren Obergrenzen, Erfassungspflicht und Widerrufsvorbehalt überarbeiten und für Personen zwischen 25 und 49,9 Prozent die A1-Bescheinigung sicherstellen. Sechstens Daten und Belege zehn Jahre aufbewahren und eine verantwortliche Stelle für Auskunftsbegehren bestimmen."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für Legal: Ab 1. Januar 2027 gilt das AIALG. Betroffen sind Arbeitgeber in allen Kantonen, sobald sie eine Person mit Wohnsitz in Frankreich beschäftigen, auch ohne Homeoffice (Meldung 0 Prozent).",
+        "Das heisst für Legal: Die Information der Betroffenen nach Art. 9 AIALG bis spätestens 28. Februar 2027 versenden und für Neueintritte in Vertrag oder Reglement verankern.",
+        "Das heisst für Legal: Form und Frist der Meldung beim eigenen Kanton klären; Genf verlangt die Quote schon mit der Quellensteuer-Jahresabrechnung im Januar 2027, die Waadt bis 28. Februar 2027.",
+        "Das heisst für Legal: Homeoffice im Ausland ist kein Anspruch. Obergrenzen (Frankreich 40 Prozent, Italien 25 Prozent, Sozialversicherung unter 25 bzw. bis 49,9 Prozent mit A1) per Weisung festlegen, Erfassung verlangen, Widerruf vorbehalten.",
+        "Das heisst für Legal: Erfassung per Selbstdeklaration mit Plausibilitätskontrolle; keine systematische Standortüberwachung. Unterlagen zehn Jahre aufbewahren.",
+        "Das heisst für Legal: Verstösse gegen die Meldepflicht können gebüsst werden, auch bei Fahrlässigkeit. Zuständigkeiten zwischen HR, Lohnbuchhaltung und Linie klar regeln."
+      ],
+      "refs": [
+        "AIALG (in Kraft ab 1.1.2027)",
+        "Art. 9 AIALG",
+        "Zusatzabkommen DBA CH-FR vom 27.6.2023",
+        "Grenzgängerabkommen CH-IT vom 23.12.2020",
+        "Art. 174 DBG",
+        "Art. 321a OR",
+        "Art. 321d OR",
+        "Art. 328b OR",
+        "Art. 958f OR",
+        "Art. 26 ArGV 3",
+        "BGer 4A_533/2018"
+      ],
+      "effective": "2027-01-01",
+      "see_also": [
+        "grenzgaenger-frankreich",
+        "quellensteuertarife-2027-lohnlauf-januar"
+      ],
+      "sources": [
+        {
+          "label": "Bundesrat: Inkraftsetzung AIALG, 19.8.2026",
+          "url": "https://www.admin.ch/de/newnsb/UtTAM3vaw7qFDOa0ExV12"
+        },
+        {
+          "label": "Bundesrat: Botschaft zum AIALG, 14.5.2025",
+          "url": "https://www.esa.admin.ch/de/newnsb/pctLAXGbAt0hDmbhMOVhh"
+        },
+        {
+          "label": "Botschaft AIALG, BBl 2025 1656",
+          "url": "https://www.lexaris.eu/book/version/documentflat/head/9730673"
+        },
+        {
+          "label": "Bundesrat: Homeoffice-Regeln mit Italien in Kraft, 13.2.2026",
+          "url": "https://www.admin.ch/de/newnsb/KIyFJwwqspqaOcHDaT7u0"
+        },
+        {
+          "label": "BSV: Grenzüberschreitende Telearbeit",
+          "url": "https://www.bsv.admin.ch/de/telearbeit"
+        },
+        {
+          "label": "ESTV: Erläuterungen zur Bescheinigung Telearbeit (CH-FR), 03/2026",
+          "url": "https://www.estv.admin.ch/dam/de/sd-web/q0UuwdpKgbTU/Erl%C3%A4uterungen%20zum%20Ausf%C3%BCllen%20der%20Bescheinigung%20AG%20an%20AN_de_03-2026.pdf"
+        },
+        {
+          "label": "Kanton Genf: Pflichten der Arbeitgeber bei Telearbeit",
+          "url": "https://www.ge.ch/imposition-du-teletravail-personnes-frontalieres/obligations-employeur-matiere-teletravail"
+        },
+        {
+          "label": "Kanton Waadt: Bescheinigung Lohndaten für den Austausch",
+          "url": "https://www.vd.ch/etat-droit-finances/impots/impot-a-la-source-pour-les-employeurs-et-les-personnes-imposees-a-la-source/attestation-de-lemployeur-/-donnees-salariales-destinees-a-lear"
+        },
+        {
+          "label": "BGer 4A_533/2018 vom 23.4.2019",
+          "url": "https://www.servat.unibe.ch/dfr/bger/2019/190423_4A_533-2018.html"
+        }
+      ]
+    },
+    {
       "id": "4a-236-2026-sperrfrist-neue-krankheit",
       "published": "2026-12-11",
       "date": "2026-11-17",
@@ -248,7 +359,8 @@
       ],
       "effective": "2027-01-01",
       "see_also": [
-        "grenzgaenger-frankreich"
+        "grenzgaenger-frankreich",
+        "grenzgaenger-homeoffice-lohndatenaustausch-2027"
       ],
       "sources": [
         {
@@ -5865,7 +5977,8 @@
       "effective": "2027-01-01",
       "seo_title": "Grenzgänger Frankreich: Homeoffice-Tage meldepflichtig",
       "see_also": [
-        "quellensteuertarife-2027-lohnlauf-januar"
+        "quellensteuertarife-2027-lohnlauf-januar",
+        "grenzgaenger-homeoffice-lohndatenaustausch-2027"
       ]
     },
     {
