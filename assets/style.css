@@ -1024,3 +1024,4 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 .see-also{margin:28px 0;padding:16px 20px;border-radius:14px;background:var(--paper);border-left:5px solid var(--accent,#e0503a)}
 .see-also ul{margin:6px 0 0;padding-left:18px}
 .see-also li{margin:4px 0}
+@media (max-width: 480px) { .dot-sep::before { display: none; } }

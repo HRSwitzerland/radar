@@ -412,7 +412,7 @@ JOBS_ON = JOBS_N >= JOBS_MIN
 # Seiten (Hauptmenü-Bereiche), auf denen die Rubrikenleiste nicht erscheint,
 # damit sie nicht wie ein Untermenü dieser Bereiche wirkt.
 TOOLS_GROUP = {"rechner", "vorlagen", "software", "feiertage", "familienzulagen"}
-NO_CATS_BAR = {"aenderungen", "tools", "rechner", "praxis", "urteile", "software", "karriere", "newsletter", "ueber"}
+NO_CATS_BAR = {"vorlagen", "leitentscheide", "feiertage", "familienzulagen", "aenderungen", "tools", "rechner", "praxis", "urteile", "software", "karriere", "newsletter", "ueber"}
 
 
 FOOT_LINKS = [("tools.html", "Tools"), ("thema/index.html", "Themen"), ("praxis/index.html", "Praxisfragen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
@@ -1635,7 +1635,7 @@ def build_newsletter_archive():
             nl_t = f"HR-Newsletter {i['label']}: " + ", ".join(parts) if parts else f"HR-Newsletter {i['label']} · {SITE_NAME}"
         nl_d = _short_desc(f"HR-Newsletter Schweiz vom {d_long(i['date'])}: " + (i.get("intro") or ""))
         head = (f'<title>{e(nl_t)}</title><meta name="description" content="{e(nl_d)}"><meta name="robots" content="index, follow">'
-                f'<meta property="og:title" content="{e(nl_t)}"><meta property="og:description" content="{e(nl_d)}"><!--SEO:CANON-->')
+                f'<meta property="og:title" content="{e(nl_t)}"><meta property="og:description" content="{e(nl_d)}"><meta property="og:image" content="{og_image()}"><!--SEO:CANON-->')
         html_web = re.sub(r"<title>.*?</title>", lambda m: head, html_web, count=1, flags=re.S)
         LASTMOD[f"newsletter/archiv/{i['id']}.html"] = i["date"]
         write(f"newsletter/archiv/{i['id']}.html", html_web)
@@ -1738,7 +1738,7 @@ def build_legal():
 <h2>Urheberrecht</h2>
 <p>Texte und Grafiken von {e(SITE_NAME)} sind urheberrechtlich geschützt. Zitate mit Quellenangabe und Link sind willkommen.</p>
 </div>"""
-    write("impressum.html", layout("Impressum", imp, 0, show_cats=False, desc=f"Impressum von {SITE_NAME}."))
+    write("impressum.html", layout("Impressum und Kontakt", imp, 0, show_cats=False, desc=f"Impressum von {SITE_NAME}: Herausgeber, Kontakt, Haftungsausschluss und Hinweise zu Urheberrecht und Datenschutz."))
     dse = f"""<div class="narrow page legal">
 <span class="eyebrow"><span class="pill">Datenschutz</span>Stand: {stand}</span>
 <h1>Datenschutzerklärung</h1>

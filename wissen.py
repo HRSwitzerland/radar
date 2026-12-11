@@ -18,6 +18,9 @@ def gewaehr(extra=""):
     return f'<div class="gewaehr" role="note"><b>Ohne Gewähr</b><p>{B.e(DISCLAIMER)}{(" " + B.e(extra)) if extra else ""}</p></div>'
 
 
+DOCICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>'
+
+
 def hero(k, hand, title, lead, crumbs, icon=None):
     up = "../" * crumbs[0]
     cr = " › ".join(f'<a href="{up}{h}">{B.e(l)}</a>' for l, h in crumbs[1])
@@ -74,7 +77,7 @@ def build_vorlagen():
                 c = calc[v["tool"]]
                 tool = f'<p>Passend dazu: <a href="{up}rechner/{c[0]}.html">{B.e(c[1])}</a></p>'
         others = "".join(f'<a class="topic" href="{x["slug"]}.html">{B.e(x["short"])}</a>' for x in V if x is not v)
-        body = hero("praxis", "Muster", v["title"], v["intro"], (1, [("Home", "index.html"), ("Tools", "tools.html"), ("Vorlagen", "vorlagen/index.html")])) + f"""
+        body = hero("praxis", "Muster", v["title"], v["intro"], (1, [("Home", "index.html"), ("Tools", "tools.html"), ("Vorlagen", "vorlagen/index.html")]), icon=DOCICON) + f"""
 <div class="narrow page vorlage">
 {gewaehr("Die Vorlage muss vor der Verwendung an den Einzelfall angepasst werden.")}
 <div class="dl-box"><div><b>Vorlage herunterladen</b><p>Gelb markierte Stellen ergänzen, Optionen streichen, Unpassendes löschen.</p></div>
@@ -101,7 +104,7 @@ def build_vorlagen():
              + tc(f"{up}familienzulagen.html", "lohn", "Familienzulagen nach Kanton", "Kinder-, Ausbildungs- und Geburtszulagen und FAK-Beiträge.", "Öffnen")
              + tc(f"{up}rechner/index.html", "lohn", "Rechner", "Kündigungsfrist, Ferien, Lohnfortzahlung und mehr.", "Öffnen"))
     body = hero("praxis", "Muster", "HR-Vorlagen und Muster", "Kostenlose Mustervorlagen für den HR-Alltag in der Schweiz, als Word-Datei zum Anpassen und als PDF, mit Hinweisen, worauf Sie achten müssen. Dazu wichtige Urteile, Feiertage und Familienzulagen nach Kanton.",
-                (1, [("Home", "index.html"), ("Tools", "tools.html")])) + f"""
+                (1, [("Home", "index.html"), ("Tools", "tools.html")]), icon=DOCICON) + f"""
 <section class="block"><div class="wrap">{gewaehr("Mustervorlagen decken nicht jeden Fall ab; prüfen Sie Arbeitsvertrag, Reglemente und GAV.")}<h2>Mustervorlagen als Word und PDF</h2><div class="tool-grid">{cards}</div>
 <h2>Weitere Hilfen</h2><div class="tool-grid">{extra}</div></div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Vorlagen für HR", "url": B.SITE_URL + "vorlagen/", "inLanguage": "de-CH"},
