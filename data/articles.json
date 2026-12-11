@@ -9,8 +9,138 @@
     "support_url": "https://buymeacoffee.com/hrradar",
     "goatcounter": "hrradar"
   },
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "articles": [
+    {
+      "id": "bvger-a-3790-2024-datenleck-information-betroffene",
+      "published": "2026-12-11",
+      "date": "2026-11-06",
+      "category": "legal",
+      "tags": [
+        "Datenschutz",
+        "DSG",
+        "EDÖB",
+        "Datenschutzverletzung",
+        "Cybersicherheit"
+      ],
+      "title": "BVGer A-3790/2024: Nach einem Datenleck müssen Betroffene informiert werden, notfalls öffentlich",
+      "seo_title": "Datenleck: BVGer verlangt Information der Betroffenen",
+      "teaser": "Ein Onlineshop wollte rund 19'000 Kundinnen und Kunden nach einem Datenleck nicht informieren, weil er die Lücke rasch geschlossen hatte. Das Bundesverwaltungsgericht gibt dem EDÖB recht. Das Urteil zeigt, wann Art. 24 Abs. 4 DSG greift und wie Unternehmen informieren müssen, wenn sie die Betroffenen nicht mehr kennen.",
+      "summary": "Das Bundesverwaltungsgericht hat mit Urteil A-3790/2024 vom 8. April 2026 eine Verfügung des EDÖB bestätigt: Eine Onlineshop-Betreiberin muss die Personen informieren, deren Support-Seiten mit Namen, Adressen und IBAN über eine Suchmaschine auffindbar waren. Dass die Lücke sofort geschlossen wurde und keine Schäden bekannt sind, ändert nichts, weil Betroffene sich weiterhin gegen Phishing und Lastschriftmissbrauch schützen können. Lassen sich die Betroffenen nicht mehr identifizieren, ist die Information mit einer öffentlichen Bekanntmachung zu ersetzen. Der EDÖB hat das rechtskräftige Urteil im November 2026 publiziert.",
+      "sections": [
+        {
+          "h": "Der Fall: Support-Seiten im Suchindex",
+          "p": "Die Betreiberin eines Schweizer Onlineshops erzeugte für Rücksendungen und Supportfälle individuelle Webseiten, die über eine eigene URL erreichbar waren. Ab etwa Juni 2023 tauchten diese URLs im Index der Suchmaschine Bing und damit auch bei Yahoo auf. Einsehbar waren je nach Fall Namen, E-Mail- und teilweise Postadressen, der Inhalt der Supportkommunikation, IBAN, Produktfotos und Gutscheincodes, nach den Feststellungen in der Verfügung von mindestens 19'000 Personen. Das Unternehmen erfuhr im Februar 2024 durch einen Hinweis von aussen davon, meldete den Vorfall innert zwei Tagen dem EDÖB und sperrte die Seiten für Suchmaschinen, liess die URLs löschen und verfälschte die IBAN in den Datensätzen. Die betroffenen Kundinnen und Kunden informierte es jedoch nicht. Der EDÖB verfügte im Mai 2024, dies nachzuholen; dagegen erhob die Firma Beschwerde."
+        },
+        {
+          "h": "Was das Gericht entschieden hat",
+          "p": "Das Bundesverwaltungsgericht wies die Beschwerde ab. Eine Verletzung der Datensicherheit nach Art. 5 lit. h DSG liegt schon vor, wenn Unbefugte die Daten theoretisch abrufen konnten; ob tatsächlich jemand zugegriffen hat, ist nicht entscheidend. Die Information der Betroffenen nach Art. 24 Abs. 4 DSG ist präventiv gedacht: Sie ist erforderlich, wenn die Betroffenen selbst noch etwas zu ihrem Schutz tun können, hier etwa Nachrichten kritisch prüfen oder Kontobewegungen kontrollieren. Ein konkreter Schaden muss nicht eingetreten sein, und dass bisher niemand einen Schaden gemeldet hat, spricht laut Gericht nicht für ein geringes Risiko. Auch der Zeitablauf hilft nicht, weil einmal abgegriffene Daten später missbraucht werden können. Die raschen technischen Massnahmen bewertete das Gericht als richtig und geboten, sie machten die bereits erfolgte Offenlegung aber nicht rückgängig."
+        },
+        {
+          "h": "Wenn man die Betroffenen nicht mehr kennt",
+          "p": "Die Firma argumentierte, sie könne die Betroffenen gar nicht mehr identifizieren, unter anderem wegen der eigenen Sperrungen. Das Gericht anerkannte, dass eine individuelle Information hier unmöglich und bei rund 19'000 Personen ohnehin unverhältnismässig wäre (Art. 24 Abs. 5 lit. b DSG). Daraus folgt aber keine Befreiung: An die Stelle tritt eine öffentliche Bekanntmachung, die das Gericht als geeignet, erforderlich und zumutbar beurteilte. Das Interesse der Kundschaft am Selbstschutz überwiege das Interesse des Unternehmens, einen Reputationsschaden zu vermeiden. Die Form ist frei, etwa ein Hinweis auf der Website, Mitteilungen in Medien oder Foren oder eine Kombination mit individuellen Schreiben. Inhaltlich gehören Art der Verletzung, mögliche Folgen, getroffene Massnahmen, Empfehlungen zum Selbstschutz und eine Kontaktstelle dazu, in einfacher Sprache. Weil der EDÖB in seiner Verfügung nicht auf die Stellungnahme der Firma eingegangen war, sah das Gericht zudem eine Verletzung des rechtlichen Gehörs, die es im Verfahren heilte und bei den Kosten berücksichtigte."
+        },
+        {
+          "h": "Einordnung für Unternehmen",
+          "p": "Das Urteil schärft eine Pflicht, die in der Praxis oft hinter der Meldung an den EDÖB zurücksteht. Es betrifft nicht nur Onlineshops, sondern jedes Unternehmen, das Kunden-, Bewerbenden- oder Mitarbeitendendaten bearbeitet, also auch HR-Systeme, Bewerbungsportale und Lohndaten bei Dienstleistern. Wichtig ist die Trennung zweier Fragen: Ob eine Verletzung vorliegt, hängt nicht vom Risiko ab; ob die Betroffenen informiert werden müssen, hängt davon ab, ob sie sich noch schützen können. Wer nach einem Vorfall rasch die Lücke schliesst, hat damit nur einen Teil der Pflichten erfüllt. Wie die Meldung an den EDÖB und die Cyber-Meldepflicht ablaufen, haben wir im Beitrag zur Meldung von Datenschutzverletzungen beschrieben."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für Legal: Im Incident-Prozess die Information der Betroffenen als eigenen Prüfschritt verankern, getrennt von der Meldung an den EDÖB, und die Begründung dokumentieren, wenn darauf verzichtet wird.",
+        "Das heisst für Legal: Massgeblich ist, ob Betroffene sich noch selbst schützen können (Passwörter, Kontrolle von Konten, Vorsicht bei Phishing); sofortige Behebung der Lücke oder fehlende Schadensmeldungen ersetzen die Information nicht.",
+        "Das heisst für Legal: Vorlagen für eine öffentliche Bekanntmachung bereithalten (Art des Vorfalls, Risiken, Massnahmen, Selbstschutz, Kontaktstelle), falls Betroffene nicht identifizierbar sind oder sehr viele Personen betroffen sind.",
+        "Das heisst für Legal: Öffentlich erreichbare Einzel-URLs mit Personendaten (Support-, Rücksende-, Bewerbungs- oder Download-Links) technisch absichern und auf Suchmaschinen-Indexierung prüfen."
+      ],
+      "refs": [
+        "BVGer A-3790/2024 vom 8. April 2026",
+        "Art. 5 lit. h DSG",
+        "Art. 24 Abs. 4 und 5 DSG",
+        "Art. 15 DSV"
+      ],
+      "see_also": [
+        "datenschutzverletzung-melden-dsg-cyber-meldepflicht"
+      ],
+      "sources": [
+        {
+          "label": "EDÖB: Datensicherheitsverletzung, Bundesverwaltungsgericht bestätigt Informationspflicht der Onlineshop-Betreiberin (6.11.2026)",
+          "url": "https://www.edoeb.admin.ch/de/datensicherheitsverletzung-bundesverwaltungsgericht-bestaetigt-informationspflicht-der-onlineshop-betreiberin"
+        },
+        {
+          "label": "Urteil BVGer A-3790/2024 vom 8. April 2026 (PDF, publiziert durch den EDÖB)",
+          "url": "https://www.edoeb.admin.ch/dam/de/sd-web/ZjhZ9UBOprVL/Urteil%20BVGer%20A_3790_2024%20vom%208.%20April%202026%20betreffend%20Verf%C3%BCgung%20vom%2028.%20Mai%202024.pdf"
+        },
+        {
+          "label": "EDÖB: Verfügung vom 28. Mai 2024 (PDF)",
+          "url": "https://www.edoeb.admin.ch/dam/de/sd-web/zG1ps5pTJwAP/20260528%20SkySale%20Schweiz%20GmbH.%20Verf%C3%BCgung%20Datensicherheitsverletzung.%20Information%20Betroffene..pdf"
+        }
+      ]
+    },
+    {
+      "id": "fachkraeftemangel-index-2026-zwei-berufsgruppen",
+      "published": "2026-12-11",
+      "date": "2026-11-26",
+      "category": "arbeitsmarkt",
+      "tags": [
+        "Fachkräftemangel",
+        "Recruiting",
+        "Arbeitsmarkt",
+        "Stellenmeldepflicht"
+      ],
+      "title": "Fachkräftemangel 2026: Nur noch zwei Berufsgruppen im Engpass, was HR daraus ableiten kann",
+      "seo_title": "Fachkräftemangel-Index 2026: nur noch 2 Mangelberufe",
+      "teaser": "Der Fachkräftemangel-Index von Adecco und der Universität Zürich sinkt zum dritten Mal in Folge und liegt wieder auf dem Stand von 2018. Engpässe gibt es nur noch in Gesundheitsberufen und bei Bauführungskräften. Warum das kein Grund ist, das Recruiting zurückzufahren, und wo die Ostschweiz aus der Reihe tanzt.",
+      "summary": "Der Fachkräftemangel-Index Schweiz 2026 liegt bei 115 Punkten, rund 7 Prozent tiefer als im Vorjahr und weit unter dem Höchstwert von 191 Punkten im Jahr 2023. Grund ist vor allem, dass die Zahl der Stellensuchenden um 8 Prozent stieg, die der offenen Stellen nur um 1 Prozent. Von 32 Berufsgruppen sind nur noch Gesundheitsberufe sowie Bauführer, Poliere und Produktionsleiter im Mangel, 27 haben ein Überangebot. Gegen den Trend steigt der Index in der Ostschweiz.",
+      "sections": [
+        {
+          "h": "Die wichtigsten Zahlen",
+          "p": "Der Index wird jährlich von der Adecco Gruppe Schweiz und dem Stellenmarkt-Monitor Schweiz der Universität Zürich berechnet und am 26. November veröffentlicht. Er vergleicht pro Berufsgruppe offene Stellen mit Stellensuchenden; Basis sind die vierteljährlichen Erhebungen des Adecco Group Swiss Job Market Index und Daten der öffentlichen Arbeitsvermittlung, das Jahr 2015 entspricht 100 Punkten. Für 2026 resultieren 115 Punkte, ein Rückgang um rund 7 Prozent nach einem Minus von etwa 22 Prozent im Vorjahr. Der Höchststand lag 2023 bei 191 Punkten. Bei 19 der 32 Berufsgruppen sank der Index um mehr als 10 Prozent, und in 31 Gruppen stieg die Zahl der Stellensuchenden. Der Mangel nimmt also nicht ab, weil weniger Stellen offen wären, sondern weil mehr Menschen eine Stelle suchen."
+        },
+        {
+          "h": "Wo es noch klemmt und wo nicht",
+          "p": "Im Mangel sind nur noch zwei Berufsgruppen, im Vorjahr waren es vier. An der Spitze stehen die Gesundheitsberufe, in allen sechs Grossregionen auf Rang 1: Hier wuchsen die offenen Stellen um 23 Prozent und damit stärker als die Zahl der Stellensuchenden (plus 10 Prozent). Bei Bauführerinnen, Polieren und Produktionsleitern gingen die offenen Stellen um 12 Prozent zurück, es gibt aber weiterhin mehr Stellen als Suchende. Elektriker, Polymechaniker und ingenieurtechnische Fachkräfte gelten neu als im Gleichgewicht. Ein deutliches Überangebot besteht laut Studie bei Hilfsarbeitskräften, bei Büro- und Sekretariatskräften, in Vertrieb, Marketing und Kommunikation sowie bei personenbezogenen Dienstleistungen."
+        },
+        {
+          "h": "Regionale Unterschiede",
+          "p": "In der Deutschschweiz sank der Index um 8 Prozent, in der lateinischen Schweiz um 4 Prozent; dort ist nur noch der Gesundheitsbereich im Engpass. Am stärksten ging der Mangel im Espace Mittelland, im Raum Zürich und in der Nordwestschweiz zurück, die mit 85 Punkten den tiefsten Wert seit 2015 erreicht. Die Ausnahme ist die Ostschweiz: Dort stieg der Index auf 189 Punkte, weil die offenen Stellen stärker zunahmen als die Zahl der Stellensuchenden, und acht Berufsgruppen sind im Mangel. Der Stellenmarkt-Monitor der Universität Zürich erinnert daran, dass sich der Fachkräftemangel historisch in guten Konjunkturphasen verschärft und in schwachen entspannt. Auch die KOF erwartet für das vierte Quartal nur noch einen leichten Stellenaufbau, ihr Beschäftigungsindikator sank auf 2,0 Punkte."
+        },
+        {
+          "h": "Was das für die Personalplanung heisst",
+          "p": "Für viele Arbeitgeber ist der Bewerbermarkt derzeit so günstig wie seit Jahren nicht, besonders bei kaufmännischen und Verkaufsprofilen. Das passt zu den SECO-Zahlen vom November mit steigender Arbeitslosigkeit und zu den Rückmeldungen von Jobplattformen über mehr Bewerbungen pro Inserat. Gleichzeitig bleibt der Wettbewerb in Pflege und Gesundheit, auf dem Bau und regional in der Ostschweiz hart. Der Index ist zudem ein Rückblick über vier Quartale bis Herbst 2026: Zieht die Konjunktur an, kann sich das Bild rasch wieder drehen, wie der Sprung von 2021 bis 2023 zeigte. Wer jetzt rekrutiert, kann wählerischer sein, sollte aber Prozesse und Arbeitgeberattraktivität nicht vernachlässigen. Zu beachten ist auch die Stellenmeldepflicht 2027, deren Liste für 2027 mehr Berufsarten umfasst."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: In Berufen mit Überangebot (kaufmännisch, Verkauf, Marketing, Hilfsarbeit) mit vielen Bewerbungen rechnen und Kapazität für Vorselektion und rasche Rückmeldungen einplanen.",
+        "Das heisst für HR: In Gesundheitsberufen, Bauführung und in der Ostschweiz bleibt Rekrutierung anspruchsvoll; hier lohnen sich Nachwuchsförderung, interne Weiterbildung und Bindungsmassnahmen weiterhin.",
+        "Das heisst für HR: Den günstigen Markt nutzen, um Schlüsselstellen vorausschauend zu besetzen, aber die Personalplanung auf einen möglichen Umschwung bei besserer Konjunktur auslegen.",
+        "Das heisst für HR: Vor jeder Ausschreibung ab 1. Januar 2027 die neue Liste der meldepflichtigen Berufsarten prüfen."
+      ],
+      "refs": [],
+      "see_also": [
+        "arbeitslosenquote-november-2026"
+      ],
+      "sources": [
+        {
+          "label": "Adecco Gruppe Schweiz: Fachkräftemangel-Index Schweiz 2026",
+          "url": "https://www.adeccogroup.com/de-ch/zukunft-der-arbeit/swiss-skills-shortage/swiss-skills-shortage-2026"
+        },
+        {
+          "label": "Stellenmarkt-Monitor Schweiz (UZH): Fachkräftemangel-Index",
+          "url": "https://www.stellenmarktmonitor.uzh.ch/de/indices/fachkraeftemangel.html"
+        },
+        {
+          "label": "swissinfo.ch (Keystone-SDA): Swiss skilled-labour shortage continued to ease in 2026 (26.11.2026)",
+          "url": "https://www.swissinfo.ch/eng/swiss-economy/swiss-skilled-labour-shortage-continued-to-ease-in-2026/92440725"
+        },
+        {
+          "label": "m&k: Fachkräftemangel-Index, nur zwei Berufsgruppen im Mangel (26.11.2026)",
+          "url": "https://www.markt-kom.com/de/work-life/fachkraeftemangel-index-nur-zwei-berufsgruppen-im-mangel/"
+        },
+        {
+          "label": "KOF ETH Zürich: KOF Employment Indicator Q4 2026",
+          "url": "https://kof.ethz.ch/en/news-and-events/media/press-releases/2026/11/kof_employment_indicator_companies_continue_plans_to_increase_jobs_slightly.html"
+        }
+      ]
+    },
     {
       "id": "quellensteuertarife-2027-lohnlauf-januar",
       "published": "2026-12-10",
@@ -1104,6 +1234,9 @@
           "label": "JobCloud: Der Schweizer Arbeitsmarkt findet den Boden (Q3 2026)",
           "url": "https://www.jobcloud.ch/c/de-ch/blog/der-schweizer-arbeitsmarkt-findet-den-boden-der-strukturwandel-geht-weiter/"
         }
+      ],
+      "see_also": [
+        "fachkraeftemangel-index-2026-zwei-berufsgruppen"
       ]
     },
     {
@@ -2461,7 +2594,10 @@
           "url": "https://datenrecht.ch/en/dsv-keine-mindestanforderungen-an-die-datensicherheit-keine-entsprechende-strafbarkeit-weitere-anmerkungen/"
         }
       ],
-      "seo_title": "Datenschutzverletzung melden: Pflichten nach DSG"
+      "seo_title": "Datenschutzverletzung melden: Pflichten nach DSG",
+      "see_also": [
+        "bvger-a-3790-2024-datenleck-information-betroffene"
+      ]
     },
     {
       "id": "1c-505-2025-pikettdienst-personalwohnung",
@@ -6160,6 +6296,11 @@
     }
   ],
   "weeks": [
+    {
+      "id": "2026-50",
+      "title": "Lohnschutz bereinigt, Ruhezeiten unter Druck",
+      "intro": "Die zweite Woche der Wintersession brachte die wichtigste arbeitsrechtliche Weichenstellung des Jahres: Der Nationalrat hat dem Lohnschutz im Paket Schweiz-EU zugestimmt und knapp auch den besseren Kündigungsschutz für Personalvertreterinnen und -vertreter gutgeheissen, damit ist der Lohnschutz zwischen den Räten bereinigt. Eine SECO-Erhebung zeigt, dass in der Schweiz viel und meist unter guten Bedingungen gearbeitet wird, jede vierte Person die Ruhezeit aber unterschreitet; eine weitere SECO-Studie erklärt einen Teil des unerklärten Lohnunterschieds zwischen Frauen und Männern mit der Erwerbserfahrung. Die Gerichte lieferten Stoff für die Praxis, vom nachträglich geänderten Arztzeugnis über nachgeschobene Gründe bei der fristlosen Kündigung bis zur Rachekündigung nach einem Spesenstreit und zur Haftung eines Beraters für eine Compliance-Strafe. Für den Jahreswechsel rücken die Quellensteuertarife 2027 und neue Mindestlöhne in Neuenburg und Luzern in den Blick, im Legal-Bereich neue Russland-Sanktionen und ein Urteil zur Pflicht, Betroffene nach einem Datenleck zu informieren."
+    },
     {
       "id": "2026-49",
       "title": "Arztzeugnisse, Pikettdienst und eine magere Lohnbilanz",
