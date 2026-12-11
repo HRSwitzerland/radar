@@ -126,6 +126,7 @@ Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projek
 
 **Themenseiten pflegen und ergänzen**
 - Jede Themenseite hat in `data/themen.json` ein Feld `"stand": "JJJJ-MM-TT"`. Es erscheint als «Stand» auf der Seite, als `dateModified` und als `lastmod` in der Sitemap. Nur bei einer echten inhaltlichen Änderung oder Prüfung auf das heutige Datum setzen, nicht bei jedem Lauf.
+- Regelmässige Prüfung (seit 11.12.2026): Die Hintergrund-Aufgabe prüft jeden Freitag zusätzlich die zwei Themenseiten mit dem ältesten `stand` (Werte, Gesetzesstand, neue BGer-Urteile, FAQ, Links), korrigiert sie bei Bedarf und setzt `stand` auf das Prüfdatum.
 - Neue Werte (z.B. Mindestlohn eines Kantons, Wegleitung Lohnausweis 2027, neue BVG-Werte) zusätzlich auf der passenden Themenseite nachführen: `mindestloehne`, `lohnausweis`, `sozialversicherungen-lohn` (Tabelle `compare`), `jahreswechsel-checkliste-2027`.
 - Fehlende Themenseiten (die Hintergrund-Aufgabe legt freitags eine davon an und hakt sie hier ab):
   - [x] Kündigung älterer Mitarbeitender (erhöhte Fürsorgepflicht, BGer-Praxis) – erledigt am 04.12.2026: `kuendigung-aeltere-mitarbeitende`
