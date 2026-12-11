@@ -193,7 +193,8 @@
           "Jahreswechsel"
         ]
       },
-      "pdf": "assets/downloads/hr-radar-jahreswechsel-checkliste-2027.pdf"
+      "pdf": "assets/downloads/hr-radar-jahreswechsel-checkliste-2027.pdf",
+      "stand": "2026-12-03"
     },
     {
       "slug": "mindestloehne",
@@ -348,7 +349,8 @@
           "Mindestlöhne"
         ]
       },
-      "kicker": "Thema"
+      "kicker": "Thema",
+      "stand": "2026-12-07"
     },
     {
       "slug": "lohnausweis",
@@ -473,7 +475,8 @@
         "words": [
           "Lohnausweis"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "kuendigung",
@@ -537,7 +540,8 @@
           "Kündigung",
           "kündig"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "kuendigungsgespraech",
@@ -830,7 +834,8 @@
         "words": [
           "Kündigungsgespräch"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "sperrfristen",
@@ -886,7 +891,8 @@
           "Arztzeugnis",
           "krank"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "fristlose-kuendigung",
@@ -939,7 +945,8 @@
         "words": [
           "fristlos"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "massenentlassung",
@@ -1000,7 +1007,8 @@
           "Stellenabbau",
           "Konsultationsverfahren"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "lohnfortzahlung-krankheit",
@@ -1064,7 +1072,8 @@
           "Lohnfortzahlung",
           "Absenz"
         ]
-      }
+      },
+      "stand": "2026-12-04"
     },
     {
       "slug": "ferien",
@@ -1126,7 +1135,8 @@
         "words": [
           "Ferien"
         ]
-      }
+      },
+      "stand": "2026-12-04"
     },
     {
       "slug": "arbeitszeugnis",
@@ -1176,7 +1186,8 @@
           "Arbeitszeugnis",
           "Zeugnis"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "datenschutz-arbeitsverhaeltnis",
@@ -1231,7 +1242,8 @@
           "Datenschutz",
           "EDÖB"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "lohngleichheit",
@@ -1291,7 +1303,8 @@
           "Lohngleichheit",
           "Lohntransparenz"
         ]
-      }
+      },
+      "stand": "2026-12-04"
     },
     {
       "slug": "transparenzregister",
@@ -1347,7 +1360,8 @@
           "Transparenzregister",
           "TJPG"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "sozialversicherungen-lohn",
@@ -1525,7 +1539,8 @@
           ]
         ]
       },
-      "kicker": "Thema"
+      "kicker": "Thema",
+      "stand": "2026-12-05"
     },
     {
       "slug": "probezeit",
@@ -1576,7 +1591,8 @@
         "words": [
           "Probezeit"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "ueberstunden-ueberzeit",
@@ -1634,7 +1650,8 @@
           "Überstunden",
           "Überzeit"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "arbeitszeiterfassung",
@@ -1692,7 +1709,8 @@
           "Arbeitszeiterfassung",
           "Zeiterfassung"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "konkurrenzverbot",
@@ -1747,7 +1765,8 @@
         "words": [
           "Konkurrenzverbot"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "dreizehnter-monatslohn-bonus",
@@ -1804,7 +1823,8 @@
           "Gratifikation",
           "Bonus"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "mutterschaft-vaterschaft",
@@ -1866,7 +1886,8 @@
           "Vaterschaft",
           "Elternzeit"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "missbraeuchliche-kuendigung",
@@ -1925,7 +1946,8 @@
         "words": [
           "missbräuchlich"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "freistellung",
@@ -1984,7 +2006,8 @@
           "Freistellung",
           "freigestellt"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "homeoffice",
@@ -2043,7 +2066,8 @@
           "Telearbeit",
           "Grenzgänger"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "arbeitsvertrag",
@@ -2102,7 +2126,8 @@
         "words": [
           "Arbeitsvertrag"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "arztzeugnis",
@@ -2168,7 +2193,8 @@
           "Arztzeugnis",
           "Arbeitsunfähigkeit"
         ]
-      }
+      },
+      "stand": "2026-12-04"
     },
     {
       "slug": "aenderungskuendigung",
@@ -2226,7 +2252,8 @@
         "words": [
           "Änderungskündigung"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "aufhebungsvertrag",
@@ -2285,7 +2312,8 @@
           "Aufhebungsvertrag",
           "Aufhebungsvereinbarung"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "kurzarbeit",
@@ -2340,7 +2368,8 @@
         "words": [
           "Kurzarbeit"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "scheinselbstaendigkeit",
@@ -2398,7 +2427,8 @@
           "scheinselbst",
           "Freelancer"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "quellensteuer",
@@ -2454,7 +2484,8 @@
         "words": [
           "Quellensteuer"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "spesen",
@@ -2509,7 +2540,8 @@
         "words": [
           "Spesen"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "stellenmeldepflicht",
@@ -2563,7 +2595,8 @@
         "words": [
           "Stellenmeldepflicht"
         ]
-      }
+      },
+      "stand": "2026-12-03"
     },
     {
       "slug": "unfall-uvg",
@@ -2623,7 +2656,8 @@
           "Unfall",
           "UVG"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "weiterbildung-hr",
@@ -3847,7 +3881,8 @@
             "nein"
           ]
         ]
-      }
+      },
+      "stand": "2026-12-05"
     },
     {
       "slug": "ausbildung-hr",
@@ -4034,7 +4069,8 @@
           "Studium",
           "Studiengang"
         ]
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "unterschiede",
@@ -4130,7 +4166,8 @@
       "match": {
         "tags": [],
         "words": []
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "unterschied-ordentliche-fristlose-kuendigung",
@@ -4238,7 +4275,8 @@
       "match": {
         "tags": [],
         "words": []
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "unterschied-kuendigung-aufhebungsvertrag",
@@ -4336,7 +4374,8 @@
       "match": {
         "tags": [],
         "words": []
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "unterschied-arbeitszeugnis-arbeitsbestaetigung",
@@ -4429,7 +4468,8 @@
       "match": {
         "tags": [],
         "words": []
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "unterschied-krankheit-unfall",
@@ -4528,7 +4568,8 @@
       "match": {
         "tags": [],
         "words": []
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "unterschied-befristet-unbefristet",
@@ -4620,7 +4661,8 @@
       "match": {
         "tags": [],
         "words": []
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "unterschied-arbeitsvertrag-auftrag",
@@ -4713,7 +4755,8 @@
       "match": {
         "tags": [],
         "words": []
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "unterschied-sperrfrist-kuendigungsfrist",
@@ -4805,7 +4848,8 @@
       "match": {
         "tags": [],
         "words": []
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "unterschied-missbraeuchliche-ungerechtfertigte-kuendigung",
@@ -4895,7 +4939,8 @@
       "match": {
         "tags": [],
         "words": []
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "unterschied-gav-nav-arbeitsvertrag",
@@ -4988,7 +5033,8 @@
       "match": {
         "tags": [],
         "words": []
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "unterschied-freistellung-ferien",
@@ -5082,7 +5128,8 @@
       "match": {
         "tags": [],
         "words": []
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "unterschied-temporaer-festanstellung",
@@ -5169,7 +5216,8 @@
       "match": {
         "tags": [],
         "words": []
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "unterschied-leiter-hr-mas-hrm",
@@ -5286,7 +5334,8 @@
       "match": {
         "tags": [],
         "words": []
-      }
+      },
+      "stand": "2026-12-01"
     },
     {
       "slug": "kuendigung-aeltere-mitarbeitende",
@@ -5449,7 +5498,8 @@
             }
           ]
         }
-      ]
+      ],
+      "stand": "2026-12-04"
     },
     {
       "slug": "krankentaggeldversicherung",
@@ -5586,7 +5636,8 @@
             }
           ]
         }
-      ]
+      ],
+      "stand": "2026-12-11"
     }
   ]
 }

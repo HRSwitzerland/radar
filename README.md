@@ -113,6 +113,7 @@ Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projek
 **Titel, IDs und Tags**
 - Den wichtigsten Suchbegriff an den Anfang des Titels, so wie HR-Leute suchen (z.B. «Mindestlohn 2027», «Lohnfortzahlung bei Krankheit», «Kündigung während Sperrfrist»). Konkret, ohne Clickbait, höchstens ca. 90 Zeichen.
 - Ist der Titel länger als 60 Zeichen, zusätzlich `"seo_title"` setzen: höchstens 60 Zeichen, Suchbegriff zuerst (z.B. «BGer 4A_223/2026: Fristlose nach Arztzeugnis ist Retorsion»). Er erscheint in Google und im Browser-Tab; die Überschrift auf der Seite bleibt der volle Titel. build.py meldet fehlende Suchtitel.
+- Querverweise: build.py verlinkt automatisch die erste Erwähnung bekannter Themen im Fliesstext auf die Themenseite (`INLINE_THEME_LINKS`, höchstens 3 pro Beitrag), zeigt bei Beiträgen ohne `see_also` die inhaltlich nächsten Beiträge als «Lesen Sie auch» (gemeinsame Tags und Rechtsgrundlagen) und wählt «Das könnte Sie auch interessieren» nach Verwandtschaft statt nur nach Rubrik. Gute Tags und `refs` verbessern diese Verlinkung direkt.
 - Gibt es zum gleichen Thema schon einen Beitrag, beide mit `"see_also": ["andere-id"]` gegenseitig verlinken (Kasten «Lesen Sie auch»), Aussagen aufeinander abstimmen und Widersprüche im älteren Beitrag korrigieren (`"updated"` setzen).
 - Bundesgerichtsurteile: Geschäftsnummer in Titel und ID, z.B. Titel «BGer 4A_123/2026: …», ID `4a-123-2026` oder `4a-123-2026-stichwort`. In `refs` die Geschäftsnummer und die Gesetzesartikel.
 - Jahreszahl in Titel und ID, wenn ein Wert oder eine Frist für ein bestimmtes Jahr gilt (z.B. «… 2027»).
@@ -124,6 +125,7 @@ Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projek
 - Korrekturen an veröffentlichten Beiträgen: Text anpassen und im Artikel `"updated": "JJJJ-MM-TT"` setzen.
 
 **Themenseiten pflegen und ergänzen**
+- Jede Themenseite hat in `data/themen.json` ein Feld `"stand": "JJJJ-MM-TT"`. Es erscheint als «Stand» auf der Seite, als `dateModified` und als `lastmod` in der Sitemap. Nur bei einer echten inhaltlichen Änderung oder Prüfung auf das heutige Datum setzen, nicht bei jedem Lauf.
 - Neue Werte (z.B. Mindestlohn eines Kantons, Wegleitung Lohnausweis 2027, neue BVG-Werte) zusätzlich auf der passenden Themenseite nachführen: `mindestloehne`, `lohnausweis`, `sozialversicherungen-lohn` (Tabelle `compare`), `jahreswechsel-checkliste-2027`.
 - Fehlende Themenseiten (die Hintergrund-Aufgabe legt freitags eine davon an und hakt sie hier ab):
   - [x] Kündigung älterer Mitarbeitender (erhöhte Fürsorgepflicht, BGer-Praxis) – erledigt am 04.12.2026: `kuendigung-aeltere-mitarbeitende`

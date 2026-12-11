@@ -1034,13 +1034,70 @@ def build_career():
           desc="Karriere im HR in der Schweiz: aktuelle HR-Jobs, HR-Weiterbildung vom HR-Assistenten bis zum eidg. Diplom und MAS sowie HR-Studium an Fachhochschulen und Universitäten."))
 
 
+
+# Inhaltliche Verwandtschaft zweier Beiträge: gemeinsame Tags und Rechtsgrundlagen zählen,
+# gleiche Rubrik und Aktualität geben den Ausschlag bei Gleichstand.
+def _relscore(a, b):
+    ta = {t.lower() for t in a.get("tags", [])}; tb = {t.lower() for t in b.get("tags", [])}
+    ra = {r.split()[0].lower() for r in a.get("refs", []) if r}; rb = {r.split()[0].lower() for r in b.get("refs", []) if r}
+    ra = {x for x in ra if not x.startswith("art")}; rb = {x for x in rb if not x.startswith("art")}
+    return 3 * len(ta & tb) + 2 * len(ra & rb) + (1 if a["category"] == b["category"] else 0)
+
+
+def related_for(a, n=3, min_score=0):
+    pool = [x for x in articles() if x["id"] != a["id"]]
+    scored = sorted(pool, key=lambda x: (_relscore(a, x), x["published"]), reverse=True)
+    return [x for x in scored if _relscore(a, x) >= min_score][:n]
+
+
+# Erste Erwähnung eines Themas im Fliesstext verlinkt auf die Themenseite (höchstens 3 pro Beitrag).
+INLINE_THEME_LINKS = [
+    (r"Sperrfristen?", "sperrfristen"), (r"Probezeit", "probezeit"), (r"Arbeitszeugnis(?:se|ses)?", "arbeitszeugnis"),
+    (r"Konkurrenzverbot(?:e|s)?", "konkurrenzverbot"), (r"Kurzarbeit(?:sentschädigung)?", "kurzarbeit"),
+    (r"Quellensteuer", "quellensteuer"), (r"Stellenmeldepflicht", "stellenmeldepflicht"),
+    (r"Massenentlassung(?:en)?", "massenentlassung"), (r"Änderungskündigung(?:en)?", "aenderungskuendigung"),
+    (r"Aufhebungs(?:vertrag|vereinbarung)", "aufhebungsvertrag"), (r"Freistellung", "freistellung"),
+    (r"fristlose(?:n)? Kündigung", "fristlose-kuendigung"), (r"missbräuchliche(?:n)? Kündigung", "missbraeuchliche-kuendigung"),
+    (r"Lohnfortzahlung", "lohnfortzahlung-krankheit"), (r"Krankentaggeld(?:versicherung)?", "krankentaggeldversicherung"),
+    (r"Arztzeugnis(?:se|ses)?", "arztzeugnis"), (r"Überstunden", "ueberstunden-ueberzeit"), (r"Überzeit", "ueberstunden-ueberzeit"),
+    (r"Arbeitszeiterfassung", "arbeitszeiterfassung"), (r"Lohnausweis(?:es)?", "lohnausweis"),
+    (r"Mindestl(?:ohn|öhne)", "mindestloehne"), (r"Lohngleichheit(?:sanalyse)?", "lohngleichheit"),
+    (r"Transparenzregister", "transparenzregister"), (r"Homeoffice", "homeoffice"),
+    (r"Scheinselbst(?:ä|a)ndigkeit", "scheinselbstaendigkeit"), (r"Spesen(?:reglement)?", "spesen"),
+    (r"13\. Monatslohn(?:s|es)?", "dreizehnter-monatslohn-bonus"), (r"Gratifikation", "dreizehnter-monatslohn-bonus"),
+    (r"(?:Mutterschafts|Vaterschafts)urlaub", "mutterschaft-vaterschaft"), (r"Ferienanspruch", "ferien"),
+    (r"Kündigungsgespräch", "kuendigungsgespraech"), (r"Datenschutzgesetz", "datenschutz-arbeitsverhaeltnis"),
+]
+_INLINE_RX = [(re.compile(r"(?<![\w-])(" + p + r")(?![\w-])"), slug) for p, slug in INLINE_THEME_LINKS]
+
+
+def link_themes_inline(paragraphs, up, limit=3):
+    """paragraphs: bereits escapte Absätze. Gibt die Absätze mit höchstens `limit` Themenlinks zurück."""
+    known = {t["slug"] for t in THEMEN}
+    used, out = set(), []
+    for p in paragraphs:
+        for rx, slug in _INLINE_RX:
+            if len(used) >= limit:
+                break
+            if slug in used or slug not in known:
+                continue
+            m = rx.search(p)
+            if m:
+                href = up + (THEME_ROOT_PAGES.get(slug) or f"thema/{slug}.html")
+                p = p[:m.start()] + f'<a class="inline-theme" href="{href}">{m.group(1)}</a>' + p[m.end():]
+                used.add(slug)
+        out.append(p)
+    return out
+
+
 def build_article(a, draft=False):
     if not draft and len(a["title"]) > 60 and not a.get("seo_title"):
         print(f"Hinweis: {a['id']} hat einen Titel über 60 Zeichen ohne seo_title")
     up = "../"
     k = a["category"]
     _sl = a.get("sections", [])
-    secs = "".join(f"<h2 id=\"abschnitt-{i + 1}\">{e(s['h'])}</h2><p>{e(s['p'])}</p>" + (nl_nudge(up, "#newsletter") if not draft and i == 1 and len(_sl) >= 3 else "") for i, s in enumerate(_sl))
+    _paras = link_themes_inline([e(s['p']) for s in _sl], up)
+    secs = "".join(f"<h2 id=\"abschnitt-{i + 1}\">{e(s['h'])}</h2><p>{_paras[i]}</p>" + (nl_nudge(up, "#newsletter") if not draft and i == 1 and len(_sl) >= 3 else "") for i, s in enumerate(_sl))
     tldr = f'<div class="tldr"><span class="hand">In 30 Sekunden</span><p>{e(a["summary"])}</p></div>' if a.get("sections") else f'<div class="body"><p>{e(a["summary"])}</p></div>'
     takeaways = "".join(f"<li>{e(t)}</li>" for t in a.get("takeaways", []))
     refs = "".join(f'<span class="ref">{e(r)}</span>' for r in a.get("refs", []))
@@ -1048,13 +1105,12 @@ def build_article(a, draft=False):
     tags_html = "".join(f'<a class="topic" href="{up}suche.html#{e(t)}">{e(t)}</a>' for t in a.get("tags", []))
     _all = {x["id"]: x for x in articles()}
     see = [_all[i] for i in a.get("see_also", []) if i in _all and i != a["id"]]
+    if not see:
+        see = related_for(a, n=2, min_score=6)
     if see:
         secs += '<div class="see-also"><span class="hand">Lesen Sie auch</span><ul>' + "".join(
             f'<li><a href="{up}artikel/{x["id"]}.html">{e(x["title"])}</a></li>' for x in see) + "</ul></div>"
-    related = see + [x for x in by_cat(k) if x["id"] != a["id"] and x not in see]
-    related = related[:3]
-    if len(related) < 3:
-        related += [x for x in articles() if x["id"] != a["id"] and x not in related][:3 - len(related)]
+    related = [x for x in related_for(a, n=6) if x not in see][:3]
     event = f'<p class="event">Ereignis vom {d_long(a["date"])}</p>' if a.get("date") and a["date"] != a["published"] else ""
     refs_block = f'<p class="refs-label">Rechtsgrundlagen und Stichworte</p><div class="refs">{refs}</div>' if refs else ""
     themes_html = "".join(f'<a class="topic theme-link" href="{up}{THEME_ROOT_PAGES.get(t["slug"]) or "thema/" + t["slug"] + ".html"}">Themenseite: {e(t.get("short") or t["title"].split(":")[0])}</a>' for t in themes_for(a))
@@ -1952,14 +2008,14 @@ def build_themes():
   {f'<h2>Passender Rechner</h2><div class="tool-grid">{tools_html}</div>' if tools_html else ''}
   {theme_tool_links(t["slug"], "" if root else up)}
   {urteile.theme_block(sys.modules[__name__], t["slug"], "" if root else up)}
-  <p class="theme-note">Ohne Gewähr. Allgemeine Information, keine Rechtsberatung. Massgebend sind Gesetz, Vertrag, GAV und die Umstände des Einzelfalls. Stand: {d_short(DATA['updated'])}.</p>
+  <p class="theme-note">Ohne Gewähr. Allgemeine Information, keine Rechtsberatung. Massgebend sind Gesetz, Vertrag, GAV und die Umstände des Einzelfalls. Stand: {d_short(t.get('stand') or DATA['updated'])}.</p>
   {nl_inline(up, "Änderungen zu diesem Thema nicht verpassen", "Jeden Dienstag die neuen Urteile, Gesetzesänderungen und Fristen für HR, kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}
 </div>
 <section class="block band-soft"><div class="wrap"><div class="block-head"><div><span class="hand">Aktuell</span><h2>Beiträge zum Thema</h2></div></div>
 <div class="grid">{grid}</div>
 <div class="topics more-themes"><b>Weitere Themen:</b> {others}</div></div></section>"""
         ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": t["title"], "description": t["description"], "url": url, "inLanguage": "de-CH",
-               "dateModified": DATA["updated"], "publisher": PUBLISHER_LD, "about": t.get("refs", [])}, breadcrumb([("Aktuell", SITE_URL), ("Themen", SITE_URL + "thema/"), (t["title"], url)])]
+               "dateModified": t.get("stand") or DATA["updated"], "publisher": PUBLISHER_LD, "about": t.get("refs", [])}, breadcrumb([("Aktuell", SITE_URL), ("Themen", SITE_URL + "thema/"), (t["title"], url)])]
         if t.get("faq"):
             ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in t["faq"]]})
         if root:
@@ -1967,6 +2023,8 @@ def build_themes():
             write(root, layout(t.get("seo_title", t["title"]), body, 0, desc=t["description"], active="karriere", ld=ld, cat=k))
             write(f"thema/{t['slug']}.html", f'<!DOCTYPE html><html lang="de-CH"><head><meta charset="utf-8"><title>{e(t["title"])}</title><link rel="canonical" href="{url}"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url=../{root}"></head><body><p>Diese Seite ist umgezogen: <a href="../{root}">{e(t["title"])}</a></p></body></html>\n')
         else:
+            if t.get("stand"):
+                LASTMOD[f"thema/{t['slug']}.html"] = t["stand"]
             write(f"thema/{t['slug']}.html", layout(t.get("seo_title", t["title"]), body, 1, desc=t["description"], active="themen", ld=ld, cat=k))
         cards += f'<a class="tool-card" href="{("../" + root) if root else t["slug"] + ".html"}" style="{cat_style(k)}"><span class="mini-ico" aria-hidden="true">{ICONS[k]}</span><h3>{e(t["title"])}</h3><p>{e(t["description"])}</p><span class="more">{(str(len(items)) + (" Beitrag" if len(items) == 1 else " Beiträge") + " · ") if items else ""}Thema öffnen</span></a>'
     up = "../"
