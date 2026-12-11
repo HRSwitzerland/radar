@@ -541,7 +541,7 @@
       "title": "Rachekündigung nach Spesenstreit: Zwei Monatslöhne Entschädigung, aber keine Genugtuung",
       "seo_title": "Rachekündigung nach Spesenstreit: OGer ZH LA260001",
       "teaser": "Ein Lehrer verlangte Geld für Wegzeit und Fahrtspesen und erhielt kurz darauf die Kündigung. Das Obergericht Zürich bestätigt eine Rachekündigung, weist aber fast alle weiteren Forderungen ab. Was der Entscheid über Entschädigung, Genugtuung und Freistellung sagt.",
-      "summary": "Mit Urteil LA260001 vom 8. Juli 2026 hat das Obergericht des Kantons Zürich die Berufung eines Lehrers abgewiesen. Das Arbeitsgericht hatte seine Kündigung nach einem Streit um Wegzeit und Fahrtspesen als Rachekündigung beurteilt und zwei Monatslöhne Entschädigung zugesprochen. Genugtuung, Schadenersatz und weitere Begehren blieben erfolglos, auch die Freistellung war zulässig. Weil der Lehrer mit den meisten Forderungen unterlag, muss er der Arbeitgeberin mehr Parteientschädigung zahlen, als er an Entschädigung erhält.",
+      "summary": "Mit Urteil LA260001 vom 8. Juli 2026 hat das Obergericht des Kantons Zürich die Berufung eines Lehrers abgewiesen. Das Arbeitsgericht hatte seine Kündigung nach einem Streit um Wegzeit und Fahrtspesen als Rachekündigung beurteilt und zwei Monatslöhne Entschädigung zugesprochen. Genugtuung, Schadenersatz und weitere Begehren blieben erfolglos, auch die Freistellung war zulässig. Weil der Lehrer mit den meisten Forderungen unterlag, muss er der Arbeitgeberin mehr Parteientschädigung zahlen, als er an Entschädigung erhält. Das Bundesgericht ist auf die Beschwerde des Lehrers nicht eingetreten (4A_498/2026), das Urteil ist rechtskräftig.",
       "sections": [
         {
           "h": "Der Fall: Forderung gestellt, Kündigung erhalten",
@@ -557,7 +557,7 @@
         },
         {
           "h": "Kostenfrei heisst nicht ohne Kostenrisiko",
-          "p": "Bei Arbeitsstreitigkeiten bis CHF 30'000 Streitwert werden keine Gerichtskosten erhoben (Art. 114 lit. c ZPO). Eine Parteientschädigung an die Gegenseite ist trotzdem möglich: Weil der Lehrer mit den meisten Begehren unterlag, muss er der anwaltlich vertretenen Schule CHF 3'131 zahlen. Unter dem Strich bleibt ihm damit ein Minus von gut CHF 1'500, wie die Fachplattform Arbeitsrecht-Aktuell vorrechnet. Für Arbeitgeber ist das kein Freipass: Die Rachekündigung wurde festgestellt, und bei höheren Löhnen fällt dieselbe Zahl Monatslöhne deutlich stärker ins Gewicht. Der Entscheid war bei Erlass noch nicht rechtskräftig und konnte beim Bundesgericht angefochten werden. Einen ähnlichen Fall mit anderem Ausgang behandelt der Beitrag zu BGer 4A_31/2026, wo der Zusammenhang zwischen Kritik und Kündigung nicht nachgewiesen war."
+          "p": "Bei Arbeitsstreitigkeiten bis CHF 30'000 Streitwert werden keine Gerichtskosten erhoben (Art. 114 lit. c ZPO). Eine Parteientschädigung an die Gegenseite ist trotzdem möglich: Weil der Lehrer mit den meisten Begehren unterlag, muss er der anwaltlich vertretenen Schule CHF 3'131 zahlen. Unter dem Strich bleibt ihm damit ein Minus von gut CHF 1'500, wie die Fachplattform Arbeitsrecht-Aktuell vorrechnet. Für Arbeitgeber ist das kein Freipass: Die Rachekündigung wurde festgestellt, und bei höheren Löhnen fällt dieselbe Zahl Monatslöhne deutlich stärker ins Gewicht. Der Lehrer zog den Entscheid ans Bundesgericht weiter; dieses trat mit Urteil 4A_498/2026 vom 12. November 2026 nicht auf die Beschwerde ein, weil sie sich nicht genügend mit der Begründung des Obergerichts auseinandersetzte, und auferlegte ihm Gerichtskosten von CHF 1'000. Damit ist das Urteil des Obergerichts rechtskräftig. Einen ähnlichen Fall mit anderem Ausgang behandelt der Beitrag zu BGer 4A_31/2026, wo der Zusammenhang zwischen Kritik und Kündigung nicht nachgewiesen war."
         }
       ],
       "takeaways": [
@@ -568,6 +568,7 @@
       ],
       "refs": [
         "OGer ZH LA260001-O vom 8.7.2026",
+        "BGer 4A_498/2026 vom 12.11.2026",
         "Art. 336 Abs. 1 lit. d OR",
         "Art. 336a OR",
         "Art. 49 OR",
@@ -584,6 +585,10 @@
           "url": "https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/LA260001-O2.pdf"
         },
         {
+          "label": "Bundesgericht, 4A_498/2026, Urteil vom 12. November 2026 (Nichteintreten), via entscheidsuche.ch",
+          "url": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-498-2026_2026-11-12.html"
+        },
+        {
           "label": "Arbeitsrecht-Aktuell: Rachekündigung, Recht bekommen und trotzdem draufzahlen (4.12.2026)",
           "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/12/04/rachekuendigung-recht-bekommen-und-trotzdem-draufzahlen/"
         },
@@ -591,7 +596,8 @@
           "label": "Obligationenrecht (OR), Fedlex",
           "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
         }
-      ]
+      ],
+      "updated": "2026-12-11"
     },
     {
       "id": "arbeitsbedingungen-schweiz-seco-ewcs-2026-ruhezeit",
