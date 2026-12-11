@@ -1950,6 +1950,7 @@ def build_themes():
     import tools
     import urteile
     calc = {r[0]: r for r in tools.RECHNER}
+    theme_cards = []
     cards = ""
     for t in THEMEN:
         root = THEME_ROOT_PAGES.get(t["slug"])
@@ -2027,7 +2028,9 @@ def build_themes():
             if t.get("stand"):
                 LASTMOD[f"thema/{t['slug']}.html"] = t["stand"]
             write(f"thema/{t['slug']}.html", layout(t.get("seo_title", t["title"]), body, 1, desc=t["description"], active="themen", ld=ld, cat=k))
-        cards += f'<a class="tool-card" href="{("../" + root) if root else t["slug"] + ".html"}" style="{cat_style(k)}"><span class="mini-ico" aria-hidden="true">{ICONS[k]}</span><h3>{e(t["title"])}</h3><p>{e(t["description"])}</p><span class="more">{(str(len(items)) + (" Beitrag" if len(items) == 1 else " Beiträge") + " · ") if items else ""}Thema öffnen</span></a>'
+        _card = f'<a class="tool-card" href="{("../" + root) if root else t["slug"] + ".html"}" style="{cat_style(k)}"><span class="mini-ico" aria-hidden="true">{ICONS[k]}</span><h3>{e(t["title"])}</h3><p>{e(t["description"])}</p><span class="more">{(str(len(items)) + (" Beitrag" if len(items) == 1 else " Beiträge") + " · ") if items else ""}Thema öffnen</span></a>'
+        cards += _card
+        theme_cards.append((k, _card))
     up = "../"
     for old, target in THEME_REDIRECTS.items():
         write(f"thema/{old}.html", f'<!DOCTYPE html><html lang="de-CH"><head><meta charset="utf-8"><title>Weitergeleitet</title><link rel="canonical" href="{SITE_URL}thema/{target}"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url={target}"></head><body><p>Diese Seite ist umgezogen: <a href="{target}">zur neuen Seite</a></p></body></html>\n')
@@ -2058,12 +2061,17 @@ def build_themes():
           breadcrumb([("Aktuell", SITE_URL), ("Themen", SITE_URL + "thema/"), (f"Neuerungen {y}", nurl)])]
     write(f"thema/{neuerungen_slug()}.html", layout(f"Neuerungen {y} für HR, Lohn und Unternehmen in der Schweiz", body, 1,
           desc=f"Was ändert sich {y} für Arbeitgeber in der Schweiz? AHV, BVG, Kurzarbeit, Transparenzregister, Patentrecht und weitere Neuerungen mit Datum und Quellen.", active="themen", ld=ld, cat="gesetze"))
-    cards = f'<a class="tool-card" href="{neuerungen_slug()}.html" style="{cat_style("gesetze")}"><span class="mini-ico" aria-hidden="true">{ICONS["gesetze"]}</span><h3>Neuerungen {y}</h3><p>Alle Änderungen und Fristen {y} für HR und Unternehmen auf einen Blick.</p><span class="more">{len(entries)} Einträge · öffnen</span></a>' + cards
+    neu_card = f'<a class="tool-card" href="{neuerungen_slug()}.html" style="{cat_style("gesetze")}"><span class="mini-ico" aria-hidden="true">{ICONS["gesetze"]}</span><h3>Neuerungen {y}</h3><p>Alle Änderungen und Fristen {y} für HR und Unternehmen auf einen Blick.</p><span class="more">{len(entries)} Einträge · öffnen</span></a>'
+    theme_cards.insert(0, ("gesetze", neu_card))
+    groups = [(k, [c for kk, c in theme_cards if kk == k]) for k in ORDER]
+    groups = [(k, cs) for k, cs in groups if cs]
+    jump = "".join(f'<a class="topic" href="#gruppe-{k}" style="{cat_style(k)}">{e(CATS[k][1])} <span class="n">{len(cs)}</span></a>' for k, cs in groups)
+    grid = "".join(f'<h2 class="theme-group-h" id="gruppe-{k}" style="{cat_style(k)}"><span class="mini-ico" aria-hidden="true">{ICONS[k]}</span>{e(CATS[k][0])}</h2><div class="tool-grid theme-grid">{"".join(cs)}</div>' for k, cs in groups)
     body = f"""<section class="cat-hero chg-hero"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{BOOK}</span>
   <div><span class="hand">Wissen kompakt</span><h1>Themen für HR und Legal</h1><p class="lead">Die Grundlagen zu den wichtigsten Fragen aus dem Alltag von HR- und Legal-Verantwortlichen, mit häufigen Fragen, Rechnern und allen aktuellen Beiträgen zum Thema.</p></div>
 </div></section>
-<section class="block"><div class="wrap"><h2 class="sr-only">Alle Themen</h2><div class="tool-grid">{cards}</div>
+<section class="block"><div class="wrap"><nav class="theme-jump topics" aria-label="Themen nach Rubrik">{jump}</nav>{grid}
 <p class="theme-note">Praktische Hilfen: <a href="{up}vorlagen/index.html">Mustervorlagen als Word und PDF</a> · <a href="{up}urteile/index.html">Wichtige Urteile zum Arbeitsrecht</a> · <a href="{up}feiertage.html">Feiertage nach Kanton</a> · <a href="{up}familienzulagen.html">Familienzulagen nach Kanton</a></p></div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Themen für HR und Legal", "url": SITE_URL + "thema/", "inLanguage": "de-CH"},
           breadcrumb([("Aktuell", SITE_URL), ("Themen", SITE_URL + "thema/")])]
