@@ -22,7 +22,7 @@ Tägliche Newsplattform für HR-Profis in der Schweiz: Arbeitsrecht, Gesetze, Lo
   "teaser": "1-2 Sätze für Karten und Einleitung",
   "summary": "In 30 Sekunden: 2-4 Sätze",
   "sections": [{"h": "Zwischentitel", "p": "Absatz"}],
-  "takeaways": ["Das heisst für HR: konkreter Hinweis"],
+  "takeaways": ["Konkreter Hinweis, ohne vorangestelltes «Das heisst für HR:»"],
   "refs": ["Art. 336 OR"],
   "effective": "JJJJ-MM-TT (optional)",
   "sources": [{"label": "Quelle, Datum", "url": "https://..."}]
@@ -115,6 +115,7 @@ Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projek
 - Ist der Titel länger als 60 Zeichen, zusätzlich `"seo_title"` setzen: höchstens 60 Zeichen, Suchbegriff zuerst (z.B. «BGer 4A_223/2026: Fristlose nach Arztzeugnis ist Retorsion»). Er erscheint in Google und im Browser-Tab; die Überschrift auf der Seite bleibt der volle Titel. build.py meldet fehlende Suchtitel.
 - Querverweise: build.py verlinkt automatisch die erste Erwähnung bekannter Themen im Fliesstext auf die Themenseite (`INLINE_THEME_LINKS`, höchstens 3 pro Beitrag), zeigt bei Beiträgen ohne `see_also` die inhaltlich nächsten Beiträge als «Lesen Sie auch» (gemeinsame Tags und Rechtsgrundlagen) und wählt «Das könnte Sie auch interessieren» nach Verwandtschaft statt nur nach Rubrik. Gute Tags und `refs` verbessern diese Verlinkung direkt.
 - Gibt es zum gleichen Thema schon einen Beitrag, beide mit `"see_also": ["andere-id"]` gegenseitig verlinken (Kasten «Lesen Sie auch»), Aussagen aufeinander abstimmen und Widersprüche im älteren Beitrag korrigieren (`"updated"` setzen).
+- `takeaways` stehen in der Box «Das heisst für HR» bzw. «Das heisst für Legal»; die einzelnen Punkte deshalb nicht mit «Das heisst für HR:» beginnen (build.py entfernt das sonst automatisch).
 - Bundesgerichtsurteile: Geschäftsnummer in Titel und ID, z.B. Titel «BGer 4A_123/2026: …», ID `4a-123-2026` oder `4a-123-2026-stichwort`. In `refs` die Geschäftsnummer und die Gesetzesartikel.
 - Jahreszahl in Titel und ID, wenn ein Wert oder eine Frist für ein bestimmtes Jahr gilt (z.B. «… 2027»).
 - Tags so wählen, dass sie zu `match.tags` einer passenden Themenseite in `data/themen.json` passen (z.B. «Mindestlohn», «Lohnausweis», «AHV», «BVG», «Kündigung», «Sperrfrist»). So verlinkt build.py den Beitrag automatisch von der Themenseite und umgekehrt.

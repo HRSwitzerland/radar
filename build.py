@@ -1099,7 +1099,8 @@ def build_article(a, draft=False):
     _paras = link_themes_inline([e(s['p']) for s in _sl], up)
     secs = "".join(f"<h2 id=\"abschnitt-{i + 1}\">{e(s['h'])}</h2><p>{_paras[i]}</p>" + (nl_nudge(up, "#newsletter") if not draft and i == 1 and len(_sl) >= 3 else "") for i, s in enumerate(_sl))
     tldr = f'<div class="tldr"><span class="hand">In 30 Sekunden</span><p>{e(a["summary"])}</p></div>' if a.get("sections") else f'<div class="body"><p>{e(a["summary"])}</p></div>'
-    takeaways = "".join(f"<li>{e(t)}</li>" for t in a.get("takeaways", []))
+    _tk = [re.sub(r"^\s*Das heisst für (HR|Legal|HR und Legal|Arbeitgeber)\s*[:–-]\s*", "", t) for t in a.get("takeaways", [])]
+    takeaways = "".join(f"<li>{e(t[:1].upper() + t[1:])}</li>" for t in _tk)
     refs = "".join(f'<span class="ref">{e(r)}</span>' for r in a.get("refs", []))
     srcs = "".join(f'<li><a href="{e(s["url"])}" rel="noopener">{e(s["label"])}</a></li>' for s in a.get("sources", []))
     tags_html = "".join(f'<a class="topic" href="{up}suche.html#{e(t)}">{e(t)}</a>' for t in a.get("tags", []))
