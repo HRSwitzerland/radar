@@ -12,6 +12,64 @@
   "updated": "2026-12-12",
   "articles": [
     {
+      "id": "einstellungsplaene-q1-2027-manpower-fachkraefte",
+      "published": "2026-12-12",
+      "date": "2026-12-08",
+      "category": "arbeitsmarkt",
+      "tags": [
+        "Arbeitsmarkt",
+        "Fachkräftemangel",
+        "Recruiting",
+        "Weiterbildung"
+      ],
+      "title": "Einstellungspläne Q1 2027: Firmen zögern, doch zwei Drittel finden kaum passende Fachleute",
+      "seo_title": "Einstellungspläne Q1 2027: Manpower-Ausblick Schweiz",
+      "teaser": "Der Beschäftigungsausblick von ManpowerGroup für das erste Quartal 2027 zeigt Schweizer Arbeitgeber zurückhaltender als vor einem Jahr. Gleichzeitig klagen gut zwei Drittel über Rekrutierungsprobleme. Wie das zusammenpasst und was HR für die Personalplanung 2027 daraus mitnehmen kann.",
+      "summary": "Der Netto-Beschäftigungsausblick der Schweiz für Januar bis März 2027 liegt bei 23 Prozent: 2 Punkte über dem Vorquartal, aber 2 Punkte unter dem Vorjahr und deutlich unter dem globalen Wert von 31 Prozent. Gut zwei Drittel der 552 befragten Arbeitgeber finden für offene Stellen zu wenig qualifizierte Bewerbende, am häufigsten im Handwerk, bei Ingenieuren und bei KI-Anwendungskenntnissen. Die Firmen reagieren vor allem mit Weiterbildung, flexibleren Arbeitszeiten und mehr Einstiegsprogrammen.",
+      "sections": [
+        {
+          "h": "Die Zahlen im Überblick",
+          "p": "ManpowerGroup hat am 8. Dezember 2026 die Ergebnisse ihres vierteljährlichen Beschäftigungsausblicks für das erste Quartal 2027 veröffentlicht. Der Netto-Beschäftigungsausblick ist der Anteil der Arbeitgeber, die mehr Personal einstellen wollen, abzüglich jener, die einen Abbau erwarten, saisonbereinigt. Für die Schweiz resultieren plus 23 Prozent; das sind 2 Punkte mehr als im vierten Quartal 2026, aber 2 Punkte weniger als vor einem Jahr. Der Wert ist damit seit vier Quartalen leicht gestiegen, ohne das Vorjahresniveau zu erreichen. Im internationalen Vergleich liegt die Schweiz knapp über dem europäischen Durchschnitt von 21 Prozent, aber 8 Punkte unter dem globalen Wert von 31 Prozent. Befragt wurden in der Schweiz 552 Arbeitgeber zwischen dem 22. Oktober und dem 13. November 2026, weltweit rund 38'000 Firmen in 42 Ländern."
+        },
+        {
+          "h": "Zurückhaltung und Mangel zugleich",
+          "p": "Auf den ersten Blick widersprechen sich die Signale: Die Einstellungsfreude ist gedämpft, und doch berichten gut zwei Drittel der Firmen, offene Stellen mangels qualifizierter Bewerbender nur schwer besetzen zu können. Am meisten fehlen laut Umfrage Fachleute im Handwerk (24 Prozent der Firmen), Ingenieurinnen und Ingenieure (20 Prozent) sowie Mitarbeitende, die KI-Werkzeuge sicher anwenden können (17 Prozent). Genannt werden auch klassische IT-Kenntnisse, HR, Kundenkontakt und die Entwicklung von KI-Anwendungen. Das passt zum Fachkräftemangel-Index von Adecco und der Universität Zürich, der Ende November einen breiten Rückgang des Mangels zeigte, weil mehr Menschen eine Stelle suchen: Der Engpass verschiebt sich von der Menge zur Passung. Es gibt mehr Bewerbungen, aber nicht unbedingt mit den gesuchten Profilen."
+        },
+        {
+          "h": "Wie Arbeitgeber reagieren",
+          "p": "Als wichtigste Antworten auf den Mangel nennen die befragten Firmen die Weiterbildung der eigenen Belegschaft, flexiblere Arbeitszeiten und mehr Lehrstellen, Praktika und Einstiegsprogramme. Rund jede zehnte Firma setzt vermehrt auf Temporärpersonal. Automatisierung spielt bei der Personalplanung laut Umfrage nur eine untergeordnete Rolle, auch bei Firmen, die Stellen abbauen wollen. Weltweit erwarten 14 Prozent der Arbeitgeber für das erste Quartal 2027 einen Personalabbau. Das Umfeld bleibt gemischt: Der Bund rechnet für 2027 mit einem Wirtschaftswachstum von 1,6 Prozent, gleichzeitig ist die Arbeitslosenquote im November auf 3,1 Prozent gestiegen."
+        },
+        {
+          "h": "Einordnung für die Personalplanung",
+          "p": "Umfragen zu Einstellungsabsichten sind Stimmungsbilder und keine Prognosen über tatsächlich geschaffene Stellen; eine Aufschlüsselung nach Branchen oder Regionen für die Schweiz ist in den bisher veröffentlichten Angaben nicht enthalten. Für HR ist die Kernaussage dennoch klar: Wer 2027 einstellt, trifft auf mehr Bewerbende, muss aber gezielter auswählen und Lücken öfter intern schliessen. Besonders bei handwerklichen und technischen Profilen sowie bei KI-Kompetenzen lohnt es sich, nicht nur extern zu suchen, sondern Weiterbildung und Nachwuchsförderung fest in die Personalplanung einzubauen. Gleichzeitig bietet ein entspannterer Arbeitsmarkt in vielen anderen Berufen die Chance, Rekrutierungskosten und Time-to-Hire zu senken."
+        }
+      ],
+      "takeaways": [
+        "Personalplanung 2027 nach Profilen statt nach Köpfen ausrichten: Wo fehlen konkret Handwerks-, Technik- oder KI-Kompetenzen, und wo ist der Markt entspannt?",
+        "Interne Weiterbildung budgetieren, besonders für den sicheren Umgang mit KI-Werkzeugen; laut Umfrage ist das die häufigste Antwort der Firmen auf den Mangel.",
+        "Lehrstellen, Praktika und Einstiegsprogramme als Rekrutierungskanal nutzen, um Engpassprofile selbst aufzubauen.",
+        "Bei mehr Bewerbungen den Auswahlprozess straffen: klare Anforderungsprofile und strukturierte Interviews sparen Zeit und verbessern die Passung."
+      ],
+      "see_also": [
+        "fachkraeftemangel-index-2026-zwei-berufsgruppen",
+        "arbeitslosenquote-november-2026"
+      ],
+      "sources": [
+        {
+          "label": "cash.ch (AWP): Schweizer Firmen bleiben bei Neueinstellungen zurückhaltend, 8.12.2026",
+          "url": "https://www.cash.ch/news/schweizer-firmen-bleiben-bei-neueinstellungen-zuruckhaltend-991306"
+        },
+        {
+          "label": "swissinfo.ch (Keystone-SDA): Swiss firms stay cautious on hiring despite growth, 9.12.2026",
+          "url": "https://www.swissinfo.ch/eng/workplace/swiss-firms-stay-cautious-on-hiring-despite-growth/92510377"
+        },
+        {
+          "label": "ManpowerGroup: Global Hiring Optimism Grows as Employers Look Ahead to 2027, 8.12.2026",
+          "url": "https://investor.manpowergroup.com/news-releases/news-release-details/global-hiring-optimism-grows-employers-look-ahead-2027"
+        }
+      ]
+    },
+    {
       "id": "gav-ohne-nachfolger-swiss-piloten-friedenspflicht-2027",
       "published": "2026-12-12",
       "date": "2026-12-11",
@@ -495,6 +553,7 @@
       ],
       "refs": [],
       "see_also": [
+        "einstellungsplaene-q1-2027-manpower-fachkraefte",
         "arbeitslosenquote-november-2026"
       ],
       "sources": [
