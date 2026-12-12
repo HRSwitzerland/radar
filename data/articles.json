@@ -9,8 +9,83 @@
     "support_url": "https://buymeacoffee.com/hrradar",
     "goatcounter": "hrradar"
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "articles": [
+    {
+      "id": "gav-ohne-nachfolger-swiss-piloten-friedenspflicht-2027",
+      "published": "2026-12-12",
+      "date": "2026-12-11",
+      "category": "arbeitsrecht",
+      "tags": [
+        "GAV",
+        "Streik",
+        "Sozialpartner",
+        "Änderungskündigung"
+      ],
+      "title": "GAV ohne Nachfolger: Was der vertragslose Zustand bei der Swiss für Arbeitgeber bedeutet",
+      "seo_title": "GAV ohne Nachfolger: Was bei der Swiss ab 2027 gilt",
+      "teaser": "Die Swiss und ihre Pilotinnen und Piloten haben sich nicht auf einen neuen Gesamtarbeitsvertrag geeinigt, ab Januar gilt ein vertragsloser Zustand. Was mit den Arbeitsverträgen passiert, wann die Friedenspflicht endet und was HR in Firmen mit GAV daraus lernen kann.",
+      "summary": "Die Verhandlungen über einen neuen GAV für das Cockpitpersonal der Swiss sind gescheitert; der bisherige Vertrag läuft Ende 2026 aus, ab 1. Januar 2027 gibt es keinen GAV mehr. Die bisherigen Regeln gelten laut der Airline vorerst weiter, die Gespräche sollen Anfang 2027 wieder aufgenommen werden. Mit dem GAV fällt auch die Friedenspflicht weg, ein Streik wäre damit grundsätzlich möglich, bleibt aber an strenge Voraussetzungen geknüpft. Der Fall zeigt, was rechtlich gilt, wenn ein GAV ohne Nachfolger endet.",
+      "sections": [
+        {
+          "h": "Was bei der Swiss passiert ist",
+          "p": "Der Pilotenverband Aeropers hatte den Gesamtarbeitsvertrag (GAV) für die Pilotinnen und Piloten der Swiss vor rund einem Jahr gekündigt, verhandelt wurde seit dem Frühjahr. Am Donnerstag, 10. Dezember, dem letzten vorgesehenen Verhandlungstag, endeten die Gespräche ohne Ergebnis. Swiss-CEO Jens Fehlinger bestätigte am Freitag im «Tagesgespräch» von Radio SRF, dass Airline und Cockpitpersonal ab Januar ohne GAV dastehen; die geltenden Regeln würden vorerst nahtlos weitergeführt. Die Piloten verlangen besser planbare Freizeit, bessere Arbeitsbedingungen und marktgerechte Löhne. Die Swiss hat nach eigenen Angaben ein Lohnangebot gemacht und will die Anliegen mit ihren Wachstumsplänen in Einklang bringen; die Gespräche sollen Anfang 2027 weitergehen."
+        },
+        {
+          "h": "Was mit den Arbeitsverträgen geschieht",
+          "p": "Endet ein GAV, enden die einzelnen Arbeitsverträge nicht. Das Gesetz regelt nicht ausdrücklich, was nach dem Ablauf mit den Bestimmungen des GAV geschieht; die Sozialpartner können dazu im GAV selbst eine sogenannte Nachwirkung vereinbaren. Fehlt eine solche Klausel, gelten die bisherigen Bedingungen nach der vom Bundesgericht bevorzugten Auffassung zumindest bei Lohn, Arbeitszeit und anderen Leistungen als Inhalt der Einzelarbeitsverträge weiter. Der Arbeitgeber kann sie deshalb nicht einseitig verschlechtern: Eine Anpassung braucht eine Einigung mit den Mitarbeitenden oder eine Änderungskündigung unter Einhaltung der Kündigungsfristen. Werden viele Verträge gleichzeitig per Änderungskündigung angepasst, sollte HR zudem prüfen, ob die Regeln zur Massenentlassung (Art. 335d ff. OR) anwendbar sind."
+        },
+        {
+          "h": "Ende der Friedenspflicht: Streik möglich, aber nicht voraussetzungslos",
+          "p": "Solange ein GAV gilt, müssen sich die Vertragsparteien jeder Kampfmassnahme enthalten, soweit es um Themen geht, die im Vertrag geregelt sind (relative Friedenspflicht nach Art. 357a Abs. 2 OR); viele GAV gehen mit einer absoluten Friedenspflicht noch weiter. Mit dem Ablauf des Vertrags fällt diese Pflicht weg, sofern der GAV nichts anderes vorsieht. Ein Streik ist dann aber nicht automatisch rechtmässig: Nach Art. 28 Abs. 3 BV und der Rechtsprechung muss er Arbeitsbeziehungen betreffen, von einer tariffähigen Organisation getragen sein, ein in einem GAV regelbares Ziel verfolgen und verhältnismässig sein, also erst als letztes Mittel nach gescheiterten Verhandlungen eingesetzt werden. Fehlinger sagte gegenüber SRF, er rechne zu Jahresbeginn nicht mit Streiks; Aeropers bezeichnet Kampfmassnahmen laut aeroTELEGRAPH als letztes Mittel, das man nicht ausschliessen könne. Bei der Swiss gab es bereits 2022 eine vertragslose Phase, damals einigten sich die Parteien nach einer Streikabstimmung im Herbst kurz vor einer Eskalation."
+        },
+        {
+          "h": "Was HR in Unternehmen mit GAV daraus mitnehmen kann",
+          "p": "Ein auslaufender GAV ohne Nachfolger ist kein Sonderfall der Luftfahrt; er kann jeden Firmen- oder Branchen-GAV treffen, wenn eine Partei kündigt. Entscheidend ist, was im Vertrag selbst steht: Kündigungsfristen, eine allfällige Nachwirkungsklausel, Regeln zur Friedenspflicht über das Vertragsende hinaus und Verfahren bei Nichteinigung wie Schlichtung oder Schiedsgericht. Für die Mitarbeitenden ist vor allem wichtig zu wissen, welche Bedingungen nach dem Stichtag weiter gelten; eine klare und frühzeitige Information verhindert Unsicherheit und Abgänge. Bestimmungen, die ausschliesslich die Sozialpartner untereinander betreffen, etwa Beiträge an paritätische Fonds oder Kontrollmechanismen, fallen mit dem Vertragsende in der Regel weg und müssen separat geklärt werden."
+        }
+      ],
+      "takeaways": [
+        "Den eigenen GAV auf Laufzeit, Kündigungsfristen, Nachwirkungsklausel und Friedenspflicht nach Vertragsende prüfen, bevor Verhandlungen beginnen.",
+        "Nach einem Vertragsende ohne Nachfolger die bisherigen Bedingungen weiter anwenden; Verschlechterungen nur einvernehmlich oder per Änderungskündigung mit Kündigungsfrist und bei vielen Betroffenen nach Prüfung der Regeln zur Massenentlassung.",
+        "Mitarbeitende vor dem Stichtag schriftlich informieren, welche Regeln ab dem ersten Tag ohne GAV gelten und wie der Verhandlungsstand ist.",
+        "Für den Fall von Kampfmassnahmen vorsorgen: Betriebsplanung, Kommunikation und rechtliche Prüfung, ob ein Streik die Voraussetzungen der Rechtsprechung erfüllt."
+      ],
+      "refs": [
+        "Art. 357a OR",
+        "Art. 28 Abs. 3 BV",
+        "Art. 335d OR"
+      ],
+      "see_also": [
+        "streik-sozialplan-stellenabbau-just-eat",
+        "sbb-lohnverhandlungen-2027-schiedsgericht"
+      ],
+      "sources": [
+        {
+          "label": "SRF: Keine Einigung bei GAV, Swiss und Piloten starten vertragslos ins neue Jahr (11.12.2026)",
+          "url": "https://www.srf.ch/news/wirtschaft/keine-einigung-bei-gav-swiss-und-piloten-starten-vertragslos-ins-neue-jahr"
+        },
+        {
+          "label": "cash.ch (AWP): Swiss-Piloten starten ohne Gesamtarbeitsvertrag ins neue Jahr (11.12.2026)",
+          "url": "https://www.cash.ch/news/swiss-piloten-starten-ohne-gesamtarbeitsvertrag-ins-neue-jahr-992367"
+        },
+        {
+          "label": "aeroTELEGRAPH: Swiss steht ab Januar ohne Pilotentarifvertrag da (11.12.2026)",
+          "url": "https://www.aerotelegraph.com/airlines/swiss-steht-ab-januar-ohne-pilotentarifvertrag-da-streikgefahr-steigt/wtd0qzj"
+        },
+        {
+          "label": "WEKA: Gesamtarbeitsvertrag, Kurzzusammenfassung (Nachwirkung)",
+          "url": "https://www.weka.ch/themen/personal/arbeitsvertraege-und-reglemente/spezielle-arbeitsvertraege/article/gesamtarbeitsvertrag-kurzzusammenfassung-zum-gav/"
+        },
+        {
+          "label": "Fedlex: Obligationenrecht, Art. 356 ff. (Gesamtarbeitsvertrag)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+        },
+        {
+          "label": "Fedlex: Bundesverfassung, Art. 28",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de"
+        }
+      ]
+    },
     {
       "id": "lohnabschluesse-2027-coop-migros-aldi-swiss",
       "published": "2026-12-11",
@@ -1412,6 +1487,9 @@
           "label": "Blick: Post-Lohnverhandlungen 2025 gescheitert, 15.01.2025",
           "url": "https://www.blick.ch/schweiz/post-lohnstreit-eskaliert-post-lohnverhandlungen-2025-sind-gescheitert-id20494745.html"
         }
+      ],
+      "see_also": [
+        "gav-ohne-nachfolger-swiss-piloten-friedenspflicht-2027"
       ]
     },
     {
@@ -1885,6 +1963,9 @@
           "label": "Fedlex: Bundesverfassung, Art. 28",
           "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de"
         }
+      ],
+      "see_also": [
+        "gav-ohne-nachfolger-swiss-piloten-friedenspflicht-2027"
       ]
     },
     {
