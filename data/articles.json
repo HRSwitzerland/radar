@@ -9,8 +9,85 @@
     "support_url": "https://buymeacoffee.com/hrradar",
     "goatcounter": "hrradar"
   },
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "articles": [
+    {
+      "id": "cyberangriffe-dezember-2026-nestle-abacus-mobiliar",
+      "published": "2026-12-13",
+      "date": "2026-12-11",
+      "category": "legal",
+      "tags": [
+        "Cybersicherheit",
+        "Datenschutz",
+        "DSG",
+        "Datenschutzverletzung",
+        "Meldepflicht"
+      ],
+      "title": "Cyberangriffe Dezember 2026: Was die Fälle Nestlé, Abacus und Mobiliar für Firmen bedeuten",
+      "seo_title": "Cyberangriffe Dezember 2026: Nestlé, Abacus, Mobiliar",
+      "teaser": "Innert drei Tagen haben Nestlé, der Softwarehersteller Abacus und die Mobiliar Cyberangriffe öffentlich gemacht, bei Nestlé sind auch Daten über Mitarbeitende betroffen. Die Fälle zeigen, wo Unternehmen kurz vor den Feiertagen nachschärfen sollten: Personaldaten, Dienstleister und die Kommunikation an die Belegschaft.",
+      "summary": "Nestlé bestätigte am 10. Dezember 2026 einen unbefugten Zugriff auf Unternehmensdaten, darunter Informationen über Mitarbeitende. Abacus Research meldete am 9. Dezember einen KI-unterstützten Angriff auf das eigene Netz, der die EDI- und E-Business-Dienste lahmlegte, die ERP-Systeme der Kundschaft aber nach Firmenangaben nicht betraf. Die Mobiliar teilte am 11. Dezember mit, Angreifer hätten sich Zugang zu Daten von über 10'000 Versicherten verschafft. Für Unternehmen heisst das: Meldepflichten, Verträge mit Dienstleistern und die Information der eigenen Mitarbeitenden jetzt überprüfen.",
+      "sections": [
+        {
+          "h": "Drei Vorfälle in einer Woche",
+          "p": "Bei Nestlé wurde der Vorfall Anfang Woche über Berichte eines französischen Fachportals bekannt; am 10. Dezember bestätigte der Konzern, dass Unbefugte auf bestimmte Unternehmensdaten zugegriffen haben, nach ersten Erkenntnissen auf Angaben zu Mitarbeitenden sowie auf gewisse Daten von Konsumentinnen, Konsumenten und Geschäftspartnern. Nestlé hat externe Spezialisten beigezogen und informiert nach eigenen Angaben die zuständigen Behörden und, wo nötig, die Betroffenen; der Geschäftsbetrieb sei nicht beeinträchtigt. Zwei Ransomware-Gruppen beanspruchen den Angriff auf ihren Leak-Seiten für sich und fordern Lösegeld, was Nestlé nicht bestätigt. Abacus Research, Anbieter einer in KMU verbreiteten ERP- und Lohnsoftware, meldete am 9. Dezember einen KI-unterstützten Angriff auf das interne Netz: Der Server für EDI und E-Business wurde isoliert, die ERP-Kundensysteme, die Mobile-Apps und die Zeiterfassung AbaClock seien nicht betroffen, und nach aktuellem Stand seien keine Dokumente wie Rechnungen oder Bestellungen entwendet worden. Die Mobiliar stellte Anfang Woche ungewöhnliche Zugriffe auf eine Schnittstelle zur Kundenidentifikation fest, sperrte vorsorglich Kundenportal und App und prüft noch, ob und welche Daten abgeflossen sind."
+        },
+        {
+          "h": "Was die Fälle rechtlich zeigen",
+          "p": "Alle drei Unternehmen haben früh öffentlich kommuniziert, noch bevor der Umfang feststand. Das entspricht der Logik des Datenschutzgesetzes: Eine Verletzung der Datensicherheit mit voraussichtlich hohem Risiko ist dem EDÖB so rasch als möglich zu melden, fehlende Angaben werden nachgereicht (Art. 24 Abs. 1 DSG). Abacus hat nach eigenen Angaben sowohl das Bundesamt für Cybersicherheit (BACS) als auch den EDÖB informiert. Für Betreiberinnen kritischer Infrastrukturen, zu denen nach Art. 74b ISG unter anderem Versicherungen gehören, gilt zusätzlich die Meldepflicht an das BACS innert 24 Stunden. Die Betroffenen sind zu informieren, wenn sie sich selbst schützen können, etwa durch Vorsicht bei gefälschten Nachrichten (Art. 24 Abs. 4 DSG); das Bundesverwaltungsgericht hat diese Pflicht kürzlich bestätigt. Nestlé hat genau diesen Selbstschutz in den Vordergrund gestellt und Mitarbeitende wie Partner gewarnt, bei unerwarteten E-Mails, SMS oder Anrufen, die Zugangs- oder Zahlungsdaten verlangen, misstrauisch zu sein."
+        },
+        {
+          "h": "Personaldaten und Dienstleister als Schwachstelle",
+          "p": "Der Fall Nestlé macht deutlich, dass Angreifer gezielt auch HR-Daten abgreifen. Für die Belegschaft entsteht daraus ein konkretes Risiko: Mit Namen, Funktion und Kontaktdaten lassen sich glaubwürdige Phishing-Mails, gefälschte Lohn- oder IBAN-Änderungsaufträge und Anrufe im Namen der Personalabteilung bauen. Der Arbeitgeber muss Personaldaten nach Art. 328b OR und Art. 8 DSG angemessen schützen, und das gilt auch dort, wo Lohnbüros, HR-Software oder Cloud-Anbieter die Daten bearbeiten (Art. 9 DSG). Der Fall Abacus zeigt die zweite Seite: Auch wenn Kundendaten nach Firmenangaben unberührt blieben, fielen Dienste aus, auf die Kundinnen und Kunden im Alltag angewiesen sind. Ein Auftragsbearbeiter muss den Verantwortlichen über jede Verletzung informieren (Art. 24 Abs. 3 DSG), die Frage nach Ersatzlösungen und Fristen regelt aber nur der Vertrag."
+        },
+        {
+          "h": "Einordnung vor den Feiertagen",
+          "p": "Die Häufung im Dezember ist für Unternehmen ein Anlass, die Bereitschaft für die Zeit zwischen Weihnachten und Neujahr zu prüfen, wenn Teams dünn besetzt sind und gleichzeitig der Januar-Lohnlauf mit neuen Werten vorbereitet wird. Ob die Fälle zusammenhängen, ist nicht bekannt, und zu Ursachen und Umfang laufen die Untersuchungen noch. Für die eigene Organisation zählt weniger der einzelne Fall als die Frage, ob Meldeweg, Zuständigkeiten und Vorlagen stehen. Wie die Meldung an EDÖB und BACS im Detail abläuft, haben wir im Beitrag zur Meldung von Datenschutzverletzungen beschrieben."
+        }
+      ],
+      "takeaways": [
+        "Belegschaft aktiv vor Phishing warnen, besonders vor Nachrichten, die Lohn- oder Bankverbindungsänderungen, Passwörter oder dringende Zahlungen verlangen; Änderungen der IBAN nur nach Rückruf über eine bekannte Nummer ausführen.",
+        "Liste der Dienstleister erstellen, die Personaldaten bearbeiten (Lohn, Zeiterfassung, Bewerbungsportal, Cloud), und deren Verträge auf Meldefristen, Mitwirkungspflichten und Ausweichlösungen prüfen.",
+        "Für den Januar-Lohnlauf einen Notfallplan festlegen: Wie werden Löhne ausbezahlt, wenn die Lohnsoftware oder der Dienstleister ausfällt?",
+        "Krisenteam, Stellvertretungen und Vorlagen (Meldung an EDÖB und BACS, Information der Betroffenen und der Belegschaft) vor den Feiertagen aktualisieren."
+      ],
+      "refs": [
+        "Art. 8, 9 und 24 DSG",
+        "Art. 15 DSV",
+        "Art. 74b ff. ISG",
+        "Art. 328b OR"
+      ],
+      "see_also": [
+        "datenschutzverletzung-melden-dsg-cyber-meldepflicht",
+        "bvger-a-3790-2024-datenleck-information-betroffene"
+      ],
+      "sources": [
+        {
+          "label": "Nestlé: Cybersecurity incident (Mitteilung vom 10.12.2026)",
+          "url": "https://www.nestle.com/media/news/cyber-security-incident-december-2026"
+        },
+        {
+          "label": "inside-it.ch: Nestlé bestätigt unbefugten Zugriff auf Geschäftsdaten (10.12.2026)",
+          "url": "https://www.inside-it.ch/nestle-bestaetigt-unbefugten-zugriff-auf-geschaeftsdaten-20261210"
+        },
+        {
+          "label": "Handelsblatt (dpa): Nestlé bestätigt Cyberangriff mit Zugriff auf Daten (10.12.2026)",
+          "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/nestle-konsumgueterkonzern-bestaetigt-cyberangriff-mit-zugriff-auf-daten/100276721.html"
+        },
+        {
+          "label": "Abacus Research: Informationen zum Cyberangriff",
+          "url": "https://www.abacus.ch/cyberangriff"
+        },
+        {
+          "label": "watson: Cyberangriff auf Mobiliar, über 10'000 Versicherte betroffen (11.12.2026)",
+          "url": "https://www.watson.ch/wirtschaft/schweiz/413833802-cyberangriff-auf-mobiliar-ueber-10-000-versicherte-betroffen"
+        },
+        {
+          "label": "finews.ch: Jetzt ist auch Mobiliar von Cyberangriff betroffen (11.12.2026)",
+          "url": "https://www.finews.ch/news/versicherungen/74973-mobiliar-cyberangriff-kundendienst"
+        }
+      ]
+    },
     {
       "id": "einstellungsplaene-q1-2027-manpower-fachkraefte",
       "published": "2026-12-12",
@@ -495,7 +572,8 @@
         "Art. 15 DSV"
       ],
       "see_also": [
-        "datenschutzverletzung-melden-dsg-cyber-meldepflicht"
+        "datenschutzverletzung-melden-dsg-cyber-meldepflicht",
+        "cyberangriffe-dezember-2026-nestle-abacus-mobiliar"
       ],
       "sources": [
         {
@@ -3047,7 +3125,8 @@
       ],
       "seo_title": "Datenschutzverletzung melden: Pflichten nach DSG",
       "see_also": [
-        "bvger-a-3790-2024-datenleck-information-betroffene"
+        "bvger-a-3790-2024-datenleck-information-betroffene",
+        "cyberangriffe-dezember-2026-nestle-abacus-mobiliar"
       ]
     },
     {
