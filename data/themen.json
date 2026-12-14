@@ -5563,6 +5563,10 @@
         {
           "q": "Darf ich während des Taggeldbezugs kündigen?",
           "a": "Ja, aber erst nach Ablauf der Sperrfrist nach Art. 336c OR. Ein bereits laufendes Taggeld wird bei VVG-Versicherungen je nach Versicherungsbedingungen auch nach dem Austritt weiterbezahlt."
+        },
+        {
+          "q": "Was tun, wenn kein Versicherer eine Krankentaggeldversicherung anbietet?",
+          "a": "Ab 1. Januar 2027 gilt das revidierte Freizügigkeitsabkommen der Versicherer. Wer von mindestens drei beteiligten VVG-Versicherern ohne eigenes Verschulden abgewiesen wurde, kann ab 4. Januar 2027 eine Zuweisung beantragen; Firmen, die schon am 1. Januar 2027 unversichert sind, ab 1. Juli 2027. Die Grunddeckung bei einem neuen Versicherer umfasst 30 Tage Wartefrist und 80 Prozent der Lohnsumme. Bis zum Vertragsabschluss gilt die Lohnfortzahlung nach Art. 324a OR."
         }
       ],
       "refs": [
@@ -5637,7 +5641,7 @@
           ]
         }
       ],
-      "stand": "2026-12-11"
+      "stand": "2026-12-14"
     }
   ]
 }
