@@ -415,7 +415,7 @@ TOOLS_GROUP = {"rechner", "vorlagen", "software", "feiertage", "familienzulagen"
 NO_CATS_BAR = {"vorlagen", "leitentscheide", "feiertage", "familienzulagen", "aenderungen", "tools", "rechner", "praxis", "urteile", "software", "karriere", "newsletter", "ueber"}
 
 
-FOOT_LINKS = [("tools.html", "Tools"), ("thema/index.html", "Themen"), ("praxis/index.html", "Praxisfragen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
+FOOT_LINKS = [("thema/arbeitsrecht-schweiz.html", "Arbeitsrecht Schweiz"), ("tools.html", "Tools"), ("thema/index.html", "Themen"), ("praxis/index.html", "Praxisfragen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
               ("vorlagen/index.html", "Vorlagen"), ("urteile/index.html", "Urteile"), ("software/index.html", "HR-Software"), ("feiertage.html", "Feiertage"), ("familienzulagen.html", "Familienzulagen"),
               ("karriere.html", "Karriere im HR")] + ([("stellen.html", "HR-Jobs")] if JOBS_ON else []) + [("weiterbildung.html", "HR-Weiterbildung"), ("ausbildung.html", "HR-Studium")] + \
              [("suche.html", "Suche"), ("feed.xml", "RSS-Feed"), ("ueber.html", "Über"), ("redaktion.html", "Redaktion")] + ([("unterstuetzen.html", "Unterstützen")] if SUPPORT_URL else []) + \
@@ -1167,7 +1167,7 @@ def build_category(k):
     items = by_cat(k)
     body = f"""<section class="cat-hero" style="{cat_style(k)}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS[k]}</span>
-  <div><span class="hand">Rubrik {e(CATS[k][1])}</span><h1>{e(RUBRIK_SEO.get(k, (0, CATS[k][0]))[1])}</h1><p class="lead">{e(CATS[k][2])}</p><p class="count">{len(items)} Beiträge</p></div>
+  <div><span class="hand">Rubrik {e(CATS[k][1])}</span><h1>{e(RUBRIK_SEO.get(k, (0, CATS[k][0]))[1])}</h1><p class="lead">{e(CATS[k][2])}</p>{'<p class="lead"><a href="../thema/arbeitsrecht-schweiz.html">Arbeitsrecht Schweiz im Überblick</a>: Rechtsquellen, Arbeitsvertrag, Lohn, Arbeitszeit, Krankheit und Kündigung auf einer Seite.</p>' if k == "arbeitsrecht" else ""}<p class="count">{len(items)} Beiträge</p></div>
 </div></section>
 <section class="block"><div class="wrap"><h2 class="sr-only">Alle Beiträge der Rubrik</h2><div class="grid">{"".join(card(a, up) + (f'<div class="grid-span">{nl_inline(up, "Möchten Sie auf dem Laufenden bleiben?", f"Neues zu {CATS[k][0]} und den anderen HR-Themen jeden Dienstag kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>' if i == 5 and len(items) > 8 else "") for i, a in enumerate(items)) or '<p class="empty">Noch keine Beiträge in dieser Rubrik. Schauen Sie bald wieder vorbei.</p>'}</div></div></section>"""
     url = f"{SITE_URL}rubrik/{k}.html"
