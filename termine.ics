@@ -181,6 +181,36 @@ URL:https://hr-radar.ch/artikel/drittstaatenkontingente-2027-unveraendert.h
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-gav-zustellung-2027-allgemeinverbindlich-kuriere-lieferdienste@hr-rad
+ ar.ch
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:GAV Zustellung 2027: Mindestlöhne\, Zeiterfassung und Zwei-Stunden
+ -Einsätze gelten für die ganze Branche
+DESCRIPTION:Der Bundesrat hat den Gesamtarbeitsvertrag für die Zustellbran
+ che allgemeinverbindlich erklärt. Ab 1. Januar 2027 gelten für rund 30'0
+ 00 Beschäftigte verbindliche Mindeststandards\, auch in Firmen\, die nich
+ t mitverhandelt haben. Was Arbeitgeber mit Kurier-\, Paket- und Lieferpers
+ onal jetzt prüfen müssen.\n\nhttps://hr-radar.ch/artikel/gav-zustellung-
+ 2027-allgemeinverbindlich-kuriere-lieferdienste.html
+URL:https://hr-radar.ch/artikel/gav-zustellung-2027-allgemeinverbindlich-ku
+ riere-lieferdienste.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-14cb89b76c971ab5@hr-radar.ch
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:GAV Zustellung allgemeinverbindlich: Mindestlöhne\, Zeiterfassung 
+ und Mindesteinsatz von zwei Stunden für Kurier-\, Paket- und Lieferdienst
+ e
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-grenzgaenger-frankreich@hr-radar.ch
 DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20270101
