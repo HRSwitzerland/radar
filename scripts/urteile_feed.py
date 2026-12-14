@@ -9,7 +9,7 @@ from datetime import date, timedelta
 
 API = "https://entscheidsuche.ch/_search.php"
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "urteile")
-TAGE_HOLEN = 21      # Entscheiddaten der letzten 21 Tage abfragen
+TAGE_HOLEN = 45      # Entscheiddaten der letzten 45 Tage abfragen (entscheidsuche.ch übernimmt Urteile teils mit Wochen Verzögerung)
 TAGE_BEHALTEN = 60   # ältere Dateien wieder entfernen
 UA = {"User-Agent": "HR-Radar-Urteilsfeed (+https://hr-radar.ch)", "Content-Type": "application/json"}
 
