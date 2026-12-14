@@ -1058,3 +1058,23 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
   .hh-actions { gap: 8px; flex-wrap: nowrap; }
   .hh-actions .btn { padding: 10px 14px; font-size: .9rem; white-space: nowrap; }
 }
+
+/* Kompakte Newsletter-Box zwischen News-Tagen und in Rubrik-Rastern */
+.np-days .nl-box, .grid-span .nl-box { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); padding: 20px 24px; gap: 10px 28px; border-radius: 20px; margin: 14px 0 22px; }
+.np-days .nl-box h2, .grid-span .nl-box h2 { font-size: 1.2rem; margin: 0 0 4px; }
+.np-days .nl-box .hand, .grid-span .nl-box .hand { font-size: .85rem; margin-bottom: 2px; }
+.np-days .nl-box p, .grid-span .nl-box p { font-size: .92rem; line-height: 1.45; }
+.np-days .nl-inline, .grid-span .nl-inline { gap: 8px; }
+.np-days .nl-row input[type="email"], .np-days .nl-row .btn, .grid-span .nl-row input[type="email"], .grid-span .nl-row .btn { min-height: 42px; }
+.np-days .nl-box .consent, .grid-span .nl-box .consent { font-size: .76rem; line-height: 1.4; }
+.np-days .nl-small, .grid-span .nl-small { display: none; }
+@media (max-width: 780px) { .np-days .nl-box, .grid-span .nl-box { grid-template-columns: minmax(0, 1fr); padding: 18px 18px 16px; } }
+@media (max-width: 780px) {
+  .np-days .nl-box p, .grid-span .nl-box p { display: none; }
+  .np-days .nl-box h2, .grid-span .nl-box h2 { font-size: 1.1rem; margin: 0; }
+  .np-days .nl-row, .grid-span .nl-row { flex-wrap: nowrap; gap: 8px; }
+  .np-days .nl-row input[type="email"], .grid-span .nl-row input[type="email"] { flex: 1 1 0; min-width: 0; }
+  .np-days .nl-row .btn, .grid-span .nl-row .btn { padding-left: 14px; padding-right: 14px; }
+}
+.np-days .nl-inline, .grid-span .nl-inline, .np-days .nl-box > *, .grid-span .nl-box > * { min-width: 0; }
+.np-days .nl-inline, .grid-span .nl-inline { grid-template-columns: minmax(0, 1fr); }

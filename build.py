@@ -882,7 +882,7 @@ def nl_inline(up="", heading="Das Wichtigste der Woche im Postfach",
     box = f"""<div class="nl-box{' nl-box-narrow' if narrow else ''}" id="newsletter">
   <div><span class="hand">Newsletter · jeden Dienstag</span><h2>{e(heading)}</h2><p>{e(text)}</p></div>
   <form class="nl-inline" action="{e(NL_ACTION)}" method="post">
-    <div class="nl-row"><label class="sr-only" for="nl-email-inline">E-Mail-Adresse</label><input type="email" id="nl-email-inline" name="EMAIL" required autocomplete="email" placeholder="vorname.name@firma.ch"><button class="btn" type="submit">Abonnieren</button></div>
+    <div class="nl-row"><label class="sr-only" for="nl-email-inline">E-Mail-Adresse</label><input type="email" id="nl-email-inline" name="EMAIL" required autocomplete="email" placeholder="name@firma.ch"><button class="btn" type="submit">Abonnieren</button></div>
     <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required><span>Ich bin einverstanden, dass meine E-Mail-Adresse für den Newsletter gespeichert und vom Versanddienst Brevo verarbeitet wird. Abmelden ist jederzeit möglich.{dse}</span></label>
     {topics}<input type="hidden" name="{nl.ALERT_ATTR}" value="1">
     <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
