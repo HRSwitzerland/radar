@@ -17,43 +17,49 @@
       "date": "2026-11-05",
       "category": "arbeitsrecht",
       "tags": [
-        "Kurzarbeit",
         "Arbeitszeiterfassung",
+        "Zeiterfassung",
+        "Kurzarbeit",
         "Bundesgericht",
-        "AVIG",
         "Rückforderung"
       ],
-      "title": "BGer 8C_305/2026: Kurzarbeit ohne saubere Zeiterfassung, Firma muss CHF 215'712 zurückzahlen",
-      "seo_title": "BGer 8C_305/2026: Kurzarbeit und Arbeitszeiterfassung",
-      "teaser": "Excel-Tabellen mit Tagestotalen und pauschal 50 Prozent Ausfall genügen nicht. Ein Unternehmen muss die Kurzarbeitsentschädigung aus der Pandemie zurückzahlen, und auch ein Erlass scheidet aus. Was eine Arbeitszeitkontrolle bei Kurzarbeit können muss.",
-      "summary": "Das Bundesgericht hat am 5. November 2026 entschieden, dass einem Unternehmen aus dem Kanton Freiburg die Rückzahlung von CHF 215'712.55 Kurzarbeitsentschädigung nicht erlassen wird. Seine Arbeitszeitkontrolle genügte nicht: Die Tabellen zeigten pro Tag nur Gesamtwerte, die sich nicht überprüfen liessen. Wer kein verlässliches System führt, handelt in der Regel grobfahrlässig und kann sich nicht auf guten Glauben berufen. Dass die Behörden während des Bezugs nichts beanstandet hatten, half der Firma nicht.",
+      "title": "Arbeitszeiterfassung: Was wirklich genügt und woran eine Firma scheiterte (BGer 8C_305/2026)",
+      "seo_title": "Arbeitszeiterfassung: Was genügt, was nicht (8C_305/2026)",
+      "teaser": "Nicht Excel war das Problem, sondern der Inhalt: nur Tagestotale, keine Anfangs- und Endzeiten, pauschal 50 Prozent Ausfall für alle. Eine Firma in Kurzarbeit kostet das CHF 215'712. Das Urteil zeigt, woran HR eine gute Zeiterfassung erkennt.",
+      "summary": "Eine gute Zeiterfassung zeigt pro Person und Tag, wann und wie lange tatsächlich gearbeitet wurde, und sie entsteht laufend statt im Nachhinein. Genau das fehlte einem Freiburger Unternehmen in Kurzarbeit: Seine Excel-Tabellen enthielten nur Tagestotale und einen schematischen Ausfall von 50 Prozent für alle. Das Bundesgericht hat am 5. November 2026 bestätigt, dass die Rückzahlung von CHF 215'712.55 nicht erlassen wird. Die Form ist frei, auch Papier oder Excel sind möglich, entscheidend ist die Überprüfbarkeit.",
       "sections": [
         {
-          "h": "Der Fall: Excel, Planungssoftware und ein pauschaler Ausfall",
-          "p": "Das Unternehmen bezog vom 24. März 2020 bis 2. Dezember 2021 Kurzarbeitsentschädigung. Bei einer Kontrolle im März 2022 fand das SECO keine genügende Arbeitszeitkontrolle vor, sondern Excel-Tabellen mit geschätzten Ausfallstunden. Es verlangte für die Zeit bis Ende August 2021 CHF 215'712.55 zurück. Dieser Entscheid wurde 2023 rechtskräftig. Danach bat die Firma um Erlass der Rückzahlung und scheiterte damit beim Kanton, vor dem Kantonsgericht Freiburg und nun vor Bundesgericht. Dort ging es noch um höchstens CHF 204'512.55, weil sie für CHF 11'200 auf den Erlass verzichtet hatte. Dazu kommen Gerichtskosten von CHF 7'000."
+          "h": "Das Hauptproblem: Die Stunden liessen sich nicht überprüfen",
+          "p": "Das Unternehmen führte während der Kurzarbeit durchaus Tabellen. Darin stand aber für jeden Arbeitstag und für alle Mitarbeitenden schematisch eine Reduktion von 50 Prozent, und die Ausfallstunden waren geschätzt. Pro Person und Tag gab es nur einen Gesamtwert, ohne Beginn und Ende der Arbeit. Überstunden, wirtschaftlich bedingte Ausfälle und andere Absenzen waren nicht klar getrennt. Auszüge aus der Planungssoftware, mit denen sich geplante Stunden, Korrekturen und deren Begründung hätten prüfen lassen, konnte die Firma nicht vorlegen. Zudem wichen einzelne Lohnabrechnungen von den Tabellen ab. Damit war nicht feststellbar, wer an welchem Tag wie lange gearbeitet hatte."
         },
         {
-          "h": "Was eine Arbeitszeitkontrolle bei Kurzarbeit leisten muss",
-          "p": "Ohne ausreichend kontrollierbare Arbeitszeit besteht kein Anspruch auf Kurzarbeitsentschädigung (Art. 31 Abs. 3 lit. a AVIG, Art. 46b AVIV). Der Ausfall muss für jede Person auf die Stunde genau nachweisbar sein, und die tatsächlich geleisteten Stunden müssen für jeden Tag überprüfbar sein. Elektronisch muss die Erfassung nicht sein, aber detailliert und täglich zum Zeitpunkt der Arbeit geführt. Nachträglich erstellte oder nachträglich unterschriebene Listen ersetzen sie nicht. Im konkreten Fall fehlten Beginn und Ende der Arbeit sowie klare Angaben zu Überstunden, Ausfallstunden und Absenzen. Auszüge aus der Planungssoftware mit begründeten Korrekturen lagen nicht vor, und einzelne Lohnabrechnungen stimmten nicht mit den Tabellen überein."
+          "h": "Fünf Merkmale einer guten Zeiterfassung",
+          "p": "Aus dem Urteil und den Vorgaben des SECO lassen sich fünf Merkmale ableiten. Erstens individuell: Jede Person hat ihre eigenen Einträge, keine Team- oder Pauschalwerte. Zweitens tatsächlich: Erfasst wird die geleistete Zeit, nicht die geplante oder geschätzte. Drittens laufend: Der Eintrag entsteht täglich zum Zeitpunkt der Arbeit, denn nachträglich erstellte oder unterschriebene Listen gelten nicht als gleichwertig. Viertens vollständig: Beginn, Ende, Pausen ab einer halben Stunde und Mehrstunden sind ersichtlich, Absenzen nach Grund getrennt. Fünftens nachvollziehbar: Korrekturen sind begründet, und die Zahlen stimmen mit der Lohnabrechnung überein. Das Bundesgericht zieht den Vergleich zur Buchhaltung: Auch die Zeiterfassung muss jederzeit prüfbar sein."
         },
         {
-          "h": "Warum der gute Glaube nicht half",
-          "p": "Eine Rückzahlung wird nur erlassen, wenn der Empfänger gutgläubig war und sie ihn zudem in eine grosse Härte bringt (Art. 25 Abs. 1 ATSG). Grobe Fahrlässigkeit schliesst den guten Glauben aus, und ein fehlendes Kontrollsystem gilt in der Regel als grobfahrlässig. Die Firma wandte ein, sie habe keine Erfahrung mit Kurzarbeit gehabt und die Kasse hätte sie auf Mängel hinweisen müssen. Das Gericht liess das nicht gelten: Die Pflichten standen auch für Laien verständlich in den unterschriebenen Formularen und in den Verfügungen. Die Kasse muss das Kontrollsystem während der Auszahlung nicht vertieft prüfen. An einer Sitzung mit der kantonalen Behörde war nur die Erhöhung des Ausfalls von 20 auf 50 Prozent besprochen worden, nicht die Zeiterfassung."
+          "h": "Ein Beispiel: ungenügender und guter Eintrag",
+          "p": "Ungenügend wäre: «Dienstag, Soll 8 Stunden, 50 Prozent Kurzarbeit, 4 Stunden Ausfall», gleichlautend für das ganze Team. Niemand kann später prüfen, ob das stimmt. Gut wäre: «Dienstag, 8.00 bis 12.00 und 13.00 bis 14.30 Uhr, geleistet 5,5 Stunden, wirtschaftlich bedingter Ausfall 2,5 Stunden, keine anderen Absenzen», am gleichen Tag von der betroffenen Person eingetragen. Wird der Eintrag später geändert, stehen Datum, Grund und Name dabei. Das geht mit einer App, mit einem Stundenrapport auf Papier oder mit Excel. Bei Excel ist mehr Disziplin nötig, weil Änderungen ohne Schutz keine Spuren hinterlassen."
         },
         {
-          "h": "Einordnung: Das Risiko zeigt sich erst Jahre später",
-          "p": "Das Urteil bestätigt eine strenge Linie, die das Bundesgericht unter anderem in BGE 150 V 249 festgehalten hat. Heikel ist der Zeitablauf: Die Entschädigung fliesst zuerst, die Kontrolle kommt später, und dann lassen sich fehlende Aufzeichnungen nicht mehr nachholen. Wichtig ist auch die Reihenfolge der Rechtsmittel. Den Einwand, ein Teil der Forderung sei verjährt, prüfte das Gericht nicht mehr, weil die Rückforderung bereits rechtskräftig war. Wer Betrag oder Verjährung bestreiten will, muss also schon die Rückforderungsverfügung anfechten und darf nicht auf das Erlassgesuch warten. Ähnlich streng urteilte laut einer Fallbesprechung im September 2026 das Versicherungsgericht St. Gallen bei Taschenkalendern, die nur Tagessummen enthielten."
+          "h": "Normalbetrieb und Kurzarbeit: Wo die Latte höher liegt",
+          "p": "Auch ohne Kurzarbeit müssen Arbeitgeber die tägliche und wöchentliche Arbeitszeit mit Beginn, Ende und längeren Pausen dokumentieren und die Unterlagen fünf Jahre aufbewahren (Art. 46 ArG, Art. 73 ArGV 1). Für bestimmte Mitarbeitende lässt das Arbeitsgesetz eine vereinfachte Erfassung oder einen Verzicht zu. Bei Kurzarbeit geht es zusätzlich um Geld der Arbeitslosenversicherung: Ist die Arbeitszeit nicht ausreichend kontrollierbar, besteht kein Anspruch (Art. 31 Abs. 3 lit. a AVIG, Art. 46b AVIV). Der Ausfall muss dann für jede Person auf die Stunde genau nachweisbar sein. Wer sonst nur Tagestotale führt oder auf die Erfassung verzichtet, sollte deshalb vor der Kurzarbeit auf eine vollständige Erfassung umstellen."
+        },
+        {
+          "h": "Was Lücken kosten: CHF 215'712 und kein Erlass",
+          "p": "Die Firma bezog von März 2020 bis Dezember 2021 Kurzarbeitsentschädigung, das SECO kontrollierte im März 2022 und forderte CHF 215'712.55 zurück. Einen Erlass gibt es nur bei gutem Glauben (Art. 25 ATSG), und den schliesst eine fehlende verlässliche Zeitkontrolle in der Regel aus. Fehlende Erfahrung mit Kurzarbeit half nicht, weil die Pflichten verständlich in den unterschriebenen Formularen standen. Auch dass die Kasse während der Auszahlung nichts beanstandet hatte, zählte nicht, denn sie muss das System dann nicht vertieft prüfen. Die Einrede der Verjährung kam zu spät: Sie hätte schon gegen die Rückforderung selbst erhoben werden müssen."
         }
       ],
       "takeaways": [
-        "Vor der Voranmeldung prüfen, ob das Zeitsystem pro Person und Tag Beginn, Ende, geleistete Stunden inklusive Mehrstunden, wirtschaftlich bedingte Ausfallstunden und übrige Absenzen (Ferien, Krankheit, Unfall, Militär) ausweist.",
-        "Keine pauschalen Ausfallquoten abrechnen. Ausfallstunden täglich erfassen, Korrekturen mit Datum und Begründung festhalten und monatlich mit den Lohnabrechnungen abgleichen.",
-        "Auch Mitarbeitende ohne detaillierte Zeiterfassung, etwa im Kader oder mit Vertrauensarbeitszeit, für die Dauer der Kurzarbeit vollständig erfassen lassen.",
-        "Schweigen oder Auszahlung der Kasse ist keine Genehmigung. Wer unsicher ist, beschreibt sein System der Amtsstelle oder der Kasse schriftlich und verlangt eine schriftliche Antwort.",
-        "Unterlagen fünf Jahre aufbewahren und eine Rückforderungsverfügung sofort prüfen: Einwände zu Höhe und Verjährung gehören in die Einsprache, nicht erst ins Erlassgesuch."
+        "Stichprobe machen: Einen beliebigen Tag und eine Person aus dem letzten Monat auswählen. Lassen sich Beginn, Ende, Pausen, Mehrstunden und Absenzen ohne Rückfrage belegen, und passt das zur Lohnabrechnung?",
+        "Planung und Erfassung trennen: Einsatzpläne und Sollzeiten ersetzen keine Aufzeichnung der geleisteten Stunden.",
+        "Korrekturen regeln: Wer darf Einträge ändern, bis wann, und wie werden Datum und Grund festgehalten? Excel-Dateien schützen und monatlich unveränderbar ablegen, z.B. als visiertes PDF.",
+        "Vor jeder Kurzarbeit die Zeiterfassung für alle Betroffenen auf den vollen Umfang umstellen, auch im Kader oder bei Vertrauensarbeitszeit. Ausfallstunden täglich erfassen, nie pauschal.",
+        "Im Zweifel das eigene System der Amtsstelle oder der Arbeitslosenkasse schriftlich beschreiben und eine schriftliche Antwort verlangen. Schweigen ist keine Genehmigung."
       ],
       "refs": [
         "BGer 8C_305/2026",
+        "Art. 46 ArG",
+        "Art. 73 ArGV 1",
         "Art. 31 Abs. 3 lit. a AVIG",
         "Art. 46b AVIV",
         "Art. 25 ATSG",
@@ -81,8 +87,12 @@
           "url": "https://www.secoalv.admin.ch/dam/secoalv/en/dokumente/publikationen/broschueren/arbeitgeber/2024-SECO_716%20400_D_web.pdf.download.pdf/2024-SECO_716%20400_D_web.pdf"
         },
         {
-          "label": "Arbeitsrecht-Aktuell: Taschenkalender genügt nicht, Versicherungsgericht St. Gallen (9.11.2026)",
-          "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/11/09/kurzarbeit-wenn-der-taschenkalender-nicht-genuegt/"
+          "label": "KMU-Portal des Bundes: Arbeitszeiterfassung, Pflicht für Arbeitgebende",
+          "url": "https://www.kmu.admin.ch/de/arbeitszeiterfassung-pflicht-fuer-arbeitgebende"
+        },
+        {
+          "label": "SECO: Arbeitszeiterfassung",
+          "url": "https://www.seco.admin.ch/de/arbeitszeiterfassung"
         }
       ]
     },
