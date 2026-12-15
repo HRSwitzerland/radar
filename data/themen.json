@@ -396,11 +396,11 @@
         },
         {
           "h": "Geschenke und Vergünstigungen",
-          "p": "Übliche Naturalgeschenke zu Weihnachten, Geburtstag oder ähnlichen Anlässen müssen bis CHF 600 pro Kalenderjahr nicht deklariert werden; darüber gehört der ganze Betrag in Ziffer 2.3. Geldgeschenke sind immer Lohn und gehören in Ziffer 1. Für Rabatte auf eigenen Produkten gelten ebenfalls Grenzen (bis 20 Prozent und CHF 600 pro Jahr). Familienzulagen sind Teil des Lohns in Ziffer 1."
+          "p": "Übliche Naturalgeschenke zu Weihnachten, Geburtstag oder ähnlichen Anlässen müssen bis CHF 600 pro Kalenderjahr nicht deklariert werden; darüber gehört für 2026 der ganze Betrag in Ziffer 2.3, ab 2027 nur noch der übersteigende Teil. Geldgeschenke sind immer Lohn und gehören in Ziffer 1. Für Rabatte auf eigenen Produkten gelten ebenfalls Grenzen (bis 20 Prozent und CHF 600 pro Jahr). Familienzulagen sind Teil des Lohns in Ziffer 1."
         },
         {
           "h": "Ausblick: Wegleitung 2027",
-          "p": "Die Steuerverwaltung passt die Wegleitung in der Regel im Dezember für das folgende Jahr an, zuletzt am 9. Dezember 2025. Sobald die Fassung für 2027 vorliegt, ergänzen wir die Änderungen hier. Für die Lohnausweise des Jahres 2026 gilt die Wegleitung gültig ab 1. Januar 2026."
+          "p": "Die Steuerverwaltung hat am 14. Dezember 2026 die Wegleitung und die FAQ für Lohnausweise ab dem Steuerjahr 2027 publiziert. Wichtigste Änderung: Übersteigen Naturalgeschenke CHF 600 pro Kalenderjahr, ist nur noch der übersteigende Teil in Ziffer 2.3 zu deklarieren, nicht mehr der ganze Betrag (Rz 72). Bei der AHV ist über CHF 600 weiterhin der gesamte Wert beitragspflichtig. Privatanteil Geschäftsauto (0,9 Prozent pro Monat), Kilometeransatz (75 Rappen) und Lunch-Checks (CHF 180 pro Monat) bleiben gleich. Für die Lohnausweise des Jahres 2026 gilt weiterhin die Wegleitung gültig ab 1. Januar 2026."
         }
       ],
       "checklist": [
@@ -426,7 +426,7 @@
             },
             {
               "t": "Geschenke über CHF 600",
-              "d": "Naturalgeschenke über CHF 600 pro Jahr vollständig in Ziffer 2.3 deklarieren."
+              "d": "Für 2026: Naturalgeschenke über CHF 600 pro Jahr vollständig in Ziffer 2.3 deklarieren. Ab 2027 nur noch den Teil über CHF 600."
             },
             {
               "t": "Bemerkungen in Ziffer 15",
@@ -455,7 +455,7 @@
         },
         {
           "q": "Müssen Weihnachtsgeschenke im Lohnausweis stehen?",
-          "a": "Übliche Naturalgeschenke bis CHF 600 pro Kalenderjahr nicht. Geldgeschenke sind immer Lohn und gehören in Ziffer 1."
+          "a": "Übliche Naturalgeschenke bis CHF 600 pro Kalenderjahr nicht. Liegt der Wert darüber, ist für 2026 der ganze Betrag zu deklarieren, ab 2027 nur noch der übersteigende Teil. Geldgeschenke sind immer Lohn und gehören in Ziffer 1."
         },
         {
           "q": "Gehören Familienzulagen in den Lohnausweis?",
@@ -476,7 +476,7 @@
           "Lohnausweis"
         ]
       },
-      "stand": "2026-12-01"
+      "stand": "2026-12-15"
     },
     {
       "slug": "arbeitsrecht-schweiz",
