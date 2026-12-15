@@ -42,7 +42,7 @@
   },
   {
    "n": "Dualoo",
-   "v": "Dualoo, Schweiz",
+   "v": "Dualoo AG, Goldach SG",
    "c": [
     "ats"
    ],
@@ -50,9 +50,9 @@
     "k",
     "m"
    ],
-   "p": "ab ca. CHF 18 pro Monat (laut Anbieter)",
+   "p": "ab ca. CHF 20 pro Monat bei 1–10 Mitarbeitenden und Jahreszahlung, nur Lernende ab ca. CHF 12; Schulungspaket optional ab CHF 800 (Preisrechner des Anbieters)",
    "d": "Schlankes E-Recruiting für KMU und Lehrbetriebe; einfache Bedienung, kein vollständiges HR-System.",
-   "u": "https://www.dualoo.com",
+   "u": "https://www.dualoo.com/de/",
    "host": "CH",
    "sd": false,
    "l": [
@@ -61,8 +61,8 @@
    ]
   },
   {
-   "n": "Infoniqa",
-   "v": "Infoniqa, DACH",
+   "n": "Suiteify (ehemals Infoniqa)",
+   "v": "Suiteify, DACH",
    "c": [
     "ats",
     "suite"
@@ -72,8 +72,8 @@
     "g"
    ],
    "p": "auf Anfrage",
-   "d": "HR- und Finanzsuite mit Bewerbermanagement, Workflows und Vertragsprozessen; eher Gesamtlösung als reines Recruiting-Tool.",
-   "u": "https://www.infoniqa.com",
+   "d": "HR-, Lohn- und Finanzsuite (bis September 2026 Infoniqa) mit Bewerbermanagement, Workflows und Vertragsprozessen; eher Gesamtlösung als reines Recruiting-Tool.",
+   "u": "https://www.suiteify.com/",
    "host": "",
    "sd": false,
    "l": [
@@ -167,7 +167,7 @@
    ],
    "p": "ab ca. CHF 99 pro Monat für eine aktive Stelle (gemäss Marktübersicht)",
    "d": "Schweizer E-Recruiting, verbreitet bei Verwaltungen und grösseren KMU; Preis nach Anzahl aktiver Stellen.",
-   "u": "https://www.refline.ch",
+   "u": "https://www.refline.io/",
    "host": "CH",
    "sd": false,
    "l": [
@@ -234,28 +234,6 @@
    ]
   },
   {
-   "n": "jacando",
-   "v": "jacando AG, Basel",
-   "c": [
-    "suite",
-    "ats",
-    "zeit"
-   ],
-   "s": [
-    "m",
-    "g"
-   ],
-   "p": "ab ca. € 4.70 pro Mitarbeitende und Monat (gemäss Vergleichsportal)",
-   "d": "Modulare HR-Software aus Basel: Recruiting, Personaladministration, Talent- und Performance-Management, Zeiterfassung; Daten wahlweise in der Schweiz oder der EU.",
-   "u": "https://www.jacando.com",
-   "host": "CH oder EU",
-   "sd": false,
-   "l": [
-    "de",
-    "fr"
-   ]
-  },
-  {
    "n": "Personio",
    "v": "Personio SE, München (DE)",
    "c": [
@@ -304,7 +282,7 @@
    ],
    "p": "auf Anfrage",
    "d": "HR-, Finanz- und Planungsplattform für internationale Grossunternehmen.",
-   "u": "https://www.workday.com/de-ch/",
+   "u": "https://www.workday.com/de-de/homepage.html",
    "host": "",
    "sd": false,
    "l": [
@@ -440,7 +418,7 @@
     "m"
    ],
    "p": "auf Anfrage",
-   "d": "Schweizer KMU-ERP mit Swissdec-zertifizierter Lohnbuchhaltung.",
+   "d": "Schweizer ERP mit Schwerpunkt Baubranche und Swissdec-zertifizierter Lohnbuchhaltung.",
    "u": "https://www.sorba.ch",
    "host": "",
    "sd": true,
@@ -462,7 +440,7 @@
    ],
    "p": "auf Anfrage",
    "d": "Lohnsoftware für Microsoft Dynamics 365 Business Central; nach Herstellerangabe rund 1800 Kunden und über 600'000 Lohnabrechnungen pro Monat.",
-   "u": "https://www.swisssalary.ch",
+   "u": "https://www.swisssalary.com/",
    "host": "",
    "sd": true,
    "l": [
@@ -535,7 +513,7 @@
    ],
    "p": "auf Anfrage",
    "d": "Workforce-Management mit Zeiterfassung, Personaleinsatzplanung und Zutritt.",
-   "u": "https://www.gfos.ch",
+   "u": "https://www.gfos.com/de/",
    "host": "",
    "sd": false,
    "l": [
@@ -691,7 +669,7 @@
    ],
    "p": "siehe Anbieter",
    "d": "Schweizer Zeugnistool für HR und Geschäftsleitung, digitalisiert den Prozess von der Anforderung bis zum fertigen Zeugnis; Hosting in einem Rechenzentrum in der Schweiz.",
-   "u": "https://www.weka.ch/personal/kuendigung-und-arbeitszeugnis/zeugnismanager.html",
+   "u": "https://www.weka.ch/personal/kuendigung-und-arbeitszeugnis/arbeitszeugnisse-erstellen/zeugnismanager-novo.html",
    "host": "CH",
    "sd": false,
    "l": [
