@@ -12,6 +12,81 @@
   "updated": "2026-12-15",
   "articles": [
     {
+      "id": "8c-305-2026-kurzarbeit-arbeitszeiterfassung-rueckforderung",
+      "published": "2026-12-15",
+      "date": "2026-11-05",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Kurzarbeit",
+        "Arbeitszeiterfassung",
+        "Bundesgericht",
+        "AVIG",
+        "Rückforderung"
+      ],
+      "title": "BGer 8C_305/2026: Kurzarbeit ohne saubere Zeiterfassung, Firma muss CHF 215'712 zurückzahlen",
+      "seo_title": "BGer 8C_305/2026: Kurzarbeit und Arbeitszeiterfassung",
+      "teaser": "Excel-Tabellen mit Tagestotalen und pauschal 50 Prozent Ausfall genügen nicht. Ein Unternehmen muss die Kurzarbeitsentschädigung aus der Pandemie zurückzahlen, und auch ein Erlass scheidet aus. Was eine Arbeitszeitkontrolle bei Kurzarbeit können muss.",
+      "summary": "Das Bundesgericht hat am 5. November 2026 entschieden, dass einem Unternehmen aus dem Kanton Freiburg die Rückzahlung von CHF 215'712.55 Kurzarbeitsentschädigung nicht erlassen wird. Seine Arbeitszeitkontrolle genügte nicht: Die Tabellen zeigten pro Tag nur Gesamtwerte, die sich nicht überprüfen liessen. Wer kein verlässliches System führt, handelt in der Regel grobfahrlässig und kann sich nicht auf guten Glauben berufen. Dass die Behörden während des Bezugs nichts beanstandet hatten, half der Firma nicht.",
+      "sections": [
+        {
+          "h": "Der Fall: Excel, Planungssoftware und ein pauschaler Ausfall",
+          "p": "Das Unternehmen bezog vom 24. März 2020 bis 2. Dezember 2021 Kurzarbeitsentschädigung. Bei einer Kontrolle im März 2022 fand das SECO keine genügende Arbeitszeitkontrolle vor, sondern Excel-Tabellen mit geschätzten Ausfallstunden. Es verlangte für die Zeit bis Ende August 2021 CHF 215'712.55 zurück. Dieser Entscheid wurde 2023 rechtskräftig. Danach bat die Firma um Erlass der Rückzahlung und scheiterte damit beim Kanton, vor dem Kantonsgericht Freiburg und nun vor Bundesgericht. Dort ging es noch um höchstens CHF 204'512.55, weil sie für CHF 11'200 auf den Erlass verzichtet hatte. Dazu kommen Gerichtskosten von CHF 7'000."
+        },
+        {
+          "h": "Was eine Arbeitszeitkontrolle bei Kurzarbeit leisten muss",
+          "p": "Ohne ausreichend kontrollierbare Arbeitszeit besteht kein Anspruch auf Kurzarbeitsentschädigung (Art. 31 Abs. 3 lit. a AVIG, Art. 46b AVIV). Der Ausfall muss für jede Person auf die Stunde genau nachweisbar sein, und die tatsächlich geleisteten Stunden müssen für jeden Tag überprüfbar sein. Elektronisch muss die Erfassung nicht sein, aber detailliert und täglich zum Zeitpunkt der Arbeit geführt. Nachträglich erstellte oder nachträglich unterschriebene Listen ersetzen sie nicht. Im konkreten Fall fehlten Beginn und Ende der Arbeit sowie klare Angaben zu Überstunden, Ausfallstunden und Absenzen. Auszüge aus der Planungssoftware mit begründeten Korrekturen lagen nicht vor, und einzelne Lohnabrechnungen stimmten nicht mit den Tabellen überein."
+        },
+        {
+          "h": "Warum der gute Glaube nicht half",
+          "p": "Eine Rückzahlung wird nur erlassen, wenn der Empfänger gutgläubig war und sie ihn zudem in eine grosse Härte bringt (Art. 25 Abs. 1 ATSG). Grobe Fahrlässigkeit schliesst den guten Glauben aus, und ein fehlendes Kontrollsystem gilt in der Regel als grobfahrlässig. Die Firma wandte ein, sie habe keine Erfahrung mit Kurzarbeit gehabt und die Kasse hätte sie auf Mängel hinweisen müssen. Das Gericht liess das nicht gelten: Die Pflichten standen auch für Laien verständlich in den unterschriebenen Formularen und in den Verfügungen. Die Kasse muss das Kontrollsystem während der Auszahlung nicht vertieft prüfen. An einer Sitzung mit der kantonalen Behörde war nur die Erhöhung des Ausfalls von 20 auf 50 Prozent besprochen worden, nicht die Zeiterfassung."
+        },
+        {
+          "h": "Einordnung: Das Risiko zeigt sich erst Jahre später",
+          "p": "Das Urteil bestätigt eine strenge Linie, die das Bundesgericht unter anderem in BGE 150 V 249 festgehalten hat. Heikel ist der Zeitablauf: Die Entschädigung fliesst zuerst, die Kontrolle kommt später, und dann lassen sich fehlende Aufzeichnungen nicht mehr nachholen. Wichtig ist auch die Reihenfolge der Rechtsmittel. Den Einwand, ein Teil der Forderung sei verjährt, prüfte das Gericht nicht mehr, weil die Rückforderung bereits rechtskräftig war. Wer Betrag oder Verjährung bestreiten will, muss also schon die Rückforderungsverfügung anfechten und darf nicht auf das Erlassgesuch warten. Ähnlich streng urteilte laut einer Fallbesprechung im September 2026 das Versicherungsgericht St. Gallen bei Taschenkalendern, die nur Tagessummen enthielten."
+        }
+      ],
+      "takeaways": [
+        "Vor der Voranmeldung prüfen, ob das Zeitsystem pro Person und Tag Beginn, Ende, geleistete Stunden inklusive Mehrstunden, wirtschaftlich bedingte Ausfallstunden und übrige Absenzen (Ferien, Krankheit, Unfall, Militär) ausweist.",
+        "Keine pauschalen Ausfallquoten abrechnen. Ausfallstunden täglich erfassen, Korrekturen mit Datum und Begründung festhalten und monatlich mit den Lohnabrechnungen abgleichen.",
+        "Auch Mitarbeitende ohne detaillierte Zeiterfassung, etwa im Kader oder mit Vertrauensarbeitszeit, für die Dauer der Kurzarbeit vollständig erfassen lassen.",
+        "Schweigen oder Auszahlung der Kasse ist keine Genehmigung. Wer unsicher ist, beschreibt sein System der Amtsstelle oder der Kasse schriftlich und verlangt eine schriftliche Antwort.",
+        "Unterlagen fünf Jahre aufbewahren und eine Rückforderungsverfügung sofort prüfen: Einwände zu Höhe und Verjährung gehören in die Einsprache, nicht erst ins Erlassgesuch."
+      ],
+      "refs": [
+        "BGer 8C_305/2026",
+        "Art. 31 Abs. 3 lit. a AVIG",
+        "Art. 46b AVIV",
+        "Art. 25 ATSG",
+        "BGE 150 V 249"
+      ],
+      "see_also": [
+        "8c-731-2024-kurzarbeit-familienunternehmen",
+        "kurzarbeit-2027"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 8C_305/2026 vom 5. November 2026 (französisch)",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F05-11-2026-8C_305-2026"
+        },
+        {
+          "label": "entscheidsuche.ch: Urteil 8C_305/2026 im Volltext",
+          "url": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-305-2026_2026-11-05.html"
+        },
+        {
+          "label": "Arbeitsrecht-Aktuell: Fallbesprechung zu 8C_305/2026 (8.12.2026)",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/12/08/kurzarbeit-mangelhafte-arbeitszeiterfassung-kostet-unternehmen-ueber-chf-215000/"
+        },
+        {
+          "label": "SECO: Kurzarbeitsentschädigung, Information für Arbeitgeber (Broschüre 2024, PDF)",
+          "url": "https://www.secoalv.admin.ch/dam/secoalv/en/dokumente/publikationen/broschueren/arbeitgeber/2024-SECO_716%20400_D_web.pdf.download.pdf/2024-SECO_716%20400_D_web.pdf"
+        },
+        {
+          "label": "Arbeitsrecht-Aktuell: Taschenkalender genügt nicht, Versicherungsgericht St. Gallen (9.11.2026)",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/11/09/kurzarbeit-wenn-der-taschenkalender-nicht-genuegt/"
+        }
+      ]
+    },
+    {
       "id": "ferien-lernende-sechs-wochen-staenderat-nein",
       "published": "2026-12-15",
       "date": "2026-12-15",
@@ -3879,7 +3954,10 @@
           "url": "https://www.kmu.admin.ch/de/die-kurzarbeitsentschaedigung-kae"
         }
       ],
-      "seo_title": "BGer 8C_731/2024: Kurzarbeit im Familienbetrieb"
+      "seo_title": "BGer 8C_731/2024: Kurzarbeit im Familienbetrieb",
+      "see_also": [
+        "8c-305-2026-kurzarbeit-arbeitszeiterfassung-rueckforderung"
+      ]
     },
     {
       "id": "unternehmensabgabe-radio-tv-2027-schwelle",
@@ -7459,7 +7537,10 @@
         }
       ],
       "effective": "2027-01-01",
-      "seo_title": "Kurzarbeit 2027: Gleitzeit-Toleranz fällt weg"
+      "seo_title": "Kurzarbeit 2027: Gleitzeit-Toleranz fällt weg",
+      "see_also": [
+        "8c-305-2026-kurzarbeit-arbeitszeiterfassung-rueckforderung"
+      ]
     },
     {
       "id": "mindestloehne-2027",
