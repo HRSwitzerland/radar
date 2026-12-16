@@ -12,6 +12,217 @@
   "updated": "2026-12-16",
   "articles": [
     {
+      "id": "ki-arbeitslosigkeit-schweiz-studie-kof-prognose-2027",
+      "published": "2026-12-16",
+      "date": "2026-12-15",
+      "category": "arbeitsmarkt",
+      "featured": true,
+      "tags": [
+        "KI",
+        "Arbeitslosigkeit",
+        "Arbeitsmarkt",
+        "Personalplanung",
+        "Weiterbildung"
+      ],
+      "title": "KI und Arbeitslosigkeit: Studie sieht gut die Hälfte des Anstiegs als Folge generativer KI",
+      "seo_title": "KI und Arbeitslosigkeit Schweiz: Was die Studie HR zeigt",
+      "teaser": "Eine Studie der Universität Zürich und der KOF schreibt der generativen KI einen grossen Teil der höheren Arbeitslosigkeit in der Privatwirtschaft zu. Heute hat die KOF zudem ihre Prognose für 2027 vorgelegt. Was die Zahlen aussagen, wo ihre Grenzen liegen und was HR daraus ableiten kann.",
+      "summary": "Forschende der Universität Zürich und der KOF schätzen, dass in der Privatwirtschaft gut die Hälfte des Anstiegs der Arbeitslosenquote seit Herbst 2022 auf generative KI zurückgeht. Am stärksten trifft es Berufe mit Hochschulabschluss, und zwar vor allem, weil mehr Stellen verloren gehen. Es handelt sich um ein Diskussionspapier mit Schätzungen, nicht um eine Messung. Die KOF rechnet in ihrer Prognose vom 16. Dezember trotzdem mit einer leicht sinkenden Arbeitslosenquote: 3,0 Prozent für 2027 und 2,9 Prozent für 2028.",
+      "sections": [
+        {
+          "h": "Was die Studie zeigt",
+          "p": "Das Papier «Generative AI and Unemployment» vergleicht Berufe, die unterschiedlich stark von generativer KI betroffen sind, vor und nach dem Start von ChatGPT im November 2022. Grundlage sind Daten der Arbeitslosenversicherung von November 2017 bis Oktober 2026. In stark KI-exponierten Berufen stieg die Arbeitslosigkeit um 44 Prozent stärker als in kaum exponierten. In den elf untersuchten Wirtschaftszweigen kletterte die Quote von 3,7 auf 5,2 Prozent; 0,8 Prozentpunkte davon rechnen die Forschenden der KI zu. Diese Quoten liegen über den offiziellen SECO-Werten, weil die Studie Arbeitslosigkeit breiter definiert und nur einen Teil der Branchen umfasst. Der Effekt war anfangs kaum sichtbar, nahm ab 2024 zu und schwächt sich bisher nicht ab."
+        },
+        {
+          "h": "Wen es trifft: Hochqualifizierte, nicht nur Junge",
+          "p": "Die Zahl der Arbeitslosen mit Hochschulabschluss hat sich seit 2022 mehr als verdoppelt (plus 129 Prozent), bei höherer Berufsbildung sind es plus 65 Prozent, bei tieferen Abschlüssen weniger als 40 Prozent. Diese Zahlen enthalten auch den Einfluss der Konjunktur. Bei Softwareentwicklerinnen und Softwareentwicklern hat sich die Zahl der Arbeitslosen fast vervierfacht, bei Marketingfachleuten und Maschinenbauingenieuren mehr als verdoppelt. Überraschend ist der Blick aufs Alter: Der Effekt ist bei den 18- bis 34-Jährigen ähnlich gross wie bei den 35- bis 49-Jährigen und bei den über 50-Jährigen etwa halb so gross. Rund zwei Drittel des zusätzlichen Anstiegs entstehen, weil mehr Menschen ihre Stelle verlieren. Der Rest erklärt sich vor allem damit, dass Betroffene schwerer wieder eine Stelle finden."
+        },
+        {
+          "h": "Wo die Aussagekraft endet",
+          "p": "Das Papier ist eine vorläufige Fassung und noch nicht unabhängig begutachtet. Der Wert von 0,8 Prozentpunkten beruht auf der Annahme, dass KI in Branchen, die sie nicht einsetzen, keine Wirkung hat. Einzelne Schätzungen sind laut den Autoren ungenau. Das Papier zeigt zudem nicht, welche Firma wegen KI Stellen gestrichen hat, sondern ein statistisches Muster zwischen Berufen. Auch die KOF selbst formuliert in ihrer neuen Prognose vorsichtiger: Generative KI dürfte einen Teil des Anstiegs der letzten Jahre erklären. Gut dokumentiert ist dagegen, dass sich die Technologie rasch verbreitet: Laut den in der Studie verwendeten KOF-Umfragen nutzte 2023 etwa ein Zehntel der Firmen KI, 2025 war es rund ein Drittel."
+        },
+        {
+          "h": "KOF-Prognose 2027: mehr Stellen, langsame Entspannung",
+          "p": "Die heute veröffentlichte Winterprognose der KOF zeichnet ein freundlicheres Gesamtbild. Die Wirtschaft soll 2027 um 1,9 Prozent wachsen (ohne Sportgrossanlässe), die Beschäftigung in Vollzeitstellen um 1,0 Prozent. Die Arbeitslosenquote sinkt nach dieser Prognose von 3,1 Prozent im Jahr 2026 auf 3,0 Prozent und 2028 auf 2,9 Prozent. Der Stellenaufbau ist aber ungleich verteilt: In der Branche Information und Kommunikation lag die Beschäftigung zuletzt 2,5 Prozent tiefer als ein Jahr zuvor, im Gesundheits- und Sozialwesen wuchs sie. Für die Löhne erwartet die KOF 2027 nominal 1,2 Prozent mehr. Nach Abzug der Teuerung von 0,9 Prozent bliebe ein kleines Reallohnplus von 0,3 Prozent, nach minus 0,2 Prozent im Jahr 2026. Die KOF warnt allerdings selbst, dass ihre Lohnprognose zu optimistisch sein könnte."
+        }
+      ],
+      "takeaways": [
+        "Personalplanung nach Aufgaben statt nach Stellen machen: Welche Tätigkeiten in IT, Marketing, Engineering, Kommunikation und Administration verändern sich durch KI in den nächsten 12 bis 24 Monaten, und welche kommen neu dazu?",
+        "Vor einem Abbau interne Wechsel und Umschulung prüfen. Das Angebot sollte allen Altersgruppen offenstehen, denn laut Studie sind 35- bis 49-Jährige ähnlich betroffen wie Jüngere.",
+        "Wer Stellen wegen KI streicht, hält dieselben Regeln ein wie bei jedem Abbau. Ab den Schwellenwerten von Art. 335d OR (z.B. 10 Kündigungen innert 30 Tagen in Betrieben mit 21 bis 99 Angestellten) braucht es ein Konsultationsverfahren, bevor entschieden wird.",
+        "Rekrutierungschance nutzen: Bei Fachleuten aus Software, Marketing und Engineering ist das Angebot grösser als noch vor vier Jahren. Anforderungsprofile und Lohnbänder entsprechend überprüfen."
+      ],
+      "refs": [
+        "Art. 335d bis 335g OR (Massenentlassung)",
+        "URPP Equality of Opportunity Discussion Paper Nr. 105"
+      ],
+      "see_also": [
+        "arbeitslosenquote-november-2026",
+        "fachkraeftemangel-index-2026-zwei-berufsgruppen",
+        "massenentlassung-schritt-fuer-schritt"
+      ],
+      "sources": [
+        {
+          "label": "Universität Zürich / KOF: Generative AI and Unemployment, Discussion Paper Nr. 105, Dezember 2026 (PDF, Englisch)",
+          "url": "https://www.urpp-equality.uzh.ch/dam/jcr:c3eb31e1-95cf-40d9-91d2-8b696fcb51a9/105_DEKMS-Unemployment.pdf"
+        },
+        {
+          "label": "KOF: Konjunkturbericht Winter 2026, 16.12.2026 (PDF)",
+          "url": "https://ethz.ch/content/dam/ethz/special-interest/dual/kof-dam/documents/Medienmitteilungen/Prognosen/2026/Konjunkturbericht_Winter_2026.pdf"
+        },
+        {
+          "label": "KOF: Economic Forecast Winter 2026, Medienmitteilung, 16.12.2026 (Englisch)",
+          "url": "https://kof.ethz.ch/en/news-and-events/media/press-releases/2026/12/economic-forecast.html"
+        },
+        {
+          "label": "cash.ch / AWP: KI treibt Arbeitslosigkeit in der Schweiz hoch, 15.12.2026",
+          "url": "https://www.cash.ch/news/studie-ki-treibt-arbeitslosigkeit-in-der-schweiz-hoch-992962"
+        },
+        {
+          "label": "nau.ch / Keystone-SDA: Künstliche Intelligenz und Arbeitslosigkeit, 15.12.2026",
+          "url": "https://www.nau.ch/news/wirtschaft/kunstliche-intelligenz-treibt-arbeitslosigkeit-in-der-schweiz-hoch-67215497"
+        },
+        {
+          "label": "cash.ch / AWP: KOF wird optimistischer, 16.12.2026",
+          "url": "https://www.cash.ch/news/kof-wird-optimistischer-aber-es-gibt-wermutstropfen-993251"
+        }
+      ]
+    },
+    {
+      "id": "4a-448-2025-fristlose-kuendigung-vaterschaftsurlaub-absenz",
+      "published": "2026-12-16",
+      "date": "2026-11-03",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Fristlose Kündigung",
+        "Kündigung",
+        "Vaterschaft",
+        "Verwarnung",
+        "Bundesgericht"
+      ],
+      "title": "BGer 4A_448/2025: Fristlose Kündigung kurz nach der Geburt, Einsatz um 22.44 Uhr war zu spät angekündigt",
+      "seo_title": "BGer 4A_448/2025: Fristlose nach Absenz ungerechtfertigt",
+      "teaser": "Am Freitagabend um 22.44 Uhr erfährt ein frischgebackener Vater, dass er am Samstag arbeiten soll. Er erscheint nicht und wird fristlos entlassen. Das kostet die Firma rund CHF 26'000. Der Fall zeigt vier typische Fehler: kurzfristiger Dienstplan, vage Verwarnung, schwache Gründe und offene Urlaubsfragen.",
+      "summary": "Das Bundesgericht hat am 3. November 2026 die Beschwerde einer Waadtländer Firma abgewiesen. Sie hatte einen Angestellten acht Tage nach der Geburt seiner Tochter fristlos entlassen, weil er an zwei Samstagen fehlte, einen Notfallschlüssel nicht hinterlegt hatte und zuvor zweimal verwarnt worden war. Die Gerichte hielten keinen dieser Gründe für schwer genug, auch eine verbotene Nebentätigkeit nicht. Die Firma schuldet CHF 25'968 brutto für den Lohn bis zum Ende der Kündigungsfrist und nicht bezogene Ferien.",
+      "sections": [
+        {
+          "h": "Der Fall: Vaterschaftsurlaub «mal schauen»",
+          "p": "Der Mann arbeitete seit Ende 2021 für eine Firma für Gebäudereinigung und Personalvermittlung. Im Dezember 2022 wünschte er auf dem Ferienformular zwei Wochen Vaterschaftsurlaub ab der Geburt, die für Mitte April 2023 erwartet wurde. Die Firma notierte dazu sinngemäss, man werde sehen, er solle einen Monat vorher Bescheid geben. Das Kind kam am 7. April zur Welt, eine Woche früher. Am Tag danach bat er erneut um den Urlaub, arbeitete dann aber vom 10. bis 14. April. Am Freitag, 14. April, schrieb ihm der Vorgesetzte um 22.44 Uhr, er müsse am Samstag einen Kollegen vertreten, wie im Kalender vermerkt. Der Mann antwortete noch in der Nacht, er habe davon nichts gewusst und keinen Zugriff auf den Kalender. Am Samstag erschien er nicht zum Dienst und wurde fristlos entlassen."
+        },
+        {
+          "h": "Warum die Gründe nicht reichten",
+          "p": "Für den Einsatz an den beiden Samstagen konnte die Firma nicht beweisen, dass der Angestellte rechtzeitig informiert war oder den Dienstplan einsehen konnte. Es wäre ihre Sache gewesen, die Vertretung früh genug zu organisieren. Den nicht hinterlegten Notfallschlüssel werteten die Gerichte als einmaliges Versehen; der Vorgesetzte hatte ein Doppel. Auch die zwei Verwarnungen halfen nicht: Die erste war so vage formuliert, dass nicht klar war, was der Angestellte falsch gemacht haben soll. Die zweite betraf unter anderem eine nicht umgeleitete Telefonlinie, also etwas anderes. Damit fehlte die Wiederholung, die weniger schwere Verfehlungen erst zu einem wichtigen Grund machen kann."
+        },
+        {
+          "h": "Auch die verbotene Nebentätigkeit trug die Fristlose nicht",
+          "p": "Vor Gericht berief sich die Firma zusätzlich auf eine Visitenkarte, die auf Arbeit für Dritte hinwies. Der Vertrag verbot eine solche Nebentätigkeit. Trotzdem genügte das nicht: Es war nicht erwiesen, dass der Angestellte dafür Arbeitszeit oder Mittel der Firma brauchte. Im Kündigungsschreiben stand dieser Grund zudem nicht, der Mann hatte keine besondere Verantwortung, und die ordentliche Kündigungsfrist dauerte nur zwei Monate. So lange hätte die Firma die Anstellung weiterführen können. Das Bundesgericht überprüft solche Ermessensentscheide nur zurückhaltend und sah keinen Grund einzugreifen. Zu den zugesprochenen CHF 25'968 kommen für die Firma CHF 1'000 Gerichtskosten und CHF 2'500 Parteientschädigung allein für das Verfahren vor Bundesgericht."
+        },
+        {
+          "h": "Vaterschaftsurlaub richtig planen",
+          "p": "Über den Anspruch auf den Vaterschaftsurlaub selbst musste das Bundesgericht nicht entscheiden. Der Fall zeigt aber, wie eine offene Antwort zum Problem wird. Der Urlaub von zwei Wochen ist ein gesetzlicher Anspruch (Art. 329g OR). Er kann innert sechs Monaten nach der Geburt am Stück oder tageweise bezogen werden; über den Zeitpunkt sollte man sich früh absprechen, samt einem Plan für eine zu frühe Geburt. Eine Sperrfrist wie bei der Mutterschaft gibt es für den anderen Elternteil im Normalfall nicht. Kündigt aber der Arbeitgeber ordentlich, verlängert sich die Kündigungsfrist um die noch nicht bezogenen Urlaubstage (Art. 335c Abs. 3 OR)."
+        }
+      ],
+      "takeaways": [
+        "Einsatzpläne so bekannt geben, dass sich der Empfang belegen lässt, und allen Betroffenen Zugriff geben. Eine Nachricht am späten Vorabend ist keine Grundlage für eine fristlose Kündigung.",
+        "Verwarnungen konkret schreiben: Datum, Vorfall, verletzte Pflicht, erwartetes Verhalten und Folge bei Wiederholung. Eine frühere Verwarnung zählt vor allem, wenn sie dasselbe Fehlverhalten betrifft.",
+        "Gesuche um Vaterschaftsurlaub schriftlich bestätigen und regeln, was bei einer früheren Geburt gilt und wer vertritt.",
+        "Bei kurzer Kündigungsfrist ist die ordentliche Kündigung meist der sichere Weg. Je kürzer die Frist, desto eher ist es zumutbar, sie abzuwarten."
+      ],
+      "refs": [
+        "BGer 4A_448/2025 vom 3.11.2026",
+        "Art. 337 OR",
+        "Art. 321a OR",
+        "Art. 329g OR",
+        "Art. 335c Abs. 3 OR",
+        "BGE 142 III 579",
+        "BGE 137 III 303"
+      ],
+      "see_also": [
+        "4a-444-2026-fristlose-kuendigung-handywurf-vorgesetzter",
+        "4a-56-2026-fristlose-kuendigung-nachschieben-gruende",
+        "kuendigung-schlechte-leistung-arbeitgeber"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht, Urteil 4A_448/2025 vom 3.11.2026 (Französisch)",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F03-11-2026-4A_448-2025"
+        },
+        {
+          "label": "entscheidsuche.ch: 4A_448/2025 (Volltext)",
+          "url": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-448-2025_2026-11-03.html"
+        },
+        {
+          "label": "Fedlex: Obligationenrecht (Art. 329g, 335c und 337 OR)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+        }
+      ]
+    },
+    {
+      "id": "4a-193-2026-arbeitsunfall-haftung-arbeitgeber-kontrolle",
+      "published": "2026-12-16",
+      "date": "2026-10-12",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Unfall",
+        "Arbeitssicherheit",
+        "Fürsorgepflicht",
+        "Haftung",
+        "Bundesgericht"
+      ],
+      "title": "BGer 4A_193/2026: Arbeitsunfall, Arbeitgeber muss nicht jeden Einsatz überwachen",
+      "seo_title": "BGer 4A_193/2026: Haftung des Arbeitgebers bei Arbeitsunfall",
+      "teaser": "Ein erfahrener Monteur stürzt beim Fällen eines Baums ab und ist seither arbeitsunfähig. Seine Klage gegen den Arbeitgeber scheitert vor Bundesgericht, obwohl die Firma ihn zu wenig kontrolliert hatte. Entscheidend waren die dokumentierten Kurse und die Frage, ob eine Kontrolle den Unfall verhindert hätte.",
+      "summary": "Das Bundesgericht hat am 12. Oktober 2026 die Klage eines schwer verunfallten Angestellten gegen seinen Arbeitgeber endgültig abgewiesen. Der Mann hatte sich 2017 beim Baumschnitt nur mit einem statt zwei Seilen gesichert und das Seil versehentlich mit der Motorsäge durchtrennt. Der Arbeitgeber schuldet eine minimale, aber keine engmaschige Überwachung. Eine Stichprobe hätte den Unfall nur verhindert, wenn sie gerade an jenem Tag stattgefunden hätte, deshalb fehlte der Zusammenhang zwischen Versäumnis und Unfall.",
+      "sections": [
+        {
+          "h": "Der Fall: ein Seil statt zwei",
+          "p": "Der Angestellte arbeitete seit 1999 für die Firma oder ihre Vorgängerinnen und war auf Freileitungen spezialisiert. Am 23. November 2017 sägte er an einem Baum in der Nähe von Stromleitungen. Dabei durchtrennte er mit der Motorsäge sein einziges Sicherungsseil und stürzte ab. Er erlitt schwerste Kopfverletzungen und ist seither arbeits- und urteilsunfähig. Vorgeschrieben war eine doppelte Sicherung; nach Ansicht der Gerichte hätte ein zweites Seil den Sturz sehr wahrscheinlich verhindert. Vor Gericht verlangte er unter anderem eine Genugtuung von CHF 121'440 sowie Ersatz für Haushalt- und Pflegekosten. Die Verfahren drehten sich bis zuletzt nur um die Frage, ob der Arbeitgeber überhaupt haftet."
+        },
+        {
+          "h": "Ausbildung und Ausrüstung waren in Ordnung",
+          "p": "Der Arbeitgeber muss die Gesundheit seiner Leute schützen und die nötigen und zumutbaren Massnahmen treffen (Art. 328 Abs. 2 OR, Art. 82 UVG). Dazu gehört die Instruktion bei der Anstellung und bei wichtigen Änderungen; sie ist bei Bedarf zu wiederholen (Art. 6 VUV). Hier konnte die Firma mehrere Kurse belegen, unter anderem fünf Tage Motorsäge im Jahr 2006, fünf Tage Höhenarbeit 2014 und eine Auffrischung 2016. Der Mann hatte im Unfalljahr sogar selbst einen Vortrag über Schutzausrüstung gehalten. Dass er die Regel mit den zwei Seilen kannte, ergab sich auch aus seiner eigenen Rechtsschrift: Dort war vom Vergessen des zweiten Seils die Rede. Eine erneute Instruktion vor jedem Einsatz verlangen die Richtlinien nach Ansicht des Gerichts nicht. Auch das Seil entsprach dem Merkblatt der Suva; absoluten Schnittschutz schreibt dieses nicht vor."
+        },
+        {
+          "h": "Zu wenig kontrolliert, trotzdem keine Haftung",
+          "p": "Heikel war für die Firma die Aufsicht. Das Bündner Kantonsgericht hatte schon 2024 festgehalten, dass sie ihre Pflicht zur Überwachung verletzt hatte. Wer aber Schadenersatz will, muss auch zeigen, dass der Unfall bei richtigem Verhalten mit überwiegender Wahrscheinlichkeit ausgeblieben wäre. Daran scheiterte die Klage: Der Mann hielt sich sonst an die Sicherheitsregeln, das fehlende Seil war eine Ausnahme. Eine Kontrolle hätte also nur geholfen, wenn sie genau am Unfalltag stattgefunden hätte. Jeden Einsatz eng zu überwachen, verlangt das Gesetz nicht. Das Bundesgericht wies die Beschwerde ab und auferlegte dem Kläger CHF 15'500 Gerichtskosten und CHF 17'500 Parteientschädigung."
+        },
+        {
+          "h": "Kein Freipass für Arbeitgeber",
+          "p": "Das Urteil hängt stark vom Einzelfall ab. Hätte der Mann die Regeln regelmässig missachtet, wäre eine Stichprobe vielleicht aufgefallen, und der Zusammenhang hätte anders beurteilt werden können. Dasselbe gilt für neue, schlecht ausgebildete oder temporäre Mitarbeitende, bei denen Instruktion und Aufsicht strenger geprüft werden dürften. Unabhängig von einer Klage können Verstösse gegen Sicherheitsvorschriften zudem Folgen bei der Suva, bei den Behörden oder im Strafrecht haben. Für die Firma dauerte das Verfahren vom Unfall bis zum Urteil fast neun Jahre. Dass sie Kurse und Inhalte aus mehr als zehn Jahren vorlegen konnte, war dabei zentral."
+        }
+      ],
+      "takeaways": [
+        "Sicherheitskurse lückenlos dokumentieren: Datum, Dauer, Inhalt, Teilnehmende und Auffrischungen. Diese Nachweise lange aufbewahren, denn Prozesse nach schweren Unfällen können viele Jahre dauern.",
+        "Regelmässige Stichproben vor Ort einplanen und kurz protokollieren (Datum, Ort, beobachtete Arbeit, Mängel, Massnahmen). Ganz ohne Kontrolle verletzt der Arbeitgeber seine Pflicht.",
+        "Werden Schutzregeln wiederholt missachtet, sofort eingreifen, nachschulen und verwarnen. Wer Verstösse duldet, erhöht sein Haftungsrisiko deutlich.",
+        "Stellenbeschriebe und Verträge aktuell halten: Im beurteilten Fall war der Vertrag 16 Jahre alt, und der Stellenbeschrieb stammte aus der Zeit nach dem Unfall."
+      ],
+      "refs": [
+        "BGer 4A_193/2026 vom 12.10.2026",
+        "Art. 328 Abs. 2 OR",
+        "Art. 82 UVG",
+        "Art. 6 VUV",
+        "Art. 8 VUV"
+      ],
+      "see_also": [
+        "4a-31-2026-rachekuendigung-sicherheitsmaengel"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht, Urteil 4A_193/2026 vom 12.10.2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F12-10-2026-4A_193-2026"
+        },
+        {
+          "label": "entscheidsuche.ch: 4A_193/2026 (Volltext)",
+          "url": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-193-2026_2026-10-12.html"
+        },
+        {
+          "label": "CaseLaw.info: Übersicht neuer Bundesgerichtsurteile",
+          "url": "https://caselaw.info/bger/news/"
+        }
+      ]
+    },
+    {
       "id": "kuendigung-schlechte-leistung-arbeitgeber",
       "type": "hintergrund",
       "published": "2026-12-16",
@@ -264,7 +475,6 @@
       "published": "2026-12-16",
       "date": "2026-12-15",
       "category": "gesetze",
-      "featured": true,
       "tags": [
         "Arbeitszeiterfassung",
         "Arbeitszeit",
@@ -1328,7 +1538,8 @@
         "BGE 136 III 278"
       ],
       "see_also": [
-        "4a-56-2026-fristlose-kuendigung-nachschieben-gruende"
+        "4a-56-2026-fristlose-kuendigung-nachschieben-gruende",
+        "4a-448-2025-fristlose-kuendigung-vaterschaftsurlaub-absenz"
       ],
       "sources": [
         {
@@ -3179,7 +3390,8 @@
         }
       ],
       "see_also": [
-        "fachkraeftemangel-index-2026-zwei-berufsgruppen"
+        "fachkraeftemangel-index-2026-zwei-berufsgruppen",
+        "ki-arbeitslosigkeit-schweiz-studie-kof-prognose-2027"
       ]
     },
     {
@@ -4828,7 +5040,8 @@
       ],
       "seo_title": "BGer 4A_31/2026: Rachekündigung nach Sicherheitshinweis?",
       "see_also": [
-        "obergericht-zh-la260001-rachekuendigung-spesen"
+        "obergericht-zh-la260001-rachekuendigung-spesen",
+        "4a-193-2026-arbeitsunfall-haftung-arbeitgeber-kontrolle"
       ]
     },
     {
