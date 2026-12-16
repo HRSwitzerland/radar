@@ -613,8 +613,9 @@ def tag_label(k):
 
 def meta(a, up, long=False, rt=True, tag_link=True):
     eff = f'<span class="eff">gilt ab {d_short(a["effective"])}</span>' if a.get("effective") else ""
-    when = d_long(a["published"]) if long else d_short(a["published"])
-    rts = f'<span class="dot-sep">{reading_time(a)} Min. Lesezeit</span>' if rt else ""
+    when = (f'<span class="d-long">{d_long(a["published"])}</span><span class="d-short">{d_short(a["published"])}</span>'
+            if long else d_short(a["published"]))
+    rts = f'<span class="dot-sep">{reading_time(a)} Min.<span class="rt-word"> Lesezeit</span></span>' if rt else ""
     bg = '<span class="bg-badge">Hintergrund</span>' if a.get("type") == "hintergrund" else ""
     alert = '<span class="alert-badge">Eilmeldung</span>' if a.get("alert") else ""
     t = tag(a["category"], up) if tag_link else tag_label(a["category"])
