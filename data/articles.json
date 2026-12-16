@@ -12,6 +12,129 @@
   "updated": "2026-12-16",
   "articles": [
     {
+      "id": "obergericht-zh-ra260009-lohnforderung-substanziierung",
+      "published": "2026-12-16",
+      "date": "2026-07-27",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Lohnforderung",
+        "Arbeitsgericht",
+        "Spesen",
+        "Beweislast",
+        "Obergericht Zürich"
+      ],
+      "title": "Lohnforderung vor Gericht: 2'000 Seiten Belege reichen nicht (Obergericht ZH RA260009)",
+      "seo_title": "Lohnforderung: 2'000 Seiten Belege reichen nicht (RA260009)",
+      "teaser": "Ein Bauarbeiter verlangte Mittagsentschädigungen für 581 Arbeitstage und legte rund 2'000 Seiten Unterlagen vor. Das Obergericht Zürich weist ihn ab, weil er nicht erklärte, für welche Tage der Anspruch warum bestand. Was Arbeitgeber daraus für Lohnklagen und die eigene Dokumentation mitnehmen.",
+      "summary": "Wer vor Gericht Lohnbestandteile für viele einzelne Tage einklagt, muss für jeden Tag oder für klar abgegrenzte Gruppen gleichartiger Tage darlegen, weshalb der Anspruch besteht. Ein Stapel Beilagen ersetzt diese Erklärung nicht, auch nicht im vereinfachten Verfahren für kleinere Streitwerte. Das hat das Obergericht Zürich am 27. Juli 2026 entschieden. Für Arbeitgeber ist das eine wichtige Verteidigungslinie, aber kein Grund, Zulagen unklar abzurechnen.",
+      "sections": [
+        {
+          "h": "Der Fall: CHF 16 pro Tag, 581 Tage",
+          "p": "Ein Mitarbeiter eines Bauunternehmens arbeitete von 2018 bis 2024 im Vollpensum auf wechselnden Baustellen. Pro vollem Arbeitstag standen ihm CHF 16 Mittagsentschädigung zu, sofern die Voraussetzungen des Landesmantelvertrags im Bauhauptgewerbe erfüllt waren. Massgebend ist unter anderem, ob der Betrieb eine Verpflegung anbietet und ob jemand über Mittag nach Hause kann. Nach dem Austritt klagte er CHF 9'296 ein, zunächst ohne Anwalt. Das Arbeitsgericht Andelfingen wies die Klage im Dezember 2025 ab. Vor Obergericht verlangte er noch CHF 5'968, weil ein Teil der Forderung verjährt war, und unterlag erneut."
+        },
+        {
+          "h": "Beilagen ersetzen keine Erklärung",
+          "p": "Der Mann hatte eine nach Monaten gegliederte Tabelle und rund 2'000 Seiten Arbeitsrapporte und Lohnabrechnungen eingereicht. Das genügte nicht: Das Gericht muss sich den Sachverhalt nicht selbst aus einem Aktenberg zusammensuchen. Der Kläger hätte für jeden Tag darlegen müssen, dass es keine betriebliche Verpflegung gab und die weiteren Voraussetzungen erfüllt waren. Gleichartige Tage darf man zusammenfassen, aber nur, wenn klar ist, welche Aussage für welche Tage gilt. Bei Baustellen mit unterschiedlichen Fahrzeiten fehlte diese Zuordnung. Dass der Aufwand gross und der Streitwert klein ist, ändert daran nichts."
+        },
+        {
+          "h": "Soziale Untersuchungsmaxime hat Grenzen",
+          "p": "In arbeitsrechtlichen Verfahren bis CHF 30'000 stellt das Gericht den Sachverhalt von Amtes wegen fest (Art. 247 Abs. 2 ZPO) und hilft Laien mit Fragen. Das hatte die erste Instanz getan: Sie wies auf die Lücken hin und setzte Nachfristen. Nach Tatsachen forschen muss das Gericht aber nicht, und die Anforderungen an die Begründung sind gleich hoch wie im ordentlichen Verfahren. Auch die Dokumentationspflichten des Arbeitgebers halfen dem Kläger nicht. Um Beweise geht es erst, wenn der Anspruch genügend begründet ist. Dass eine Zulage nicht bezahlt wurde, lasse sich zudem mit den Lohnabrechnungen ohne Weiteres zeigen."
+        },
+        {
+          "h": "Was das für Arbeitgeber heisst",
+          "p": "Für die Verteidigung zählt der frühe, konkrete Hinweis. Das beklagte Unternehmen hatte ausdrücklich geltend gemacht, dass die Forderung ungenügend begründet sei. Es soll auch vorgebracht haben, die Zulage sei mit einer Reisepauschale abgegolten; ob das zutrifft, musste das Gericht nicht klären. Verlassen sollte man sich darauf nicht. Mit einer sauberen Liste, etwa «Baustelle A, 12. März bis 30. April, keine Kantine, Heimfahrt über Mittag nicht möglich», hätte der Fall anders ausgehen können. Gerichtskosten gab es in diesem Verfahren keine, und auch eine Parteientschädigung wurde nicht zugesprochen. Der eigene Aufwand bleibt also selbst bei einem Sieg am Betrieb hängen."
+        }
+      ],
+      "takeaways": [
+        "Bei Sammelforderungen nach dem Austritt (Zulagen, Spesen, Überstunden) zuerst eine Aufstellung nach Tag, Ort und Grund verlangen, bevor verhandelt oder bezahlt wird.",
+        "Im Prozess früh und konkret bestreiten: festhalten, welche Angaben fehlen, statt die Forderung nur pauschal abzulehnen.",
+        "Zulagen in der Lohnabrechnung einzeln ausweisen. Deckt eine Pauschale mehrere Ansprüche ab, gehört das in den Vertrag oder ins Spesenreglement, im Einklang mit dem GAV.",
+        "Pro Baustelle oder Einsatzort festhalten, ob Verpflegung vorhanden ist und welche Zulage gilt. Und die Verjährung prüfen: Im Fall waren die Zulagen bis Mitte November 2019 nicht mehr durchsetzbar."
+      ],
+      "refs": [
+        "Obergericht ZH RA260009",
+        "Art. 8 ZGB",
+        "Art. 128 Ziff. 3 OR",
+        "Art. 247 Abs. 2 ZPO",
+        "Art. 60 Abs. 2 LMV"
+      ],
+      "see_also": [
+        "obergericht-zh-la260001-rachekuendigung-spesen",
+        "8c-305-2026-kurzarbeit-arbeitszeiterfassung-rueckforderung"
+      ],
+      "sources": [
+        {
+          "label": "Obergericht des Kantons Zürich: Urteil RA260009 vom 27.7.2026 (PDF)",
+          "url": "https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/RA260009-O2.pdf"
+        },
+        {
+          "label": "Arbeitsrecht-Aktuell: Auch 2'000 Seiten Beweismittel können ungenügend sein (3.12.2026)",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/12/03/arbeitsrechtliche-forderungen-auch-2000-seiten-beweismittel-koennen-ungenuegend-sein/"
+        }
+      ]
+    },
+    {
+      "id": "4a-129-2025-mitarbeiteraktien-geldleistung",
+      "published": "2026-12-16",
+      "date": "2026-10-29",
+      "category": "lohn",
+      "tags": [
+        "Mitarbeiterbeteiligung",
+        "Mitarbeiteraktien",
+        "Bonus",
+        "Bundesgericht",
+        "Austritt"
+      ],
+      "title": "BGer 4A_129/2025: Aktien nicht geliefert, Firma schuldet Ex-Finanzchef CHF 2 Millionen",
+      "seo_title": "BGer 4A_129/2025: Mitarbeiteraktien werden zu Geld",
+      "teaser": "Kann eine Firma zugesprochene Mitarbeiteraktien nach einem Aktiensplit nicht mehr liefern, wird daraus eine Geldforderung. Das Bundesgericht klärt, welcher Kurs zählt. Für HR ist der zwölf Jahre lange Streit ein Anlass, Beteiligungspläne und Austrittsregeln zu prüfen.",
+      "summary": "Ein 2014 entlassener Finanzdirektor hatte sich vor Gericht Aktien aus zwei Beteiligungsplänen erstritten. Nach einem Aktiensplit gab es die Titel in dieser Form nicht mehr. Das Bundesgericht bestätigt mit Urteil vom 29. Oktober 2026, dass er stattdessen Geld erhält: CHF 2'021'800 plus Zins. Für die Bewertung zählt der Zeitpunkt, in dem die Aktien laut Urteil hätten geliefert werden müssen.",
+      "sections": [
+        {
+          "h": "Zwölf Jahre Streit um zwei Beteiligungspläne",
+          "p": "Der Mann arbeitete ab 2007 für eine Tochtergesellschaft, zuletzt als Finanzdirektor, und wurde Ende September 2014 entlassen. Danach stritt er mit der Muttergesellschaft über Optionen aus den Plänen 2010/2011 und 2012. Die Waadtländer Gerichte sprachen ihm 3'500 Aktien zu CHF 19 und 30'000 Aktien zu CHF 28 zu. Im März 2022 trat das Bundesgericht auf die Beschwerde der Firma nicht ein, damit war das Urteil rechtskräftig. Inzwischen hatte die Firma ihre Aktien aber im Verhältnis 1 zu 5 gesplittet. Sie lieferte 3'500 neue Aktien, also nur einen Fünftel der ersten Tranche."
+        },
+        {
+          "h": "Aus Aktien wird Geld: So wurde gerechnet",
+          "p": "Lässt sich ein Urteil auf eine Sachleistung nicht mehr vollstrecken, kann die berechtigte Person eine Umwandlung in Geld verlangen (Art. 345 Abs. 1 lit. b ZPO). Nach dem Split entsprachen die 33'500 alten Aktien 167'500 neuen; abzüglich der 3'500 gelieferten blieben 164'000. Zum Kurs von CHF 17.45 ergibt das CHF 2'861'800. Davon geht der noch geschuldete Ausübungspreis von CHF 840'000 ab, es bleiben CHF 2'021'800. Dazu kommen 5 Prozent Zins, je nach Tranche ab Juli 2022 oder September 2023."
+        },
+        {
+          "h": "Welcher Kurs zählt",
+          "p": "Bei Aktien entscheidet der Stichtag über sehr viel Geld. Das Bundesgericht hält fest: Massgebend ist der Wert im Zeitpunkt, in dem die Leistung laut Urteil hätte erbracht werden müssen, hier also mit der Rechtskraft im März 2022. Die Vorinstanz hatte auf spätere Daten abgestellt, im Ergebnis blieb es aber beim gleichen Betrag. Nicht durchgedrungen ist die Firma auch mit dem Einwand, der Ausübungspreis sei nicht korrekt sichergestellt: Die Hinterlegung bei einem Notar genügt. Die Beschwerde wurde abgewiesen, soweit darauf einzutreten war. Für das Verfahren vor Bundesgericht zahlt die Firma CHF 17'500 Gerichtskosten und CHF 19'500 Parteientschädigung."
+        },
+        {
+          "h": "Was HR und Compensation daraus lernen",
+          "p": "Das Urteil betrifft die Vollstreckung, der Auslöser liegt aber früher: bei der Frage, was Mitarbeitenden aus einem Beteiligungsplan nach dem Austritt zusteht. Solche Pläne werden oft von der Muttergesellschaft erlassen, während HR der Tochter den Austritt abwickelt. Genau an dieser Schnittstelle gehen Ansprüche vergessen. Ein einfaches Beispiel: Jemand hat 1'000 Optionen zu CHF 20, der Kurs steht bei CHF 35. Wird das beim Austritt geklärt, geht es um CHF 15'000. Bleibt es offen, trägt die Firma das Risiko von Kursverlauf, Zinsen und Prozesskosten mit."
+        }
+      ],
+      "takeaways": [
+        "Beteiligungspläne auf klare Regeln prüfen: Was verfällt bei welcher Art von Austritt, bis wann kann ausgeübt werden, und was gilt bei Split, Fusion oder Dekotierung?",
+        "Eine Klausel vorsehen, wonach die Firma statt Aktien auch Geld leisten darf, mit festem Stichtag für den Kurs.",
+        "Austritts-Checkliste ergänzen: offene Optionen und Aktien bei der Muttergesellschaft abfragen, Saldo schriftlich bestätigen und in einer Aufhebungsvereinbarung ausdrücklich regeln.",
+        "Vor einem Aktiensplit mit Finanzen und Legal klären, ob noch Aktien aus Plänen oder Gerichtsverfahren geschuldet sind. Nach einem rechtskräftigen Urteil rasch und vollständig liefern."
+      ],
+      "refs": [
+        "4A_129/2025",
+        "4A_467/2019",
+        "Art. 341 ZPO",
+        "Art. 342 ZPO",
+        "Art. 345 Abs. 1 lit. b ZPO"
+      ],
+      "see_also": [
+        "bonus-gratifikation-lohn-bger-praxis"
+      ],
+      "sources": [
+        {
+          "label": "entscheidsuche.ch: Urteil 4A_129/2025 vom 29.10.2026 im Volltext (französisch)",
+          "url": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-129-2025_2026-10-29.html"
+        },
+        {
+          "label": "Arbeitsrecht-Aktuell: Mitarbeiteroptionen, wenn die Aktienlieferung unmöglich wird (6.12.2026)",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/12/06/mitarbeiteroptionen-wenn-die-aktienlieferung-unmoeglich-wird/"
+        }
+      ]
+    },
+    {
       "id": "arbeitszeiterfassung-kader-120000-staenderat-nein",
       "published": "2026-12-16",
       "date": "2026-12-15",
