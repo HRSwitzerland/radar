@@ -9,8 +9,159 @@
     "support_url": "https://buymeacoffee.com/hrradar",
     "goatcounter": "hrradar"
   },
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "articles": [
+    {
+      "id": "arbeitszeiterfassung-kader-120000-staenderat-nein",
+      "published": "2026-12-16",
+      "date": "2026-12-15",
+      "category": "gesetze",
+      "featured": true,
+      "tags": [
+        "Arbeitszeiterfassung",
+        "Arbeitszeit",
+        "Arbeitsgesetz",
+        "Kader",
+        "Parlament"
+      ],
+      "title": "Arbeitszeiterfassung: Ständerat lehnt Ausnahme für Löhne ab CHF 120'000 ab",
+      "seo_title": "Arbeitszeiterfassung Kader: Keine Ausnahme ab CHF 120'000",
+      "teaser": "Gutverdienende bleiben dem Arbeitsgesetz unterstellt: Der Ständerat hat die Motion 24.3779 am 15. Dezember abgelehnt, sie ist damit vom Tisch. Firmen haben trotzdem Spielraum. Drei Wege, die heute schon gelten, und woran sie in der Praxis scheitern.",
+      "summary": "Der Ständerat hat eine Motion abgelehnt, die Angestellte ab CHF 120'000 Jahreslohn weitgehend von den Arbeits- und Ruhezeitregeln ausnehmen wollte. Der Nationalrat hatte ihr im April noch deutlich zugestimmt, mit dem Nein der kleinen Kammer ist sie erledigt. Ein hoher Lohn allein befreit also weiterhin niemanden von der Zeiterfassung. Für Kader und Fachleute mit viel Zeitautonomie gibt es aber schon heute Erleichterungen, und in Betrieben mit weniger als 50 Angestellten genügt dafür eine schriftliche Vereinbarung mit der einzelnen Person.",
+      "sections": [
+        {
+          "h": "Was der Ständerat entschieden hat",
+          "p": "Die Motion aus den Reihen der Grünliberalen wollte die Arbeits- und Ruhezeitbestimmungen für Angestellte mit einem Jahreslohn ab CHF 120'000 weitgehend lockern. Der Nationalrat nahm sie am 27. April 2026 mit 129 zu 59 Stimmen bei 3 Enthaltungen an, und auch die Wirtschaftskommission des Ständerats empfahl ein Ja. Das Plenum folgte ihr nicht: Laut dem Fachportal Medinside fiel der Entscheid mit 26 zu 13 Stimmen bei zwei Enthaltungen. Eine Motion braucht die Zustimmung beider Räte, deshalb ist das Geschäft abgeschlossen. Nicht betroffen ist die Vorlage zum Homeoffice, welcher der Ständerat am selben Tag zugestimmt hat. Sie knüpft nicht am Lohn an, sondern an einer Homeoffice-Vereinbarung und an echter Zeitautonomie."
+        },
+        {
+          "h": "Die Argumente beider Seiten",
+          "p": "Die Befürworter argumentierten, gut bezahlte Angestellte hätten meist mehr Autonomie und Einfluss auf ihre Arbeitsbedingungen; der Schutz sei vor allem für tiefe Einkommen gedacht. Eine Lockerung würde Firmen und Mitarbeitenden nützen und den Arbeitsmarkt attraktiver machen. Die Gegner hielten dagegen, ein hoher Lohn bedeute nicht automatisch Selbstbestimmung. Als Beispiel dienten Oberärztinnen und Oberärzte, die die Lohngrenze teils erreichen, deren Einsätze aber der Dienstplan vorgibt. Auch der Bundesrat war gegen die Motion: Das geltende Recht lasse bereits viel Flexibilität zu, und der Gesundheitsschutz dürfe nicht vom Einkommen abhängen."
+        },
+        {
+          "h": "Drei Wege, die heute schon offenstehen",
+          "p": "Erstens die vereinfachte Erfassung (Art. 73b ArGV 1): Wer seine Arbeitszeit zu einem namhaften Teil selbst festlegt, erfasst nur noch die Stundenzahl pro Tag, ohne Beginn, Ende und Pausen. Eine Lohngrenze gibt es hier nicht. Nötig ist eine Vereinbarung mit der Arbeitnehmervertretung oder der Mehrheit der Belegschaft, in Betrieben mit weniger als 50 Angestellten genügt eine schriftliche Vereinbarung mit der einzelnen Person. Zweitens der volle Verzicht (Art. 73a ArGV 1): Er verlangt grosse Autonomie, mehrheitlich selbst bestimmte Arbeitszeiten, mehr als CHF 120'000 Bruttojahreslohn inklusive Boni, einen GAV, der den Verzicht vorsieht, und die schriftliche Zustimmung jeder Person. Bei Teilzeit zählt der Betrag anteilig. Drittens gilt das Gesetz nicht für höhere leitende Angestellte (Art. 3 lit. d ArG). Gemeint ist nur, wer weitreichend entscheidet oder Entscheide von grosser Tragweite massgeblich beeinflusst, nicht jede Person mit Kadertitel."
+        },
+        {
+          "h": "Ein Beispiel und die häufigsten Stolpersteine",
+          "p": "Ein Ingenieurbüro mit 35 Angestellten und ohne GAV zahlt seinen Projektleitenden CHF 130'000. Ein Verzicht auf die Erfassung scheidet aus, weil der GAV fehlt; daran hätte sich nur mit der Motion etwas ändern können. Die vereinfachte Erfassung ist dagegen möglich, wenn die Projektleitenden ihre Zeit wirklich selbst einteilen. Als Richtwert nennt das SECO mindestens einen Viertel der Arbeitszeit, blosse Gleitzeit genügt nicht. Zwei Punkte gehen oft vergessen: Nacht- und Sonntagsarbeit ist weiterhin mit Beginn und Ende zu erfassen, und bei individuellen Vereinbarungen braucht es jedes Jahr ein dokumentiertes Gespräch über die Arbeitsbelastung. Höchstarbeitszeit und Ruhezeiten gelten in beiden Varianten unverändert; erleichtert wird nur die Dokumentation."
+        }
+      ],
+      "takeaways": [
+        "Kaderverträge prüfen: Klauseln wie «Vertrauensarbeitszeit, keine Zeiterfassung» sind ohne GAV und individuelle Zustimmung auch bei hohen Löhnen nicht zulässig, ausser bei höheren leitenden Angestellten.",
+        "Liste der Funktionen mit echter Zeitautonomie erstellen und für sie die vereinfachte Erfassung prüfen. Unter 50 Angestellten geht das per Einzelvereinbarung, die auf die geltenden Arbeits- und Ruhezeiten hinweisen muss.",
+        "Das jährliche Gespräch zur Arbeitsbelastung fix mit dem Mitarbeitergespräch verbinden und schriftlich festhalten.",
+        "Wer den vollen Verzicht nutzt, hält GAV, Einzelvereinbarungen und ein Verzeichnis der betroffenen Personen mit Bruttojahreslohn für Kontrollen bereit."
+      ],
+      "refs": [
+        "Motion 24.3779",
+        "Art. 3 lit. d ArG",
+        "Art. 46 ArG",
+        "Art. 9 ArGV 1",
+        "Art. 73a ArGV 1",
+        "Art. 73b ArGV 1"
+      ],
+      "see_also": [
+        "homeoffice-regeln-arbeitsgesetz-staenderat-17-stunden-ruhezeit",
+        "8c-305-2026-kurzarbeit-arbeitszeiterfassung-rueckforderung"
+      ],
+      "sources": [
+        {
+          "label": "Medinside: Ständerat lehnt Lockerung des Arbeitsgesetzes ab (15.12.2026)",
+          "url": "https://www.medinside.ch/de/staenderat-lehnt-lockerung-des-arbeitsgesetzes-ab-20261215"
+        },
+        {
+          "label": "SP Schweiz: Stellungnahme zu den Entscheiden des Ständerats (15.12.2026)",
+          "url": "https://www.sp-ps.ch/artikel/homeoffice-staenderat-hoehlt-den-arbeitszeitschutz-aus/"
+        },
+        {
+          "label": "Nau/Keystone-SDA: Gutverdienende sollen Arbeitszeit nicht mehr erfassen müssen (27.4.2026)",
+          "url": "https://www.nau.ch/politik/bundeshaus/gutverdienende-sollen-arbeitszeit-nicht-mehr-erfassen-mussen-67122608"
+        },
+        {
+          "label": "SECO: Wegleitung zu Art. 73b ArGV 1, vereinfachte Arbeitszeiterfassung (PDF)",
+          "url": "https://www.seco.admin.ch/dam/de/sd-web/eusH7p61bF8V/ArGV1-Artikel-73b-SECO-AB-2016-DE.pdf"
+        },
+        {
+          "label": "KMU-Portal des Bundes: Arbeitszeiterfassung, Pflicht für Arbeitgebende",
+          "url": "https://www.kmu.admin.ch/de/arbeitszeiterfassung-pflicht-fuer-arbeitgebende"
+        },
+        {
+          "label": "CMS: Neue Regeln zur Arbeitszeiterfassung",
+          "url": "https://cms.law/de/che/legal-updates/neue-regeln-zur-arbeitszeiterfassung"
+        }
+      ]
+    },
+    {
+      "id": "8c-685-2025-unfall-heilbehandlung-ohne-rente",
+      "published": "2026-12-16",
+      "date": "2026-11-11",
+      "category": "gesundheit",
+      "tags": [
+        "Unfall",
+        "UVG",
+        "Bundesgericht",
+        "Unfallversicherung",
+        "Wiedereingliederung"
+      ],
+      "title": "BGer 8C_685/2025: Heilbehandlung nach Unfall ist neu auch ohne Rente möglich",
+      "seo_title": "BGer 8C_685/2025: UVG-Heilbehandlung auch ohne Rente",
+      "teaser": "Das Bundesgericht gibt eine langjährige Praxis auf: Wer nach einem Unfall wieder voll arbeitet, aber dauernd Behandlung braucht, kann diese auch ohne Invalidenrente vom Unfallversicherer verlangen. Was das für Mitarbeitende mit Restbeschwerden und für das Absenzenmanagement bedeutet.",
+      "summary": "Schliesst der Unfallversicherer einen Fall ab, enden Taggeld und normale Heilbehandlung. Weitere Behandlungen zahlte er danach bisher nur, wenn jemand eine Invalidenrente erhielt. Mit Urteil vom 11. November 2026 hat das Bundesgericht diese Voraussetzung aufgegeben: Entscheidend ist, ob die versicherte Person die Behandlung wegen des Unfalls dauernd braucht, um erwerbsfähig zu bleiben. Für Arbeitgeber ist das eine gute Nachricht, weil es hilft, Rückfälle und neue Ausfälle zu vermeiden.",
+      "sections": [
+        {
+          "h": "Der Fall: Schulter verletzt, voll arbeitsfähig, keine Rente",
+          "p": "Ein Geschäftsführer verletzte sich im September 2019 an der rechten Schulter. Der Unfallversicherer zahlte zunächst Taggeld und Behandlung, schloss den Fall per 30. Juni 2023 ab und sprach eine Integritätsentschädigung von 15 Prozent zu. Eine Rente lehnte er ab: In einer angepassten Tätigkeit war der Mann voll arbeitsfähig, und beim Vergleich der Einkommen von CHF 76'116 ohne und CHF 71'369 mit Unfallfolgen ergab sich ein Invaliditätsgrad von rund 6 Prozent. Eine Rente gibt es erst ab 10 Prozent. Damit entfiel nach bisheriger Praxis auch jede weitere Behandlung auf Kosten des Unfallversicherers. Das Obergericht Graubünden bestätigte das im November 2025."
+        },
+        {
+          "h": "Die Praxisänderung: Entscheidend ist die Prüfung, nicht die Rente",
+          "p": "Art. 21 Abs. 1 UVG gibt dem «Bezüger» nach der Festsetzung der Rente in bestimmten Fällen weiterhin Anspruch auf Behandlung. Bisher las das Bundesgericht den Satz wörtlich und verlangte einen Rentenbezug. Neu genügt es, dass der Versicherer die Rente geprüft hat, egal mit welchem Ergebnis. Es wäre nicht logisch, begründet das Gericht, jemandem die nötige Behandlung zu verweigern, nur weil er wieder fast voll erwerbsfähig ist. Zudem liege es auch im Interesse des Versicherers, einen Rückfall zu verhindern, der ihn später mehr kosten könnte. Die Rentenfrage selbst hat der Mann verloren; über die Behandlung muss der Versicherer neu entscheiden."
+        },
+        {
+          "h": "Was gleich bleibt: Kein Freipass für Dauertherapien",
+          "p": "Der Fallabschluss bleibt ein harter Schnitt. Sobald von weiterer Behandlung keine namhafte Besserung mehr zu erwarten ist und allfällige Eingliederungsmassnahmen der IV beendet sind, enden Taggeld und ordentliche Heilbehandlung für alle, mit oder ohne Rente. Danach zahlt der Versicherer nur in den Fällen von Art. 21 Abs. 1 UVG, etwa bei Berufskrankheiten, bei Rückfällen und Spätfolgen, wenn sich die Erwerbsfähigkeit durch die Behandlung wesentlich verbessern oder erhalten lässt, oder wenn dauernd Behandlung nötig ist, um die verbleibende Erwerbsfähigkeit zu erhalten. Der Bedarf muss zudem auf den Unfall zurückgehen. Beruhen die Beschwerden auf Abnützung oder Krankheit, ist weiterhin die Krankenversicherung zuständig."
+        },
+        {
+          "h": "Was das im Betrieb bedeutet",
+          "p": "Ein Beispiel: Eine Logistikmitarbeiterin arbeitet nach einer Knieverletzung wieder im vollen Pensum, braucht aber laut Arzt dauerhaft Physiotherapie, damit das Knie belastbar bleibt. Bisher verwies der Unfallversicherer sie nach dem Fallabschluss ohne Rente in der Regel an die Krankenkasse, wo Franchise und Selbstbehalt anfallen. Neu kann sie die Kostenübernahme beim Unfallversicherer beantragen. Für den Betrieb zählt vor allem, dass eine Therapie nicht aus Kostengründen abgebrochen wird und die Person leistungsfähig bleibt. Ob der Versicherer rechtskräftig abgeschlossene Fälle neu prüfen muss, sagt das Urteil nicht. Betroffene sollten das direkt mit ihm klären."
+        }
+      ],
+      "takeaways": [
+        "Mitarbeitende, deren Unfallfall abgeschlossen wird und die weiter Behandlung brauchen, auf das Urteil 8C_685/2025 hinweisen. Den Antrag stellen sie selbst, mit einem Arztbericht, der den Zusammenhang mit dem Unfall und den Nutzen für die Arbeitsfähigkeit zeigt.",
+        "Verfügungen des Unfallversicherers zum Fallabschluss nicht liegen lassen: Die Einsprachefrist beträgt 30 Tage und ist nicht erstreckbar.",
+        "Regelmässige Therapien planbar machen: Termine wenn möglich an den Rand des Arbeitstags oder in die Freizeit legen und im Absenzenreglement einheitlich regeln.",
+        "Bei Beschwerden nach einem alten Unfall einen Rückfall prüfen und sofort melden. Zuständig ist der Versicherer des damaligen Unfalls, auch nach einem Stellenwechsel."
+      ],
+      "refs": [
+        "8C_685/2025",
+        "Art. 10 UVG",
+        "Art. 18 UVG",
+        "Art. 19 UVG",
+        "Art. 21 UVG",
+        "Art. 52 ATSG"
+      ],
+      "see_also": [
+        "wiedereingliederung-krankheit-rework-profil-arbeitgeber",
+        "arztbesuch-arbeitszeit-freizeit"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 8C_685/2025 vom 11.11.2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F11-11-2026-8C_685-2025"
+        },
+        {
+          "label": "entscheidsuche.ch: Urteil 8C_685/2025 im Volltext",
+          "url": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-685-2025_2026-11-11.html"
+        },
+        {
+          "label": "Bundesgesetz über die Unfallversicherung (UVG), Fassung 2020 (PDF)",
+          "url": "https://www.admin.ch/opc/de/classified-compilation/19810038/202001010000/832.20.pdf"
+        },
+        {
+          "label": "Suva: Terminierung oder Ende der Versicherungsleistungen",
+          "url": "https://www.suva.ch/de-ch/ueber-uns/magazin-und-medien/magazin/terminierung-oder-ende-der-versicherungsleistungen"
+        }
+      ]
+    },
     {
       "id": "8c-305-2026-kurzarbeit-arbeitszeiterfassung-rueckforderung",
       "published": "2026-12-15",
@@ -66,6 +217,7 @@
         "BGE 150 V 249"
       ],
       "see_also": [
+        "arbeitszeiterfassung-kader-120000-staenderat-nein",
         "8c-731-2024-kurzarbeit-familienunternehmen",
         "kurzarbeit-2027"
       ],
@@ -182,7 +334,6 @@
       "published": "2026-12-15",
       "date": "2026-12-15",
       "category": "gesetze",
-      "featured": true,
       "tags": [
         "Homeoffice",
         "Arbeitsgesetz",
@@ -209,7 +360,7 @@
         },
         {
           "h": "Die Argumente und der weitere Fahrplan",
-          "p": "Befürworter, darunter bürgerliche Parteien und der Arbeitgeberverband, sehen eine Anpassung an die gelebte Praxis und eine bessere Vereinbarkeit von Beruf und Familie; das Arbeitsgesetz von 1964 sei auf Industriebetriebe zugeschnitten. Linke Parteien und Gewerkschaften warnen vor mehr Stress, schwächerem Gesundheitsschutz und Druck zur ständigen Erreichbarkeit. Der Gewerkschaftsbund hat für den Fall überlanger Arbeitstage und einer weitreichenden Ausweitung der Sonntagsarbeit ein Referendum angekündigt. Ein Datum für das Inkrafttreten gibt es nicht. Ein eigenes Geschäft ist die Motion 24.3779, die Angestellte ab CHF 120'000 Jahreslohn weitgehend von den Arbeits- und Ruhezeitregeln ausnehmen will; der Nationalrat hat sie im April angenommen, die Ständeratskommission empfahl sie im Oktober mit 7 zu 3 Stimmen bei 2 Enthaltungen zur Annahme."
+          "p": "Befürworter, darunter bürgerliche Parteien und der Arbeitgeberverband, sehen eine Anpassung an die gelebte Praxis und eine bessere Vereinbarkeit von Beruf und Familie; das Arbeitsgesetz von 1964 sei auf Industriebetriebe zugeschnitten. Linke Parteien und Gewerkschaften warnen vor mehr Stress, schwächerem Gesundheitsschutz und Druck zur ständigen Erreichbarkeit. Der Gewerkschaftsbund hat für den Fall überlanger Arbeitstage und einer weitreichenden Ausweitung der Sonntagsarbeit ein Referendum angekündigt. Ein Datum für das Inkrafttreten gibt es nicht. Ein eigenes Geschäft war die Motion 24.3779, die Angestellte ab CHF 120'000 Jahreslohn weitgehend von den Arbeits- und Ruhezeitregeln ausnehmen wollte; der Ständerat hat sie am selben Tag abgelehnt, sie ist damit erledigt."
         }
       ],
       "takeaways": [
@@ -226,6 +377,7 @@
         "Art. 19 ArGV 1"
       ],
       "see_also": [
+        "arbeitszeiterfassung-kader-120000-staenderat-nein",
         "wintersession-2026-homeoffice-pflege-hr",
         "sonntagsverkaeufe-staenderat-nein-zwoelf-sonntage-detailhandel",
         "arbeitsbedingungen-schweiz-seco-ewcs-2026-ruhezeit"
@@ -259,7 +411,8 @@
           "label": "Nau/Keystone-SDA: Gutverdienende sollen Arbeitszeit nicht mehr erfassen müssen (13.10.2026)",
           "url": "https://www.nau.ch/news/schweiz/gutverdienende-sollen-arbeitszeit-nicht-mehr-erfassen-mussen-67188065"
         }
-      ]
+      ],
+      "updated": "2026-12-16"
     },
     {
       "id": "sonntagsverkaeufe-staenderat-nein-zwoelf-sonntage-detailhandel",
@@ -7759,10 +7912,6 @@
     "note": "Beträge in CHF pro Jahr, sofern nicht anders angegeben."
   },
   "termine": [
-    {
-      "date": "2026-12-01",
-      "label": "Art. 32c ArGV 2 (Start-ups) tritt in Kraft"
-    },
     {
       "date": "2026-12-02",
       "label": "EU-Plattformrichtlinie (EU) 2024/2831: Ende der Umsetzungsfrist, Vermutung der Anstellung gilt"
