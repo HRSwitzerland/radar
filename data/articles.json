@@ -97,6 +97,74 @@
       ]
     },
     {
+      "id": "bvger-b-3301-2026-kurzarbeit-stundenwerte-rueckforderung",
+      "published": "2026-12-17",
+      "date": "2026-11-09",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Kurzarbeit",
+        "Rückforderung",
+        "Arbeitszeiterfassung",
+        "Zeiterfassung",
+        "AVIG"
+      ],
+      "title": "BVGer B-3301/2026: Kurzarbeit falsch abgerechnet, Kulturbetrieb muss CHF 184'030 zurückzahlen",
+      "seo_title": "BVGer B-3301/2026: Kurzarbeit und angepasste Stunden",
+      "teaser": "Ein Betrieb bezahlte seine Darstellenden mit Gagen nach Spielplan und rechnete die Stunden im Kurzarbeitsformular entsprechend um. Das Bundesverwaltungsgericht lässt das nicht gelten: Massgebend sind die Stunden aus der Arbeitszeitkontrolle. Was Firmen mit besonderen Lohnmodellen daraus mitnehmen sollten.",
+      "summary": "Das Bundesverwaltungsgericht hat am 9. November 2026 die Beschwerde eines Kulturunternehmens abgewiesen. Es muss CHF 184'030.50 Kurzarbeitsentschädigung aus der Pandemiezeit zurückzahlen, weil gemeldete Stunden nicht stimmten oder fehlten. Ein besonderes Lohnmodell erlaubt es nicht, Stundenwerte umzurechnen. Auch frühere Kontakte mit Behörden halfen nicht, weil keine ausdrückliche Bestätigung der Berechnung vorlag.",
+      "sections": [
+        {
+          "h": "Der Fall: Gagen nach Spielplan statt fester Stunden",
+          "p": "Eine Aktiengesellschaft aus dem Kulturbereich bezog von März 2020 bis Februar 2022 rund CHF 2,54 Millionen Kurzarbeitsentschädigung. Im Oktober 2025, mehr als drei Jahre nach der letzten Bezugsperiode, kontrollierte eine externe Prüfstelle im Auftrag des SECO die Unterlagen. Sie fand Fehler bei den Ausfallstunden für März bis Juni 2021. Das SECO verlangte CHF 184'030.50 zurück und wies die Einsprache im März 2026 ab. Die Firma wehrte sich vor Gericht gegen die Korrekturen für März bis Mai 2021, zusammen CHF 98'087.23. Ihr Argument: Das amtliche Formular bilde ein Modell mit Gagen und Spielplan nicht richtig ab."
+        },
+        {
+          "h": "Das Urteil: Stunden zählen, nicht der umgerechnete Lohnausfall",
+          "p": "Das Gericht folgte dem SECO. Während der Pandemie galt ein vereinfachtes, summarisches Verfahren, das die Entschädigung für den ganzen Betrieb und nicht für jede Person einzeln berechnete. Gewisse Verzerrungen gehören zu diesem System und sind hinzunehmen. Ein besonderes Lohnmodell ändert nichts daran, dass der Arbeitsausfall in Stunden bestimmbar sein muss. Für März und April 2021 durfte das SECO deshalb die gemeldeten Werte durch die Stunden aus der Arbeitszeitkontrolle ersetzen. Für Mai 2021 hatte die Firma gar keine Sollstunden angegeben. Das SECO ergänzte sie, und die Firma konnte nicht zeigen, dass diese Werte falsch waren."
+        },
+        {
+          "h": "Kontakte mit der Behörde schützen nicht",
+          "p": "Die Firma verwies auch auf wiederholte Kontakte mit den Behörden. Das genügte nicht, denn es fehlte eine ausdrückliche Bestätigung, dass genau diese Berechnungsweise zulässig ist. Für HR ist das der wichtigste praktische Punkt: Ein Telefonat oder eine anstandslose Auszahlung ist noch keine Zusage. Wer vom Formular abweichen will, sollte die eigene Berechnung mit einem Zahlenbeispiel schriftlich vorlegen und eine klare schriftliche Antwort verlangen. Bleibt diese aus, rechnet man besser nach dem Standard ab."
+        },
+        {
+          "h": "Einordnung: Der zweite Fall innert weniger Tage",
+          "p": "Erst am 5. November 2026 hat das Bundesgericht im Urteil 8C_305/2026 einer Firma den Erlass einer Rückforderung von CHF 215'712 verweigert, weil ihre Zeiterfassung nicht überprüfbar war. Beide Fälle zeigen dasselbe Muster: Die Auszahlung erfolgte rasch, die Kontrolle kam Jahre später, und dann zählten die Unterlagen. Das neue Urteil betrifft Sonderregeln aus der Pandemie, die so nicht mehr gelten. Der Grundsatz, dass der Ausfall bestimmbar und die Arbeitszeit ausreichend kontrollierbar sein muss, gilt aber auch in der ordentlichen Kurzarbeit (Art. 31 Abs. 3 lit. a AVIG). Das Urteil konnte innert 30 Tagen ans Bundesgericht weitergezogen werden. Ob das geschehen ist, ist uns nicht bekannt."
+        }
+      ],
+      "takeaways": [
+        "Lohnmodelle ohne feste Stunden prüfen, etwa Gagen, Pauschalen, Einsatzlöhne oder Provisionen: Gibt es für jede betroffene Person Sollstunden und eine laufende Erfassung der geleisteten Stunden?",
+        "Im Formular nur Stunden melden, die mit der Arbeitszeitkontrolle übereinstimmen. Keine Werte umrechnen, damit der Lohnausfall «richtig» herauskommt.",
+        "Vor dem Einreichen eine zweite Person kontrollieren lassen, ob Sollstunden, Ausfallstunden und Zeiterfassung zusammenpassen und kein Feld leer ist.",
+        "Auskünfte von Amtsstelle und Arbeitslosenkasse schriftlich einholen und mit den Abrechnungen ablegen.",
+        "Unterlagen aus früheren Kurzarbeitsperioden geordnet aufbewahren. Auch Jahre nach der Auszahlung kann eine Kontrolle kommen."
+      ],
+      "refs": [
+        "BVGer B-3301/2026",
+        "Art. 31 Abs. 3 lit. a AVIG",
+        "Art. 95 AVIG",
+        "Art. 46b AVIV",
+        "Art. 25 und 53 ATSG",
+        "Art. 8i Covid-19-Verordnung Arbeitslosenversicherung"
+      ],
+      "see_also": [
+        "8c-305-2026-kurzarbeit-arbeitszeiterfassung-rueckforderung",
+        "8c-731-2024-kurzarbeit-familienunternehmen"
+      ],
+      "sources": [
+        {
+          "label": "Bundesverwaltungsgericht: Urteil B-3301/2026 vom 9. November 2026 (PDF)",
+          "url": "https://bvger.weblaw.ch/pdf/B-3301-2026_2026-11-09_b22c003e-65b2-4eaa-8969-5b5f973b86bc.pdf"
+        },
+        {
+          "label": "Arbeitsrecht-Aktuell: Fallbesprechung zu B-3301/2026 (16.12.2026)",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/12/16/kurzarbeit-besondere-verguetungsmodelle-rechtfertigen-keine-abweichende-berechnung/"
+        },
+        {
+          "label": "entscheidsuche.ch: Bundesgericht, Urteil 8C_305/2026 vom 5. November 2026",
+          "url": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-305-2026_2026-11-05.html"
+        }
+      ]
+    },
+    {
       "id": "8c-100-2026-einsprache-suva-begruendung-frist",
       "published": "2026-12-17",
       "date": "2026-11-12",
@@ -842,7 +910,8 @@
       "see_also": [
         "arbeitszeiterfassung-kader-120000-staenderat-nein",
         "8c-731-2024-kurzarbeit-familienunternehmen",
-        "kurzarbeit-2027"
+        "kurzarbeit-2027",
+        "bvger-b-3301-2026-kurzarbeit-stundenwerte-rueckforderung"
       ],
       "sources": [
         {
