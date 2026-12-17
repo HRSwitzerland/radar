@@ -12,6 +12,154 @@
   "updated": "2026-12-17",
   "articles": [
     {
+      "id": "nachlassstundung-loehne-mitarbeitende-leclanche",
+      "published": "2026-12-17",
+      "date": "2026-12-17",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Nachlassstundung",
+        "Insolvenzentschädigung",
+        "Lohn",
+        "Freistellung",
+        "Massenentlassung"
+      ],
+      "title": "Nachlassstundung und offene Löhne: Was für HR gilt, gezeigt am Fall Leclanché",
+      "seo_title": "Nachlassstundung: Was für Löhne und Mitarbeitende gilt",
+      "teaser": "Der Batteriehersteller Leclanché hat Nachlassstundung beantragt und seine 161 Mitarbeitenden in der Schweiz gebeten, nicht mehr zur Arbeit zu kommen. Die Novemberlöhne sind offen. Was in einer solchen Lage rechtlich gilt und welche Fristen HR kennen muss.",
+      "summary": "Eine Nachlassstundung beendet kein Arbeitsverhältnis: Verträge laufen weiter und Löhne bleiben geschuldet. Wird sie bewilligt, können Mitarbeitende für offene Löhne Insolvenzentschädigung beantragen, für höchstens vier Monate und nur innert 60 Tagen. Wer nach Hause geschickt wird, sollte sich zusätzlich rasch beim RAV melden, weil die Insolvenzentschädigung grundsätzlich nur geleistete Arbeit deckt. Im Fall Leclanché ist bisher nur das Gesuch bekannt, nicht der Entscheid des Gerichts.",
+      "sections": [
+        {
+          "h": "Was bei Leclanché passiert ist",
+          "p": "Die Leclanché SA in Yverdon und ihre Tochter Leclanché E-Mobility haben am Mittwoch, 16. Dezember, bei der Waadtländer Justiz eine provisorische Nachlassstundung beantragt, weil die kurzfristige Finanzierung nicht zustande kam. Einen Tag später bat die Firmenleitung die 161 Mitarbeitenden in der Schweiz, nicht mehr zur Arbeit zu kommen, laut der Nachrichtenagentur AWP mit der Begründung, so ihre Rechte bestmöglich zu wahren. Die Löhne von Ende November sind nicht bezahlt, für Dezember gibt es gemäss RTS keine Garantie. Die Firma verweist auf einen Auftragsbestand von rund CHF 500 Millionen. Ob das Gericht die Stundung bewilligt, war bis am späten Donnerstagnachmittag nicht bekannt."
+        },
+        {
+          "h": "Die Verträge laufen weiter, der Lohn bleibt geschuldet",
+          "p": "Die Stundung schützt die Firma vor Betreibungen und verschafft ihr Zeit für eine Sanierung: provisorisch höchstens vier Monate, einmal um höchstens vier Monate verlängerbar (Art. 293a SchKG). Andere Dauerverträge kann die Firma in der definitiven Stundung mit Zustimmung des Sachwalters vorzeitig auflösen, für Arbeitsverträge bleiben die besonderen Regeln aber vorbehalten (Art. 297a SchKG). Es gelten also die normalen Kündigungsfristen. Verzichtet der Arbeitgeber auf die angebotene Arbeit, schuldet er den Lohn trotzdem (Art. 324 OR). Verbindlichkeiten, welche die Firma während der Stundung mit Zustimmung des Sachwalters eingeht, sind vorab zu bezahlen (Art. 310 Abs. 2 SchKG). Auch die Regeln zur Massenentlassung bleiben anwendbar: Die gesetzliche Ausnahme betrifft den Konkurs und den Nachlassvertrag mit Vermögensabtretung, nicht schon die Stundung (Art. 335e Abs. 2 OR)."
+        },
+        {
+          "h": "Insolvenzentschädigung: 60 Tage, vier Monate und eine Falle",
+          "p": "Die Insolvenzentschädigung der Arbeitslosenversicherung gibt es nicht erst im Konkurs, sondern sinngemäss auch bei bewilligter Nachlassstundung (Art. 58 AVIG). Gedeckt sind höchstens vier Monatslöhne, pro Monat bis zum versicherten Höchstbetrag von derzeit CHF 12'350. Der Antrag muss innert 60 Tagen nach Veröffentlichung der Stundung (bei einer stillen Stundung: ab Kenntnis) bei der öffentlichen Arbeitslosenkasse sein, sonst erlischt der Anspruch. Die Falle: Wer diese Frist verpasst und auf den späteren Konkurs hofft, geht leer aus. Nach einem Urteil des Zürcher Sozialversicherungsgerichts lebt ein verwirkter Anspruch bei einer späteren Konkurseröffnung nicht wieder auf (AL.2021.00366). Folgt auf die Stundung der Konkurs, bleibt es zudem bei insgesamt vier Monaten. Ausgeschlossen sind Personen mit massgeblichem Einfluss auf die Entscheide der Firma, etwa Mitglieder des Verwaltungsrats, sowie ihre mitarbeitenden Ehegatten."
+        },
+        {
+          "h": "Nach Hause geschickt: Warum das RAV jetzt wichtig ist",
+          "p": "Die Insolvenzentschädigung deckt grundsätzlich nur Lohn für geleistete Arbeit. Wer freigestellt ist und eine andere Stelle annehmen könnte, ist laut Bundesgericht auf die Arbeitslosenentschädigung verwiesen (C 167/99). Diese kann die Kasse auch dann ausrichten, wenn unklar ist, ob der Arbeitgeber noch zahlt; die Lohnforderung geht dann in diesem Umfang auf sie über (Art. 29 AVIG). Voraussetzung ist aber, dass sich die Person beim RAV meldet und vermittelbar ist. Wie die Kasse eine Freistellung ohne Kündigung beurteilt, hängt vom Einzelfall ab, deshalb lohnt sich die Abklärung in den ersten Tagen. Bei fälligen Löhnen dürfen Mitarbeitende nach einer Mahnung zudem die Arbeit niederlegen, ohne den Lohnanspruch zu verlieren (BGE 120 II 209). Ist der Arbeitgeber zahlungsunfähig, können sie eine Sicherstellung künftiger Löhne verlangen und fristlos kündigen, wenn diese innert angemessener Frist ausbleibt (Art. 337a OR)."
+        }
+      ],
+      "takeaways": [
+        "Den Stichtag sofort kommunizieren: Sobald eine Nachlassstundung publiziert ist, laufen die 60 Tage für die Insolvenzentschädigung. Datum, zuständige Arbeitslosenkasse und Formular gehören in ein kurzes Schreiben an alle Mitarbeitenden.",
+        "Freistellungen schriftlich festhalten (Beginn, Grund, Erlaubnis zum Stellenantritt) und auf die rasche Anmeldung beim RAV hinweisen.",
+        "Lohnabrechnungen, Ferien- und Stundensaldi sowie den Anteil 13. Monatslohn pro Person auf einen Stichtag abschliessen. Mitarbeitende, Sachwalter und Arbeitslosenkasse brauchen dieselben Zahlen.",
+        "Vor einem Abbau während der Stundung die Schwellenwerte der Massenentlassung prüfen und die Belegschaft konsultieren, bevor entschieden wird.",
+        "Bei Liquiditätsengpässen die AHV-Beiträge im Auge behalten: Für nicht abgelieferte Beiträge können die verantwortlichen Organe persönlich haften (Art. 52 AHVG)."
+      ],
+      "refs": [
+        "Art. 293a, 297a und 310 SchKG",
+        "Art. 29, 51 bis 55 und 58 AVIG",
+        "Art. 324, 335e und 337a OR",
+        "Art. 52 AHVG",
+        "BGE 120 II 209",
+        "BGer C 167/99 vom 13. Januar 2000",
+        "Sozialversicherungsgericht ZH AL.2021.00366"
+      ],
+      "see_also": [
+        "8c-283-2026-insolvenzentschaedigung-schadenminderungspflicht",
+        "massenentlassung-schritt-fuer-schritt"
+      ],
+      "sources": [
+        {
+          "label": "cash.ch / AWP: Leclanché-Mitarbeiter sollen nicht mehr zur Arbeit kommen, 17.12.2026",
+          "url": "https://www.cash.ch/news/presse-leclanche-mitarbeiter-sollen-nicht-mehr-zur-arbeit-kommen-993704"
+        },
+        {
+          "label": "bluewin: Les employés de Leclanché priés de ne pas venir travailler, 17.12.2026 (Französisch)",
+          "url": "https://www.bluewin.ch/fr/infos/economie/presse-les-employ-s-de-leclanch-pri-s-de-ne-pas-venir-travailler-li.3717909"
+        },
+        {
+          "label": "SECO / arbeit.swiss: Insolvenzentschädigung, ein Leitfaden für Versicherte (PDF)",
+          "url": "https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/05/25/5d432606-6eb9-43bf-a390-d9b1915f80dd.pdf"
+        },
+        {
+          "label": "entscheidsuche.ch: BGer C 167/99 vom 13. Januar 2000 (Freistellung und Insolvenzentschädigung)",
+          "url": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_016_C-167-99_2000-01-13.html"
+        },
+        {
+          "label": "Sozialversicherungsgericht Zürich: Urteil AL.2021.00366 vom 25. Januar 2022",
+          "url": "https://entscheidsuche.ch/dok/ZH_Sozialversicherungsgericht/ZH_SVG_001_AL-2021-00366_2022-01-25.html"
+        },
+        {
+          "label": "Gerichte Kanton Zürich: Fristlose Kündigung durch den Arbeitnehmer, Lohnrückstand",
+          "url": "https://www.gerichte-zh.ch/de/themen/arbeit/aufloesung-arbeitsverhaeltnis/fristlose-kuendigung/durch-den-arbeitnehmer"
+        }
+      ]
+    },
+    {
+      "id": "stellenmarkt-2027-bueroberufe-indeed-seco-prognose",
+      "published": "2026-12-17",
+      "date": "2026-12-17",
+      "category": "arbeitsmarkt",
+      "tags": [
+        "Recruiting",
+        "Arbeitsmarkt",
+        "Arbeitslosigkeit",
+        "Personalplanung"
+      ],
+      "title": "Stellenmarkt 2027: Talsohle in Sicht, doch Bürojobs bleiben unter Druck",
+      "seo_title": "Stellenmarkt Schweiz 2027: Talsohle, Bürojobs unter Druck",
+      "teaser": "Erstmals seit fast vier Jahren ist die Zahl der Stelleninserate auf Indeed nicht mehr gesunken, und der Bund hebt seine Wachstumsprognose für 2027 leicht an. Warum das noch keine Trendwende ist und weshalb die Stellenindizes so verschieden ausfallen.",
+      "summary": "Der Stellenindex von Indeed stieg im dritten Quartal um 1,3 Prozent, liegt aber 6,4 Prozent unter dem Vorjahr. Bei Büro und Verwaltung beträgt das Minus gut 12 Prozent. Die Expertengruppe des Bundes rechnet in ihrer Prognose vom 17. Dezember für 2027 mit 1,7 Prozent Wachstum und unverändert 3,0 Prozent Arbeitslosigkeit. Für HR heisst das: 2027 dürfte sich der Stellenmarkt je nach Beruf sehr unterschiedlich anfühlen.",
+      "sections": [
+        {
+          "h": "Der Rückgang ist vorerst gestoppt",
+          "p": "Laut einer heute von Keystone-SDA verbreiteten Auswertung stand der Stellenindex der Jobplattform Indeed Ende September bei 87,0 Punkten, 1,3 Prozent höher als im Sommer. Seit Anfang 2023 war er zuvor stets gesunken. Der Wert 100 entspricht dem Stand vom 1. Februar 2020, also vor der Pandemie; am Höhepunkt im Sommer 2022 waren es 142 Punkte. Indeed selbst spricht nicht von einer gesicherten Trendwende: Im Oktober ging das Angebot wieder leicht zurück, und die Ökonomin der Plattform erwartet vorerst eine Seitwärtsbewegung. Aufschlussreich dürfte der Januar werden."
+        },
+        {
+          "h": "Büro, Buchhaltung und IT verlieren am meisten",
+          "p": "Hinter dem Durchschnitt stehen grosse Unterschiede. Im Vergleich zum Vorjahr gab es in Büro und Verwaltung 12,1 Prozent weniger Inserate, in der Buchhaltung 11,7 Prozent weniger. Bei Datenanalyse und IT-Anwendungen betrug das Minus je 7,1 Prozent, über alle Berufe 6,4 Prozent. Indeed nennt zwei Gründe: Firmen sparen und besetzen frei werdende Verwaltungsstellen oft nicht neu, und KI beschleunigt den Wandel bei gut digitalisierbaren Aufgaben. Anders das Bild im Handwerk: Nach den Adecco-Daten ist die Zahl der Inserate für handwerkliche und technische Berufe seit 2015/16 um 131 Prozent gestiegen, über alle Berufe um 30 Prozent."
+        },
+        {
+          "h": "Warum die Indizes auseinandergehen",
+          "p": "Wer für die Geschäftsleitung Marktzahlen zusammenstellt, stösst für dasselbe dritte Quartal auf scheinbare Widersprüche. Der Swiss Job Market Index von Adecco liegt 0,8 Prozent über dem Vorjahr, Indeed meldet minus 6,4 Prozent, JobCloud auf den eigenen Plattformen rund 20 Prozent weniger aktive Inserate. Bei den RAV waren im September dagegen 18,3 Prozent mehr offene Stellen gemeldet als ein Jahr zuvor. Die Quellen messen nicht dasselbe: JobCloud zählt nur Inserate auf den eigenen Portalen, Indeed zusätzlich solche auf Firmenwebsites, und bei den RAV spielt die Stellenmeldepflicht mit. Aussagekräftig ist deshalb vor allem die Entwicklung innerhalb derselben Quelle."
+        },
+        {
+          "h": "Was der Bund für 2027 erwartet",
+          "p": "Die Expertengruppe des Bundes hat ihre Prognose heute leicht angehoben. Sie rechnet für 2027 mit einem Wirtschaftswachstum von 1,7 Prozent (bisher 1,6, bereinigt um Sportanlässe) und für 2028 mit dem gleichen Wert. Die Arbeitslosenquote soll 2027 bei 3,0 Prozent liegen und 2028 auf 2,9 Prozent sinken; diese Werte decken sich mit jenen der KOF vom Vortag. Die Teuerung wird für 2027 auf 0,8 Prozent geschätzt, bisher waren es 0,6 Prozent. Die Aufhellung bringt also kaum rasch sinkende Arbeitslosigkeit. Als Risiken nennen die Fachleute den Nahen Osten und die US-Zollpolitik."
+        }
+      ],
+      "takeaways": [
+        "Rekrutierungsbudget nach Berufsgruppen planen statt pauschal: Für Büro- und Buchhaltungsstellen reicht oft ein kürzeres Inserat, für Handwerk, Technik und Pflege braucht es weiterhin aktive Suche.",
+        "Mit mehr Bewerbungen pro Stelle rechnen. JobCloud zählte im dritten Quartal rund 70 Prozent mehr abgeschickte Bewerbungen pro Inserat als im Vorjahr. Klare Musskriterien und feste Antwortfristen entlasten das Team.",
+        "Frei werdende Verwaltungsstellen bewusst entscheiden: Wer nicht ersetzt, sollte festlegen, welche Aufgaben wegfallen, automatisiert oder umverteilt werden. Sonst steigt nur die Belastung der übrigen Mitarbeitenden.",
+        "Im Reporting bei einem Index bleiben und dessen Messweise angeben. Werte aus verschiedenen Quellen nicht direkt miteinander vergleichen."
+      ],
+      "see_also": [
+        "ki-arbeitslosigkeit-schweiz-studie-kof-prognose-2027",
+        "arbeitslosenquote-november-2026",
+        "fachkraeftemangel-index-2026-zwei-berufsgruppen"
+      ],
+      "sources": [
+        {
+          "label": "nau.ch / Keystone-SDA: Stellenangebot erstmals seit längerer Zeit nicht mehr rückläufig, 17.12.2026",
+          "url": "https://www.nau.ch/news/wirtschaft/stellenangebot-erstmals-seit-langerer-zeit-nicht-mehr-rucklaufig-67216926"
+        },
+        {
+          "label": "moneycab: Bundesökonomen erwarten noch etwas höheres Wachstum, 17.12.2026",
+          "url": "https://www.moneycab.com/schweiz/bundesoekonomen-erwarten-noch-etwas-hoeheres-wachstum/"
+        },
+        {
+          "label": "Radio Central: Bundesökonomen noch eine Spur optimistischer, 17.12.2026",
+          "url": "https://www.radiocentral.ch/news/schweiz/bundesoekonomen-noch-eine-spur-optimistischer-166289005"
+        },
+        {
+          "label": "JobCloud: Der Schweizer Arbeitsmarkt findet den Boden, 3.11.2026",
+          "url": "https://www.jobcloud.ch/c/de-ch/blog/der-schweizer-arbeitsmarkt-findet-den-boden-der-strukturwandel-geht-weiter/"
+        },
+        {
+          "label": "bluewin: Schweizer Stellenmarkt zeigt Stabilisierung (Adecco-Index), 15.10.2026",
+          "url": "https://www.bluewin.ch/de/news/wirtschaft/schweizer-stellenmarkt-zeigt-stabilisierung-handwerker-gesucht-li.3636345"
+        }
+      ]
+    },
+    {
       "id": "nbu-praemie-arbeitgeber-beteiligung-streichen",
       "published": "2026-12-17",
       "date": "2026-12-17",
@@ -443,7 +591,8 @@
       "see_also": [
         "arbeitslosenquote-november-2026",
         "fachkraeftemangel-index-2026-zwei-berufsgruppen",
-        "massenentlassung-schritt-fuer-schritt"
+        "massenentlassung-schritt-fuer-schritt",
+        "stellenmarkt-2027-bueroberufe-indeed-seco-prognose"
       ],
       "sources": [
         {
@@ -1688,6 +1837,9 @@
           "label": "SECO: Insolvenzentschädigung, ein Leitfaden für Versicherte (PDF)",
           "url": "https://www.kmu.admin.ch/dam/kmu/de/dokumente/savoir-pratique/personnel/insolvenzentschaedigung-ein-leitfaden-fuer-versicherte.pdf.download.pdf/2021-SECO_716%20700_D_web.pdf"
         }
+      ],
+      "see_also": [
+        "nachlassstundung-loehne-mitarbeitende-leclanche"
       ]
     },
     {
