@@ -269,6 +269,22 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-krypto-informationsaustausch-2027-estv-wegleitung-firmen@hr-radar.ch
+DTSTAMP:20261217T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Krypto-Informationsaustausch 2027: Was Anbieter und Firmen mit Kryp
+ towerten jetzt tun müssen
+DESCRIPTION:Ab 1. Januar 2027 müssen Schweizer Krypto-Dienstleister ihre K
+ unden steuerlich erfassen. Die ESTV hat dazu am 16. Dezember ihre Wegleitu
+ ng veröffentlicht. Auch Firmen\, die selbst Kryptowerte halten\, müssen 
+ mit Rückfragen ihrer Plattform rechnen.\n\nhttps://hr-radar.ch/artikel/kr
+ ypto-informationsaustausch-2027-estv-wegleitung-firmen.html
+URL:https://hr-radar.ch/artikel/krypto-informationsaustausch-2027-estv-wegl
+ eitung-firmen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-kurzarbeit-2027@hr-radar.ch
 DTSTAMP:20261217T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -424,14 +440,13 @@ UID:a-quellensteuertarife-2027-lohnlauf-januar@hr-radar.ch
 DTSTAMP:20261217T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Quellensteuertarife 2027: 21 Kantone sind publiziert\, Zürich fehl
- t noch\, was HR vor dem Januarlohn tun muss
-DESCRIPTION:Die ESTV hat die Quellensteuertarife 2027 von 21 Kantonen aufge
- schaltet\, seit dem 14. Dezember auch Bern\, Waadt\, Aargau\, Graubünden 
- und Tessin. Zürich\, St. Gallen und drei weitere fehlen noch. Neu sind vi
- er Tarifcodes im Tessin. Eine Checkliste für den ersten Lohnlauf im neuen
-  Jahr.\n\nhttps://hr-radar.ch/artikel/quellensteuertarife-2027-lohnlauf-ja
- nuar.html
+SUMMARY:Quellensteuertarife 2027: Zürich und Thurgau sind da\, drei Kanton
+ e fehlen\, was HR vor dem Januarlohn tun muss
+DESCRIPTION:Die ESTV hat die Quellensteuertarife 2027 von 23 Kantonen aufge
+ schaltet\, seit dem 16. Dezember auch Zürich und Thurgau. Basel-Landschaf
+ t\, St. Gallen und Schwyz fehlen noch. Neu sind vier Tarifcodes im Tessin.
+  Eine Checkliste für den ersten Lohnlauf im neuen Jahr.\n\nhttps://hr-rad
+ ar.ch/artikel/quellensteuertarife-2027-lohnlauf-januar.html
 URL:https://hr-radar.ch/artikel/quellensteuertarife-2027-lohnlauf-januar.ht
  ml
 TRANSP:TRANSPARENT
@@ -726,12 +741,46 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:t-534199bbb5c0e5ea@hr-radar.ch
+DTSTAMP:20261217T060000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Kryptowerte (CARF): Selbstauskünfte bestehender Kunden müssen vor
+ liegen\; Registrierung bei der ESTV für Anbieter\, die 2027 meldepflichti
+ g werden
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-8f53d45758a5b615@hr-radar.ch
 DTSTAMP:20261217T060000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:Stadt Zürich: Ende der Übergangsfrist zur Umsetzung des Mindestlo
  hns
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-f6c3297d8aaa5b0f@hr-radar.ch
+DTSTAMP:20261217T060000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:Stadt St. Gallen: Arbeitgeberanteil an der NBU-Prämie entfällt\, 
+ volle Lohnfortzahlung neu sechs statt zwölf Monate
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-7e2af1a02ab98bb0@hr-radar.ch
+DTSTAMP:20261217T060000Z
+DTSTART;VALUE=DATE:20280630
+DTEND;VALUE=DATE:20280701
+SUMMARY:Kryptowerte (CARF): Erste Meldung der Anbieter an die ESTV für das
+  Jahr 2027
 DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
