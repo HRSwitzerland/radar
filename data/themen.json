@@ -544,6 +544,11 @@
               "d": "Bewerbung, Personaldossier, Überwachung"
             },
             {
+              "t": "Mobbing und sexuelle Belästigung",
+              "u": "mobbing-sexuelle-belaestigung.html",
+              "d": "Schutzpflicht, Abklärung und Haftung"
+            },
+            {
               "t": "Konkurrenzverbot",
               "u": "konkurrenzverbot.html",
               "d": "Voraussetzungen und Grenzen"
@@ -837,25 +842,25 @@
       "sections": [
         {
           "h": "Die gesetzlichen Kündigungsfristen",
-          "p": "In der Probezeit kann das Arbeitsverhältnis jederzeit mit einer Frist von sieben Tagen gekündigt werden (Art. 335b OR). Danach gelten nach Art. 335c OR im ersten Dienstjahr ein Monat, vom zweiten bis und mit neunten Dienstjahr zwei Monate und ab dem zehnten Dienstjahr drei Monate, jeweils auf das Ende eines Monats. Abweichungen sind durch schriftliche Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag möglich; unter einen Monat darf die Frist nur durch GAV und nur für das erste Dienstjahr gesenkt werden."
+          "p": "In der Probezeit kann das Arbeitsverhältnis jederzeit mit einer Frist von sieben Tagen gekündigt werden (Art. 335b OR). Danach gelten nach Art. 335c OR im ersten Dienstjahr ein Monat, vom zweiten bis und mit neunten Dienstjahr zwei Monate und ab dem zehnten Dienstjahr drei Monate, jeweils auf das Ende eines Monats; vertraglich kann auch ein anderer Endtermin vereinbart werden. Abweichungen sind durch schriftliche Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag möglich; unter einen Monat darf die Frist nur durch GAV und nur für das erste Dienstjahr gesenkt werden. Kündigt der Arbeitgeber und besteht noch Anspruch auf den Urlaub des anderen Elternteils, verlängert sich die Kündigungsfrist um die nicht bezogenen Urlaubstage (Art. 335c Abs. 3 OR)."
         },
         {
           "h": "Form und Begründung",
-          "p": "Das Gesetz schreibt für die Kündigung keine Form vor; aus Beweisgründen empfiehlt sich die Schriftform mit nachweisbarem Zugang. Massgebend ist der Zeitpunkt, in dem die Kündigung bei der Empfängerin oder dem Empfänger eintrifft. Auf Verlangen muss die kündigende Partei die Kündigung schriftlich begründen (Art. 335 Abs. 2 OR). Die Begründung sollte wahr und vollständig sein, denn sie wird in einem späteren Streit oft zum zentralen Beweismittel."
+          "p": "Das Gesetz schreibt für die Kündigung keine Form vor, eine mündliche Kündigung ist gültig; Arbeitsvertrag, GAV oder NAV können aber die Schriftform verlangen. Aus Beweisgründen empfiehlt sich ohnehin die Schriftform mit nachweisbarem Zugang, etwa per Einschreiben oder persönlicher Übergabe gegen Unterschrift. Massgebend ist der Zeitpunkt, in dem die Kündigung bei der Empfängerin oder dem Empfänger eintrifft, nicht das Datum des Poststempels; den Zugang muss die kündigende Partei beweisen. Auf Verlangen muss die kündigende Partei die Kündigung schriftlich begründen (Art. 335 Abs. 2 OR). Die Begründung sollte wahr und vollständig sein, denn sie wird in einem späteren Streit oft zum zentralen Beweismittel."
         },
         {
           "h": "Missbräuchliche Kündigung",
-          "p": "Missbräuchlich ist eine Kündigung etwa wegen einer persönlichen Eigenschaft, wegen der Ausübung verfassungsmässiger Rechte, als Rachekündigung nach dem Geltendmachen von Ansprüchen aus dem Arbeitsverhältnis oder bei einer Massenentlassung ohne Konsultation (Art. 336 OR). Die Kündigung bleibt gültig, die betroffene Person kann aber eine Entschädigung von bis zu sechs Monatslöhnen verlangen (Art. 336a OR). Voraussetzung ist eine schriftliche Einsprache bis zum Ende der Kündigungsfrist und eine Klage innert 180 Tagen nach Ende des Arbeitsverhältnisses (Art. 336b OR)."
+          "p": "Missbräuchlich ist eine Kündigung etwa wegen einer persönlichen Eigenschaft, wegen der Ausübung verfassungsmässiger Rechte, als Rachekündigung nach dem Geltendmachen von Ansprüchen aus dem Arbeitsverhältnis oder bei einer Massenentlassung ohne Konsultation (Art. 336 OR). Die Kündigung bleibt gültig, die betroffene Person kann aber eine Entschädigung von bis zu sechs Monatslöhnen verlangen, bei fehlender Konsultation in der Massenentlassung höchstens zwei Monatslöhne (Art. 336a OR). Voraussetzung ist eine schriftliche Einsprache bis zum Ende der Kündigungsfrist und eine Klage innert 180 Tagen nach Ende des Arbeitsverhältnisses (Art. 336b OR). Den Missbrauch muss grundsätzlich die gekündigte Person beweisen. Auch eine Kündigung wegen eines Konflikts am Arbeitsplatz ist zulässig, wenn der Arbeitgeber zuvor zumutbare Schritte zur Entschärfung unternommen und dokumentiert hat; nicht jede Kündigung nach einer Kritik ist eine Rachekündigung (BGer 4A_31/2026). Im Paket Schweiz-EU haben beide Räte einen verstärkten Kündigungsschutz für gewählte Arbeitnehmervertretungen gutgeheissen; in Kraft ist davon nichts, Schlussabstimmung und Volksabstimmung stehen aus."
         },
         {
           "h": "Typische Fehler in der Praxis",
-          "p": "Häufig werden Sperrfristen übersehen, etwa wenn eine Kündigung kurz nach einer Krankmeldung ausgesprochen wird, oder der Endtermin wird falsch berechnet. Problematisch sind auch Kündigungen, deren zeitlicher Ablauf den Eindruck einer Reaktion auf eine Beschwerde oder ein Arztzeugnis erweckt. Eine saubere Dokumentation von Leistungs- oder Verhaltensproblemen und ein geordneter Prozess mit Gespräch, Verwarnung und Entscheid schützen vor solchen Vorwürfen."
+          "p": "Häufig werden Sperrfristen übersehen, etwa wenn eine Kündigung kurz nach einer Krankmeldung ausgesprochen wird, oder der Endtermin wird falsch berechnet. Eine Kündigung durch den Arbeitgeber während einer Sperrfrist ist nichtig (Art. 336c OR). Eine neue, vom ersten Ereignis ausreichend unabhängige Krankheit kann eine neue Sperrfrist auslösen, auch wenn die erste bereits abgelaufen ist; die Unabhängigkeit muss die arbeitnehmende Person beweisen (BGer 4A_236/2026). Problematisch sind auch Kündigungen, deren zeitlicher Ablauf den Eindruck einer Reaktion auf eine Beschwerde oder ein Arztzeugnis erweckt. Eine saubere Dokumentation von Leistungs- oder Verhaltensproblemen und ein geordneter Prozess mit Gespräch, Verwarnung und Entscheid schützen vor solchen Vorwürfen."
         }
       ],
       "faq": [
         {
           "q": "Wie lange ist die Kündigungsfrist in der Probezeit?",
-          "a": "Sieben Tage, sofern nichts anderes schriftlich vereinbart ist. Die Kündigung ist jederzeit möglich, nicht nur auf ein Monatsende (Art. 335b OR)."
+          "a": "Sieben Tage, sofern im Arbeitsvertrag, NAV oder GAV nichts anderes schriftlich vereinbart ist. Die Kündigung ist jederzeit möglich, nicht nur auf ein Monatsende (Art. 335b OR)."
         },
         {
           "q": "Muss eine Kündigung begründet werden?",
@@ -863,7 +868,11 @@
         },
         {
           "q": "Was droht bei einer missbräuchlichen Kündigung?",
-          "a": "Die Kündigung bleibt wirksam. Das Gericht kann aber eine Entschädigung von bis zu sechs Monatslöhnen zusprechen, wenn die betroffene Person rechtzeitig schriftlich Einsprache erhoben und fristgerecht geklagt hat."
+          "a": "Die Kündigung bleibt wirksam. Das Gericht kann aber eine Entschädigung von bis zu sechs Monatslöhnen zusprechen (bei fehlender Konsultation in der Massenentlassung höchstens zwei), wenn die betroffene Person rechtzeitig schriftlich Einsprache erhoben und innert 180 Tagen nach Ende des Arbeitsverhältnisses geklagt hat."
+        },
+        {
+          "q": "Darf ich während einer Krankheit kündigen?",
+          "a": "Nach der Probezeit nicht während der Sperrfrist: Sie beträgt bei unverschuldeter Arbeitsunfähigkeit 30 Tage im ersten, 90 Tage vom zweiten bis fünften und 180 Tage ab dem sechsten Dienstjahr. Eine Kündigung in dieser Zeit ist nichtig. Eine vorher ausgesprochene Kündigung bleibt gültig, die Kündigungsfrist wird aber unterbrochen (Art. 336c OR)."
         }
       ],
       "tools": [
@@ -875,7 +884,10 @@
         "Art. 335c OR",
         "Art. 336 OR",
         "Art. 336a OR",
-        "Art. 336b OR"
+        "Art. 336b OR",
+        "Art. 336c OR",
+        "BGer 4A_31/2026",
+        "BGer 4A_236/2026"
       ],
       "match": {
         "tags": [
@@ -883,6 +895,8 @@
           "Änderungskündigung",
           "Kündigungsschutz",
           "Missbräuchliche Kündigung",
+          "Rachekündigung",
+          "Kündigungsfrist",
           "Retorsion"
         ],
         "words": [
@@ -890,7 +904,7 @@
           "kündig"
         ]
       },
-      "stand": "2026-12-01"
+      "stand": "2026-12-18"
     },
     {
       "slug": "kuendigungsgespraech",
@@ -904,7 +918,7 @@
       "sections": [
         {
           "h": "Worauf es ankommt",
-          "p": "Ein gutes Kündigungsgespräch ist kurz, klar und respektvoll. Der Entscheid ist gefallen und wird nicht verhandelt. Die betroffene Person soll in den ersten Minuten wissen, worum es geht, und am Ende wissen, wie es weitergeht. Fehler passieren meist vorher: eine übersehene Sperrfrist, eine fehlende Dokumentation oder ein Zeitpunkt, der als verletzend empfunden wird."
+          "p": "Ein gutes Kündigungsgespräch ist kurz, klar und respektvoll. Der Entscheid ist gefallen und wird nicht verhandelt. Die betroffene Person soll in den ersten Minuten wissen, worum es geht, und am Ende wissen, wie es weitergeht. Fehler passieren meist vorher: eine übersehene Sperrfrist, eine fehlende Dokumentation oder ein Zeitpunkt, der als verletzend empfunden wird. Auch die Art und Weise zählt: Eine schwere Persönlichkeitsverletzung im Umfeld der Kündigung, etwa eine blossstellende Bekanntgabe, kann eine an sich zulässige Kündigung missbräuchlich machen; bloss ungeschicktes oder unanständiges Verhalten reicht dafür aber nicht (BGE 132 III 115)."
         },
         {
           "h": "Was Sie im Gespräch sagen und was besser nicht",
@@ -979,7 +993,7 @@
           "items": [
             {
               "t": "Sperrfristen prüfen",
-              "d": "Krankheit oder Unfall, Schwangerschaft und 16 Wochen nach der Geburt, Militär-, Zivil- oder Schutzdienst, Betreuungsurlaub: Nach der Probezeit ist eine Kündigung während einer Sperrfrist nichtig (Art. 336c OR).",
+              "d": "Krankheit oder Unfall (auch bei teilweiser Arbeitsunfähigkeit), Schwangerschaft und 16 Wochen nach der Geburt, Militär-, Zivil- oder Schutzdienst, Betreuungsurlaub, Urlaub des hinterlassenen Elternteils, behördlich angeordneter Hilfseinsatz im Ausland: Nach der Probezeit ist eine Kündigung während einer Sperrfrist nichtig (Art. 336c OR). Prüfen, ob um den Tag der Übergabe eine Arbeitsunfähigkeit läuft; im Zweifel das Gespräch verschieben.",
               "th": "sperrfristen"
             },
             {
@@ -994,12 +1008,13 @@
             },
             {
               "t": "Missbrauchsrisiko prüfen",
-              "d": "Hat die Person kürzlich Ansprüche geltend gemacht, Missstände gemeldet oder ist sie Arbeitnehmervertreterin? Kündigungen als Reaktion darauf können missbräuchlich sein (Art. 336 OR).",
+              "d": "Hat die Person kürzlich Ansprüche geltend gemacht, Missstände gemeldet oder ist sie Arbeitnehmervertreterin? Kündigungen als Reaktion darauf können missbräuchlich sein (Art. 336 OR). Einem verstärkten Kündigungsschutz für gewählte Arbeitnehmervertretungen (Aussprache vor der Kündigung) haben im Paket Schweiz-EU beide Räte zugestimmt; in Kraft ist er nicht, Schlussabstimmung und Volksabstimmung stehen aus.",
               "th": "missbraeuchliche-kuendigung"
             },
             {
               "t": "Ältere und langjährige Mitarbeitende",
-              "d": "Erhöhte Fürsorgepflicht: vorher informieren, anhören und mildere Massnahmen prüfen (BGE 132 III 115). Das Vorgehen dokumentieren."
+              "d": "Erhöhte Fürsorgepflicht: vorher informieren, anhören und Alternativen prüfen ist die beste Absicherung (BGE 132 III 115). Starre Pflichten sind es seit BGer 4A_44/2021 nicht mehr: Das Alter allein genügt nicht, massgebend sind alle Umstände wie Dienstjahre, Funktion, Lohn und Kündigungsgrund. Das Vorgehen dokumentieren.",
+              "th": "kuendigung-aeltere-mitarbeitende"
             },
             {
               "t": "Dokumentation vollständig",
@@ -1113,7 +1128,7 @@
             },
             {
               "t": "Lohn, Sozialversicherungen und Pensionskasse",
-              "d": "Austritt im Lohnsystem erfassen, Pensionskasse und Krankentaggeldversicherung melden. Auf die Nachdeckung bei der Unfallversicherung von 31 Tagen und die Abredeversicherung hinweisen.",
+              "d": "Austritt im Lohnsystem erfassen, Pensionskasse und Krankentaggeldversicherung melden. Auf die Nachdeckung bei der Unfallversicherung von 31 Tagen und die Abredeversicherung hinweisen. Bei einer Krankentaggeldversicherung nach VVG über das Übertrittsrecht in die Einzelversicherung informieren; das ist Sache des Arbeitgebers, die Frist steht in den Versicherungsbedingungen.",
               "th": "sozialversicherungen-lohn"
             },
             {
@@ -1122,11 +1137,11 @@
             },
             {
               "t": "Zeit für die Stellensuche",
-              "d": "Die Person hat Anspruch auf die übliche freie Zeit für die Stellensuche (Art. 329 Abs. 3 OR)."
+              "d": "Die Person hat Anspruch auf die für die Stellensuche erforderliche freie Zeit (Art. 329 Abs. 3 OR)."
             },
             {
               "t": "Arbeitszeugnis",
-              "d": "Auf Wunsch ein Zwischenzeugnis, spätestens zum Austritt das Schlusszeugnis (Art. 330a OR).",
+              "d": "Die Person kann jederzeit ein Zeugnis verlangen (Art. 330a OR). Üblich ist nach der Kündigung ein Zwischenzeugnis und zum Austritt das Schlusszeugnis.",
               "th": "arbeitszeugnis"
             },
             {
@@ -1151,7 +1166,7 @@
         },
         {
           "q": "Was gilt, wenn die Person nach dem Gespräch krank wird?",
-          "a": "Wurde die Kündigung vor der Krankheit zugestellt, ist sie gültig. Fällt die Krankheit in die Kündigungsfrist, wird diese nach der Probezeit unterbrochen und läuft nach der Genesung weiter (Art. 336c Abs. 2 OR)."
+          "a": "Wurde die Kündigung vor der Krankheit zugestellt, ist sie gültig. Fällt die Arbeitsunfähigkeit nach der Probezeit in die Kündigungsfrist, steht diese still, solange die Arbeitsunfähigkeit dauert, höchstens aber 30, 90 oder 180 Tage je nach Dienstjahr. Danach läuft sie weiter und verlängert sich bis zum nächsten Endtermin, meist einem Monatsende (Art. 336c Abs. 2 und 3 OR). Eine neue, von der ersten unabhängige Krankheit kann eine neue Sperrfrist auslösen, ein Rückfall derselben Krankheit nicht (BGer 4A_236/2026)."
         },
         {
           "q": "Wer sollte das Kündigungsgespräch führen?",
@@ -1173,7 +1188,10 @@
         "Art. 336c OR",
         "Art. 329 Abs. 3 OR",
         "Art. 330a OR",
-        "Art. 339a OR"
+        "Art. 339a OR",
+        "BGE 132 III 115",
+        "BGer 4A_44/2021",
+        "BGer 4A_236/2026"
       ],
       "match": {
         "tags": [
@@ -1184,7 +1202,7 @@
           "Kündigungsgespräch"
         ]
       },
-      "stand": "2026-12-01"
+      "stand": "2026-12-18"
     },
     {
       "slug": "sperrfristen",
@@ -5991,6 +6009,195 @@
         }
       ],
       "stand": "2026-12-14"
+    },
+    {
+      "slug": "mobbing-sexuelle-belaestigung",
+      "category": "arbeitsrecht",
+      "short": "Mobbing und sexuelle Belästigung",
+      "title": "Mobbing und sexuelle Belästigung am Arbeitsplatz: Pflichten des Arbeitgebers",
+      "seo_title": "Mobbing am Arbeitsplatz: Pflichten des Arbeitgebers",
+      "description": "Was Arbeitgeber gegen Mobbing und sexuelle Belästigung tun müssen, wie sie sich mit Prävention absichern und wann Entschädigung oder Kündigung droht.",
+      "intro": "Arbeitgeber müssen ihre Mitarbeitenden vor Mobbing und sexueller Belästigung schützen. Das verlangen Obligationenrecht, Arbeitsgesetz und Gleichstellungsgesetz. Nicht jeder Konflikt und nicht jede harte Kritik ist aber Mobbing, und auch die beschuldigte Person hat Anspruch auf ein faires Verfahren. Wer vorbeugt, Meldungen rasch abklärt und konsequent handelt, senkt das Haftungsrisiko deutlich. Diese Seite fasst die Rechtslage und die Praxis des Bundesgerichts aus Arbeitgebersicht zusammen.",
+      "sections": [
+        {
+          "h": "Rechtsgrundlagen: Schutzpflicht aus OR, Arbeitsgesetz und GlG",
+          "p": "Nach Art. 328 Abs. 1 OR muss der Arbeitgeber die Persönlichkeit der Mitarbeitenden achten und schützen. Das Gesetz nennt ausdrücklich die Pflicht, dafür zu sorgen, dass niemand sexuell belästigt wird und Opfern keine weiteren Nachteile entstehen. Nach Art. 328 Abs. 2 OR trifft er zum Schutz von Gesundheit und persönlicher Integrität die Massnahmen, die nach der Erfahrung notwendig, nach dem Stand der Technik anwendbar und den Verhältnissen des Betriebs angemessen sind. Das Arbeitsgesetz verlangt dasselbe öffentlich-rechtlich (Art. 6 Abs. 1 ArG und Art. 2 ArGV 3); die kantonalen Arbeitsinspektorate können den Schutz der persönlichen Integrität kontrollieren und Verbesserungen verlangen. Für sexuelle Belästigung gilt zusätzlich das Gleichstellungsgesetz: Sie ist eine Diskriminierung (Art. 4 GlG). Ein eigenes Mobbing-Gesetz gibt es nicht; hier stützt sich alles auf Art. 328 OR und den Gesundheitsschutz. Im Parlament ist die Genehmigung des ILO-Übereinkommens Nr. 190 gegen Gewalt und Belästigung in der Arbeitswelt hängig; der Ständerat hat am 3. Dezember 2026 zugestimmt, der Entscheid des Nationalrats steht noch aus. Nach Einschätzung des Bundesrats ist das Übereinkommen nicht direkt anwendbar, weil die erfassten Verhaltensweisen bereits verboten sind."
+        },
+        {
+          "h": "Was Mobbing ist und was nicht",
+          "p": "Das Bundesgericht versteht unter Mobbing eine Abfolge feindseliger Äusserungen oder Handlungen, die über längere Zeit häufig wiederholt werden und darauf abzielen, eine Person am Arbeitsplatz zu isolieren, an den Rand zu drängen oder auszuschliessen (BGer 4A_128/2007). Kein Mobbing ist ein blosser Konflikt oder ein schlechtes Arbeitsklima. Ebenso wenig liegt Mobbing vor, wenn Vorgesetzte Mitarbeitende, auch wiederholt und mit Hinweis auf arbeitsrechtliche Konsequenzen, an ihre Pflichten erinnern, Ziele setzen oder ihre Führungsaufgaben nicht in jeder Hinsicht vorbildlich erfüllen. Das Bundesgericht weist zudem darauf hin, dass Mobbing auch nur empfunden oder als Abwehr gegen berechtigte Kritik und Massnahmen behauptet sein kann. Wer Mobbing geltend macht, muss es beweisen; weil das schwierig ist, lassen die Gerichte übereinstimmende Indizien genügen. Für Arbeitgeber heisst das: Leistungs- und Verhaltensprobleme sachlich, zeitnah und schriftlich ansprechen, dann ist berechtigte Führung gut von Mobbing abgrenzbar. Konflikte darf HR trotzdem nicht laufen lassen: Auch ein Konflikt ohne Mobbing verpflichtet den Arbeitgeber, zumutbare Schritte zur Entschärfung zu unternehmen (BGE 132 III 115)."
+        },
+        {
+          "h": "Sexuelle Belästigung: weiter Begriff, schon ein Vorfall kann genügen",
+          "p": "Als sexuelle Belästigung gilt jedes unerwünschte Verhalten mit sexuellem Bezug oder aufgrund der Geschlechtszugehörigkeit, das die Würde einer Person am Arbeitsplatz verletzt (Art. 4 GlG). Dazu gehören anzügliche Bemerkungen und Witze, das Zeigen pornografischer Inhalte, unerwünschte Berührungen, Annäherungsversuche mit Versprechen oder Drohungen bis hin zu Übergriffen. Anders als beim Mobbing braucht es keine Wiederholung über längere Zeit. Massgebend ist nicht die Absicht der handelnden Person, sondern wie das Verhalten bei der betroffenen Person ankommt. Aus dem Schweigen einer Mitarbeiterin in einem Unterstellungsverhältnis darf kein Einverständnis abgeleitet werden (BGer 4A_105/2018). Die Schutzpflicht gilt auch bei Belästigung durch Kundschaft, Gäste, Patientinnen und Patienten, Lieferanten oder Temporärpersonal sowie an Firmenanlässen."
+        },
+        {
+          "h": "Prävention: die beste Absicherung für Arbeitgeber",
+          "p": "Bei sexueller Belästigung kann das Gericht der betroffenen Person eine Entschädigung gegen den Arbeitgeber zusprechen, wenn dieser nicht beweist, dass er die nach der Erfahrung notwendigen und angemessenen Massnahmen zur Verhinderung getroffen hat, die ihm zumutbar waren (Art. 5 Abs. 3 GlG). Die Beweislast liegt beim Arbeitgeber. Prävention ist deshalb nicht nur Pflicht, sondern das wichtigste Verteidigungsmittel, und sie muss belegbar sein. Was SECO und EBG empfehlen und was sich in der Praxis bewährt hat:",
+          "items": [
+            {
+              "t": "Schriftliche Grundsatzerklärung oder Reglement",
+              "d": "Klare Haltung gegen Mobbing und sexuelle Belästigung auf allen Stufen, Definitionen mit Beispielen, Zuständigkeiten, Meldeweg, Ablauf der Abklärung und mögliche Sanktionen."
+            },
+            {
+              "t": "Anlaufstelle oder Vertrauensperson",
+              "d": "Intern oder extern, nicht in der Linie der Betroffenen, zur Verschwiegenheit verpflichtet und geschult. Für KMU ist eine externe Stelle oft die praktischste Lösung."
+            },
+            {
+              "t": "Information aller Mitarbeitenden",
+              "d": "Reglement beim Eintritt abgeben, regelmässig in Erinnerung rufen und die Kenntnisnahme festhalten."
+            },
+            {
+              "t": "Schulung der Führungskräfte",
+              "d": "Vorgesetzte müssen Warnzeichen erkennen, früh eingreifen und wissen, wann sie HR einschalten."
+            },
+            {
+              "t": "Gute Arbeitsorganisation",
+              "d": "Klare Rollen, bewältigbare Arbeitsmengen und funktionierende Kommunikation beugen eskalierenden Konflikten vor."
+            },
+            {
+              "t": "Dokumentation",
+              "d": "Schulungen, Informationen und Massnahmen mit Datum festhalten; ohne Belege gelingt der Entlastungsbeweis kaum."
+            }
+          ]
+        },
+        {
+          "h": "Wenn eine Meldung eingeht: abklären, schützen, fair bleiben",
+          "p": "Geht eine Meldung ein, muss der Arbeitgeber handeln: offensichtliches Fehlverhalten sofort stoppen, Schutzmassnahmen prüfen (etwa räumliche oder organisatorische Trennung, nötigenfalls eine Freistellung als Schutzmassnahme) und den Sachverhalt rasch abklären. Bei unklarer Lage empfehlen SECO und EBG eine schriftlich dokumentierte Untersuchung: Anhörung der meldenden Person, Anhörung der beschuldigten Person, Befragung von Zeuginnen und Zeugen, Bericht. Auch die beschuldigte Person steht unter dem Schutz von Art. 328 OR. Strafprozessuale Garantien muss ein privater Arbeitgeber nicht gewähren; es genügt, sie mit den Vorwürfen zu konfrontieren und ihr Gelegenheit zur Stellungnahme zu geben. Eine Kündigung auf Verdacht ist erst missbräuchlich, wenn der Arbeitgeber leichtfertig, ohne vernünftigen Grund oder ohne genügende Abklärung handelt (BGer 4A_368/2023). Die Mitarbeitenden sind zur Mitwirkung verpflichtet: Sie müssen den Arbeitgeber beim Gesundheitsschutz unterstützen (Art. 6 Abs. 3 ArG) und an einer Untersuchung im Rahmen ihrer Treuepflicht (Art. 321a OR) und der Weisungen mitwirken, etwa durch wahrheitsgemässe Auskunft. Wer wissentlich falsche Vorwürfe erhebt, verletzt seinerseits seine Pflichten und muss mit Konsequenzen rechnen."
+        },
+        {
+          "h": "Massnahmen und Sanktionen bis zur fristlosen Kündigung",
+          "p": "Ist ein Fehlverhalten erstellt, wählt der Arbeitgeber die Massnahme nach Schwere, Funktion und Vorgeschichte: Gespräch mit klaren Erwartungen, Coaching, Versetzung, Verwarnung mit Kündigungsandrohung, ordentliche Kündigung oder fristlose Entlassung nach Art. 337 OR. Eine fristlose Entlassung ist nur bei besonders schwerem Fehlverhalten ohne vorherige Verwarnung zulässig. Das Bundesgericht hat sie bei einem langjährigen Küchenchef bestätigt, der eine Auszubildende sexuell belästigt, seine Stellung missbraucht und die Vorfälle danach verharmlost hatte (BGer 4A_105/2018); bei Kaderpersonen mit Einfluss gilt das Vertrauen nach einer Belästigung in der Regel als zerstört. Umgekehrt ist nicht jede Belästigung automatisch ein Grund für eine fristlose Entlassung: Das Bundesverwaltungsgericht hat sie nach einer einzelnen belästigenden E-Mail eines Mitarbeiters ohne Vorgesetztenfunktion als ungerechtfertigt beurteilt, weil eine Verwarnung oder ordentliche Kündigung zumutbar gewesen wäre (BVGer A-1979/2024). Wichtig ist der Zeitfaktor: Die Abklärung muss sofort beginnen und zügig vorangehen; nach deren Abschluss bleiben in der Regel nur zwei bis drei Arbeitstage für den Entscheid. Wer die Reaktion nicht dokumentiert, riskiert zudem, dass Untätigkeit als Verletzung der Schutzpflicht gegenüber dem Opfer ausgelegt wird."
+        },
+        {
+          "h": "Haftungsrisiken: Entschädigung, Genugtuung und Kündigungsschutz",
+          "p": "Gelingt der Entlastungsbeweis bei sexueller Belästigung nicht, kann das Gericht eine Entschädigung von höchstens sechs Monatslöhnen zusprechen, berechnet auf dem schweizerischen Durchschnittslohn und nicht auf dem Lohn der betroffenen Person (Art. 5 Abs. 3 und 4 GlG). Schadenersatz, Genugtuung und weitere vertragliche Ansprüche bleiben vorbehalten (Art. 5 Abs. 5 GlG). Eine Genugtuung nach Art. 49 OR setzt eine Persönlichkeitsverletzung voraus, deren Schwere sie rechtfertigt; das kommt auch bei Mobbing in Betracht, wenn der Arbeitgeber seine Schutzpflicht verletzt hat. Besonders heikel sind Kündigungen: Wer einer Person kündigt, deren Leistungseinbruch auf Mobbing zurückgeht, das der Arbeitgeber nicht verhindert hat, kündigt missbräuchlich, weil niemand aus eigenem pflichtwidrigem Verhalten Vorteile ziehen darf (BGE 125 III 70). Eine Kündigung als Reaktion auf eine berechtigte Beschwerde ist missbräuchlich nach Art. 336 Abs. 1 lit. d OR, mit einer Entschädigung von bis zu sechs Monatslöhnen (Art. 336a OR). Bei Beschwerden wegen sexueller Belästigung oder anderer Diskriminierung geht Art. 10 GlG weiter: Eine Kündigung ohne begründeten Anlass während eines innerbetrieblichen Beschwerdeverfahrens oder eines Gerichtsverfahrens und sechs Monate darüber hinaus ist anfechtbar und kann aufgehoben werden; das Gericht kann eine provisorische Wiedereinstellung anordnen."
+        },
+        {
+          "h": "Krankheit infolge Mobbing: Lohnfortzahlung und Sperrfrist",
+          "p": "Lassen sich Mitarbeitende wegen eines Konflikts oder Mobbing krankschreiben, gilt grundsätzlich die Lohnfortzahlung nach Art. 324a OR beziehungsweise die Krankentaggeldversicherung, unabhängig davon, ob der Vorwurf zutrifft. Häufig ist die Arbeitsunfähigkeit aber auf den konkreten Arbeitsplatz beschränkt: Die Person kann dort nicht arbeiten, wäre aber an einer anderen Stelle einsatzfähig. Nach Lehre und Praxis besteht dann für eine begrenzte Zeit ein Lohnanspruch, der Kündigungsschutz der Sperrfrist (Art. 336c OR) greift nach der Rechtsprechung aber nicht, weil die Stellensuche nicht beeinträchtigt ist (bestätigt für das Bundespersonalrecht in BGer 1C_595/2023). Wirkt sich die Erkrankung auf das ganze Leben aus, gilt die Sperrfrist dagegen normal. Arbeitgeber sollten in solchen Fällen eine vertrauensärztliche Abklärung mit konkreten Fragen zur Arbeitsfähigkeit an einem anderen Arbeitsplatz veranlassen. Hat der Arbeitgeber die Erkrankung durch eine Verletzung seiner Schutzpflicht mitverursacht, drohen über die Lohnfortzahlung hinaus Schadenersatz- und Genugtuungsforderungen, und eine Kündigung wegen der Absenzen kann missbräuchlich sein."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Muss der Arbeitgeber jeder Meldung wegen Mobbing oder Belästigung nachgehen?",
+          "a": "Ja. Die Schutzpflicht nach Art. 328 OR verlangt, dass der Arbeitgeber Meldungen ernst nimmt, offensichtliches Fehlverhalten sofort stoppt und unklare Sachverhalte rasch abklärt. Wie aufwendig die Abklärung sein muss, hängt von der Schwere der Vorwürfe ab. Untätigkeit ist das grösste Haftungsrisiko."
+        },
+        {
+          "q": "Ist strenge Kritik von Vorgesetzten schon Mobbing?",
+          "a": "Nein. Nach der Rechtsprechung des Bundesgerichts sind Konflikte, ein schlechtes Arbeitsklima oder die auch wiederholte Aufforderung, die Arbeitspflichten zu erfüllen, kein Mobbing. Mobbing setzt systematische, über längere Zeit wiederholte feindselige Handlungen voraus, die eine Person ausgrenzen sollen. Kritik sollte trotzdem sachlich, konkret und dokumentiert erfolgen."
+        },
+        {
+          "q": "Wie hoch ist die Entschädigung bei sexueller Belästigung?",
+          "a": "Kann der Arbeitgeber nicht beweisen, dass er die notwendigen und angemessenen Präventionsmassnahmen getroffen hat, kann das Gericht höchstens sechs Monatslöhne zusprechen, berechnet auf dem schweizerischen Durchschnittslohn (Art. 5 Abs. 3 und 4 GlG). Dazu können Schadenersatz und Genugtuung kommen."
+        },
+        {
+          "q": "Darf ich eine Person wegen sexueller Belästigung fristlos entlassen?",
+          "a": "Bei besonders schwerem Fehlverhalten ja, auch ohne vorherige Verwarnung, wie das Bundesgericht im Urteil 4A_105/2018 bestätigt hat. Bei weniger gravierenden Vorfällen ist eine Verwarnung oder ordentliche Kündigung meist der sicherere Weg. Wer fristlos entlassen will, muss sofort abklären und nach Abschluss der Abklärung innert weniger Arbeitstage entscheiden."
+        },
+        {
+          "q": "Darf ich der Person kündigen, die eine Beschwerde eingereicht hat?",
+          "a": "Nur aus einem klar dokumentierten, sachlichen Grund, der mit der Beschwerde nichts zu tun hat. Eine Kündigung als Reaktion auf eine berechtigte Beschwerde ist missbräuchlich (Art. 336 Abs. 1 lit. d OR). Bei Beschwerden wegen sexueller Belästigung ist eine Kündigung ohne begründeten Anlass während des Verfahrens und sechs Monate danach anfechtbar und kann aufgehoben werden (Art. 10 GlG)."
+        },
+        {
+          "q": "Gilt die Sperrfrist, wenn jemand wegen Mobbing krankgeschrieben ist?",
+          "a": "Nicht immer. Ist die Arbeitsunfähigkeit auf den bisherigen Arbeitsplatz beschränkt, greift die Sperrfrist nach der Rechtsprechung nicht, der Lohn ist aber für eine begrenzte Zeit trotzdem geschuldet. Ob das zutrifft, sollte eine vertrauensärztliche Abklärung klären. Eine Kündigung wegen Leistungseinbussen, die auf nicht verhindertes Mobbing zurückgehen, bleibt missbräuchlich."
+        }
+      ],
+      "refs": [
+        "Art. 328 OR",
+        "Art. 336 Abs. 1 lit. d OR",
+        "Art. 336a OR",
+        "Art. 336c OR",
+        "Art. 337 OR",
+        "Art. 321a OR",
+        "Art. 324a OR",
+        "Art. 49 OR",
+        "Art. 4 GlG",
+        "Art. 5 Abs. 3 bis 5 GlG",
+        "Art. 10 GlG",
+        "Art. 6 ArG",
+        "Art. 2 ArGV 3",
+        "BGE 125 III 70",
+        "BGE 132 III 115",
+        "BGer 4A_128/2007",
+        "BGer 4A_105/2018",
+        "BGer 4A_368/2023",
+        "BGer 1C_595/2023",
+        "BVGer A-1979/2024"
+      ],
+      "match": {
+        "tags": [
+          "Mobbing",
+          "Belästigung",
+          "Sexuelle Belästigung",
+          "Persönlichkeitsschutz",
+          "Interne Untersuchung"
+        ],
+        "words": [
+          "Mobbing",
+          "Belästigung",
+          "Bossing",
+          "Persönlichkeitsschutz"
+        ]
+      },
+      "tools": [
+        "lohnfortzahlung",
+        "kuendigung"
+      ],
+      "checklist": [
+        {
+          "h": "Schutz vor Mobbing und sexueller Belästigung",
+          "items": [
+            {
+              "t": "Reglement erlassen",
+              "d": "Grundsatzerklärung, Definitionen mit Beispielen, Meldeweg, Ablauf der Abklärung und Sanktionen schriftlich festlegen."
+            },
+            {
+              "t": "Anlaufstelle bestimmen",
+              "d": "Interne oder externe Vertrauensperson ausserhalb der Linie benennen, schulen und bekannt machen."
+            },
+            {
+              "t": "Mitarbeitende informieren",
+              "d": "Reglement beim Eintritt abgeben, regelmässig in Erinnerung rufen und Kenntnisnahme festhalten."
+            },
+            {
+              "t": "Führungskräfte schulen",
+              "d": "Warnzeichen erkennen, früh eingreifen, Konflikte entschärfen und HR rechtzeitig einbeziehen."
+            },
+            {
+              "t": "Prävention dokumentieren",
+              "d": "Schulungen und Massnahmen mit Datum belegen; das ist der Entlastungsbeweis nach Art. 5 Abs. 3 GlG."
+            },
+            {
+              "t": "Meldungen sofort bearbeiten",
+              "d": "Offensichtliches Fehlverhalten stoppen und Schutzmassnahmen prüfen, nötigenfalls eine Freistellung.",
+              "th": "freistellung"
+            },
+            {
+              "t": "Fair abklären",
+              "d": "Beide Seiten und Zeugen anhören, Protokolle gegenlesen lassen, Akten getrennt vom Personaldossier führen.",
+              "th": "datenschutz-arbeitsverhaeltnis"
+            },
+            {
+              "t": "Rasch entscheiden",
+              "d": "Bei schweren Vorfällen die Frist für eine fristlose Entlassung im Blick behalten.",
+              "th": "fristlose-kuendigung"
+            },
+            {
+              "t": "Meldende Person schützen",
+              "d": "Keine Nachteile wegen der Meldung; Kündigungen oder Versetzungen nur mit klar dokumentiertem sachlichem Grund.",
+              "th": "missbraeuchliche-kuendigung"
+            },
+            {
+              "t": "Krankheitsfälle begleiten",
+              "d": "Bei arbeitsplatzbezogener Arbeitsunfähigkeit vertrauensärztlich abklären lassen und Sperrfristen prüfen.",
+              "th": "sperrfristen"
+            }
+          ]
+        }
+      ],
+      "stand": "2026-12-18"
     }
   ]
 }

@@ -12,6 +12,114 @@
   "updated": "2026-12-18",
   "articles": [
     {
+      "id": "eu-ki-verordnung-schweizer-firmen-hr-recruiting-2027",
+      "published": "2026-12-18",
+      "type": "hintergrund",
+      "category": "legal",
+      "tags": [
+        "KI",
+        "EU-Recht",
+        "Recruiting",
+        "Datenschutz",
+        "Compliance"
+      ],
+      "title": "EU-KI-Verordnung: Was Schweizer Firmen und HR bis Dezember 2027 klären sollten",
+      "seo_title": "EU-KI-Verordnung: Pflichten für Schweizer Firmen und HR",
+      "teaser": "Die EU hat die Regeln für Hochrisiko-KI verschoben, für KI im Recruiting und im Personalmanagement gelten sie neu ab 2. Dezember 2027. Wann die Verordnung Schweizer Unternehmen trifft, welche Pflichten schon heute gelten und wie sich Arbeitgeber mit dem Schweizer Recht absichern.",
+      "summary": "Mit der Verordnung (EU) 2026/1744 hat die EU die Pflichten für Hochrisiko-KI nach Anhang III der KI-Verordnung auf den 2. Dezember 2027 verschoben; dazu gehören KI-Systeme für Rekrutierung, Beförderung, Kündigung und Leistungsbeurteilung. Schweizer Firmen sind betroffen, wenn sie KI-Systeme in der EU anbieten oder wenn das Ergebnis ihrer KI in der EU verwendet wird, etwa bei der Auswahl von Personal für eine EU-Tochter. Das Verbot der Emotionserkennung am Arbeitsplatz gilt schon seit Februar 2025. In der Schweiz selbst gibt es noch kein KI-Gesetz, eine Vernehmlassung ist frühestens im Frühling 2027 geplant; massgebend sind bis dahin das Datenschutzgesetz, Art. 328b OR und das Gleichstellungsgesetz.",
+      "sections": [
+        {
+          "h": "Ausgangslage: mehr Zeit, aber kein Freipass",
+          "p": "Die KI-Verordnung der EU (Verordnung (EU) 2024/1689) ist seit August 2024 in Kraft und wird gestaffelt anwendbar. Ursprünglich hätten die Pflichten für die meisten Hochrisiko-Systeme ab 2. August 2026 gegolten. Mit dem sogenannten digitalen Omnibus zur KI, der Verordnung (EU) 2026/1744, hat die EU diesen Termin verschoben: Die Änderung wurde am 24. Juli 2026 im Amtsblatt veröffentlicht und ist seit 27. Juli 2026 in Kraft. Für eigenständige Hochrisiko-Systeme nach Anhang III gilt neu der 2. Dezember 2027, für KI in regulierten Produkten wie Maschinen oder Medizinprodukten der 2. August 2028. Für HR ist Anhang III entscheidend, denn dort steht der Bereich «Beschäftigung, Personalmanagement und Zugang zur Selbständigkeit». Für Arbeitgeber heisst das: Es bleibt ein knappes Jahr, um die eigenen Tools zu inventarisieren und Verträge mit Anbietern nachzuverhandeln. Gleichzeitig gelten einzelne Teile der Verordnung schon heute."
+        },
+        {
+          "h": "Wann Schweizer Unternehmen unter die Verordnung fallen",
+          "p": "Die Schweiz übernimmt die KI-Verordnung nicht, sie wirkt aber über die Grenze. Erfasst sind Anbieter, die ein KI-System in der EU in Verkehr bringen, egal wo sie ihren Sitz haben, und Anbieter und Betreiber in Drittstaaten, wenn das vom KI-System erzeugte Ergebnis in der EU verwendet wird (Art. 2 Abs. 1 lit. a und c). Typische Fälle für Schweizer Firmen: ein Konzern-HR in Zürich, das Bewerbungen für eine Tochtergesellschaft in Deutschland mit einem KI-Tool vorsortiert; eine Leistungsbeurteilung mit KI-Unterstützung für Teams in Frankreich oder Italien; ein Schweizer Softwarehaus, das ein HR-Tool an EU-Kunden verkauft. Wer KI ausschliesslich für Mitarbeitende und Bewerbende in der Schweiz einsetzt, fällt in der Regel nicht unter die Verordnung. Wie weit der Begriff «in der EU verwendet» reicht, ist allerdings noch nicht durch Gerichte geklärt; bei gemischten Teams und Grenzgängern sollte Legal die Zuordnung im Einzelfall dokumentieren. Wichtig ist auch die Rolle: Wer ein fremdes Tool nutzt, ist Betreiber und hat deutlich weniger Pflichten als der Anbieter. Wer ein System unter eigenem Namen anbietet, es wesentlich verändert oder für einen hochriskanten Zweck einsetzt, für den es nicht vorgesehen war, wird selbst zum Anbieter (Art. 25)."
+        },
+        {
+          "h": "Welche HR-Anwendungen als hochriskant gelten",
+          "p": "Anhang III Ziffer 4 nennt zwei Gruppen. Erstens KI-Systeme für die Rekrutierung und Auswahl, namentlich um gezielte Stelleninserate zu schalten, Bewerbungen zu analysieren und zu filtern und Kandidierende zu bewerten. Zweitens KI-Systeme, die Entscheidungen über Arbeitsbedingungen, Beförderung oder Kündigung treffen oder beeinflussen, Aufgaben nach individuellem Verhalten oder persönlichen Merkmalen zuteilen oder Leistung und Verhalten überwachen und bewerten. Nicht jedes Tool mit KI ist aber hochriskant. Nach Art. 6 Abs. 3 kann ein System trotz Anhang III ausgenommen sein, wenn es nur eine eng begrenzte Verfahrensaufgabe erfüllt, das Ergebnis einer bereits abgeschlossenen menschlichen Tätigkeit verbessert oder eine blosse Vorbereitungsaufgabe übernimmt, etwa das Übersetzen eines Inserats oder das Strukturieren von Gesprächsnotizen. Diese Ausnahme hat eine wichtige Grenze: Ein System, das Profile von Personen erstellt, gilt immer als hochriskant. Ein Tool, das Lebensläufe bewertet und eine Rangliste der Kandidierenden erstellt, wird deshalb in aller Regel darunterfallen. Ein Chatbot, der Fragen zum Bewerbungsprozess beantwortet, dagegen nicht; dort gelten aber Transparenzpflichten."
+        },
+        {
+          "h": "Was schon heute gilt",
+          "p": "Seit 2. Februar 2025 verboten ist der Einsatz von KI, um Emotionen von Personen am Arbeitsplatz zu erkennen, ausser aus medizinischen Gründen oder aus Sicherheitsgründen (Art. 5 Abs. 1 lit. f). Das betrifft etwa Video-Interviews, die aus Mimik oder Stimme auf Motivation oder Stress schliessen, und Analysen der Stimmung in Callcentern. Verstösse gegen die Verbote können mit bis zu 35 Millionen Euro oder 7 Prozent des weltweiten Jahresumsatzes gebüsst werden, für KMU gilt der jeweils tiefere Betrag. Ebenfalls seit Februar 2025 gilt die Pflicht zur KI-Kompetenz (Art. 4). Der Omnibus hat sie abgeschwächt: Anbieter und Betreiber müssen Massnahmen ergreifen, um die KI-Kompetenz ihres Personals zu fördern, ein bestimmtes Niveau wird aber nicht mehr verlangt. Seit 2. August 2026 gelten zudem die meisten Transparenzpflichten von Art. 50, etwa dass Personen erkennen müssen, wenn sie mit einem KI-System kommunizieren, und dass künstlich erzeugte oder veränderte Bilder, Videos und Tonaufnahmen von Menschen offengelegt werden."
+        },
+        {
+          "h": "Pflichten als Betreiber ab Dezember 2027",
+          "p": "Die meisten Arbeitgeber werden Betreiber sein, also ein fremdes System einsetzen. Für Hochrisiko-Systeme müssen sie es nach der Gebrauchsanweisung des Anbieters verwenden, die menschliche Aufsicht Personen mit der nötigen Kompetenz und Befugnis übertragen, bei eigenen Eingabedaten auf deren Relevanz und Repräsentativität achten, den Betrieb überwachen und die automatisch erzeugten Protokolle mindestens sechs Monate aufbewahren (Art. 26). Vor dem Einsatz am Arbeitsplatz sind die Arbeitnehmervertretung und die betroffenen Mitarbeitenden zu informieren (Art. 26 Abs. 7). Personen, über die mit Hilfe eines solchen Systems entschieden wird, sind auf den Einsatz hinzuweisen (Art. 26 Abs. 11), und bei Entscheiden mit erheblichen Auswirkungen besteht ein Recht auf Erläuterung (Art. 86). Für Verstösse gegen diese Pflichten sieht die Verordnung Bussen bis 15 Millionen Euro oder 3 Prozent des weltweiten Umsatzes vor. Den grössten Teil der technischen Pflichten, also Risikomanagement, Datenqualität, technische Dokumentation und Konformitätsbewertung, trägt der Anbieter. Hier liegt der wichtigste Hebel für Arbeitgeber: Sie können diese Nachweise vertraglich einfordern und sich gegen Mängel des Systems absichern."
+        },
+        {
+          "h": "Schweizer Recht: was im Inland bereits gilt",
+          "p": "Ein Schweizer KI-Gesetz gibt es noch nicht. Der Bundesrat hat am 12. Februar 2025 entschieden, die KI-Konvention des Europarats zu ratifizieren und das geltende Recht punktuell anzupassen, statt die EU-Verordnung zu übernehmen. Am 28. Oktober 2026 nahm er einen Zwischenstand zur Kenntnis; die Vernehmlassung zu verbindlichen Massnahmen ist frühestens für den Frühling 2027 geplant. Ein Inkrafttreten vor 2028 ist damit kaum realistisch. Bis dahin gelten die bestehenden Regeln. Der EDÖB hält fest, dass das Datenschutzgesetz technologieneutral ist und direkt auf KI angewendet wird. Arbeitgeber dürfen Daten über Mitarbeitende und Bewerbende nur bearbeiten, soweit sie die Eignung für die Stelle betreffen oder für die Durchführung des Arbeitsvertrags nötig sind (Art. 328b OR). Beruht ein Entscheid mit Rechtswirkung oder erheblicher Beeinträchtigung ausschliesslich auf automatisierter Bearbeitung, etwa eine vollautomatische Absage, muss die betroffene Person informiert werden und kann verlangen, dass ein Mensch den Entscheid überprüft (Art. 21 DSG). Bei hohem Risiko für die Persönlichkeit ist eine Datenschutz-Folgenabschätzung nötig (Art. 22 DSG). Systeme, die das Verhalten der Mitarbeitenden am Arbeitsplatz überwachen sollen, sind nach Art. 26 ArGV 3 unzulässig. Und das Gleichstellungsgesetz verbietet Diskriminierung aufgrund des Geschlechts auch dann, wenn ein Algorithmus sie verursacht. Bei einer diskriminierenden Absage bei der Anstellung ist die Entschädigung auf drei Monatslöhne begrenzt, und die Beweislasterleichterung von Art. 6 GlG gilt für die Anstellung nicht."
+        },
+        {
+          "h": "Typische Fehler und Spielräume",
+          "p": "Häufigster Fehler ist das fehlende Inventar: Viele HR-Abteilungen wissen nicht, welche Funktionen ihres Bewerbermanagements, ihrer Lernplattform oder ihres Zeiterfassungssystems auf KI beruhen, weil Anbieter sie mit Updates einführen. Zweiter Fehler: Mitarbeitende nutzen frei verfügbare KI-Dienste und laden Lebensläufe oder Beurteilungen hoch. Hier hat der Arbeitgeber einen klaren Hebel. Gestützt auf sein Weisungsrecht (Art. 321d OR) kann er festlegen, welche Tools erlaubt sind, welche Daten eingegeben werden dürfen und dass KI-Ergebnisse vor einem Entscheid von einer verantwortlichen Person geprüft werden; Mitarbeitende müssen diese Weisungen befolgen. Dritter Fehler: Die Entscheidung wird faktisch dem System überlassen, weil Recruiterinnen und Recruiter die Rangliste ungeprüft übernehmen. Wer eine echte menschliche Prüfung organisiert und dokumentiert, reduziert die Risiken nach Art. 21 DSG und nach der EU-Verordnung zugleich. Umgekehrt ist es zulässig und sinnvoll, KI für vorbereitende Arbeiten wie Inseratentexte, Zusammenfassungen oder Terminplanung breit einzusetzen; die strengen Regeln greifen erst bei der Bewertung von Personen."
+        },
+        {
+          "h": "Vorgehen in sechs Schritten",
+          "p": "Erstens ein Inventar aller KI-Funktionen in HR erstellen, mit Anbieter, Zweck, betroffenen Personen und Ländern. Zweitens für jede Anwendung klären, ob sie Personen in der EU betrifft und ob sie unter Anhang III fällt oder eine Ausnahme nach Art. 6 Abs. 3 greift; die Begründung schriftlich festhalten. Drittens Anwendungen zur Emotionserkennung sofort abstellen. Viertens Verträge mit Anbietern prüfen: Zusicherung der Konformität ab Dezember 2027, Gebrauchsanweisung, Zugang zu Protokollen, Unterstützung bei Auskunftsbegehren, Haftung und Kündigungsrecht. Fünftens eine interne Weisung zur KI-Nutzung erlassen, die Rollen für die menschliche Prüfung festlegt und Schulungen vorsieht. Sechstens Datenschutzerklärung für Bewerbende und Mitarbeitende ergänzen und die Information der Mitarbeitenden und, wo vorhanden, der Personalkommission vorbereiten. Wer diese Schritte jetzt angeht, erfüllt das Schweizer Recht schon heute und muss 2027 nur noch die EU-spezifischen Punkte nachziehen."
+        }
+      ],
+      "takeaways": [
+        "Bis Ende des ersten Quartals 2027 ein Inventar aller KI-Funktionen in Recruiting, Beurteilung und Personaleinsatz erstellen und festhalten, welche Personen in der EU betreffen.",
+        "Video-Interviews oder Analysen, die Emotionen auswerten, sofort prüfen und abschalten; dieses Verbot gilt bereits seit Februar 2025 und ist mit den höchsten Bussen bedroht.",
+        "Verträge mit Anbietern von Bewerbermanagement und HR-Software auf Konformitätszusagen für Dezember 2027, Protokollzugang, Haftung und Ausstiegsrecht prüfen und bei Erneuerungen nachverhandeln.",
+        "Eine Weisung zur KI-Nutzung erlassen: zugelassene Tools, keine Personaldaten in frei verfügbare Dienste, Prüfung jedes KI-Ergebnisses durch eine verantwortliche Person vor Absagen, Beförderungen oder Kündigungen.",
+        "Vollautomatische Absagen vermeiden oder nach Art. 21 DSG offenlegen und eine menschliche Überprüfung auf Verlangen anbieten.",
+        "Die Vernehmlassung zum Schweizer KI-Recht im Frühling 2027 verfolgen und bis dahin keine Systeme auf vermutete Schweizer Regeln ausrichten."
+      ],
+      "refs": [
+        "Verordnung (EU) 2024/1689, Art. 2, 4, 5, 6, 25, 26, 50, 86, 99 und Anhang III Ziff. 4",
+        "Verordnung (EU) 2026/1744 (digitaler Omnibus zur KI)",
+        "Art. 21 DSG",
+        "Art. 22 DSG",
+        "Art. 328b OR",
+        "Art. 321d OR",
+        "Art. 26 ArGV 3",
+        "Art. 5 Abs. 2 und 4 GlG"
+      ],
+      "effective": "2027-12-02",
+      "see_also": [
+        "ki-bewerbungen-recruiting",
+        "eu-plattformrichtlinie-2-dezember-2026"
+      ],
+      "sources": [
+        {
+          "label": "EUR-Lex: Verordnung (EU) 2024/1689 über künstliche Intelligenz",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+        },
+        {
+          "label": "EUR-Lex: Verordnung (EU) 2026/1744 (digitaler Omnibus zur KI), Amtsblatt vom 24.07.2026",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
+        },
+        {
+          "label": "White & Case: EU AI Omnibus enters into force, amending the AI Act, 2026",
+          "url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act"
+        },
+        {
+          "label": "Cuatrecasas: Digital Omnibus on AI has been published, 2026",
+          "url": "https://www.cuatrecasas.com/en/global/intellectual-property/art/digital-omnibus-ai-has-been-published"
+        },
+        {
+          "label": "Bundesrat: Bundesrat nimmt Zwischenstand der KI-Regulierung zur Kenntnis, 28.10.2026",
+          "url": "https://www.admin.ch/de/newnsb/s2TQiUUjrA5D"
+        },
+        {
+          "label": "Bundesamt für Justiz: Künstliche Intelligenz (Regulierungsvorhaben)",
+          "url": "https://www.bj.admin.ch/de/kuenstliche-intelligenz"
+        },
+        {
+          "label": "EDÖB: Current data protection legislation is directly applicable to AI, 09.11.2023",
+          "url": "https://www.edoeb.admin.ch/en/09112023-current-data-protection-legislation-is-directly-applicable-to-ai"
+        },
+        {
+          "label": "AI Act Explorer: Anhang III und Art. 26 (konsolidierte Fassung)",
+          "url": "https://artificialintelligenceact.eu/annex/3/"
+        }
+      ]
+    },
+    {
       "id": "schlussabstimmungen-wintersession-2026-status-s-ahv-konto-arbeitgeber",
       "published": "2026-12-18",
       "date": "2026-12-18",

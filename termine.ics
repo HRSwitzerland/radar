@@ -768,6 +768,23 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-eu-ki-verordnung-schweizer-firmen-hr-recruiting-2027@hr-radar.ch
+DTSTAMP:20261218T060000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:EU-KI-Verordnung: Was Schweizer Firmen und HR bis Dezember 2027 kl
+ ären sollten
+DESCRIPTION:Die EU hat die Regeln für Hochrisiko-KI verschoben\, für KI i
+ m Recruiting und im Personalmanagement gelten sie neu ab 2. Dezember 2027.
+  Wann die Verordnung Schweizer Unternehmen trifft\, welche Pflichten schon
+  heute gelten und wie sich Arbeitgeber mit dem Schweizer Recht absichern.\
+ n\nhttps://hr-radar.ch/artikel/eu-ki-verordnung-schweizer-firmen-hr-recrui
+ ting-2027.html
+URL:https://hr-radar.ch/artikel/eu-ki-verordnung-schweizer-firmen-hr-recrui
+ ting-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-534199bbb5c0e5ea@hr-radar.ch
 DTSTAMP:20261218T060000Z
 DTSTART;VALUE=DATE:20271231

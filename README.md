@@ -133,7 +133,7 @@ Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projek
 - Fehlende Themenseiten (die Hintergrund-Aufgabe legt freitags eine davon an und hakt sie hier ab):
   - [x] Kündigung älterer Mitarbeitender (erhöhte Fürsorgepflicht, BGer-Praxis) – erledigt am 04.12.2026: `kuendigung-aeltere-mitarbeitende`
   - [x] Krankentaggeldversicherung aus Arbeitgebersicht – erledigt am 11.12.2026: `krankentaggeldversicherung`
-  - [ ] Mobbing und sexuelle Belästigung: Pflichten des Arbeitgebers
+  - [x] Mobbing und sexuelle Belästigung: Pflichten des Arbeitgebers – erledigt am 18.12.2026: `mobbing-sexuelle-belaestigung`
   - [ ] Arbeitszeit, Ruhezeit, Nacht- und Sonntagsarbeit, Pikettdienst
   - [ ] Bewerbungsgespräch: erlaubte Fragen und Referenzauskunft
   - [ ] Personaldossier und Aufbewahrungsfristen
