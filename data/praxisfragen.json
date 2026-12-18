@@ -2,6 +2,66 @@
   "_hinweis": "Praxisfragen («Frage der Woche»). Neueste zuerst. Fragen aus der Leserschaft werden anonymisiert. Felder: id, date, title (die Frage), category, kurz (Kurzantwort, 2-3 Sätze), sections [{h, p}], checklist, fehler, refs, themen (slugs), tools (Rechner-Keys), herkunft ('leser' oder 'praxis').",
   "fragen": [
     {
+      "id": "ferien-verfallen-ende-jahr-auszahlen",
+      "date": "2026-12-18",
+      "title": "Verfallen nicht bezogene Ferien Ende Jahr, und dürfen wir sie auszahlen?",
+      "category": "arbeitsrecht",
+      "herkunft": "praxis",
+      "kurz": "Nein, und grundsätzlich nein. Ferien verfallen nicht per 31. Dezember, sondern verjähren erst nach fünf Jahren, und eine Verfallklausel im Reglement ist unwirksam. Auszahlen dürfen Sie Ferien während des Arbeitsverhältnisses nicht; Ihr wirksamstes Mittel ist, den Bezug der Restferien verbindlich anzuordnen.",
+      "sections": [
+        {
+          "h": "Kein Verfall, sondern Verjährung nach fünf Jahren",
+          "p": "Das Gesetz kennt keine Frist, nach der Ferien Ende Jahr oder an einem Stichtag im Folgejahr verfallen. Das Bundesgericht hat das ausdrücklich festgehalten (BGE 130 III 19) und entschieden, dass der Ferienanspruch nach fünf Jahren verjährt (BGE 136 III 94, Art. 128 Ziff. 3 OR). Die Frist läuft für jedes Dienstjahr separat ab Fälligkeit: ab dem vereinbarten oder vom Arbeitgeber festgelegten Ferientermin, sonst ab dem letzten Tag, an dem die Ferien im Dienstjahr noch vollständig hätten bezogen werden können. Weil Verjährungsfristen zwingend sind, ändert eine Klausel «Ferien verfallen per 31. März» daran nichts. Als blosser Anreiz, Ferien rechtzeitig zu planen, darf ein Reglement einen Stichtag nennen, solange es keinen Verfall daran knüpft."
+        },
+        {
+          "h": "Ihr Spielraum: Bezug anordnen",
+          "p": "Der Arbeitgeber bestimmt den Zeitpunkt der Ferien (Art. 329c Abs. 2 OR). Er muss zwar auf die Wünsche der Mitarbeitenden Rücksicht nehmen, soweit das mit den Interessen des Betriebs vereinbar ist, kann aber Restferien auch gegen deren Willen festlegen. In der Praxis wird dafür eine Vorankündigung von rund drei Monaten erwartet; kurzfristige Anordnungen sind nur in Ausnahmefällen zulässig. Wer also Ende Jahr hohe Saldi sieht, legt jetzt schriftlich fest, wann sie im ersten Halbjahr 2027 bezogen werden, oder plant Betriebsferien. Das baut das Guthaben ab, verhindert, dass sich Ansprüche über Jahre anhäufen, und setzt zugleich die Verjährung in Gang."
+        },
+        {
+          "h": "Auszahlung: während des Arbeitsverhältnisses verboten",
+          "p": "Solange das Arbeitsverhältnis dauert, dürfen Ferien nicht durch Geld oder andere Vergünstigungen abgegolten werden (Art. 329d Abs. 2 OR). Das gilt auch dann, wenn die Mitarbeiterin die Auszahlung selbst wünscht, und nach verbreiteter Auffassung auch für vertragliche Zusatzferien über dem gesetzlichen Minimum. Wer trotzdem auszahlt, riskiert, die gleichen Ferien bei Austritt ein zweites Mal entschädigen zu müssen; nur bei qualifiziertem Rechtsmissbrauch der Mitarbeitenden schützen die Gerichte den Arbeitgeber. Eine Ausnahme gilt bei sehr unregelmässiger Arbeit im Stundenlohn: Dort ist ein Ferienlohnzuschlag zulässig, wenn er im Vertrag und auf jeder Lohnabrechnung gesondert ausgewiesen ist. Ein Vermerk «Ferien inbegriffen» genügt nicht."
+        },
+        {
+          "h": "Bei Austritt: zuerst beziehen, dann auszahlen",
+          "p": "Erst am Ende des Arbeitsverhältnisses sind nicht bezogene Ferien in Geld abzugelten, soweit ein Bezug nicht mehr möglich oder zumutbar war. Vorher dürfen Sie den Bezug während der Kündigungsfrist anordnen, solange genügend Zeit für die Stellensuche bleibt. Bei einer Freistellung müssen Mitarbeitende ihre Restferien nach Möglichkeit auch ohne ausdrückliche Weisung beziehen; massgebend ist das Verhältnis zwischen Freistellungsdauer und offenen Ferientagen (BGE 128 III 271). Halten Sie in der Freistellungsvereinbarung trotzdem ausdrücklich fest, dass Ferien und Überstunden mit der Freistellung abgegolten sind."
+        },
+        {
+          "h": "Vorsicht bei Saldobestätigungen",
+          "p": "Bestätigt der Arbeitgeber ein Ferienguthaben ausdrücklich, etwa auf der Lohnabrechnung oder in einem Übertrag ins neue Jahr, kann die fünfjährige Verjährungsfrist nach Teilen der Lehre und Rechtsprechung neu zu laufen beginnen. Saldi transparent auszuweisen bleibt sinnvoll; wer sich auf die Verjährung verlassen will, ist aber schlecht beraten. Verlässlicher ist es, den Bezug konsequent zu planen und anzuordnen."
+        }
+      ],
+      "checklist": [
+        "Feriensaldi per Jahresende für alle Mitarbeitenden auswerten und hohe Guthaben markieren.",
+        "Verfallklauseln im Personalreglement streichen oder zu reinen Planungsfristen umformulieren.",
+        "Bezug der Restferien schriftlich und mit genügend Vorlauf (rund drei Monate) anordnen, notfalls Betriebsferien festlegen.",
+        "Keine Ferien während des Arbeitsverhältnisses auszahlen, auch nicht auf Wunsch der Mitarbeitenden.",
+        "Bei Kündigung oder Freistellung den Ferienbezug regeln und schriftlich festhalten, dass Ferien mit der Freistellung abgegolten sind.",
+        "Ferienlohnzuschlag nur bei unregelmässiger Arbeit und nur mit separatem Ausweis in Vertrag und Lohnabrechnung."
+      ],
+      "fehler": [
+        "Ferien per 31. Dezember oder Ende März «verfallen» lassen und aus dem Saldo streichen.",
+        "Hohe Feriensaldi auszahlen, um die Bilanz zu bereinigen: Bei Austritt droht eine zweite Zahlung.",
+        "Ferienbezug erst kurzfristig anordnen, ohne Rücksicht auf bereits geplante Ferien der Mitarbeitenden.",
+        "Ferienlohn mit «Ferien inbegriffen» im Stundenlohn verstecken statt ihn separat auszuweisen."
+      ],
+      "refs": [
+        "Art. 329c OR",
+        "Art. 329d OR",
+        "Art. 128 Ziff. 3 OR",
+        "BGE 136 III 94",
+        "BGE 130 III 19",
+        "BGE 128 III 271"
+      ],
+      "themen": [
+        "ferien",
+        "freistellung",
+        "unterschied-freistellung-ferien"
+      ],
+      "tools": [
+        "ferien"
+      ]
+    },
+    {
       "id": "kuendigung-waehrend-krankheit",
       "date": "2026-12-05",
       "title": "Darf ich einer Mitarbeiterin kündigen, die krankgeschrieben ist?",
