@@ -521,6 +521,22 @@ URL:https://hr-radar.ch/artikel/stellenmeldepflicht-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-streik-swiss-piloten-lohn-kuendigung-was-arbeitgeber-wissen@hr-radar.
+ ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Streik ab Januar möglich: Was der eskalierte GAV-Streit bei der Sw
+ iss Arbeitgebern zeigt
+DESCRIPTION:Swiss und Pilotenverband Aeropers tragen ihren GAV-Konflikt nun
+  öffentlich aus\, ab 1. Januar entfällt die Friedenspflicht. Was im Stre
+ ikfall für Lohn\, Kündigung und den Betrieb gilt.\n\nhttps://hr-radar.ch
+ /artikel/streik-swiss-piloten-lohn-kuendigung-was-arbeitgeber-wissen.html
+URL:https://hr-radar.ch/artikel/streik-swiss-piloten-lohn-kuendigung-was-ar
+ beitgeber-wissen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-transparenzregister-konzernstrukturen@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270101

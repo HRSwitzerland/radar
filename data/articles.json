@@ -12,6 +12,82 @@
   "updated": "2026-12-19",
   "articles": [
     {
+      "id": "streik-swiss-piloten-lohn-kuendigung-was-arbeitgeber-wissen",
+      "published": "2026-12-19",
+      "date": "2026-12-18",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Streik",
+        "GAV",
+        "Sozialpartner",
+        "Kündigung"
+      ],
+      "title": "Streik ab Januar möglich: Was der eskalierte GAV-Streit bei der Swiss Arbeitgebern zeigt",
+      "seo_title": "Streik und Arbeitsrecht: Lohn, Kündigung und Friedenspflicht",
+      "teaser": "Swiss und Pilotenverband Aeropers tragen ihren GAV-Konflikt nun öffentlich aus, ab 1. Januar entfällt die Friedenspflicht. Was im Streikfall für Lohn, Kündigung und den Betrieb gilt.",
+      "summary": "Seit dem 18. Dezember legen Swiss und Aeropers ihre Positionen im Streit um einen neuen Gesamtarbeitsvertrag öffentlich dar; neue Verhandlungstermine gibt es nicht. Ab 1. Januar 2027 gilt kein GAV und damit keine Friedenspflicht mehr, ein Streik wäre grundsätzlich möglich, bleibt laut beiden Seiten aber letztes Mittel. Nach der Rechtsprechung des Bundesgerichts entfällt bei einem rechtmässigen Streik die Lohnpflicht, eine Kündigung wegen der Teilnahme ist jedoch missbräuchlich. Der Fall ist ein Anlass für Firmen mit GAV, die eigenen Regeln für den Konfliktfall zu prüfen.",
+      "sections": [
+        {
+          "h": "Was seit letzter Woche neu ist",
+          "p": "Nach der ergebnislosen Verhandlungsrunde vom 10. Dezember (HR Radar berichtete über den vertragslosen Zustand ab Januar) hat sich der Konflikt verschärft. Aeropers kritisierte am 18. Dezember öffentlich, die Swiss habe seither keinen neuen Gesprächsterminen zugestimmt; die Airline bestreitet das und bedauert, dass vertrauliche Verhandlungsinhalte öffentlich gemacht wurden. Aeropers fordert als ersten Schritt 1'200 Franken mehr Fixlohn pro Monat für alle Pilotinnen und Piloten, dazu höhere Pensionskassenbeiträge, mehr Erholungstage und bessere Planbarkeit; der Verband verweist zudem auf eine verdoppelte Krankheitsrate im Cockpit. Die Swiss rechnet vor, die Forderungen bedeuteten bis 2030 eine um 20 bis 50 Prozent höhere Vergütung und rund 400 zusätzliche Cockpitstellen, und bietet nach eigenen Angaben mehr freie Tage, längere Erholungszeiten und verlässlichere Ferienplanung. Beide Seiten betonen, dass sie weiterhin eine Einigung anstreben."
+        },
+        {
+          "h": "Zwei Lohnzahlen, zwei Perspektiven",
+          "p": "Der Streit zeigt, wie unterschiedlich sich Löhne darstellen lassen. Aeropers nennt einen Median-Grundlohn von 156'000 Franken pro Jahr und sieht die Swiss-Piloten beim Karriereverdienst hinter Edelweiss und Easyjet Switzerland. Die Swiss nennt eine durchschnittliche Gesamtvergütung von rund 240'000 Franken, inklusive variabler Bestandteile und Arbeitgeberbeiträge an die Pensionskasse. Beide Zahlen können zutreffen, sie messen schlicht Verschiedenes. Für HR in jeder Lohnverhandlung gilt: Wer mit Total-Compensation-Werten argumentiert, sollte offenlegen, welche Bestandteile eingerechnet sind, sonst redet man aneinander vorbei."
+        },
+        {
+          "h": "Was bei einem Streik arbeitsrechtlich gilt",
+          "p": "Das Streikrecht ist in Art. 28 Abs. 3 der Bundesverfassung verankert. Rechtmässig ist ein Streik nach der Rechtsprechung des Bundesgerichts (BGE 125 III 277) nur, wenn er von einer tariffähigen Organisation getragen wird, ein in einem GAV regelbares Ziel verfolgt, keine Friedenspflicht verletzt und verhältnismässig ist, also erst als letztes Mittel. Wer an einem rechtmässigen Streik teilnimmt, verletzt seinen Arbeitsvertrag nicht: Die Pflichten zu arbeiten und Lohn zu zahlen ruhen, der Arbeitgeber schuldet für die Streikzeit keinen Lohn. Eine fristlose Entlassung wegen der Teilnahme ist ausgeschlossen, und eine ordentliche Kündigung, die wesentlich wegen der Streikteilnahme erfolgt, ist missbräuchlich im Sinne von Art. 336 OR und führt zu einer Entschädigung. Anders bei einem unrechtmässigen Streik, etwa einem wilden oder politischen Streik oder einem Streik trotz Friedenspflicht: Hier drohen arbeitsrechtliche Sanktionen bis zur fristlosen Kündigung."
+        },
+        {
+          "h": "Was HR in Firmen mit GAV jetzt prüfen kann",
+          "p": "Auch wenn ein Arbeitskampf in der Schweiz selten ist, lohnt sich die Vorbereitung, sobald ein GAV ausläuft oder gekündigt wird. Zentral ist, bis wann die Friedenspflicht gilt und ob der Vertrag Schlichtungs- oder Schiedsverfahren vorsieht, die vor Kampfmassnahmen durchlaufen werden müssen. Im Ernstfall muss die Lohnabrechnung Streiktage sauber erfassen und abziehen können, ohne Arbeitswillige versehentlich zu benachteiligen. Ebenso wichtig ist die Kommunikation: Führungskräfte sollten wissen, dass sie Mitarbeitende nicht unter Druck setzen oder Nachteile für eine rechtmässige Streikteilnahme in Aussicht stellen dürfen. Bei einer drohenden Eskalation empfiehlt sich eine frühzeitige rechtliche Beurteilung, ob ein angekündigter Streik die Voraussetzungen erfüllt."
+        }
+      ],
+      "takeaways": [
+        "Im eigenen GAV Laufzeit, Friedenspflicht und vorgeschriebene Schlichtungsverfahren nachsehen, damit klar ist, ab wann Kampfmassnahmen überhaupt zulässig wären.",
+        "Für rechtmässige Streiktage entfällt der Lohn; die Lohnbuchhaltung sollte Streiktage separat erfassen können.",
+        "Keine Kündigungen oder Drohungen wegen Teilnahme an einem rechtmässigen Streik; solche Kündigungen sind missbräuchlich und kosten eine Entschädigung.",
+        "Lohnvergleiche in Verhandlungen transparent machen und klar sagen, ob Grundlohn oder Gesamtvergütung inklusive Vorsorge und variabler Teile gemeint ist."
+      ],
+      "refs": [
+        "Art. 28 Abs. 3 BV",
+        "Art. 336 OR",
+        "Art. 357a OR",
+        "BGE 125 III 277"
+      ],
+      "see_also": [
+        "gav-ohne-nachfolger-swiss-piloten-friedenspflicht-2027"
+      ],
+      "effective": "2027-01-01",
+      "sources": [
+        {
+          "label": "Blick: Swiss-GAV-Streit, Piloten fordern mehr Lohn, droht ein Streik? (19.12.2026)",
+          "url": "https://www.blick.ch/wirtschaft/swiss-gav-streit-piloten-fordern-mehr-lohn-droht-ein-streik/pxyj0rr"
+        },
+        {
+          "label": "cash.ch (AWP): GAV-Streit zwischen Swiss und Piloten verschärft sich (18.12.2026)",
+          "url": "https://www.cash.ch/news/gav-streit-zwischen-swiss-und-piloten-verscharft-sich-994059"
+        },
+        {
+          "label": "aeroTELEGRAPH: Tarifstreit bei Swiss, Piloten weisen auf Ende der Friedenspflicht hin (18.12.2026)",
+          "url": "https://www.aerotelegraph.com/ticker/tarifstreit-bei-swiss-pilotinnen-und-piloten-weisen-auf-ende-der-friedenspflicht-hin/jzv4vyt"
+        },
+        {
+          "label": "Sky News: Streit zwischen Swiss und Aeropers spitzt sich zu (18.12.2026)",
+          "url": "https://skynews.ch/startseiten-news/streit-zwischen-swiss-und-pilotengewerkschaft-aeropers-spitzt-sich-zu/"
+        },
+        {
+          "label": "BGE 125 III 277 (Streikrecht, Wirkungen auf den Arbeitsvertrag)",
+          "url": "https://www.servat.unibe.ch/dfr/bge/c3125277.html"
+        },
+        {
+          "label": "Fedlex: Bundesverfassung, Art. 28",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de"
+        }
+      ]
+    },
+    {
       "id": "kurzarbeit-hoechstbezugsdauer-18-monate-februar-2027",
       "published": "2026-12-19",
       "date": "2026-12-18",
