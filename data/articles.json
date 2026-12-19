@@ -9,8 +9,142 @@
     "support_url": "https://buymeacoffee.com/hrradar",
     "goatcounter": "hrradar"
   },
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "articles": [
+    {
+      "id": "kurzarbeit-hoechstbezugsdauer-18-monate-februar-2027",
+      "published": "2026-12-19",
+      "date": "2026-12-18",
+      "category": "gesetze",
+      "tags": [
+        "Kurzarbeit",
+        "ALV",
+        "Jahreswechsel 2027",
+        "Arbeitslosenversicherung"
+      ],
+      "title": "Kurzarbeit 2027: Ab 1. Februar gelten höchstens 18 statt 24 Monate",
+      "seo_title": "Kurzarbeit 2027: Ab Februar höchstens 18 Monate",
+      "teaser": "Der Bundesrat verlängert die befristete Höchstbezugsdauer für Kurzarbeitsentschädigung nur noch auf 18 Monate, gültig bis Ende Juli 2027. Was Betriebe in Kurzarbeit jetzt nachrechnen sollten.",
+      "summary": "Am 18. Dezember 2026 hat der Bundesrat entschieden: Die erhöhte Höchstbezugsdauer von 24 Monaten läuft am 31. Januar 2027 aus. Vom 1. Februar bis 31. Juli 2027 können Betriebe Kurzarbeitsentschädigung während höchstens 18 Monaten beziehen, gesetzlich vorgesehen wären 12. Im Frühling 2027 entscheidet der Bundesrat, ob er zu 12 Monaten zurückkehrt oder erneut verlängert.",
+      "sections": [
+        {
+          "h": "Was der Bundesrat beschlossen hat",
+          "p": "Die Höchstbezugsdauer für Kurzarbeitsentschädigung (KAE) war seit dem 1. August 2026 befristet auf 24 Monate erhöht. Diese Regel endet wie vorgesehen am 31. Januar 2027. Statt direkt zum gesetzlichen Normalfall von 12 Monaten zurückzukehren, gilt vom 1. Februar bis zum 31. Juli 2027 eine Höchstdauer von 18 Monaten. Der Bundesrat spricht selbst von einer Verlängerung, die geringer ausfällt als die bisherigen. Er begründet dies damit, dass die Kurzarbeit in den betroffenen Branchen im Lauf des Jahres 2026 stark zurückgegangen ist."
+        },
+        {
+          "h": "Warum nicht sofort zurück auf 12 Monate",
+          "p": "Der Bundesrat sieht Anzeichen einer leichten Entspannung am Arbeitsmarkt, erwartet aber für 2027 noch keine Rückkehr ins Gleichgewicht, weil die Konjunktur erst mit Verzögerung auf den Arbeitsmarkt durchschlägt. Die Konjunkturprognose des Bundes vom 17. Dezember 2026 rechnet für 2026 und 2027 mit einem BIP-Wachstum von je 1,7 Prozent. Als Risiken nennt der Bundesrat vor allem die Energiepreise und die Handelspolitik. Im Frühling 2027 will er je nach Entwicklung entscheiden, ob ab August wieder 12 Monate gelten oder ob er die Bezugsdauer nochmals verlängert."
+        },
+        {
+          "h": "Wen der Entscheid trifft",
+          "p": "Am stärksten betroffen sind Betriebe, die schon lange Kurzarbeit beziehen, etwa in der Industrie. Die Höchstbezugsdauer wird gesetzlich innerhalb einer Rahmenfrist von zwei Jahren gezählt. Wer in dieser Frist bis Ende Januar bereits 18 oder mehr Monate Kurzarbeit abgerechnet hat, muss damit rechnen, ab Februar keine weitere Entschädigung zu erhalten. Wie viele Abrechnungsperioden im konkreten Fall bereits angerechnet sind, klären Betriebe am sichersten direkt mit ihrer Arbeitslosenkasse. Für Betriebe, die neu oder erst seit Kurzem Kurzarbeit beziehen, ändert sich vorerst wenig; die Voranmeldung und die Bewilligung für jeweils höchstens sechs Monate bleiben wie bisher."
+        },
+        {
+          "h": "Einordnung für die Personalplanung",
+          "p": "Der Entscheid ist ein weiterer Schritt zurück zu den ordentlichen Regeln, nachdem die Bezugsdauer wegen der Wirtschaftslage mehrfach erhöht worden war. Für Unternehmen bedeutet das: Kurzarbeit bleibt ein Instrument zur Überbrückung, aber nicht für dauerhafte Strukturprobleme. Wo der Arbeitsausfall absehbar nicht vorübergehend ist, rückt die Frage nach Alternativen wie Pensenreduktionen, interner Versetzung oder, als letzte Option, einem Stellenabbau mit Konsultationsverfahren näher. Anträge und Abrechnungen laufen weiterhin online über den eService auf arbeit.swiss. Zu den übrigen Änderungen bei der Kurzarbeit ab 2027 siehe unseren Beitrag zu den Regeln ab Januar."
+        }
+      ],
+      "takeaways": [
+        "Bisher bezogene Abrechnungsperioden innerhalb der zweijährigen Rahmenfrist zusammenzählen und prüfen, ob die 18 Monate vor oder kurz nach dem 1. Februar 2027 erreicht sind.",
+        "Bei Unklarheiten über die angerechneten Perioden frühzeitig bei der Arbeitslosenkasse nachfragen, nicht erst bei der Februar-Abrechnung.",
+        "Für Bereiche, in denen der Anspruch ausläuft, Alternativen vorbereiten und die Kommunikation an die Mitarbeitenden planen; bei einem allfälligen Abbau die Regeln zur Massenentlassung beachten.",
+        "Den Entscheid des Bundesrats im Frühling 2027 vormerken: Ab August 2027 könnten wieder 12 Monate gelten."
+      ],
+      "refs": [
+        "Art. 35 AVIG",
+        "AVIV"
+      ],
+      "effective": "2027-02-01",
+      "see_also": [
+        "kurzarbeit-2027",
+        "bvger-b-3301-2026-kurzarbeit-stundenwerte-rueckforderung"
+      ],
+      "sources": [
+        {
+          "label": "Bundesrat: Höchstbezugsdauer für Kurzarbeitsentschädigung erneut auf 18 Monate verlängert (18.12.2026)",
+          "url": "https://www.admin.ch/de/newnsb/-qFnZ4Jezmuz"
+        },
+        {
+          "label": "Nau.ch (Keystone-SDA): Noch maximal 18 statt 24 Monate Kurzarbeit im neuen Jahr",
+          "url": "https://www.nau.ch/politik/bundeshaus/noch-maximal-18-statt-24-monate-kurzarbeit-im-neuen-jahr-67217372"
+        },
+        {
+          "label": "Cash.ch (AWP): Bundesrat setzt Höchstbezugsdauer für Kurzarbeit fest",
+          "url": "https://www.cash.ch/news/top-news/bundesrat-setzt-hochstbezugsdauer-fur-kurzarbeit-fest-993966"
+        }
+      ]
+    },
+    {
+      "id": "betreuungszulage-familienzulagen-vernehmlassung-arbeitgeber",
+      "published": "2026-12-19",
+      "date": "2026-12-18",
+      "category": "gesetze",
+      "tags": [
+        "Familienzulagen",
+        "Betreuungszulage",
+        "Kinderbetreuung",
+        "Vereinbarkeit"
+      ],
+      "title": "Betreuungszulage: Bundesrat schickt Regeln in die Vernehmlassung, was auf Arbeitgeber zukommt",
+      "seo_title": "Betreuungszulage: Was auf Arbeitgeber zukommt",
+      "teaser": "Eltern mit Kindern in der Kita sollen eine neue Familienzulage von mindestens CHF 100 pro Monat erhalten. Ausbezahlt wird sie über die Familienausgleichskassen, finanziert in den meisten Kantonen über Arbeitgeberbeiträge.",
+      "summary": "Der Bundesrat hat am 18. Dezember 2026 die Vernehmlassung zu den Verordnungen zum Kita-Gesetz (UKibeG) eröffnet, darunter eine Totalrevision der Familienzulagenverordnung. Sie regelt die neue Betreuungszulage: mindestens CHF 100 pro Monat für einen Betreuungstag pro Woche, plus CHF 50 je weiteren Halbtag, für Kinder bis acht Jahre. Die Anträge laufen wie bei den Kinderzulagen über die Arbeitgeber; erste Zahlungen sind frühestens ab 2029 zu erwarten.",
+      "sections": [
+        {
+          "h": "Was der Bundesrat vorgelegt hat",
+          "p": "Das Parlament hat das Bundesgesetz über die Unterstützung der institutionellen familienergänzenden Kinderbetreuung (UKibeG) am 19. Dezember 2025 verabschiedet; die Referendumsfrist lief am 2. Juli 2026 ab. Das Gesetz ergänzt das Familienzulagengesetz um eine neue Zulage, die Betreuungszulage. Am 18. Dezember 2026 hat der Bundesrat die Vernehmlassung zu zwei Verordnungen eröffnet: einer neuen Verordnung zu den Finanzhilfen an die Kantone und einer Totalrevision der Familienzulagenverordnung, welche die Betreuungszulage konkretisiert. Das Inkrafttreten ist auf Anfang 2028 geplant, die Einführung der Zulage selbst dürfte frühestens 2029 erfolgen, weil Kantone und Familienausgleichskassen zuerst ihre Gesetze, Register und Abläufe anpassen müssen."
+        },
+        {
+          "h": "Wer Anspruch hat und wie viel",
+          "p": "Die Zulage gibt es für Kinder bis Ende des Monats, in dem sie acht Jahre alt werden, wenn sie regelmässig und gegen Bezahlung in einer Kita, Tagesstruktur oder einer als juristische Person organisierten Tagesfamilie in der Schweiz betreut werden. Betreuung durch Grosseltern, Nannys oder Babysitter zählt nicht. Grundsätzlich müssen beide Elternteile erwerbstätig oder in Ausbildung sein. Die Zulage beträgt mindestens CHF 100 pro Monat für einen Betreuungstag pro Woche und steigt um CHF 50 je weiteren Halbtag, bei fünf Tagen also auf CHF 500. Sie darf die tatsächlichen Betreuungskosten nicht übersteigen; für Kinder mit Behinderung kann sie bei entsprechend höheren Kosten das Anderthalb- bis Zweifache betragen."
+        },
+        {
+          "h": "Die Rolle der Arbeitgeber",
+          "p": "Die Betreuungszulage wird wie die Kinder- und Ausbildungszulagen über die Familienausgleichskassen ausbezahlt, und der Antrag läuft laut Bundesamt für Sozialversicherungen über den Arbeitgeber. Pro Kind gibt es nur eine Zulage; wer bei mehreren berechtigten Personen den Vorrang hat, richtet sich nach den bekannten Regeln von Art. 7 FamZG. Die Finanzierung regeln die Kantone. Weil die Familienzulagen für Erwerbstätige heute fast überall über Arbeitgeberbeiträge an die Familienausgleichskassen finanziert werden, ist dasselbe für die neue Zulage zu erwarten; das BSV schätzt die Kosten auf rund CHF 600 Millionen pro Jahr. Für Grenzgängerinnen und Grenzgänger gilt: Eine Betreuung im Ausland berechtigt nicht; die Regeln für Fälle mit Erwerbstätigkeit im Ausland legt der Bundesrat in der Verordnung fest."
+        },
+        {
+          "h": "Einordnung: Mehr Administration, aber auch ein Argument im Recruiting",
+          "p": "Für Lohnbuchhaltung und HR bedeutet die neue Zulage zusätzliche Anträge, Nachweise zum Betreuungsumfang und Mutationen, etwa wenn sich die Zahl der Betreuungstage ändert. Wie aufwendig das wird, hängt von den Details ab, die jetzt in der Vernehmlassung zur Diskussion stehen, und von den kantonalen Ausführungsgesetzen. Für die Kostenplanung sind die künftigen FAK-Beitragssätze entscheidend, die erst die Kantone festlegen. Gleichzeitig verbessert die Zulage die Vereinbarkeit von Beruf und Familie und kann Eltern helfen, ihr Pensum zu halten oder zu erhöhen, was angesichts des Fachkräftemangels auch im Interesse der Arbeitgeber liegt."
+        }
+      ],
+      "takeaways": [
+        "Noch ist nichts umzusetzen: Die Zulage kommt frühestens 2029. Wer mitreden will, kann sich über den Arbeitgeberverband oder direkt an der Vernehmlassung beteiligen.",
+        "Die Lohnbuchhaltung und den Softwareanbieter frühzeitig informieren, dass ab etwa 2029 eine weitere Familienzulage mit eigenen Nachweisen (Betreuungstage, Institution) abzuwickeln ist.",
+        "In der Budgetplanung ab 2028/2029 mit höheren Beiträgen an die Familienausgleichskasse rechnen; die Sätze legen die Kantone fest.",
+        "Bestehende freiwillige Kita-Beiträge des Unternehmens im Blick behalten: Wie solche Leistungen mit der neuen Zulage zusammenspielen, ist noch offen."
+      ],
+      "refs": [
+        "FamZG",
+        "Art. 7 FamZG",
+        "FamZV",
+        "UKibeG"
+      ],
+      "see_also": [
+        "familienzulagen-2027"
+      ],
+      "sources": [
+        {
+          "label": "Bundesrat: Vernehmlassung zur Umsetzung des UKibeG und Totalrevision der Familienzulagenverordnung (18.12.2026)",
+          "url": "https://www.admin.ch/de/newnsb/nLcpFasysPHA"
+        },
+        {
+          "label": "BSV: Kita-Gesetz (UKibeG) und Betreuungszulage",
+          "url": "https://www.bsv.admin.ch/de/ukibeg"
+        },
+        {
+          "label": "BSV: FAQ zum Kita-Gesetz (PDF)",
+          "url": "https://www.bsv.admin.ch/dam/de/sd-web/cNYR925VGacs/d%20FAQ%20UKibeG%20(Kitagesetz).pdf"
+        },
+        {
+          "label": "Nau.ch (Keystone-SDA): Bundesrat stellt Details zur neuen Betreuungszulage zur Diskussion",
+          "url": "https://www.nau.ch/politik/bundeshaus/bundesrat-stellt-details-zur-neuen-betreuungszulage-zur-diskussion-67217331"
+        },
+        {
+          "label": "Soziale Sicherheit CHSS: «Die Betreuungszulage ist ein familienpolitischer Meilenstein»",
+          "url": "https://sozialesicherheit.ch/de/die-betreuungszulage-ist-ein-familienpolitischer-meilenstein/"
+        }
+      ]
+    },
     {
       "id": "eu-ki-verordnung-schweizer-firmen-hr-recruiting-2027",
       "published": "2026-12-18",
@@ -9029,8 +9163,8 @@
         "Jahreswechsel 2027"
       ],
       "title": "Kurzarbeit: Gleitzeit-Toleranz fällt weg, verlängerte Bezugsdauer läuft aus",
-      "teaser": "Ab 2027 entfällt die Toleranz von 20 Stunden positivem Gleitzeitsaldo; positive Salden müssen vor dem Bezug abgebaut werden. Die auf 24 Monate verlängerte Höchstbezugsdauer gilt bis 31. Januar 2027; danach ist eine schrittweise Rückkehr zu den ordentlichen Regeln vorgesehen, über die der Bundesrat im Dezember entscheidet. Ab 2028 ist ein höherer Arbeitgeber-Anteil bei der Wartezeit (3 statt 1 Tag) geplant; die Vernehmlassung folgt im Frühjahr 2027.",
-      "summary": "Ab 2027 entfällt die Toleranz von 20 Stunden positivem Gleitzeitsaldo; positive Salden müssen vor dem Bezug abgebaut werden. Die auf 24 Monate verlängerte Höchstbezugsdauer gilt bis 31. Januar 2027; danach ist eine schrittweise Rückkehr zu den ordentlichen Regeln vorgesehen, über die der Bundesrat im Dezember entscheidet. Ab 2028 ist ein höherer Arbeitgeber-Anteil bei der Wartezeit (3 statt 1 Tag) geplant; die Vernehmlassung folgt im Frühjahr 2027.",
+      "teaser": "Ab 2027 entfällt die Toleranz von 20 Stunden positivem Gleitzeitsaldo; positive Salden müssen vor dem Bezug abgebaut werden. Die auf 24 Monate verlängerte Höchstbezugsdauer gilt bis 31. Januar 2027; vom 1. Februar bis 31. Juli 2027 gelten laut Bundesratsentscheid vom 18. Dezember 2026 höchstens 18 Monate. Ab 2028 ist ein höherer Arbeitgeber-Anteil bei der Wartezeit (3 statt 1 Tag) geplant; die Vernehmlassung folgt im Frühjahr 2027.",
+      "summary": "Ab 2027 entfällt die Toleranz von 20 Stunden positivem Gleitzeitsaldo; positive Salden müssen vor dem Bezug abgebaut werden. Die auf 24 Monate verlängerte Höchstbezugsdauer gilt bis 31. Januar 2027; vom 1. Februar bis 31. Juli 2027 gelten laut Bundesratsentscheid vom 18. Dezember 2026 höchstens 18 Monate. Ab 2028 ist ein höherer Arbeitgeber-Anteil bei der Wartezeit (3 statt 1 Tag) geplant; die Vernehmlassung folgt im Frühjahr 2027.",
       "sections": [],
       "takeaways": [
         "Betriebe in oder vor Kurzarbeit: Gleitzeitsalden jetzt abbauen lassen und die Bezugsdauer ab Februar 2027 neu planen."
@@ -9048,8 +9182,10 @@
       "effective": "2027-01-01",
       "seo_title": "Kurzarbeit 2027: Gleitzeit-Toleranz fällt weg",
       "see_also": [
-        "8c-305-2026-kurzarbeit-arbeitszeiterfassung-rueckforderung"
-      ]
+        "8c-305-2026-kurzarbeit-arbeitszeiterfassung-rueckforderung",
+        "kurzarbeit-hoechstbezugsdauer-18-monate-februar-2027"
+      ],
+      "updated": "2026-12-19"
     },
     {
       "id": "mindestloehne-2027",
@@ -9102,7 +9238,11 @@
           "label": "Loyco, Neuerungen 1.1.2027",
           "url": "https://www.loyco.ch/de/actualites/arbeitsverhaltnisse-die-neuerungen-zum-1-januar-2027/"
         }
-      ]
+      ],
+      "see_also": [
+        "betreuungszulage-familienzulagen-vernehmlassung-arbeitgeber"
+      ],
+      "updated": "2026-12-19"
     },
     {
       "id": "referenzalter-frauen",
@@ -9357,6 +9497,10 @@
     {
       "date": "2027-07-01",
       "label": "Krankentaggeld: Firmen, die schon am 1.1.2027 unversichert waren, können eine Zuweisung beantragen"
+    },
+    {
+      "date": "2027-07-31",
+      "label": "Kurzarbeit: Befristete Höchstbezugsdauer von 18 Monaten endet; Bundesrat entscheidet im Frühling 2027 über die Folgeregelung"
     },
     {
       "date": "2027-12-31",

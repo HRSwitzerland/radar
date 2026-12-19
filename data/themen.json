@@ -2699,8 +2699,8 @@
           "p": "Kurzarbeit ist der kantonalen Amtsstelle in der Regel mindestens zehn Tage vor Beginn anzumelden, in Ausnahmefällen kürzer. Die Bewilligung gilt jeweils für höchstens sechs Monate. Der Arbeitgeber zahlt 80 Prozent des Verdienstausfalls mit dem Lohn aus und rechnet monatlich mit der Arbeitslosenkasse ab. Die Sozialversicherungsbeiträge sind weiterhin auf dem vollen Lohn geschuldet. Anträge und Abrechnungen laufen online über arbeit.swiss."
         },
         {
-          "h": "Bezugsdauer und Karenzzeit (Stand November 2026)",
-          "p": "Gesetzlich gilt eine Höchstbezugsdauer von 12 Monaten innerhalb von zwei Jahren. Wegen der Wirtschaftslage hat der Bundesrat sie befristet auf 24 Monate erhöht; diese Regel gilt bis zum 31. Januar 2027. Auch die Karenzzeit ist derzeit auf einen Tag reduziert. Der Bundesrat hat angekündigt, im Dezember 2026 über eine schrittweise Rückkehr zu den normalen Regeln zu entscheiden. Wer Kurzarbeit über den Jahreswechsel plant, sollte diesen Entscheid im Auge behalten. Ab 2027 entfällt zudem die Toleranz für positive Gleitzeitsalden: Guthaben müssen vor dem Bezug abgebaut werden."
+          "h": "Bezugsdauer und Karenzzeit (Stand Dezember 2026)",
+          "p": "Gesetzlich gilt eine Höchstbezugsdauer von 12 Monaten innerhalb von zwei Jahren. Wegen der Wirtschaftslage hat der Bundesrat sie befristet auf 24 Monate erhöht; diese Regel gilt bis zum 31. Januar 2027. Am 18. Dezember 2026 hat er entschieden, dass vom 1. Februar bis 31. Juli 2027 eine Höchstbezugsdauer von 18 Monaten gilt. Im Frühling 2027 entscheidet er, ob danach wieder 12 Monate gelten oder erneut verlängert wird. Auch die Karenzzeit ist derzeit auf einen Tag reduziert. Ab 2027 entfällt zudem die Toleranz für positive Gleitzeitsalden: Guthaben müssen vor dem Bezug abgebaut werden."
         },
         {
           "h": "Typische Fehler",
@@ -2718,7 +2718,7 @@
         },
         {
           "q": "Wie lange kann man derzeit Kurzarbeit beziehen?",
-          "a": "Bis zum 31. Januar 2027 gilt eine erhöhte Höchstbezugsdauer von 24 Monaten. Über die Zeit danach entscheidet der Bundesrat im Dezember 2026."
+          "a": "Bis zum 31. Januar 2027 gilt eine erhöhte Höchstbezugsdauer von 24 Monaten, vom 1. Februar bis 31. Juli 2027 sind es höchstens 18 Monate (Entscheid des Bundesrats vom 18. Dezember 2026). Gesetzlich vorgesehen sind 12 Monate innerhalb von zwei Jahren."
         }
       ],
       "tools": [],
@@ -2736,7 +2736,7 @@
           "Kurzarbeit"
         ]
       },
-      "stand": "2026-12-01"
+      "stand": "2026-12-19"
     },
     {
       "slug": "scheinselbstaendigkeit",
