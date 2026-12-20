@@ -629,4 +629,20 @@ DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:a-fairness-nein-individualbesteuerung-2032-hr@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20320101
+DTEND;VALUE=DATE:20320102
+SUMMARY:Non à l'initiative « Fairness » : l'imposition individuelle arri
+ ve en 2032\, et les RH devraient déjà l'avoir à l'œil
+DESCRIPTION:Avec le net non à l'initiative du Centre\, le changement de sy
+ stème dans l'imposition des couples mariés est définitif. Pour les empl
+ oyeurs\, il s'agit de plus que d'impôts : de taux d'occupation\, de main-
+ d'œuvre qualifiée et d'impôt à la source.\n\nhttps://hr-radar.ch/artik
+ el/fairness-nein-individualbesteuerung-2032-hr.html
+URL:https://hr-radar.ch/artikel/fairness-nein-individualbesteuerung-2032-hr
+ .html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
