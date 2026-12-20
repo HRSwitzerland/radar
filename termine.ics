@@ -69,6 +69,25 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-gav-zustellung-2027-allgemeinverbindlich-kuriere-lieferdienste@hr-rad
+ ar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:CCT Distribution 2027 : salaires minimaux\, enregistrement du temps
+  et interventions de deux heures pour toute la branche
+DESCRIPTION:Le Conseil fédéral a étendu la convention collective de trav
+ ail de la branche de la distribution. Dès le 1er janvier 2027\, des stand
+ ards minimaux contraignants s'appliquent à quelque 30'000 employés\, y c
+ ompris dans les entreprises qui n'ont pas participé aux négociations. Ce
+  que les employeurs occupant du personnel de courrier\, de colis et de liv
+ raison doivent vérifier maintenant.\n\nhttps://hr-radar.ch/artikel/gav-zu
+ stellung-2027-allgemeinverbindlich-kuriere-lieferdienste.html
+URL:https://hr-radar.ch/artikel/gav-zustellung-2027-allgemeinverbindlich-ku
+ riere-lieferdienste.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-1126e8f5a1541e3d@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270101
