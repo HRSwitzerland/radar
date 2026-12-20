@@ -153,6 +153,23 @@ URL:https://hr-radar.ch/artikel/lohnausweis-2027-wegleitung-naturalgeschenk
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-drittstaatenkontingente-2027-unveraendert@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Contingents pour les États tiers 2027 : le Conseil fédéral maint
+ ient 8'500 autorisations\, ce que les RH doivent savoir
+DESCRIPTION:Les nombres maximaux pour les spécialistes d'États tiers\, po
+ ur les prestataires de services de l'UE/AELE et pour les personnes du Roya
+ ume-Uni restent en 2027 au même niveau qu'en 2026. Pour les employeurs\, 
+ cela signifie sécurité de planification\, mais pas moins de travail dans
+  la procédure d'autorisation.\n\nhttps://hr-radar.ch/artikel/drittstaaten
+ kontingente-2027-unveraendert.html
+URL:https://hr-radar.ch/artikel/drittstaatenkontingente-2027-unveraendert.h
+ tml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-dfc6e0bd40f37167@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -278,6 +295,23 @@ SUMMARY:Nouvelles valeurs AVS/LPP\, taux d'intérêt minimal LPP 2 %\, supp
  l
 DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-stellenmeldepflicht-2027-definitive-liste@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Obligation d'annoncer les postes vacants 2027 : la liste est défin
+ itive\, annoncer le personnel de vente à l'ORP dès janvier
+DESCRIPTION:Le DEFR a confirmé les genres de professions soumis à l'oblig
+ ation d'annonce pour 2027. Désormais\, 14\,7 % des personnes actives sont
+  concernées\, surtout parce que le personnel de vente du commerce de dét
+ ail s'y ajoute. Ce que les employeurs devraient préparer maintenant pour 
+ les annonces dès le 1er janvier.\n\nhttps://hr-radar.ch/artikel/stellenme
+ ldepflicht-2027-definitive-liste.html
+URL:https://hr-radar.ch/artikel/stellenmeldepflicht-2027-definitive-liste.h
+ tml
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
