@@ -3937,6 +3937,1212 @@
     }
    ],
    "_src": "796c05bf2fac"
+  },
+  "weiterbildung-hr": {
+   "title": "Formation continue RH en Suisse : diplômes, écoles et coûts",
+   "short": "Formation continue en RH",
+   "seo_title": "Formation continue RH en Suisse : diplômes, écoles et coûts",
+   "kicker": "Formation continue",
+   "description": "Toutes les formations continues RH de Suisse en comparaison : assistant-e RH HRSE, spécialiste RH avec brevet fédéral, directeur/trice RH avec diplôme fédéral, CAS et MAS, avec les écoles par diplôme, les coûts et les subventions fédérales.",
+   "intro": "Qui veut progresser dans les RH a trois voies en Suisse : la formation professionnelle supérieure avec examens fédéraux, la formation continue dans les hautes écoles (CAS, DAS, MAS) et des cours certifiants plus courts, par exemple en payroll ou en droit du travail. Cet aperçu présente les principaux diplômes, les prestataires typiques et la manière dont la Confédération participe aux coûts. État novembre 2026, indications sans garantie ; font foi les indications des organes responsables des examens et des écoles.",
+   "sections": [
+    {
+     "h": "Les filières de formation en un coup d'œil",
+     "p": "Les diplômes fédéraux sont échelonnés : le certificat HRSE d'assistant-e RH (gestionnaire RH) constitue l'entrée et la condition d'admission à l'examen professionnel de spécialiste RH avec brevet fédéral. L'examen professionnel supérieur de directeur/trice des ressources humaines avec diplôme fédéral s'appuie sur celui-ci. L'organe responsable de ces trois niveaux est HRSE (Human Resources Swiss Exams). Depuis le 1er octobre 2026, qui a réussi un examen professionnel ou un examen professionnel supérieur peut en outre porter les compléments de titre « Professional Bachelor » ou « Professional Master », y compris pour les diplômes obtenus auparavant. Parallèlement, les hautes écoles spécialisées et les universités proposent des CAS, DAS et MAS en cours d'emploi ; ils conviennent particulièrement aux personnes titulaires d'un diplôme d'une haute école ou pour des spécialisations.",
+     "items": [
+      {
+       "t": "Carrière dans les RH : emplois, formation continue et études",
+       "d": "Emplois RH dans toute la Suisse et toutes les voies, de l'entrée jusqu'à la direction RH",
+       "u": "../karriere.html"
+      },
+      {
+       "t": "Formation et études en RH",
+       "d": "Apprentissage, bachelor et master avec spécialisation RH dans les hautes écoles spécialisées et les universités",
+       "u": "../ausbildung.html"
+      },
+      {
+       "t": "HRSE – Human Resources Swiss Exams",
+       "d": "Organe responsable des examens d'assistant-e RH, de spécialiste RH et de directeur/trice RH ; règlements d'examen, dates et taxes",
+       "u": "https://www.hrse.ch"
+      },
+      {
+       "t": "berufsberatung.ch",
+       "d": "portail officiel avec toutes les professions et tous les prestataires de cours, filtrable par lieu",
+       "u": "https://www.berufsberatung.ch"
+      },
+      {
+       "t": "Registre des professions du SEFRI",
+       "d": "indique si un diplôme est un examen fédéral",
+       "u": "https://www.bvz.admin.ch"
+      }
+     ]
+    },
+    {
+     "h": "Entrée : assistant-e RH, gestion administrative et payroll",
+     "p": "Pour entrer dans la gestion du personnel, le certificat HRSE d'assistant-e RH (anciennement assistant-e en gestion du personnel) est la norme. Une expérience professionnelle en RH n'est généralement pas nécessaire pour le cours préparatoire ; il dure typiquement un semestre. Le diplôme de Sachbearbeiter/in Personalwesen kv edupool peut être équivalent pour l'admission à l'examen professionnel si les conditions d'équivalence HRSE sont remplies. Qui veut se spécialiser dans l'administration des salaires trouve chez kv edupool sa propre échelle de niveaux.",
+     "items": [
+      {
+       "t": "Assistant-e RH avec certificat HRSE",
+       "d": "entrée dans les RH et condition d'admission au brevet fédéral ; cours notamment chez IFA, KV Business School Zürich, WKS KV Bildung Bern, Lernwerkstatt et de nombreuses écoles de commerce",
+       "u": "https://www.hrse.ch"
+      },
+      {
+       "t": "Sachbearbeiter/in Personalwesen kv edupool (gestion administrative du personnel)",
+       "d": "diplôme commercial, équivalent sous conditions au certificat HRSE",
+       "u": "https://www.edupool.ch"
+      },
+      {
+       "t": "Payroll Manager kv edupool",
+       "d": "bases du décompte des salaires et des assurances sociales ; admission avec CFC ou maturité et deux ans de pratique commerciale",
+       "u": "https://www.edupool.ch"
+      },
+      {
+       "t": "Payroll Spezialist/in et Payroll Experte/in kv edupool",
+       "d": "approfondissement pour les responsables des salaires : questions complexes de salaires et d'assurances, fringe benefits, processus salariaux",
+       "u": "https://www.edupool.ch"
+      }
+     ]
+    },
+    {
+     "h": "Écoles pour assistant-e RH HRSE",
+     "p": "Ces écoles préparent à l'examen de certificat d'assistant-e RH de HRSE. Sélection par ordre alphabétique, sans évaluation et sans garantie ; de nombreuses écoles proposent le cours sur plusieurs sites et en ligne. La liste complète et constamment mise à jour de tous les prestataires se trouve sur orientation.ch.",
+     "items": [
+      {
+       "t": "BVS Business School St. Gallen",
+       "d": "présentiel, blended learning ou en ligne",
+       "u": "https://www.berufsberatung.ch/dyn/show/2886?id=11628",
+       "r": [
+        "os"
+       ],
+       "f": [
+        "p",
+        "b",
+        "o"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "BVS Business-School Bern",
+       "d": "Berne, blended learning",
+       "u": "https://www.orientation.ch/fr/de/aus-weiterbildungen/bvs-business-school-bern/hr-assistent-in-hrse",
+       "r": [
+        "be"
+       ],
+       "f": [
+        "b"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "Feusi Bildungszentrum",
+       "d": "Berne et Soleure ; cours HR-Assistent/in VSH, l'examen de certificat réussi vaut admission à l'examen professionnel",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/feusi-bildungszentrum-bern/hr-assistent-in-vsh",
+       "r": [
+        "be",
+        "ag"
+       ],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "FHNW Hochschule für Wirtschaft",
+       "d": "cours préparatoire au campus d'Olten",
+       "u": "https://www.fhnw.ch/de/weiterbildung/wirtschaft/personalassistenten",
+       "r": [
+        "ag"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "fswi Fachschule für Wirtschaft und Informatik",
+       "d": "Winterthour, un semestre",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/fswi-fachschule-fuer-wirtschaft-informatik/hr-assistent-in-hrse",
+       "r": [
+        "zh"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "GET Kaderschule Zug",
+       "d": "en ligne, environ 5 mois",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/get-kaderschule-zug/hr-assistent-in-hrse",
+       "r": [
+        "ch"
+       ],
+       "f": [
+        "o"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "IFA – ipso! Bildung",
+       "d": "un semestre, aussi à distance",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/ifa-ipso-bildung/hr-assistent-in-hrse",
+       "r": [
+        "bs",
+        "be",
+        "os",
+        "zh"
+       ],
+       "f": [
+        "p",
+        "o"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "IFAGE Genève",
+       "d": "Certificat d'assistant-e en gestion du personnel HRSE, en français",
+       "u": "https://www.orientation.ch/fr/formations/ifage-fondation-pour-la-formation-des-adultes-a-geneve/assistant-assistante-en-gestion",
+       "r": [
+        "ro"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "fr"
+       ]
+      },
+      {
+       "t": "KV Business School Zürich",
+       "d": "Zurich, aussi en format compact en blended learning",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-business-school-zuerich/hr-assistentin-hr-assistent",
+       "r": [
+        "zh"
+       ],
+       "f": [
+        "p",
+        "b"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "KV Luzern Berufsakademie",
+       "d": "Lucerne",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-luzern-berufsakademie/hr-assistent-in",
+       "r": [
+        "zs"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "kv pro",
+       "d": "Bâle, cours en présentiel",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-pro/hr-assistent-in",
+       "r": [
+        "bs"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "Lernwerkstatt Olten",
+       "d": "100 % en ligne, offre commune avec le ZbW St-Gall",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/lernwerkstatt-olten/hr-assistent-in-hrse",
+       "r": [
+        "ch"
+       ],
+       "f": [
+        "o"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "Minerva Basel",
+       "d": "cours HR-Assistent/in VSH ; selon le prestataire, nécessaire pour l'admission à l'examen professionnel",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/minerva-basel/hr-assistent-in-vsh",
+       "r": [
+        "bs"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "MKS AG",
+       "d": "un semestre, en cours d'emploi",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/mks-ag/hr-assistent-in-hrse",
+       "r": [],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "NBW Bern",
+       "d": "Urtenen-Schönbühl, blended learning, avec reconnaissance HRSE",
+       "u": "https://www.berufsberatung.ch/dyn/show/2886?id=6526",
+       "r": [
+        "be"
+       ],
+       "f": [
+        "b"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "NBW Zürich",
+       "d": "Zurich, aussi en cours intensif",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/nbw-zuerich/hr-assistent-in-intensivkurs",
+       "r": [
+        "zh"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "SIMAKOM Managementschule",
+       "d": "Lucerne et Sursee",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/simakom-managementschule/hr-assistent-in-hrse-human-resources-swiss-exams",
+       "r": [
+        "zs"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "WBZ Weiterbildungszentrum Kanton Luzern",
+       "d": "plusieurs sites dans le canton de Lucerne",
+       "u": "https://www.berufsberatung.ch/dyn/show/2886?id=12846",
+       "r": [
+        "zs"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "WKS KV Bildung",
+       "d": "Berne, blended learning",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/wks-kv-bildung-weiterbildung/hr-assistent-in-hrse",
+       "r": [
+        "be"
+       ],
+       "f": [
+        "b"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "WSF Wirtschaftsschule Five",
+       "d": "nombreux sites de Berne à St-Gall, aussi en ligne",
+       "u": "https://www.wirtschaftsschule-five.ch",
+       "r": [
+        "zh",
+        "be",
+        "bs",
+        "ag",
+        "zs",
+        "os"
+       ],
+       "f": [
+        "p",
+        "b",
+        "o"
+       ],
+       "l": [
+        "de"
+       ]
+      }
+     ],
+     "filter": "ass"
+    },
+    {
+     "h": "Brevet fédéral (examen professionnel)",
+     "p": "L'examen professionnel de spécialiste RH avec brevet fédéral est le diplôme professionnel central dans les RH. Il se passe dans trois orientations : gestion des ressources humaines en entreprise, placement et conseil publics ainsi que placement privé et location de services. Les conditions d'admission sont un diplôme du degré secondaire II (p. ex. CFC ou maturité), le certificat HRSE d'assistant-e RH et une pratique professionnelle en RH. Les cours préparatoires durent généralement deux à trois semestres. Pour les assurances sociales, la prévoyance en faveur du personnel et la formation en entreprise, il existe des brevets voisins.",
+     "items": [
+      {
+       "t": "Spécialiste RH avec brevet fédéral",
+       "d": "orientations GRH en entreprise, placement public, placement privé/location de services (en collaboration avec swissstaffing) ; préparation notamment chez KV Business School Zürich, WKS KV Bildung Bern, Lernwerkstatt et de nombreuses autres écoles",
+       "u": "https://www.hrse.ch"
+      },
+      {
+       "t": "Spécialiste en assurances sociales avec brevet fédéral",
+       "d": "approfondissement en AVS, AI, LPP, LAA, AC, LAMal et coordination ; admission avec CFC ou maturité et trois ans de pratique dans les assurances sociales ; préparation p. ex. chez KV Business School Zürich ou NBW",
+       "u": "https://www.berufsberatung.ch/de/berufe/sozialversicherungs-fachmann-frau-bp"
+      },
+      {
+       "t": "Spécialiste en gestion de la prévoyance en faveur du personnel avec brevet fédéral",
+       "d": "pour des activités dans les caisses de pension et la prévoyance professionnelle",
+       "u": "https://www.fs-personalvorsorge.ch"
+      },
+      {
+       "t": "Formateur/trice et mentor-e d'entreprise avec brevet fédéral",
+       "d": "pour le learning & development, la formation interne et le coaching en entreprise",
+       "u": "https://www.berufsberatung.ch"
+      }
+     ]
+    },
+    {
+     "h": "Écoles pour spécialiste RH avec brevet fédéral",
+     "p": "Cours préparatoires à l'examen professionnel de HRSE, généralement pour l'orientation A (GRH en entreprise) ; certaines écoles proposent aussi l'orientation C (placement privé). Sélection par ordre alphabétique, sans évaluation et sans garantie ; de nombreuses écoles proposent le cours sur plusieurs sites et en ligne. La liste complète et constamment mise à jour de tous les prestataires se trouve sur orientation.ch.",
+     "items": [
+      {
+       "t": "Art of Formation – Weiterbildung WBA",
+       "d": "plusieurs sites et enseignement en ligne encadré",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/weiterbildung-wba-ag/hr-fachmann-frau-bp",
+       "r": [
+        "ch"
+       ],
+       "f": [
+        "p",
+        "o"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "BBS/BVS Business School Zürich",
+       "d": "Zurich, les trois orientations",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/bbs-bvs-business-school-zuerich/hr-fachmann-frau-bp",
+       "r": [
+        "zh"
+       ],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "BVS Business-School Bern",
+       "d": "Berne",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/bvs-business-school-bern/hr-fachmann-frau-bp",
+       "r": [
+        "be"
+       ],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "BVS Business-School Luzern",
+       "d": "Lucerne",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/bvs-business-school-luzern/hr-fachmann-frau",
+       "r": [
+        "zs"
+       ],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "EBZ Erwachsenenbildungszentrum Olten",
+       "d": "Blended Learning",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/erwachsenenbildungszentrum-ebz-olten/hr-fachmann-frau-bp",
+       "r": [
+        "ag"
+       ],
+       "f": [
+        "b"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "eFachausweis",
+       "d": "en ligne, toutes les orientations, en autonomie ou avec mentorat",
+       "u": "https://www.efachausweis.ch",
+       "r": [
+        "ch"
+       ],
+       "f": [
+        "o"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "Feusi Bildungszentrum",
+       "d": "Berne et Soleure, blended learning",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/feusi-bildungszentrum-bern/hr-fachmann-frau-bp",
+       "r": [
+        "be",
+        "ag"
+       ],
+       "f": [
+        "b"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "FHNW Hochschule für Wirtschaft",
+       "d": "campus d'Olten, avec attestation de la FHNW",
+       "u": "https://www.fhnw.ch/de/weiterbildung/wirtschaft/vorbereitung-hr-fachperson",
+       "r": [
+        "ag"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "fswi Fachschule für Wirtschaft und Informatik",
+       "d": "en ligne",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/fswi-fachschule-fuer-wirtschaft-und-informatik/hr-fachmann-frau-bp",
+       "r": [
+        "ch"
+       ],
+       "f": [
+        "o"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "Handelsschule KV Aarau",
+       "d": "Aarau, orientations A et C",
+       "u": "https://www.hkvaarau.ch",
+       "r": [
+        "ag"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "IFAGE Genève",
+       "d": "Spécialiste RH avec brevet fédéral, options A et C, en français",
+       "u": "https://www.orientation.ch/fr/formations/ifage-fondation-pour-la-formation-des-adultes-a-geneve/specialiste-rh-option-a-gestion",
+       "r": [
+        "ro"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "fr"
+       ]
+      },
+      {
+       "t": "KAIROS Academy of Art and Science",
+       "d": "en ligne",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kairos-academy-of-art-and-science/hr-fachmann-frau-bp",
+       "r": [
+        "ch"
+       ],
+       "f": [
+        "o"
+       ],
+       "l": [
+        "de",
+        "fr"
+       ]
+      },
+      {
+       "t": "KV Business School Zürich",
+       "d": "Zurich, présentiel ou blended learning, deux semestres",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-business-school-zuerich/hr-fachmann-frau-bp",
+       "r": [
+        "zh"
+       ],
+       "f": [
+        "p",
+        "b"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "KV Luzern Berufsakademie",
+       "d": "Lucerne, deux semestres",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-luzern-berufsakademie/hr-fachmann-frau",
+       "r": [
+        "zs"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "kv pro",
+       "d": "Bâle, orientation A ; présentiel (3 semestres) ou 70 % en ligne (2 semestres)",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kv-pro/hr-fachmann-frau-bp",
+       "r": [
+        "bs"
+       ],
+       "f": [
+        "p",
+        "b"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "Lernwerkstatt Olten",
+       "d": "sur de nombreux sites et en ligne",
+       "u": "https://www.lernwerkstatt.ch",
+       "r": [
+        "ch"
+       ],
+       "f": [
+        "p",
+        "o"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "NBW Bern",
+       "d": "Urtenen-Schönbühl, blended learning",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/nbw-bern/hr-fachmann-frau-bp",
+       "r": [
+        "be"
+       ],
+       "f": [
+        "b"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "NBW Zürich",
+       "d": "Zurich, les trois orientations A, B et C",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/nbw-zuerich/hr-fachmann-frau-bp",
+       "r": [
+        "zh"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "SIMAKOM Managementschule",
+       "d": "Lucerne",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/simakom-managementschule/hr-fachmann-frau-mit-eidg-fachausweis",
+       "r": [
+        "zs"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "SWS Schulen für Wirtschaft und Sprachen",
+       "d": "en trois niveaux, y compris assistant-e RH HRSE",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/sws-schulen-fuer-wirtschaft-sprachen/hr-fachmann-frau-bp",
+       "r": [
+        "bs",
+        "be",
+        "zh",
+        "zs",
+        "ag"
+       ],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "Wirtschaftsschule KV Winterthur",
+       "d": "Winterthour, cours en présentiel, environ 15 mois",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/wirtschaftsschule-kv-winterthur/hr-fachmann-frau-bp",
+       "r": [
+        "zh"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "Wirtschaftsschule Thun",
+       "d": "offre commune avec la WKS KV Bildung",
+       "u": "https://www.berufsberatung.ch/dyn/show/2886?id=8740",
+       "r": [
+        "ch"
+       ],
+       "f": [
+        "o"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "WKS KV Bildung",
+       "d": "présentiel à Berne, avec une forte part en ligne à Zurich",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/wks-kv-bildung-weiterbildung/hr-fachmann-frau-bp",
+       "r": [
+        "be",
+        "zh"
+       ],
+       "f": [
+        "p",
+        "b"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "WSF Wirtschaftsschule Five",
+       "d": "nombreux sites, sur place, blended ou entièrement en ligne",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/wirtschaftsschule-five-wsf/hr-fachmann-frau-bp",
+       "r": [
+        "zh",
+        "be",
+        "bs",
+        "ag",
+        "zs",
+        "os"
+       ],
+       "f": [
+        "p",
+        "b",
+        "o"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "zB. Zentrum Bildung",
+       "d": "Baden et Brugg, orientations A et C",
+       "u": "https://www.zentrumbildung.ch/hr-fachleute",
+       "r": [
+        "ag"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      }
+     ],
+     "filter": "fa"
+    },
+    {
+     "h": "Écoles pour spécialistes en assurances sociales avec brevet fédéral",
+     "p": "Brevet voisin particulièrement utile pour les responsables des salaires et des assurances sociales dans les RH. Sélection par ordre alphabétique, sans évaluation et sans garantie ; de nombreuses écoles proposent le cours sur plusieurs sites et en ligne. La liste complète et constamment mise à jour de tous les prestataires se trouve sur orientation.ch.",
+     "items": [
+      {
+       "t": "eFachausweis",
+       "d": "en ligne, en autonomie ou avec mentorat",
+       "u": "https://www.efachausweis.ch",
+       "r": [
+        "ch"
+       ],
+       "f": [
+        "o"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "EBZ Erwachsenenbildungszentrum Solothurn",
+       "d": "Soleure",
+       "u": "https://ebzsolothurn.so.ch/fileadmin/ebzsolothurn/pdf/Detailbroschueren/Sozialversicherungsfachleute_eidg._FA.pdf",
+       "r": [
+        "ag"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "KV Business School Zürich",
+       "d": "Zurich",
+       "u": "https://www.kv-business-school.ch",
+       "r": [
+        "zh"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "NBW Bern",
+       "d": "Urtenen-Schönbühl",
+       "u": "https://www.berufsberatung.ch/dyn/show/2886?id=16352",
+       "r": [
+        "be"
+       ],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "SWS Schulen für Wirtschaft und Sprachen",
+       "d": "en ligne, 14 mois, en deux niveaux",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/sws-schulen-fuer-wirtschaft-sprachen/sozialversicherungs-fachmann-frau-bp",
+       "r": [
+        "ch"
+       ],
+       "f": [
+        "o"
+       ],
+       "l": [
+        "de"
+       ]
+      }
+     ],
+     "filter": "sv"
+    },
+    {
+     "h": "Diplôme fédéral (examen professionnel supérieur)",
+     "p": "Le niveau le plus élevé de la formation professionnelle supérieure s'adresse aux responsables RH ayant des tâches de direction et de stratégie. Pour l'examen professionnel supérieur de directeur/trice des ressources humaines, le règlement d'examen exige en règle générale un brevet en RH ou un diplôme équivalent ainsi que plusieurs années d'expérience professionnelle, dont au moins deux ans dans une fonction RH ; les personnes titulaires d'un diplôme d'une haute école ou ayant une longue expérience de direction disposent de voies d'admission propres. Les détails figurent dans le règlement d'examen de HRSE.",
+     "items": [
+      {
+       "t": "Directeur/trice des ressources humaines avec diplôme fédéral",
+       "d": "gestion stratégique du personnel, organisation RH, changement et direction de l'équipe RH ; préparation notamment chez NBW et d'autres écoles, en Suisse romande à l'IFAGE (Genève) et au CVPC (Sion)",
+       "u": "https://www.hrse.ch"
+      },
+      {
+       "t": "Expert-e en assurances sociales avec diplôme fédéral",
+       "d": "admission avec brevet fédéral en assurances sociales et un an de pratique depuis le brevet",
+       "u": "https://www.berufsberatung.ch"
+      }
+     ]
+    },
+    {
+     "h": "Écoles pour directeur/trice des ressources humaines avec diplôme fédéral",
+     "p": "Cours préparatoires à l'examen professionnel supérieur de HRSE. Sélection par ordre alphabétique, sans évaluation et sans garantie ; de nombreuses écoles proposent le cours sur plusieurs sites et en ligne. La liste complète et constamment mise à jour de tous les prestataires se trouve sur orientation.ch.",
+     "items": [
+      {
+       "t": "AKAD Zürich",
+       "d": "cours en présentiel",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/akad-zuerich/hr-leiter-in-hfp",
+       "r": [
+        "zh"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "GET Kaderschule Winterthur",
+       "d": "structure modulaire, couvre toute la préparation à l'examen",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/get-kaderschule-winterthur/leiter-in-human-resources-hfp",
+       "r": [
+        "zh"
+       ],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "GET Kaderschule Zug",
+       "d": "Zoug, avec diplôme aussi comme Professional Master in Human Resources",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/get-kaderschule-zug/leiter-leiterin-human-resources",
+       "r": [
+        "zs"
+       ],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "IFAGE Genève et CVPC Sion",
+       "d": "cours commun de directeur/trice des ressources humaines, en français",
+       "u": "https://www.orientation.ch/dyn/show/2886?id=67534",
+       "r": [
+        "ro"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "fr"
+       ]
+      },
+      {
+       "t": "Kairos Academy of Art and Science",
+       "d": "préparation à l'examen professionnel supérieur",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/kairos-academy-of-art-and-science/leiter-in-human-resources-hfp",
+       "r": [
+        "ch"
+       ],
+       "f": [
+        "o"
+       ],
+       "l": [
+        "de",
+        "fr"
+       ]
+      },
+      {
+       "t": "NBW Bern",
+       "d": "Urtenen-Schönbühl, blended learning",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/nbw-bern/leiter-in-human-resources-hfp",
+       "r": [
+        "be"
+       ],
+       "f": [
+        "b"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "NBW Zürich",
+       "d": "Zurich, deux semestres, présentiel et en ligne simultanément",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/nbw-zuerich/leiter-in-human-resources-hfp",
+       "r": [
+        "zh"
+       ],
+       "f": [
+        "p",
+        "o"
+       ],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "SIB Institut suisse d'économie d'entreprise",
+       "d": "alternative : Dipl. HR-Leiter/in NDS HF, études postdiplômes d'une école supérieure (pas de diplôme fédéral), deux semestres, blended learning",
+       "u": "https://www.berufsberatung.ch/de/aus-weiterbildungen/sib-schweizerisches-institut-fuer-betriebsoekonomie/hr-leiter-in-nds-hf",
+       "r": [
+        "zh",
+        "be",
+        "zs"
+       ],
+       "f": [
+        "b"
+       ],
+       "l": [
+        "de"
+       ]
+      }
+     ],
+     "filter": "hfp"
+    },
+    {
+     "h": "Hautes écoles : CAS, DAS et MAS",
+     "p": "Les hautes écoles spécialisées proposent des formations continues modulaires. Un CAS (Certificate of Advanced Studies, généralement 10 à 15 ECTS) dure environ un semestre, un MAS (Master of Advanced Studies, au moins 60 ECTS) deux à trois ans et se compose généralement de plusieurs CAS plus un travail de master. L'admission requiert en règle générale un diplôme d'une haute école ; les praticiennes et praticiens disposant d'une formation équivalente et d'une expérience RH sont souvent admis « sur dossier ». Il n'y a pas de subventions fédérales pour les formations continues des hautes écoles.",
+     "items": [
+      {
+       "t": "MAS Human Resource Management, ZHAW IAP (Zurich)",
+       "d": "GRH avec accent psychologique, 60 ECTS, 2,5 ans, dès CHF 27'280",
+       "u": "https://www.zhaw.ch/de/psychologie/weiterbildung/detail/kurs/mas-human-resource-management/",
+       "r": [
+        "zh"
+       ],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "MAS Human Capital Management, ZHAW School of Management and Law (Winterthour)",
+       "d": "modulaire à partir de CAS, p. ex. HR-Consulting, Performance & Compensation, Analytics",
+       "u": "https://www.zhaw.ch/de/sml/weiterbildung/detail/kurs/mas-human-capital-management",
+       "r": [
+        "zh"
+       ],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "MAS Human Resource Management, FHNW Hochschule für Wirtschaft (Olten)",
+       "d": "le programme de master RH avec la plus longue tradition en Suisse ; 60 ECTS, campus d'Olten, 2–3 ans de pratique RH comme condition supplémentaire, CHF 30'500 (factsheet 2024)",
+       "u": "https://www.fhnw.ch/de/weiterbildung/wirtschaft",
+       "r": [
+        "ag"
+       ],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "MAS Human Resources Leadership, HWZ (Zurich)",
+       "d": "60 ECTS composés de trois CAS et d'une master thesis, possible en cours d'emploi à 100 %, début en janvier et juillet, CHF 33'550",
+       "u": "https://fh-hwz.ch/en/topic/human-resources-management-hr",
+       "r": [
+        "zh"
+       ],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "CAS Human Resource Management et EMBA HRM, BFH (Berne)",
+       "d": "CAS de 12 ECTS (CHF 8'500), extensible de manière modulaire jusqu'à l'Executive MBA",
+       "u": "https://www.bfh.ch/de/weiterbildung/cas/human-resource-management/",
+       "r": [
+        "be"
+       ],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      },
+      {
+       "t": "MAS Human Resource Management, Kalaidos Fachhochschule (Zurich)",
+       "d": "MAS en cours d'emploi dans une haute école spécialisée privée reconnue par la Confédération",
+       "u": "https://www.kalaidos-fh.ch",
+       "r": [
+        "zh"
+       ],
+       "f": [],
+       "l": [
+        "de"
+       ]
+      }
+     ],
+     "filter": "hs"
+    },
+    {
+     "h": "Approfondir le droit du travail et les assurances sociales",
+     "p": "Pour les responsables RH qui veulent évaluer les questions juridiques avec plus d'assurance, il existe des CAS spécialisés. Ils enseignent le traitement juridique de cas à l'aide d'exemples pratiques et s'adressent expressément aussi aux non-juristes.",
+     "items": [
+      {
+       "t": "CAS Arbeitsrecht (droit du travail), ZHAW (Winterthour)",
+       "d": "15 jours de cours, 12 ECTS, CHF 7'140 ; pour les responsables RH, les spécialistes RH et les directions",
+       "u": "https://www.zhaw.ch/de/sml/weiterbildung/detail/kurs/cas-arbeitsrecht"
+      },
+      {
+       "t": "CAS Best Practice im Arbeitsrecht (droit du travail), ZHAW",
+       "d": "pour les spécialistes RH ayant des tâches stratégiques ; partie du MAS HR & Recht",
+       "u": "https://www.zhaw.ch/de/sml/weiterbildung/detail/kurs/cas-best-practice-im-arbeitsrecht"
+      },
+      {
+       "t": "CAS Sozialversicherungsrecht für die Unternehmenspraxis (droit des assurances sociales), ZHAW",
+       "d": "les assurances sociales du point de vue de l'employeur",
+       "u": "https://www.zhaw.ch/de/sml/weiterbildung/"
+      },
+      {
+       "t": "CAS Arbeitsrecht für die Praxis (droit du travail), FHNW",
+       "d": "pour les spécialistes RH et les cadres ayant une responsabilité du personnel",
+       "u": "https://www.fhnw.ch/de/wirtschaft/weiterbildung/angebot/weiterbildungen/cas-arbeitsrecht-fuer-praxis"
+      }
+     ]
+    },
+    {
+     "h": "En Suisse romande : formations RH",
+     "p": "En Suisse romande, les diplômes s'appellent gestionnaire RH (certificat HRSE), spécialiste RH avec brevet fédéral et directeur/directrice des ressources humaines avec diplôme fédéral. Les examens sont les mêmes qu'en Suisse alémanique et sont également organisés par HRSE.",
+     "items": [
+      {
+       "t": "IFAGE (Genève)",
+       "d": "certificat de gestionnaire RH, brevet fédéral de spécialiste RH et, avec le CVPC Sion, préparation au diplôme fédéral",
+       "u": "https://www.ifage.ch",
+       "r": [
+        "ro"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "fr"
+       ],
+       "a": [
+        "ass",
+        "fa",
+        "hfp"
+       ]
+      },
+      {
+       "t": "IBAW",
+       "d": "gestionnaire RH HRSE à Fribourg, Lausanne, Neuchâtel, Genève et Martigny",
+       "u": "https://www.orientation.ch",
+       "r": [
+        "ro"
+       ],
+       "f": [
+        "p"
+       ],
+       "l": [
+        "fr"
+       ],
+       "a": [
+        "ass"
+       ]
+      },
+      {
+       "t": "Autres prestataires",
+       "d": "notamment KAIROS Academy, IMSG Genève, FormaSuisse, sinequanone formation et CEFCO ; aperçu sur orientation.ch",
+       "u": "https://www.orientation.ch"
+      }
+     ],
+     "filter": "ro"
+    },
+    {
+     "h": "Financement : subventions fédérales et employeur",
+     "p": "La Confédération prend en charge 50 % des frais de cours des formations préparant à un examen professionnel fédéral ou à un examen professionnel supérieur, au maximum CHF 9'500 pour un examen professionnel et CHF 10'500 pour un examen professionnel supérieur. Il faut que le cours figure sur la liste des cours préparatoires, que l'on passe effectivement l'examen fédéral (la réussite n'est pas nécessaire) et que l'on ait son domicile fiscal en Suisse au moment de l'examen. La demande est en règle générale déposée après l'examen ; en cas de revenu modeste, des versements partiels sont possibles dès le cours. Les taxes d'examen et les formations continues des hautes écoles (CAS, MAS) ne sont pas subventionnées.",
+     "items": [
+      {
+       "t": "SEFRI : subventions fédérales pour les cours préparatoires",
+       "d": "conditions, demande et portail en ligne",
+       "u": "https://www.sbfi.admin.ch/bundesbeitraege"
+      },
+      {
+       "t": "liste des cours donnant droit aux subventions",
+       "d": "vérifier avant l'inscription si le cours choisi y figure",
+       "u": "https://www.meldeliste.ch"
+      }
+     ],
+     "p2": "De nombreux employeurs participent en outre aux frais de formation continue, souvent avec une convention de remboursement en cas de départ anticipé. De telles clauses sont admissibles si elles sont convenues par écrit, claires et proportionnées ; il est usuel que l'obligation de rembourser diminue sur deux à trois ans. Les subventions fédérales reversées aux participants devraient être prises en compte dans la convention."
+    }
+   ],
+   "compare": {
+    "h": "Les diplômes RH en comparaison",
+    "cols": [
+     "Durée (typique)",
+     "Admission (simplifiée)",
+     "Coûts (valeurs indicatives)",
+     "Subvention fédérale"
+    ],
+    "rows": [
+     [
+      "Assistant-e RH avec certificat HRSE",
+      "environ 1 semestre",
+      "pas d'expérience RH nécessaire",
+      "cours env. CHF 1'000–4'500, examen CHF 540",
+      "non (pas de diplôme fédéral)"
+     ],
+     [
+      "Spécialiste RH avec brevet fédéral",
+      "2–3 semestres",
+      "sec. II, certificat HRSE, pratique en RH",
+      "cours env. CHF 9'000–14'500, examen environ CHF 1'500",
+      "50 %, max. CHF 9'500"
+     ],
+     [
+      "Directeur/trice RH avec diplôme fédéral",
+      "plusieurs semestres, selon l'école",
+      "brevet RH ou équivalent, plusieurs années de pratique, dont 2 ans en RH",
+      "selon l'école",
+      "50 %, max. CHF 10'500"
+     ],
+     [
+      "CAS dans une haute école",
+      "env. 1 semestre, 10–15 ECTS",
+      "diplôme d'une haute école ou « sur dossier »",
+      "env. CHF 7'000–9'000",
+      "non"
+     ],
+     [
+      "MAS dans une haute école",
+      "2–3 ans, au moins 60 ECTS",
+      "diplôme d'une haute école ou « sur dossier », généralement pratique RH",
+      "env. CHF 27'000–34'000",
+      "non"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Quelle formation continue RH convient pour débuter ?",
+     "a": "Le certificat HRSE d'assistant-e RH. Il transmet les bases de l'administration du personnel et est la condition pour l'examen professionnel de spécialiste RH avec brevet fédéral."
+    },
+    {
+     "q": "Qu'est-ce qui est mieux : brevet fédéral ou CAS/MAS ?",
+     "a": "Le brevet est proche de la pratique, largement reconnu et cofinancé par la Confédération. Les CAS et MAS conviennent plutôt aux personnes titulaires d'un diplôme d'une haute école ou pour une spécialisation, par exemple en droit du travail ou en HR analytics ; il n'y a pas de subventions fédérales pour ceux-ci."
+    },
+    {
+     "q": "Combien la Confédération paie-t-elle pour la formation continue ?",
+     "a": "50 % des frais de cours imputables, au maximum CHF 9'500 pour un examen professionnel et CHF 10'500 pour un examen professionnel supérieur. Il faut passer l'examen fédéral ; il n'est pas nécessaire de le réussir."
+    },
+    {
+     "q": "L'employeur peut-il réclamer le remboursement des frais de formation continue ?",
+     "a": "Oui, si un remboursement a été convenu préalablement par écrit et que la réglementation est proportionnée, en règle générale avec une diminution progressive sur deux à trois ans. Sans convention, il n'existe aucun droit au remboursement."
+    },
+    {
+     "q": "Combien coûte une formation continue RH au total ?",
+     "a": "Valeurs indicatives : pour le certificat HRSE d'assistant-e RH, la plupart des écoles comptent CHF 1'000 à 4'500 de frais de cours plus CHF 540 de taxe d'examen. Le cours préparatoire au brevet fédéral coûte généralement CHF 9'000 à 14'500, auxquels s'ajoute la taxe d'examen d'environ CHF 1'500 ; la Confédération rembourse la moitié des frais de cours. Un MAS dans une haute école spécialisée coûte environ CHF 27'000 à 34'000."
+    }
+   ],
+   "_src": "1b0eac7fb43c"
   }
  }
 }

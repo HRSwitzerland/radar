@@ -1525,7 +1525,7 @@ def search_pages():
         add(theme_href(t), t.get("seo_title") or t["title"], t.get("description"), t.get("category", "praxis"), "Thema", t.get("match", [])[:8] if isinstance(t.get("match"), list) else [])
     for k, t, d, c in tools.RECHNER:
         add(f"rechner/{k}.html", t, d, c, "Rechner", ["Rechner"])
-    for v in json.load(open(i18n.data_path("vorlagen.json"), encoding="utf-8"))["vorlagen"]:
+    for v in ([] if i18n.FR else json.load(open(i18n.data_path("vorlagen.json"), encoding="utf-8"))["vorlagen"]):
         add(f"vorlagen/{v['slug']}.html", v["title"], v.get("description"), "praxis", "Vorlage", ["Vorlage", "Muster"])
     for u in urteile.all_items(me):
         if u.get("auto"):
@@ -1556,6 +1556,14 @@ def build_search():
     index = [{"id": a["id"], "t": a["title"], "x": a["teaser"], "c": a["category"], "cn": CATS[a["category"]][1],
               "g": a.get("tags", []), "r": a.get("refs", []), "d": a["published"]} for a in articles()]
     index = search_pages() + index
+    if i18n.FR:
+        def _fr(v):
+            return i18n.legal_fr(i18n._tr_text(v)) if isinstance(v, str) and v else v
+        for ent in index:
+            for k in ("t", "x", "cn"):
+                ent[k] = _fr(ent.get(k))
+            for k in ("g", "r"):
+                ent[k] = [_fr(v) for v in ent.get(k) or []]
     write("search.json", json.dumps(index, ensure_ascii=False))
     colors = json.dumps({k: [f"var(--cc-{k})", f"var(--cb-{k})"] for k in PALETTE})
     body = f"""<div class="narrow page">
