@@ -2950,6 +2950,113 @@
     }
    ],
    "_src": "2e89fd161c96"
+  },
+  "gefaelschte-arztzeugnisse": {
+   "title": "Falsifiés, achetés, de complaisance : comment les RH traitent de manière sûre juridiquement les certificats médicaux douteux",
+   "seo_title": "Faux certificats médicaux : ce que les employeurs peuvent faire",
+   "teaser": "La retouche d'images et l'IA facilitent la falsification d'un certificat médical, et le Parlement débat des certificats de complaisance. Ce que les employeurs peuvent vérifier, quand un licenciement immédiat tient et où les RH prennent elles-mêmes des risques juridiques.",
+   "summary": "Un certificat médical n'est pas une preuve absolue, mais est librement apprécié par le tribunal ; le fardeau de la preuve de l'incapacité de travail incombe aux travailleurs. Qui falsifie un certificat se rend coupable de faux dans les titres selon l'art. 251 CP, une ou un médecin qui établit sciemment un faux certificat selon l'art. 318 CP. Une falsification prouvée justifie en règle générale le licenciement immédiat, un simple soupçon en revanche non. En décembre 2026, après le Conseil national, le Conseil des États a aussi adopté une motion contre les certificats de complaisance, qui veut assouplir de manière limitée le secret médical envers les employeurs ; jusqu'à sa mise en œuvre, le droit actuel s'applique.",
+   "takeaways": [
+    "Un certificat médical est un moyen de preuve fort, mais pas absolu ; des doutes fondés peuvent et doivent être examinés.",
+    "En cas de soupçon de falsification, clarifier d'abord l'authenticité auprès du cabinet, ne jamais demander le diagnostic.",
+    "Ne licencier avec effet immédiat que lorsque la falsification est prouvée, mais alors dans les quelques jours ouvrables.",
+    "En cas de doute sur le contenu d'un certificat authentique, le médecin-conseil est le bon moyen, pas le licenciement.",
+    "Ancrer dans le règlement du personnel l'obligation de certificat dès le premier jour et le médecin-conseil.",
+    "La motion 26.3002 contre les certificats de complaisance ne change pour l'instant rien à la situation juridique."
+   ],
+   "sections": [
+    {
+     "h": "Situation de départ : de la photocopieuse à l'IA",
+     "p": "Les faux certificats médicaux ne sont pas un phénomène nouveau, mais ils sont devenus plus faciles. Là où il fallait autrefois ciseaux, colle et photocopieuse, un programme de retouche d'images ou un outil d'IA suffit aujourd'hui pour créer en quelques secondes un document trompeur avec le logo d'un cabinet. Les médias suisses rapportent régulièrement des condamnations, dernièrement par exemple celle d'une femme du canton de Berne qui avait falsifié un certificat à l'aide de l'IA. À côté se pose un second problème, politiquement controversé : des certificats authentiques que des médecins établissent sans examen suffisant ou par complaisance. Pour les RH, les deux cas sont délicats. Qui est trop crédule paie le salaire pour des jours où personne n'était malade. Qui réagit trop vite risque un licenciement immédiat injustifié ou une atteinte à la personnalité. HR Radar a présenté le fonctionnement des périodes de protection en cas de maladie dans un article de fond distinct ; il s'agit ici de la question de savoir ce qu'un certificat prouve réellement."
+    },
+    {
+     "h": "La situation juridique : ce qu'un certificat médical prouve et ce qu'il ne prouve pas",
+     "p": "Qui réclame un salaire pour cause de maladie selon l'art. 324a CO doit prouver l'incapacité de travail (art. 8 CC). La loi ne prescrit pas à partir de quel jour un certificat est nécessaire. L'employeur peut en principe l'exiger dès le premier jour ; des règles dans le contrat de travail ou le règlement du personnel sont usuelles, par exemple dès le troisième jour. Le certificat médical n'est pas une preuve irréfragable, mais un moyen de preuve que le tribunal apprécie librement. Comme il émane d'un spécialiste, il a un poids considérable tant qu'il n'existe pas de doutes fondés. Des doutes peuvent par exemple résulter d'un antidatage important, d'un certificat reposant uniquement sur les déclarations de la patiente, de certificats changeants de différents médecins ou d'un comportement pendant l'arrêt incompatible avec la limitation attestée. Le diagnostic n'a pas sa place dans le certificat ; il est protégé par le secret professionnel. Un certificat devrait toutefois indiquer le début, la durée probable et le taux de l'incapacité de travail ainsi que la date et le type de la consultation."
+    },
+    {
+     "h": "Droit pénal : faux, faux intellectuel, faux certificat",
+     "p": "En droit pénal, il faut distinguer trois configurations. Si une travailleuse établit ou modifie elle-même un certificat, par exemple en changeant les dates ou en inventant un cabinet, il y a faux dans les titres selon l'art. 251 CP. Les tribunaux traitent systématiquement les certificats médicaux comme des titres. Ainsi, dans la décision SST.2019.250 du 21 janvier 2021, le Tribunal supérieur d'Argovie a condamné notamment pour faux dans les titres un médecin sans autorisation de pratiquer qui avait établi un certificat d'incapacité de travail sous le nom d'un autre médecin. Dans le canton de Schwyz, un membre de la protection civile qui voulait échapper à un cours avec un faux certificat et avait laissé passer une année erronée a reçu par ordonnance pénale une amende et une peine pécuniaire avec sursis. Si une médecin établit sciemment un certificat au contenu faux, l'art. 318 CP s'applique : est puni le faux certificat médical destiné par exemple à être utilisé envers des employeurs ou des assureurs ; la peine encourue va jusqu'à trois ans, et jusqu'à cinq ans en cas de rémunération. Qui établit un faux certificat par négligence est puni d'une amende (art. 318 ch. 2 CP). S'y ajoutent des conséquences déontologiques pour le corps médical."
+    },
+    {
+     "h": "Jurisprudence : où les tribunaux tracent la limite",
+     "p": "La pratique en droit du travail montre que ni l'acceptation aveugle ni la suspicion générale ne tiennent. Le 20 février 2004, le Tribunal du travail de Zurich a retenu (AN030224) qu'un certificat reposant uniquement sur les déclarations du patient ne prouve pas la maladie ; le licenciement immédiat après des absences injustifiées répétées était justifié. Dans une décision du 30 mai 2005 (AN020856), l'incapacité de travail n'était pas prouvée, car le médecin n'avait pas du tout vu la patiente pendant la période en question. À l'inverse, le Tribunal administratif fédéral a jugé le 9 décembre 2019 (A-536/2019) qu'un certificat antidaté de quelques jours n'est pas automatiquement non crédible s'il existe des indices objectifs d'une maladie ; le licenciement était nul. Un regard vers l'Allemagne montre où va l'évolution : le 5 septembre 2025, le Landesarbeitsgericht de Hamm a confirmé (14 SLa 145/25) le licenciement immédiat d'un travailleur qui avait remis un arrêt maladie acheté en ligne sans aucun contact médical. Le 4 décembre 2025, le Bundesarbeitsgericht a retenu (2 AZR 13/25) que la seule tentative de tromper avec une attestation achetée sur Internet peut en principe constituer un juste motif. Les tribunaux suisses n'y sont pas liés, mais leur appréciation devrait être similaire."
+    },
+    {
+     "h": "Politique : motion contre les certificats de complaisance",
+     "p": "Sur le plan politique, il s'agit moins de falsifications que de certificats de complaisance. Dans son rapport d'octobre 2025 sur le postulat 22.3196, le Conseil fédéral a conclu que de tels certificats sont rares et que les règles en vigueur suffisent ; il mise sur la sensibilisation par les associations professionnelles et patronales. La commission de la santé du Conseil national a vu les choses autrement et a déposé la motion 26.3002, qui demande des mesures concrètes contre les certificats médicaux de complaisance et lacunaires au détriment des employeurs et des assurances sociales. Le Conseil national l'a nettement adoptée lors de la session de printemps 2026, le Conseil fédéral juge sa plus-value faible. Lors de la session d'hiver 2026, le Conseil des États a aussi adopté la motion par 22 voix contre 21 ; elle prévoit aussi un assouplissement limité du secret médical envers les employeurs (voir notre actualité du 3 décembre 2026). Les employeurs doivent ainsi apprendre quelles activités restent possibles, une demande de la conseillère nationale UDC Diana Gutjahr ; le Conseil fédéral la rejette et renvoie au médecin-conseil et au certificat dès le premier jour. Pour la pratique, rien ne change pour l'instant."
+    },
+    {
+     "h": "Erreurs typiques des employeurs",
+     "p": "L'erreur la plus fréquente est le licenciement immédiat sur simple soupçon. Qui licencie avec effet immédiat doit prouver le juste motif selon l'art. 337 CO ; si la falsification ne s'avère pas prouvée, le licenciement est considéré comme injustifié, avec salaire de remplacement et une indemnité allant jusqu'à six mois de salaire (art. 337c CO). Deuxièmement, on attend trop longtemps : si la falsification est prouvée, le licenciement doit intervenir rapidement, en règle générale dans les quelques jours ouvrables ; on ne peut prendre le temps nécessaire que pour une clarification soigneuse. Troisièmement, les employeurs franchissent les limites de la protection des données en demandant le diagnostic, en interrogeant des médecins ou en surveillant des collaborateurs sur les réseaux sociaux. Selon l'art. 328b CO, les données personnelles ne peuvent être traitées que dans la mesure où elles portent sur les rapports de travail. Quatrièmement, il manque une base réglementaire : sans règle claire sur le moment à partir duquel un certificat est nécessaire et sur la possibilité de faire appel à un médecin-conseil, les conséquences sont plus difficiles à imposer. Cinquièmement, chaque doute est traité de la même manière : un certificat imprécis mais authentique appelle une autre réaction qu'un document falsifié."
+    },
+    {
+     "h": "Procédure par étapes",
+     "p": "1. Examiner : le nom du cabinet, l'adresse, le numéro de téléphone et la signature correspondent-ils aux indications publiquement disponibles ? Les dates, l'écriture et la mise en page sont-elles plausibles ? Y a-t-il des contradictions avec des certificats antérieurs du même cabinet ? 2. Clarifier l'authenticité : en cas de soupçon concret, les RH peuvent demander au cabinet indiqué si le certificat émane de lui. Il est interdit de demander le diagnostic, et le cabinet ne peut pas non plus le communiquer. 3. Mener un entretien : confronter la personne concernée au soupçon et lui donner l'occasion de prendre position ; protocoler l'entretien. 4. Faire appel au médecin-conseil : en cas de doutes sur le contenu d'un certificat authentique, un examen par le médecin-conseil aux frais de l'employeur est le bon moyen ; l'obligation de s'y soumettre devrait figurer dans le règlement. 5. Décider : en cas de falsification prouvée, décider rapidement du licenciement immédiat, sécuriser les preuves et refuser le maintien du salaire pour les jours concernés. Une plainte pénale est possible, mais pas une condition. 6. Prévenir : actualiser le règlement sur l'annonce de maladie, l'obligation de certificat et le médecin-conseil, former les cadres et aborder tôt les absences dans le cadre du case management."
+    }
+   ],
+   "_src": "465e432bfa34"
+  },
+  "homeoffice-inserate-benefits-2026": {
+   "title": "Moins de télétravail dans les offres d'emploi, alors qu'il vaut environ 8 % de salaire pour les demandeurs d'emploi",
+   "seo_title": "Télétravail dans les offres d'emploi : moins, mais vaut 8 % de salaire",
+   "teaser": "Selon Indeed, les employeurs suisses proposent nettement moins souvent le télétravail depuis l'été. Une étude avec la participation de l'EPF montre en même temps combien de salaire les demandeurs d'emploi seraient prêts à abandonner pour cela, et quels avantages n'ont guère d'effet.",
+   "summary": "Selon la plateforme d'emploi Indeed, la part des offres d'emploi avec option de télétravail en Suisse est passée de 15,4 % fin juillet à 13,1 % fin septembre ; en comparaison européenne, la Suisse est passée du 6e au 8e rang. Une expérience de terrain menée auprès de 265'000 demandeurs d'emploi montre que le télétravail vaut en moyenne environ 8 % du salaire, une voiture de service environ 10 %. De nombreux autres avantages comme les événements d'équipe n'influencent en revanche guère le comportement de candidature.",
+   "takeaways": [
+    "Si le télétravail est possible, le mentionner concrètement dans l'annonce (p. ex. nombre de jours par semaine). L'absence de mention est plutôt lue par les candidats comme « pas possible ».",
+    "Examiner les avantages selon leur effet. Selon l'étude, le télétravail, la garde d'enfants, la mobilité et la place de parc comptent, tandis que les événements d'équipe ou la cantine pèsent à peine dans le choix d'un emploi.",
+    "Une fourchette salariale dans l'annonce augmente l'attention et aide en vue des exigences de transparence salariale comme la directive de l'UE pour les sites dans l'espace UE.",
+    "Qui restreint le télétravail devrait formuler les règles clairement et par écrit et vérifier les accords existants ; selon l'aménagement, une modification du contrat est nécessaire, et pour les frais, l'art. 327a CO s'applique."
+   ],
+   "sections": [
+    {
+     "h": "Ce que montrent les données des annonces",
+     "p": "Indeed analyse régulièrement combien d'offres d'emploi mentionnent le télétravail ou le travail hybride. Fin juillet, la part a atteint en Suisse son maximum de l'année avec 15,4 %, fin septembre elle n'était plus que de 13,1 %, donc en dessous du niveau du début de l'année. En comparaison des pays européens, la Suisse a glissé de la 6e à la 8e place, notamment derrière l'Allemagne (13,9 %) ; en tête figurent la Pologne (24,5 %), l'Espagne (21,8 %) et l'Autriche (17,2 %). Selon une économiste d'Indeed, un recul similaire avait déjà eu lieu les années précédentes après l'été, mais son ampleur est frappante. Il reste à voir s'il s'agit d'une tendance ou d'un mouvement saisonnier."
+    },
+    {
+     "h": "De grandes différences selon les domaines professionnels",
+     "p": "Le télétravail reste le plus souvent proposé dans le développement de logiciels (environ 35 % des annonces), le support informatique (32,7 %), la banque et la finance (31,9 %) ainsi que les données et l'analytique (30,6 %). Dans les soins (2,5 %) et l'hôtellerie-restauration (1,7 %), il ne joue naturellement guère de rôle. Le recul est remarquable précisément dans l'informatique : par rapport à l'année précédente, Indeed indique un recul de 17 % pour les systèmes et solutions informatiques, de 10,5 % pour le support informatique et de 9,9 % pour le développement de logiciels. Dans la finance, la part a en revanche augmenté de plus de 20 %. Watson interprète l'évolution par un marché du travail plus détendu : lorsque davantage de demandeurs d'emploi sont disponibles, les employeurs doivent faire moins de concessions."
+    },
+    {
+     "h": "Ce que valent les avantages pour les demandeurs d'emploi",
+     "p": "Une équipe de recherche autour d'économistes du KOF de l'EPF Zurich a étudié à quel point le télétravail et d'autres prestations agissent dans la recherche d'emploi ; les résultats ont paru en octobre 2026 sous forme de document de discussion de l'IZA. Dans une expérience de terrain, des indications de salaire et d'avantages tirées d'une plateforme d'évaluation d'employeurs ont été affichées aléatoirement à environ 265'000 utilisatrices et utilisateurs d'un réseau suisse de plateformes d'emploi. Sur douze prestations testées, quatre avaient un effet net : la voiture de service, d'une valeur d'environ 10 % du salaire, le télétravail d'environ 8 %, la garde d'enfants soutenue par l'entreprise d'environ 6 % et une place de parc d'environ 4 %. Des extras comme les événements d'équipe, la cantine ou les contributions aux repas n'ont guère influencé le comportement. L'étude montre en outre que les indications de salaire augmentent les clics sur une annonce, mais que les demandeurs d'emploi sous-estiment fortement les différences de salaire entre entreprises ; selon le KOF, seul environ 1 % des annonces suisses mentionnent un salaire."
+    },
+    {
+     "h": "Mise en perspective",
+     "p": "Les deux évaluations mesurent des choses différentes : Indeed compte les offres dans les annonces, pas la pratique effective du télétravail dans les entreprises. L'étude mesure comment les demandeurs d'emploi réagissent aux informations, et non à quel point les employés sont satisfaits ensuite. Ensemble, elles donnent toutefois une image claire : qui supprime ou ne mentionne pas le télétravail renonce à un argument que les candidats valorisent sensiblement en francs. Précisément dans l'informatique et la finance, où la part est élevée, cela peut influencer le recrutement."
+    }
+   ],
+   "_src": "f9f9e8fbacfb"
+  },
+  "barometer-gute-arbeit-2026": {
+   "title": "Baromètre Conditions de travail : plus de la moitié des employés s'inquiètent pour leur emploi",
+   "seo_title": "Baromètre Conditions de travail 2026 : la moitié s'inquiète",
+   "teaser": "L'inquiétude pour son propre emploi a sensiblement augmenté en un an, le stress reste élevé. La nouvelle enquête de Travail.Suisse et de la Haute école spécialisée bernoise montre aussi où l'IA crée de la pression au quotidien.",
+   "summary": "Dans le « Baromètre Conditions de travail 2026 » de Travail.Suisse et de la Haute école spécialisée bernoise, environ 54 % des 1419 travailleurs interrogés indiquent s'inquiéter pour leur emploi ; l'année précédente, ils étaient un peu moins de 49 %. 42 % se sentent souvent ou très souvent stressés, 28,6 % travaillent souvent ou très souvent pendant leur temps libre. Plus d'un tiers utilisent régulièrement l'IA au travail, beaucoup se sentant insuffisamment soutenus.",
+   "takeaways": [
+    "Les inquiétudes croissantes pour l'emploi agissent sur l'engagement et la santé. Lors de restructurations ou de programmes d'économies, communiquer tôt et clairement ce qui est arrêté et ce qui ne l'est pas, au lieu de laisser place aux rumeurs.",
+    "Rendre régulièrement visible le travail pendant le temps libre (enregistrement du temps, évaluation des heures supplémentaires) et en discuter avec les cadres ; l'employeur est responsable de la protection de la santé selon l'art. 6 LTr et l'art. 328 CO.",
+    "Accompagner l'introduction de l'IA par des formations et des attentes claires. Qui introduit des outils devrait préciser si et comment les objectifs et les volumes de travail changent.",
+    "Pour recruter des jeunes, les tâches intéressantes et la conciliation comptent davantage que les échelons de carrière ; examiner les annonces et l'image d'employeur en conséquence."
+   ],
+   "sections": [
+    {
+     "h": "Les inquiétudes pour l'emploi augmentent nettement",
+     "p": "Le 27 novembre 2026, Travail.Suisse, l'organisation faîtière des travailleurs, a présenté la douzième édition de son baromètre, établi avec la Haute école spécialisée bernoise (BFH). 1419 travailleurs âgés de 16 à 64 ans ont été interrogés de manière représentative. Environ 54 % s'inquiètent pour leur emploi, après un peu moins de 49 % l'année précédente. Selon l'évaluation, la sécurité de l'emploi à court terme est tombée à son plus bas niveau depuis six ans. La valeur globale de la qualité du travail a en revanche légèrement augmenté à 67,7 sur 100 points (2025 : 67,0)."
+    },
+    {
+     "h": "Le stress et l'épuisement restent élevés",
+     "p": "42 % des personnes interrogées se sentent souvent ou très souvent stressées, pratiquement autant que l'année précédente (42,4 %). Environ 41,5 % indiquent être émotionnellement épuisées après le travail. 28,6 % ont souvent ou très souvent travaillé pendant leur temps libre pour répondre aux exigences du poste. Les contraintes physiques ont en revanche plutôt diminué. Le tableau concorde avec d'autres constats de ces dernières semaines, par exemple la hausse des absences pour raisons psychiques et les soucis financiers de nombreux employés."
+    },
+    {
+     "h": "L'IA au quotidien : utilité avec effets secondaires",
+     "p": "Plus d'un tiers des travailleurs utilisent régulièrement des applications d'IA au travail. Selon les dépêches d'agence, environ un cinquième indiquent que des attentes de productivité plus élevées y sont liées. Près de 60 % ont connu de grands changements technologiques au cours des cinq dernières années, et près de la moitié estiment que l'employeur les soutient ou les forme insuffisamment. 12 % craignent de perdre leur emploi à cause des technologies numériques."
+    },
+    {
+     "h": "Ce que recherchent les jeunes et ce que demande l'organisation",
+     "p": "Pour la première fois, les 16-29 ans ont été évalués séparément : pour eux, des tâches intéressantes (72,7 %) et la conciliation entre vie professionnelle et vie privée (66,7 %) sont les critères les plus importants dans le choix d'un emploi, 40,1 % citent les perspectives de carrière. Le temps partiel est très important pour 39,3 % des jeunes femmes et 17,2 % des jeunes hommes. Travail.Suisse demande davantage d'engagement des employeurs et de la politique et réclame en particulier du temps de formation continue payé pour accompagner le changement technologique. Aucune prise de position du côté des employeurs n'était disponible au moment des comptes rendus ; l'enquête émane d'un partenaire social et repose sur des déclarations des personnes interrogées."
+    }
+   ],
+   "_src": "f128957e8b5c"
   }
  },
  "termine": {
