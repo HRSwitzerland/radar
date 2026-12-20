@@ -256,6 +256,101 @@
     }
    ],
    "_src": "820f136b0258"
+  },
+  "nachlassstundung-loehne-mitarbeitende-leclanche": {
+   "title": "Sursis concordataire et salaires impayés : ce qui s'applique pour les RH, illustré par le cas Leclanché",
+   "seo_title": "Sursis concordataire : salaires et collaborateurs",
+   "teaser": "Le fabricant de batteries Leclanché a demandé un sursis concordataire et prié ses 161 collaborateurs en Suisse de ne plus venir travailler. Les salaires de novembre sont impayés. Ce qui s'applique juridiquement dans une telle situation et quels délais les RH doivent connaître.",
+   "summary": "Un sursis concordataire ne met pas fin aux rapports de travail : les contrats continuent et les salaires restent dus. S'il est accordé, les collaborateurs peuvent demander l'indemnité en cas d'insolvabilité pour les salaires impayés, pour quatre mois au maximum et seulement dans les 60 jours. Qui est renvoyé à la maison devrait en outre s'inscrire rapidement à l'ORP, car l'indemnité en cas d'insolvabilité ne couvre en principe que le travail effectué. Dans le cas Leclanché, seule la demande est connue jusqu'ici, pas la décision du tribunal.",
+   "takeaways": [
+    "Communiquer immédiatement la date déterminante : dès qu'un sursis concordataire est publié, les 60 jours pour l'indemnité en cas d'insolvabilité courent. La date, la caisse de chômage compétente et le formulaire doivent figurer dans une courte lettre à tous les collaborateurs.",
+    "Consigner par écrit les libérations de l'obligation de travailler (début, motif, autorisation de prendre un nouvel emploi) et signaler l'inscription rapide à l'ORP.",
+    "Arrêter à une date déterminante les décomptes de salaire, les soldes de vacances et d'heures ainsi que la part du 13e salaire par personne. Collaborateurs, commissaire et caisse de chômage ont besoin des mêmes chiffres.",
+    "Avant une réduction d'effectifs pendant le sursis, vérifier les seuils du licenciement collectif et consulter le personnel avant de décider.",
+    "En cas de difficultés de liquidités, garder un œil sur les cotisations AVS : les organes responsables peuvent répondre personnellement des cotisations non versées (art. 52 LAVS)."
+   ],
+   "sections": [
+    {
+     "h": "Ce qui s'est passé chez Leclanché",
+     "p": "Leclanché SA à Yverdon et sa filiale Leclanché E-Mobility ont demandé le mercredi 16 décembre à la justice vaudoise un sursis concordataire provisoire, faute d'avoir obtenu le financement à court terme. Le lendemain, la direction a prié les 161 collaborateurs en Suisse de ne plus venir travailler, selon l'agence AWP afin de préserver au mieux leurs droits. Les salaires de fin novembre ne sont pas payés, et selon la RTS il n'y a aucune garantie pour décembre. L'entreprise fait état d'un carnet de commandes d'environ CHF 500 millions. Jeudi en fin d'après-midi, on ne savait pas encore si le tribunal accorderait le sursis."
+    },
+    {
+     "h": "Les contrats continuent, le salaire reste dû",
+     "p": "Le sursis protège l'entreprise contre les poursuites et lui donne du temps pour un assainissement : provisoirement quatre mois au plus, prolongeable une fois de quatre mois au plus (art. 293a LP). Pendant le sursis définitif, l'entreprise peut résilier de manière anticipée d'autres contrats de durée avec l'accord du commissaire, mais les règles particulières sur les contrats de travail sont réservées (art. 297a LP). Les délais de congé ordinaires s'appliquent donc. Si l'employeur renonce au travail offert, il doit tout de même le salaire (art. 324 CO). Les dettes que l'entreprise contracte pendant le sursis avec l'accord du commissaire doivent être payées en priorité (art. 310 al. 2 LP). Les règles sur le licenciement collectif restent aussi applicables : l'exception légale concerne la faillite et le concordat par abandon d'actifs, pas déjà le sursis (art. 335e al. 2 CO)."
+    },
+    {
+     "h": "Indemnité en cas d'insolvabilité : 60 jours, quatre mois et un piège",
+     "p": "L'indemnité en cas d'insolvabilité de l'assurance-chômage n'existe pas seulement en cas de faillite, mais par analogie aussi en cas de sursis concordataire accordé (art. 58 LACI). Sont couverts au maximum quatre mois de salaire, par mois jusqu'au montant maximal assuré, actuellement CHF 12'350. La demande doit parvenir à la caisse publique de chômage dans les 60 jours suivant la publication du sursis (en cas de sursis non publié : dès la connaissance), faute de quoi le droit s'éteint. Le piège : qui manque ce délai en espérant la faillite ultérieure repart les mains vides. Selon un arrêt du tribunal des assurances sociales zurichois, un droit périmé ne renaît pas lors d'une ouverture de faillite ultérieure (AL.2021.00366). Si la faillite suit le sursis, l'indemnité reste en outre limitée à quatre mois au total. Sont exclues les personnes ayant une influence déterminante sur les décisions de l'entreprise, par exemple les membres du conseil d'administration, ainsi que leurs conjoints travaillant dans l'entreprise."
+    },
+    {
+     "h": "Renvoyé à la maison : pourquoi l'ORP est important maintenant",
+     "p": "L'indemnité en cas d'insolvabilité ne couvre en principe que le salaire du travail effectué. Qui est libéré de l'obligation de travailler et pourrait accepter un autre emploi est renvoyé, selon le Tribunal fédéral, à l'indemnité de chômage (C 167/99). La caisse peut la verser même s'il n'est pas clair que l'employeur paiera encore ; la créance de salaire lui est alors transférée à due concurrence (art. 29 LACI). Il faut toutefois que la personne s'inscrive à l'ORP et soit apte au placement. La manière dont la caisse apprécie une libération sans licenciement dépend du cas d'espèce ; il vaut donc la peine de clarifier la situation dans les premiers jours. En cas de salaires échus, les collaborateurs peuvent en outre cesser le travail après une mise en demeure sans perdre leur droit au salaire (ATF 120 II 209). Si l'employeur devient insolvable, ils peuvent exiger des sûretés pour les salaires futurs et résilier avec effet immédiat si celles-ci ne sont pas fournies dans un délai convenable (art. 337a CO)."
+    }
+   ],
+   "_src": "644c0e21eb2e"
+  },
+  "stellenmarkt-2027-bueroberufe-indeed-seco-prognose": {
+   "title": "Marché de l'emploi 2027 : le creux en vue, mais les emplois de bureau restent sous pression",
+   "seo_title": "Marché de l'emploi suisse 2027 : emplois de bureau sous pression",
+   "teaser": "Pour la première fois depuis près de quatre ans, le nombre d'offres d'emploi sur Indeed n'a plus baissé, et la Confédération relève légèrement sa prévision de croissance pour 2027. Pourquoi ce n'est pas encore un retournement de tendance et pourquoi les indices de l'emploi divergent autant.",
+   "summary": "L'indice de l'emploi d'Indeed a progressé de 1,3 % au troisième trimestre, mais reste 6,4 % en dessous de l'année précédente. Pour le bureau et l'administration, la baisse dépasse 12 %. Dans sa prévision du 17 décembre, le groupe d'experts de la Confédération table pour 2027 sur une croissance de 1,7 % et un chômage inchangé de 3,0 %. Pour les RH, cela signifie qu'en 2027 le marché de l'emploi devrait se présenter très différemment selon les professions.",
+   "takeaways": [
+    "Planifier le budget de recrutement par groupe de professions plutôt que globalement : pour les postes de bureau et de comptabilité, une annonce plus courte suffit souvent ; pour l'artisanat, la technique et les soins, une recherche active reste nécessaire.",
+    "S'attendre à davantage de candidatures par poste. JobCloud a compté au troisième trimestre environ 70 % de candidatures envoyées de plus par annonce que l'année précédente. Des critères obligatoires clairs et des délais de réponse fixes déchargent l'équipe.",
+    "Décider consciemment pour les postes administratifs qui se libèrent : qui ne remplace pas devrait déterminer quelles tâches disparaissent, sont automatisées ou redistribuées. Sinon, seule la charge des autres collaborateurs augmente.",
+    "Dans le reporting, s'en tenir à un seul indice et indiquer sa méthode de mesure. Ne pas comparer directement des valeurs de sources différentes."
+   ],
+   "sections": [
+    {
+     "h": "La baisse est stoppée pour l'instant",
+     "p": "Selon une analyse diffusée aujourd'hui par Keystone-ATS, l'indice de l'emploi de la plateforme Indeed s'établissait fin septembre à 87,0 points, 1,3 % de plus qu'en été. Depuis début 2023, il avait constamment baissé. La valeur 100 correspond au niveau du 1er février 2020, soit avant la pandémie ; au pic de l'été 2022, il atteignait 142 points. Indeed elle-même ne parle pas d'un retournement de tendance assuré : en octobre, l'offre a de nouveau légèrement reculé, et l'économiste de la plateforme s'attend pour l'instant à une évolution latérale. Le mois de janvier devrait être révélateur."
+    },
+    {
+     "h": "Le bureau, la comptabilité et l'informatique perdent le plus",
+     "p": "Derrière la moyenne se cachent de grandes différences. Par rapport à l'année précédente, le bureau et l'administration ont compté 12,1 % d'annonces en moins, la comptabilité 11,7 %. Pour l'analyse de données et les applications informatiques, la baisse était de 7,1 % chacune, toutes professions confondues de 6,4 %. Indeed avance deux raisons : les entreprises économisent et souvent ne repourvoient pas les postes administratifs qui se libèrent, et l'IA accélère la transformation des tâches facilement numérisables. Le tableau est différent dans l'artisanat : selon les données d'Adecco, le nombre d'annonces pour les métiers manuels et techniques a augmenté de 131 % depuis 2015/16, toutes professions confondues de 30 %."
+    },
+    {
+     "h": "Pourquoi les indices divergent",
+     "p": "Qui compile des chiffres du marché pour la direction se heurte, pour le même troisième trimestre, à des contradictions apparentes. Le Swiss Job Market Index d'Adecco est 0,8 % au-dessus de l'année précédente, Indeed annonce moins 6,4 %, JobCloud environ 20 % d'annonces actives en moins sur ses propres plateformes. Les ORP comptaient en revanche en septembre 18,3 % de postes vacants annoncés de plus qu'un an auparavant. Les sources ne mesurent pas la même chose : JobCloud ne compte que les annonces sur ses propres portails, Indeed aussi celles sur les sites des entreprises, et pour les ORP l'obligation d'annoncer les postes vacants joue un rôle. C'est donc surtout l'évolution au sein d'une même source qui est significative."
+    },
+    {
+     "h": "Ce que la Confédération attend pour 2027",
+     "p": "Le groupe d'experts de la Confédération a légèrement relevé sa prévision aujourd'hui. Il table pour 2027 sur une croissance économique de 1,7 % (jusqu'ici 1,6, corrigée des grands événements sportifs) et sur la même valeur pour 2028. Le taux de chômage devrait s'établir à 3,0 % en 2027 et baisser à 2,9 % en 2028 ; ces valeurs coïncident avec celles du KOF de la veille. Le renchérissement est estimé à 0,8 % pour 2027, contre 0,6 % jusqu'ici. L'éclaircie n'entraîne donc guère de baisse rapide du chômage. Les spécialistes citent comme risques le Proche-Orient et la politique douanière américaine."
+    }
+   ],
+   "_src": "b6e319860351"
+  },
+  "nbu-praemie-arbeitgeber-beteiligung-streichen": {
+   "title": "Prime ANP : qui la paie et comment les employeurs peuvent supprimer leur part",
+   "seo_title": "Prime ANP : qui paie, supprimer la part de l'employeur",
+   "teaser": "La ville de Saint-Gall ne versera plus à son personnel de participation à la prime d'assurance contre les accidents non professionnels dès 2028. Des entreprises examinent aussi de telles prestations supplémentaires lors d'années difficiles. Ce qu'exige la loi et pourquoi une nouvelle fiche de salaire ne suffit pas à elle seule.",
+   "summary": "La prime de l'assurance contre les accidents non professionnels (ANP) est en vertu de la loi à la charge des collaborateurs ; l'employeur peut la prendre en charge volontairement en tout ou en partie. Le parlement de la ville de Saint-Gall a supprimé la part de l'employeur pour le personnel communal au 1er janvier 2028. Les employeurs privés peuvent aussi le faire, mais ont besoin selon le contrat d'un accord, d'une modification du règlement ou d'un congé-modification. Une retenue oubliée ne peut être rattrapée que sur une seule période de paie.",
+   "takeaways": [
+    "Avant le salaire de janvier, vérifier que la retenue ANP correspond au taux de prime 2027 et qu'aucune retenue n'est effectuée pour les taux d'occupation inférieurs à huit heures par semaine.",
+    "Clarifier sur quoi repose sa propre participation : contrat de travail, règlement, CCT ou simple pratique. Cela détermine comment elle peut être modifiée.",
+    "Annoncer une suppression par écrit avec des exemples nets, obtenir l'accord et fixer la date de manière à respecter les délais de congé.",
+    "En cas de nombreux congés-modifications simultanés, vérifier si les règles sur le licenciement collectif s'appliquent.",
+    "Qui prend en charge la prime devrait traiter tout le monde de la même manière et rendre la prestation visible sur la fiche de salaire ou dans l'offre d'emploi."
+   ],
+   "sections": [
+    {
+     "h": "L'occasion : Saint-Gall supprime la part de l'employeur",
+     "p": "En novembre 2026, le parlement de la ville de Saint-Gall a décidé, dans le cadre du programme d'économies « Alliance », de supprimer la contribution de la ville à la prime ANP, par 33 voix contre 24 et 2 abstentions. Jusqu'ici, la ville prenait en charge un tiers. Parallèlement, le maintien intégral du salaire en cas de maladie ou d'accident est réduit de douze à six mois, avec ensuite 80 %. Les deux mesures s'appliquent dès le 1er janvier 2028 et allègent le budget d'environ CHF 700'000 par an selon la ville. La ville justifie le paquet par la pression budgétaire. Le 17 décembre, les associations du personnel ont critiqué dans une interview le cumul de nombreuses petites coupes."
+    },
+    {
+     "h": "Ce que dit la loi",
+     "p": "La prime pour les accidents et maladies professionnels est toujours à la charge de l'employeur (art. 91 al. 1 LAA). La prime ANP est à la charge des travailleurs, les accords plus favorables sont permis (al. 2). Envers l'assureur, c'est toutefois l'employeur qui doit le montant total et qui retient la part sur le salaire. S'il oublie la retenue, il ne peut la rattraper qu'au plus tard sur la période de paie qui suit immédiatement ; un accord moins favorable est nul (al. 3). Qui travaille moins de huit heures par semaine chez le même employeur n'est pas assuré contre les accidents non professionnels. Aucune retenue ne peut alors être effectuée. Le salaire soumis à prime l'est jusqu'à CHF 148'200 par an, également en 2027."
+    },
+    {
+     "h": "Comment supprimer la part",
+     "p": "Ce qui est déterminant, c'est où la participation est réglée. Si elle figure dans le contrat de travail, il faut l'accord des collaborateurs ou, en dernier recours, un congé-modification avec plein délai de congé. Si elle figure dans un règlement assorti d'une réserve de modification, l'employeur peut en règle générale l'adapter avec un préavis raisonnable. Si une CCT impose la participation, celle-ci reste due tant que la CCT s'applique. Si rien n'est réglé mais que l'entreprise paie depuis des années, un droit convenu tacitement peut, selon notre appréciation, néanmoins exister. Il ne faut pas compter sur le silence : les tribunaux n'admettent un accord tacite à une baisse de salaire que dans certaines circonstances, et il est exclu sans proposition clairement reconnaissable de l'employeur."
+    },
+    {
+     "h": "Ce que coûte la renonciation en net",
+     "p": "Un exemple de calcul avec un taux de prime supposé de 1,2 % : pour un salaire annuel de CHF 80'000, la prime ANP s'élève à CHF 960. Si l'entreprise supprime une part d'un tiers, il manque à la personne CHF 320 par an, soit 0,4 % du salaire brut. Avec des augmentations de salaire de 1 %, c'est perceptible. À l'inverse, la prise en charge est une prestation efficace pour les employeurs : les contributions à l'assurance-accidents obligatoire ne doivent pas être déclarées dans le certificat de salaire. Elles ne font pas non plus partie du salaire soumis à l'AVS si l'entreprise paie la prime directement à l'assureur et traite tous les collaborateurs de la même manière (art. 8 let. b RAVS). Une augmentation de salaire équivalente serait soumise aux impôts et aux cotisations. La facture de primes de l'assureur indique son propre taux."
+    }
+   ],
+   "_src": "509f630c2dfb"
   }
  },
  "termine": {
