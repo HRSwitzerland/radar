@@ -79,7 +79,7 @@
   function render() {
     var q = input.value.trim().toLowerCase();
     out.textContent = '';
-    if (!q) { status.textContent = data.length + ' Seiten durchsuchbar: Beiträge, Themen, Urteile, Rechner, Vorlagen, HR-Software und Schulen.'; suggest.hidden = false; return; }
+    if (!q) { status.textContent = data.length + ' pages consultables : articles, thèmes, arrêts, calculateurs, logiciels RH et écoles.'; suggest.hidden = false; return; }
     var words = q.split(/\s+/).filter(Boolean);
     var hits = data.map(function (a) {
       var hay = [a.t, a.x, a.cn, a.g.join(' '), a.r.join(' ')].join(' ').toLowerCase(), tl = a.t.toLowerCase();
@@ -87,7 +87,7 @@
       var s = (words.every(function (w) { return tl.indexOf(w) !== -1; }) ? 4 : 0) + (a.u ? 2 : 0) + (tl.indexOf(q) === 0 ? 2 : 0);
       return { a: a, s: s };
     }).filter(Boolean).sort(function (x, y) { return y.s - x.s; }).slice(0, 60).map(function (h) { return h.a; });
-    status.textContent = hits.length ? hits.length + ' Treffer' : 'Keine Treffer für «' + input.value.trim() + '». Versuchen Sie einen anderen Begriff oder eines dieser Stichworte:';
+    status.textContent = hits.length ? hits.length + ' résultats' : 'Aucun résultat pour «' + input.value.trim() + '». Essayez un autre terme ou un de ces mots-clés :';
     suggest.hidden = hits.length > 0;
     hits.forEach(function (a) {
       var link = document.createElement('a');
@@ -106,7 +106,7 @@
     var qp = new URLSearchParams(location.search).get('q');
     if (qp) { input.value = qp; } else if (location.hash) { input.value = decodeURIComponent(location.hash.slice(1)); }
     render();
-  }).catch(function () { status.textContent = 'Die Suche konnte nicht geladen werden. Bitte laden Sie die Seite neu.'; });
+  }).catch(function () { status.textContent = 'La recherche n\'a pas pu être chargée. Veuillez recharger la page.'; });
 })();
 </script>
 </main>
@@ -175,8 +175,9 @@ if (nlCount) {
     var boxes = nlForm.querySelectorAll('.interest-grid input[type="checkbox"]'), n = 0;
     boxes.forEach(function (b) { if (b.checked) n++; });
     var al = nlForm.querySelector('.alert-opt input');
-    var t = n === boxes.length ? 'Tous ' + n + ' Rubriques' : (n === 0 ? 'Keine Rubrique gewählt' : n + ' von ' + boxes.length + ' Rubriques');
-    nlCount.textContent = t + (al && al.checked ? ', mit Eilmeldungen' : ', ohne Eilmeldungen');
+    var L = ["Les # rubriques", "Aucune rubrique choisie", "# rubriques sur $", ", avec flashs info", ", sans flashs info"];
+    var t = n === boxes.length ? L[0].replace('#', n) : (n === 0 ? L[1] : L[2].replace('#', n).replace('$', boxes.length));
+    nlCount.textContent = t + (al && al.checked ? L[3] : L[4]);
   };
   nlForm.addEventListener('change', nlUpdate); nlUpdate();
 }

@@ -73,7 +73,7 @@ s.querySelectorAll('li').forEach(function(li){var ok;
 if(!li.classList.contains('sch')){ok=!act;}else{ok=(!st.a||has(li,'a',st.a))&&(!st.r||has(li,'r',st.r)||has(li,'r','ch'))&&(!st.f||has(li,'f',st.f))&&(!st.l||has(li,'l',st.l))&&(!t||li.getAttribute('data-n').indexOf(t)>=0||li.textContent.toLowerCase().indexOf(t)>=0);}
 li.hidden=!ok;if(ok){m++;if(li.classList.contains('sch'))n++;}});
 s.hidden=act&&!m;});
-cnt.textContent=act?(n===1?'1 Schule gefunden':n+' Schulen gefunden'):'';}
+cnt.textContent=act?(n===1?'1 école trouvée':n+' écoles trouvées'):'';}
 document.querySelectorAll('.school-filter .chip').forEach(function(c){c.addEventListener('click',function(){var k=c.dataset.k;st[k]=c.dataset.v;
 document.querySelectorAll('.school-filter .chip[data-k="'+k+'"]').forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false');});run();});});
 q.addEventListener('input',run);run();})();</script></div>
@@ -173,8 +173,9 @@ if (nlCount) {
     var boxes = nlForm.querySelectorAll('.interest-grid input[type="checkbox"]'), n = 0;
     boxes.forEach(function (b) { if (b.checked) n++; });
     var al = nlForm.querySelector('.alert-opt input');
-    var t = n === boxes.length ? 'Tous ' + n + ' Rubriques' : (n === 0 ? 'Keine Rubrique gewählt' : n + ' von ' + boxes.length + ' Rubriques');
-    nlCount.textContent = t + (al && al.checked ? ', mit Eilmeldungen' : ', ohne Eilmeldungen');
+    var L = ["Les # rubriques", "Aucune rubrique choisie", "# rubriques sur $", ", avec flashs info", ", sans flashs info"];
+    var t = n === boxes.length ? L[0].replace('#', n) : (n === 0 ? L[1] : L[2].replace('#', n).replace('$', boxes.length));
+    nlCount.textContent = t + (al && al.checked ? L[3] : L[4]);
   };
   nlForm.addEventListener('change', nlUpdate); nlUpdate();
 }

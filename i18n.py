@@ -138,6 +138,14 @@ def _tr_script(block):
                 if de in out:
                     out = out.replace(de, fr)
         return q + out + q
+    def rep_exact(m):
+        s = m.group(1)
+        k = s.strip()
+        if k in _EXACT and re.search(r"[A-Za-zÄÖÜäöü]{2}", k) and (not re.fullmatch(r"[\w.\-/:]+", k) or k[:1].isupper()):
+            return "'" + s.replace(k, _EXACT[k].replace("'", "\\'")) + "'"
+        return m.group(0)
+    # zuerst einfache Anführungszeichen zeilenweise (robust gegen Regex-Literale mit Anführungszeichen)
+    block = re.sub(r"'((?:\\.|[^'\\\n])*)'", rep_exact, block)
     return _JS_STR.sub(rep, block)
 
 

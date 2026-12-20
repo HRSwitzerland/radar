@@ -97,11 +97,11 @@ function chf(n){return 'CHF '+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!
 
 $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var w=+$('wochen').value,p=+$('pensum').value,von=parseD($('von').value),bis=parseD($('bis').value);
-  if(!von||!bis||bis<von||!(p>0&&p<=100)){out('res','<p class="warn">Bitte einen gültigen Zeitraum und ein Pensum zwischen 1 und 100 % eingeben.</p>');return;}
-  if(von.getUTCFullYear()!==bis.getUTCFullYear()){out('res','<p class="warn">Bitte einen Zeitraum innerhalb desselben Jahres eingeben.</p>');return;}
+  if(!von||!bis||bis<von||!(p>0&&p<=100)){out('res','<p class="warn">Veuillez saisir une période valable et un taux d\'occupation entre 1 et 100 %.</p>');return;}
+  if(von.getUTCFullYear()!==bis.getUTCFullYear()){out('res','<p class="warn">Veuillez saisir une période située dans la même année.</p>');return;}
   var y=von.getUTCFullYear(),daysYear=diffDays(new Date(Date.UTC(y,0,1)),new Date(Date.UTC(y+1,0,1))),days=diffDays(von,bis)+1;
   var full=w*5,pr=full*days/daysYear,tage=pr*p/100,rounded=Math.round(tage*2)/2;
-  out('res','<p class="big">Ferienanspruch: <b>'+rounded.toString().replace('.',',')+' Arbeitstage</b></p><ul><li>Voller Jahresanspruch: '+full.toString().replace('.',',')+' Arbeitstage bei 100 %.</li><li>Pro rata für '+days+' von '+daysYear+' Tagen: '+pr.toFixed(2).replace('.',',')+' Tage bei 100 %.</li><li>Bei '+p+' % Pensum: '+tage.toFixed(2).replace('.',',')+' Tage, gerundet auf halbe Tage.</li><li>Bei Teilzeit kann der Anspruch auch in Wochen ausgedrückt werden: '+(w*days/daysYear).toFixed(2).replace('.',',')+' Wochen, jeweils zu den üblichen Arbeitstagen.</li></ul><p class="hint">Nicht berücksichtigt: Kürzungen wegen längerer Absenzen (Art. 329b OR) und abweichende Regelungen in Vertrag, Reglement oder GAV.</p>');
+  out('res','<p class="big">Droit aux vacances : <b>'+rounded.toString().replace('.',',')+' jours ouvrables</b></p><ul><li>Droit annuel complet : '+full.toString().replace('.',',')+' jours ouvrables à 100 %.</li><li>Prorata pour '+days+' von '+daysYear+' jours : '+pr.toFixed(2).replace('.',',')+' jours à 100 %.</li><li>À un taux de '+p+' % Pensum: '+tage.toFixed(2).replace('.',',')+' jours, arrondis à la demi-journée.</li><li>En cas de temps partiel, le droit peut aussi s\'exprimer en semaines : '+(w*days/daysYear).toFixed(2).replace('.',',')+' semaines, aux jours de travail habituels.</li></ul><p class="hint">Non pris en compte : réductions pour absences prolongées (art. 329b CO) et règles divergentes du contrat, du règlement ou de la CCT.</p>');
 });
 </script>
 </main>
@@ -170,8 +170,9 @@ if (nlCount) {
     var boxes = nlForm.querySelectorAll('.interest-grid input[type="checkbox"]'), n = 0;
     boxes.forEach(function (b) { if (b.checked) n++; });
     var al = nlForm.querySelector('.alert-opt input');
-    var t = n === boxes.length ? 'Tous ' + n + ' Rubriques' : (n === 0 ? 'Keine Rubrique gewählt' : n + ' von ' + boxes.length + ' Rubriques');
-    nlCount.textContent = t + (al && al.checked ? ', mit Eilmeldungen' : ', ohne Eilmeldungen');
+    var L = ["Les # rubriques", "Aucune rubrique choisie", "# rubriques sur $", ", avec flashs info", ", sans flashs info"];
+    var t = n === boxes.length ? L[0].replace('#', n) : (n === 0 ? L[1] : L[2].replace('#', n).replace('$', boxes.length));
+    nlCount.textContent = t + (al && al.checked ? L[3] : L[4]);
   };
   nlForm.addEventListener('change', nlUpdate); nlUpdate();
 }

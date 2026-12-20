@@ -68,7 +68,7 @@
 <form class="calc" id="f" novalidate>
   <div class="calc-grid">
     <div class="field"><label for="brutto">Salaire brut (CHF)</label><input type="number" id="brutto" min="0" step="50" value="6500" required></div>
-    <div class="field"><label for="per">Montant :</label><select id="per"><option value="m" selected>Salaire mensuel</option><option value="j">Salaire annuel</option></select></div>
+    <div class="field"><label for="per">Montant :</label><select id="per"><option value="m" selected>salaire mensuel</option><option value="j">Salaire annuel</option></select></div>
     <div class="field"><label for="anz">Nombre de salaires mensuels</label><select id="anz"><option value="12">12</option><option value="13" selected>13</option></select><small>Pertinent uniquement si un salaire mensuel est saisi.</small></div>
     <div class="field"><label for="alter">Âge durant l'année civile</label><input type="number" id="alter" min="15" max="75" step="1" value="40" required><small>Important pour la bonification de vieillesse LPP et la franchise AVS des retraités.</small></div>
     <div class="field"><label for="kt">Canton (caisse d'allocations familiales)</label><select id="kt"><option value="1.45">Argovie (1,45 %)</option><option value="1.6">Appenzell Rhodes-Extérieures (1,6 %)</option><option value="1.6">Appenzell Rhodes-Intérieures (1,6 %)</option><option value="1.3">Bâle-Campagne (1,3 %)</option><option value="1.65">Bâle-Ville (1,65 %)</option><option value="1.5">Berne (1,5 %)</option><option value="2.27">Fribourg (2,27 %)</option><option value="2.22">Genève (2,22 %)</option><option value="1.4">Glaris (1,4 %)</option><option value="1.5">Grisons (1,5 %)</option><option value="2.75">Jura (2,75 %)</option><option value="1.35">Lucerne (1,35 %)</option><option value="1.8">Neuchâtel (1,8 %)</option><option value="1.5">Nidwald (1,5 %)</option><option value="1.4">Obwald (1,4 %)</option><option value="1.3">Schaffhouse (1,3 %)</option><option value="1.3">Schwytz (1,3 %)</option><option value="1.25">Soleure (1,25 %)</option><option value="1.8">Saint-Gall (1,8 %)</option><option value="1.6">Tessin (1,6 %)</option><option value="1.4">Thurgovie (1,4 %)</option><option value="1.7">Uri (1,7 %)</option><option value="2.37">Vaud (2,37 %)</option><option value="2.5">Valais (2,5 %)</option><option value="1.35">Zoug (1,35 %)</option><option value="1.025" selected>Zurich (1,025 %)</option></select><small>Taux de la caisse cantonale 2026. Les caisses professionnelles ont leurs propres taux.</small></div>
@@ -116,36 +116,36 @@ $('bvgmode').addEventListener('change',function(){var own=$('bvgmode').value==='
 function pc(n){return n.toFixed(2).replace('.',',')+' %';}
 $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var b=+$('brutto').value,per=$('per').value,n=+$('anz').value,a=+$('alter').value,j=$('jahr').value,v=BV[j];
-  if(!(b>0)||!(a>=15&&a<=75)){out('res','<p class="warn">Bitte einen Bruttolohn und ein Alter zwischen 15 und 75 eingeben.</p>');return;}
+  if(!(b>0)||!(a>=15&&a<=75)){out('res','<p class="warn">Veuillez saisir un salaire brut et un âge entre 15 et 75 ans.</p>');return;}
   var G=per==='m'?b*n:b, rent=a>=65, jung=a<18;
   var ahvBase=jung?0:Math.max(0,G-(rent?FREI:0)), alvBase=(rent||jung)?0:Math.min(G,UVGMAX), uvBase=Math.min(G,UVGMAX);
   var rows=[],notes=[];
   function row(l,an,ag,info){rows.push([l,an,ag,info||'']);}
-  row('AHV/IV/EO',ahvBase*0.053,ahvBase*0.053,'je 5,3 %');
-  row('ALV',alvBase*0.011,alvBase*0.011,'je 1,1 % bis '+chf(UVGMAX));
-  row('Nichtberufsunfall (NBU)',uvBase*(+$('nbu').value)/100,0,pc(+$('nbu').value)+' bis '+chf(UVGMAX));
-  row('Berufsunfall (BU)',0,uvBase*(+$('bu').value)/100,pc(+$('bu').value));
-  var ktg=+$('ktg').value; if(ktg>0)row('Krankentaggeld',uvBase*ktg/200,uvBase*ktg/200,'je '+pc(ktg/2));
-  row('Familienausgleichskasse (FAK)',0,G*(+$('fak').value)/100,String(+$('fak').value).replace('.',',')+' %');
+  row('AHV/IV/EO',ahvBase*0.053,ahvBase*0.053,'5,3 % chacun');
+  row('AC',alvBase*0.011,alvBase*0.011,'1,1 % chacun jusqu\'à '+chf(UVGMAX));
+  row('Accidents non professionnels (ANP)',uvBase*(+$('nbu').value)/100,0,pc(+$('nbu').value)+' bis '+chf(UVGMAX));
+  row('Accidents professionnels (AP)',0,uvBase*(+$('bu').value)/100,pc(+$('bu').value));
+  var ktg=+$('ktg').value; if(ktg>0)row('Indemnités journalières maladie',uvBase*ktg/200,uvBase*ktg/200,'je '+pc(ktg/2));
+  row('Caisse d\'allocations familiales (CAF)',0,G*(+$('fak').value)/100,String(+$('fak').value).replace('.',',')+' %');
   var k=0,bvan=0,bvag=0,bvinfo='';
   if(G>v.e&&a>=18){k=Math.min(G,v.o)-v.k;if(k<v.m)k=v.m;}
   if(k>0){
-    if($('bvgmode').value==='own'){bvan=k*(+$('bvgan').value)/100;bvag=k*(+$('bvgag').value)/100;bvinfo='gemäss Ihren Sätzen';}
-    else if(a>=25&&!rent){var r=a<=34?7:(a<=44?10:(a<=54?15:18));bvan=k*r/200;bvag=k*r/200;bvinfo='Altersgutschrift '+r+' %, hälftig';}
-    else{bvinfo=a<25?'nur Risiko (unter 25)':'nach Referenzalter keine Altersgutschrift';}
+    if($('bvgmode').value==='own'){bvan=k*(+$('bvgan').value)/100;bvag=k*(+$('bvgag').value)/100;bvinfo='selon vos taux';}
+    else if(a>=25&&!rent){var r=a<=34?7:(a<=44?10:(a<=54?15:18));bvan=k*r/200;bvag=k*r/200;bvinfo='Bonification de vieillesse '+r+' %, à parts égales';}
+    else{bvinfo=a<25?'risque uniquement (moins de 25 ans)':'pas de bonification après l\'âge de référence';}
   }
-  row('Pensionskasse (BVG)',bvan,bvag,k>0?'koord. Lohn '+chf(k)+(bvinfo?', '+bvinfo:''):'nicht BVG-pflichtig');
+  row('Caisse de pension (LPP)',bvan,bvag,k>0?'salaire coord. '+chf(k)+(bvinfo?', '+bvinfo:''):'non soumis à la LPP');
   var san=0,sag=0;rows.forEach(function(r){san+=r[1];sag+=r[2];});
   var net=G-san, cost=G+sag;
   var tr=rows.map(function(r){return '<tr><th scope="row">'+r[0]+'<small>'+r[3]+'</small></th><td>'+(r[1]?'– '+chf(r[1]):'–')+'</td><td>'+(r[2]?chf(r[2]):'–')+'</td></tr>';}).join('');
-  if(rent)notes.push('Ab Referenzalter: AHV nur auf dem Lohn über dem Freibetrag von '+chf(FREI)+' pro Jahr, keine ALV. Das Referenzalter der Frauen steigt bis 2028 schrittweise auf 65; bei Jahrgängen mit tieferem Referenzalter bitte selbst prüfen.');
-  if(jung)notes.push('AHV-Beiträge beginnen am 1. janvier nach dem 17. Geburtstag. Vorher sind Lohnbeiträge nur in Ausnahmefällen geschuldet; hier sind keine AHV- und ALV-Beiträge gerechnet.');
-  if(a>=18&&a<25&&k>0&&$('bvgmode').value==='min')notes.push('Unter 25 Jahren ist nur das Risiko Tod und Invalidität versichert. Den Risikobeitrag legt die Pensionskasse fest; er ist hier nicht enthalten.');
-  notes.push('Nicht enthalten: Quellensteuer, Verwaltungskosten der AHV-Ausgleichskasse (Arbeitgeber), Risiko- und Verwaltungsbeiträge der Pensionskasse, Lohnzulagen und Spesen.');
-  if(per==='m'&&n===13)notes.push('Pro Monat gerechnet als Jahreswert geteilt durch '+n+'. In der Praxis wird der PK-Beitrag oft auf 12 Monate verteilt, deshalb kann der Nettolohn einzelner Monate abweichen.');
-  out('res','<p class="big">Nettolohn: <b>'+chf(net/(per==='m'?n:12))+'</b> pro '+(per==='m'?'Monatslohn':'Monat')+'</p>'+
-   '<p>Jahr: Brutto '+chf(G)+', Abzüge '+chf(san)+' ('+pc(san/G*100)+'), Netto <b>'+chf(net)+'</b>.<br>Arbeitgeberkosten: <b>'+chf(cost)+'</b> pro Jahr, also '+pc(sag/G*100)+' Lohnnebenkosten auf dem Bruttolohn.</p>'+
-   '<div class="calc-table-wrap"><table class="calc-table"><thead><tr><th scope="col">Pro Jahr</th><th scope="col">Arbeitnehmer</th><th scope="col">Arbeitgeber</th></tr></thead><tbody>'+tr+
+  if(rent)notes.push('Dès l\'âge de référence : AVS uniquement sur le salaire dépassant la franchise de '+chf(FREI)+' par an, pas d\'AC. L\'âge de référence des femmes passe progressivement à 65 ans d\'ici 2028 ; pour les classes d\'âge ayant un âge de référence inférieur, veuillez vérifier vous-même.');
+  if(jung)notes.push('Les cotisations AVS commencent le 1er janvier qui suit le 17e anniversaire. Avant, les cotisations salariales ne sont dues qu\'exceptionnellement ; aucune cotisation AVS ni AC n\'est calculée ici.');
+  if(a>=18&&a<25&&k>0&&$('bvgmode').value==='min')notes.push('Avant 25 ans, seuls les risques décès et invalidité sont assurés. La cotisation de risque est fixée par la caisse de pension ; elle n\'est pas comprise ici.');
+  notes.push('Non compris : impôt à la source, frais d\'administration de la caisse de compensation AVS (employeur), cotisations de risque et d\'administration de la caisse de pension, allocations salariales et frais.');
+  if(per==='m'&&n===13)notes.push('Montant mensuel calculé comme valeur annuelle divisée par '+n+'. En pratique, la cotisation LPP est souvent répartie sur 12 mois ; le salaire net de certains mois peut donc différer.');
+  out('res','<p class="big">Nettolohn: <b>'+chf(net/(per==='m'?n:12))+'</b> par '+(per==='m'?'salaire mensuel':'mois')+'</p>'+
+   '<p>Année : brut '+chf(G)+', déductions '+chf(san)+' ('+pc(san/G*100)+'), net <b>'+chf(net)+'</b>.<br>Arbeitgeberkosten: <b>'+chf(cost)+'</b> par an, soit '+pc(sag/G*100)+' de charges salariales sur le salaire brut.</p>'+
+   '<div class="calc-table-wrap"><table class="calc-table"><thead><tr><th scope="col">Par an</th><th scope="col">Salarié</th><th scope="col">Employeur</th></tr></thead><tbody>'+tr+
    '<tr class="sum"><th scope="row">Total</th><td>– '+chf(san)+'</td><td>'+chf(sag)+'</td></tr></tbody></table></div>'+
    '<ul>'+notes.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ul>');
 });
@@ -216,8 +216,9 @@ if (nlCount) {
     var boxes = nlForm.querySelectorAll('.interest-grid input[type="checkbox"]'), n = 0;
     boxes.forEach(function (b) { if (b.checked) n++; });
     var al = nlForm.querySelector('.alert-opt input');
-    var t = n === boxes.length ? 'Tous ' + n + ' Rubriques' : (n === 0 ? 'Keine Rubrique gewählt' : n + ' von ' + boxes.length + ' Rubriques');
-    nlCount.textContent = t + (al && al.checked ? ', mit Eilmeldungen' : ', ohne Eilmeldungen');
+    var L = ["Les # rubriques", "Aucune rubrique choisie", "# rubriques sur $", ", avec flashs info", ", sans flashs info"];
+    var t = n === boxes.length ? L[0].replace('#', n) : (n === 0 ? L[1] : L[2].replace('#', n).replace('$', boxes.length));
+    nlCount.textContent = t + (al && al.checked ? L[3] : L[4]);
   };
   nlForm.addEventListener('change', nlUpdate); nlUpdate();
 }

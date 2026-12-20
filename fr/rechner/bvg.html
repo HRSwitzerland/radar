@@ -97,18 +97,18 @@ function chf(n){return 'CHF '+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!
 var V={2026:{e:22680,k:26460,o:90720,m:3780},2027:{e:23040,k:26880,o:92160,m:3840}};
 $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var l=+$('lohn').value,j=$('jahr').value,v=V[j],a=$('alter').value?+$('alter').value:null;
-  if(!(l>=0)){out('res','<p class="warn">Bitte einen gültigen Jahreslohn eingeben.</p>');return;}
+  if(!(l>=0)){out('res','<p class="warn">Veuillez saisir un salaire annuel valable.</p>');return;}
   var items=['Eintrittsschwelle '+j+': '+chf(v.e)+', Koordinationsabzug: '+chf(v.k)+', oberer Grenzbetrag: '+chf(v.o)+'.'];
-  if(l<=v.e){out('res','<p class="big">Nicht BVG-pflichtig</p><p>Der Jahreslohn liegt nicht über der Eintrittsschwelle von '+chf(v.e)+'. Eine obligatorische Versicherung besteht nicht, die Pensionskasse kann aber eine tiefere Schwelle vorsehen.</p><ul><li>'+items.join('</li><li>')+'</li></ul>');return;}
+  if(l<=v.e){out('res','<p class="big">Non soumis à la LPP</p><p>Le salaire annuel ne dépasse pas le seuil d\'entrée de '+chf(v.e)+'. Il n\'y a pas d\'assurance obligatoire, mais la caisse de pension peut prévoir un seuil inférieur.</p><ul><li>'+items.join('</li><li>')+'</li></ul>');return;}
   var k=Math.min(l,v.o)-v.k;if(k<v.m)k=v.m;
-  var res='<p class="big">BVG-pflichtig, koordinierter Lohn: <b>'+chf(k)+'</b></p>';
+  var res='<p class="big">Soumis à la LPP, salaire coordonné : <b>'+chf(k)+'</b></p>';
   if(a!==null){
-    if(a<18){res+='<p>Unter 18 Jahren besteht noch keine BVG-Pflicht. Versichert wird ab dem 1. Januar nach dem 17. Geburtstag.</p>';}
-    else if(a<25){res+='<p>Im Alter von '+a+' Jahren ist nur das Risiko Tod und Invalidität versichert. Altersgutschriften beginnen am 1. Januar nach dem 24. Geburtstag.</p>';}
-    else{var r=a<=34?7:(a<=44?10:(a<=54?15:18));res+='<p>Minimale Altersgutschrift bei '+a+' Jahren: <b>'+r+' %</b> des koordinierten Lohnes, also <b>'+chf(k*r/100)+'</b> pro Jahr (gesetzliches Minimum, Art. 16 BVG).</p>';}
+    if(a<18){res+='<p>Avant 18 ans, il n\'y a pas encore d\'assujettissement à la LPP. L\'assurance commence le 1er janvier qui suit le 17e anniversaire.</p>';}
+    else if(a<25){res+='<p>À l\'âge de '+a+' ans, seuls les risques décès et invalidité sont assurés. Les bonifications de vieillesse commencent le 1er janvier qui suit le 24e anniversaire.</p>';}
+    else{var r=a<=34?7:(a<=44?10:(a<=54?15:18));res+='<p>Bonification de vieillesse minimale à '+a+' ans : <b>'+r+' %</b> des koordinierten Lohnes, also <b>'+chf(k*r/100)+'</b> par an (minimum légal, art. 16 LPP).</p>';}
   }
-  items.push('Koordinierter Lohn = AHV-Lohn (höchstens '+chf(v.o)+') minus Koordinationsabzug, mindestens '+chf(v.m)+'.');
-  items.push('Viele Pensionskassen versichern mehr als das Minimum oder passen den Koordinationsabzug bei Teilzeit an. Massgebend ist das Reglement.');
+  items.push('Salaire coordonné = salaire AVS (au maximum '+chf(v.o)+') minus Koordinationsabzug, mindestens '+chf(v.m)+'.');
+  items.push('De nombreuses caisses de pension assurent plus que le minimum ou adaptent la déduction de coordination en cas de temps partiel. Le règlement fait foi.');
   out('res',res+'<ul><li>'+items.join('</li><li>')+'</li></ul>');
 });
 </script>
@@ -178,8 +178,9 @@ if (nlCount) {
     var boxes = nlForm.querySelectorAll('.interest-grid input[type="checkbox"]'), n = 0;
     boxes.forEach(function (b) { if (b.checked) n++; });
     var al = nlForm.querySelector('.alert-opt input');
-    var t = n === boxes.length ? 'Tous ' + n + ' Rubriques' : (n === 0 ? 'Keine Rubrique gewählt' : n + ' von ' + boxes.length + ' Rubriques');
-    nlCount.textContent = t + (al && al.checked ? ', mit Eilmeldungen' : ', ohne Eilmeldungen');
+    var L = ["Les # rubriques", "Aucune rubrique choisie", "# rubriques sur $", ", avec flashs info", ", sans flashs info"];
+    var t = n === boxes.length ? L[0].replace('#', n) : (n === 0 ? L[1] : L[2].replace('#', n).replace('$', boxes.length));
+    nlCount.textContent = t + (al && al.checked ? L[3] : L[4]);
   };
   nlForm.addEventListener('change', nlUpdate); nlUpdate();
 }

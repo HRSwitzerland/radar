@@ -110,6 +110,8 @@ if FR:
     MONTHS, SHORT_MONTHS, WEEKDAYS = i18n.MONTHS_FR, i18n.SHORT_MONTHS_FR, i18n.WEEKDAYS_FR
 
 
+NL_JS_TXT = json.dumps(["Les # rubriques", "Aucune rubrique choisie", "# rubriques sur $", ", avec flashs info", ", sans flashs info"] if i18n.FR else ["Alle # Rubriken", "Keine Rubrik gewählt", "# von $ Rubriken", ", mit Eilmeldungen", ", ohne Eilmeldungen"], ensure_ascii=False)
+
 def d_short(iso):
     y, m, d = iso.split("-")
     return f"{d}.{m}.{y}"
@@ -599,8 +601,9 @@ if (nlCount) {{
     var boxes = nlForm.querySelectorAll('.interest-grid input[type="checkbox"]'), n = 0;
     boxes.forEach(function (b) {{ if (b.checked) n++; }});
     var al = nlForm.querySelector('.alert-opt input');
-    var t = n === boxes.length ? 'Alle ' + n + ' Rubriken' : (n === 0 ? 'Keine Rubrik gewählt' : n + ' von ' + boxes.length + ' Rubriken');
-    nlCount.textContent = t + (al && al.checked ? ', mit Eilmeldungen' : ', ohne Eilmeldungen');
+    var L = {NL_JS_TXT};
+    var t = n === boxes.length ? L[0].replace('#', n) : (n === 0 ? L[1] : L[2].replace('#', n).replace('$', boxes.length));
+    nlCount.textContent = t + (al && al.checked ? L[3] : L[4]);
   }};
   nlForm.addEventListener('change', nlUpdate); nlUpdate();
 }}

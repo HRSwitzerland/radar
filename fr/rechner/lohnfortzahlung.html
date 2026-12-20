@@ -94,22 +94,22 @@ function out(id,html){var el=$(id);el.innerHTML=html;el.hidden=false;var f=$('f'
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function chf(n){return 'CHF '+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,"'");}
 
-var ZH=function(n){return n===1?'3 Wochen':(n+6)+' Wochen';};
-var BE=[0,'3 Wochen','1 Monat','2 Monate','2 Monate','3 Monate','3 Monate','3 Monate','3 Monate','3 Monate','4 Monate','4 Monate','4 Monate','4 Monate','4 Monate','5 Monate','5 Monate','5 Monate','5 Monate','5 Monate','6 Monate','6 Monate','6 Monate','6 Monate','6 Monate','6 Monate'];
-var BS=[0,'3 Wochen','2 Monate','2 Monate','3 Monate','3 Monate','3 Monate','3 Monate','3 Monate','4 Monate','4 Monate','4 Monate','4 Monate','4 Monate','5 Monate','5 Monate','5 Monate','5 Monate','5 Monate','6 Monate','6 Monate','6 Monate','6 Monate','6 Monate','6 Monate','6 Monate'];
+var ZH=function(n){return n===1?'3 semaines':(n+6)+' semaines';};
+var BE=[0,'3 semaines','1 mois','2 mois','2 mois','3 mois','3 mois','3 mois','3 mois','3 mois','4 mois','4 mois','4 mois','4 mois','4 mois','5 mois','5 mois','5 mois','5 mois','5 mois','6 mois','6 mois','6 mois','6 mois','6 mois','6 mois'];
+var BS=[0,'3 semaines','2 mois','2 mois','3 mois','3 mois','3 mois','3 mois','3 mois','4 mois','4 mois','4 mois','4 mois','4 mois','5 mois','5 mois','5 mois','5 mois','5 mois','6 mois','6 mois','6 mois','6 mois','6 mois','6 mois','6 mois'];
 $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var start=parseD($('start').value),au=parseD($('au').value),sk=$('skala').value;
-  if(!start||!au||au<start){out('res','<p class="warn">Bitte ein gültiges Eintrittsdatum und einen Beginn der Arbeitsunfähigkeit nach dem Eintritt eingeben.</p>');return;}
+  if(!start||!au||au<start){out('res','<p class="warn">Veuillez saisir une date d\'entrée valable et un début d\'incapacité de travail postérieur à l\'entrée.</p>');return;}
   var n=dienstjahr(start,au),capped=Math.min(n,25);
   var val=sk==='zuerich'?ZH(capped):(sk==='bern'?BE[capped]:BS[capped]);
-  var name={bern:'Berner',zuerich:'Zürcher',basel:'Basler'}[sk];
+  var name={bern:'bernoise',zuerich:'zurichoise',basel:'bâloise'}[sk];
   var djEnd=addDays(anniversary(start,n),-1);
-  var notes=['Die Dauer gilt <b>pro Dienstjahr</b>: Alle Absenzen wegen Krankheit, Unfall usw. im selben Dienstjahr werden zusammengezählt. Mit dem neuen Dienstjahr ab '+fmt(addDays(djEnd,1))+' entsteht der Anspruch neu.'];
+  var notes=['La durée s\'applique <b>par année de service</b> : toutes les absences pour maladie, accident, etc. au cours de la même année de service sont additionnées. Avec la nouvelle année de service dès le '+fmt(addDays(djEnd,1))+' le droit renaît.'];
   var threeM=addMonths(start,3);
-  if(n===1&&au<threeM)notes.unshift('<b>Achtung:</b> Die Arbeitsunfähigkeit beginnt in den ersten drei Monaten. Ein Anspruch besteht nur, wenn das Arbeitsverhältnis für mehr als drei Monate eingegangen wurde (Art. 324a Abs. 1 OR); bei unbefristeten Verträgen ist das umstritten.');
-  if(n>25)notes.push('Die Gerichtstabelle reicht bis zum 25. Dienstjahr. Für längere Dienstdauer bitte im Einzelfall prüfen.');
+  if(n===1&&au<threeM)notes.unshift('<b>Attention :</b> l\'incapacité de travail commence pendant les trois premiers mois. Un droit n\'existe que si les rapports de travail ont été conclus pour plus de trois mois (art. 324a al. 1 CO) ; pour les contrats de durée indéterminée, la question est controversée.');
+  if(n>25)notes.push('L\'échelle judiciaire va jusqu\'à la 25e année de service. Pour une durée de service plus longue, veuillez examiner au cas par cas.');
   notes.push('Besteht eine Krankentaggeldversicherung, die mindestens gleichwertig ist (z.B. 80 % Lohn während 720 Tagen, Prämie mindestens hälftig du Arbeitgeber), ersetzt sie diese Skala, wenn das schriftlich vereinbart ist (Art. 324a Abs. 4 OR).');
-  out('res','<p class="big">Anspruch im '+n+'. Dienstjahr: <b>'+val+'</b> Lohnfortzahlung</p><p>Nach '+name+' Skala. Das laufende Dienstjahr dauert bis '+fmt(djEnd)+'.</p><ul>'+notes.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ul>');
+  out('res','<p class="big">Droit pendant la '+n+'e année de service : <b>'+val+'</b> de maintien du salaire</p><p>Selon l\'échelle '+name+' . L\'année de service en cours dure jusqu\'au '+fmt(djEnd)+'.</p><ul>'+notes.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ul>');
 });
 </script>
 </main>
@@ -178,8 +178,9 @@ if (nlCount) {
     var boxes = nlForm.querySelectorAll('.interest-grid input[type="checkbox"]'), n = 0;
     boxes.forEach(function (b) { if (b.checked) n++; });
     var al = nlForm.querySelector('.alert-opt input');
-    var t = n === boxes.length ? 'Tous ' + n + ' Rubriques' : (n === 0 ? 'Keine Rubrique gewählt' : n + ' von ' + boxes.length + ' Rubriques');
-    nlCount.textContent = t + (al && al.checked ? ', mit Eilmeldungen' : ', ohne Eilmeldungen');
+    var L = ["Les # rubriques", "Aucune rubrique choisie", "# rubriques sur $", ", avec flashs info", ", sans flashs info"];
+    var t = n === boxes.length ? L[0].replace('#', n) : (n === 0 ? L[1] : L[2].replace('#', n).replace('$', boxes.length));
+    nlCount.textContent = t + (al && al.checked ? L[3] : L[4]);
   };
   nlForm.addEventListener('change', nlUpdate); nlUpdate();
 }

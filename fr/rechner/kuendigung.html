@@ -106,40 +106,40 @@ function chf(n){return 'CHF '+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!
 
 $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var start=parseD($('start').value),notice=parseD($('notice').value);
-  if(!start||!notice){out('res','<p class="warn">Bitte Eintrittsdatum und Zugang der Kündigung eingeben.</p>');return;}
-  if(notice<start){out('res','<p class="warn">Die Kündigung ging vor Stellenantritt zu. Ob die Frist ab Zugang oder ab Stellenantritt läuft, wird von den Kantonen unterschiedlich gehandhabt. Dieser Fall wird hier nicht berechnet.</p>');return;}
+  if(!start||!notice){out('res','<p class="warn">Veuillez saisir la date d\'entrée et la date de réception du congé.</p>');return;}
+  if(notice<start){out('res','<p class="warn">Le congé a été reçu avant l\'entrée en fonction. Les cantons divergent sur la question de savoir si le délai court dès la réception ou dès l\'entrée en fonction. Ce cas n\'est pas calculé ici.</p>');return;}
   var probe=+$('probe').value,who=$('who').value,fv=+$('frist').value,me=$('termin').value==='me'||fv===0;
   var steps=[];var probeEnd=probe?addDays(addMonths(start,probe),-1):null;
   if(probe&&notice<=probeEnd){
     var end=addDays(notice,7);
-    steps.push('Die Kündigung ging am '+fmt(notice)+' und damit in der Probezeit zu (Probezeit bis '+fmt(probeEnd)+').');
-    steps.push('In der Probezeit gilt eine Frist von 7 Tagen auf jeden beliebigen Tag (Art. 335b Abs. 1 OR), sofern nichts anderes vereinbart ist.');
-    steps.push('Sperrfristen nach Art. 336c OR gelten in der Probezeit nicht.');
-    out('res','<p class="big">Letzter Arbeitstag: <b>'+fmt(end)+'</b></p><ol>'+steps.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p class="hint">Hinweis: War die Person während der Probezeit krank, verlängert sich die Probezeit entsprechend (Art. 335b Abs. 3 OR). Das ist hier nicht berücksichtigt.</p>');return;}
+    steps.push('Le congé a été reçu le '+fmt(notice)+' et donc pendant le temps d\'essai (temps d\'essai jusqu\'au '+fmt(probeEnd)+').');
+    steps.push('Pendant le temps d\'essai, le délai est de 7 jours pour n\'importe quel jour (art. 335b al. 1 CO), sauf accord contraire.');
+    steps.push('Les périodes de protection selon l\'art. 336c CO ne s\'appliquent pas pendant le temps d\'essai.');
+    out('res','<p class="big">Letzter Arbeitstag: <b>'+fmt(end)+'</b></p><ol>'+steps.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p class="hint">Remarque : si la personne a été malade pendant le temps d\'essai, celui-ci est prolongé d\'autant (art. 335b al. 3 CO). Ce n\'est pas pris en compte ici.</p>');return;}
   var dj=dienstjahr(start,notice);var months=fv||(dj===1?1:(dj<=9?2:3));
-  steps.push('Zugang der Kündigung im '+dj+'. Dienstjahr (massgebend ist der Zugang).');
-  steps.push(fv?('Vertragliche Frist: '+months+(months===1?' Monat':' Monate')+'.'):('Gesetzliche Frist im '+dj+'. Dienstjahr: '+months+(months===1?' Monat':' Monate')+' auf Ende eines Monats (Art. 335c Abs. 1 OR).'));
+  steps.push('Réception du congé pendant la '+dj+'e année de service (la réception est déterminante).');
+  steps.push(fv?('Délai contractuel : '+months+(months===1?' mois':' mois')+'.'):('Délai légal pendant la '+dj+'e année de service : '+months+(months===1?' mois':' mois')+' pour la fin d’un mois (art. 335c al. 1 CO).'));
   var raw=addMonths(notice,months);var end=me?endOfMonth(raw):raw;
   var fStart=me?addDays(addMonths(end,-months),1):addDays(notice,1);
   if(me&&fStart<=notice){fStart=addDays(notice,1);}
   steps.push('Ordentliches Ende: '+fmt(end)+' (Kündigungsfrist du '+fmt(fStart)+' bis '+fmt(end)+').');
   var au1=parseD($('au1').value),au2=parseD($('au2').value),extra='';
   if(who==='ag'&&au1){
-    if(!au2||au2<au1){out('res','<p class="warn">Bitte bei der Arbeitsunfähigkeit ein gültiges Enddatum eingeben.</p>');return;}
+    if(!au2||au2<au1){out('res','<p class="warn">Veuillez saisir une date de fin valable pour l\'incapacité de travail.</p>');return;}
     var djAu=dienstjahr(start,au1);var dur=djAu===1?30:(djAu<=5?90:180);
     var sEnd=addDays(au1,dur-1);if(au2<sEnd)sEnd=au2;
     var inProbe=probe&&au1<=probeEnd;
-    if(inProbe){steps.push('Die Arbeitsunfähigkeit beginnt in der Probezeit; dort gelten keine Sperrfristen.');}
+    if(inProbe){steps.push('L\'incapacité de travail commence pendant le temps d\'essai ; aucune période de protection ne s\'y applique.');}
     else if(notice>=au1&&notice<=sEnd){
-      out('res','<p class="big danger">Die Kündigung ist <b>nichtig</b>.</p><ol>'+steps.concat(['Die Kündigung ging während der Sperrfrist zu ('+fmt(au1)+' bis '+fmt(sEnd)+', '+dur+' Tage im '+djAu+'. Dienstjahr). Eine Kündigung zur Unzeit ist nichtig (Art. 336c Abs. 2 OR).','Sie muss nach Ablauf der Sperrfrist neu ausgesprochen werden.']).map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol>');return;}
+      out('res','<p class="big danger">Le congé est <b>nul</b>.</p><ol>'+steps.concat(['Le congé a été reçu pendant la période de protection ('+fmt(au1)+' bis '+fmt(sEnd)+', '+dur+' jours pendant la '+djAu+'e année de service). Un congé donné en temps inopportun est nul (art. 336c al. 2 CO).','Il doit être donné à nouveau après l\'expiration de la période de protection.']).map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol>');return;}
     else if(au1<=end&&sEnd>=fStart&&au1>notice){
       var from=au1>fStart?au1:fStart;var remaining=diffDays(from,end)+1;var newEnd=addDays(sEnd,remaining);var finalEnd=me?endOfMonth(newEnd):newEnd;
-      steps.push('Sperrfrist im '+djAu+'. Dienstjahr: höchstens '+dur+' Tage (Art. 336c Abs. 1 lit. b OR). Sie dauert hier du '+fmt(au1)+' bis '+fmt(sEnd)+'.');
-      steps.push('Bei Beginn der Sperrfrist waren noch '+remaining+' Tage der Kündigungsfrist offen. Sie laufen ab dem '+fmt(addDays(sEnd,1))+' weiter und enden am '+fmt(newEnd)+'.');
-      if(me&&+finalEnd!==+newEnd)steps.push('Weil das neue Ende nicht auf ein Monatsende fällt, verlängert sich das Arbeitsverhältnis bis zum nächsten Monatsende (Art. 336c Abs. 3 OR).');
-      end=finalEnd;extra='<p class="hint">Eine zweite Arbeitsunfähigkeit mit anderer Ursache kann eine weitere Sperrfrist auslösen. Rückfälle derselben Krankheit lösen keine neue Sperrfrist aus.</p>';
-    } else { steps.push('Die Arbeitsunfähigkeit fällt nicht in die Kündigungsfrist und verlängert sie deshalb nicht.'); }
-  } else if(who==='an'&&au1){ steps.push('Die Sperrfristen schützen nur vor Kündigungen durch den Arbeitgeber. Bei einer Kündigung durch die Arbeitnehmerin/den Arbeitnehmer verlängert eine Krankheit die Frist nicht.'); }
+      steps.push('Période de protection pendant la '+djAu+'e année de service : au maximum '+dur+' Tage (Art. 336c Abs. 1 lit. b OR). Sie dauert hier du '+fmt(au1)+' bis '+fmt(sEnd)+'.');
+      steps.push('Au début de la période de protection, il restait '+remaining+' jours du délai de congé. Ils courent à nouveau dès le '+fmt(addDays(sEnd,1))+' et prennent fin le '+fmt(newEnd)+'.');
+      if(me&&+finalEnd!==+newEnd)steps.push('Comme la nouvelle échéance ne tombe pas sur une fin de mois, les rapports de travail sont prolongés jusqu\'à la fin du mois suivant (art. 336c al. 3 CO).');
+      end=finalEnd;extra='<p class="hint">Une deuxième incapacité de travail ayant une autre cause peut déclencher une nouvelle période de protection. Les rechutes de la même maladie n\'en déclenchent pas.</p>';
+    } else { steps.push('L\'incapacité de travail ne tombe pas dans le délai de congé et ne le prolonge donc pas.'); }
+  } else if(who==='an'&&au1){ steps.push('Les périodes de protection ne protègent que contre les congés donnés par l\'employeur. En cas de démission de la travailleuse ou du travailleur, une maladie ne prolonge pas le délai.'); }
   out('res','<p class="big">Letzter Arbeitstag: <b>'+fmt(end)+'</b></p><ol>'+steps.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol>'+extra);
 });
 </script>
@@ -209,8 +209,9 @@ if (nlCount) {
     var boxes = nlForm.querySelectorAll('.interest-grid input[type="checkbox"]'), n = 0;
     boxes.forEach(function (b) { if (b.checked) n++; });
     var al = nlForm.querySelector('.alert-opt input');
-    var t = n === boxes.length ? 'Tous ' + n + ' Rubriques' : (n === 0 ? 'Keine Rubrique gewählt' : n + ' von ' + boxes.length + ' Rubriques');
-    nlCount.textContent = t + (al && al.checked ? ', mit Eilmeldungen' : ', ohne Eilmeldungen');
+    var L = ["Les # rubriques", "Aucune rubrique choisie", "# rubriques sur $", ", avec flashs info", ", sans flashs info"];
+    var t = n === boxes.length ? L[0].replace('#', n) : (n === 0 ? L[1] : L[2].replace('#', n).replace('$', boxes.length));
+    nlCount.textContent = t + (al && al.checked ? L[3] : L[4]);
   };
   nlForm.addEventListener('change', nlUpdate); nlUpdate();
 }
