@@ -10,6 +10,35 @@ X-WR-CALDESC:Inkrafttreten\, Fristen und Termine für HR in der Schweiz. Oh
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:a-abstimmung-ahv-mwst-29-november@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:13e rente AVS : dimanche\, le peuple se prononce sur le financement
+DESCRIPTION:Le 29 novembre\, il s'agit de 0\,4 point de pourcentage de TVA 
+ supplémentaire pour l'AVS. Les sondages montrent une course serrée. Ce q
+ ue l'objet signifie pour les employeurs et la comptabilité salariale\, et
+  ce qu'il ne signifie pas.\n\nhttps://hr-radar.ch/artikel/abstimmung-ahv-m
+ wst-29-november.html
+URL:https://hr-radar.ch/artikel/abstimmung-ahv-mwst-29-november.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-eu-plattformrichtlinie-2-dezember-2026@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Directive européenne sur le travail via une plateforme : la préso
+ mption d'emploi s'applique dès le 2 décembre
+DESCRIPTION:Dans une semaine expire le délai de transposition de la direct
+ ive de l'UE sur le travail via une plateforme. La plupart des États sont 
+ en retard\, mais pour les entreprises suisses qui organisent du travail da
+ ns l'UE au moyen d'applications\, un coup d'œil vaut déjà la peine.\n\n
+ https://hr-radar.ch/artikel/eu-plattformrichtlinie-2-dezember-2026.html
+URL:https://hr-radar.ch/artikel/eu-plattformrichtlinie-2-dezember-2026.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-127e3ca655e3fc7a@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20261207
@@ -459,6 +488,21 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-maschinenverordnung-mra-2027@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Nouveau règlement européen sur les machines dès le 20 janvier 20
+ 27 : les certificats suisses pourraient ne plus suffire
+DESCRIPTION:Dans huit semaines\, le nouveau règlement sur les machines s'a
+ ppliquera dans l'UE. Comme Bruxelles n'actualise pas l'accord de reconnais
+ sance mutuelle\, les exportateurs suisses risquent des certifications supp
+ lémentaires et devoir désigner un représentant dans l'UE.\n\nhttps://hr
+ -radar.ch/artikel/maschinenverordnung-mra-2027.html
+URL:https://hr-radar.ch/artikel/maschinenverordnung-mra-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-008b0427feb9e7d7@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270131
@@ -680,6 +724,21 @@ SUMMARY:Registre de transparence : délai lorsque tous les ayants droit éc
  onomiques sont inscrits au registre du commerce
 DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-fristenlauf-wochenendzustellung-2029@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:Courrier le samedi dans la boîte aux lettres : dès 2029\, les dé
+ lais ne commencent que le lundi
+DESCRIPTION:Le Conseil fédéral met en vigueur la nouvelle règle de notif
+ ication pour l'ensemble du droit fédéral au 1er janvier 2029. Qui reçoi
+ t ou envoie des décisions\, des jugements ou des licenciements par courri
+ er A Plus devrait adapter le calcul des délais.\n\nhttps://hr-radar.ch/ar
+ tikel/fristenlauf-wochenendzustellung-2029.html
+URL:https://hr-radar.ch/artikel/fristenlauf-wochenendzustellung-2029.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
