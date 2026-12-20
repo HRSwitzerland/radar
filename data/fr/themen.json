@@ -1407,6 +1407,976 @@
     }
    ],
    "_src": "fa8821961c68"
+  },
+  "unterschiede": {
+   "title": "Les différences en droit du travail et RH expliquées simplement",
+   "short": "Différences expliquées simplement",
+   "seo_title": "Droit du travail suisse : les différences expliquées",
+   "description": "Quelle est la différence entre licenciement ordinaire et immédiat, période de protection et délai de congé, CCT et CTT ? Toutes les comparaisons pour les RH en un coup d'œil.",
+   "intro": "De nombreux termes du droit du travail et des RH se ressemblent, mais ont des conséquences très différentes. Vous trouvez ici les questions les plus fréquentes sur les différences, chaque fois avec tableau comparatif, brève explication et FAQ.",
+   "sections": [
+    {
+     "h": "Licenciement et fin des rapports de travail",
+     "items": [
+      {
+       "t": "Licenciement ordinaire ou immédiat",
+       "u": "unterschied-ordentliche-fristlose-kuendigung.html"
+      },
+      {
+       "t": "Licenciement ou convention de résiliation",
+       "u": "unterschied-kuendigung-aufhebungsvertrag.html"
+      },
+      {
+       "t": "Période de protection ou délai de congé",
+       "u": "unterschied-sperrfrist-kuendigungsfrist.html"
+      },
+      {
+       "t": "Congé abusif ou licenciement immédiat injustifié",
+       "u": "unterschied-missbraeuchliche-ungerechtfertigte-kuendigung.html"
+      }
+     ]
+    },
+    {
+     "h": "Contrat de travail et engagement",
+     "items": [
+      {
+       "t": "Contrat de durée déterminée ou indéterminée",
+       "u": "unterschied-befristet-unbefristet.html"
+      },
+      {
+       "t": "Contrat de travail ou mandat",
+       "u": "unterschied-arbeitsvertrag-auftrag.html"
+      },
+      {
+       "t": "CCT, CTT et contrat individuel de travail",
+       "u": "unterschied-gav-nav-arbeitsvertrag.html"
+      },
+      {
+       "t": "Emploi temporaire ou fixe",
+       "u": "unterschied-temporaer-festanstellung.html"
+      },
+      {
+       "t": "Certificat de travail ou attestation de travail",
+       "u": "unterschied-arbeitszeugnis-arbeitsbestaetigung.html"
+      }
+     ]
+    },
+    {
+     "h": "Maladie, vacances et absences",
+     "items": [
+      {
+       "t": "Maladie ou accident",
+       "u": "unterschied-krankheit-unfall.html"
+      },
+      {
+       "t": "Libération de l'obligation de travailler ou vacances",
+       "u": "unterschied-freistellung-ferien.html"
+      }
+     ]
+    },
+    {
+     "h": "Formation continue",
+     "items": [
+      {
+       "t": "Responsable RH (diplôme fédéral) ou MAS GRH",
+       "u": "unterschied-leiter-hr-mas-hrm.html"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Ces pages remplacent-elles un conseil juridique ?",
+     "a": "Non. Elles donnent un aperçu compréhensible des règles légales de base. Pour le cas d'espèce, le contrat, la CCT et les circonstances concrètes sont déterminants."
+    }
+   ],
+   "_src": "b8bb7a2d08b2"
+  },
+  "unterschied-ordentliche-fristlose-kuendigung": {
+   "title": "Licenciement ordinaire ou immédiat : la différence",
+   "short": "Licenciement ordinaire vs immédiat",
+   "seo_title": "Licenciement ordinaire vs immédiat : la différence",
+   "description": "Licenciement ordinaire et immédiat comparés : motif, délais, périodes de protection, motivation et conséquences selon le droit suisse du travail (art. 335 ss et 337 CO).",
+   "intro": "Les deux mettent fin aux rapports de travail, mais à des conditions très différentes. Le licenciement ordinaire est le cas normal et ne nécessite pas de motif particulier. Le licenciement immédiat est l'exception réservée aux cas graves et est examiné strictement par les tribunaux.",
+   "sections": [
+    {
+     "h": "Quand le licenciement ordinaire suffit-il ?",
+     "p": "Dans la très grande majorité des cas. En Suisse, employeurs et travailleurs peuvent résilier sans motif particulier, pour autant qu'ils respectent le délai et qu'il n'y ait pas de motif abusif. Même en cas de problèmes de prestations ou de conflits, le licenciement ordinaire, éventuellement combiné à une libération de l'obligation de travailler, est généralement la voie la plus sûre."
+    },
+    {
+     "h": "Quand un licenciement immédiat est-il justifié ?",
+     "p": "Seulement si la confiance est détruite ou si profondément ébranlée que même l'attente de l'échéance du délai de congé ne peut être exigée, par exemple en cas de vol, d'escroquerie, de voies de fait graves ou de refus persistant de travailler malgré un avertissement. Qui veut licencier avec effet immédiat doit agir rapidement ; les tribunaux n'accordent en règle générale que quelques jours ouvrables de réflexion."
+    },
+    {
+     "h": "Conseil pratique",
+     "p": "S'il n'est pas clair que le motif suffit pour un licenciement immédiat, l'employeur peut licencier de manière ordinaire et libérer la personne de l'obligation de travailler. Cela coûte le salaire jusqu'à la fin du délai, mais évite le risque d'une indemnité supplémentaire allant jusqu'à six mois de salaire."
+    },
+    {
+     "h": "Pour aller plus loin",
+     "items": [
+      {
+       "t": "Page thématique licenciement immédiat",
+       "u": "fristlose-kuendigung.html"
+      },
+      {
+       "t": "Toutes les différences en un coup d'œil",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Licenciement ordinaire",
+     "Licenciement immédiat"
+    ],
+    "rows": [
+     [
+      "Base légale",
+      "Art. 335 ss CO",
+      "Art. 337 ss CO"
+     ],
+     [
+      "Motif nécessaire ?",
+      "Non, liberté de résiliation ; mais pas de motif abusif (art. 336 CO)",
+      "Oui, un juste motif rendant la poursuite inexigible"
+     ],
+     [
+      "Fin des rapports de travail",
+      "À l'expiration du délai de congé, en règle générale pour la fin d'un mois",
+      "Immédiatement à la réception du congé"
+     ],
+     [
+      "Délais de congé",
+      "Légalement 1 mois la 1re année de service, 2 mois jusqu'à la 9e année, ensuite 3 mois ; pendant le temps d'essai 7 jours",
+      "Aucun"
+     ],
+     [
+      "Périodes de protection (maladie, accident, grossesse)",
+      "S'appliquent aux congés donnés par l'employeur (art. 336c CO)",
+      "Ne s'appliquent pas"
+     ],
+     [
+      "Motivation",
+      "Par écrit sur demande (art. 335 al. 2 CO)",
+      "Par écrit sur demande (art. 337 al. 1 CO)"
+     ],
+     [
+      "Conséquences en cas d'erreur",
+      "Abusif : valable, mais indemnité jusqu'à 6 mois de salaire",
+      "Injustifié : effectif, mais salaire jusqu'à la fin du délai plus indemnité jusqu'à 6 mois de salaire"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Un congé doit-il être donné par écrit ?",
+     "a": "Non, les deux types de congé ne sont en principe soumis à aucune forme, sauf disposition contraire du contrat ou de la CCT. Pour des raisons de preuve, la forme écrite est toutefois vivement recommandée."
+    },
+    {
+     "q": "Les rapports de travail prennent-ils fin même en cas de licenciement immédiat injustifié ?",
+     "a": "Oui, ils prennent fin immédiatement. L'employeur doit toutefois le salaire jusqu'à la fin du délai de congé ordinaire et peut être condamné à verser une indemnité."
+    },
+    {
+     "q": "La période de protection en cas de maladie s'applique-t-elle aussi au licenciement immédiat ?",
+     "a": "Non. Les périodes de protection selon l'art. 336c CO ne protègent que contre les congés ordinaires donnés par l'employeur."
+    }
+   ],
+   "_src": "4096dbdb235f"
+  },
+  "unterschied-kuendigung-aufhebungsvertrag": {
+   "title": "Licenciement ou convention de résiliation : la différence",
+   "short": "Licenciement vs convention de résiliation",
+   "seo_title": "Licenciement vs convention de résiliation : la différence",
+   "description": "Licenciement et convention de résiliation comparés : unilatéral ou d'un commun accord, délais, périodes de protection, caisse de chômage et risques typiques pour les RH.",
+   "intro": "Un licenciement est une déclaration unilatérale, une convention de résiliation un accord des deux parties. Cela se répercute sur les délais, la protection contre le licenciement et l'assurance-chômage.",
+   "sections": [
+    {
+     "h": "Quand une convention de résiliation convient",
+     "p": "Lorsque les deux parties souhaitent une séparation rapide ou réglée, par exemple en cas de nouvel emploi, après un conflit ou lors d'une réorganisation avec indemnité de départ. Elle crée de la clarté sur tous les points ouverts et évite des litiges ultérieurs."
+    },
+    {
+     "h": "Les principaux risques",
+     "p": "Une convention de résiliation signée sous la pression du temps ou qui n'apporte que des désavantages à la travailleuse est attaquable. Plus d'informations sur la page thématique Convention de résiliation."
+    },
+    {
+     "h": "Pour aller plus loin",
+     "items": [
+      {
+       "t": "Page thématique convention de résiliation",
+       "u": "aufhebungsvertrag.html"
+      },
+      {
+       "t": "Toutes les différences en un coup d'œil",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Licenciement",
+     "Convention de résiliation"
+    ],
+    "rows": [
+     [
+      "Conclusion",
+      "Unilatérale, par l'employeur ou le travailleur",
+      "D'un commun accord, les deux doivent consentir"
+     ],
+     [
+      "Date de fin",
+      "À l'expiration du délai de congé",
+      "Librement convenue, aussi à court terme"
+     ],
+     [
+      "Périodes de protection",
+      "S'appliquent en cas de congé donné par l'employeur",
+      "Ne s'appliquent pas, mais la convention ne peut pas supprimer unilatéralement la protection"
+     ],
+     [
+      "Renonciation à des prétentions",
+      "Pas nécessaire",
+      "Valable seulement avec des concessions réciproques (art. 341 CO)"
+     ],
+     [
+      "Caisse de chômage",
+      "En cas de congé de l'employeur, en règle générale pas de jours de suspension",
+      "Jours de suspension possibles en cas d'accord sans motif valable"
+     ],
+     [
+      "Contenu typique",
+      "Échéance du congé, éventuellement libération",
+      "Date de fin, salaire, vacances, heures supplémentaires, certificat, indemnité, clause de solde de tout compte"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Peut-on conclure une convention de résiliation pendant une maladie ?",
+     "a": "Oui, mais seulement avec des contreparties appropriées, sinon la protection de la période de protection serait contournée. Les tribunaux examinent ces conventions avec une attention particulière."
+    },
+    {
+     "q": "Une convention de résiliation doit-elle être écrite ?",
+     "a": "Pas légalement, mais absolument pour des raisons de preuve."
+    },
+    {
+     "q": "Une indemnité de départ est-elle obligatoire dans une convention de résiliation ?",
+     "a": "Non, mais des concessions réciproques sont nécessaires. Une indemnité de départ en est la forme la plus fréquente."
+    }
+   ],
+   "_src": "9997137b3b22"
+  },
+  "unterschied-arbeitszeugnis-arbeitsbestaetigung": {
+   "title": "Certificat de travail ou attestation de travail : la différence",
+   "short": "Certificat vs attestation de travail",
+   "seo_title": "Certificat vs attestation de travail : la différence",
+   "description": "Certificat complet, certificat intermédiaire et attestation de travail comparés : contenu, droit, moment et ce à quoi les RH doivent veiller lors de la rédaction (art. 330a CO).",
+   "intro": "L'employeur délivre les deux sur demande, mais avec un contenu très différent. L'attestation de travail ne mentionne que des faits, le certificat de travail apprécie aussi la qualité du travail et la conduite.",
+   "sections": [
+    {
+     "h": "Ce que doit apporter un certificat de travail",
+     "p": "Il doit être véridique, complet et clair, tout en étant formulé avec bienveillance afin de ne pas entraver inutilement l'avenir professionnel. Les points négatifs n'y figurent que s'ils sont essentiels pour l'appréciation d'ensemble. Les formulations codées qui dévalorisent secrètement sont interdites."
+    },
+    {
+     "h": "Certificat intermédiaire",
+     "p": "Les travailleurs peuvent demander un certificat intermédiaire en tout temps, par exemple lors d'un changement de supérieur, d'une réorganisation ou d'un licenciement. C'est un certificat de travail à part entière, qui lie largement l'employeur pour le certificat final."
+    },
+    {
+     "h": "Pour aller plus loin",
+     "items": [
+      {
+       "t": "Page thématique certificat de travail",
+       "u": "arbeitszeugnis.html"
+      },
+      {
+       "t": "Toutes les différences en un coup d'œil",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Certificat de travail (complet)",
+     "Attestation de travail"
+    ],
+    "rows": [
+     [
+      "Base légale",
+      "Art. 330a al. 1 CO",
+      "Art. 330a al. 2 CO"
+     ],
+     [
+      "Contenu",
+      "Nature et durée de l'activité ainsi que qualité du travail et conduite",
+      "Seulement nature et durée de l'activité"
+     ],
+     [
+      "Qui décide ?",
+      "Standard si rien d'autre n'est demandé",
+      "Seulement à la demande expresse de la travailleuse ou du travailleur"
+     ],
+     [
+      "Moment",
+      "En tout temps, aussi pendant les rapports de travail (certificat intermédiaire)",
+      "En tout temps"
+     ],
+     [
+      "Quand est-ce judicieux ?",
+      "Cas normal pour la recherche d'emploi",
+      "Lorsqu'un certificat nuirait plutôt, par exemple après un emploi bref ou conflictuel"
+     ],
+     [
+      "Prescription du droit",
+      "10 ans après la fin des rapports de travail",
+      "10 ans après la fin des rapports de travail"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Puis-je demander seulement une attestation de travail au lieu d'un certificat ?",
+     "a": "Oui. L'attestation de travail n'est délivrée qu'à la demande expresse de la travailleuse ou du travailleur ; l'employeur ne peut pas la choisir de lui-même."
+    },
+    {
+     "q": "Le motif du licenciement doit-il figurer dans le certificat de travail ?",
+     "a": "Seulement à la demande de la travailleuse ou du travailleur, ou s'il est essentiel pour l'appréciation d'ensemble, par exemple en cas de licenciement immédiat justifié."
+    },
+    {
+     "q": "Pendant combien de temps peut-on demander un certificat ?",
+     "a": "Le droit se prescrit par dix ans."
+    }
+   ],
+   "_src": "ce1b810ea457"
+  },
+  "unterschied-krankheit-unfall": {
+   "title": "Maladie ou accident : différences de salaire et d'assurance",
+   "short": "Maladie vs accident",
+   "seo_title": "Maladie vs accident : maintien du salaire comparé",
+   "description": "Maladie et accident dans les rapports de travail : qui paie le salaire, quelle assurance intervient, dès quand l'indemnité journalière est versée et ce qui s'applique pour la période de protection.",
+   "intro": "Pour les collaborateurs, une incapacité de travail est une incapacité de travail. Pour les RH, il y a une grande différence selon qu'elle repose sur une maladie ou un accident : d'autres assurances, délais d'attente et prestations s'appliquent.",
+   "sections": [
+    {
+     "h": "Pourquoi la distinction est importante",
+     "p": "Un accident est une atteinte dommageable, soudaine et involontaire, portée au corps par une cause extérieure extraordinaire. Si l'un de ces éléments fait défaut, par exemple en cas d'usure ou de lumbago sans cause extérieure, l'événement est considéré comme une maladie. Font exception les lésions corporelles assimilées à un accident que la LAA traite expressément comme des accidents, par exemple certaines lésions des ligaments ou du ménisque."
+    },
+    {
+     "h": "Ce que les RH devraient faire",
+     "p": "Annoncer immédiatement les accidents à l'assureur-accidents, les cas de maladie selon la police à l'assureur d'indemnités journalières après une certaine durée. En cas d'absences prolongées, impliquer tôt le case management de l'assureur."
+    },
+    {
+     "h": "Pour aller plus loin",
+     "items": [
+      {
+       "t": "Page thématique accident et LAA",
+       "u": "unfall-uvg.html"
+      },
+      {
+       "t": "Toutes les différences en un coup d'œil",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Maladie",
+     "Accident"
+    ],
+    "rows": [
+     [
+      "Assurance",
+      "Assurance d'indemnités journalières maladie (facultative, mais très répandue)",
+      "Assurance-accidents obligatoire (LAA)"
+     ],
+     [
+      "Maintien du salaire sans assurance",
+      "Selon l'art. 324a CO pour un temps limité (échelle bâloise, bernoise ou zurichoise)",
+      "Jour de l'accident et deux jours suivants : 80 % par l'employeur (art. 324b CO)"
+     ],
+     [
+      "Indemnité journalière",
+      "Selon la police, souvent 80 % pendant 720 jours sur 900 après un délai d'attente",
+      "80 % du gain assuré dès le 3e jour suivant celui de l'accident"
+     ],
+     [
+      "Primes",
+      "Selon le contrat, souvent partagées par moitié",
+      "Accident professionnel : employeur ; accident non professionnel : peut être déduit aux collaborateurs"
+     ],
+     [
+      "Frais de traitement",
+      "Caisse-maladie (LAMal) avec franchise et quote-part",
+      "Assurance-accidents sans franchise"
+     ],
+     [
+      "Période de protection en cas de licenciement",
+      "30, 90 ou 180 jours selon l'année de service",
+      "Comme pour la maladie (art. 336c CO)"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Maladie et accident s'additionnent-ils pour la période de protection ?",
+     "a": "Selon la jurisprudence, chaque nouvelle incapacité de travail indépendante déclenche une nouvelle période de protection ; les rechutes de même cause ne sont en revanche en règle générale pas considérées comme un nouvel empêchement."
+    },
+    {
+     "q": "Qui paie les deux premiers jours après un accident ?",
+     "a": "L'employeur, à raison de 80 % du salaire. Dès le troisième jour suivant celui de l'accident, l'assurance-accidents verse l'indemnité journalière."
+    },
+    {
+     "q": "Une assurance d'indemnités journalières maladie est-elle obligatoire ?",
+     "a": "Non, elle est facultative selon la loi. De nombreuses CCT l'imposent toutefois, et en cas de prestations équivalentes, elle remplace le maintien du salaire selon l'échelle."
+    }
+   ],
+   "_src": "ff148a320aa3"
+  },
+  "unterschied-befristet-unbefristet": {
+   "title": "Contrat de travail de durée déterminée ou indéterminée : la différence",
+   "short": "Durée déterminée vs indéterminée",
+   "seo_title": "CDD vs CDI en Suisse : contrats de travail comparés",
+   "description": "Contrats de travail de durée déterminée et indéterminée comparés : fin, résiliation, temps d'essai, contrats en chaîne et périodes de protection selon le droit suisse du travail.",
+   "intro": "Un contrat de durée déterminée prend fin automatiquement, un contrat de durée indéterminée seulement par résiliation ou accord. Il en résulte des différences quant aux possibilités de résiliation et à la protection contre le licenciement.",
+   "sections": [
+    {
+     "h": "Quand une durée déterminée est judicieuse",
+     "p": "Pour des projets, des remplacements (par exemple pendant un congé de maternité), du travail saisonnier ou des tâches clairement limitées. Qui veut rester flexible devrait convenir expressément d'une possibilité de résiliation ordinaire dans le contrat de durée déterminée."
+    },
+    {
+     "h": "Prudence avec les contrats en chaîne",
+     "p": "Si des contrats de durée déterminée sont conclus successivement sans motif objectif, cela peut constituer un contournement de la protection contre le licenciement. Les rapports sont alors traités comme étant de durée indéterminée."
+    },
+    {
+     "h": "Pour aller plus loin",
+     "items": [
+      {
+       "t": "Toutes les différences en un coup d'œil",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Contrat de durée déterminée",
+     "Contrat de durée indéterminée"
+    ],
+    "rows": [
+     [
+      "Fin",
+      "Automatiquement à l'expiration de la durée convenue (art. 334 CO)",
+      "Par résiliation ou convention de résiliation"
+     ],
+     [
+      "Résiliation ordinaire",
+      "Possible seulement si convenue par contrat",
+      "En tout temps moyennant le respect du délai"
+     ],
+     [
+      "Temps d'essai",
+      "Possible s'il est convenu",
+      "Le premier mois est automatiquement considéré comme temps d'essai"
+     ],
+     [
+      "Périodes de protection",
+      "Ne prolongent pas la fin du contrat",
+      "Repoussent la fin d'un congé"
+     ],
+     [
+      "Très longue durée",
+      "Résiliable après 10 ans moyennant un délai de 6 mois (art. 334 al. 3 CO)",
+      "Sans objet"
+     ],
+     [
+      "Risque",
+      "Les contrats en chaîne sans motif objectif sont considérés comme de durée indéterminée",
+      "Protection contre le licenciement en cas d'abus et périodes de protection"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Un contrat de durée déterminée peut-il être résilié de manière anticipée ?",
+     "a": "Seulement si une possibilité de résiliation a été convenue ou, en cas de juste motif, avec effet immédiat."
+    },
+    {
+     "q": "Que se passe-t-il si le travail continue simplement après l'échéance ?",
+     "a": "Les rapports de travail sont alors réputés prolongés pour une durée indéterminée (art. 334 al. 2 CO)."
+    },
+    {
+     "q": "La période de protection s'applique-t-elle aux contrats de durée déterminée ?",
+     "a": "Elle ne protège que contre les congés. La fin convenue d'un contrat de durée déterminée n'est pas reportée par une maladie."
+    }
+   ],
+   "_src": "44bafd76841d"
+  },
+  "unterschied-arbeitsvertrag-auftrag": {
+   "title": "Contrat de travail ou mandat : salarié ou indépendant ?",
+   "short": "Salarié vs indépendant",
+   "seo_title": "Contrat de travail vs mandat : salarié ou indépendant",
+   "description": "Contrat de travail, mandat et contrat d'entreprise comparés : subordination, résiliation, assurances sociales et risques des faux indépendants pour les entreprises.",
+   "intro": "Ce n'est pas le titre du contrat qui détermine si quelqu'un est salarié ou travaille comme freelance sur mandat, mais la manière dont la collaboration est effectivement vécue. Les différences concernent la résiliation, le maintien du salaire et les assurances sociales.",
+   "sections": [
+    {
+     "h": "Ce que regardent les autorités",
+     "p": "Les circonstances effectives sont déterminantes : le lien de subordination, des horaires fixes, le travail pour un seul mandant et l'absence de risque d'entrepreneur plaident pour un emploi salarié. Une infrastructure propre, plusieurs clients et du personnel propre plaident pour l'indépendance. Plus d'informations sur la page thématique Faux indépendants."
+    },
+    {
+     "h": "Pour aller plus loin",
+     "items": [
+      {
+       "t": "Page thématique faux indépendants",
+       "u": "scheinselbstaendigkeit.html"
+      },
+      {
+       "t": "Toutes les différences en un coup d'œil",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Contrat de travail",
+     "Mandat / contrat d'entreprise"
+    ],
+    "rows": [
+     [
+      "Base légale",
+      "Art. 319 ss CO",
+      "Mandat art. 394 ss CO, contrat d'entreprise art. 363 ss CO"
+     ],
+     [
+      "Caractéristique principale",
+      "Subordination, instructions, intégration dans l'entreprise",
+      "Exécution indépendante, risque d'entrepreneur propre"
+     ],
+     [
+      "Fin",
+      "Résiliation avec délais et protection contre le licenciement",
+      "Mandat révocable en tout temps (art. 404 CO), dommages-intérêts en cas de révocation en temps inopportun"
+     ],
+     [
+      "Assurances sociales",
+      "L'employeur décompte AVS, AC, LPP et LAA",
+      "Les indépendants décomptent eux-mêmes leur AVS"
+     ],
+     [
+      "Vacances et maintien du salaire",
+      "Oui, droits impératifs",
+      "Non"
+     ],
+     [
+      "Rémunération",
+      "Salaire",
+      "Honoraires ou prix de l'ouvrage contre facture"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Suffit-il d'écrire « mandat » dans le contrat ?",
+     "a": "Non. Les tribunaux et les caisses de compensation regardent la collaboration effective, pas la dénomination."
+    },
+    {
+     "q": "Qu'est-ce qui menace en cas de mauvaise qualification ?",
+     "a": "Le paiement rétroactif des cotisations aux assurances sociales jusqu'à cinq ans plus les intérêts moratoires ainsi que des prétentions de droit du travail comme les vacances et le maintien du salaire."
+    },
+    {
+     "q": "Quelle est la différence entre mandat et contrat d'entreprise ?",
+     "a": "Dans le mandat, c'est une activité diligente qui est due, dans le contrat d'entreprise un résultat déterminé, par exemple un logiciel achevé ou une expertise."
+    }
+   ],
+   "_src": "7f2561bf5376"
+  },
+  "unterschied-sperrfrist-kuendigungsfrist": {
+   "title": "Période de protection ou délai de congé : la différence",
+   "short": "Période de protection vs délai de congé",
+   "seo_title": "Période de protection vs délai de congé : la différence",
+   "description": "Période de protection et délai de congé comparés : ce qu'ils règlent, comment ils interagissent et comment la fin des rapports de travail est reportée en cas de maladie.",
+   "intro": "Les termes sont souvent confondus. Le délai de congé détermine quand un congé prend effet. La période de protection est un temps de protection pendant lequel l'employeur ne peut pas du tout résilier ou pendant lequel un délai en cours est suspendu.",
+   "sections": [
+    {
+     "h": "Comment les deux interagissent",
+     "p": "Si une personne tombe malade après avoir reçu son congé, le délai de congé est suspendu pendant la période de protection et reprend ensuite. Si les rapports de travail prennent fin à un terme comme la fin du mois, la fin est reportée au prochain terme de ce type (art. 336c al. 3 CO). Le calculateur de période de protection indique la date concrète."
+    },
+    {
+     "h": "Pour aller plus loin",
+     "items": [
+      {
+       "t": "Page thématique périodes de protection",
+       "u": "sperrfristen.html"
+      },
+      {
+       "t": "Toutes les différences en un coup d'œil",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Délai de congé",
+     "Période de protection"
+    ],
+    "rows": [
+     [
+      "But",
+      "Temps jusqu'à la fin des rapports de travail après un congé",
+      "Protection contre le licenciement dans des situations de vie particulières"
+     ],
+     [
+      "Base légale",
+      "Art. 335a à 335c CO",
+      "Art. 336c CO"
+     ],
+     [
+      "S'applique à",
+      "Employeurs et travailleurs",
+      "Seulement aux congés donnés par l'employeur, après le temps d'essai"
+     ],
+     [
+      "Déclencheur",
+      "Tout congé ordinaire",
+      "Notamment maladie, accident, grossesse et 16 semaines après l'accouchement, service militaire et civil"
+     ],
+     [
+      "Durée",
+      "1, 2 ou 3 mois selon l'année de service (dérogeable par accord)",
+      "Maladie/accident : 30, 90 ou 180 jours selon l'année de service"
+     ],
+     [
+      "Congé pendant le délai",
+      "Cas normal",
+      "Nul, doit être renouvelé après l'échéance"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "La période de protection s'applique-t-elle aussi si la collaboratrice résilie elle-même ?",
+     "a": "Non. Les périodes de protection ne protègent que contre les congés donnés par l'employeur."
+    },
+    {
+     "q": "La période de protection s'applique-t-elle pendant le temps d'essai ?",
+     "a": "Non, seulement après la fin du temps d'essai."
+    },
+    {
+     "q": "Qu'advient-il d'un congé donné pendant une période de protection ?",
+     "a": "Il est nul et ne produit aucun effet. L'employeur doit résilier à nouveau après l'expiration de la période de protection."
+    }
+   ],
+   "_src": "fe9804bfef7e"
+  },
+  "unterschied-missbraeuchliche-ungerechtfertigte-kuendigung": {
+   "title": "Congé abusif ou licenciement immédiat injustifié : la différence",
+   "short": "Abusif vs injustifié",
+   "seo_title": "Congé abusif vs licenciement immédiat injustifié",
+   "description": "Congé abusif et licenciement immédiat injustifié comparés : conditions, conséquences, indemnité et délais selon les art. 336 et 337c CO.",
+   "intro": "Les deux notions décrivent des congés viciés, mais concernent des cas différents. Est abusif un congé ordinaire donné pour un motif réprouvé. Est injustifié un licenciement immédiat sans juste motif.",
+   "sections": [
+    {
+     "h": "Pourquoi la différence compte en pratique",
+     "p": "En cas de congé abusif, les travailleurs perdent leurs prétentions s'ils manquent l'opposition. En cas de licenciement immédiat injustifié, le risque financier est plus élevé pour l'employeur, car le salaire est en outre dû jusqu'à la fin du délai ordinaire."
+    },
+    {
+     "h": "Pour aller plus loin",
+     "items": [
+      {
+       "t": "Page thématique congé abusif",
+       "u": "missbraeuchliche-kuendigung.html"
+      },
+      {
+       "t": "Toutes les différences en un coup d'œil",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Congé abusif",
+     "Licenciement immédiat injustifié"
+    ],
+    "rows": [
+     [
+      "Concerne",
+      "Le congé ordinaire",
+      "Le licenciement immédiat"
+     ],
+     [
+      "Vice",
+      "Motif inadmissible, p. ex. en raison d'une qualité personnelle, congé-représailles, exercice de droits constitutionnels (art. 336 CO)",
+      "Absence de juste motif ou attente trop longue (art. 337 CO)"
+     ],
+     [
+      "Le congé est-il valable ?",
+      "Oui, les rapports de travail prennent fin à l'expiration du délai",
+      "Oui, les rapports de travail prennent fin immédiatement"
+     ],
+     [
+      "Prétentions",
+      "Indemnité jusqu'à 6 mois de salaire (art. 336a CO)",
+      "Salaire jusqu'à la fin du délai ordinaire plus indemnité jusqu'à 6 mois de salaire (art. 337c CO)"
+     ],
+     [
+      "Procédure",
+      "Opposition écrite avant la fin du délai de congé, action dans les 180 jours après la fin (art. 336b CO)",
+      "Faire valoir la créance, en cas de litige action devant le tribunal du travail"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Un congé abusif peut-il être annulé ?",
+     "a": "En principe non. La loi prévoit une indemnité, pas une réintégration. Fait exception le congé-représailles selon la loi sur l'égalité, qui peut être annulé."
+    },
+    {
+     "q": "Quel est le montant typique de l'indemnité ?",
+     "a": "Les tribunaux allouent souvent deux à quatre mois de salaire ; le maximum est de six mois de salaire."
+    },
+    {
+     "q": "Faut-il aussi former opposition en cas de licenciement immédiat ?",
+     "a": "L'obligation de former opposition selon l'art. 336b CO s'applique aux congés ordinaires abusifs. En cas de licenciement immédiat, le travailleur devrait toutefois réagir rapidement et offrir sa prestation de travail."
+    }
+   ],
+   "_src": "c4132b75eba2"
+  },
+  "unterschied-gav-nav-arbeitsvertrag": {
+   "title": "CCT, CTT et contrat individuel de travail : qu'est-ce qui s'applique et quand ?",
+   "short": "CCT vs CTT vs contrat de travail",
+   "seo_title": "CCT vs CTT vs contrat de travail : la différence",
+   "description": "Convention collective, contrat-type et contrat individuel de travail comparés : qui les conclut, à qui ils s'appliquent et quelle règle prime en cas de conflit.",
+   "intro": "Dans de nombreux rapports de travail, plusieurs réglementations s'appliquent simultanément. Qui sait qui les édicte et à quel point elles sont contraignantes peut résoudre correctement les conflits entre contrat, CCT et loi.",
+   "sections": [
+    {
+     "h": "Quelle règle prime ?",
+     "p": "Le droit légal impératif s'applique d'abord. Une CCT applicable prime le contrat individuel de travail, sauf si celui-ci est plus favorable aux travailleurs (principe de faveur). Un CTT ne s'applique que dans la mesure où le contrat individuel n'en dispose pas autrement, sauf pour les salaires minimums impératifs."
+    },
+    {
+     "h": "Conseil pratique",
+     "p": "Le site du SECO permet de vérifier si une CCT de force obligatoire s'applique. Les employeurs devraient le vérifier pour chaque nouvelle activité ou branche, car une CCT déclarée de force obligatoire s'applique même sans affiliation à l'association."
+    },
+    {
+     "h": "Pour aller plus loin",
+     "items": [
+      {
+       "t": "Toutes les différences en un coup d'œil",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Contrat individuel de travail",
+     "Convention collective de travail (CCT)",
+     "Contrat-type de travail (CTT)"
+    ],
+    "rows": [
+     [
+      "Qui le conclut ?",
+      "Employeur et travailleur/euse",
+      "Employeurs ou associations patronales et syndicats",
+      "Édicté par la Confédération ou le canton"
+     ],
+     [
+      "À qui s'applique-t-il ?",
+      "Aux parties au contrat",
+      "Aux membres ; en cas d'extension, à toute la branche",
+      "À tous les rapports de travail de son champ d'application"
+     ],
+     [
+      "Force obligatoire",
+      "Libre dans le cadre du droit impératif",
+      "Impérative ; dérogations seulement en faveur des travailleurs",
+      "En principe dispositif ; salaires minimums selon l'art. 360a CO impératifs"
+     ],
+     [
+      "Base légale",
+      "Art. 319 ss CO",
+      "Art. 356 ss CO, LECCT",
+      "Art. 359 ss CO"
+     ],
+     [
+      "Contenus typiques",
+      "Salaire, taux d'occupation, fonction, règles individuelles",
+      "Salaires minimums, temps de travail, suppléments, vacances, maintien du salaire",
+      "Temps de travail et de repos, p. ex. agriculture ou service de maison"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Une CCT s'applique-t-elle si mon employeur n'est pas membre de l'association ?",
+     "a": "Seulement si la CCT a été déclarée de force obligatoire ou si l'employeur y a adhéré."
+    },
+    {
+     "q": "Le contrat de travail peut-il déroger à la CCT ?",
+     "a": "Seulement en faveur des travailleurs. Les accords moins favorables sont remplacés par les dispositions de la CCT."
+    },
+    {
+     "q": "Existe-t-il un salaire minimum légal en Suisse ?",
+     "a": "Pas au niveau fédéral. Les salaires minimums découlent des CCT, des CTT et, dans certains cantons, des lois cantonales sur le salaire minimum."
+    }
+   ],
+   "_src": "85830ec064c6"
+  },
+  "unterschied-freistellung-ferien": {
+   "title": "Libération de l'obligation de travailler ou vacances : la différence",
+   "short": "Libération vs vacances",
+   "seo_title": "Libération vs vacances : ce qui s'applique après le congé",
+   "description": "Libération de l'obligation de travailler et vacances comparées : salaire, but de repos, imputation des vacances et des heures supplémentaires et gain accessoire pendant la libération.",
+   "intro": "Après un licenciement, les collaborateurs sont souvent libérés de l'obligation de travailler. La question se pose alors de savoir si le solde de vacances est ainsi pris. Libération et vacances suivent des règles différentes.",
+   "sections": [
+    {
+     "h": "Vacances pendant la libération",
+     "p": "Selon la jurisprudence, les travailleurs doivent prendre leur solde de vacances pendant une libération si celle-ci dure nettement plus longtemps que le solde de vacances et qu'il reste suffisamment de temps pour la recherche d'emploi. En cas de libération courte et de solde de vacances élevé, une partie doit être payée. Le mieux est que l'employeur indique expressément dans la déclaration de libération que les vacances et les heures supplémentaires sont ainsi compensées."
+    },
+    {
+     "h": "Pour aller plus loin",
+     "items": [
+      {
+       "t": "Page thématique libération",
+       "u": "freistellung.html"
+      },
+      {
+       "t": "Toutes les différences en un coup d'œil",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Libération de l'obligation de travailler",
+     "Vacances"
+    ],
+    "rows": [
+     [
+      "De quoi s'agit-il ?",
+      "L'employeur renonce unilatéralement à la prestation de travail",
+      "Temps de repos payé"
+     ],
+     [
+      "Salaire",
+      "Continue d'être versé",
+      "Continue d'être versé"
+     ],
+     [
+      "Base légale",
+      "Pas expressément réglée ; demeure de l'employeur selon l'art. 324 CO",
+      "Art. 329a à 329d CO"
+     ],
+     [
+      "But",
+      "Généralement protection d'intérêts commerciaux ou décharge après un congé",
+      "Repos"
+     ],
+     [
+      "Gain obtenu ailleurs",
+      "Est en principe imputé",
+      "Un travail pour des tiers qui compromet le but de repos est interdit"
+     ],
+     [
+      "Rapport entre les deux",
+      "Les vacances sont réputées prises si la libération est suffisamment longue par rapport au solde",
+      "Ne peuvent pas être payées pendant les rapports de travail"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Puis-je commencer un nouvel emploi pendant la libération ?",
+     "a": "En règle générale oui, s'il n'y a pas de situation de concurrence. Le nouveau salaire est toutefois imputé sur le salaire de l'ancien employeur."
+    },
+    {
+     "q": "Une personne libérée doit-elle rester joignable ?",
+     "a": "Seulement si la libération est révocable ou si cela a été expressément convenu. En cas de libération irrévocable, la personne ne doit pas se tenir à disposition."
+    },
+    {
+     "q": "Les heures supplémentaires sont-elles perdues en cas de libération ?",
+     "a": "Elles sont également réputées compensées si la libération est assez longue pour les réduire."
+    }
+   ],
+   "_src": "54c4f3ab9b12"
+  },
+  "unterschied-temporaer-festanstellung": {
+   "title": "Emploi temporaire ou fixe : la différence",
+   "short": "Temporaire vs fixe",
+   "seo_title": "Emploi temporaire vs fixe : les différences",
+   "description": "Travail temporaire (location de services) et emploi fixe comparés : partenaire contractuel, délais de congé, CCT location de services, assurances sociales et instructions.",
+   "intro": "Le travail temporaire crée une relation triangulaire : on est employé par le bailleur de services, mais on travaille dans l'entreprise locataire. Cela a des conséquences pour le licenciement, le salaire et les compétences.",
+   "sections": [
+    {
+     "h": "Pour qui le travail temporaire convient",
+     "p": "Pour les entreprises qui doivent absorber des pics, des projets ou des absences, et pour les personnes en recherche d'emploi comme porte d'entrée ou passerelle vers un emploi fixe. De nombreuses missions temporaires débouchent ultérieurement sur un engagement par l'entreprise locataire."
+    },
+    {
+     "h": "Pour aller plus loin",
+     "items": [
+      {
+       "t": "Toutes les différences en un coup d'œil",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Emploi temporaire (location de services)",
+     "Emploi fixe"
+    ],
+    "rows": [
+     [
+      "Employeur",
+      "Bailleur de services, mission chez l'entreprise cliente",
+      "L'entreprise elle-même"
+     ],
+     [
+      "Base légale",
+      "Loi sur le service de l'emploi (LSE) et CO, CCT location de services",
+      "CO, éventuellement CCT de branche"
+     ],
+     [
+      "Délais de congé",
+      "Réduits les 6 premiers mois : au moins 2 jours les 3 premiers mois, au moins 7 jours du 4e au 6e mois",
+      "Selon le CO ou le contrat, en règle générale 1 à 3 mois"
+     ],
+     [
+      "Instructions",
+      "Au quotidien par l'entreprise locataire",
+      "Par l'employeur"
+     ],
+     [
+      "Salaire et assurances sociales",
+      "Versés et décomptés par le bailleur",
+      "Versés et décomptés par l'employeur"
+     ],
+     [
+      "Engagement",
+      "L'entreprise locataire peut engager ; frais de placement admis seulement dans des limites étroites",
+      "–"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Qui est compétent pour le certificat de travail en cas de travail temporaire ?",
+     "a": "Le bailleur de services en tant qu'employeur. Il demande en règle générale une appréciation à l'entreprise locataire."
+    },
+    {
+     "q": "La CCT de l'entreprise locataire s'applique-t-elle aux travailleurs temporaires ?",
+     "a": "Pour le salaire et la durée du travail, les dispositions d'une CCT de force obligatoire de l'entreprise locataire s'appliquent ; pour le reste, la CCT location de services s'applique."
+    },
+    {
+     "q": "Le bailleur peut-il exiger des frais si l'entreprise locataire engage la personne à titre fixe ?",
+     "a": "Seulement dans les limites étroites fixées par la LSE et son ordonnance, notamment en fonction de la durée de la mission."
+    }
+   ],
+   "_src": "6caf608ff58e"
   }
  }
 }
