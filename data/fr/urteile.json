@@ -243,6 +243,221 @@
    "kern": "Si une personne est absente pendant le temps d'essai pour cause de maladie, d'accident ou de service obligatoire, le temps d'essai est prolongé en conséquence (art. 335b al. 3 CO). Le Tribunal fédéral a précisé que la prolongation est calculée d'après les jours de travail perdus.",
    "praxis": "Enregistrer précisément les absences pendant le temps d'essai et calculer la nouvelle fin du temps d'essai avant de licencier avec le délai court du temps d'essai.",
    "_src": "e672b5ffbd9a"
+  },
+  "BGE 134 III 354": {
+   "thema": "Temps d'essai, délais et réception",
+   "titel": "Délai de congé prolongé : calcul rétroactif depuis le terme",
+   "kern": "Si le délai de congé est interrompu par une période de protection, on le calcule rétroactivement à partir de la fin prévue des rapports de travail. Les jours du délai de congé qui n'ont pas couru en raison de la période de protection sont ajoutés à la fin, puis la fin est reportée au prochain terme.",
+   "praxis": "En cas de maladie pendant le délai de congé, déterminer la nouvelle date de départ selon la méthode du calcul rétroactif, par exemple avec le calculateur de délai de congé.",
+   "seo": "Calculer le délai de congé prolongé",
+   "_src": "272ef4181df0"
+  },
+  "BGE 137 III 208": {
+   "thema": "Temps d'essai, délais et réception",
+   "titel": "Quand un licenciement est-il reçu",
+   "kern": "Un licenciement prend effet dès qu'il entre dans la sphère d'influence de la destinataire et que celle-ci peut, selon le cours ordinaire des choses, en prendre connaissance. La prise de connaissance effective n'est pas déterminante.",
+   "praxis": "Notifier les licenciements de manière à pouvoir prouver leur réception et prévoir suffisamment de temps jusqu'à la fin du mois.",
+   "_src": "1c9e83126d43"
+  },
+  "BGE 129 III 171": {
+   "thema": "Temps de travail, vacances et libération",
+   "titel": "Heures supplémentaires des cadres",
+   "kern": "Les cadres pour lesquels aucune durée de travail déterminée n'a été convenue n'ont droit qu'exceptionnellement à une rémunération des heures supplémentaires : lorsque des tâches supplémentaires dépassant le contrat leur sont confiées ou lorsque l'ensemble du personnel effectue des heures supplémentaires importantes pendant une période prolongée.",
+   "praxis": "Régler clairement dans les contrats de cadres si une durée de travail s'applique et si le travail supplémentaire est compensé par le salaire (par écrit).",
+   "_src": "9e4cf4e93f5f"
+  },
+  "BGE 126 III 337": {
+   "thema": "Temps de travail, vacances et libération",
+   "titel": "Qui est cadre supérieur ?",
+   "kern": "La notion de cadre supérieur, à qui la loi sur le travail ne s'applique pas, doit être interprétée restrictivement. La collaboratrice dirigeante d'une agence de publicité n'a pas été considérée comme cadre supérieure, bien qu'elle fasse partie de la direction élargie. Le titre et l'organigramme seuls ne sont pas décisifs, c'est le pouvoir de prendre des décisions importantes qui compte.",
+   "praxis": "Ne pas supposer hâtivement que les cadres sont exclus de la loi sur le travail. En cas de doute, enregistrer le temps de travail et le travail supplémentaire.",
+   "_src": "4d198527ec2e"
+  },
+  "BGE 116 II 69": {
+   "thema": "Temps de travail, vacances et libération",
+   "titel": "Les règles de la CCT sur les heures supplémentaires priment",
+   "kern": "Si une convention collective de travail règle la rémunération des heures supplémentaires, l'employeur et le travailleur ne peuvent pas valablement convenir de conditions moins favorables.",
+   "praxis": "Dans les entreprises soumises à une CCT, reprendre les règles de la CCT sur les heures supplémentaires dans les contrats et règlements au lieu de prévoir des solutions propres.",
+   "_src": "cd708a7d8e41"
+  },
+  "BGE 123 III 84": {
+   "thema": "Temps de travail, vacances et libération",
+   "titel": "Compenser les heures supplémentaires seulement avec accord",
+   "kern": "Les heures supplémentaires ne peuvent être compensées par du temps libre que si l'employeur et le travailleur sont d'accord, y compris sur le moment. Sans accord, elles doivent en principe être payées.",
+   "praxis": "Convenir par écrit de la compensation des heures supplémentaires, avec la période. En cas de libération de l'obligation de travailler, obtenir expressément l'accord pour la compensation.",
+   "_src": "63d63fa448f6"
+  },
+  "BGer 4A_381/2020": {
+   "thema": "Temps de travail, vacances et libération",
+   "titel": "Vacances et heures supplémentaires pendant le délai de congé",
+   "kern": "Pendant le délai de congé, les heures supplémentaires ne peuvent en principe être compensées par du temps libre qu'avec l'accord de la travailleuse. Les vacances ne peuvent être considérées comme prises que partiellement pendant une libération, car celle-ci sert aussi à la recherche d'emploi.",
+   "praxis": "En cas de libération, indiquer expressément si et dans quelle mesure les vacances et heures supplémentaires sont considérées comme compensées, et obtenir l'accord pour les heures supplémentaires.",
+   "_src": "3efaa449e6c2"
+  },
+  "BGE 129 III 493": {
+   "thema": "Temps de travail, vacances et libération",
+   "titel": "« Salaire de vacances compris » seulement exceptionnellement",
+   "kern": "Pendant les rapports de travail, les vacances ne peuvent pas être compensées en argent. Exceptionnellement, le salaire afférent aux vacances peut être payé avec le salaire courant si l'activité est irrégulière et que la part de salaire de vacances figure dans le contrat et sur chaque décompte de salaire en montant ou en pourcentage. Qui réclame à la fin le salaire de vacances n'agit pas de manière abusive.",
+   "praxis": "Pour le salaire horaire, indiquer séparément le supplément pour vacances dans le contrat et sur chaque décompte. En cas de travail régulier, accorder effectivement les vacances au lieu de les payer.",
+   "_src": "8f19846302d5"
+  },
+  "BGer 4A_533/2018": {
+   "thema": "Salaire, bonus et frais",
+   "titel": "Télétravail : indemnité pour la pièce de travail privée",
+   "kern": "Si l'employeur ne met pas à disposition un poste de travail approprié, il doit verser une indemnité pour l'utilisation d'une pièce privée comme bureau. Cela vaut même si la pièce n'a pas été louée spécialement à cet effet. Dans le cas d'espèce, 150 francs par mois ont été alloués.",
+   "praxis": "En cas de télétravail ordonné, prévoir un forfait. En cas de télétravail volontaire, consigner qu'un poste de travail est disponible au bureau.",
+   "seo": "Télétravail : indemnité pour la pièce de travail",
+   "_src": "64cfc377a37c"
+  },
+  "BGE 130 III 353": {
+   "thema": "Prohibition de concurrence et devoir de fidélité",
+   "titel": "Interdiction de débauchage et caducité de la prohibition de concurrence",
+   "kern": "Une interdiction de débaucher des clients est soumise aux mêmes règles qu'une prohibition de concurrence. La prohibition de concurrence cesse si l'employeur licencie sans motif justifié. Un motif justifié ne doit pas nécessairement être une violation du contrat ; la raison effective de la fin des rapports de travail est déterminante.",
+   "praxis": "Avant un licenciement par l'employeur, vérifier s'il existe une prohibition de concurrence et si elle tombe du fait du licenciement. Documenter les motifs du licenciement.",
+   "_src": "eaea98910c89"
+  },
+  "BGE 101 II 69": {
+   "thema": "Certificat de travail",
+   "titel": "Mentions négatives dans le certificat et responsabilité",
+   "kern": "Les mentions négatives dans le certificat de travail sont admissibles si elles sont véridiques et importantes pour les rapports de travail. Qui établit un certificat enjolivé peut répondre envers le nouvel employeur : dans le cas d'un détournement passé sous silence, le président du conseil d'administration qui avait signé le certificat a répondu aux côtés de l'employeuse.",
+   "praxis": "Rédiger des certificats véridiques. Ne pas taire des manquements graves qui sont importants pour l'appréciation globale.",
+   "_src": "5218a019f1fe"
+  },
+  "BGE 137 III 162": {
+   "thema": "Licenciement collectif",
+   "titel": "Licenciement collectif : ce qu'exige la consultation",
+   "kern": "Lors de la consultation précédant un licenciement collectif, l'employeur doit fournir les renseignements utiles. Les travailleurs peuvent formuler des propositions, que l'employeur doit examiner sérieusement, mais il n'est pas tenu de les mettre en œuvre.",
+   "praxis": "Dans la procédure de consultation, fournir par écrit toutes les informations nécessaires et répondre de manière motivée à chaque proposition du personnel.",
+   "_src": "65e2f8f888dd"
+  },
+  "BGE 149 III 98": {
+   "thema": "Licenciement collectif",
+   "titel": "Licenciement collectif : ce qui compte comme entreprise",
+   "kern": "Le Tribunal fédéral a précisé ce qui constitue une entreprise au sens de l'art. 335d CO. Il en dépend si les seuils d'un licenciement collectif sont atteints, car ceux-ci sont calculés par établissement et non pour l'ensemble de la société.",
+   "praxis": "En cas de suppression de postes sur plusieurs sites, examiner séparément pour chaque établissement si les seuils sont atteints.",
+   "_src": "de5408cf1517"
+  },
+  "OGer ZH LA200039": {
+   "gericht": "Tribunal supérieur de Zurich",
+   "thema": "Licenciement et protection contre le licenciement",
+   "titel": "Opposition au licenciement abusif seulement par écrit",
+   "kern": "Qui veut une indemnité pour licenciement abusif doit former opposition par écrit au plus tard jusqu'à la fin du délai de congé. Une simple déclaration orale de désaccord avec le licenciement ne suffit pas. Dans le cas d'espèce, le droit était donc périmé, sans que le tribunal ait dû examiner si le licenciement était abusif.",
+   "praxis": "Ne pas traiter les objections orales contre un licenciement comme une opposition, mais les documenter. En cas de licenciement pendant le temps d'essai, noter que le délai d'opposition est d'autant plus court.",
+   "seo": "Opposition au licenciement seulement par écrit",
+   "_src": "bdacea7e1c33"
+  },
+  "OGer AG ZOR.2024.18": {
+   "gericht": "Tribunal supérieur d'Argovie",
+   "thema": "Licenciement immédiat",
+   "titel": "Licenciement immédiat dans des rapports de travail déjà résiliés",
+   "kern": "Le Tribunal supérieur a jugé un licenciement immédiat prononcé après un licenciement ordinaire. Sans manquement particulièrement grave et sans avertissement concret préalable ou autres mesures, il n'y avait pas de juste motif.",
+   "praxis": "Ne pas utiliser un licenciement immédiat pour écourter des rapports de travail qui prennent de toute façon fin. En cas de manquements moins graves, avertir d'abord par écrit.",
+   "seo": "Licenciement immédiat pendant le délai de congé",
+   "_src": "082b5041eb15"
+  },
+  "OGer AR ERV 22 38": {
+   "gericht": "Tribunal supérieur d'Appenzell Rhodes-Extérieures",
+   "thema": "Périodes de protection, maladie et grossesse",
+   "titel": "Incapacité liée au poste et indemnités journalières maladie",
+   "kern": "Le Tribunal supérieur a retenu que le droit au salaire selon l'art. 324a CO existe aussi en cas d'incapacité de travail uniquement liée au poste, et a traité celle-ci comme un risque assuré de l'assurance indemnités journalières maladie. Contrairement à la période de protection, il importe donc peu que la personne puisse travailler ailleurs. Le Tribunal supérieur de Berne est parvenu en 2021 à un résultat similaire lorsqu'une limitation de santé en est la cause.",
+   "praxis": "En cas d'incapacité de travail liée au poste, poursuivre le paiement du salaire et annoncer le cas à l'assurance indemnités journalières maladie. Pour le licenciement, aucune période de protection ne s'applique en revanche.",
+   "seo": "Incapacité de travail liée au poste",
+   "_src": "d6621f6ed44c"
+  },
+  "KGer BL 810 20 27": {
+   "gericht": "Tribunal cantonal de Bâle-Campagne",
+   "thema": "Certificat de travail",
+   "titel": "Le certificat intermédiaire ne lie pas mot pour mot, pas de codage caché",
+   "kern": "On ne peut pas déduire des formulations de certificats intermédiaires un droit aux mêmes formulations dans le certificat final. Le tribunal n'a vu dans le membre de phrase contesté ni codage inadmissible ni silence qualifié.",
+   "praxis": "Garder le certificat intermédiaire et le certificat final cohérents sur le fond, pouvoir motiver les écarts et renoncer aux formulations ambiguës.",
+   "seo": "Le certificat intermédiaire ne lie pas mot pour mot",
+   "_src": "0904c197ceba"
+  },
+  "KGer NE CDP.2024.36": {
+   "gericht": "Tribunal cantonal de Neuchâtel",
+   "thema": "Temps de travail, vacances et libération",
+   "titel": "Badger pour aller aux toilettes",
+   "kern": "Le Tribunal cantonal neuchâtelois a donné raison à une entreprise horlogère qui faisait badger ses employés pour les pauses toilettes. La notion de pause ne serait pas clairement définie dans la loi, et celle-ci n'interdit pas expressément une telle réglementation. Le tribunal a toutefois signalé de possibles problèmes au regard de l'interdiction de discrimination entre les sexes. La décision est controversée et fait l'objet d'un débat politique.",
+   "praxis": "Plutôt renoncer à une telle réglementation : elle est controversée, pèse sur le climat de travail et peut avoir un effet discriminatoire. Régler clairement les pauses et l'enregistrement du temps dans le règlement.",
+   "_src": "db76fe1b5d0b"
+  },
+  "AGer ZH AN230056": {
+   "gericht": "Tribunal du travail de Zurich",
+   "thema": "Temps de travail, vacances et libération",
+   "titel": "Des soldes Excel transmis aux RH valent travail supplémentaire approuvé",
+   "kern": "Un responsable informatique qui dirigeait directement cinq des 500 collaborateurs n'a pas été considéré comme cadre supérieur. Comme il envoyait chaque année à l'administration RH un aperçu de ses soldes horaires tiré d'un tableau Excel tenu avec l'accord de l'employeuse, celle-ci avait connaissance du travail supplémentaire. Les heures ont donc été considérées comme approuvées.",
+   "praxis": "Ne pas simplement classer les soldes horaires annoncés : qui les reçoit sans contester risque d'approuver le travail supplémentaire. Autoriser ou refuser activement les heures supplémentaires.",
+   "seo": "Des soldes Excel valent travail supplémentaire approuvé",
+   "_src": "5510b2c7c91a"
+  },
+  "OGer SO ZKBER.2016.71": {
+   "gericht": "Tribunal supérieur de Soleure",
+   "thema": "Licenciement immédiat",
+   "titel": "Enregistrement secret d'un entretien avec un collaborateur",
+   "kern": "Un travailleur avait enregistré secrètement un entretien, ce que l'employeur n'a découvert que plus tard. Au vu des circonstances du cas, le Tribunal supérieur a nié que l'enregistrement illicite constituait un juste motif de licenciement immédiat.",
+   "praxis": "Ne pas considérer automatiquement les enregistrements secrets comme motif de renvoi immédiat. Examiner le cas d'espèce et, en cas de doute, licencier de manière ordinaire ou avertir.",
+   "seo": "Enregistrement secret d'un entretien",
+   "_src": "0e9526aca33e"
+  },
+  "OGer ZH LA180031": {
+   "gericht": "Tribunal supérieur de Zurich",
+   "thema": "Licenciement immédiat",
+   "titel": "Licenciement immédiat fondé sur des captures d'écran obtenues secrètement",
+   "kern": "L'employeuse fondait un licenciement immédiat sur des captures d'écran obtenues illégalement. Les tribunaux zurichois ont nié que cela justifiait le licenciement immédiat.",
+   "praxis": "Ne recueillir les preuves d'un comportement fautif que par des moyens licites. Des données obtenues illicitement peuvent être sans valeur devant le tribunal et faire tomber le licenciement.",
+   "seo": "Licenciement pour captures d'écran secrètes",
+   "_src": "7f4784663d29"
+  },
+  "AppGer BS ZB.2025.41": {
+   "gericht": "Cour d'appel de Bâle-Ville",
+   "thema": "Licenciement et protection contre le licenciement",
+   "titel": "Opposition au licenciement : allégation tardive",
+   "kern": "Un travailleur réclamait une indemnité pour licenciement abusif. Ce n'est qu'en appel qu'il a allégué avoir formé opposition oralement lors de l'audience de conciliation. La Cour d'appel a rejeté l'appel : l'allégation était tardive.",
+   "praxis": "Classer soigneusement les oppositions aux licenciements. Qui se prévaut d'une absence d'opposition doit le faire valoir clairement et le prouver dès la première procédure.",
+   "seo": "Opposition au licenciement trop tardive",
+   "_src": "97018d634a4e"
+  },
+  "OGer BE ZK 18 152": {
+   "gericht": "Tribunal supérieur de Berne",
+   "thema": "Protection de la personnalité et surveillance",
+   "titel": "Congé-représailles après une plainte pour discrimination",
+   "kern": "Selon la loi sur l'égalité, un licenciement est annulable s'il fait suite, sans motif justifié, à une réclamation interne pour discrimination (art. 10 LEg). Un lien de causalité est requis. L'employeur ne peut renverser la présomption qu'avec un motif justifié. Dans le cas d'un hôpital, le Tribunal supérieur a admis un congé-représailles.",
+   "praxis": "Après une plainte pour discrimination, faire preuve d'une retenue particulière en matière de licenciement et établir chaque motif de licenciement de manière indépendante et écrite.",
+   "seo": "Congé-représailles après plainte pour discrimination",
+   "_src": "cdf3892481f2"
+  },
+  "KGer SG BZ.2006.90": {
+   "gericht": "Tribunal cantonal de Saint-Gall",
+   "thema": "Temps de travail, vacances et libération",
+   "titel": "Prise des vacances pendant la libération",
+   "kern": "On peut exiger de la personne libérée de l'obligation de travailler qui ne cherche pas de nouvel emploi qu'elle prenne ses vacances encore ouvertes pendant la libération. L'arrêt se prononce aussi sur la délimitation entre bonus et salaire.",
+   "praxis": "En cas de libération, clarifier et consigner si la personne cherche un nouvel emploi, et ordonner expressément l'imputation des vacances.",
+   "_src": "88de916b239c"
+  },
+  "KGer SG BZ.2005.99": {
+   "gericht": "Tribunal cantonal de Saint-Gall",
+   "thema": "Temps de travail, vacances et libération",
+   "titel": "Les heures supplémentaires connues doivent être rémunérées",
+   "kern": "Les heures supplémentaires connues ou qui auraient dû être connues de l'employeur doivent être rémunérées, même si elles n'ont pas été expressément ordonnées. Le Tribunal fédéral a confirmé l'arrêt (4C.20/2007).",
+   "praxis": "Ne pas laisser courir tacitement les heures supplémentaires : qui les connaît et n'intervient pas doit les payer. Piloter activement le travail supplémentaire.",
+   "_src": "f9519e417aad"
+  },
+  "KGer SG BO.2014.32": {
+   "gericht": "Tribunal cantonal de Saint-Gall",
+   "thema": "Prohibition de concurrence et devoir de fidélité",
+   "titel": "La prohibition de concurrence tombe avec le licenciement par l'employeur",
+   "kern": "Le Tribunal cantonal a admis la caducité d'une prohibition de concurrence post-contractuelle selon l'art. 340c CO. Un motif justifié ne doit pas nécessairement être une violation du contrat ; la raison effective de la fin des rapports de travail est déterminante.",
+   "praxis": "Avant un licenciement par l'employeur, vérifier s'il existe une prohibition de concurrence et documenter le motif du licenciement si l'interdiction doit continuer à s'appliquer.",
+   "seo": "Prohibition de concurrence après licenciement par l'employeur",
+   "_src": "e74a19149c18"
+  },
+  "KGer LU 1B 24 50": {
+   "gericht": "Tribunal cantonal de Lucerne",
+   "thema": "Périodes de protection, maladie et grossesse",
+   "titel": "Maintien du salaire en cas de dépendance à l'alcool",
+   "kern": "Un collaborateur alcoolique a été admis en traitement stationnaire de sa dépendance et ne pouvait donc pas travailler. Le Tribunal cantonal a admis le droit au maintien du salaire, l'empêchement de travailler étant dû à la maladie. Le Tribunal fédéral a confirmé la décision (4A_221/2025).",
+   "praxis": "Traiter les addictions comme les autres maladies : examiner le maintien du salaire, informer l'assurance indemnités journalières maladie et offrir un soutien.",
+   "_src": "d12c04072855"
   }
  }
 }
