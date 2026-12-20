@@ -69,6 +69,24 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-quellensteuertarife-2027-lohnlauf-januar@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Barèmes de l'impôt à la source 2027 : Zurich et Thurgovie sont l
+ à\, trois cantons manquent\, ce que les RH doivent faire avant le salaire
+  de janvier
+DESCRIPTION:L'AFC a mis en ligne les barèmes de l'impôt à la source 2027
+  de 23 cantons\, depuis le 16 décembre aussi Zurich et Thurgovie. Bâle-C
+ ampagne\, Saint-Gall et Schwyz manquent encore. Nouveauté : quatre codes 
+ de barème au Tessin. Une check-list pour le premier traitement des salair
+ es de la nouvelle année.\n\nhttps://hr-radar.ch/artikel/quellensteuertari
+ fe-2027-lohnlauf-januar.html
+URL:https://hr-radar.ch/artikel/quellensteuertarife-2027-lohnlauf-januar.ht
+ ml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-gav-zustellung-2027-allgemeinverbindlich-kuriere-lieferdienste@hr-rad
  ar.ch
 DTSTAMP:20261219T060000Z
