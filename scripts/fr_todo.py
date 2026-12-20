@@ -5,6 +5,8 @@ Aufruf: python3 scripts/fr_todo.py <articles|themen|urteile|praxisfragen> [anzah
 Danach alle Texte in der Datei übersetzen (Schlüssel, Links und Feldnamen unverändert lassen)
 und mit  python3 scripts/fr_merge.py <art> /tmp/todo.json  übernehmen.
 Ohne Anzahl: zeigt nur, wie viele noch fehlen.
+Nur bestimmte Einträge (auch bereits übersetzte, z.B. nach einer Korrektur):
+  python3 scripts/fr_todo.py articles --ids id1,id2 > /tmp/todo.json
 """
 import json
 import os
@@ -43,7 +45,12 @@ def load(p, d=None):
 
 def main():
     kind = sys.argv[1]
-    n = int(sys.argv[2]) if len(sys.argv) > 2 else 0
+    ids = None
+    if "--ids" in sys.argv:  # nur bestimmte Einträge, z.B. --ids neuer-artikel,zweiter-artikel
+        ids = set(sys.argv[sys.argv.index("--ids") + 1].split(","))
+        n = 10 ** 6
+    else:
+        n = int(sys.argv[2]) if len(sys.argv) > 2 else 0
     fn, lst, key, fields, sort = SPEC[kind]
     src = load(os.path.join(ROOT, "data", fn))
     items = src[lst] if isinstance(src, dict) else src
@@ -53,6 +60,8 @@ def main():
     done = (load(os.path.join(ROOT, "data", "fr", tf), {}) or {}).get(tk, {})
     # offen: noch nie übersetzt, oder das deutsche Original hat sich seither geändert (neu: zuerst)
     todo = [x for x in items if x.get(key) not in done or done[x[key]].get("_src") not in (None, src_hash(kind, x))]
+    if ids is not None:
+        todo = [x for x in items if x.get(key) in ids]
     if sort:
         todo.sort(key=lambda x: x.get(sort, ""), reverse=True)
     if not n:
