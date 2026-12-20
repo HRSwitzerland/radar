@@ -1643,6 +1643,99 @@
     }
    ],
    "_src": "331220fc94e8"
+  },
+  "8c-446-2026-arztzeugnis-rueckwirkend": {
+   "title": "TF 8C_446/2026 : un certificat médical modifié après coup perd sa force probante",
+   "seo_title": "TF 8C_446/2026 : certificat médical modifié rétroactivement",
+   "teaser": "Un médecin avait modifié rétroactivement un certificat deux mois plus tard afin que son patient reçoive des indemnités de chômage. Le Tribunal fédéral ne l'admet pas : sans nouveau constat médical, c'est le premier certificat qui compte.",
+   "summary": "Le Tribunal fédéral a écarté un certificat médical modifié rétroactivement environ deux mois après la fin du traitement, après que la caisse de chômage avait refusé des prestations. Si la capacité de travail est adaptée non pas en raison d'une amélioration ou d'une nouvelle constatation, mais pour atteindre un résultat en droit des assurances, l'attestation perd sa fonction de moyen de preuve objectif. Le tribunal retient en outre qu'un essai de travail thérapeutique n'est pas une capacité de travail. Pour les RH, l'arrêt confirme que les certificats médicaux peuvent aussi être appréciés de manière critique.",
+   "takeaways": [
+    "Ne pas reprendre sans examen des certificats médicaux établis rétroactivement ou modifiés après coup, mais demander le motif médical de la modification et clarifier les doutes par le médecin-conseil.",
+    "Lors de réinsertions, préciser clairement s'il s'agit d'un essai de travail thérapeutique ou d'une capacité de travail partielle attestée ; cela a des conséquences sur le salaire, les indemnités journalières et le taux d'occupation.",
+    "Documenter proprement les contradictions entre le certificat et les propres déclarations des collaborateurs (p. ex. annonces, formulaires d'absence) ; elles peuvent affaiblir de manière décisive la force probante d'une attestation.",
+    "Rappeler aux collaborateurs dont les indemnités journalières maladie arrivent à échéance de s'inscrire à l'ORP et à l'AI ; l'assurance-chômage n'avance les prestations que s'il n'y a pas d'inaptitude au placement manifeste."
+   ],
+   "sections": [
+    {
+     "h": "Le cas",
+     "p": "Un homme a perdu son emploi fin janvier 2024 après une absence de plusieurs mois pour cause de maladie et s'est inscrit à l'ORP. Au printemps 2024, il a séjourné plusieurs semaines dans une clinique ; la durée des prestations de son assurance d'indemnités journalières maladie a expiré pendant cette période. Le médecin traitant lui a attesté une incapacité de travail totale jusqu'à mi-juin 2024 et a jugé possible pour cette période uniquement un essai de travail thérapeutique de 20 à 25 %. La caisse de chômage a donc nié l'aptitude au placement pour la première quinzaine de juin. Ce n'est qu'ensuite que l'homme est retourné chez le médecin, qui a établi en août 2024 un certificat modifié : la capacité de travail de 20 % devait désormais s'appliquer dès le 5 juin."
+    },
+    {
+     "h": "Ce que le Tribunal fédéral a décidé",
+     "p": "Le Tribunal cantonal de Bâle-Campagne avait considéré le second certificat comme déterminant, au motif que le médecin connaissait bien le patient. Par arrêt du 18 novembre 2026, le Tribunal fédéral a admis le recours de la caisse de chômage et qualifié cette appréciation des preuves d'arbitraire. Aucun nouveau motif médical n'a jamais été invoqué pour la modification, et l'homme s'était lui-même déclaré plusieurs fois par écrit incapable de travailler jusqu'à mi-juin auprès de l'ORP et de la caisse. Si un médecin adapte après coup la capacité de travail à la demande du patient pour influencer un résultat en droit des assurances, l'attestation perd selon le Tribunal fédéral sa fonction de moyen de preuve objectif. Le premier certificat, établi à la fin du traitement, est resté déterminant."
+    },
+    {
+     "h": "Un essai de travail n'est pas une capacité de travail",
+     "p": "En principe, l'assurance-chômage doit avancer les prestations lorsqu'une personne est inscrite à l'AI et n'est pas manifestement inapte au placement (art. 70 al. 2 let. b LPGA, art. 15 al. 3 OACI). Il s'agit d'éviter des lacunes dans la compensation du revenu, par exemple lorsque les indemnités journalières maladie ont expiré et que l'AI procède encore à des clarifications. N'est toutefois apte au placement que celui qui peut accepter un travail convenable d'au moins 20 % d'un taux normal. Un essai de travail thérapeutique sert précisément à clarifier d'abord la capacité de charge et ne peut, selon le Tribunal fédéral, être assimilé à une capacité de travail sur le premier marché du travail. Qui ne peut faire qu'un tel essai et se déclare lui-même incapable de travailler est considéré comme manifestement inapte au placement."
+    },
+    {
+     "h": "Pourquoi l'arrêt compte pour les employeurs",
+     "p": "La décision concerne l'assurance-chômage, mais les considérations sur la force probante peuvent être transposées au quotidien du travail. En droit du travail aussi, un certificat médical est un moyen de preuve important, mais pas irréfragable : les attestations rétroactives, les modifications sans nouveau constat ou les contradictions avec le propre comportement des collaborateurs l'affaiblissent. L'arrêt montre en même temps l'importance de formulations claires, par exemple la distinction entre incapacité de travail, capacité de travail partielle et essai de travail dans le cadre d'une réinsertion. Pour les RH, il vaut donc la peine de demander, en cas de certificats partiels, ce qui est exactement attesté, et de faire clarifier les doutes par un médecin-conseil plutôt que de décider seul."
+    }
+   ],
+   "_src": "09c5bbe654b2"
+  },
+  "obergericht-zh-la250008-arbeitnehmerhaftung-kyc": {
+   "title": "Responsabilité du travailleur selon l'art. 321e CO : un conseiller doit rembourser une pénalité de compliance de CHF 70'000",
+   "seo_title": "Responsabilité du travailleur : CHF 70'000 pour une fausse confirmation KYC",
+   "teaser": "Un conseiller clientèle avait confirmé avoir vu des passeports originaux, ce qui était faux. La pénalité infligée à la banque dépositaire a fini par lui être imputée. En même temps, l'employeur a échoué avec son licenciement immédiat et une prétention de plus de CHF 700'000 pour détournement de clientèle.",
+   "summary": "Le Tribunal supérieur de Zurich a condamné un employé d'un gérant de fortune à rembourser CHF 70'000 à son employeur : c'est le montant que l'employeur a dû rembourser à la banque dépositaire pour une peine conventionnelle due à une identification lacunaire des clients. Le conseiller avait faussement confirmé sur des copies de passeports avoir vu les originaux, ce que le tribunal a qualifié d'intentionnel. Le licenciement immédiat était en revanche injustifié, car l'employeur n'a pas pu prouver concrètement le détournement allégué de 38 clients. L'arrêt du 29 juin 2026 peut être porté devant le Tribunal fédéral.",
+   "takeaways": [
+    "La responsabilité du travailleur selon l'art. 321e CO n'est pas un tigre de papier. En cas de violations intentionnelles d'obligations de compliance, même des coûts consécutifs élevés comme des peines conventionnelles peuvent être reportés sur les collaborateurs.",
+    "Assortir les décomptes finaux lors des départs d'une réserve pour les prétentions encore inconnues ou en cours, en particulier lorsque des enquêtes internes ou des procédures de surveillance sont pendantes.",
+    "Prouver concrètement les reproches comme le détournement de clientèle avant un licenciement immédiat (qui, quand, comment). Les coïncidences temporelles et les clients partis ne suffisent pas à eux seuls devant le tribunal.",
+    "Régler par écrit et sans ambiguïté les rémunérations variables comme les participations au chiffre d'affaires ; des e-mails avec des exemples de calcul deviennent vite un point litigieux."
+   ],
+   "sections": [
+    {
+     "h": "Le cas",
+     "p": "Un couple travaillait chez un gérant de fortune indépendant à Zurich, lui comme Senior Relationship Manager, elle comme Managing Director. En mai 2022, tous deux ont démissionné de manière ordinaire. Quelques jours plus tard, l'employeur a licencié l'homme avec effet immédiat et lui a reproché des erreurs dans l'identification des clients ainsi que le détournement de clients. Devant le tribunal, l'employeur a réclamé aux deux ensemble environ CHF 700'000 de dommages-intérêts, au motif que 38 clients les auraient suivis. En février 2025, le Tribunal du travail de Zurich a largement statué contre l'employeur, mais lui a alloué CHF 70'000 contre l'homme. Le Tribunal supérieur a confirmé ce jugement le 29 juin 2026, à un point secondaire près."
+    },
+    {
+     "h": "Une fausse confirmation coûte CHF 70'000",
+     "p": "Pour quatre clients, le conseiller avait signé sur des copies de passeports à l'intention de la banque dépositaire qu'il avait examiné les originaux, parfois avec lieu et date, alors qu'il ne les avait jamais vus. La Commission de surveillance selon la Convention relative à l'obligation de diligence des banques (CDB) a infligé pour cela à la banque en mars 2023 une peine conventionnelle de CHF 60'000 et des frais de procédure de CHF 10'000. La banque a réclamé le montant sur la base d'une clause d'indemnisation dans le contrat avec le gérant de fortune, et celui-ci s'est retourné contre le conseiller. Selon l'art. 321e CO, le travailleur répond du dommage qu'il cause intentionnellement ou par négligence ; le tribunal a ici admis l'intention et nié une faute concomitante de la banque ou de l'employeur, qui pouvaient se fier aux confirmations. Important : le dommage est survenu dès la prétention de la banque, même si l'employeur ne l'avait pas encore payée environ un an et demi plus tard, et une comptabilisation n'était pas une condition."
+    },
+    {
+     "h": "Pas de renonciation par un paiement final sans réserve",
+     "p": "Le conseiller faisait valoir que l'employeur avait renoncé à d'autres prétentions en versant sans réserve le dernier salaire. Selon la jurisprudence, une telle renonciation tacite (art. 115 CO) est possible lorsqu'un employeur ne fait pas valoir des prétentions connues jusqu'à la fin des rapports de travail. Ici, la pénalité de la banque n'était cependant pas encore prévisible lors du décompte final de mai 2022. Qui a connaissance d'une violation d'obligation ne connaît pas encore le dommage qui en résulte. La renonciation a donc échoué, d'autant que le travailleur aurait dû la prouver."
+    },
+    {
+     "h": "Détournement allégué, mais non prouvé",
+     "p": "L'employeur a complètement échoué avec la prétention bien plus importante pour détournement de clientèle. Il n'a pas pu exposer concrètement quand, par qui et comment les 38 clients auraient été détournés, et a surtout déduit un détournement de l'accumulation temporelle des résiliations ; les tribunaux ont parlé de spéculation. Que des clients suivent leur conseiller ne viole pas à lui seul le devoir de fidélité selon l'art. 321a CO. Préparer une future activité concurrente est en principe permis, mais pas le démarchage actif pendant les rapports de travail. Le détournement n'étant pas prouvé, le motif du licenciement immédiat est aussi tombé : l'employeur doit payer environ CHF 53'700 brut de salaire de remplacement. Une prétention de la femme à une participation au chiffre d'affaires de CHF 127'481 encore a également échoué, car un e-mail contenant un calcul ne constituait pas une reconnaissance de dette contraignante."
+    }
+   ],
+   "_src": "8abe101d4413"
+  },
+  "lohnunterschied-frauen-maenner-erwerbserfahrung-seco-studie": {
+   "title": "Écart salarial entre femmes et hommes : l'expérience professionnelle explique environ 40 % de l'écart inexpliqué",
+   "seo_title": "Écart salarial femmes-hommes : étude du SECO sur l'expérience",
+   "teaser": "Une nouvelle étude mandatée par le SECO relie pour la première fois des données salariales aux parcours professionnels AVS. Résultat : une grande partie de l'écart salarial jusqu'ici inexpliqué est liée à un nombre inférieur d'années d'activité. Ce que cela signifie pour les analyses salariales dans les entreprises.",
+   "summary": "Des chercheurs de BSS et du KOF ont relié l'enquête sur la structure des salaires 2022 aux comptes AVS individuels et ont ainsi mesuré l'expérience professionnelle effective. Si l'on tient compte des années d'activité en équivalents plein temps, des interruptions et du chômage, l'écart salarial inexpliqué entre femmes et hommes passe dans le modèle de 7,4 à 4,3 %. Les auteurs soulignent que le reste n'est pas non plus une mesure directe de la discrimination et que les désavantages à l'embauche ou lors des promotions ne sont pas saisis. L'étude fournit la base que le Conseil fédéral avait annoncée en 2025 dans son rapport sur les causes des écarts salariaux.",
+   "takeaways": [
+    "Pour l'analyse de l'égalité salariale avec Logib, l'expérience professionnelle potentielle continue de s'appliquer ; l'étude ne change rien à la méthode légale.",
+    "Qui prend en compte l'expérience professionnelle effective dans son système salarial a besoin de règles claires et consignées par écrit, par exemple sur la manière dont les années à temps partiel et les pauses familiales sont comptées.",
+    "Les écarts salariaux ne naissent pas seulement dans le salaire lui-même ; examiner régulièrement aussi les salaires d'entrée, les promotions et les souhaits de taux d'occupation après la reprise.",
+    "Selon les résultats, le soutien à des taux d'occupation plus élevés (p. ex. garde d'enfants, horaires flexibles) agit directement sur l'expérience professionnelle et donc sur les salaires ultérieurs."
+   ],
+   "sections": [
+    {
+     "h": "Ce que l'étude mesure de nouveau",
+     "p": "Jusqu'ici, il manquait dans l'enquête sur la structure des salaires (ESS) de l'Office fédéral de la statistique une grandeur centrale : combien d'années une personne a effectivement exercé une activité lucrative. Les auteurs de BSS Volkswirtschaftliche Beratung et du KOF de l'EPF Zurich ont donc relié l'ESS 2022 aux comptes AVS individuels ainsi qu'à d'autres registres. Pour environ 69 % de la population active, le parcours professionnel peut ainsi être retracé sur jusqu'à 24 ans (1999 à 2022), y compris la perception d'indemnités de chômage. Le taux d'occupation ne figure pas dans les données AVS et a été repris d'enquêtes antérieures ou estimé. Les auteurs ont présenté les résultats le 8 décembre 2026 dans le magazine du SECO « La Vie économique »."
+    },
+    {
+     "h": "Les principaux chiffres",
+     "p": "Dans le modèle standard de l'OFS, l'écart salarial inexpliqué s'élève pour 2022 à 7,4 % dans le groupe étudié (sans les frontaliers et les personnes immigrées depuis 2018). Si l'on ajoute le nombre d'années d'activité, il baisse à 6,7 %, avec les années d'activité en équivalents plein temps à 5,2 % et en incluant les interruptions et le chômage à 4,3 %. En moyenne, les femmes ont exercé une activité lucrative environ une année de moins que les hommes, mais en équivalents plein temps l'écart est de 4,1 ans. Une année d'activité supplémentaire à plein temps apporte aux femmes et aux hommes à peu près la même hausse de salaire, les années récentes comptant davantage. L'effet se manifeste surtout chez les personnes mariées et les parents ; chez les célibataires et les personnes sans enfants, l'expérience professionnelle n'explique presque rien."
+    },
+    {
+     "h": "Mise en perspective : ce que disent les chiffres et ce qu'ils ne disent pas",
+     "p": "Selon l'OFS, les femmes gagnaient en 2024 en moyenne 15,7 % de moins que les hommes sur une base plein temps ; après prise en compte de caractéristiques comme la formation, l'âge et la branche, 6,5 % restaient inexpliqués. Dans son rapport d'août 2025 sur le postulat 22.4500, le Conseil fédéral avait constaté que l'expérience professionnelle effective manque dans l'ESS et avait annoncé une étude exploratoire du SECO. Les représentants des employeurs voient dans les nouveaux chiffres la confirmation que la part inexpliquée n'est pas une mesure de la discrimination. Les auteurs eux-mêmes signalent que le reste de 4,3 % ne vaut pas non plus discrimination mesurée, mais qu'inversement les désavantages à l'embauche, lors des promotions ou de l'attribution des tâches ne sont pas du tout visibles dans de tels modèles. En outre, les interruptions d'activité sont elles-mêmes souvent liées à la répartition du travail familial."
+    },
+    {
+     "h": "Ce que cela signifie pour l'analyse de l'égalité salariale dans l'entreprise",
+     "p": "Pour l'analyse légale de l'égalité salariale selon les art. 13a ss LEg, l'étude ne change rien dans l'immédiat. L'outil d'analyse standard de la Confédération Logib continue de travailler avec l'expérience professionnelle potentielle, calculée comme l'âge moins les années de formation moins six, ainsi qu'avec les années de service dans l'entreprise ; le seuil de tolérance de 5 % reste déterminant. L'étude montre toutefois à quel point l'expérience potentielle peut s'écarter de l'expérience effective en cas de temps partiel et d'interruptions. Pour les employeurs, cela signifie : qui tient compte de l'expérience professionnelle imputable dans son système salarial devrait la saisir de manière compréhensible et neutre du point de vue du genre et pouvoir la justifier, par exemple lors de la reprise après une pause familiale. Le Conseil fédéral veut présenter fin 2027 le rapport sur l'effet de l'obligation d'analyse."
+    }
+   ],
+   "_src": "f90722604305"
   }
  },
  "termine": {
