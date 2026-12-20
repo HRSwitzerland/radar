@@ -508,6 +508,22 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-iv-integrationsreform-lohnbeitraege@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Réforme de l'AI axée sur l'intégration : les cotisations salaria
+ les doivent augmenter de 0\,2 point de pourcentage
+DESCRIPTION:L'AI risque de manquer d'argent. Le Conseil fédéral veut augm
+ enter les cotisations salariales\, charger temporairement davantage les ha
+ uts salaires et intégrer de manière plus ciblée les jeunes malades. La 
+ consultation dure jusqu'au 4 février 2027\, les critiques viennent des de
+ ux côtés.\n\nhttps://hr-radar.ch/artikel/iv-integrationsreform-lohnbeitr
+ aege.html
+URL:https://hr-radar.ch/artikel/iv-integrationsreform-lohnbeitraege.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-d473af8e28d11aa5@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270228
