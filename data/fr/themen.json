@@ -2826,6 +2826,289 @@
     }
    ],
    "_src": "4ac8312fdee6"
+  },
+  "jahreswechsel-checkliste-2027": {
+   "title": "Check-list de fin d'année 2027 pour les RH et le Legal",
+   "short": "Check-list fin d'année 2027",
+   "seo_title": "Fin d'année 2027 : check-list pour les RH et les salaires",
+   "description": "Ce que les RH, la comptabilité salariale et le Legal doivent faire au changement d'année 2026/2027 : nouvelles valeurs AVS et LPP, délais pour le certificat de salaire et la déclaration des salaires, registre de transparence et autres nouveautés 2027.",
+   "intro": "Le changement d'année est la période la plus chargée de l'année pour les RH et les salaires : de nouvelles valeurs doivent être saisies dans le système salarial, les déclarations ont des délais fixes, et 2027 apporte des obligations supplémentaires pour les entreprises. Cette check-list résume ce qu'il faut faire d'ici fin janvier, avec des liens vers les articles de HR Radar.",
+   "checklist": [
+    {
+     "h": "Adapter le système salarial à 2027",
+     "items": [
+      {
+       "t": "Saisir les nouveaux montants limites LPP",
+       "d": "Seuil d'entrée CHF 23'040, déduction de coordination CHF 26'880, montant limite supérieur CHF 92'160 (salaire coordonné au maximum CHF 65'280).",
+       "a": "bvg-grenzbetraege",
+       "th": "sozialversicherungen-lohn"
+      },
+      {
+       "t": "Tenir compte du taux d'intérêt minimal LPP de 2 %",
+       "d": "Le taux d'intérêt minimal sur les avoirs de vieillesse LPP passe de 1,25 à 2 % au 1er janvier 2027.",
+       "a": "bvg-mindestzins"
+      },
+      {
+       "t": "Vérifier les valeurs AVS",
+       "d": "Les rentes augmentent d'environ 1,59 % ; le taux de cotisation AVS/AI/APG reste de 10,6 %.",
+       "a": "ahv-renten-2027",
+       "th": "sozialversicherungen-lohn"
+      },
+      {
+       "t": "Communiquer les maxima du pilier 3a",
+       "d": "Désormais CHF 7'373 avec caisse de pension et CHF 36'864 sans caisse de pension.",
+       "a": "bvg-grenzbetraege"
+      },
+      {
+       "t": "Comparer avec les salaires minimums cantonaux",
+       "d": "Plusieurs cantons adaptent leurs salaires minimums en 2027, par exemple Bâle-Ville à CHF 22.50 de l'heure.",
+       "a": "mindestloehne-2027",
+       "th": "mindestloehne"
+      },
+      {
+       "t": "Mettre en œuvre les négociations salariales",
+       "d": "Communiquer les nouveaux salaires par écrit, adapter les contrats de travail et les données salariales, informer la caisse de pension des nouveaux salaires annuels."
+      }
+     ]
+    },
+    {
+     "h": "Clôture annuelle des salaires (d'ici fin janvier)",
+     "items": [
+      {
+       "t": "Établir et remettre les certificats de salaire",
+       "d": "Habituellement d'ici fin janvier ; les cantons fixent un délai précis. Utiliser le formulaire 11 et le guide actuel de l'administration fiscale.",
+       "th": "lohnausweis"
+      },
+      {
+       "t": "Remettre la déclaration des salaires AVS",
+       "d": "La déclaration annuelle des salaires (AVS/AI/APG, AC, allocations familiales) doit parvenir à la caisse de compensation d'ici le 30 janvier ; à défaut, des intérêts moratoires sont dus."
+      },
+      {
+       "t": "Déclaration des salaires LAA et IJM",
+       "d": "À la Suva d'ici le 31 janvier ; auprès des assureurs privés selon le contrat, souvent aussi fin janvier."
+      },
+      {
+       "t": "Décompter l'impôt à la source",
+       "d": "Décompte annuel et éventuelles corrections selon les délais de chaque canton."
+      },
+      {
+       "t": "Annoncer les frontaliers de France",
+       "d": "Désormais, les jours de télétravail et les données salariales sont annoncés aux administrations fiscales cantonales ; dans le canton de Vaud pour la première fois d'ici le 28 février 2027.",
+       "a": "grenzgaenger-frankreich"
+      }
+     ]
+    },
+    {
+     "h": "Droit du travail et personnel",
+     "items": [
+      {
+       "t": "Vérifier les soldes de vacances et d'heures supplémentaires",
+       "d": "Réduire les soldes élevés ou convenir d'une règle. La limite maximale du travail supplémentaire (170 ou 140 heures) s'applique par année civile.",
+       "th": "ueberstunden-ueberzeit"
+      },
+      {
+       "t": "Respecter l'obligation d'annoncer les postes vacants 2027",
+       "d": "La liste définitive des genres de professions soumis à l'obligation d'annoncer s'applique dès le 1er janvier 2027, désormais notamment pour le personnel de vente du commerce de détail et le personnel de sécurité.",
+       "a": "stellenmeldepflicht-2027-definitive-liste"
+      },
+      {
+       "t": "Chômage partiel : règles dès 2027",
+       "d": "La tolérance pour l'horaire variable disparaît, la durée d'indemnisation prolongée expire fin janvier 2027.",
+       "a": "kurzarbeit-2027"
+      },
+      {
+       "t": "Planifier l'analyse de l'égalité salariale",
+       "d": "Les employeurs dès 100 collaborateurs doivent répéter l'analyse tous les quatre ans, sauf si la première analyse a montré que l'égalité salariale est respectée.",
+       "th": "lohngleichheit"
+      },
+      {
+       "t": "Mettre à jour les règlements",
+       "d": "Vérifier les règlements du personnel, des frais, du télétravail et des véhicules de service au regard des nouvelles valeurs et processus.",
+       "th": "homeoffice"
+      }
+     ]
+    },
+    {
+     "h": "Legal et compliance",
+     "items": [
+      {
+       "t": "Registre de transparence : respecter les délais",
+       "d": "Délais d'annonce échelonnés dès le 1er janvier 2027 (SA avec contrôle ordinaire), puis 1er février, 1er mars et 1er avril 2027.",
+       "a": "transparenzregister-fristen-2027",
+       "th": "transparenzregister"
+      },
+      {
+       "t": "Nouveau droit des brevets",
+       "d": "Dès le 1er janvier 2027, chaque demande de brevet fait l'objet d'une recherche.",
+       "a": "patentrecht-2027"
+      },
+      {
+       "t": "Ordonnance sur les emballages",
+       "d": "Nouvelles obligations pour les fabricants et commerçants dès 2027, d'autres échelonnées jusqu'en 2032.",
+       "a": "verpackungsverordnung-2027"
+      },
+      {
+       "t": "Règlement européen sur les machines",
+       "d": "S'applique dès le 20 janvier 2027 ; sans accord actualisé avec l'UE, des certifications supplémentaires peuvent être nécessaires.",
+       "a": "maschinenverordnung-mra-2027"
+      }
+     ]
+    },
+    {
+     "h": "À surveiller en 2027",
+     "items": [
+      {
+       "t": "Pilier 3a : ordre des bénéficiaires plus flexible",
+       "d": "Dès le 1er juin 2027.",
+       "a": "bvv-anpassungen"
+      },
+      {
+       "t": "Harmonisation des prestations APG pour les parents",
+       "d": "Au 1er juillet 2027.",
+       "a": "eo-angleichung"
+      },
+      {
+       "t": "Réforme de l'intégration AI",
+       "d": "0,2 point de pourcentage de salaire supplémentaire est proposé ; la consultation court jusqu'au 4 février 2027.",
+       "a": "iv-integrationsreform-lohnbeitraege"
+      },
+      {
+       "t": "Votation du 29 novembre 2026",
+       "d": "Notamment sur le financement de la 13e rente AVS par la TVA ; le résultat peut influencer la planification des salaires et des prix.",
+       "a": "abstimmung-ahv-mwst-29-november"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Jusqu'à quand la déclaration des salaires AVS doit-elle être remise ?",
+     "a": "Jusqu'au 30 janvier de l'année suivante à la caisse de compensation. Ensuite, des intérêts moratoires peuvent être dus."
+    },
+    {
+     "q": "Jusqu'à quand les certificats de salaire doivent-ils être remis ?",
+     "a": "L'usage est fin janvier. Le droit fédéral ne fixe pas de délai uniforme ; les prescriptions cantonales font foi."
+    },
+    {
+     "q": "Quelles valeurs LPP s'appliquent dès 2027 ?",
+     "a": "Seuil d'entrée CHF 23'040, déduction de coordination CHF 26'880, montant limite supérieur CHF 92'160 et taux d'intérêt minimal de 2 %."
+    }
+   ],
+   "_src": "a0368fa219f5"
+  },
+  "krankentaggeldversicherung": {
+   "title": "Assurance d'indemnités journalières maladie du point de vue de l'employeur : obligations, équivalence et pièges de responsabilité",
+   "short": "Indemnités journalières maladie",
+   "seo_title": "Assurance IJM : ce que les employeurs doivent savoir",
+   "description": "Quand une assurance d'indemnités journalières maladie remplace le maintien du salaire, où l'employeur engage sa responsabilité et comment les RH harmonisent police, contrat et départ.",
+   "intro": "Pour de nombreux employeurs, une assurance collective d'indemnités journalières maladie est l'instrument le plus important contre le risque financier des longues maladies. Elle n'est pas obligatoire selon la loi, mais ne décharge l'employeur que si elle est correctement conçue. Qui n'harmonise pas police, contrat de travail et règlement du personnel ou n'informe pas les personnes qui partent en répond finalement lui-même. Cette page résume la situation juridique et les points essentiels du point de vue de l'employeur.",
+   "sections": [
+    {
+     "h": "Pas d'obligation, mais souvent la meilleure solution",
+     "p": "Le Code des obligations n'oblige pas les employeurs à conclure une assurance d'indemnités journalières maladie. Sans assurance, le maintien du salaire selon l'art. 324a CO s'applique : trois semaines la première année de service, ensuite plus longtemps selon l'échelle et les années de service, chaque fois à 100 % du salaire. De nombreuses conventions collectives imposent toutefois une solution d'indemnités journalières. Même sans CCT, elle en vaut généralement la peine : l'employeur échange un maintien du salaire difficile à planifier contre une prime calculable, et en cas de longue maladie, l'assurance paie jusqu'à 720 jours au lieu de quelques semaines ou mois. Les assurances collectives d'indemnités journalières sont presque toujours conclues selon la loi sur le contrat d'assurance (LCA) ; l'assurance facultative d'indemnités journalières selon la LAMal joue un rôle mineur en pratique, car elle ne prévoit souvent que de faibles indemnités."
+    },
+    {
+     "h": "Équivalence : quand l'assurance remplace le maintien du salaire",
+     "p": "Une solution d'indemnités journalières ne remplace le maintien légal du salaire que si elle est au moins équivalente pour les collaborateurs et a été convenue par écrit, dans le contrat de travail, le règlement du personnel, un CTT ou une CCT (art. 324a al. 4 CO). Selon une pratique répandue, est considérée comme équivalente : une indemnité de 80 % du salaire pendant 720 jours sur une période de 900 jours, une prime au maximum pour moitié à la charge des collaborateurs, et pendant le délai d'attente l'employeur verse au moins 80 % du salaire. Si la solution est équivalente, l'obligation de l'employeur s'éteint avec ces prestations, même si une échelle aurait donné davantage à court terme dans un cas particulier. Si elle ne l'est pas, le maintien légal du salaire subsiste comme plancher."
+    },
+    {
+     "h": "Délai d'attente et prime : la marge de manœuvre de l'employeur",
+     "p": "Le délai d'attente est le principal levier sur la prime. Un long délai d'attente de 30, 60 ou 90 jours réduit nettement les coûts ; pendant cette période, l'employeur supporte lui-même le risque et paie le salaire selon le contrat, au moins 80 % pour l'équivalence. Pour les PME comptant peu de collaborateurs, un délai d'attente court est souvent plus sûr ; les grands employeurs peuvent supporter davantage de risque eux-mêmes. La prime peut être déduite du salaire jusqu'à la moitié si cela est convenu. Envers l'assureur, l'employeur reste toutefois débiteur de la prime entière : si le contrat est en demeure en raison de primes impayées et que quelqu'un tombe malade pendant la période non couverte, l'employeur répond de l'indemnité journalière perdue."
+    },
+    {
+     "h": "Contrat et police doivent concorder",
+     "p": "L'un des pièges de responsabilité les plus fréquents : le contrat de travail ou le règlement promet davantage que ce que couvre la police, par exemple 90 % au lieu de 80 %, une indemnité dès le premier jour ou une couverture complète malgré une réserve. L'employeur doit alors la différence. Les contrats et règlements devraient donc renvoyer à la police en vigueur plutôt que de fixer eux-mêmes les prestations. Prudence aussi avec les réserves : les assureurs LCA peuvent exclure des maladies préexistantes. Si l'assurance ne paie pas en raison d'une réserve, la solution n'est pas équivalente pour cette personne, et l'employeur doit, selon l'avis dominant, fournir au moins le maintien légal du salaire selon l'échelle. Important en cas de litige : les collaborateurs assurés ont un droit propre contre l'assureur (art. 87 LCA) et peuvent réclamer eux-mêmes l'indemnité en justice."
+    },
+    {
+     "h": "Réduction du dommage : quand l'indemnité prend fin",
+     "p": "Les collaborateurs doivent réduire le dommage autant que possible. Si quelqu'un n'est en incapacité de travail qu'à son poste actuel, par exemple en raison d'un conflit, mais apte au travail dans un autre emploi ou une autre profession, l'assureur peut l'inviter à changer d'emploi ou de profession et cesser ensuite de verser l'indemnité. Il doit cependant accorder un délai transitoire convenable ; la pratique parle de trois à cinq mois. Le Tribunal fédéral a jugé inadmissible une clause des conditions d'assurance qui excluait toute indemnité transitoire en cas de simple changement d'emploi et a confirmé dans le cas concret un délai de deux mois (TF 4A_193/2025). Pour l'employeur, cela signifie qu'il peut utiliser activement le case management et les examens par le médecin-conseil de l'assurance pour clarifier les absences longues et peu claires."
+    },
+    {
+     "h": "Départ : prestations ultérieures et droit de passage",
+     "p": "Pour les assurances LCA, une indemnité déjà en cours continue généralement d'être versée après le départ ; l'étendue et la durée des prestations ultérieures sont réglées par les conditions d'assurance, qui peuvent aussi les limiter dans le temps. Pour l'assurance d'indemnités journalières LAMal, la couverture prend en revanche fin avec le départ. Selon la police, les personnes qui partent ont le droit de passer dans une assurance individuelle, souvent sans nouvel examen de santé et dans un délai de 30 jours à trois mois. Pour l'assurance LAMal, l'assureur informe ; pour l'assurance LCA, l'employeur doit lui-même informer du droit de passage en vertu de son devoir d'assistance. S'il ne le fait pas, il peut répondre de l'indemnité perdue (ainsi le Tribunal fédéral dans l'arrêt 4A_348/2007). Une lettre de départ standardisée est la protection la plus simple."
+    },
+    {
+     "h": "Licenciement et période de protection restent distincts",
+     "p": "L'assurance d'indemnités journalières ne change rien à la protection contre le licenciement. Qui est malade est protégé contre un congé ordinaire pendant les périodes de protection selon l'art. 336c CO, même si l'assurance paie. Inversement, l'employeur peut résilier après l'expiration de la période de protection, bien que l'indemnité continue d'être versée. Les prestations de l'assurance ne sont pas des versements de salaire : les indemnités journalières de l'assurance-maladie ne sont pas soumises aux cotisations AVS, alors que le maintien du salaire par l'employeur pendant le délai d'attente et les compléments facultatifs le sont."
+    }
+   ],
+   "checklist": [
+    {
+     "h": "Bien concevoir l'assurance d'indemnités journalières maladie",
+     "items": [
+      {
+       "t": "Vérifier la CCT",
+       "d": "Clarifier si une convention collective impose une assurance d'indemnités journalières et certaines prestations."
+      },
+      {
+       "t": "Garantir l'équivalence",
+       "d": "80 % pendant 720 jours sur une période de 900 jours, prime au maximum pour moitié à la charge des collaborateurs, salaire pendant le délai d'attente.",
+       "th": "lohnfortzahlung-krankheit"
+      },
+      {
+       "t": "Choisir consciemment le délai d'attente",
+       "d": "Mettre en balance l'économie de prime et le risque supporté soi-même."
+      },
+      {
+       "t": "Harmoniser contrat et règlement",
+       "d": "Renvoyer à la police en vigueur au lieu de fixer soi-même les prestations ; garantir un accord écrit."
+      },
+      {
+       "t": "Payer les primes à temps",
+       "d": "Un retard de paiement peut compromettre la couverture et engager la responsabilité de l'employeur."
+      },
+      {
+       "t": "Garder un œil sur les réserves",
+       "d": "En cas d'exclusions pour certaines personnes, prévoir le maintien du salaire selon l'échelle."
+      },
+      {
+       "t": "Utiliser le case management",
+       "d": "En cas d'absences prolongées, collaborer tôt avec l'assureur et demander des examens par le médecin-conseil.",
+       "th": "arztzeugnis"
+      },
+      {
+       "t": "Gérer proprement les départs",
+       "d": "Informer dans la lettre de départ sur les prestations ultérieures et le droit de passage, en indiquant le délai."
+      },
+      {
+       "t": "Respecter les périodes de protection",
+       "d": "Ne prononcer de licenciement pendant une maladie qu'après l'expiration de la période de protection.",
+       "th": "sperrfristen"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Un employeur doit-il conclure une assurance d'indemnités journalières maladie ?",
+     "a": "Légalement non. Sans assurance, le maintien du salaire selon l'art. 324a CO s'applique. De nombreuses conventions collectives exigent toutefois une assurance d'indemnités journalières, et qui en promet une dans le contrat de travail doit aussi la conclure et la maintenir."
+    },
+    {
+     "q": "Quand l'assurance d'indemnités journalières maladie remplace-t-elle le maintien du salaire ?",
+     "a": "Lorsqu'elle est au moins équivalente et a été convenue par écrit (art. 324a al. 4 CO). Selon une pratique répandue, cela signifie : 80 % du salaire pendant 720 jours sur une période de 900 jours, prime au maximum pour moitié à la charge des collaborateurs et versement d'au moins 80 % du salaire pendant le délai d'attente."
+    },
+    {
+     "q": "Puis-je déduire la prime du salaire ?",
+     "a": "Oui, jusqu'à la moitié si cela est convenu. Envers l'assurance, l'employeur doit néanmoins la prime entière et répond si la couverture tombe en raison de primes impayées."
+    },
+    {
+     "q": "Qu'en est-il si l'assurance ne paie pas en raison d'une réserve ?",
+     "a": "La solution n'est alors pas équivalente pour cette personne. Selon l'avis dominant, l'employeur doit fournir au moins le maintien légal du salaire selon l'échelle applicable."
+    },
+    {
+     "q": "Dois-je informer les personnes qui partent du droit de passage ?",
+     "a": "Pour les assurances LCA oui, en vertu du devoir d'assistance. Si l'information fait défaut et que la personne perd de ce fait une indemnité, l'employeur peut en répondre (TF 4A_348/2007). Pour les assurances LAMal, c'est l'assureur qui informe."
+    },
+    {
+     "q": "Puis-je licencier pendant la perception d'indemnités journalières ?",
+     "a": "Oui, mais seulement après l'expiration de la période de protection selon l'art. 336c CO. Pour les assurances LCA, une indemnité déjà en cours continue d'être versée après le départ selon les conditions d'assurance."
+    },
+    {
+     "q": "Que faire si aucun assureur ne propose d'assurance d'indemnités journalières maladie ?",
+     "a": "Dès le 1er janvier 2027, la convention de libre passage révisée des assureurs s'applique. Qui a été refusé sans faute de sa part par au moins trois assureurs LCA participants peut demander une attribution dès le 4 janvier 2027 ; les entreprises déjà non assurées au 1er janvier 2027, dès le 1er juillet 2027. La couverture de base auprès d'un nouvel assureur comprend un délai d'attente de 30 jours et 80 % de la masse salariale. Jusqu'à la conclusion du contrat, le maintien du salaire selon l'art. 324a CO s'applique."
+    }
+   ],
+   "_src": "7f63fb42da10"
   }
  }
 }
