@@ -396,7 +396,11 @@ def breadcrumb(items):
 
 PUBLISHER_LD = {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL,
                 "logo": {"@type": "ImageObject", "url": SITE_URL + "assets/og/logo.png"},
-                "publishingPrinciples": SITE_URL + "redaktion.html"}
+                "publishingPrinciples": SITE_URL + "redaktion.html",
+                "description": "Unabhängige Plattform für HR und Arbeitsrecht in der Schweiz: News, Bundesgerichtsurteile, Themenseiten, Rechner und Vorlagen für HR-Verantwortliche.",
+                "areaServed": {"@type": "Country", "name": "Schweiz"},
+                "knowsAbout": ["Arbeitsrecht Schweiz", "Human Resources", "Sozialversicherungen", "Bundesgerichtsurteile Arbeitsrecht", "Lohn und Lohnadministration"],
+                "sameAs": ["https://x.com/hrradar_ch"]}
 if CONTACT_EMAIL:
     PUBLISHER_LD["email"] = CONTACT_EMAIL
 
@@ -460,6 +464,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@hrradar_ch">
 <meta name="twitter:title" content="{e(title if title != SITE_NAME else full_title)}">
 <meta name="twitter:description" content="{e(desc)}">
 <meta name="twitter:image" content="{og or og_image(cat)}">
@@ -2182,6 +2187,21 @@ def build_sitemap():
           f'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">{news}</urlset>\n')
     from urllib.parse import urlparse
     base = urlparse(SITE_URL).path or "/"
+    _llms = [f"# {SITE_NAME}", "",
+             "> Unabhängige Plattform für HR-Verantwortliche in der Schweiz: tägliche HR- und Arbeitsrecht-News, Zusammenfassungen von Bundesgerichtsurteilen, Themenseiten mit FAQ, Rechner und Vorlagen. Sprache: Deutsch (Schweiz). Inhalte aus Arbeitgebersicht, mit Quellen und Gesetzesartikeln; keine Rechtsberatung im Einzelfall.", "",
+             "## Übersichten",
+             f"- [Arbeitsrecht Schweiz: Überblick für Arbeitgeber und HR]({SITE_URL}thema/arbeitsrecht-schweiz.html): Rechtsquellen, Arbeitsvertrag, Lohn, Arbeitszeit, Krankheit, Kündigung",
+             f"- [HR-News Schweiz]({SITE_URL}news.html): neueste Beiträge",
+             f"- [Bundesgerichtsurteile Arbeitsrecht]({SITE_URL}urteile/index.html): Urteilssammlung, monatlich geordnet",
+             f"- [Das ändert sich]({SITE_URL}aenderungen.html): Inkrafttreten und Fristen",
+             f"- [Tools für HR]({SITE_URL}tools.html): Rechner, Vorlagen, HR-Software",
+             f"- [Praxisfragen]({SITE_URL}praxis/index.html): kurze Antworten auf häufige HR-Fragen",
+             f"- [Redaktion und Quellen]({SITE_URL}redaktion.html): Arbeitsweise, KI-Einsatz, Korrekturen", "",
+             "## Themenseiten"]
+    _llms += [f"- [{t['title']}]({SITE_URL}thema/{t['slug']}.html): {t.get('description', '')}" for t in THEMEN]
+    _llms += ["", "## Neueste Beiträge"]
+    _llms += [f"- [{a['title']}]({SITE_URL}artikel/{a['id']}.html) ({a['published']}): {a.get('teaser', '')}" for a in articles()[:40]]
+    write("llms.txt", "\n".join(_llms) + "\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: {base}vorschau/\nDisallow: {base}assets/downloads/\nDisallow: {base}newsletter/vorlagen/\n\nSitemap: {SITE_URL}sitemap.xml\nSitemap: {SITE_URL}news-sitemap.xml\n")
 
 

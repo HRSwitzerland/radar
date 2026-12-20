@@ -1,0 +1,60 @@
+name: IndexNow melden
+
+# Meldet neue und geänderte Seiten an IndexNow (Bing, Yandex, Seznam u.a.),
+# damit Bing und damit auch ChatGPT, Copilot und andere KI-Suchen sie schneller finden.
+# Läuft nach jedem Push auf main, wartet kurz, bis GitHub Pages veröffentlicht hat.
+on:
+  push:
+    branches: [main]
+    paths: ["**.html"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Geänderte Seiten an IndexNow senden
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          sleep 120
+          python3 - <<'PY'
+          import json, os, subprocess, urllib.request
+          KEY = "2030f5da2ed0941f26077dbe4890fc43"
+          HOST = "hr-radar.ch"
+          before, after = os.environ.get("BEFORE", ""), os.environ.get("AFTER", "")
+          rng = f"{before}..{after}" if before and not before.startswith("0000") else f"{after}~1..{after}"
+          try:
+              files = subprocess.check_output(["git", "diff", "--name-only", "--diff-filter=AM", rng], text=True).split()
+          except subprocess.CalledProcessError:
+              files = []
+          skip = ("vorschau/", "newsletter/vorlagen/", "404.html", "suche.html")
+          urls = []
+          for f in files:
+              if not f.endswith(".html") or f.startswith(skip):
+                  continue
+              path = "" if f == "index.html" else f
+              urls.append(f"https://{HOST}/{path}")
+          urls = sorted(set(urls))[:10000]
+          print(len(urls), "URLs")
+          if not urls:
+              raise SystemExit(0)
+          body = json.dumps({"host": HOST, "key": KEY, "keyLocation": f"https://{HOST}/{KEY}.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print("IndexNow:", r.status)
+          except urllib.error.HTTPError as e:
+              print("IndexNow Fehler:", e.code, e.read()[:300])
+          PY
