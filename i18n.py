@@ -77,6 +77,7 @@ _UI = _load("ui.json", {"exact": {}, "sub": {}}) if FR else {"exact": {}, "sub":
 _EXACT = _UI.get("exact", {})
 _SUB = sorted(_UI.get("sub", {}).items(), key=lambda kv: -len(kv[0]))
 _NUM = re.compile(r"\d+(?:['’.,]\d+)*[a-z]?(?![a-zäöü])")
+ALL_KEPT = {}   # alle unverändert gebliebenen, nicht französisch wirkenden Texte (Kontrolle)
 MISSING = set()   # deutsche Texte ohne Übersetzung (für check_fr.py)
 
 
@@ -102,6 +103,8 @@ def _tr_text(s):
             out = out.replace(de, fr)
     if out == core and _GERMAN.search(core) and not (_FRENCH.search(core) and not re.search(r'[äöüß]', core)) and not re.fullmatch(r"(art\.|Art\.)[^a-z]*", core):
         MISSING.add(core)
+    elif out == core and re.search(r"[A-Za-zÄÖÜäöü]{3}", core) and not _FRENCH.search(core):
+        ALL_KEPT[core] = ALL_KEPT.get(core, 0) + 1
     return lead + out + trail
 
 

@@ -2297,6 +2297,8 @@ def main():
     build_sitemap()
     if FR:
         print(f"FR: {len(DATA['articles'])} articles, {len(THEMEN)} pages thématiques, {len(i18n.MISSING)} textes d'interface sans traduction")
+        with open(os.path.join(ROOT, "data", "fr", "_kontrolle_unuebersetzt.json"), "w", encoding="utf-8") as f2:
+            json.dump(sorted(i18n.ALL_KEPT, key=lambda k: -i18n.ALL_KEPT[k]), f2, ensure_ascii=False, indent=0)
         with open(os.path.join(ROOT, "fr", "_missing_ui.json"), "w", encoding="utf-8") as f:
             json.dump(sorted(i18n.MISSING), f, ensure_ascii=False, indent=0)
         return
