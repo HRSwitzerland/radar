@@ -1,0 +1,148 @@
+{
+ "fragen": {
+  "ferien-verfallen-ende-jahr-auszahlen": {
+   "title": "Les vacances non prises expirent-elles en fin d'année, et pouvons-nous les payer ?",
+   "kurz": "Non, et en principe non. Les vacances n'expirent pas au 31 décembre, elles ne se prescrivent qu'après cinq ans, et une clause de déchéance dans le règlement est sans effet. Vous ne pouvez pas payer les vacances pendant les rapports de travail ; votre moyen le plus efficace est d'ordonner de manière contraignante la prise du solde de vacances.",
+   "sections": [
+    {
+     "h": "Pas de déchéance, mais une prescription de cinq ans",
+     "p": "La loi ne connaît aucun délai à l'issue duquel les vacances expireraient en fin d'année ou à une date de référence l'année suivante. Le Tribunal fédéral l'a expressément retenu (ATF 130 III 19) et a jugé que le droit aux vacances se prescrit par cinq ans (ATF 136 III 94, art. 128 ch. 3 CO). Le délai court séparément pour chaque année de service dès l'exigibilité : dès la date de vacances convenue ou fixée par l'employeur, sinon dès le dernier jour où les vacances auraient encore pu être prises entièrement pendant l'année de service. Les délais de prescription étant impératifs, une clause « les vacances expirent au 31 mars » n'y change rien. Un règlement peut mentionner une date de référence comme simple incitation à planifier les vacances à temps, tant qu'il n'y attache pas de déchéance."
+    },
+    {
+     "h": "Votre marge de manœuvre : ordonner la prise",
+     "p": "L'employeur fixe la date des vacances (art. 329c al. 2 CO). Il doit certes tenir compte des souhaits des collaborateurs dans la mesure compatible avec les intérêts de l'entreprise, mais peut aussi fixer le solde de vacances contre leur volonté. En pratique, on attend un préavis d'environ trois mois ; les ordres à court terme ne sont admissibles qu'exceptionnellement. Qui constate des soldes élevés en fin d'année fixe donc maintenant par écrit quand ils seront pris au premier semestre 2027, ou planifie des vacances d'entreprise. Cela réduit l'avoir, empêche l'accumulation de droits sur des années et fait en même temps courir la prescription."
+    },
+    {
+     "h": "Paiement : interdit pendant les rapports de travail",
+     "p": "Tant que durent les rapports de travail, les vacances ne peuvent pas être remplacées par des prestations en argent ou d'autres avantages (art. 329d al. 2 CO). Cela vaut même si la collaboratrice souhaite elle-même le paiement et, selon une opinion répandue, aussi pour les vacances contractuelles supplémentaires au-delà du minimum légal. Qui paie malgré tout risque de devoir indemniser une seconde fois les mêmes vacances au départ ; les tribunaux ne protègent l'employeur qu'en cas d'abus de droit qualifié des collaborateurs. Une exception vaut pour le travail très irrégulier payé à l'heure : un supplément pour vacances y est admissible s'il figure séparément dans le contrat et sur chaque décompte de salaire. La mention « vacances comprises » ne suffit pas."
+    },
+    {
+     "h": "Au départ : d'abord prendre, puis payer",
+     "p": "Ce n'est qu'à la fin des rapports de travail que les vacances non prises doivent être compensées en argent, dans la mesure où leur prise n'était plus possible ou exigible. Auparavant, vous pouvez ordonner leur prise pendant le délai de congé, tant qu'il reste suffisamment de temps pour la recherche d'emploi. En cas de libération de l'obligation de travailler, les collaborateurs doivent si possible prendre leur solde de vacances même sans instruction expresse ; le rapport entre la durée de la libération et les jours de vacances ouverts est déterminant (ATF 128 III 271). Indiquez néanmoins expressément dans la convention de libération que les vacances et les heures supplémentaires sont compensées par la libération."
+    },
+    {
+     "h": "Prudence avec les confirmations de solde",
+     "p": "Si l'employeur confirme expressément un avoir de vacances, par exemple sur le décompte de salaire ou lors d'un report sur la nouvelle année, le délai de prescription de cinq ans peut, selon une partie de la doctrine et de la jurisprudence, recommencer à courir. Il reste judicieux d'indiquer les soldes de manière transparente ; mais qui veut se fier à la prescription est mal conseillé. Il est plus fiable de planifier et d'ordonner systématiquement la prise des vacances."
+    }
+   ],
+   "checklist": [
+    "Analyser les soldes de vacances de fin d'année de tous les collaborateurs et marquer les avoirs élevés.",
+    "Supprimer les clauses de déchéance du règlement du personnel ou les reformuler en simples délais de planification.",
+    "Ordonner par écrit et avec un préavis suffisant (environ trois mois) la prise du solde de vacances, au besoin fixer des vacances d'entreprise.",
+    "Ne pas payer de vacances pendant les rapports de travail, même à la demande des collaborateurs.",
+    "En cas de licenciement ou de libération, régler la prise des vacances et consigner par écrit que les vacances sont compensées par la libération.",
+    "Supplément pour vacances uniquement en cas de travail irrégulier et seulement avec mention séparée dans le contrat et le décompte de salaire."
+   ],
+   "fehler": [
+    "Laisser « expirer » les vacances au 31 décembre ou à fin mars et les retirer du solde.",
+    "Payer des soldes de vacances élevés pour assainir le bilan : au départ, un second paiement menace.",
+    "Ordonner la prise des vacances à court terme, sans égard pour les vacances déjà planifiées des collaborateurs.",
+    "Cacher le salaire afférent aux vacances par la mention « vacances comprises » dans le salaire horaire au lieu de l'indiquer séparément."
+   ],
+   "seo_title": "Les vacances expirent-elles en fin d'année ? Peut-on les payer ?",
+   "_src": "d75b6a010cfe"
+  },
+  "kuendigung-waehrend-krankheit": {
+   "title": "Puis-je licencier une collaboratrice en arrêt maladie ?",
+   "kurz": "Après le temps d'essai, seulement avec prudence. Pendant la période de protection, un licenciement par l'employeur est nul, donc sans effet. La période de protection dure 30 jours la 1re année de service, 90 jours de la 2e à la 5e année et 180 jours dès la 6e année. Si le licenciement a été prononcé avant la maladie, le délai de congé est suspendu et reprend ensuite.",
+   "sections": [
+    {
+     "h": "Ce que produit la période de protection",
+     "p": "Si la collaboratrice devient, après le temps d'essai et sans faute de sa part, totalement ou partiellement incapable de travailler, l'employeur ne peut pas licencier pendant la période de protection. Un licenciement reçu pendant cette période est nul : il ne produit aucun effet et doit être prononcé à nouveau après l'expiration de la période de protection. Le moment déterminant est celui où le licenciement parvient à la collaboratrice, non la date d'envoi."
+    },
+    {
+     "h": "Si le licenciement a déjà été prononcé auparavant",
+     "p": "Si la collaboratrice ne tombe malade qu'après réception du licenciement, celui-ci est valable. Le délai de congé est toutefois suspendu pendant la durée de l'incapacité de travail, au plus jusqu'à la fin de la période de protection, et reprend ensuite. Si un terme s'applique, comme la fin du mois, les rapports de travail sont prolongés jusqu'au prochain terme. En pratique, la date de départ est donc souvent repoussée d'un ou plusieurs mois."
+    },
+    {
+     "h": "Incapacité partielle et nouvelles maladies",
+     "p": "Une incapacité de travail partielle déclenche aussi la période de protection. Une nouvelle maladie, indépendante de la première, ou un accident peut déclencher une nouvelle période de protection. Selon la jurisprudence, la protection contre le licenciement peut tomber si l'incapacité de travail ne concerne que le poste concret, par exemple en raison d'un conflit, et que la personne est par ailleurs pleinement apte au travail. Cela doit être bien établi dans le cas d'espèce."
+    },
+    {
+     "h": "Ce qui n'est pas bloqué",
+     "p": "La période de protection ne protège que contre le licenciement ordinaire par l'employeur. Ne sont pas visés la démission de la collaboratrice elle-même, le licenciement immédiat pour justes motifs, les licenciements pendant le temps d'essai et la fin d'un contrat de durée déterminée. Une convention de résiliation est possible, mais les tribunaux ne la reconnaissent que si les deux parties font des concessions et que la collaboratrice ne renonce pas simplement à sa protection."
+    }
+   ],
+   "checklist": [
+    "Déterminer l'année de service au début de l'incapacité de travail et calculer la période de protection.",
+    "Consigner le début, la durée et le taux de l'incapacité de travail à l'aide du certificat médical.",
+    "Si la collaboratrice est déjà malade, notifier le licenciement seulement après l'expiration de la période de protection.",
+    "En cas de licenciement antérieur, calculer la nouvelle date de départ et la communiquer par écrit.",
+    "Examiner séparément le maintien du salaire ou les indemnités journalières maladie : ils suivent leurs propres règles."
+   ],
+   "fehler": [
+    "Ne pas répéter un licenciement nul et le considérer comme valable.",
+    "Oublier le terme (fin du mois) lors de la prolongation du délai de congé.",
+    "Confondre période de protection et maintien du salaire : la durée n'est pas la même."
+   ],
+   "_src": "98d0e4ae0d4f"
+  },
+  "ueberstunden-auszahlen-oder-ausschliessen": {
+   "title": "Devons-nous payer les heures supplémentaires ou pouvons-nous les exclure dans le contrat ?",
+   "kurz": "Les heures supplémentaires doivent en principe être payées avec le salaire majoré de 25 % ou, si les collaborateurs sont d'accord, compensées par un congé de même durée. Un accord écrit permet d'exclure tout ou partie de la rémunération. Cela ne vaut pas pour le travail supplémentaire selon la loi sur le travail : la majoration y est impérative.",
+   "sections": [
+    {
+     "h": "Heures supplémentaires et travail supplémentaire ne sont pas la même chose",
+     "p": "Les heures supplémentaires sont les heures dépassant la durée de travail convenue contractuellement. Le travail supplémentaire correspond aux heures dépassant la durée maximale de travail de la loi sur le travail : 45 heures par semaine pour le personnel de bureau, les employés techniques, les entreprises industrielles et le personnel de vente des grandes entreprises, 50 heures pour les autres travailleurs. Qui travaille contractuellement 42 heures et en effectue 47 a 3 heures supplémentaires et 2 heures de travail supplémentaire."
+    },
+    {
+     "h": "Heures supplémentaires : exclusion uniquement par écrit",
+     "p": "Sans accord particulier, l'employeur doit pour les heures supplémentaires le salaire normal majoré d'au moins 25 %. La compensation par un congé de même durée n'est possible qu'avec l'accord des collaborateurs. La rémunération peut être exclue dans le contrat de travail, dans un contrat-type de travail ou dans une CCT, par exemple avec la formule selon laquelle les heures supplémentaires sont compensées par le salaire. Cet accord doit être écrit. Cela vaut aussi pour les cadres : sans réglementation écrite, eux aussi ont droit à une rémunération."
+    },
+    {
+     "h": "Travail supplémentaire : majoration impérative",
+     "p": "Pour le travail supplémentaire, une majoration de 25 % est impérativement due, sauf s'il est compensé, avec l'accord des collaborateurs, par un congé de même durée. Pour le personnel de bureau, les employés techniques et le personnel de vente des grandes entreprises, la majoration n'est due qu'à partir de la 61e heure de travail supplémentaire par année civile. Les durées maximales de travail de la loi sur le travail ne s'appliquent pas aux cadres supérieurs."
+    },
+    {
+     "h": "Quand y a-t-il réellement des heures supplémentaires",
+     "p": "Les heures supplémentaires doivent être ordonnées par l'employeur ou nécessaires à l'exploitation. Si l'employeur ne peut pas les reconnaître, les collaborateurs doivent les annoncer à temps. En cas de litige, les collaborateurs doivent prouver les heures supplémentaires ; un enregistrement propre du temps de travail aide les deux parties. Les créances d'heures supplémentaires se prescrivent par cinq ans."
+    }
+   ],
+   "checklist": [
+    "Vérifier les contrats de travail et les règlements : la rémunération est-elle exclue par écrit ?",
+    "Enregistrer et décompter séparément heures supplémentaires et travail supplémentaire.",
+    "Assurer l'enregistrement du temps de travail selon la loi sur le travail ou documenter les conditions de la renonciation.",
+    "Maintenir en permanence les soldes d'heures supplémentaires bas et convenir d'une compensation en congé.",
+    "Au départ, décompter entièrement le solde."
+   ],
+   "fehler": [
+    "Supposer que les cadres n'ont jamais droit à une rémunération des heures supplémentaires.",
+    "Régler l'exclusion seulement oralement ou dans l'annonce d'emploi.",
+    "« Exclure » contractuellement aussi le travail supplémentaire : ce n'est pas valable."
+   ],
+   "seo_title": "Payer les heures supplémentaires ou les exclure dans le contrat ?",
+   "_src": "dfd27a3b0280"
+  },
+  "arztzeugnis-ab-erstem-tag": {
+   "title": "À partir de quel jour pouvons-nous exiger un certificat médical ?",
+   "kurz": "La loi ne fixe aucun jour précis. L'employeur peut déterminer dans le contrat, le règlement du personnel ou par instruction à partir de quand un certificat médical doit être présenté, même dès le premier jour. Une règle dès le troisième ou quatrième jour d'absence est usuelle.",
+   "sections": [
+    {
+     "h": "Pourquoi l'employeur peut le régler",
+     "p": "Qui ne peut pas travailler pour cause de maladie et réclame son salaire doit prouver l'incapacité de travail. Sur la base de son droit de donner des instructions, l'employeur peut déterminer comment cette preuve doit être apportée. Une obligation dès le premier jour est admissible, mais engendre du travail et des coûts. De nombreuses entreprises choisissent donc une règle générale dès le troisième ou quatrième jour et se réservent d'exiger un certificat plus tôt dans des cas particuliers, par exemple en cas d'absences courtes fréquentes."
+    },
+    {
+     "h": "Ce que contient le certificat médical",
+     "p": "Le certificat médical indique le début, la durée probable et le taux de l'incapacité de travail ainsi que s'il s'agit d'une maladie ou d'un accident. Le diagnostic n'y figure pas. L'employeur ne peut traiter que les données dont il a besoin pour les rapports de travail ; les certificats médicaux sont donc confidentiels et doivent être conservés séparément du reste du dossier personnel."
+    },
+    {
+     "h": "En cas de doute",
+     "p": "Un certificat médical est un moyen de preuve important, mais pas irréfragable. Des doutes peuvent par exemple naître si le certificat est fortement antidaté, repose uniquement sur les déclarations de la patiente, est établi juste après un licenciement ou si le comportement de la personne ne correspond pas à l'incapacité attestée. L'employeur peut alors exiger un examen par un médecin-conseil à ses frais. Si la personne refuse sans bonne raison, cela peut jouer contre elle pour le maintien du salaire."
+    }
+   ],
+   "checklist": [
+    "Consigner la règle par écrit dans le contrat de travail ou le règlement du personnel.",
+    "Appliquer la règle de la même manière à tous et motiver les exceptions.",
+    "Régler séparément l'obligation d'annoncer : annoncer l'absence immédiatement, au plus tard au début du travail.",
+    "Prévoir une réserve pour les examens par un médecin-conseil.",
+    "Conserver les certificats médicaux de manière confidentielle et séparée."
+   ],
+   "fehler": [
+    "Exiger un diagnostic ou se renseigner auprès du médecin.",
+    "Exiger un certificat dès le premier jour sans que cela soit réglé ou annoncé.",
+    "Simplement ignorer un certificat douteux au lieu de faire appel à un médecin-conseil."
+   ],
+   "_src": "8d558775f00a"
+  }
+ }
+}
