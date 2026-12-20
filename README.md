@@ -160,3 +160,14 @@ Seit 20.12.2026 gibt es die ganze Website auch auf Französisch (Wunsch von Marc
 - **Oberflächentexte:** Nach jedem Build listen `fr/_missing_ui.json` (sicher deutsch) und `data/fr/_kontrolle_unuebersetzt.json` (alle unverändert gebliebenen Texte, häufigste zuerst; enthält auch Namen) deutsche Oberflächentexte ohne Übersetzung; Übersetzungen als `{"exact": {...}}` (Zahlen als `{n}`) mit `fr_merge.py ui` ergänzen. Firmen- und Produktnamen bleiben.
 - **Newsletter FR:** eigene Ausgabe für eine eigene Brevo-Liste. Aktiv, sobald `site.newsletter_form_action_fr` (Brevo-Formular der französischen Liste) gesetzt ist und im Repository die Variablen `BREVO_LIST_ID_FR` (und optional `BREVO_ALERT_SEGMENT_ID_FR`) hinterlegt sind. Bis dahin zeigt fr/newsletter.html einen Hinweis.
 - Vorlagen (Word/PDF) gibt es vorerst nur auf Deutsch.
+
+### Französischer Newsletter einschalten (Checkliste)
+
+Code ist fertig: Sobald `site.newsletter_form_action_fr` gesetzt ist, zeigt fr/newsletter.html das Formular, und der Build legt für jede Ausgabe und Eilmeldung zusätzlich einen Auftrag `…-fr.json` mit französischem Betreff («HR Radar Semaine …», «Flash HR Radar: …») an. send_newsletter.py schickt ihn an `BREVO_LIST_ID_FR` bzw. das Segment `BREVO_ALERT_SEGMENT_ID_FR`.
+
+In Brevo (einmalig, von Hand):
+1. Kontakte → Listen: neue Liste «HR Radar Newsletter FR» anlegen (ID notieren).
+2. Formulare: das deutsche Anmeldeformular duplizieren, Name «HR Radar Newsletter FR», Liste auf die FR-Liste umstellen. Felder und Attribute (Rubriken, EILMELDUNG) unverändert lassen.
+3. Im Duplikat Double-Opt-in-Vorlage auf Französisch: HTML aus `newsletter/vorlagen/bestaetigung-fr.html` als neue Vorlage einfügen; Weiterleitungen auf https://hr-radar.ch/fr/newsletter-danke.html und https://hr-radar.ch/fr/newsletter-bestaetigt.html; Formulartexte (Erfolg/Fehler) französisch.
+4. Segment «HR Radar Flashs FR»: Liste FR UND EILMELDUNG ist wahr (ID notieren).
+5. Formular-Action-URL (…sibforms.com/serve/…) in data/articles.json unter `site.newsletter_form_action_fr` eintragen, Repo-Variablen `BREVO_LIST_ID_FR` und `BREVO_ALERT_SEGMENT_ID_FR` setzen (`gh variable set …`).

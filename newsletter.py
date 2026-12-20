@@ -254,13 +254,13 @@ def write_outbox(root, data, articles, cats, palette, order, site_name, site_url
     jobs = []
     for issue in data.get("newsletters", []):
         jobs.append(("ausgabe-" + issue["id"], issue["date"], lambda i=issue: {
-            "type": "issue", "subject": f"HR Radar {i['label']}: {i.get('title') or 'Die wichtigsten HR-News'}",
+            "type": "issue", "subject": f"HR Radar {i['label']}: {i.get('title') or ('L’essentiel de l’actualité RH' if lang == 'fr' else 'Die wichtigsten HR-News')}",
             "preheader": i.get("intro", "")[:120], "date": i["date"],
             "html": build_issue_html(i, articles, cats, palette, order, site_name, site_url, upcoming)}))
     for a in articles:
         if a.get("alert"):
             jobs.append(("eilmeldung-" + a["id"], a["published"], lambda x=a: {
-                "type": "alert", "subject": f"Eilmeldung HR Radar: {x['title']}", "preheader": x["teaser"][:120],
+                "type": "alert", "subject": f"{'Flash HR Radar' if lang == 'fr' else 'Eilmeldung HR Radar'}: {x['title']}", "preheader": x["teaser"][:120],
                 "date": x["published"], "html": build_alert_html(x, cats, palette, site_name, site_url)}))
     sfx = "" if lang == "de" else "-" + lang
     for job_id, d, make in jobs:
