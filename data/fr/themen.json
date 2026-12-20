@@ -522,6 +522,536 @@
     }
    ],
    "_src": "b0508719bd9e"
+  },
+  "arbeitszeugnis": {
+   "title": "Certificat de travail : droit, contenu et litiges",
+   "seo_title": "Certificat de travail en Suisse : droit et formulations",
+   "description": "Quand les collaborateurs peuvent demander un certificat de travail, ce que contient un certificat complet, comment concilier vérité et bienveillance et comment éviter les litiges.",
+   "intro": "Le certificat de travail accompagne les collaborateurs tout au long de leur carrière. Il est donc fréquemment source de litiges. Les règles figurent à l'art. 330a CO et ont été précisées par les tribunaux au fil des années.",
+   "sections": [
+    {
+     "h": "Droit en tout temps",
+     "p": "Les collaborateurs peuvent demander un certificat en tout temps, donc aussi pendant les rapports de travail (art. 330a CO). Le certificat complet porte sur la nature et la durée des rapports de travail ainsi que sur la qualité du travail et la conduite. À la demande expresse du travailleur, seule une attestation portant sur la nature et la durée doit être délivrée."
+    },
+    {
+     "h": "Véridique, complet et bienveillant",
+     "p": "Le certificat doit être véridique et complet et ne doit pas entraver inutilement l'avenir économique de la personne. La bienveillance ne signifie toutefois pas que des points négatifs essentiels peuvent être passés sous silence s'ils sont importants pour l'appréciation d'ensemble. Les formulations codées, qui disent secrètement autre chose, sont interdites."
+    },
+    {
+     "h": "Éviter les litiges",
+     "p": "Un processus interne clair, les retours du supérieur hiérarchique et des certificats intermédiaires réguliers lors de changements de fonction ou de supérieur sont utiles. En cas de litige, c'est en principe à la partie qui veut obtenir une appréciation meilleure ou moins bonne que la normale d'en apporter la preuve ; une contestation générale ne suffit pas devant le tribunal."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quand peut-on demander un certificat de travail ?",
+     "a": "En tout temps, également pendant les rapports de travail. Le droit se prescrit par dix ans."
+    },
+    {
+     "q": "Quelle est la différence entre certificat de travail et attestation de travail ?",
+     "a": "L'attestation de travail indique seulement la nature et la durée de l'emploi. Le certificat complet apprécie en outre la qualité du travail et la conduite."
+    },
+    {
+     "q": "Un certificat peut-il contenir des points négatifs ?",
+     "a": "Oui, s'ils sont véridiques et essentiels pour l'appréciation d'ensemble. La bienveillance ne doit pas l'emporter sur la vérité."
+    }
+   ],
+   "_src": "b9a2ad4ff9a5"
+  },
+  "probezeit": {
+   "title": "Temps d'essai : durée, prolongation et résiliation",
+   "seo_title": "Temps d'essai en Suisse : durée, prolongation, résiliation",
+   "description": "Combien de temps dure le temps d'essai, quand il est prolongé, quel délai de congé s'applique et pourquoi la protection contre le licenciement en cas de maladie ne s'applique pas encore (art. 335b CO).",
+   "intro": "Le temps d'essai donne aux deux parties le temps d'évaluer la collaboration. Il est réglé brièvement, mais suscite régulièrement des questions en pratique : sur sa durée, sur sa prolongation en cas de maladie et sur le délai de congé.",
+   "sections": [
+    {
+     "h": "Durée : un mois, trois au maximum",
+     "p": "Sans accord, le premier mois de rapports de travail de durée indéterminée est considéré comme temps d'essai (art. 335b al. 1 CO). Par accord écrit, contrat-type de travail ou convention collective, il peut être prolongé ou raccourci, mais au maximum jusqu'à trois mois (al. 2). Il peut aussi être supprimé. Pour les contrats de durée déterminée, il n'existe de temps d'essai que s'il a été convenu."
+    },
+    {
+     "h": "Prolongation en cas de maladie, d'accident et de service",
+     "p": "Si le temps d'essai est effectivement réduit par une maladie, un accident ou l'accomplissement d'une obligation légale non assumée volontairement (par exemple le service militaire), il est prolongé d'autant (art. 335b al. 3 CO). Ce sont les jours de travail manqués qui comptent ; la prolongation peut ainsi aller au-delà de trois mois. Les vacances pendant le temps d'essai ne le prolongent en revanche pas automatiquement."
+    },
+    {
+     "h": "Résiliation pendant le temps d'essai",
+     "p": "Pendant le temps d'essai, les rapports de travail peuvent être résiliés à tout moment moyennant un délai de sept jours (art. 335b al. 1 CO) ; un autre délai peut être convenu. Le congé doit parvenir avant la fin du temps d'essai ; la fin des rapports peut alors intervenir après. Les périodes de protection en cas de maladie ou d'accident ne s'appliquent qu'après la fin du temps d'essai (art. 336c CO). Un congé donné pendant le temps d'essai ne doit toutefois pas être abusif non plus."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Combien de temps dure le temps d'essai en Suisse ?",
+     "a": "Sans accord, un mois. Un temps d'essai de trois mois au maximum peut être convenu par écrit."
+    },
+    {
+     "q": "Quel délai de congé s'applique pendant le temps d'essai ?",
+     "a": "Sept jours, sauf accord contraire. Le congé doit parvenir à l'autre partie avant la fin du temps d'essai."
+    },
+    {
+     "q": "Le temps d'essai est-il prolongé en cas de maladie ?",
+     "a": "Oui. Si le travail est interrompu pour cause de maladie, d'accident ou d'obligation légale, le temps d'essai est prolongé d'autant."
+    }
+   ],
+   "_src": "426abe479ab2"
+  },
+  "missbraeuchliche-kuendigung": {
+   "title": "Congé abusif : motifs, opposition, indemnité",
+   "seo_title": "Congé abusif en Suisse (art. 336 CO)",
+   "description": "Quand un congé est abusif, pourquoi il reste néanmoins valable, quels délais s'appliquent pour l'opposition et l'action et quel peut être le montant de l'indemnité (art. 336–336b CO).",
+   "intro": "En Suisse s'applique la liberté de résiliation : des rapports de travail peuvent en principe prendre fin sans motif particulier. Un congé est toutefois abusif lorsqu'il est donné pour un motif réprouvé par la loi ou que la manière de résilier viole les règles de la bonne foi.",
+   "sections": [
+    {
+     "h": "Motifs abusifs",
+     "p": "La loi mentionne notamment les congés donnés en raison d'une qualité personnelle comme l'origine ou la religion, de l'exercice de droits constitutionnels, pour empêcher la naissance de prétentions résultant du contrat de travail, parce que des prétentions sont élevées de bonne foi (congé-représailles) ou en raison du service militaire ou civil (art. 336 al. 1 CO). Du côté de l'employeur s'ajoutent les congés en raison de l'appartenance à un syndicat, de l'activité de représentant des travailleurs ou lors de licenciements collectifs sans consultation (al. 2). L'énumération n'est pas exhaustive."
+    },
+    {
+     "h": "Valable, mais coûteux",
+     "p": "Un congé abusif met néanmoins fin aux rapports de travail ; la réintégration ne peut pas être exigée (contrairement à certains congés relevant de la loi sur l'égalité). La partie licenciée a toutefois droit à une indemnité allant jusqu'à six mois de salaire, que le tribunal fixe en tenant compte de toutes les circonstances (art. 336a CO). En cas de licenciement collectif abusif sans consultation, elle est au plus de deux mois de salaire."
+    },
+    {
+     "h": "Délais : opposition et action",
+     "p": "Qui veut réclamer une indemnité doit former opposition par écrit auprès de la partie qui a résilié au plus tard à la fin du délai de congé (art. 336b al. 1 CO). À défaut d'accord, l'action doit être ouverte dans les 180 jours à compter de la fin des rapports de travail, faute de quoi le droit est périmé (al. 2). Sans opposition en temps utile, le droit est perdu."
+    },
+    {
+     "h": "Ce à quoi les RH doivent veiller",
+     "p": "Un motif de congé objectif et documenté est la meilleure protection. Sont particulièrement délicats les congés donnés peu après des plaintes, après que des prétentions salariales ont été élevées ou à l'égard de collaborateurs âgés ayant une longue ancienneté, pour lesquels le Tribunal fédéral admet un devoir d'assistance accru. Sur demande écrite, le congé doit en outre être motivé (art. 335 al. 2 CO)."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Un congé abusif est-il nul ?",
+     "a": "Non, il met néanmoins fin aux rapports de travail. La personne licenciée peut toutefois demander une indemnité."
+    },
+    {
+     "q": "Quel est le montant de l'indemnité en cas de congé abusif ?",
+     "a": "Le tribunal la fixe selon les circonstances, au maximum six mois de salaire."
+    },
+    {
+     "q": "Jusqu'à quand dois-je faire opposition à un congé abusif ?",
+     "a": "Par écrit jusqu'à la fin du délai de congé. L'action doit ensuite être ouverte dans les 180 jours après la fin des rapports de travail."
+    }
+   ],
+   "_src": "0649a695dec3"
+  },
+  "massenentlassung": {
+   "title": "Licenciement collectif : seuils, consultation et plan social",
+   "seo_title": "Licenciement collectif en Suisse : consultation, plan social",
+   "description": "Quand il y a licenciement collectif, comment se déroule la procédure de consultation, quand l'annonce à l'office du travail est nécessaire et quand un plan social est obligatoire.",
+   "intro": "En cas de suppression importante de postes, des règles particulières s'appliquent. Qui atteint les seuils doit consulter le personnel, informer l'office cantonal du travail et, à partir d'une certaine taille, négocier un plan social. Des erreurs de procédure peuvent rendre les congés abusifs.",
+   "sections": [
+    {
+     "h": "Quand y a-t-il licenciement collectif ?",
+     "p": "Selon l'art. 335d CO, il y a licenciement collectif lorsque, dans un délai de 30 jours, des congés sont donnés pour des motifs non inhérents à la personne des travailleurs : au moins 10 personnes dans les entreprises employant plus de 20 et moins de 100 travailleurs, au moins 10 % dans celles employant de 100 à 299 travailleurs et au moins 30 personnes dans celles employant au moins 300 travailleurs. Les congés-modifications peuvent aussi compter."
+    },
+    {
+     "h": "Consultation et annonce",
+     "p": "L'employeur doit consulter la représentation des travailleurs ou, à défaut, les travailleurs et leur donner la possibilité de formuler des propositions pour éviter les congés, en limiter le nombre ou en atténuer les conséquences (art. 335f CO). Il informe pour cela par écrit sur les motifs, le nombre de personnes concernées et de personnes employées ainsi que la période, et transmet une copie à l'office cantonal du travail. Après la consultation, il notifie par écrit le licenciement collectif à l'office du travail ; les rapports de travail prennent fin au plus tôt 30 jours après cette notification (art. 335g CO)."
+    },
+    {
+     "h": "Plan social",
+     "p": "Si un employeur occupe habituellement au moins 250 travailleurs et entend résilier en 30 jours au moins 30 contrats pour des motifs économiques, il doit négocier un plan social avec la représentation des travailleurs (art. 335h ss CO). À défaut d'accord, un tribunal arbitral tranche."
+    },
+    {
+     "h": "Conséquences des erreurs de procédure",
+     "p": "Si la consultation n'est pas menée ou ne l'est pas sérieusement, les congés sont considérés comme abusifs (art. 336 al. 2 let. c CO). L'indemnité est alors au maximum de deux mois de salaire par personne concernée (art. 336a al. 3 CO). Il est important que la décision ne soit pas encore définitivement prise au début de la consultation."
+    }
+   ],
+   "faq": [
+    {
+     "q": "À partir de combien de congés parle-t-on de licenciement collectif ?",
+     "a": "Cela dépend de la taille de l'entreprise : 10 congés pour 21 à 99 collaborateurs, 10 % pour 100 à 299 et 30 congés dès 300 collaborateurs, chaque fois dans un délai de 30 jours (art. 335d CO)."
+    },
+    {
+     "q": "Combien de temps doit durer la procédure de consultation ?",
+     "a": "La loi ne fixe pas de durée. Le délai pour les propositions doit toutefois permettre au personnel d'élaborer sérieusement des propositions ; en pratique, environ deux semaines sont souvent usuelles."
+    },
+    {
+     "q": "Quand un plan social est-il obligatoire ?",
+     "a": "Lorsque l'employeur occupe habituellement au moins 250 collaborateurs et envisage au moins 30 congés pour des motifs économiques dans un délai de 30 jours (art. 335i CO)."
+    }
+   ],
+   "_src": "bbb92cac91cc"
+  },
+  "datenschutz-arbeitsverhaeltnis": {
+   "title": "Protection des données dans les rapports de travail",
+   "seo_title": "Protection des données au travail : la LPD pour les RH",
+   "description": "Quelles données du personnel l'employeur peut traiter, ce que la loi sur la protection des données signifie pour les RH, comment fonctionne le droit d'accès et quand les violations de la sécurité des données doivent être annoncées.",
+   "intro": "Les RH traitent chaque jour des données particulièrement sensibles : informations sur la santé, données salariales, évaluations, dossiers de candidature. La loi sur la protection des données (LPD) et l'art. 328b CO fixent des limites claires, qui deviennent encore plus importantes avec les outils d'IA et les nouveaux systèmes RH.",
+   "sections": [
+    {
+     "h": "Ce que l'employeur peut traiter",
+     "p": "Selon l'art. 328b CO, l'employeur ne peut traiter des données concernant les collaborateurs que dans la mesure où elles portent sur leurs aptitudes à remplir leur emploi ou sont nécessaires à l'exécution du contrat de travail. S'y ajoutent les principes généraux de la LPD comme la finalité, la proportionnalité et la sécurité des données. Les données sur la santé et les autres données sensibles exigent un soin particulier."
+    },
+    {
+     "h": "Obligations selon la loi sur la protection des données",
+     "p": "La LPD révisée s'applique depuis le 1er septembre 2023. Les employeurs doivent informer de manière appropriée les collaborateurs et les candidats sur le traitement des données, par exemple au moyen d'une déclaration de protection des données pour le personnel. Les entreprises dès 250 collaborateurs doivent en principe tenir un registre des activités de traitement ; les plus petites seulement en cas de traitements présentant un risque élevé. Si une violation de la sécurité des données entraîne vraisemblablement un risque élevé, elle doit être annoncée au PFPDT dans les meilleurs délais."
+    },
+    {
+     "h": "Droit d'accès et IA",
+     "p": "Les collaborateurs peuvent demander quelles données les concernant sont traitées ; la réponse doit en règle générale être donnée dans les 30 jours. Qui utilise des outils d'IA pour les candidatures ou les décisions concernant le personnel devrait vérifier s'il s'agit de décisions individuelles automatisées sur lesquelles il faut informer et si les données quittent le pays."
+    }
+   ],
+   "faq": [
+    {
+     "q": "L'employeur peut-il conserver des données sur la santé ?",
+     "a": "Seulement dans la mesure où elles sont nécessaires aux rapports de travail, par exemple la durée de l'incapacité de travail. Les diagnostics n'ont en principe pas leur place dans le dossier du personnel."
+    },
+    {
+     "q": "Dans quel délai faut-il répondre à une demande d'accès ?",
+     "a": "En règle générale dans les 30 jours. Une prolongation est possible, mais doit être motivée et communiquée."
+    },
+    {
+     "q": "Chaque entreprise doit-elle tenir un registre des activités de traitement ?",
+     "a": "Les entreprises dès 250 collaborateurs en principe oui. Les plus petites seulement si elles traitent des données sensibles à grande échelle ou effectuent un profilage à risque élevé."
+    }
+   ],
+   "_src": "be83da48f4a1"
+  },
+  "transparenzregister": {
+   "title": "Registre de transparence : qui doit annoncer et jusqu'à quand",
+   "seo_title": "Registre de transparence (LTPM) : délais 2027",
+   "description": "Le registre de transparence des ayants droit économiques : qui est soumis à l'obligation d'annoncer, les délais jusqu'en avril 2027, la procédure simplifiée via EasyGov et les amendes.",
+   "intro": "Depuis le 1er octobre 2026, la Suisse dispose d'un registre central des ayants droit économiques. Les SA, Sàrl et coopératives doivent annoncer qui les détient ou les contrôle en dernier lieu. Pour les sociétés existantes, des délais transitoires échelonnés s'appliquent.",
+   "sections": [
+    {
+     "h": "Qui doit annoncer",
+     "p": "Sont notamment soumises à l'obligation d'annoncer les sociétés anonymes, les Sàrl et les coopératives ainsi que les sociétés étrangères ayant certains liens avec la Suisse. En règle générale, les associations, fondations, entreprises individuelles et sociétés de personnes ne sont pas visées ; les sociétés cotées en bourse sont exemptées. Le registre est tenu par l'Office fédéral de la justice et n'est pas public."
+    },
+    {
+     "h": "Qui est considéré comme ayant droit économique",
+     "p": "Est ayant droit économique quiconque détient directement ou indirectement au moins 25 % du capital ou des voix ou contrôle la société d'une autre manière. Les participations indirectes via des sociétés intermédiaires sont suivies jusqu'aux personnes physiques. Si personne ne peut être identifié, le membre le plus haut placé de l'organe de direction doit être annoncé à titre subsidiaire."
+    },
+    {
+     "h": "Délais et procédure",
+     "p": "Les délais transitoires pour les sociétés existantes sont échelonnés du 1er janvier au 1er avril 2027, selon la forme juridique et l'obligation de révision. Si tous les ayants droit économiques sont déjà inscrits au registre du commerce, un délai jusqu'au 1er octobre 2028 s'applique. L'annonce se fait via EasyGov ; une procédure simplifiée existe pour les structures simples. Les modifications doivent être annoncées dans un délai d'un mois, et les violations intentionnelles peuvent être punies d'amendes allant jusqu'à CHF 500'000."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Jusqu'à quand une Sàrl existante doit-elle annoncer ?",
+     "a": "Cela dépend de l'obligation de révision : les sociétés avec contrôle ordinaire jusqu'au 1er février 2027, les autres jusqu'au 1er avril 2027. Si tous les ayants droit sont inscrits au registre du commerce, le 1er octobre 2028 s'applique."
+    },
+    {
+     "q": "Le registre de transparence est-il public ?",
+     "a": "Non. Seules les autorités et certains intermédiaires financiers y ont accès."
+    },
+    {
+     "q": "Qui est responsable de l'annonce ?",
+     "a": "La société, représentée par l'organe supérieur de direction, soit le conseil d'administration ou la gérance, même s'il délègue l'annonce."
+    }
+   ],
+   "_src": "d4029273b64c"
+  },
+  "ueberstunden-ueberzeit": {
+   "title": "Heures supplémentaires et travail supplémentaire : différence, limites, compensation",
+   "seo_title": "Heures supplémentaires et travail supplémentaire en Suisse",
+   "description": "Heures supplémentaires selon le CO et travail supplémentaire selon la loi sur le travail : quand le surcroît de travail est admis, quelles limites maximales s'appliquent et comment il est compensé par du congé ou un supplément de 25 %.",
+   "intro": "Dans la pratique, les termes sont souvent confondus, mais juridiquement ce sont deux choses différentes : les heures supplémentaires dépassent la durée contractuelle du travail, le travail supplémentaire la durée maximale légale. Pour les RH, la différence est importante, car seule la compensation des heures supplémentaires peut être exclue par contrat.",
+   "sections": [
+    {
+     "h": "Heures supplémentaires selon le CO",
+     "p": "Les heures supplémentaires sont les heures de travail au-delà de la durée convenue ou usuelle. Les collaborateurs doivent les effectuer dans la mesure où elles sont nécessaires et peuvent être raisonnablement exigées (art. 321c al. 1 CO). Elles sont compensées par un congé de même durée si les deux parties sont d'accord, sinon par le salaire majoré d'au moins 25 % (al. 2 et 3). Par accord écrit, CTT ou CCT, la compensation peut être réglée autrement ou entièrement exclue, par exemple pour les fonctions de cadre."
+    },
+    {
+     "h": "Travail supplémentaire selon la loi sur le travail",
+     "p": "Le travail supplémentaire est le travail au-delà de la durée maximale hebdomadaire de la loi sur le travail : 45 heures pour le personnel de bureau, le personnel technique et le personnel de vente des grandes entreprises, 50 heures pour les autres (art. 9 LTr). Il n'est admis qu'exceptionnellement, par exemple en cas d'urgence ou de surcroît extraordinaire de travail, au plus deux heures par jour et au total 170 ou 140 heures par année civile (art. 12 LTr). Il n'est permis que de jour et du soir les jours ouvrables, sauf en cas d'urgence."
+    },
+    {
+     "h": "Compensation du travail supplémentaire",
+     "p": "Le travail supplémentaire doit être compensé par un supplément de salaire d'au moins 25 % ou, avec l'accord des collaborateurs, par un congé de même durée dans un délai convenable (art. 13 LTr). Pour le personnel de bureau, le personnel technique et le personnel de vente des grandes entreprises, le supplément n'est dû que pour le travail supplémentaire dépassant 60 heures par année civile. Contrairement aux heures supplémentaires, la compensation du travail supplémentaire ne peut pas être exclue par contrat. La loi sur le travail ne s'applique pas aux cadres supérieurs."
+    },
+    {
+     "h": "Pratique : saisir et piloter",
+     "p": "Qui ne saisit pas le surcroît de travail peut difficilement le contester en cas de litige ; les collaborateurs doivent certes prouver les heures supplémentaires, mais l'employeur doit documenter la durée du travail selon la loi sur le travail. Les soldes devraient être contrôlés et réduits régulièrement. Les clauses contractuelles sur la compensation des heures supplémentaires devraient être claires et écrites et exclure expressément le travail supplémentaire."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quelle est la différence entre heures supplémentaires et travail supplémentaire ?",
+     "a": "Les heures supplémentaires dépassent la durée contractuelle du travail, le travail supplémentaire la durée maximale légale de 45 ou 50 heures par semaine."
+    },
+    {
+     "q": "La compensation des heures supplémentaires peut-elle être exclue ?",
+     "a": "Oui, par accord écrit, CTT ou CCT. Pour le travail supplémentaire, ce n'est pas possible ; un congé compensatoire ou un supplément de 25 % s'applique impérativement."
+    },
+    {
+     "q": "Combien de travail supplémentaire est admis par an ?",
+     "a": "Au maximum 170 heures pour une durée maximale de 45 heures par semaine et 140 heures pour 50 heures, et en principe pas plus de deux heures par jour."
+    }
+   ],
+   "_src": "5052eb3ecb57"
+  },
+  "arbeitszeiterfassung": {
+   "title": "Saisie du temps de travail : obligation, saisie simplifiée et renonciation",
+   "seo_title": "Saisie du temps de travail en Suisse : obligation, exceptions",
+   "description": "Quels temps de travail les employeurs doivent saisir, quand la saisie simplifiée suffit et à quelles conditions il est possible d'y renoncer entièrement (art. 46 LTr, art. 73–73b OLT 1).",
+   "intro": "En principe, les employeurs doivent saisir le temps de travail de tous les collaborateurs soumis à la loi sur le travail. Depuis 2016, il existe deux allègements : la saisie simplifiée et, à des conditions strictes, la renonciation. Les inspections du travail contrôlent le respect de ces règles.",
+   "sections": [
+    {
+     "h": "Le cas normal",
+     "p": "Les employeurs doivent tenir des registres contenant les indications nécessaires à l'exécution de la loi sur le travail (art. 46 LTr). En font notamment partie la durée quotidienne et hebdomadaire du travail effectuée, y compris le travail compensatoire et supplémentaire, son horaire ainsi que les pauses d'une demi-heure ou plus (art. 73 OLT 1). Les documents doivent être conservés au moins cinq ans. Le mode de saisie est libre : timbreuse, application ou tableau suffisent, pour autant que les indications soient complètes."
+    },
+    {
+     "h": "Saisie simplifiée",
+     "p": "Pour les collaborateurs qui peuvent fixer eux-mêmes une part significative de leurs horaires, il suffit de saisir la durée quotidienne totale du travail ; le début, la fin et les pauses ne doivent alors pas être enregistrés (art. 73b OLT 1). Le travail de nuit et du dimanche doit toutefois toujours être saisi avec le début et la fin. Il faut pour cela un accord avec la représentation des travailleurs ou, à défaut, avec la majorité des collaborateurs concernés ; dans les entreprises de moins de 50 collaborateurs, un accord individuel suffit."
+    },
+    {
+     "h": "Renonciation seulement avec une CCT",
+     "p": "Il n'est possible de renoncer entièrement à la saisie que si une convention collective de travail le prévoit et que les collaborateurs concernés disposent d'une grande autonomie dans leur travail, fixent eux-mêmes la majorité de leurs horaires et ont un revenu annuel brut, bonus compris, supérieur à CHF 120'000 (art. 73a OLT 1). Leur consentement écrit est en outre nécessaire ; il peut être révoqué chaque année. Sans CCT, une renonciation n'est pas admise, même pour des cadres bien rémunérés."
+    },
+    {
+     "h": "Qui ne doit pas être saisi",
+     "p": "La loi sur le travail, et donc l'obligation de saisie, ne s'applique pas aux cadres supérieurs disposant d'un pouvoir de décision étendu (art. 3 let. d LTr). Cette exception est interprétée de manière restrictive ; un titre ou un salaire élevé ne suffisent pas à eux seuls. Indépendamment de la loi sur le travail, le devoir d'assistance et la protection de la santé doivent être respectés."
+    }
+   ],
+   "faq": [
+    {
+     "q": "La saisie du temps de travail est-elle obligatoire en Suisse ?",
+     "a": "Oui, pour tous les collaborateurs soumis à la loi sur le travail. Sont notamment exclus les cadres supérieurs."
+    },
+    {
+     "q": "Quand la saisie simplifiée du temps de travail suffit-elle ?",
+     "a": "Lorsque les collaborateurs déterminent eux-mêmes une part significative de leur temps de travail et qu'un accord correspondant existe. La durée quotidienne totale suffit alors."
+    },
+    {
+     "q": "Peut-on renoncer entièrement à la saisie du temps ?",
+     "a": "Seulement avec une convention collective de travail, une grande autonomie horaire, un salaire annuel supérieur à CHF 120'000 et le consentement écrit des collaborateurs."
+    }
+   ],
+   "_src": "f3a2b55cd4ce"
+  },
+  "konkurrenzverbot": {
+   "title": "Prohibition de concurrence dans le contrat de travail : validité et limites",
+   "seo_title": "Prohibition de concurrence en Suisse (art. 340 CO)",
+   "description": "Quand une prohibition de concurrence postcontractuelle est valable, quelle durée et quelle portée elle peut avoir, quand elle cesse et ce qui est encouru en cas de violation (art. 340–340c CO).",
+   "intro": "Une prohibition de concurrence doit empêcher d'anciens collaborateurs d'utiliser contre leur ancien employeur leurs connaissances de la clientèle ou des secrets d'affaires. Comme elle restreint fortement la liberté économique, la loi la soumet à des conditions strictes.",
+   "sections": [
+    {
+     "h": "Conditions",
+     "p": "La prohibition de concurrence doit être convenue par écrit, et les collaborateurs doivent avoir l'exercice des droits civils (art. 340 al. 1 CO). Elle n'est valable que si l'activité a permis de connaître la clientèle ou des secrets de fabrication ou d'affaires et que leur utilisation pourrait causer un préjudice sensible à l'employeur (al. 2). Lorsque la relation avec la clientèle repose avant tout sur les capacités personnelles des collaborateurs, par exemple chez les avocats, les médecins ou les coiffeurs, la jurisprudence considère souvent la prohibition comme inefficace."
+    },
+    {
+     "h": "Limites de lieu, de temps et d'objet",
+     "p": "La prohibition doit être limitée convenablement quant au lieu, au temps et au genre d'affaires, de façon à ne pas compromettre l'avenir économique du travailleur contrairement à l'équité ; elle ne peut excéder trois ans qu'en cas de circonstances particulières (art. 340a al. 1 CO). Le juge peut réduire une prohibition excessive (al. 2). En pratique, un territoire clairement délimité, une durée généralement d'un à deux ans et une description précise de l'activité interdite sont judicieux."
+    },
+    {
+     "h": "Quand la prohibition cesse",
+     "p": "La prohibition cesse lorsqu'il est établi que l'employeur n'a plus d'intérêt réel à son maintien (art. 340c al. 1 CO). Elle cesse également si l'employeur résilie le contrat sans que les collaborateurs lui aient donné un motif justifié, ou si les collaborateurs résilient pour un motif justifié imputable à l'employeur (al. 2). En cas de licenciement pour motifs économiques notamment, la prohibition devient donc souvent caduque."
+    },
+    {
+     "h": "Conséquences d'une violation",
+     "p": "Qui viole la prohibition est tenu de réparer le dommage ; si une peine conventionnelle est prévue, la personne peut en règle générale se libérer en la payant (art. 340b CO). La cessation de la contravention, soit l'abstention de l'activité concurrente, ne peut être exigée que si cela a été expressément convenu par écrit et que le comportement le justifie (al. 3)."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Combien de temps une prohibition de concurrence peut-elle durer ?",
+     "a": "Au maximum trois ans, sauf circonstances particulières. Elle doit en outre être convenablement limitée quant au lieu et à l'objet."
+    },
+    {
+     "q": "La prohibition s'applique-t-elle après un licenciement par l'employeur ?",
+     "a": "Non, si l'employeur résilie sans motif justifié donné par les collaborateurs. La prohibition cesse alors."
+    },
+    {
+     "q": "Une prohibition de concurrence doit-elle être écrite ?",
+     "a": "Oui, la forme écrite est une condition de validité."
+    }
+   ],
+   "_src": "fdde1ae839a4"
+  },
+  "dreizehnter-monatslohn-bonus": {
+   "title": "13e salaire, gratification et bonus",
+   "seo_title": "13e salaire, gratification et bonus : quels droits ?",
+   "description": "Quand le 13e salaire est dû, comment il est calculé en cas de départ et en quoi salaire, gratification et bonus se distinguent juridiquement (art. 322d CO).",
+   "intro": "Le 13e salaire est répandu en Suisse, mais n'est pas prescrit par la loi. Qu'un versement soit du salaire ou une gratification facultative a des conséquences importantes : le salaire est dû et doit être versé au prorata en cas de départ, une véritable gratification non.",
+   "sections": [
+    {
+     "h": "Le 13e salaire est du salaire",
+     "p": "Il n'existe un droit au 13e salaire que s'il est convenu dans le contrat de travail, dans une convention collective ou un contrat-type de travail. S'il est convenu, il est un élément fixe du salaire. En cas d'entrée ou de départ en cours d'année, il est dû au prorata (pro rata temporis), même si le contrat est muet à ce sujet. Un versement régulier et sans réserve pendant plusieurs années peut aussi créer un droit."
+    },
+    {
+     "h": "Gratification : rétribution spéciale discrétionnaire",
+     "p": "Une gratification est une rétribution spéciale accordée en plus du salaire, par exemple à Noël ou à la clôture de l'exercice (art. 322d CO). Un droit n'existe que si elle est convenue ; en cas de départ, elle n'est due au prorata que si cela a été convenu (al. 2). Pour qu'un versement soit considéré comme une gratification facultative, il doit être accessoire par rapport au salaire et l'employeur doit pouvoir décider au moins partiellement librement de son principe ou de son montant. Pour les salaires bas et moyens, un versement proportionnellement élevé peut, selon le Tribunal fédéral, être considéré entièrement ou partiellement comme du salaire."
+    },
+    {
+     "h": "Bonus : la rédaction du contrat est déterminante",
+     "p": "Un bonus calculé selon des critères fixes comme le chiffre d'affaires ou l'atteinte d'objectifs est un salaire variable et est dû dès que les objectifs sont atteints. S'il dépend au contraire de l'appréciation de l'employeur, il peut être une gratification. Les réserves de facultativité ne produisent effet que si elles sont sérieuses et que le montant n'est pas versé à l'identique chaque année. Pour les très hauts revenus, le Tribunal fédéral a accordé davantage de liberté à l'employeur."
+    },
+    {
+     "h": "Conseils pratiques",
+     "p": "Des règles claires évitent les litiges : si un 13e salaire est dû, quand il est versé et comment les entrées et départs sont calculés. Pour les gratifications et bonus, il faudrait consigner par écrit s'ils sont discrétionnaires et dans quelle mesure, et ce qui s'applique en cas de licenciement. Le 13e salaire doit être pris en compte pour le maintien du salaire et le calcul des cotisations aux assurances sociales."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Le 13e salaire est-il obligatoire en Suisse ?",
+     "a": "Non. Il n'est dû que s'il est convenu, par exemple dans le contrat de travail ou une CCT."
+    },
+    {
+     "q": "Ai-je droit à un 13e salaire au prorata en cas de départ ?",
+     "a": "Oui, si un 13e salaire est convenu, il est dû au prorata de la période travaillée."
+    },
+    {
+     "q": "Quelle est la différence entre 13e salaire et gratification ?",
+     "a": "Le 13e salaire est un salaire fixe. Une gratification est une rétribution spéciale sur laquelle l'employeur peut décider au moins partiellement librement."
+    }
+   ],
+   "_src": "ada96ae6e296"
+  },
+  "mutterschaft-vaterschaft": {
+   "title": "Congé de maternité et congé de paternité",
+   "seo_title": "Congé maternité et congé paternité en Suisse",
+   "description": "14 semaines de congé de maternité, 2 semaines de congé pour l'autre parent : droit, montant de l'allocation (80 %, au plus CHF 220 par jour), protection contre le licenciement et vacances.",
+   "intro": "Les congés de maternité et de paternité sont réglés dans le Code des obligations, l'allocation passe par le régime des allocations pour perte de gain (APG). Pour les RH, il s'agit des délais, de l'annonce à la caisse de compensation, de la protection contre le licenciement et de la question de savoir si l'employeur doit verser plus de 80 %.",
+   "sections": [
+    {
+     "h": "Congé de maternité",
+     "p": "Après l'accouchement, les travailleuses ont droit à un congé de maternité d'au moins 14 semaines (art. 329f CO). L'allocation de maternité s'élève à 80 % du revenu moyen de l'activité lucrative obtenu avant l'accouchement, au plus CHF 220 par jour, pendant 98 jours au maximum. Il faut notamment que la mère ait été assurée à l'AVS durant les neuf mois précédant l'accouchement et qu'elle ait exercé une activité lucrative pendant au moins cinq mois. Si elle reprend le travail avant, le droit prend fin."
+    },
+    {
+     "h": "Congé de l'autre parent",
+     "p": "L'autre parent a droit à un congé de deux semaines, qui peut être pris dans les six mois suivant la naissance, en bloc ou sous forme de journées (art. 329g CO). Là aussi, l'APG verse 80 % du revenu, au plus CHF 220 par jour, pour 14 indemnités journalières au maximum. Les employeurs ne peuvent pas réduire les vacances en raison de ce congé."
+    },
+    {
+     "h": "Ce que l'employeur doit en plus",
+     "p": "L'allocation APG remplace en principe le maintien du salaire selon l'art. 324a CO (art. 324b CO). La doctrine est partagée sur la question de savoir si, pour les salaires supérieurs au montant maximal, l'employeur doit la différence jusqu'à 80 %. De nombreux contrats de travail, CCT ou règlements du personnel prévoient toutefois une prestation plus élevée, par exemple 100 % du salaire ou un congé plus long ; l'employeur paie alors la différence. Si une mère n'a pas droit à l'APG, le maintien du salaire selon le Code des obligations s'applique."
+    },
+    {
+     "h": "Protection contre le licenciement et vacances",
+     "p": "Pendant la grossesse et les 16 semaines suivant l'accouchement, l'employeur ne peut pas résilier après le temps d'essai ; un congé donné pendant cette période est nul (art. 336c al. 1 let. c CO). Les vacances ne peuvent pas être réduites en raison du congé de maternité (art. 329b al. 3 CO). Les accouchées ne peuvent pas être occupées durant les huit semaines suivant l'accouchement (art. 35a LTr)."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Combien de temps dure le congé de maternité en Suisse ?",
+     "a": "Au moins 14 semaines dès l'accouchement. Les contrats de travail ou CCT peuvent prévoir davantage."
+    },
+    {
+     "q": "Quel est le montant de l'allocation de maternité ?",
+     "a": "80 % du revenu moyen de l'activité lucrative avant l'accouchement, au plus CHF 220 par jour."
+    },
+    {
+     "q": "Combien de congé de paternité y a-t-il ?",
+     "a": "Deux semaines, à prendre dans les six mois suivant la naissance, en bloc ou sous forme de journées."
+    }
+   ],
+   "_src": "4f005628a711"
+  },
+  "freistellung": {
+   "title": "Libération de l'obligation de travailler : salaire, vacances et devoir de fidélité",
+   "seo_title": "Libération de travailler en Suisse : salaire, vacances, emploi",
+   "description": "Ce qui s'applique en cas de libération de l'obligation de travailler pendant le délai de congé : droit au salaire, prise des vacances et des heures supplémentaires, imputation d'un nouvel emploi et devoir de fidélité.",
+   "intro": "Les libérations de l'obligation de travailler sont fréquentes après un licenciement, mais ne sont pas expressément réglées par la loi. Les tribunaux ont clarifié les principales questions. Pour les RH, une convention de libération écrite réglant les vacances, les heures supplémentaires et un nouvel emploi est recommandée.",
+   "sections": [
+    {
+     "h": "Le salaire continue d'être versé",
+     "p": "Par la libération, l'employeur renonce à la prestation de travail, mais les rapports de travail subsistent jusqu'à la fin du délai de congé. Le salaire reste dû, y compris les allocations régulières. Il n'existe en règle générale pas de droit à être occupé, sauf dans les professions où l'absence de pratique est préjudiciable ; la libération est donc en principe possible en tout temps."
+    },
+    {
+     "h": "Vacances et heures supplémentaires",
+     "p": "Le fait que les vacances et les soldes d'heures supplémentaires soient considérés comme pris pendant la libération dépend des circonstances. Selon la jurisprudence, la prise des vacances est exigible si la durée de la libération est nettement plus longue que le solde de vacances et qu'il reste suffisamment de temps pour chercher un emploi. Il est plus clair d'indiquer expressément dans la déclaration de libération que les vacances et les heures supplémentaires sont compensées par la libération."
+    },
+    {
+     "h": "Nouvel emploi pendant la libération",
+     "p": "Si la personne libérée accepte un nouvel emploi, elle doit en règle générale se laisser imputer le salaire qu'elle y obtient, à moins que l'employeur n'y ait renoncé ; les tribunaux se fondent pour cela sur l'art. 324 al. 2 CO. Si l'employeur renonce expressément à l'imputation, celle-ci n'a pas lieu. L'exercice d'une activité concurrente reste interdit jusqu'à la fin des rapports de travail."
+    },
+    {
+     "h": "Devoir de fidélité et maladie",
+     "p": "Le devoir de fidélité et la confidentialité continuent de s'appliquer jusqu'à la fin des rapports de travail (art. 321a CO). Même pendant une libération, une maladie ou un accident peuvent prolonger le délai de congé selon les règles des périodes de protection (art. 336c al. 2 CO) ; la question de savoir si et pour combien de temps dépend du cas d'espèce. Les biens de l'entreprise comme l'ordinateur portable ou le badge devraient être restitués lors de la libération."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Le salaire doit-il être versé en cas de libération de l'obligation de travailler ?",
+     "a": "Oui, jusqu'à la fin du délai de congé, y compris les allocations régulières."
+    },
+    {
+     "q": "Les vacances sont-elles prises pendant la libération ?",
+     "a": "Souvent oui, si la libération est nettement plus longue que le solde de vacances. Une règle expresse dans la déclaration de libération est plus claire."
+    },
+    {
+     "q": "Puis-je commencer un nouvel emploi pendant la libération ?",
+     "a": "Oui, mais pas une activité concurrente. Le nouveau salaire est en règle générale imputé sur l'ancien, sauf si l'employeur y renonce."
+    }
+   ],
+   "_src": "c65864dea847"
+  },
+  "homeoffice": {
+   "title": "Télétravail : droit, frais et frontaliers",
+   "seo_title": "Télétravail en Suisse : droit, frais, frontaliers",
+   "description": "Existe-t-il un droit au télétravail ? Qui paie le loyer et l'infrastructure, qu'en est-il du temps de travail et de la protection des données, et qu'est-ce qui est important pour les frontaliers en matière d'assurances sociales ?",
+   "intro": "Le télétravail fait partie du quotidien de nombreuses entreprises, mais il n'existe pas de réglementation légale spécifique en Suisse. Les règles générales du Code des obligations et de la loi sur le travail s'appliquent. Un règlement sur le télétravail crée de la clarté, notamment pour les frais et les frontaliers.",
+   "sections": [
+    {
+     "h": "Ni droit ni obligation",
+     "p": "Ni les collaborateurs ni l'employeur ne peuvent imposer unilatéralement le télétravail ; il faut un accord ou une règle dans un règlement. Qui propose le télétravail peut le soumettre à des conditions et le modifier moyennant un préavis raisonnable, pour autant qu'il ne fasse pas partie intégrante du contrat. Des critères clairs facilitent l'égalité de traitement dans l'équipe."
+    },
+    {
+     "h": "Qui paie l'infrastructure et le loyer ?",
+     "p": "L'employeur doit fournir les instruments de travail et le matériel ou indemniser convenablement (art. 327 CO) et rembourser les frais nécessaires (art. 327a CO). Selon un arrêt du Tribunal fédéral (4A_533/2018), une part du loyer peut être due si l'employeur ne met pas de place de travail à disposition et que les collaborateurs doivent donc travailler à domicile. S'ils travaillent volontairement à domicile alors qu'une place au bureau est disponible, il n'existe en règle générale pas de droit. Un forfait est admis s'il couvre les frais."
+    },
+    {
+     "h": "Temps de travail, santé et protection des données",
+     "p": "La loi sur le travail s'applique aussi en télétravail : les durées maximales du travail, les temps de repos et l'obligation de saisir le temps de travail demeurent. L'employeur doit assurer une protection appropriée de la santé, par exemple au moyen d'indications sur l'ergonomie. En matière de protection des données, des instructions sur les appareils, le réseau, les impressions et les conversations confidentielles sont importantes ; une surveillance permanente du comportement des collaborateurs est interdite (art. 26 OLT 3). Le Parlement veut assouplir les règles (iv. pa. 16.484) : les deux conseils sont favorables, pour les collaborateurs disposant d'une grande autonomie horaire, à une plage journalière de 17 heures au lieu de 14 et à un repos de 9 heures au lieu de 11. Des divergences subsistent, notamment sur le travail du dimanche ; rien n'est en vigueur (état au 15 décembre 2026)."
+    },
+    {
+     "h": "Frontaliers : assurances sociales et impôts",
+     "p": "Depuis le 1er juillet 2023, les frontaliers d'États signataires de l'accord-cadre multilatéral restent assurés en Suisse en cas de télétravail dans l'État de résidence jusqu'à moins de 50 % du temps de travail, si une demande correspondante est déposée. Sans cet accord, la limite est de 25 %. Pour les impôts, des règles distinctes s'appliquent selon la convention de double imposition ; des tolérances propres au télétravail existent avec certains pays voisins. Les employeurs devraient donc saisir précisément les jours de télétravail des frontaliers."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Existe-t-il un droit au télétravail en Suisse ?",
+     "a": "Non. Le télétravail nécessite un accord entre l'employeur et les collaborateurs ou une règle dans un règlement."
+    },
+    {
+     "q": "L'employeur doit-il payer une partie du loyer en télétravail ?",
+     "a": "Seulement s'il ne met pas de place de travail à disposition et que le travail à domicile est donc nécessaire. En règle générale pas en cas de télétravail volontaire."
+    },
+    {
+     "q": "Combien de télétravail les frontaliers peuvent-ils faire ?",
+     "a": "Pour les assurances sociales, jusqu'à moins de 50 % si l'accord-cadre s'applique et qu'une demande est déposée. Pour les impôts, des règles propres à chaque pays s'appliquent."
+    }
+   ],
+   "_src": "d1cfcca9dad4"
+  },
+  "arbeitsvertrag": {
+   "title": "Contrat de travail : forme, contenu et obligation d'informer",
+   "seo_title": "Contrat de travail en Suisse : forme, contenu, obligations",
+   "description": "Un contrat de travail doit-il être écrit ? Quels points la loi prescrit, quand la forme écrite est nécessaire et ce qu'un bon contrat de travail doit contenir.",
+   "intro": "En Suisse, un contrat de travail naît en principe sans forme particulière, même oralement ou par le simple fait de travailler contre salaire. Un contrat écrit soigné en vaut néanmoins la peine : de nombreuses dérogations à la loi ne s'appliquent que si elles sont convenues par écrit, et l'employeur a une obligation légale d'informer.",
+   "sections": [
+    {
+     "h": "Sans forme, mais pas n'importe comment",
+     "p": "Selon l'art. 320 CO, le contrat individuel de travail n'est soumis à aucune forme spéciale. Il est aussi réputé conclu lorsque quelqu'un accomplit un travail qui, d'après les circonstances, ne doit être fourni que contre un salaire. Pour certains accords, la loi exige toutefois la forme écrite, par exemple pour une prohibition de concurrence (art. 340 CO), un temps d'essai dérogeant à la règle (art. 335b CO), des délais de congé différents (art. 335c CO) ou l'exclusion de la rétribution des heures supplémentaires (art. 321c CO). Si la forme fait défaut, la règle légale s'applique."
+    },
+    {
+     "h": "L'obligation d'informer selon l'art. 330b CO",
+     "p": "Si les rapports de travail ont été conclus pour une durée indéterminée ou pour plus d'un mois, l'employeur doit informer par écrit, au plus tard un mois après le début, sur : le nom des parties, la date du début des rapports de travail, la fonction, le salaire et les éventuels suppléments ainsi que la durée hebdomadaire du travail. Les modifications ultérieures doivent aussi être communiquées par écrit. Un contrat de travail écrit remplit en règle générale cette obligation en même temps."
+    },
+    {
+     "h": "Ce qui doit figurer dans un bon contrat",
+     "p": "Outre les indications obligatoires, on trouve typiquement en pratique : le taux d'occupation et le lieu de travail, le temps d'essai et les délais de congé, les éléments du salaire comme le 13e salaire, le bonus ou la gratification, le droit aux vacances, le règlement des heures supplémentaires, des frais et du télétravail, le renvoi aux règlements et au manuel du personnel ainsi que, le cas échéant, une prohibition de concurrence. Les règlements ne s'appliquent que s'ils font partie du contrat ; le contrat devrait donc y renvoyer clairement."
+    },
+    {
+     "h": "Durée déterminée ou indéterminée",
+     "p": "Un contrat de durée déterminée prend fin sans résiliation à l'expiration de la durée convenue (art. 334 CO). Pendant sa durée, il ne peut être résilié de manière ordinaire que si cela a été convenu. Si des contrats de durée déterminée sont conclus successivement sans motif objectif, cela peut constituer un contournement de la protection contre le licenciement ; les rapports sont alors traités comme étant de durée indéterminée."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Un contrat de travail oral est-il valable ?",
+     "a": "Oui. Le contrat de travail n'est en principe soumis à aucune forme. L'employeur doit toutefois communiquer les principaux éléments par écrit dans un délai d'un mois (art. 330b CO), et certains accords ne valent que par écrit."
+    },
+    {
+     "q": "Que se passe-t-il si le contrat ne dit rien sur le temps d'essai ?",
+     "a": "Le premier mois est alors considéré comme temps d'essai (art. 335b CO). Un temps d'essai plus long, jusqu'à trois mois, doit être convenu par écrit."
+    },
+    {
+     "q": "Le règlement du personnel s'applique-t-il automatiquement ?",
+     "a": "Non. Un règlement n'est contraignant que s'il fait partie du contrat, par exemple par un renvoi clair dans le contrat de travail et la possibilité d'en prendre connaissance."
+    }
+   ],
+   "_src": "fc0d30a047c4"
   }
  }
 }
