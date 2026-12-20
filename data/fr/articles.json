@@ -351,6 +351,103 @@
     }
    ],
    "_src": "509f630c2dfb"
+  },
+  "krypto-informationsaustausch-2027-estv-wegleitung-firmen": {
+   "title": "Échange de renseignements sur les cryptoactifs 2027 : ce que les prestataires et les entreprises détenant des cryptoactifs doivent faire maintenant",
+   "seo_title": "Échange de renseignements crypto 2027 : obligations des entreprises",
+   "teaser": "Dès le 1er janvier 2027, les prestataires de services crypto suisses doivent enregistrer leurs clients à des fins fiscales. L'AFC a publié son guide le 16 décembre. Les entreprises qui détiennent elles-mêmes des cryptoactifs doivent aussi s'attendre à des questions de leur plateforme.",
+   "summary": "La Suisse met en œuvre l'échange automatique de renseignements sur les cryptoactifs dès le 1er janvier 2027. Qui échange des cryptoactifs à titre professionnel pour des clients a besoin au préalable d'une autocertification pour les nouveaux clients ; pour les clients existants, le délai court jusqu'au 31 décembre 2027. Le premier échange de données avec les États partenaires est prévu dès 2028. Les entreprises détenant des cryptoactifs sur une plateforme doivent indiquer leur résidence fiscale et, le cas échéant, les personnes qui les contrôlent.",
+   "takeaways": [
+    "Vérifier si sa propre offre (échange, intermédiation, garde avec pouvoir de disposition) remplit l'un des quatre critères de professionnalité et consigner le résultat par écrit.",
+    "Prestataires : adapter d'ici le 1er janvier 2027 l'entrée en relation avec les nouveaux clients de sorte qu'aucun compte ne soit ouvert sans autocertification valable.",
+    "Entreprises détenant des cryptoactifs : recenser les plateformes et les portefeuilles, clarifier la résidence et la classification et déterminer qui signe l'autocertification.",
+    "Comparer les indications sur les personnes exerçant le contrôle avec les annonces au registre de transparence. Les notions ne coïncident pas dans tous les cas, les écarts devraient pouvoir être justifiés."
+   ],
+   "sections": [
+    {
+     "h": "Ce qui s'applique désormais",
+     "p": "L'Administration fédérale des contributions (AFC) a publié le 16 décembre 2026 le guide relatif au cadre de déclaration des cryptoactifs (CARF), deux semaines avant le lancement. Le principe est connu des comptes bancaires : les prestataires identifient leurs clients et déclarent les transactions des personnes et entreprises fiscalement résidentes dans un État partenaire. L'AFC transmet les données. Le 25 novembre, le Conseil fédéral a approuvé 57 États partenaires, dont tous les États de l'UE et le Royaume-Uni. Les bases légales figurent depuis début 2026 dans la loi sur l'échange automatique de renseignements (LEAR) ; elles s'appliquent dès 2027."
+    },
+    {
+     "h": "Qui est considéré comme prestataire",
+     "p": "Les bourses et les banques ne sont pas les seules soumises à l'obligation de déclarer. Est visé quiconque échange à titre professionnel des cryptoactifs pour des clients ou pour leur compte, comme contrepartie, intermédiaire ou exploitant d'une plateforme de négociation. Selon le guide, est déjà considéré comme professionnel celui qui remplit l'un des quatre critères suivants : plus de CHF 50'000 de produit brut par an, plus de 20 clients par an avec plus que des opérations uniques, un pouvoir de disposition sur des avoirs de clients de plus de CHF 5 millions ou un volume de plus de CHF 2 millions par an. Ne sont notamment pas visés les purs fournisseurs de logiciels de portefeuille ou les gestionnaires de fortune agissant au nom du client. Dans les cas limites, une clarification documentée en vaut la peine."
+    },
+    {
+     "h": "Les délais pour les prestataires",
+     "p": "Pour les relations d'affaires dès le 1er janvier 2027, l'autocertification doit en principe être disponible avant l'entrée en relation. Pour les relations plus anciennes, le 31 décembre 2027 s'applique. Si les indications font défaut, le prestataire peut bloquer les transactions ou mettre fin à la relation. Il doit s'inscrire spontanément auprès de l'AFC, au plus tard à la fin de l'année civile au cours de laquelle il remplit les conditions. La déclaration se fait dans les six mois suivant la fin de l'année, pour 2027 donc d'ici fin juin 2028. Même qui n'a rien à déclarer doit le communiquer. Les clients concernés doivent être informés d'ici le 31 janvier de l'année au cours de laquelle des données sont transmises pour la première fois à l'étranger. Les documents doivent être conservés dix ans."
+    },
+    {
+     "h": "Ce qui concerne les entreprises détenant elles-mêmes des cryptoactifs",
+     "p": "Une entreprise détenant des cryptoactifs auprès d'un prestataire doit indiquer son nom, son adresse, sa résidence fiscale et selon le cas son numéro d'identification fiscale. S'y ajoute la classification comme entité active ou passive, principalement selon les revenus et les actifs. Pour les sociétés passives, typiquement les pures sociétés de gestion de fortune ou de participations, les personnes exerçant le contrôle sont aussi identifiées. Si la classification ne peut pas être clarifiée, l'entreprise est considérée comme passive. Si une entreprise accepte des cryptoactifs en paiement, son prestataire de paiement peut avoir besoin d'informations supplémentaires sur le client pour les montants supérieurs à USD 50'000. Selon un aperçu de l'étude MME, des amendes allant jusqu'à CHF 10'000 sont encourues pour de fausses autocertifications, et jusqu'à CHF 250'000 pour les violations intentionnelles des obligations par les prestataires."
+    }
+   ],
+   "_src": "9abee1d1fcf4"
+  },
+  "pikettdienst-feiertage-it-patch-24-stunden-bacs": {
+   "title": "Service de piquet pendant les fêtes : ce qui s'applique lorsque l'informatique doit appliquer un correctif dans les 24 heures",
+   "seo_title": "Service de piquet pendant les fêtes : règles pour employeurs",
+   "teaser": "L'Office fédéral de la cybersécurité appelle les entreprises à combler les failles critiques au plus tard après 24 heures et à déconnecter les systèmes si nécessaire. Entre Noël et Nouvel An, cela devient une question de personnel : qui est de piquet, à quelle fréquence, à quelles conditions, et qu'en est-il du salaire si les systèmes sont à l'arrêt ?",
+   "summary": "Le 16 décembre 2026, l'OFCS a fait état de 101 cyberincidents soumis à l'obligation d'annoncer au cours des deux premières semaines de décembre, après 82 pour tout le mois de novembre et environ 40 par mois auparavant. Il recommande de combler les failles de sécurité critiques immédiatement, au plus tard dans les 24 heures. Qui a besoin pour cela d'un service de piquet pendant les fêtes doit respecter la loi sur le travail : en règle générale au maximum sept jours de piquet sur quatre semaines, une autorisation pour les dimanches et jours fériés et un repos compensatoire après les interventions. Si l'entreprise déconnecte des systèmes par précaution, le salaire reste en principe dû.",
+   "takeaways": [
+    "Clarifier cette semaine avec l'informatique : qui est joignable du 19 décembre au 3 janvier et quels jours, qui assure la suppléance, et qui peut décider de déconnecter un système ?",
+    "Vérifier le plan de piquet au regard de la règle des sept jours et demander à l'inspection cantonale du travail si une autorisation est nécessaire pour les dimanches et jours fériés ou si une exception selon l'OLT 2 s'applique.",
+    "Fixer un délai de réaction réaliste. L'OFCS parle de 24 heures, pas de minutes. Un délai d'intervention très court transforme vite le piquet en temps de travail rémunéré.",
+    "Si un prestataire informatique externe est compétent, faire confirmer par écrit sa disponibilité pendant les fêtes. Selon l'OFCS, les prestataires spécialisés atteignent leurs limites de capacité.",
+    "Tenir prête une liste de travaux réalisables sans informatique et indiquer aux supérieurs comment saisir les heures perdues."
+   ],
+   "sections": [
+    {
+     "h": "La situation : 101 annonces en deux semaines",
+     "p": "L'OFCS a publié le 16 décembre une nouvelle appréciation de la situation. Les exploitants d'infrastructures critiques ont annoncé 101 incidents au cours des deux premières semaines de décembre ; pour tout le mois de novembre, il y en avait eu 82, auparavant environ 40 par mois en moyenne. Selon les agences ATS et Reuters, 29 attaques au moyen d'agents d'IA sont confirmées depuis novembre, le plus souvent dans la branche informatique et le secteur financier. Les attaquants utilisent des méthodes connues, mais beaucoup plus rapidement. L'OFCS recommande donc le principe « Patch first, fix later » : d'abord combler la faille, puis corriger d'éventuelles erreurs consécutives. Si ce n'est pas possible assez rapidement, le système doit être déconnecté d'Internet. Selon l'OFCS, les attaques n'ont pas encore causé de pannes, des interruptions n'ont eu lieu que là où des systèmes ont été déconnectés par précaution."
+    },
+    {
+     "h": "Planifier le piquet : 16 jours nécessitent généralement trois personnes",
+     "p": "Un objectif de 24 heures ne peut être tenu pendant les fêtes que si quelqu'un est joignable. Selon l'art. 14 OLT 1, une personne peut effectuer un service de piquet au maximum sept jours sur une période de quatre semaines, suivis de deux semaines sans piquet. Du samedi 19 décembre au dimanche 3 janvier, il y a 16 jours. Il faut donc au moins trois personnes. Si l'entreprise manque de personnel qualifié, jusqu'à 14 jours sont exceptionnellement possibles, pour autant que la personne n'effectue pas plus de cinq interventions par mois en moyenne sur l'année. Les horaires de travail doivent en règle générale être communiqués deux semaines à l'avance (art. 69 OLT 1). Qui n'établit le plan que maintenant mise donc de préférence sur des volontaires et consigne leur accord par écrit. Les collaborateurs ayant des responsabilités familiales ne peuvent être affectés à court terme qu'avec leur accord, et seulement si une autre solution n'est pas exigible. Les femmes enceintes et allaitantes ne peuvent pas être de piquet."
+    },
+    {
+     "h": "Dimanches et jours fériés : autorisation, supplément, temps de repos",
+     "p": "Pour le piquet de nuit, le dimanche et les jours fériés assimilés, le SECO exige une autorisation, sauf si l'entreprise en est dispensée selon l'OLT 2. Pour le travail dominical temporaire, le canton est compétent. Il suppose un besoin urgent et l'accord de la personne, le supplément de salaire est de 50 % (art. 19 LTr). Les cantons déterminent quels jours fériés sont assimilés au dimanche ; il existe des différences pour la Saint-Étienne. Qui est de piquet à domicile ne travaille que pendant les interventions et le temps de trajet nécessaire. Si l'entreprise exige toutefois une réaction en quelques minutes, tout le temps de piquet peut être considéré comme temps de travail. Si les interventions ne laissent pas au moins quatre heures de repos consécutives, onze heures complètes de repos doivent suivre la dernière intervention. La simple disponibilité doit aussi être indemnisée. Le taux peut être inférieur au salaire normal et doit figurer dans le contrat ou le règlement."
+    },
+    {
+     "h": "Urgence ou maintenance planifiable ?",
+     "p": "En cas de véritable urgence, l'art. 26 OLT 1 admet le travail supplémentaire même de nuit et le dimanche, par exemple pour des interventions de piquet qui préviennent ou réparent un dommage. Le SECO interprète la disposition de manière restrictive : les travaux planifiables n'en font pas partie. Notre appréciation : une faille critique connue le 25 décembre et déjà exploitée plaide pour une urgence. La mise à jour mensuelle ou une migration de serveur volontairement placée pendant les jours calmes plaide en sens contraire. Consignez donc brièvement pour chaque intervention quelle faille a été connue et quand, et pourquoi le travail ne pouvait pas attendre. Le travail supplémentaire effectué dans ces cas particuliers doit en partie être compensé par du temps libre dans les six semaines."
+    },
+    {
+     "h": "Systèmes déconnectés : qui supporte la perte de travail ?",
+     "p": "Si l'entreprise déconnecte des systèmes par précaution et que les collaborateurs ne peuvent de ce fait pas travailler, elle supporte en principe le risque. Qui offre son travail reçoit le salaire et ne doit pas rattraper les heures (art. 324 CO). L'employeur dispose néanmoins d'une marge de manœuvre : il peut attribuer d'autres tâches raisonnables réalisables sans le système, par exemple classement, inventaire, formation ou service téléphonique. Si des vacances d'entreprise ont été fixées à temps, la question ne se pose pas pendant cette période. Les heures supplémentaires peuvent aussi être réduites si les collaborateurs sont d'accord ou si le contrat ou le règlement le prévoient."
+    }
+   ],
+   "_src": "0948750b89e5"
+  },
+  "bvger-b-3301-2026-kurzarbeit-stundenwerte-rueckforderung": {
+   "title": "Chômage partiel avec cachets et forfaits : les heures ne doivent pas être converties (TAF B-3301/2026)",
+   "seo_title": "Chômage partiel avec cachets et forfaits (TAF B-3301/2026)",
+   "teaser": "Une entreprise culturelle rémunérait ses artistes par des cachets selon le programme et adaptait les heures en conséquence dans le formulaire de chômage partiel. Cela lui coûte CHF 184'030. Ce que les entreprises versant des cachets, forfaits ou salaires par intervention devraient clarifier avant un préavis.",
+   "summary": "Qui ne paie pas ses collaborateurs à l'heure doit néanmoins indiquer la perte de travail en heures en cas de chômage partiel. Le Tribunal administratif fédéral a décidé le 9 novembre 2026 qu'une entreprise culturelle ne pouvait pas adapter les valeurs à son modèle de cachets. Elle doit rembourser CHF 184'030.50. Même des contacts répétés avec les autorités n'ont pas protégé l'entreprise, car personne n'avait expressément confirmé son calcul.",
+   "takeaways": [
+    "Établir une liste des collaborateurs sans salaire horaire fixe ni taux d'occupation fixe et fixer par écrit les heures normales de chaque personne avant que le chômage partiel ne devienne nécessaire.",
+    "Dans le formulaire, déclarer les heures issues du contrôle du temps de travail, même si le montant ainsi calculé ne correspond pas exactement à la perte de salaire effective.",
+    "Si le formulaire ne correspond pas au modèle salarial, soumettre son propre calcul à la caisse de chômage avec un exemple chiffré et ne l'appliquer qu'après confirmation écrite expresse."
+   ],
+   "sections": [
+    {
+     "h": "Le cas : des cachets selon le programme au lieu d'heures fixes",
+     "p": "Une société anonyme du secteur culturel a perçu de mars 2020 à février 2022 environ CHF 2,54 millions d'indemnités en cas de réduction de l'horaire de travail. En octobre 2025, plus de trois ans après la dernière période d'indemnisation, un organe de contrôle externe mandaté par le SECO a vérifié les documents. Il a constaté des erreurs dans les heures perdues de mars à juin 2021. Le SECO a exigé le remboursement de CHF 184'030.50 et rejeté l'opposition en mars 2026. Devant le tribunal, l'entreprise a contesté les corrections pour mars à mai 2021, soit CHF 98'087.23 au total. Son argument : le formulaire officiel ne reflète pas correctement un modèle avec cachets et programme."
+    },
+    {
+     "h": "L'arrêt : le modèle salarial ne change pas les heures",
+     "p": "Le tribunal a suivi le SECO. Pendant la pandémie s'appliquait une procédure sommaire simplifiée, qui calculait l'indemnité pour l'ensemble de l'entreprise et non pour chaque personne individuellement. Certaines distorsions font partie de ce système et doivent être acceptées. Un modèle salarial particulier ne change rien au fait que la perte de travail doit pouvoir être déterminée en heures. Pour mars et avril 2021, le SECO pouvait donc remplacer les valeurs déclarées par les heures issues du contrôle du temps de travail. Pour mai 2021, l'entreprise n'avait indiqué aucune heure normale. Le SECO les a complétées, et l'entreprise n'a pas pu démontrer que ces valeurs étaient fausses."
+    },
+    {
+     "h": "Les contacts avec l'autorité ne protègent pas",
+     "p": "L'entreprise a aussi invoqué des contacts répétés avec les autorités. Cela n'a pas suffi, car il manquait une confirmation expresse que précisément cette méthode de calcul était admissible. Pour les RH, c'est le point pratique le plus important : un appel téléphonique ou un versement sans objection ne constitue pas encore une assurance. Qui veut s'écarter du formulaire devrait présenter son propre calcul par écrit avec un exemple chiffré et exiger une réponse écrite claire. À défaut, mieux vaut décompter selon la norme."
+    },
+    {
+     "h": "Quels modèles salariaux peuvent être concernés",
+     "p": "L'arrêt concerne des règles spéciales de la pandémie qui ne s'appliquent plus telles quelles. Le principe qui les sous-tend vaut toutefois aussi pour le chômage partiel ordinaire : la perte de travail doit être déterminable et le temps de travail suffisamment contrôlable (art. 31 al. 3 let. a LACI). Notre appréciation : c'est délicat partout où salaire et heures divergent, par exemple pour les cachets, les forfaits journaliers et par intervention, le salaire aux pièces ou les commissions élevées. Notre article du 15 décembre sur l'arrêt 8C_305/2026 montre à quoi doit ressembler une saisie du temps qui résiste à un contrôle. Le nouvel arrêt pouvait faire l'objet d'un recours au Tribunal fédéral dans les 30 jours. Nous ne savons pas si cela a été le cas."
+    }
+   ],
+   "_src": "dc58fe318956"
   }
  },
  "termine": {

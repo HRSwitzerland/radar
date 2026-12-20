@@ -208,6 +208,24 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-krypto-informationsaustausch-2027-estv-wegleitung-firmen@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Échange de renseignements sur les cryptoactifs 2027 : ce que les p
+ restataires et les entreprises détenant des cryptoactifs doivent faire ma
+ intenant
+DESCRIPTION:Dès le 1er janvier 2027\, les prestataires de services crypto 
+ suisses doivent enregistrer leurs clients à des fins fiscales. L'AFC a pu
+ blié son guide le 16 décembre. Les entreprises qui détiennent elles-mê
+ mes des cryptoactifs doivent aussi s'attendre à des questions de leur pla
+ teforme.\n\nhttps://hr-radar.ch/artikel/krypto-informationsaustausch-2027-
+ estv-wegleitung-firmen.html
+URL:https://hr-radar.ch/artikel/krypto-informationsaustausch-2027-estv-wegl
+ eitung-firmen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-d97a64bdac0f92f4@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270120
