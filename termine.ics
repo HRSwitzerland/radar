@@ -81,6 +81,24 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-lohnausweis-2027-wegleitung-naturalgeschenke@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Certificat de salaire 2027 : pour les cadeaux de plus de CHF 600\, 
+ seul l'excédent compte désormais
+DESCRIPTION:L'Administration fédérale des contributions a publié le 14 d
+ écembre le guide d'établissement du certificat de salaire pour 2027. Pou
+ r les cadeaux en nature\, un piège disparaît\, mais seulement pour l'ann
+ ée fiscale 2027. Pour les certificats de salaire envoyés en janvier\, la
+  règle plus stricte s'applique encore\, et l'AVS calcule autrement.\n\nht
+ tps://hr-radar.ch/artikel/lohnausweis-2027-wegleitung-naturalgeschenke.htm
+ l
+URL:https://hr-radar.ch/artikel/lohnausweis-2027-wegleitung-naturalgeschenk
+ e.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-dfc6e0bd40f37167@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270101
