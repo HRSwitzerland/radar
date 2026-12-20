@@ -17,10 +17,21 @@ SPEC = {
     "themen": ("themen.json", "themen", "slug", ["title", "short", "seo_title", "kicker", "description", "intro", "sections", "checklist", "compare", "faq"], None),
     "urteile": ("urteile.json", "items", "az", None, None),
     "praxisfragen": ("praxisfragen.json", "fragen", "slug", None, None),
+    "weeks": ("articles.json", "weeks", "id", None, "id"),
+    "newsletters": ("articles.json", "newsletters", "id", ["label", "title", "intro"], "date"),
 }
 TARGET = {"articles": ("articles.json", "articles"), "themen": ("themen.json", "themen"),
-          "urteile": ("urteile.json", "items"), "praxisfragen": ("praxisfragen.json", "fragen")}
-SKIP = {"id", "slug", "az", "category", "date", "published", "effective", "stand", "match", "refs", "sources", "see_also", "tags", "pdf", "tools", "vorlage", "url", "u", "th", "img"}
+          "urteile": ("urteile.json", "items"), "praxisfragen": ("praxisfragen.json", "fragen"),
+          "weeks": ("articles.json", "weeks"), "newsletters": ("articles.json", "newsletters")}
+SKIP = {"id", "slug", "az", "category", "date", "published", "effective", "stand", "match", "refs", "sources", "see_also", "tags", "pdf", "tools", "vorlage", "url", "u", "th", "img", "lead", "top", "articles", "label_short"}
+
+
+def src_hash(kind, x):
+    """Fingerabdruck der deutschen Texte eines Eintrags: ändert sich das Original, wird neu übersetzt."""
+    import hashlib
+    fields = SPEC[kind][3] or sorted(k for k, v in x.items() if k not in SKIP and isinstance(v, (str, list, dict)))
+    blob = json.dumps({f: x.get(f) for f in fields}, ensure_ascii=False, sort_keys=True)
+    return hashlib.sha1(blob.encode("utf-8")).hexdigest()[:12]
 
 
 def load(p, d=None):
@@ -39,8 +50,9 @@ def main():
     if isinstance(items, dict):
         items = [dict(v, **{key: k}) for k, v in items.items()]
     tf, tk = TARGET[kind]
-    done = set((load(os.path.join(ROOT, "data", "fr", tf), {}) or {}).get(tk, {}))
-    todo = [x for x in items if x.get(key) not in done]
+    done = (load(os.path.join(ROOT, "data", "fr", tf), {}) or {}).get(tk, {})
+    # offen: noch nie übersetzt, oder das deutsche Original hat sich seither geändert (neu: zuerst)
+    todo = [x for x in items if x.get(key) not in done or done[x[key]].get("_src") not in (None, src_hash(kind, x))]
     if sort:
         todo.sort(key=lambda x: x.get(sort, ""), reverse=True)
     if not n:

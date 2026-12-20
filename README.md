@@ -148,3 +148,15 @@ Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projek
 - Titel über 65 Zeichen erhalten keinen Zusatz «· HR Radar»; Beschreibungen werden auf 158 Zeichen gekürzt.
 - Seiten ohne eigene strukturierte Daten erhalten automatisch ein WebPage-JSON-LD.
 - Rechner verlinken unter «Mehr zum Thema» auf Themenseiten, die den Rechner in `tools` führen.
+
+## Französische Fassung (hr-radar.ch/fr/)
+
+Seit 20.12.2026 gibt es die ganze Website auch auf Französisch (Wunsch von Marc: «alles zweisprachig»).
+
+- **Aufbau:** `build.py` baut zuerst Deutsch und ruft sich dann mit `HR_LANG=fr` selbst auf; die französischen Seiten landen in `fr/`. `i18n.py` übersetzt die Oberfläche (Wörterbuch `data/fr/ui.json`), stellt Rechtsverweise um (Art. 335c OR → art. 335c CO, BGE → ATF, BGer → TF) und setzt Sprachumschalter und hreflang.
+- **Inhalte** liegen als Überlagerung in `data/fr/` (articles.json mit articles/weeks/newsletters/termine, themen.json, urteile.json, praxisfragen.json, software.json). Im französischen Lauf erscheint nur, was übersetzt ist; Links auf noch nicht übersetzte Seiten zeigen automatisch auf die deutsche Fassung.
+- **Neue oder geänderte Einträge** übersetzt die geplante Aufgabe «HR Radar – Übersetzung FR» (mehrmals täglich): `python3 scripts/fr_todo.py <art> <anzahl>` gibt die nächsten offenen Einträge aus (neueste zuerst; ein Eintrag gilt wieder als offen, sobald sich das deutsche Original ändert), danach übersetzen und mit `python3 scripts/fr_merge.py <art> <datei>` übernehmen. fr_merge prüft, dass Struktur und Links unverändert bleiben. Die deutschen Redaktionsaufgaben müssen nichts übersetzen.
+- **Übersetzungsregeln:** Französisch der Schweiz (Romandie): «CO», «LTr», «LPP», «LAA», «LACI», «LAFam», «Tribunal fédéral», «CCT», «AVS», «AC», «APG», «indemnités journalières maladie», «délai de congé», «période de protection», «licenciement immédiat», «congé abusif», Beträge wie «CHF 23'040», Daten «1er janvier 2027». Inhalt genau wiedergeben, nichts hinzufügen oder weglassen; Namen, Geschäftsnummern, Zahlen und Links unverändert. Quellenangaben (sources) bleiben im Original.
+- **Oberflächentexte:** Nach jedem Build listet `fr/_missing_ui.json` deutsche Oberflächentexte ohne Übersetzung; Übersetzungen als `{"exact": {...}}` (Zahlen als `{n}`) mit `fr_merge.py ui` ergänzen. Firmen- und Produktnamen bleiben.
+- **Newsletter FR:** eigene Ausgabe für eine eigene Brevo-Liste. Aktiv, sobald `site.newsletter_form_action_fr` (Brevo-Formular der französischen Liste) gesetzt ist und im Repository die Variablen `BREVO_LIST_ID_FR` (und optional `BREVO_ALERT_SEGMENT_ID_FR`) hinterlegt sind. Bis dahin zeigt fr/newsletter.html einen Hinweis.
+- Vorlagen (Word/PDF) gibt es vorerst nur auf Deutsch.

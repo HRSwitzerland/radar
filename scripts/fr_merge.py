@@ -19,6 +19,7 @@ TARGET = {
     "praxisfragen": ("praxisfragen.json", "fragen"),
     "urteile": ("urteile.json", "items"),
     "software": ("software.json", "tools"),
+    "newsletters": ("articles.json", "newsletters"),
 }
 
 
@@ -38,7 +39,8 @@ def save(p, d):
 
 LINKS = {"a", "th", "u", "url", "id", "slug", "az", "href"}
 SRC = {"articles": ("articles.json", "articles", "id"), "themen": ("themen.json", "themen", "slug"),
-       "urteile": ("urteile.json", "items", "az"), "praxisfragen": ("praxisfragen.json", "fragen", "slug")}
+       "urteile": ("urteile.json", "items", "az"), "praxisfragen": ("praxisfragen.json", "fragen", "slug"),
+       "weeks": ("articles.json", "weeks", "id"), "newsletters": ("articles.json", "newsletters", "id")}
 
 
 def same_shape(o, t, path, errs):
@@ -104,8 +106,18 @@ def main():
     if kind == "termine":
         d[key].update(new)
     else:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from fr_todo import src_hash
+        orig = {}
+        if kind in SRC:
+            sfn, lst, skey = SRC[kind]
+            src = load(os.path.join(ROOT, "data", sfn), {})
+            items = src.get(lst, src) if isinstance(src, dict) else src
+            orig = items if isinstance(items, dict) else {x.get(skey): x for x in items}
         for k, v in new.items():
             d[key].setdefault(k, {}).update(v)
+            if k in orig:
+                d[key][k]["_src"] = src_hash(kind, dict(orig[k], **({skey: k} if isinstance(items, dict) else {})))
     save(p, d)
     print(f"{kind}: {len(new)} übernommen, total {len(d[key])}")
 
