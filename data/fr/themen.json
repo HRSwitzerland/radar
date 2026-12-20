@@ -323,6 +323,205 @@
     }
    ],
    "_src": "b90f96b9d948"
+  },
+  "kuendigung": {
+   "title": "Licenciement en droit du travail : délais, forme et protection",
+   "seo_title": "Délai de congé en Suisse : délais, forme, abus",
+   "description": "Délais de congé selon le CO, résiliation pendant le temps d'essai, motivation, congé abusif et opposition : l'aperçu pour les RH, avec calculateur et jugements récents.",
+   "intro": "En droit suisse du travail, le licenciement ordinaire est en principe libre : employeurs et travailleurs peuvent mettre fin à des rapports de travail de durée indéterminée sans motif particulier. Les limites sont les délais de congé, les périodes de protection et l'interdiction du congé abusif. Vous trouvez ici les règles de base, les erreurs typiques et tous les articles sur le thème.",
+   "sections": [
+    {
+     "h": "Les délais de congé légaux",
+     "p": "Pendant le temps d'essai, les rapports de travail peuvent être résiliés à tout moment moyennant un délai de sept jours (art. 335b CO). Ensuite, selon l'art. 335c CO, le délai est d'un mois la première année de service, de deux mois de la deuxième à la neuvième année incluse et de trois mois dès la dixième année, chaque fois pour la fin d'un mois ; une autre échéance peut aussi être convenue contractuellement. Des dérogations sont possibles par accord écrit, contrat-type de travail ou convention collective ; le délai ne peut être réduit à moins d'un mois que par CCT et seulement pour la première année de service. Si l'employeur résilie et que le droit au congé de l'autre parent existe encore, le délai de congé est prolongé du nombre de jours de congé non pris (art. 335c al. 3 CO)."
+    },
+    {
+     "h": "Forme et motivation",
+     "p": "La loi ne prescrit aucune forme pour le congé ; un congé oral est valable. Le contrat de travail, la CCT ou le CTT peuvent toutefois exiger la forme écrite. Pour des raisons de preuve, la forme écrite avec réception prouvable est de toute façon recommandée, par exemple par lettre recommandée ou remise en mains propres contre signature. C'est le moment où le congé parvient au destinataire qui compte, et non la date du timbre postal ; la partie qui résilie doit prouver la réception. Sur demande, la partie qui résilie doit motiver le congé par écrit (art. 335 al. 2 CO). La motivation devrait être véridique et complète, car elle devient souvent le moyen de preuve central dans un litige ultérieur."
+    },
+    {
+     "h": "Congé abusif",
+     "p": "Est abusif notamment un congé donné en raison d'une qualité personnelle, de l'exercice de droits constitutionnels, à titre de représailles après que des prétentions résultant du contrat de travail ont été invoquées, ou lors d'un licenciement collectif sans consultation (art. 336 CO). Le congé reste valable, mais la personne concernée peut demander une indemnité allant jusqu'à six mois de salaire, et au plus deux mois de salaire en cas d'absence de consultation lors d'un licenciement collectif (art. 336a CO). Il faut pour cela une opposition écrite avant la fin du délai de congé et une action dans les 180 jours après la fin des rapports de travail (art. 336b CO). Le caractère abusif doit en principe être prouvé par la personne licenciée. Un congé en raison d'un conflit sur le lieu de travail est aussi admissible si l'employeur a auparavant pris et documenté des mesures raisonnables pour désamorcer la situation ; tout congé après une critique n'est pas un congé-représailles (TF 4A_31/2026). Dans le paquet Suisse-UE, les deux conseils ont approuvé une protection renforcée contre le licenciement pour les représentants élus des travailleurs ; rien n'est en vigueur, le vote final et la votation populaire sont encore à venir."
+    },
+    {
+     "h": "Erreurs typiques en pratique",
+     "p": "Les périodes de protection sont souvent oubliées, par exemple lorsqu'un congé est donné peu après un arrêt maladie, ou l'échéance est mal calculée. Un congé donné par l'employeur pendant une période de protection est nul (art. 336c CO). Une nouvelle maladie, suffisamment indépendante du premier événement, peut déclencher une nouvelle période de protection, même si la première est déjà échue ; l'indépendance doit être prouvée par le travailleur (TF 4A_236/2026). Les congés dont la chronologie donne l'impression d'une réaction à une plainte ou à un certificat médical sont également problématiques. Une documentation soigneuse des problèmes de prestations ou de comportement et un processus ordonné avec entretien, avertissement et décision protègent contre de tels reproches."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quel est le délai de congé pendant le temps d'essai ?",
+     "a": "Sept jours, à moins que le contrat de travail, le CTT ou la CCT n'en disposent autrement par écrit. Le congé est possible à tout moment, pas seulement pour la fin d'un mois (art. 335b CO)."
+    },
+    {
+     "q": "Un congé doit-il être motivé ?",
+     "a": "Seulement à la demande de la partie licenciée, mais alors par écrit (art. 335 al. 2 CO). L'absence de motivation ne rend pas le congé nul."
+    },
+    {
+     "q": "Quelles sont les conséquences d'un congé abusif ?",
+     "a": "Le congé reste valable. Le tribunal peut toutefois allouer une indemnité allant jusqu'à six mois de salaire (au plus deux en cas d'absence de consultation lors d'un licenciement collectif) si la personne concernée a formé opposition par écrit à temps et a agi en justice dans les 180 jours après la fin des rapports de travail."
+    },
+    {
+     "q": "Puis-je licencier pendant une maladie ?",
+     "a": "Après le temps d'essai, pas pendant la période de protection : en cas d'incapacité de travail non fautive, elle est de 30 jours la première année de service, de 90 jours de la deuxième à la cinquième année et de 180 jours dès la sixième année. Un congé donné pendant cette période est nul. Un congé donné auparavant reste valable, mais le délai de congé est suspendu (art. 336c CO)."
+    }
+   ],
+   "_src": "40a7e4398b85"
+  },
+  "sperrfristen": {
+   "title": "Périodes de protection : licenciement en cas de maladie, d'accident et de grossesse",
+   "seo_title": "Période de protection : maladie et accident (art. 336c CO)",
+   "description": "Quand un congé en temps inopportun est nul, combien de temps dure la période de protection en cas de maladie et comment le délai de congé est prolongé : aperçu avec calculateur.",
+   "intro": "Après le temps d'essai, l'employeur ne peut pas résilier pendant certaines périodes. Les périodes de protection selon l'art. 336c CO protègent les collaborateurs malades, accidentés, enceintes ou en service militaire. Les erreurs coûtent particulièrement cher ici, car un congé donné pendant la période de protection est nul.",
+   "sections": [
+    {
+     "h": "Les principales périodes de protection",
+     "p": "En cas d'incapacité de travail non fautive due à une maladie ou un accident, la période de protection est de 30 jours la première année de service, de 90 jours de la deuxième à la cinquième année incluse et de 180 jours dès la sixième année. Pendant la grossesse et les 16 semaines qui suivent l'accouchement, un congé de l'employeur est exclu. Sont notamment aussi protégées les personnes accomplissant un service obligatoire militaire, de protection civile ou civil : pendant le service et, s'il dure plus de onze jours, en outre durant les quatre semaines qui précèdent et qui suivent."
+    },
+    {
+     "h": "Congé pendant ou avant la période de protection",
+     "p": "Un congé donné par l'employeur pendant une période de protection est nul et doit être renouvelé après son échéance. Si le congé a été donné avant et que la période de protection commence pendant le délai de congé, celui-ci est suspendu et ne reprend qu'à la fin de la période de protection. Si une échéance déterminée s'applique, par exemple la fin d'un mois, la fin est reportée à la prochaine échéance."
+    },
+    {
+     "h": "Ce à quoi les RH doivent veiller",
+     "p": "Avant tout licenciement, il vaut la peine de vérifier les absences en cours, les certificats médicaux et les grossesses connues. Plusieurs maladies de causes différentes peuvent chacune déclencher une période de protection propre. Les périodes de protection ne s'appliquent pas aux congés donnés par les travailleurs ni aux licenciements immédiats pour justes motifs ; ceux-ci sont toutefois soumis à leurs propres conditions strictes."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Combien de temps dure la période de protection en cas de maladie ?",
+     "a": "La première année de service 30 jours, de la deuxième à la cinquième année 90 jours, dès la sixième année 180 jours (art. 336c al. 1 let. b CO)."
+    },
+    {
+     "q": "La période de protection s'applique-t-elle aussi pendant le temps d'essai ?",
+     "a": "Non. Les périodes de protection selon l'art. 336c CO ne s'appliquent qu'après la fin du temps d'essai."
+    },
+    {
+     "q": "Qu'advient-il d'un congé donné pendant la période de protection ?",
+     "a": "Il est nul, donc sans effet. L'employeur doit résilier à nouveau après la fin de la période de protection."
+    }
+   ],
+   "_src": "94c2bd593653"
+  },
+  "lohnfortzahlung-krankheit": {
+   "title": "Maintien du salaire en cas de maladie et d'accident",
+   "seo_title": "Maintien du salaire maladie et accident : échelles, IJM",
+   "description": "Combien de temps l'employeur doit verser le salaire en cas de maladie, ce que signifient les échelles bernoise, zurichoise et bâloise et quand une assurance d'indemnités journalières est équivalente.",
+   "intro": "Lorsqu'une collaboratrice ou un collaborateur tombe malade ou est victime d'un accident sans faute de sa part, l'employeur doit continuer à verser le salaire pendant un temps limité. La durée dépend des années de service, de la région et d'éventuelles solutions d'assurance.",
+   "sections": [
+    {
+     "h": "La règle légale de base",
+     "p": "Selon l'art. 324a CO, l'obligation de verser le salaire existe lorsque les rapports de travail ont duré plus de trois mois ou ont été conclus pour plus de trois mois. La première année de service, le salaire doit être versé pendant trois semaines, ensuite pendant une durée plus longue fixée équitablement. Ce qui est équitable est déterminé par les tribunaux au moyen d'échelles : les plus répandues sont l'échelle bernoise, l'échelle zurichoise et l'échelle bâloise, appliquées selon le canton."
+    },
+    {
+     "h": "L'assurance d'indemnités journalières maladie comme alternative",
+     "p": "De nombreux employeurs concluent une assurance d'indemnités journalières maladie. Elle ne remplace le maintien légal du salaire que si elle est au moins équivalente et a été convenue par écrit (art. 324a al. 4 CO). Selon une pratique répandue, une solution est considérée comme équivalente si elle couvre 80 % du salaire pendant 720 jours sur une période de 900 jours et que l'employeur prend en charge au moins la moitié de la prime ; un court délai d'attente est possible."
+    },
+    {
+     "h": "Accident",
+     "p": "En cas d'accident professionnel et non professionnel, l'assurance-accidents obligatoire verse dès le troisième jour suivant l'accident une indemnité journalière de 80 % du gain assuré. L'employeur verse en règle générale le salaire pour le jour de l'accident et les deux jours suivants et est libéré du maintien du salaire dans la mesure où l'assurance couvre au moins 80 % (art. 324b CO)."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Combien de temps l'employeur paie-t-il en cas de maladie la première année de service ?",
+     "a": "Trois semaines, à condition que les rapports de travail aient duré plus de trois mois ou aient été conclus pour une telle durée et qu'il n'existe pas de solution d'assurance équivalente."
+    },
+    {
+     "q": "Quelle échelle s'applique dans mon canton ?",
+     "a": "Cela dépend de la pratique des tribunaux cantonaux. Les plus répandues sont l'échelle bernoise, l'échelle zurichoise et l'échelle bâloise. Le calculateur de cette page indique les valeurs selon les échelles courantes."
+    },
+    {
+     "q": "Une assurance d'indemnités journalières maladie remplace-t-elle le maintien du salaire ?",
+     "a": "Oui, si elle est au moins équivalente et a été convenue par écrit, par exemple dans le contrat de travail ou le règlement du personnel."
+    },
+    {
+     "q": "Quel salaire les collaborateurs reçoivent-ils en cas d'accident ?",
+     "a": "En cas d'accident, l'assurance-accidents verse dès le troisième jour suivant celui de l'accident une indemnité journalière de 80 % du gain assuré, au plus jusqu'au gain maximal LAA (art. 16 et 17 LAA). Pour le jour de l'accident et les deux jours suivants, l'employeur doit verser 80 % du salaire (art. 324b al. 3 CO). De nombreux employeurs complètent contractuellement l'indemnité journalière à 100 %."
+    },
+    {
+     "q": "Un accident sur le trajet du travail est-il un accident professionnel ?",
+     "a": "En règle générale non. Pour les collaborateurs travaillant au moins huit heures par semaine, un accident sur le trajet du travail est un accident non professionnel couvert par l'assurance contre les accidents non professionnels. Les personnes travaillant moins de huit heures par semaine ne sont assurées que contre les accidents professionnels ; pour elles, le trajet du travail est considéré comme accident professionnel (art. 7 al. 2 LAA)."
+    }
+   ],
+   "_src": "e55a58438311"
+  },
+  "ferien": {
+   "title": "Vacances en droit du travail : droit, réduction et paiement",
+   "seo_title": "Droit aux vacances en Suisse : dès 50/60 ans, temps partiel",
+   "description": "Combien de vacances les collaborateurs ont au minimum, quand l'employeur peut réduire les vacances, si elles peuvent être payées et comment calculer les vacances pro rata.",
+   "intro": "Les vacances servent au repos et sont donc particulièrement protégées par la loi. Le droit minimum, la prise et la réduction sont réglés dans le Code des obligations ; les dérogations au détriment des collaborateurs ne sont pas admises.",
+   "sections": [
+    {
+     "h": "Droit minimum",
+     "p": "Les travailleurs ont droit par année de service à au moins quatre semaines de vacances, et à au moins cinq semaines jusqu'à 20 ans révolus (art. 329a CO). Pour les années de service incomplètes, les vacances sont calculées proportionnellement. Au moins deux semaines de vacances doivent être consécutives, et l'employeur fixe la date en tenant compte des désirs des collaborateurs (art. 329c CO)."
+    },
+    {
+     "h": "Réduction en cas d'absence",
+     "p": "En cas d'empêchement fautif, l'employeur peut réduire les vacances d'un douzième pour chaque mois complet d'absence. En cas d'empêchement non fautif, par exemple pour maladie, une réduction n'est possible que si l'absence dépasse au total un mois dans l'année de service ; elle est alors d'un douzième pour chaque mois complet supplémentaire. Pour la grossesse, deux mois s'appliquent sans réduction, et aucune réduction n'est admise pour le congé de maternité (art. 329b CO)."
+    },
+    {
+     "h": "Pas de paiement pendant les rapports de travail",
+     "p": "Tant que durent les rapports de travail, les vacances ne peuvent pas être remplacées par des prestations en argent ou d'autres avantages (art. 329d al. 2 CO). Des exceptions existent par exemple pour un travail à temps partiel très irrégulier, lorsque la part de salaire afférente aux vacances est clairement indiquée. À la fin des rapports de travail, les vacances non prises peuvent être payées dans la mesure où leur prise pendant le délai de congé n'était pas possible ou raisonnablement exigible."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Combien de vacances les collaborateurs ont-ils au minimum en Suisse ?",
+     "a": "Quatre semaines par an, et cinq semaines jusqu'à 20 ans révolus (art. 329a CO). Les contrats, règlements et CCT prévoient souvent davantage."
+    },
+    {
+     "q": "L'employeur peut-il payer les vacances ?",
+     "a": "En principe pas pendant les rapports de travail. À la fin des rapports de travail, le solde de vacances peut être payé s'il n'a plus pu être pris."
+    },
+    {
+     "q": "Les vacances sont-elles réduites en cas de maladie ?",
+     "a": "Seulement si l'absence non fautive dépasse un mois dans l'année de service, et alors d'un douzième pour chaque mois complet supplémentaire."
+    },
+    {
+     "q": "Les collaborateurs dès 50 ou 60 ans ont-ils plus de vacances ?",
+     "a": "Pas en vertu de la loi. Le Code des obligations n'accorde cinq semaines qu'aux jeunes jusqu'à 20 ans, et à tous les autres au moins quatre semaines (art. 329a CO). Plus de vacances dès 45, 50 ou 60 ans n'existe que si le contrat de travail, le règlement du personnel ou la CCT le prévoient ; de nombreuses CCT et grandes entreprises connaissent de tels paliers d'âge."
+    },
+    {
+     "q": "Comment se calcule le droit aux vacances à temps partiel, p. ex. à 80 % ?",
+     "a": "Les collaborateurs à temps partiel ont autant de semaines de vacances que ceux à plein temps. Converti en jours, le calcul est proportionnel : avec quatre semaines de vacances et un taux de 80 % sur quatre jours par semaine, cela fait 16 jours ouvrables, avec cinq semaines 20 jours ouvrables. Si le taux change en cours d'année, le droit est calculé au prorata pour chaque période. Les personnes employées irrégulièrement au salaire horaire reçoivent, au lieu de jours de vacances, un supplément de salaire pour vacances de 8,33 % (4 semaines) ou 10,64 % (5 semaines)."
+    }
+   ],
+   "_src": "55bb6ae46d7a"
+  },
+  "fristlose-kuendigung": {
+   "title": "Licenciement immédiat : justes motifs, délai de réaction et conséquences",
+   "seo_title": "Licenciement immédiat en Suisse : l'art. 337 CO expliqué",
+   "description": "Quand un licenciement immédiat est justifié, à quelle vitesse l'employeur doit réagir et ce qu'il risque en cas de licenciement immédiat injustifié.",
+   "intro": "Le licenciement immédiat est le moyen le plus radical du droit du travail. Il n'est admis que si la poursuite des rapports de travail ne peut plus être exigée de l'autre partie selon les règles de la bonne foi. Les tribunaux examinent strictement, et les erreurs coûtent cher.",
+   "sections": [
+    {
+     "h": "Les justes motifs",
+     "p": "Selon l'art. 337 CO, il faut de justes motifs, c'est-à-dire des circonstances qui détruisent le rapport de confiance ou l'ébranlent si profondément que la poursuite jusqu'à l'échéance du délai de congé ordinaire ne peut être exigée. En cas de manquements particulièrement graves, par exemple des infractions contre l'employeur, un incident unique peut suffire. Pour des violations moins graves, la jurisprudence exige en règle générale un avertissement préalable."
+    },
+    {
+     "h": "Agir rapidement",
+     "p": "Qui veut licencier avec effet immédiat doit réagir rapidement. Selon la jurisprudence du Tribunal fédéral, seul un bref délai de réflexion est disponible, en règle générale quelques jours ouvrables, pour établir les faits et décider. Si l'employeur attend trop longtemps, cela est interprété comme le signe que la poursuite était tout de même exigible."
+    },
+    {
+     "h": "Conséquences d'un licenciement immédiat injustifié",
+     "p": "Même injustifié, un licenciement immédiat met fin immédiatement aux rapports de travail. L'employeur doit toutefois le salaire que la personne aurait gagné jusqu'à l'échéance du délai de congé ordinaire, sous déduction de ce qu'elle a gagné ailleurs ou épargné. Le tribunal peut en outre allouer une indemnité allant jusqu'à six mois de salaire (art. 337c CO)."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Faut-il un avertissement avant un licenciement immédiat ?",
+     "a": "Pas en cas de manquements graves. Pour des violations moins graves, la jurisprudence exige en règle générale un avertissement préalable avec menace de licenciement immédiat."
+    },
+    {
+     "q": "À quelle vitesse l'employeur doit-il licencier avec effet immédiat ?",
+     "a": "Très rapidement après avoir eu connaissance du motif. Les tribunaux n'accordent généralement que quelques jours ouvrables de réflexion ; un peu plus de temps peut être admis pour des investigations."
+    },
+    {
+     "q": "Que coûte un licenciement immédiat injustifié ?",
+     "a": "Le salaire jusqu'à la fin du délai de congé ordinaire et en outre une indemnité allant jusqu'à six mois de salaire (art. 337c CO)."
+    }
+   ],
+   "_src": "b0508719bd9e"
   }
  }
 }
