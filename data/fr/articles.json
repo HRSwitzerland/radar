@@ -750,6 +750,104 @@
     }
    ],
    "_src": "71d3e143c0e7"
+  },
+  "8c-305-2026-kurzarbeit-arbeitszeiterfassung-rueckforderung": {
+   "title": "Enregistrement du temps de travail : ce qui suffit vraiment et ce qui a fait échouer une entreprise (TF 8C_305/2026)",
+   "seo_title": "Enregistrement du temps : ce qui suffit, ce qui non (8C_305/2026)",
+   "teaser": "Le problème n'était pas Excel, mais le contenu : seulement des totaux journaliers, pas d'heures de début et de fin, une perte forfaitaire de 50 % pour tous. Cela coûte CHF 215'712 à une entreprise en réduction de l'horaire de travail. L'arrêt montre à quoi les RH reconnaissent un bon enregistrement du temps.",
+   "summary": "Un bon enregistrement du temps montre, par personne et par jour, quand et combien de temps on a effectivement travaillé, et il se fait au fur et à mesure plutôt qu'après coup. C'est précisément ce qui manquait à une entreprise fribourgeoise en réduction de l'horaire de travail : ses tableaux Excel ne contenaient que des totaux journaliers et une perte schématique de 50 % pour tous. Le 5 novembre 2026, le Tribunal fédéral a confirmé que la restitution de CHF 215'712.55 n'est pas remise. La forme est libre, papier ou Excel sont possibles, ce qui compte, c'est la vérifiabilité.",
+   "takeaways": [
+    "Faire un sondage : choisir un jour et une personne au hasard du mois dernier. Le début, la fin, les pauses, les heures supplémentaires et les absences peuvent-ils être prouvés sans demander, et cela concorde-t-il avec le décompte de salaire ?",
+    "Séparer planification et enregistrement : les plans d'intervention et les horaires théoriques ne remplacent pas l'enregistrement des heures effectuées.",
+    "Régler les corrections : qui peut modifier les saisies, jusqu'à quand, et comment la date et le motif sont-ils consignés ? Protéger les fichiers Excel et les archiver chaque mois sous forme non modifiable, p. ex. en PDF visé.",
+    "Avant toute réduction de l'horaire de travail, passer à un enregistrement complet pour toutes les personnes concernées, y compris les cadres ou en cas d'horaire de confiance. Saisir quotidiennement les heures perdues, jamais de manière forfaitaire.",
+    "En cas de doute, décrire par écrit son propre système à l'autorité cantonale ou à la caisse de chômage et demander une réponse écrite. Le silence ne vaut pas approbation."
+   ],
+   "sections": [
+    {
+     "h": "Le problème principal : les heures n'étaient pas vérifiables",
+     "p": "L'entreprise tenait bien des tableaux pendant la réduction de l'horaire de travail. Mais ils indiquaient schématiquement, pour chaque jour de travail et pour tous les collaborateurs, une réduction de 50 %, et les heures perdues étaient estimées. Par personne et par jour, il n'y avait qu'une valeur globale, sans début ni fin du travail. Les heures supplémentaires, les pertes d'origine économique et les autres absences n'étaient pas clairement séparées. L'entreprise n'a pas pu produire d'extraits du logiciel de planification qui auraient permis de vérifier les heures planifiées, les corrections et leur motif. En outre, certains décomptes de salaire divergeaient des tableaux. Il était donc impossible d'établir qui avait travaillé combien de temps tel jour."
+    },
+    {
+     "h": "Cinq caractéristiques d'un bon enregistrement du temps",
+     "p": "De l'arrêt et des prescriptions du SECO se dégagent cinq caractéristiques. Premièrement, individuel : chaque personne a ses propres saisies, pas de valeurs d'équipe ou forfaitaires. Deuxièmement, effectif : on enregistre le temps effectué, pas le temps planifié ou estimé. Troisièmement, continu : la saisie se fait chaque jour au moment du travail, car des listes établies ou signées après coup ne sont pas considérées comme équivalentes. Quatrièmement, complet : début, fin, pauses d'une demi-heure ou plus et heures supplémentaires sont visibles, les absences séparées par motif. Cinquièmement, compréhensible : les corrections sont motivées, et les chiffres concordent avec le décompte de salaire. Le Tribunal fédéral fait la comparaison avec la comptabilité : l'enregistrement du temps doit lui aussi être vérifiable à tout moment."
+    },
+    {
+     "h": "Un exemple : saisie insuffisante et bonne saisie",
+     "p": "Insuffisant serait : « mardi, théorique 8 heures, 50 % de réduction, 4 heures perdues », identique pour toute l'équipe. Personne ne peut vérifier après coup si c'est exact. Bien serait : « mardi, 8 h 00 à 12 h 00 et 13 h 00 à 14 h 30, effectué 5,5 heures, perte d'origine économique 2,5 heures, pas d'autres absences », saisi le jour même par la personne concernée. Si la saisie est modifiée plus tard, la date, le motif et le nom figurent à côté. Cela fonctionne avec une application, un rapport d'heures papier ou Excel. Avec Excel, il faut plus de discipline, car sans protection les modifications ne laissent pas de traces."
+    },
+    {
+     "h": "Fonctionnement normal et réduction de l'horaire : où la barre est plus haute",
+     "p": "Même sans réduction de l'horaire de travail, les employeurs doivent documenter la durée du travail quotidienne et hebdomadaire avec début, fin et pauses plus longues, et conserver les documents cinq ans (art. 46 LTr, art. 73 OLT 1). Pour certains collaborateurs, la loi sur le travail admet un enregistrement simplifié ou une renonciation. En cas de réduction de l'horaire de travail, il s'agit en outre de l'argent de l'assurance-chômage : si le temps de travail n'est pas suffisamment contrôlable, il n'y a pas de droit (art. 31 al. 3 let. a LACI, art. 46b OACI). La perte doit alors pouvoir être prouvée à l'heure près pour chaque personne. Qui ne tient d'ordinaire que des totaux journaliers ou renonce à l'enregistrement devrait donc passer à un enregistrement complet avant la réduction de l'horaire de travail."
+    },
+    {
+     "h": "Ce que coûtent les lacunes : CHF 215'712 et pas de remise",
+     "p": "L'entreprise a perçu des indemnités en cas de réduction de l'horaire de travail de mars 2020 à décembre 2021 ; le SECO a contrôlé en mars 2022 et réclamé CHF 215'712.55. Une remise n'est possible qu'en cas de bonne foi (art. 25 LPGA), et l'absence de contrôle fiable du temps l'exclut en règle générale. Le manque d'expérience de la réduction de l'horaire n'a pas aidé, car les obligations figuraient de manière compréhensible dans les formulaires signés. Que la caisse n'ait rien contesté pendant les versements ne comptait pas non plus, car elle n'a pas à examiner le système en détail à ce stade. L'exception de prescription est venue trop tard : elle aurait dû être soulevée déjà contre la demande de restitution elle-même."
+    }
+   ],
+   "_src": "cd2556d9fba3"
+  },
+  "ferien-lernende-sechs-wochen-staenderat-nein": {
+   "title": "Vacances des apprentis : le Conseil des États rejette une sixième semaine à une voix près",
+   "seo_title": "Vacances des apprentis : non du Conseil des États à six semaines",
+   "teaser": "Les apprentis jusqu'à 20 ans gardent cinq semaines de vacances. Le Conseil des États a rejeté une sixième semaine par 21 voix contre 20, mais quatre interventions identiques sont pendantes au Conseil national. Ce que les entreprises formatrices doivent aujourd'hui et ce que coûte une semaine supplémentaire.",
+   "summary": "Le 15 décembre 2026, le Conseil des États a rejeté par 21 voix contre 20 et une abstention une motion demandant au moins six semaines de vacances pendant l'apprentissage. Cette intervention est ainsi liquidée, les cinq semaines légales jusqu'à 20 ans révolus restent en vigueur. Le sujet reste toutefois ouvert : quatre motions identiques sont déposées au Conseil national, et une prolongation du congé-jeunesse non payé à deux semaines est également devant le Parlement. Les entreprises formatrices peuvent accorder volontairement davantage de vacances, certaines grandes le font déjà.",
+   "takeaways": [
+    "Aucune mesure n'est nécessaire pour les contrats d'apprentissage en cours : cinq semaines jusqu'à 20 ans restent le minimum légal, une sixième semaine est facultative.",
+    "Vérifier ce que prévoient les contrats d'apprentissage et le règlement des vacances pour les apprentis dès 20 ans, et appliquer la règle uniformément. Si le contrat garantit davantage pour tout l'apprentissage, cela vaut aussi après l'anniversaire.",
+    "Pour marquer des points dans le marketing des places d'apprentissage, on peut envisager un modèle échelonné, p. ex. plus de vacances en première année. Planifier auparavant les absences avec l'école professionnelle, les cours interentreprises et le congé-jeunesse.",
+    "Surveiller le congé-jeunesse : pour les moins de 30 ans engagés bénévolement dans des activités de jeunesse, le congé non payé doit passer d'une à deux semaines par an. Le message est devant le Parlement depuis juin 2026, la modification n'est pas en vigueur."
+   ],
+   "sections": [
+    {
+     "h": "Une décision serrée, mais pas un point final",
+     "p": "La motion 25.4163 demandait de porter le droit minimal légal des apprentis de cinq à six semaines. Le Conseil fédéral et la commission de la science, de l'éducation et de la culture du Conseil des États avaient recommandé le rejet, la commission en novembre par 7 voix contre 4 et une abstention. En plénum, une seule voix a fait la différence. Pour cette motion, la procédure est terminée. Au Conseil national, quatre interventions au libellé identique sont toutefois pendantes, déposées par des membres de trois groupes parlementaires. Même si le Conseil national les adopte, le Conseil des États devrait encore donner son accord avant que le Conseil fédéral doive même élaborer une modification de loi."
+    },
+    {
+     "h": "Les arguments des deux camps",
+     "p": "Les partisans voient l'apprentissage sous pression : moins de jeunes le choisissent, et qui fréquente un gymnase ou une école de culture générale a environ 13 semaines de vacances scolaires. Ils renvoient en outre à un appel de l'été 2025 avec plus de 176'000 signatures, qui demandait même huit semaines, et aux charges psychiques des apprentis. Les opposants soulignent que les entreprises et les branches peuvent déjà accorder davantage de vacances et qu'une obligation légale mettrait les petites entreprises sous pression. Les problèmes de l'apprentissage devraient être résolus pendant les 47 semaines de travail. L'Union patronale doute qu'une semaine supplémentaire rende à elle seule l'apprentissage plus attrayant ou améliore la santé psychique. Le Conseil fédéral craint que la disposition des entreprises à former diminue."
+    },
+    {
+     "h": "Ce qui s'applique aujourd'hui : l'âge compte, pas seulement le contrat d'apprentissage",
+     "p": "Jusqu'à 20 ans révolus, les apprentis ont droit à au moins cinq semaines de vacances par année d'apprentissage (art. 345a al. 3 CO). Ensuite, le droit minimal général de quatre semaines s'applique de par la loi (art. 329a CO), même si l'apprentissage se poursuit ; le contrat d'apprentissage, le règlement ou la CCT peuvent prévoir davantage. L'année du 20e anniversaire, le calcul se fait au prorata. Un exemple : si une apprentie a 20 ans exactement au milieu de l'année de service, cela donne 2,5 plus 2, soit au moins 4,5 semaines. Les entreprises peuvent aussi renoncer à cet échelonnement et accorder les cinq semaines jusqu'à la fin de l'apprentissage. C'est plus simple à gérer et évite des discussions en dernière année."
+    },
+    {
+     "h": "Ce que coûte une sixième semaine et qui l'accorde déjà",
+     "p": "La Haute école fédérale en formation professionnelle, qui a interrogé 5000 entreprises formatrices, fournit un repère : en moyenne, il reste aux entreprises un bénéfice net d'environ CHF 10'000 par contrat d'apprentissage. Trois semaines de vacances supplémentaires par an, soit neuf semaines sur un apprentissage de trois ans, l'absorberaient à peu près. On peut en déduire grossièrement qu'une seule semaine supplémentaire par an en coûterait environ un tiers. C'est un calcul approximatif propre ; selon la profession et l'entreprise, le résultat peut être très différent. Comme modèles volontaires, le « Blick » citait en août 2025 notamment la Poste avec sept semaines, les CFF et Swisscom avec 30 jours de vacances jusqu'à 20 ans ainsi que Planzer avec huit semaines la première, sept la deuxième et six la troisième année d'apprentissage. Selon le Conseil fédéral, un tel modèle dégressif est aussi discuté à la table ronde de la formation professionnelle."
+    }
+   ],
+   "_src": "78882bcbe38b"
+  },
+  "homeoffice-regeln-arbeitsgesetz-staenderat-17-stunden-ruhezeit": {
+   "title": "Règles du télétravail : le Conseil des États dit oui à un cadre de 17 heures et à neuf heures de repos",
+   "seo_title": "Règles du télétravail en Suisse : oui du Conseil des États",
+   "teaser": "Qui organise largement lui-même son temps de travail devrait pouvoir travailler plus tard le soir en télétravail et reprendre plus tôt. Le Conseil des États a approuvé le 15 décembre, mais a biffé le travail du dimanche. Ce qui changerait et ce qui s'applique d'ici là.",
+   "summary": "Mardi, le Conseil des États a approuvé par 29 voix contre 11 l'assouplissement de la loi sur le travail pour le télétravail. Les deux conseils veulent ainsi étendre le cadre quotidien de travail de 14 à 17 heures et réduire le repos minimal de 11 à 9 heures. Le Conseil des États a biffé le travail du dimanche sans autorisation et le droit explicite à la déconnexion ; le projet retourne donc au Conseil national. Rien n'est en vigueur, les temps de repos actuels continuent de s'appliquer.",
+   "takeaways": [
+    "Ne pas encore adapter les règlements : jusqu'à une entrée en vigueur, le cadre de 14 heures et les 11 heures de repos s'appliquent aussi en télétravail. Pour les adultes, le repos peut être réduit à 8 heures une fois par semaine si la moyenne sur deux semaines atteint 11 heures.",
+    "Clarifier dès maintenant qui serait concerné par la nouvelle règle : il faut un accord de télétravail et une réelle autonomie dans la gestion du temps. Les collaborateurs avec des horaires de présence ou de service fixes n'en feront vraisemblablement pas partie.",
+    "Régler la joignabilité dans le règlement de télétravail, indépendamment de l'issue à Berne : plages de réponse, procédure en cas d'urgence et compensation si quelqu'un intervient pendant le temps de repos.",
+    "L'enregistrement du temps de travail reste obligatoire. Qui veut gérer les temps de repos de manière plus flexible devra aussi pouvoir les prouver à l'avenir."
+   ],
+   "sections": [
+    {
+     "h": "Ce que le Conseil des États a décidé",
+     "p": "La base est l'initiative parlementaire 16.484 de 2016, que le Conseil national a approuvée en septembre 2025. Les conseils sont désormais d'accord sur deux points centraux : le travail quotidien peut s'inscrire dans un cadre de 17 au lieu de 14 heures, et au moins 9 au lieu de 11 heures de repos doivent séparer deux jours de travail. Selon Keystone-ATS, le repos pourrait aussi être interrompu en cas d'urgence moyennant compensation. Cela s'appliquerait aux adultes ayant convenu du télétravail avec l'employeur et fixant eux-mêmes une part importante de leur temps de travail. Le volume de travail admissible reste le même, pour le personnel de bureau donc au maximum 45 heures par semaine."
+    },
+    {
+     "h": "Où les conseils divergent encore",
+     "p": "Le Conseil national voulait autoriser jusqu'à neuf dimanches par an avec au plus cinq heures de travail chacun sans autorisation. Le Conseil des États l'a biffé, en guise de compromis entre flexibilité et protection des travailleurs ; l'auteur de l'initiative a aussi évoqué la menace de référendum. Le droit explicite à la déconnexion a également été biffé, car selon la majorité il s'applique déjà aujourd'hui. A en revanche été adoptée une proposition individuelle selon laquelle le Code des obligations doit permettre des exceptions, par exemple pour assurer le fonctionnement de l'entreprise, pour la sécurité ou en cas d'événements urgents. Le Conseil national doit maintenant se prononcer sur ces divergences."
+    },
+    {
+     "h": "Ce que cela signifierait au quotidien",
+     "p": "Un exemple : une collaboratrice commence à 7 h, va chercher les enfants l'après-midi et continue de travailler le soir. Aujourd'hui, elle doit s'arrêter au plus tard à 21 h, car le cadre de 14 heures inclut les pauses et le travail supplémentaire. Avec 17 heures, davantage serait possible, mais selon le droit actuel, le travail dès 23 h est en règle générale un travail de nuit soumis à autorisation. Si elle termine à 22 h 30, elle ne peut reprendre qu'à 9 h 30 avec 11 heures de repos, déjà à 7 h 30 avec 9 heures. Qui utilise tout le cadre de 6 h à 23 h ne pourrait commencer le lendemain qu'à 8 h au plus tôt : des cadres de 17 heures jour après jour resteront donc impossibles."
+    },
+    {
+     "h": "Les arguments et la suite du calendrier",
+     "p": "Les partisans, dont les partis bourgeois et l'Union patronale, y voient une adaptation à la pratique vécue et une meilleure conciliation entre vie professionnelle et familiale ; la loi sur le travail de 1964 serait taillée pour les entreprises industrielles. Les partis de gauche et les syndicats mettent en garde contre davantage de stress, une protection de la santé affaiblie et la pression d'une joignabilité permanente. L'Union syndicale a annoncé un référendum en cas de journées de travail excessivement longues et d'une large extension du travail du dimanche. Aucune date d'entrée en vigueur n'est fixée. La motion 24.3779, qui voulait largement soustraire aux règles sur la durée du travail et du repos les employés gagnant CHF 120'000 ou plus par an, était un objet distinct ; le Conseil des États l'a rejetée le même jour, elle est ainsi liquidée."
+    }
+   ],
+   "_src": "8885b028a53d"
   }
  },
  "termine": {
