@@ -3763,6 +3763,180 @@
     }
    ],
    "_src": "0483674d7fc5"
+  },
+  "ausbildung-hr": {
+   "title": "Formation et études RH en Suisse : apprentissage, bachelor et master",
+   "short": "Formation et études RH",
+   "seo_title": "Formation RH et études RH en Suisse : CFC, bachelor, master",
+   "kicker": "Formation et études",
+   "description": "Les voies vers les RH : apprentissage commercial, bachelor en économie d'entreprise avec approfondissement RH, psychologie avec orientation psychologie du travail et des organisations, master orienté RH et droit. Avec hautes écoles et conditions d'admission.",
+   "intro": "De nombreuses voies mènent aux RH : par un apprentissage commercial et la formation professionnelle supérieure, par des études dans une haute école spécialisée ou une université ou par une reconversion avec formation continue ultérieure. Cet aperçu présente les filières en lien avec les RH en Suisse, leur durée et les conditions d'admission. État décembre 2026, informations sans garantie ; les indications des hautes écoles font foi.",
+   "sections": [
+    {
+     "h": "Entrer dans les RH sans études : apprentissage et reconversion",
+     "p": "Une entrée fréquente dans les ressources humaines est la formation commerciale initiale (employé·e de commerce CFC), idéalement avec des stages pratiques au service du personnel. Qui acquiert une première expérience dans l'administration du personnel commence généralement par le certificat HRSE d'assistant·e RH, puis poursuit avec le brevet fédéral et le diplôme. Les personnes en reconversion venant d'autres professions commerciales ou du placement de personnel choisissent souvent cette voie, car elle se suit en cours d'emploi et la Confédération cofinance les cours.",
+     "items": [
+      {
+       "t": "Formation continue RH : tous les diplômes fédéraux",
+       "d": "de l'assistant·e RH à la direction RH, avec coûts et subventions fédérales",
+       "u": "../weiterbildung.html"
+      },
+      {
+       "t": "Employé·e de commerce CFC sur orientation.ch",
+       "d": "Profil professionnel, places d'apprentissage et formations continues",
+       "u": "https://www.berufsberatung.ch"
+      }
+     ]
+    },
+    {
+     "h": "Bachelor dans une haute école spécialisée : économie d'entreprise avec approfondissement RH",
+     "p": "Plusieurs hautes écoles spécialisées permettent de terminer les études en économie d'entreprise avec un approfondissement en gestion des ressources humaines. Le bachelor comprend 180 ECTS ; de nombreuses écoles proposent, outre les études à plein temps, des variantes à temps partiel ou en cours d'emploi. Sont en règle générale admises les personnes titulaires d'une maturité professionnelle ou d'une maturité gymnasiale avec une année d'expérience du monde du travail.",
+     "items": [
+      {
+       "t": "FHNW Hochschule für Wirtschaft : bachelor en économie d'entreprise, approfondissement HRM & Change",
+       "d": "l'un des 15 approfondissements ; plein temps ou temps partiel/en cours d'emploi ; débouchés comme spécialiste RH, conseil en changement et développement du personnel",
+       "u": "https://www.fhnw.ch/de/wirtschaft/studium/angebot/studiengaenge/hrm-change"
+      },
+      {
+       "t": "Hochschule Luzern (HSLU) : bachelor Business Administration, major Human Resource Management",
+       "d": "Recrutement, développement et fidélisation du personnel tout au long du cycle de vie des collaborateurs ; plein temps, temps partiel ou en cours d'emploi",
+       "u": "https://www.hslu.ch/en/lucerne-school-of-business/degree-programmes/bachelor/business-administration/human-resource-management"
+      },
+      {
+       "t": "Haute école spécialisée bernoise (BFH) : bachelor en économie d'entreprise, approfondissement Human Resource Management",
+       "d": "Enseignement en allemand, plein temps ou temps partiel à Berne",
+       "u": "https://www.bfh.ch/hafl/de/studium/bachelor/betriebsoekonomie/"
+      },
+      {
+       "t": "ZHAW School of Management and Law : bachelor en économie d'entreprise, approfondissement Human Centered Organization",
+       "d": "approfondissement interdisciplinaire plaçant l'humain au centre de l'organisation ; études à temps partiel",
+       "u": "https://www.zhaw.ch/de/sml/studium/bachelor/betriebsoekonomie-human-centered-organization"
+      }
+     ]
+    },
+    {
+     "h": "Psychologie : psychologie du travail, des organisations et du personnel",
+     "p": "Qui s'intéresse à la sélection et au développement du personnel, aux équipes et au changement trouve dans la psychologie du travail et des organisations l'accès scientifique. Les hautes écoles spécialisées proposent des bachelors et masters orientés vers l'application, les universités un master en psychologie avec orientation psychologie du travail et des organisations. Un master en psychologie donne droit au titre de « psychologue » ; le master suppose en règle générale un bachelor en psychologie.",
+     "items": [
+      {
+       "t": "FHNW Hochschule für Angewandte Psychologie : bachelor psychologie du travail, des organisations et du personnel",
+       "d": "en outre bachelor en psychologie économique et Master of Science en psychologie appliquée avec orientation psychologie du travail, des organisations et économique",
+       "u": "https://www.fhnw.ch/de/studium/psychologie/master-angewandte-psychologie/media/broschuere-msc-angewandte-psychologie-fhnw.pdf"
+      },
+      {
+       "t": "Hochschule Luzern : bachelor Business Psychology, major Work and Organisational Psychology",
+       "d": "Le travail, le personnel et l'organisation sous l'angle psychologique ; en outre Master of Science in Business Psychology",
+       "u": "https://www.hslu.ch/en/lucerne-school-of-business/about-us/institutes/institute-for-business-and-regional-economics-ibr/our-topics/corporatedevelopment-leadership-personnel/education"
+      },
+      {
+       "t": "ZHAW : Master of Science en psychologie appliquée",
+       "d": "120 ECTS, plein temps 4 semestres ou temps partiel ; psychologie du travail et des organisations comme l'un des champs d'activité ; admission avec bachelor en psychologie",
+       "u": "https://www.zhaw.ch/de/psychologie/studium/master"
+      },
+      {
+       "t": "Université de Berne : Master of Science in Psychology",
+       "d": "120 ECTS, orientation psychologie du travail et des organisations au choix",
+       "u": "https://www.philhum.unibe.ch/studies/study_programs/master_s_in_psychology/index_eng.html"
+      },
+      {
+       "t": "Université de Fribourg : Master of Science en psychologie, spécialisation psychologie du travail et des organisations",
+       "d": "Programme de spécialisation de 30 ECTS",
+       "u": "https://www.unifr.ch/psycho/de/studium/master/spezialisierungsprogramm/arbeits-und-organisationspsychologie.html"
+      }
+     ]
+    },
+    {
+     "h": "Master orienté RH",
+     "p": "Après un bachelor en économie ou en psychologie, un master mène à des fonctions de spécialiste et de direction. Les masters consécutifs orientés RH sont plus rares en Suisse que les masters de formation continue (MAS) ; les personnes déjà actives choisissent souvent un MAS.",
+     "items": [
+      {
+       "t": "Hochschule Luzern : Master of Science in Business Administration, major People Management and Organisation",
+       "d": "interdisciplinaire et orienté pratique, enseignement en anglais",
+       "u": "https://www.hslu.ch/en/lucerne-school-of-business/degree-programmes/master/business-administration/people-management-and-organisation/"
+      },
+      {
+       "t": "MAS en gestion des ressources humaines",
+       "d": "formations continues de master en cours d'emploi à la ZHAW, à la FHNW, à la HWZ, chez Kalaidos et dans d'autres écoles",
+       "u": "../weiterbildung.html"
+      }
+     ]
+    },
+    {
+     "h": "Étudier le droit : la voie vers le RH-Legal",
+     "p": "Pour les fonctions à l'interface des RH et du droit, par exemple dans des groupes, des associations ou des études d'avocats, la voie passe par des études de droit dans une université (bachelor et master en droit), avec le droit du travail et le droit des assurances sociales comme branches à option. Les hautes écoles spécialisées proposent en outre des filières en droit économique. Pour les spécialistes RH sans études juridiques, les hautes écoles proposent des CAS en droit du travail.",
+     "items": [
+      {
+       "t": "CAS en droit du travail",
+       "d": "pour les spécialistes RH sans études juridiques, p. ex. à la ZHAW et à la FHNW",
+       "u": "../weiterbildung.html"
+      },
+      {
+       "t": "Choix des études sur orientation.ch",
+       "d": "toutes les filières des hautes écoles suisses, par branche et lieu",
+       "u": "https://www.berufsberatung.ch"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "h": "Quelle voie convient ?",
+    "cols": [
+     "Durée",
+     "Accès (simplifié)",
+     "Suite typique"
+    ],
+    "rows": [
+     [
+      "Apprentissage commercial (CFC)",
+      "3 ans",
+      "après la scolarité obligatoire",
+      "Gestion administrative, assistance RH, puis certificat HRSE et brevet"
+     ],
+     [
+      "Bachelor HES avec approfondissement RH",
+      "180 ECTS, 3 ans à plein temps, plus long en cours d'emploi",
+      "Maturité professionnelle ou maturité gymnasiale avec expérience du monde du travail",
+      "Fonctions spécialisées RH, HR business partner, plus tard direction RH"
+     ],
+     [
+      "Bachelor/master en psychologie avec orientation travail et organisations",
+      "Bachelor 180 + master 120 ECTS",
+      "Maturité ; le master suppose un bachelor en psychologie",
+      "Développement du personnel, diagnostic, développement organisationnel, conseil"
+     ],
+     [
+      "Master orienté RH",
+      "90–120 ECTS",
+      "Diplôme de bachelor",
+      "Fonctions de spécialiste et de direction dans les RH"
+     ],
+     [
+      "MAS/CAS (formation continue)",
+      "env. 1 semestre à 3 ans",
+      "Diplôme d'une haute école ou « sur dossier »",
+      "Spécialisation ou passage aux RH depuis un autre domaine"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Faut-il des études pour faire carrière dans les RH ?",
+     "a": "Non. De nombreux spécialistes et responsables RH viennent d'un apprentissage commercial et de la formation professionnelle supérieure (certificat HRSE, brevet fédéral, diplôme fédéral). Des études facilitent l'accès aux fonctions de spécialiste et de conseil, mais ne sont pas une condition."
+    },
+    {
+     "q": "Haute école spécialisée ou université ?",
+     "a": "Les hautes écoles spécialisées sont orientées vers la pratique et proposent l'économie d'entreprise avec approfondissement RH ainsi que la psychologie appliquée. Les universités sont plus axées sur la science, par exemple avec un master en psychologie orienté psychologie du travail et des organisations ou avec le droit."
+    },
+    {
+     "q": "Peut-on étudier en cours d'emploi ?",
+     "a": "Oui. La FHNW, la HSLU et la BFH proposent le bachelor en économie d'entreprise ou en Business Administration aussi à temps partiel ou en cours d'emploi ; la durée des études s'allonge en conséquence."
+    },
+    {
+     "q": "Quelle est la différence entre un master (MSc) et un MAS ?",
+     "a": "Un Master of Science est un diplôme d'études consécutif au bachelor. Un MAS (Master of Advanced Studies) est une formation continue en cours d'emploi d'au moins 60 ECTS pour les personnes actives ; ce n'est pas un master consécutif."
+    }
+   ],
+   "_src": "796c05bf2fac"
   }
  }
 }
