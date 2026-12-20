@@ -29,6 +29,13 @@ def call(method, path, key, body=None):
         return json.loads(raw)
 
 
+SITE = {}
+try:
+    SITE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "articles.json"), encoding="utf-8")).get("site", {})
+except Exception:
+    pass
+
+
 def main():
     key = os.environ.get("BREVO_API_KEY", "").strip()
     if not key:
@@ -52,7 +59,9 @@ def main():
         job = json.load(open(path, encoding="utf-8"))
         if job.get("lang") == "fr":
             # Französische Ausgabe: eigene Liste und eigenes Eilmeldungs-Segment
-            lid, seg = os.environ.get("BREVO_LIST_ID_FR", "").strip(), os.environ.get("BREVO_ALERT_SEGMENT_ID_FR", "").strip()
+            # Repo-Variablen haben Vorrang, sonst die (nicht geheimen) IDs aus data/articles.json -> site
+            lid = os.environ.get("BREVO_LIST_ID_FR", "").strip() or str(SITE.get("brevo_list_id_fr", "")).strip()
+            seg = os.environ.get("BREVO_ALERT_SEGMENT_ID_FR", "").strip() or str(SITE.get("brevo_alert_segment_id_fr", "")).strip()
             if not lid:
                 print(f"{name}: keine französische Liste (BREVO_LIST_ID_FR) konfiguriert, übersprungen.")
                 continue
