@@ -146,6 +146,23 @@ URL:https://hr-radar.ch/artikel/streik-swiss-piloten-lohn-kuendigung-was-ar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-krankentaggeld-2027-freizuegigkeitsabkommen-zuweisung@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Indemnités journalières maladie 2027 : un nouvel accord de libre 
+ passage aide les entreprises qui ne trouvent pas d'assureur
+DESCRIPTION:Dès le 1er janvier 2027\, un accord de libre passage révisé 
+ s'applique entre les assureurs d'indemnités journalières maladie. Il rè
+ gle qui paie les cas en cours lors d'un changement d'assureur et attribue 
+ à un assureur les employeurs qui\, sans faute de leur part\, n'obtiennent
+  plus d'assurance collective.\n\nhttps://hr-radar.ch/artikel/krankentaggel
+ d-2027-freizuegigkeitsabkommen-zuweisung.html
+URL:https://hr-radar.ch/artikel/krankentaggeld-2027-freizuegigkeitsabkommen
+ -zuweisung.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-393f755b66afd9e9@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270101
