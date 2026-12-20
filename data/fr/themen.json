@@ -3493,6 +3493,276 @@
     }
    ],
    "_src": "1a4fe4d38ab1"
+  },
+  "kuendigungsgespraech": {
+   "title": "Entretien de licenciement : check-list et guide d'entretien",
+   "short": "Entretien de licenciement",
+   "seo_title": "Mener un entretien de licenciement : check-list et guide RH",
+   "description": "Bien préparer et mener un entretien de licenciement : ce que les RH doivent vérifier avant, comment se déroule l'entretien, ce qu'il faut faire après. Avec check-list et guide en Word et PDF.",
+   "intro": "Juridiquement, un licenciement est vite prononcé, mais humainement, c'est l'un des entretiens les plus difficiles du quotidien de la conduite. Avec cette check-list, vous vérifiez au préalable les pièges juridiques, menez l'entretien de manière claire et respectueuse et n'oubliez rien ensuite.",
+   "sections": [
+    {
+     "h": "Ce qui compte",
+     "p": "Un bon entretien de licenciement est court, clair et respectueux. La décision est prise et n'est pas négociée. La personne concernée doit savoir dans les premières minutes de quoi il s'agit et, à la fin, comment les choses vont se poursuivre. Les erreurs se produisent généralement avant : une période de protection oubliée, une documentation manquante ou un moment ressenti comme blessant. La manière compte aussi : une atteinte grave à la personnalité dans le contexte du licenciement, par exemple une annonce humiliante, peut rendre abusif un congé en soi admissible ; un comportement simplement maladroit ou inconvenant n'y suffit toutefois pas (ATF 132 III 115)."
+    },
+    {
+     "h": "Ce que vous dites pendant l'entretien et ce qu'il vaut mieux éviter",
+     "items": [
+      {
+       "t": "Bien",
+       "d": "« J'ai une nouvelle difficile à vous annoncer aujourd'hui : nous avons décidé de résilier votre contrat de travail. »"
+      },
+      {
+       "t": "Bien",
+       "d": "« Le motif est la suppression de votre poste dans le cadre de la réorganisation. Cela n'a rien à voir avec votre personne. » (seulement si c'est vrai)"
+      },
+      {
+       "t": "Bien",
+       "d": "« Je comprends que ce soit un choc. Prenez le temps qu'il vous faut. »"
+      },
+      {
+       "t": "À éviter",
+       "d": "De longues introductions et du bavardage avant l'annonce."
+      },
+      {
+       "t": "À éviter",
+       "d": "« Je vous comprends très bien, j'aurais décidé autrement. » Se distancier de la décision affaiblit la conduite et invite à la négociation."
+      },
+      {
+       "t": "À éviter",
+       "d": "De nouveaux reproches, la discussion d'incidents isolés ou des propos sur l'âge, la santé, la famille ou l'origine. De telles remarques peuvent servir plus tard d'indice d'un motif abusif."
+      },
+      {
+       "t": "À éviter",
+       "d": "Des promesses que vous ne pouvez pas tenir, par exemple sur le contenu du certificat de travail ou une indemnité de départ."
+      }
+     ]
+    },
+    {
+     "h": "Déroulement en 15 à 20 minutes",
+     "items": [
+      {
+       "t": "1. Salutation, brève",
+       "d": "Pas de formules creuses, directement au sujet."
+      },
+      {
+       "t": "2. Communiquer la décision",
+       "d": "Dans les deux premières minutes, en mots simples."
+      },
+      {
+       "t": "3. Indiquer brièvement le motif",
+       "d": "Objectivement, en une ou deux phrases, sans discussion."
+      },
+      {
+       "t": "4. Laisser place à la réaction",
+       "d": "Faire une pause, écouter, ne pas se justifier."
+      },
+      {
+       "t": "5. Expliquer les faits",
+       "d": "Échéance du congé, libération, vacances, salaire, certificat, restitution."
+      },
+      {
+       "t": "6. Remettre la lettre",
+       "d": "Faire confirmer la réception ; la signature ne vaut pas accord."
+      },
+      {
+       "t": "7. Prochaines étapes",
+       "d": "Qui est l'interlocuteur, quand a lieu un second entretien, comment l'équipe est-elle informée."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    {
+     "h": "Avant l'entretien : vérifier le plan juridique",
+     "items": [
+      {
+       "t": "Vérifier les périodes de protection",
+       "d": "Maladie ou accident (même en cas d'incapacité partielle), grossesse et 16 semaines après l'accouchement, service militaire, civil ou de protection civile, congé de prise en charge, congé du parent survivant, service d'aide à l'étranger ordonné par l'autorité : après le temps d'essai, un congé donné pendant une période de protection est nul (art. 336c CO). Vérifier si une incapacité de travail est en cours autour du jour de la remise ; en cas de doute, reporter l'entretien.",
+       "th": "sperrfristen"
+      },
+      {
+       "t": "Clarifier le temps d'essai",
+       "d": "Si le temps d'essai court encore, un délai de congé de sept jours s'applique, sauf accord contraire (art. 335b CO), et il n'y a pas de période de protection.",
+       "th": "probezeit"
+      },
+      {
+       "t": "Calculer le délai de congé et l'échéance",
+       "d": "Selon le contrat, la CCT ou la loi (art. 335c CO), en règle générale pour la fin d'un mois. Le congé doit parvenir à la personne avant le début du délai.",
+       "th": "kuendigung"
+      },
+      {
+       "t": "Vérifier le risque d'abus",
+       "d": "La personne a-t-elle récemment fait valoir des prétentions, signalé des dysfonctionnements ou est-elle représentante des travailleurs ? Les congés donnés en réaction peuvent être abusifs (art. 336 CO). Les deux conseils ont approuvé dans le paquet Suisse-UE une protection renforcée contre le licenciement pour les représentants élus des travailleurs (discussion avant le licenciement) ; elle n'est pas en vigueur, le vote final et la votation populaire sont encore à venir.",
+       "th": "missbraeuchliche-kuendigung"
+      },
+      {
+       "t": "Collaborateurs âgés et de longue date",
+       "d": "Devoir d'assistance accru : informer au préalable, entendre et examiner des alternatives est la meilleure protection (ATF 132 III 115). Ce ne sont plus des obligations rigides depuis l'arrêt TF 4A_44/2021 : l'âge seul ne suffit pas, toutes les circonstances comme les années de service, la fonction, le salaire et le motif du congé sont déterminantes. Documenter la démarche.",
+       "th": "kuendigung-aeltere-mitarbeitende"
+      },
+      {
+       "t": "Documentation complète",
+       "d": "Entretiens d'évaluation, conventions d'objectifs, avertissements, évaluations des prestations. En cas de conflits : quelles mesures ont été prises pour les désamorcer ?"
+      },
+      {
+       "t": "Licenciement collectif ou CCT",
+       "d": "Si plusieurs congés sont donnés pour des motifs économiques dans un délai de 30 jours, vérifier les seuils et la procédure de consultation. Vérifier si la CCT prévoit des obligations de consultation ou d'audition.",
+       "th": "massenentlassung"
+      },
+      {
+       "t": "Rassembler les prétentions",
+       "d": "Soldes de vacances et d'heures supplémentaires, 13e salaire et bonus au prorata, conventions de remboursement, frais, prohibition de concurrence, participations de collaborateurs."
+      }
+     ]
+    },
+    {
+     "h": "Avant l'entretien : organiser",
+     "items": [
+      {
+       "t": "Qui mène l'entretien ?",
+       "d": "Le supérieur direct mène l'entretien, les RH sont présentes. Pas plus de deux personnes du côté de l'employeur."
+      },
+      {
+       "t": "Lettre de licenciement prête",
+       "d": "Signée, avec accusé de réception. Prendre un deuxième exemplaire. Modèle : licenciement par l'employeur."
+      },
+      {
+       "t": "Décider de la libération",
+       "d": "La personne reste-t-elle dans l'entreprise jusqu'à la fin ou est-elle libérée de l'obligation de travailler ? Régler expressément les vacances et les heures supplémentaires.",
+       "th": "freistellung"
+      },
+      {
+       "t": "Lieu et moment",
+       "d": "Une pièce calme et fermée. Un moment après lequel la personne peut rentrer chez elle sans devoir passer devant ses collègues."
+      },
+      {
+       "t": "Préparer la communication",
+       "d": "Que dit-on à l'équipe, aux clients et aux fournisseurs, et quand ? Demander d'abord à la personne concernée comment elle le souhaite."
+      },
+      {
+       "t": "Informatique et accès",
+       "d": "En cas de libération : quand les accès sont-ils bloqués ? Y a-t-il des données privées sur les appareils que la personne peut encore sauvegarder ?"
+      }
+     ]
+    },
+    {
+     "h": "Le choix du moment avec tact",
+     "items": [
+      {
+       "t": "Pas le jour de l'anniversaire ou d'un jubilé de service",
+       "d": "Sans importance juridique, mais humainement blessant et cela reste en mémoire, chez la personne et dans l'équipe."
+      },
+      {
+       "t": "Pas juste avant les vacances ou les jours fériés",
+       "d": "Si possible pas le dernier jour avant les vacances ou juste avant Noël. Juridiquement admis, mais les vacances ne sont pas une période de protection."
+      },
+      {
+       "t": "Tenir compte de la situation personnelle",
+       "d": "Décès dans la famille, naissance d'un enfant, retour récent d'une longue absence : peser particulièrement soigneusement."
+      },
+      {
+       "t": "Pas par e-mail, par téléphone ou devant l'équipe",
+       "d": "Chaque fois que possible en personne et en tête-à-tête (ou à trois). En télétravail : la vidéo seulement à titre exceptionnel, et remettre quand même la lettre de manière prouvable."
+      },
+      {
+       "t": "Choisir consciemment le jour de la semaine",
+       "d": "De nombreux spécialistes déconseillent le vendredi après-midi, car les questions et le soutien attendent alors jusqu'au lundi. En début de semaine, il reste du temps pour un entretien de suivi."
+      }
+     ]
+    },
+    {
+     "h": "Pendant l'entretien",
+     "items": [
+      {
+       "t": "La décision dans les deux premières minutes",
+       "d": "Clairement et sans détour. La décision est arrêtée et n'est pas négociée."
+      },
+      {
+       "t": "Le motif brièvement et objectivement",
+       "d": "Un motif ne doit pas être indiqué, mais une courte phrase honnête est équitable. Si la personne demande une motivation, celle-ci doit être donnée par écrit (art. 335 al. 2 CO)."
+      },
+      {
+       "t": "Laisser place aux émotions",
+       "d": "Écouter, ne pas minimiser ni se justifier. Prévoir des mouchoirs et de l'eau."
+      },
+      {
+       "t": "Remettre la lettre, faire confirmer la réception",
+       "d": "Si la personne refuse de confirmer la réception, consigner l'entretien avec la date et un témoin."
+      },
+      {
+       "t": "Les informations importantes aussi par écrit",
+       "d": "Sous le choc, on retient peu. Remettre un aide-mémoire avec l'échéance, la libération, les vacances, l'interlocuteur et les assurances sociales."
+      },
+      {
+       "t": "Convenir d'un prochain entretien",
+       "d": "Un entretien de suivi dans les jours suivants pour les questions ouvertes, le certificat et la remise des dossiers."
+      }
+     ]
+    },
+    {
+     "h": "Après l'entretien",
+     "items": [
+      {
+       "t": "Rédiger une note d'entretien",
+       "d": "Date, participants, déroulement, réaction, remise de la lettre. Au dossier du personnel."
+      },
+      {
+       "t": "Informer l'équipe",
+       "d": "Rapidement, brièvement et avec respect, sans détails sur les motifs. Se coordonner au préalable avec la personne concernée."
+      },
+      {
+       "t": "Salaire, assurances sociales et caisse de pension",
+       "d": "Saisir le départ dans le système salarial, annoncer à la caisse de pension et à l'assurance d'indemnités journalières maladie. Signaler la prolongation de couverture de 31 jours de l'assurance-accidents et l'assurance par convention. En cas d'assurance d'indemnités journalières selon la LCA, informer du droit de passage dans l'assurance individuelle ; c'est l'affaire de l'employeur, le délai figure dans les conditions d'assurance.",
+       "th": "sozialversicherungen-lohn"
+      },
+      {
+       "t": "Signaler l'ORP",
+       "d": "La personne devrait s'inscrire le plus tôt possible à l'ORP et prouver des recherches d'emploi dès le délai de congé."
+      },
+      {
+       "t": "Temps pour la recherche d'emploi",
+       "d": "La personne a droit au temps libre nécessaire pour chercher un emploi (art. 329 al. 3 CO)."
+      },
+      {
+       "t": "Certificat de travail",
+       "d": "La personne peut demander un certificat en tout temps (art. 330a CO). L'usage est un certificat intermédiaire après le licenciement et le certificat final au départ.",
+       "th": "arbeitszeugnis"
+      },
+      {
+       "t": "Restitution et décompte",
+       "d": "Restitution de l'ordinateur portable, du téléphone, des clés, des badges et des documents (art. 339a CO). Décompter les vacances, heures supplémentaires et frais."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Peut-on licencier quelqu'un le jour de son anniversaire ?",
+     "a": "Juridiquement oui. L'anniversaire n'est pas une période de protection et ne rend pas un congé abusif. Par respect et au vu de l'effet sur l'équipe, il faut toutefois éviter ce jour."
+    },
+    {
+     "q": "La personne doit-elle signer le licenciement ?",
+     "a": "Non. Le congé prend effet à sa réception, une signature n'est pas nécessaire. L'accusé de réception ne sert qu'à prouver que le congé a été reçu et quand. Il ne vaut pas accord."
+    },
+    {
+     "q": "Dois-je motiver le licenciement ?",
+     "a": "Seulement sur demande. La motivation doit alors être donnée par écrit (art. 335 al. 2 CO). Elle devrait être véridique et objective, car elle joue un rôle dans une procédure pour congé abusif."
+    },
+    {
+     "q": "Qu'en est-il si la personne tombe malade après l'entretien ?",
+     "a": "Si le congé a été remis avant la maladie, il est valable. Si l'incapacité de travail survient après le temps d'essai pendant le délai de congé, celui-ci est suspendu tant que dure l'incapacité, au maximum 30, 90 ou 180 jours selon l'année de service. Il reprend ensuite et est prolongé jusqu'au prochain terme, généralement la fin d'un mois (art. 336c al. 2 et 3 CO). Une nouvelle maladie, indépendante de la première, peut déclencher une nouvelle période de protection, une rechute de la même maladie non (TF 4A_236/2026)."
+    },
+    {
+     "q": "Qui devrait mener l'entretien de licenciement ?",
+     "a": "En règle générale le supérieur direct, accompagné des RH. Le cadre représente la décision, les RH répondent aux questions sur le salaire, les vacances, les assurances sociales et le certificat."
+    },
+    {
+     "q": "Peut-on licencier par e-mail ?",
+     "a": "Si le contrat ou la CCT n'exigent pas la forme écrite, un congé est valable sans forme particulière. L'employeur doit toutefois prouver la réception, et un licenciement par e-mail paraît irrespectueux. Mieux vaut le remettre en personne ou l'envoyer par lettre recommandée."
+    }
+   ],
+   "_src": "0483674d7fc5"
   }
  }
 }
