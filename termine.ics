@@ -121,6 +121,23 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-rechtsaenderungen-2027-unternehmen-1-januar-ueberblick@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Modifications légales 2027 : ce qui s'applique dès le 1er janvier
+  aux entreprises et PME\, un aperçu
+DESCRIPTION:Registre de transparence\, droit des brevets\, redevance radio-
+ TV\, cryptoactifs et emballages : plusieurs nouveautés pour les entrepris
+ es entrent en vigueur au changement d'année. Les principaux délais et ob
+ ligations en un coup d'œil\, avec check-list pour le Legal.\n\nhttps://hr
+ -radar.ch/artikel/rechtsaenderungen-2027-unternehmen-1-januar-ueberblick.h
+ tml
+URL:https://hr-radar.ch/artikel/rechtsaenderungen-2027-unternehmen-1-januar
+ -ueberblick.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-1ec0e83cde3f9e0d@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -335,6 +352,23 @@ SUMMARY:Chômage partiel : fin de la durée maximale temporaire de 18 mois
  \; le Conseil fédéral décidera au printemps 2027 de la suite
 DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-eu-ki-verordnung-schweizer-firmen-hr-recruiting-2027@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Règlement européen sur l'IA : ce que les entreprises suisses et l
+ es RH doivent clarifier d'ici décembre 2027
+DESCRIPTION:L'UE a reporté les règles applicables à l'IA à haut risque 
+ \; pour l'IA dans le recrutement et la gestion du personnel\, elles s'appl
+ iquent désormais dès le 2 décembre 2027. Quand le règlement touche les
+  entreprises suisses\, quelles obligations s'appliquent déjà et comment 
+ les employeurs se protègent avec le droit suisse.\n\nhttps://hr-radar.ch/
+ artikel/eu-ki-verordnung-schweizer-firmen-hr-recruiting-2027.html
+URL:https://hr-radar.ch/artikel/eu-ki-verordnung-schweizer-firmen-hr-recrui
+ ting-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
