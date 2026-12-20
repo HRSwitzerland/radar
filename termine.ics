@@ -129,6 +129,25 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-grenzgaenger-homeoffice-lohndatenaustausch-2027@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Frontaliers en télétravail : ce que l'échange de données salari
+ ales exige des employeurs dès 2027
+DESCRIPTION:Le 1er janvier 2027 entre en vigueur la loi fédérale sur l'é
+ change automatique de données salariales (LEADS). Pour les collaborateurs
+  domiciliés en France\, les employeurs déclarent pour la première fois 
+ le taux de télétravail et le salaire brut 2026\, et ils doivent informer
+  les personnes concernées d'ici fin février. Ce qu'il faut faire mainten
+ ant et comment les employeurs pilotent le télétravail à l'étranger.\n\
+ nhttps://hr-radar.ch/artikel/grenzgaenger-homeoffice-lohndatenaustausch-20
+ 27.html
+URL:https://hr-radar.ch/artikel/grenzgaenger-homeoffice-lohndatenaustausch-
+ 2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-streik-swiss-piloten-lohn-kuendigung-was-arbeitgeber-wissen@hr-radar.
  ch
 DTSTAMP:20261219T060000Z
