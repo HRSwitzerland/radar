@@ -1052,6 +1052,361 @@
     }
    ],
    "_src": "fc0d30a047c4"
+  },
+  "aenderungskuendigung": {
+   "title": "Congé-modification : modifier le contrat lorsqu'aucun accord n'est trouvé",
+   "seo_title": "Congé-modification en Suisse : procédure, délais, risques",
+   "description": "Comment fonctionne un congé-modification, quels délais s'appliquent, quand il est abusif et pourquoi il peut compter dans un licenciement collectif.",
+   "intro": "Si l'employeur veut modifier le salaire, le taux d'occupation, le lieu de travail ou la fonction et que la personne concernée n'est pas d'accord, il ne reste souvent que le congé-modification. Juridiquement, c'est un congé ordinaire, assorti de l'offre de continuer à travailler à de nouvelles conditions.",
+   "sections": [
+    {
+     "h": "Comment il fonctionne",
+     "p": "L'employeur résilie le contrat existant en respectant le délai de congé et propose simultanément un nouveau contrat. Si la personne accepte, les nouvelles conditions s'appliquent à l'expiration du délai de congé. Si elle refuse, les rapports de travail prennent fin. La détérioration ne peut pas prendre effet avant l'expiration du délai ; une réduction de salaire unilatérale immédiate n'est pas admise."
+    },
+    {
+     "h": "Toutes les règles du congé s'appliquent",
+     "p": "Comme il s'agit d'un véritable congé, les délais de congé et les périodes de protection s'appliquent (art. 336c CO). Un congé-modification donné pendant une période de protection est nul. Il peut en outre être abusif s'il vise à imposer, sans motif lié à l'entreprise, une détérioration inéquitable que la personne ne peut que refuser. Un motif objectif comme une réorganisation ou un déménagement devrait être documenté."
+    },
+    {
+     "h": "Tenir compte du licenciement collectif",
+     "p": "Si de nombreux congés-modifications sont donnés simultanément, par exemple lors d'un déménagement, ils peuvent compter dans le calcul des seuils d'un licenciement collectif. La procédure de consultation des travailleurs et l'annonce à l'office cantonal du travail sont alors nécessaires avant les congés (art. 335d ss CO)."
+    },
+    {
+     "h": "Tenter d'abord un accord",
+     "p": "Une modification du contrat d'un commun accord est possible en tout temps et constitue généralement la meilleure voie. Elle devrait être consignée par écrit. Prudence avec le consentement tacite : le fait de simplement continuer à travailler ne vaut pas forcément acceptation d'une détérioration."
+    }
+   ],
+   "faq": [
+    {
+     "q": "À partir de quand les nouvelles conditions s'appliquent-elles ?",
+     "a": "Seulement après l'expiration du délai de congé ordinaire. Jusque-là, le contrat actuel s'applique sans changement."
+    },
+    {
+     "q": "Que se passe-t-il si la personne refuse la nouvelle offre ?",
+     "a": "Les rapports de travail prennent fin à l'expiration du délai de congé. Le refus seul ne l'oblige pas à réparer un dommage."
+    },
+    {
+     "q": "La période de protection s'applique-t-elle aussi à un congé-modification ?",
+     "a": "Oui. Le congé-modification est un congé ; donné pendant une période de protection, il est nul."
+    }
+   ],
+   "_src": "160ba674293c"
+  },
+  "aufhebungsvertrag": {
+   "title": "Convention de résiliation : mettre fin aux rapports de travail d'un commun accord",
+   "seo_title": "Convention de résiliation en Suisse : règles, risques, AC",
+   "description": "Quand une convention de résiliation est valable, pourquoi des concessions réciproques sont nécessaires, ce qu'il advient des périodes de protection et quelles conséquences sont possibles auprès de la caisse de chômage.",
+   "intro": "Par une convention de résiliation, employeur et travailleur mettent fin aux rapports de travail d'un commun accord, sans congé. C'est flexible et souvent dans l'intérêt des deux parties. Comme des règles protectrices tombent, les tribunaux examinent toutefois de près de telles conventions.",
+   "sections": [
+    {
+     "h": "Possible en tout temps, mieux par écrit",
+     "p": "Les parties peuvent mettre fin aux rapports de travail en tout temps d'un commun accord (art. 115 CO). Aucune forme particulière n'est prescrite. Pour des raisons de preuve, la convention devrait toutefois être écrite et régler clairement la date de fin, le salaire jusque-là, les vacances et heures supplémentaires, une éventuelle libération, le certificat de travail et une indemnité de départ."
+    },
+    {
+     "h": "Pas de contournement de la protection contre le licenciement",
+     "p": "Les travailleurs ne peuvent pas renoncer à des créances impératives pendant la durée des rapports de travail et durant le mois qui suit (art. 341 CO). Une convention de résiliation n'est donc valable que si les deux parties concèdent quelque chose, c'est-à-dire s'il s'agit d'une véritable transaction. Si la personne renonce unilatéralement, par exemple, à la protection d'une période de protection en cours sans contrepartie appropriée, la convention peut être nulle."
+    },
+    {
+     "h": "Des conditions équitables à la conclusion",
+     "p": "La personne devrait disposer d'un temps de réflexion suffisant et comprendre la portée de l'accord. Une convention signée sous pression lors d'un seul entretien est attaquable. En pratique, il est utile de remettre le projet et d'accorder quelques jours pour l'examiner."
+    },
+    {
+     "h": "Conséquences pour l'assurance-chômage",
+     "p": "Qui accepte une résiliation sans motif risque des jours de suspension auprès de la caisse de chômage, car le chômage peut être considéré comme fautif (art. 30 LACI). En outre, le délai de congé ne peut pas être raccourci sans que cela soit pris en compte dans l'indemnité de chômage. Un avertissement lors de l'entretien et une formulation claire indiquant de qui venait l'initiative aident les travailleurs."
+    }
+   ],
+   "faq": [
+    {
+     "q": "La période de protection s'applique-t-elle à une convention de résiliation ?",
+     "a": "Non, les périodes de protection ne protègent que contre les congés. Une convention de résiliation ne peut toutefois pas supprimer unilatéralement cette protection ; des contreparties appropriées sont nécessaires."
+    },
+    {
+     "q": "Faut-il une indemnité de départ ?",
+     "a": "Pas obligatoirement. Des concessions réciproques sont toutefois nécessaires, par exemple une indemnité, une libération, une date de fin plus tardive ou un soutien à la recherche d'emploi."
+    },
+    {
+     "q": "Reçoit-on des indemnités de chômage après une convention de résiliation ?",
+     "a": "En principe oui, mais la caisse peut prononcer des jours de suspension si la personne a accepté sans motif valable."
+    }
+   ],
+   "_src": "c87b5171f94b"
+  },
+  "kurzarbeit": {
+   "title": "Chômage partiel : conditions, préavis et durée d'indemnisation",
+   "seo_title": "Chômage partiel en Suisse : conditions et préavis",
+   "description": "Quand les entreprises reçoivent l'indemnité en cas de réduction de l'horaire de travail, comment se déroule le préavis, ce que les collaborateurs doivent accepter et combien de temps la RHT peut actuellement être perçue.",
+   "intro": "Par l'indemnité en cas de réduction de l'horaire de travail (RHT), l'assurance-chômage prend en charge une grande partie des coûts salariaux des heures perdues en cas de pertes de travail temporaires. Le but est d'éviter des licenciements. Les règles sont formellement strictes, et la durée maximale d'indemnisation est adaptée régulièrement par le Conseil fédéral.",
+   "sections": [
+    {
+     "h": "Conditions",
+     "p": "La perte de travail doit être due à des facteurs économiques, temporaire et inévitable et atteindre au moins 10 % des heures de travail de l'entreprise ou d'un secteur d'exploitation. Seuls les travailleurs dont les rapports de travail n'ont pas été résiliés y ont droit. Chaque personne concernée doit accepter la réduction de l'horaire de travail ; qui refuse conserve son plein droit au salaire, mais peut être licencié."
+    },
+    {
+     "h": "Préavis et décompte",
+     "p": "Le chômage partiel doit en règle générale être annoncé à l'autorité cantonale au moins dix jours avant son début, exceptionnellement plus tard. L'autorisation vaut pour six mois au maximum. L'employeur verse 80 % de la perte de gain avec le salaire et établit le décompte mensuellement avec la caisse de chômage. Les cotisations aux assurances sociales restent dues sur le salaire complet. Les demandes et décomptes se font en ligne via travail.swiss."
+    },
+    {
+     "h": "Durée d'indemnisation et délai d'attente (état décembre 2026)",
+     "p": "La loi prévoit une durée maximale d'indemnisation de 12 mois sur une période de deux ans. En raison de la situation économique, le Conseil fédéral l'a temporairement portée à 24 mois ; cette règle s'applique jusqu'au 31 janvier 2027. Le 18 décembre 2026, il a décidé qu'une durée maximale de 18 mois s'appliquera du 1er février au 31 juillet 2027. Au printemps 2027, il décidera si 12 mois s'appliqueront de nouveau ensuite ou si la durée sera encore prolongée. Le délai d'attente est actuellement aussi réduit à un jour. Dès 2027, la tolérance pour les soldes positifs d'horaire variable disparaît en outre : les avoirs doivent être réduits avant l'indemnisation."
+    },
+    {
+     "h": "Erreurs typiques",
+     "p": "Les problèmes fréquents sont des préavis manquants ou tardifs, un contrôle insuffisant du temps de travail des heures perdues, le chômage partiel pour des personnes licenciées ou pour des cadres ayant une influence déterminante et des heures supplémentaires non réduites pendant le chômage partiel. La caisse de chômage peut exiger la restitution des indemnités perçues à tort."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Combien verse l'indemnité en cas de réduction de l'horaire de travail ?",
+     "a": "80 % de la perte de gain pour les heures perdues, jusqu'au gain maximal assuré de l'AC. L'employeur verse le montant avec le salaire."
+    },
+    {
+     "q": "Les collaborateurs doivent-ils accepter le chômage partiel ?",
+     "a": "Oui. Qui refuse a droit au plein salaire, mais peut être licencié en respectant le délai de congé."
+    },
+    {
+     "q": "Combien de temps peut-on actuellement percevoir le chômage partiel ?",
+     "a": "Jusqu'au 31 janvier 2027, une durée maximale augmentée de 24 mois s'applique ; du 1er février au 31 juillet 2027, ce sont au maximum 18 mois (décision du Conseil fédéral du 18 décembre 2026). La loi prévoit 12 mois sur une période de deux ans."
+    }
+   ],
+   "_src": "2d0be37c27f0"
+  },
+  "scheinselbstaendigkeit": {
+   "title": "Faux indépendants : freelance ou salarié ?",
+   "seo_title": "Faux indépendants en Suisse : critères et conséquences",
+   "description": "Quand les freelances sont considérés comme salariés en droit des assurances sociales, selon quels critères l'AVS décide et quels paiements rétroactifs menacent les entreprises.",
+   "intro": "Freelances, consultants et travail de plateforme sont répandus. Ce n'est toutefois pas le titre du contrat ni une propre société qui déterminent si quelqu'un est vraiment indépendant, mais les circonstances effectives. Si une collaboration est mal qualifiée, l'entreprise doit les cotisations aux assurances sociales rétroactivement.",
+   "sections": [
+    {
+     "h": "Les critères",
+     "p": "L'AVS apprécie l'ensemble des circonstances. Plaident pour une activité dépendante le lien de subordination, l'intégration dans l'organisation, des horaires fixes, le travail pour un seul mandant et l'absence de risque d'entrepreneur. Plaident pour l'indépendance des investissements et une infrastructure propres, plusieurs mandants, du personnel propre, une présence sur le marché et la prise en charge de risques de perte. L'affiliation à la caisse de compensation en tant qu'indépendant est un indice, mais ne lie pas pour chaque mandat."
+    },
+    {
+     "h": "Droit des assurances sociales et droit du travail",
+     "p": "La qualification vaut pour l'AVS, l'AI, les APG et l'AC ainsi que pour l'assurance-accidents et la prévoyance professionnelle, et elle peut différer pour chaque activité. En droit du travail, une collaboration peut en outre être considérée comme un contrat de travail, avec droit aux vacances, au maintien du salaire et à la protection contre le licenciement. Les tribunaux ont par exemple qualifié de salariés les chauffeurs de plateformes de transport."
+    },
+    {
+     "h": "Ce qui menace en cas de mauvaise qualification",
+     "p": "Si la caisse de compensation constate une activité dépendante, typiquement lors d'un contrôle d'employeur, elle réclame les cotisations de l'employeur et du travailleur. Les cotisations peuvent être exigées jusqu'à cinq ans rétroactivement (art. 16 LAVS). S'y ajoutent des intérêts moratoires et d'éventuelles créances de la prévoyance professionnelle et de l'assurance-accidents. L'employeur ne peut souvent plus guère récupérer ultérieurement la part du travailleur."
+    },
+    {
+     "h": "Comment les entreprises réduisent le risque",
+     "p": "Des contrats d'entreprise ou de mandat clairs avec un résultat défini, aucune intégration dans les équipes et la hiérarchie, une facturation au lieu d'un décompte de salaire et une confirmation de l'indépendance par la caisse de compensation sont utiles. En cas de doute, la caisse de compensation peut être sollicitée au préalable pour une appréciation."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Suffit-il que le freelance soit affilié à l'AVS comme indépendant ?",
+     "a": "Non. L'affiliation est un indice, mais ce sont les circonstances effectives de chaque mandat qui sont déterminantes."
+    },
+    {
+     "q": "Jusqu'où les cotisations peuvent-elles être réclamées rétroactivement ?",
+     "a": "Jusqu'à cinq ans après la fin de l'année civile pour laquelle elles étaient dues (art. 16 LAVS), plus les intérêts moratoires."
+    },
+    {
+     "q": "Un freelance avec sa propre Sàrl est-il automatiquement indépendant ?",
+     "a": "En cas de société propre, c'est en règle générale la société qui est partie au contrat. La société décompte alors les salaires. Si la construction ne sert qu'à contourner les règles, elle peut toutefois être ignorée."
+    }
+   ],
+   "_src": "c06025dd8091"
+  },
+  "quellensteuer": {
+   "title": "Impôt à la source : obligations de l'employeur",
+   "seo_title": "Impôt à la source en Suisse : obligations de l'employeur",
+   "description": "Qui est soumis à l'impôt à la source, ce que l'employeur doit retenir et décompter et quand une taxation ordinaire ultérieure est nécessaire.",
+   "intro": "Pour de nombreux collaborateurs étrangers et pour les frontaliers, l'employeur retient l'impôt directement sur le salaire. Il devient ainsi percepteur d'impôt et répond de la retenue correcte. Les erreurs n'apparaissent souvent que lors de révisions.",
+   "sections": [
+    {
+     "h": "Qui est soumis à l'impôt à la source ?",
+     "p": "Sont soumis à l'impôt à la source les travailleurs étrangers domiciliés en Suisse qui ne sont pas titulaires d'une autorisation d'établissement C et ne sont pas mariés à une personne de nationalité suisse ou titulaire d'une autorisation C. S'y ajoutent les personnes sans domicile en Suisse qui y travaillent, notamment les frontaliers. Pour les frontaliers, des règles particulières s'appliquent selon la convention de double imposition, par exemple un taux limité pour l'Allemagne."
+    },
+    {
+     "h": "Obligations de l'employeur",
+     "p": "L'employeur doit identifier les personnes soumises à l'impôt à la source, déterminer le bon barème (notamment selon l'état civil, les enfants et le revenu du partenaire), retenir l'impôt sur le salaire brut et le décompter périodiquement avec l'administration fiscale cantonale compétente. Il reçoit pour cela une commission de perception. Il répond des impôts retenus en trop faible montant (art. 88 LIFD). Les changements comme un mariage, la naissance d'un enfant ou un changement d'autorisation doivent être saisis en continu."
+    },
+    {
+     "h": "Taxation ordinaire ultérieure",
+     "p": "Si le revenu brut de l'activité lucrative d'une personne soumise à l'impôt à la source résidant en Suisse dépasse CHF 120 000 par an, elle est obligatoirement soumise à une taxation ordinaire ultérieure et doit demander la déclaration d'impôt jusqu'au 31 mars de l'année suivante. Les autres peuvent demander volontairement une taxation jusqu'au 31 mars, par exemple pour déduire des versements au pilier 3a ou des frais de garde d'enfants. Ce délai n'est pas prolongeable, et qui est taxé une fois de manière ordinaire le reste jusqu'à la fin de l'assujettissement à l'impôt à la source."
+    },
+    {
+     "h": "Conseils pratiques pour les RH",
+     "p": "Ont fait leurs preuves une check-list à l'entrée (autorisation, état civil, enfants, revenu du partenaire), une confirmation annuelle des données par les collaborateurs et un processus clair pour les mutations. Pour les frontaliers et le télétravail à l'étranger, la question fiscale devrait être clarifiée avant le début du contrat."
+    }
+   ],
+   "faq": [
+    {
+     "q": "L'employeur répond-il d'un impôt à la source mal retenu ?",
+     "a": "Oui. L'employeur répond de la perception correcte (art. 88 LIFD) et doit le cas échéant payer lui-même les montants retenus en trop faible quantité."
+    },
+    {
+     "q": "Jusqu'à quand peut-on demander une taxation ordinaire ultérieure ?",
+     "a": "Jusqu'au 31 mars de l'année suivante. Le délai ne peut pas être prolongé."
+    },
+    {
+     "q": "À partir de quel revenu la taxation ordinaire est-elle obligatoire ?",
+     "a": "Pour les personnes soumises à l'impôt à la source résidant en Suisse, dès un revenu brut de l'activité lucrative de CHF 120 000 par an."
+    }
+   ],
+   "_src": "d4115f308b14"
+  },
+  "spesen": {
+   "title": "Frais : ce que l'employeur doit payer",
+   "seo_title": "Frais professionnels en Suisse : obligation, forfaits, règlement",
+   "description": "Quels frais l'employeur doit rembourser, quand les forfaits sont admis, ce qu'apporte un règlement des frais approuvé et ce qui s'applique aux véhicules.",
+   "intro": "L'employeur doit rembourser tous les frais imposés par l'exécution du travail. Cette règle est impérative. La manière de décompter les frais, effectivement ou forfaitairement, est en revanche largement aménageable et a des conséquences fiscales et en matière d'assurances sociales.",
+   "sections": [
+    {
+     "h": "Le principe",
+     "p": "Selon l'art. 327a CO, l'employeur rembourse tous les frais imposés par l'exécution du travail et, lorsque le travail est exécuté hors de l'entreprise, les dépenses nécessaires à l'entretien. Un accord selon lequel le travailleur supporte tout ou partie des frais nécessaires est nul (art. 327a al. 3 CO). Les frais sont décomptés avec le salaire, sauf accord contraire."
+    },
+    {
+     "h": "Effectifs ou forfaitaires",
+     "p": "Les frais peuvent être remboursés sur justificatif ou forfaitairement. Les forfaits sont admis s'ils sont convenus par écrit et couvrent les dépenses effectives (art. 327a al. 2 CO). Les forfaits qui dépassent les coûts effectifs constituent du salaire déguisé et sont soumis à l'AVS et aux impôts. Des forfaits trop bas violent le droit impératif au remboursement des frais."
+    },
+    {
+     "h": "Le règlement des frais",
+     "p": "Un règlement des frais fixe ce qui est remboursé, le montant des forfaits et le mode de décompte. Si l'employeur le fait approuver par l'administration fiscale cantonale, les frais forfaitaires sont reconnus fiscalement, ce qui simplifie le certificat de salaire et réduit le risque lors des révisions. Les forfaits pour les cadres et le service externe devraient être revus régulièrement."
+    },
+    {
+     "h": "Véhicules, télétravail et téléphone portable",
+     "p": "Si un travailleur utilise, avec l'accord de l'employeur, son propre véhicule pour son travail, les frais d'utilisation et d'entretien doivent être remboursés en proportion de l'usage (art. 327b CO). En télétravail, une obligation de rembourser n'existe en règle générale que si l'employeur ne met pas de place de travail à disposition. Pour les téléphones ou ordinateurs portables privés nécessaires au travail, un forfait clair est recommandé."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Peut-on convenir que les frais sont compris dans le salaire ?",
+     "a": "Seulement si la part est clairement indiquée et couvre les dépenses effectives. Un accord général selon lequel les travailleurs supportent eux-mêmes les frais nécessaires est nul."
+    },
+    {
+     "q": "Les frais forfaitaires sont-ils soumis à l'AVS ?",
+     "a": "Non, dans la mesure où ils couvrent les dépenses effectives. La part qui dépasse est considérée comme salaire."
+    },
+    {
+     "q": "L'employeur doit-il payer les frais de télétravail ?",
+     "a": "En règle générale seulement si aucune place de travail n'est disponible dans l'entreprise et que le télétravail est donc nécessaire. Plus d'informations sur la page thématique Télétravail."
+    }
+   ],
+   "_src": "12d2a0efaa66"
+  },
+  "stellenmeldepflicht": {
+   "title": "Obligation d'annoncer les postes vacants : quels postes annoncer à l'ORP",
+   "seo_title": "Obligation d'annoncer les postes vacants : règles, amendes",
+   "description": "Quels postes doivent être annoncés à l'ORP, combien de temps dure l'avance d'information, quelles exceptions s'appliquent et quelles amendes sont encourues en cas de violation.",
+   "intro": "Les postes vacants dans les genres de professions à fort taux de chômage doivent d'abord être annoncés à l'office régional de placement (ORP). Ils ne peuvent être publiés qu'après un délai d'interdiction. Comme le chômage a augmenté, nettement plus de professions sont concernées en 2026 et 2027 que les années précédentes.",
+   "sections": [
+    {
+     "h": "Quelles professions sont concernées",
+     "p": "Sont soumis à l'obligation d'annoncer les genres de professions dont le taux de chômage moyen atteint au moins 5 %. Le DEFR fixe la liste chaque année au quatrième trimestre ; elle s'applique du 1er janvier au 31 décembre de l'année suivante. En 2026, environ 10,8 % des actifs travaillent dans des professions soumises à l'obligation d'annoncer. En 2027, ce sont environ 14,7 % selon la liste définitive publiée le 2 décembre 2026 ; cinq genres de professions s'y ajoutent, dont le personnel de vente du commerce, le personnel de sécurité ainsi que les barmen et barmaids. L'outil Check-Up sur travail.swiss permet de vérifier si un poste est concerné."
+    },
+    {
+     "h": "Déroulement",
+     "p": "Le poste est annoncé via la plateforme Job-Room. Une avance d'information de cinq jours ouvrables s'applique ensuite : pendant ce temps, seules les personnes inscrites à l'ORP voient le poste, et l'employeur ne peut pas le publier ailleurs. L'ORP transmet des dossiers appropriés dans les trois jours ouvrables. L'employeur invite les personnes adéquates et communique à l'ORP qui il a engagé ou si le poste est encore vacant."
+    },
+    {
+     "h": "Exceptions",
+     "p": "Il n'y a notamment pas d'obligation d'annoncer lorsque le poste est repourvu à l'interne par des personnes qui travaillent depuis au moins six mois dans l'entreprise, lorsque les rapports de travail durent au plus 14 jours civils, lorsque des proches des personnes ayant qualité pour signer sont engagés ou lorsqu'une personne en recherche d'emploi inscrite à l'ORP est engagée (art. 53b OSE)."
+    },
+    {
+     "h": "Sanctions",
+     "p": "Qui, intentionnellement, n'annonce pas un poste soumis à l'obligation d'annoncer ou le publie avant l'expiration du délai d'interdiction est passible d'une amende allant jusqu'à CHF 40 000, et jusqu'à CHF 20 000 en cas de négligence (art. 117a LEI). Les cantons contrôlent activement, aussi sur la base des annonces d'emploi."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Combien de temps un poste annoncé ne peut-il pas être publié ?",
+     "a": "Cinq jours ouvrables dès la publication dans Job-Room. Ensuite, la publication est permise sur tous les canaux."
+    },
+    {
+     "q": "L'obligation d'annoncer s'applique-t-elle aussi aux postes temporaires ?",
+     "a": "Oui, les bailleurs de services doivent aussi annoncer les postes soumis à l'obligation. Seules les missions jusqu'à 14 jours civils sont exemptées."
+    },
+    {
+     "q": "Où trouver la liste des professions soumises à l'obligation d'annoncer ?",
+     "a": "Sur travail.swiss. Le DEFR fixe définitivement la liste pour l'année suivante fin novembre ou début décembre."
+    }
+   ],
+   "_src": "6ed05a0664ae"
+  },
+  "unfall-uvg": {
+   "title": "Accident et LAA : assurance, indemnité journalière et maintien du salaire",
+   "seo_title": "Accident au travail en Suisse : LAA et salaire",
+   "description": "Qui est assuré contre les accidents, ce qui distingue accident professionnel et non professionnel, dès quand l'indemnité journalière est versée et ce que l'employeur paie les premiers jours.",
+   "intro": "Tous les travailleurs en Suisse sont obligatoirement assurés contre les accidents. Pour les RH, les mêmes questions se posent à chaque accident : s'agit-il d'un accident professionnel ou non professionnel, qui paie les premiers jours et qu'est-ce qui s'applique après le départ ?",
+   "sections": [
+    {
+     "h": "Qui est assuré",
+     "p": "Tous les travailleurs occupés en Suisse sont assurés contre les accidents professionnels et les maladies professionnelles. Ils sont assurés contre les accidents non professionnels, c'est-à-dire pendant les loisirs, s'ils travaillent au moins huit heures par semaine chez le même employeur. Pour les taux d'occupation inférieurs, les accidents sur le trajet du travail sont considérés comme professionnels. Les primes pour les accidents professionnels sont à la charge de l'employeur, celles pour les accidents non professionnels peuvent être déduites du salaire des travailleurs."
+    },
+    {
+     "h": "Indemnité journalière et premiers jours",
+     "p": "L'assureur-accidents verse dès le troisième jour suivant celui de l'accident une indemnité journalière de 80 % du gain assuré, jusqu'au montant maximal légal. Pour le jour de l'accident et les deux jours suivants, l'employeur doit verser 80 % du salaire (art. 324b CO). Si le contrat de travail prévoit un maintien du salaire plus élevé, par exemple 100 %, l'employeur paie la différence."
+    },
+    {
+     "h": "Annonce et collaboration",
+     "p": "Les accidents doivent être annoncés sans délai à l'assureur-accidents, généralement par voie électronique. L'employeur saisit l'accident, l'incapacité de travail et le salaire. Les annonces tardives peuvent entraîner des réductions de prestations. En cas d'absences prolongées, un contact précoce avec l'assureur et, si nécessaire, avec l'AI pour la détection précoce et la réadaptation en vaut la peine."
+    },
+    {
+     "h": "Après le départ",
+     "p": "L'assurance prend fin 31 jours après le jour où cesse le droit à au moins la moitié du salaire (art. 3 LAA). Qui ne commence pas de nouvel emploi peut prolonger la couverture jusqu'à six mois au moyen d'une assurance par convention. Les RH devraient le signaler aux collaborateurs qui partent, y compris en cas de congé non payé."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Qui paie les deux premiers jours après un accident ?",
+     "a": "L'employeur verse 80 % du salaire pour le jour de l'accident et les deux jours suivants. Dès le troisième jour suivant celui de l'accident, l'assureur-accidents verse l'indemnité journalière."
+    },
+    {
+     "q": "À partir de quel taux d'occupation est-on assuré pendant les loisirs ?",
+     "a": "Dès au moins huit heures par semaine chez le même employeur. En dessous, seuls les accidents professionnels et les accidents sur le trajet du travail sont couverts."
+    },
+    {
+     "q": "Qu'est-ce qu'une assurance par convention ?",
+     "a": "Une prolongation facultative de l'assurance contre les accidents non professionnels jusqu'à six mois après la fin de la couverture, par exemple lors d'un changement d'emploi avec pause ou d'un congé non payé."
+    }
+   ],
+   "_src": "509a36c1aeb3"
+  },
+  "lohngleichheit": {
+   "title": "Égalité salariale : obligation d'analyse et transparence salariale UE",
+   "seo_title": "Analyse de l'égalité salariale en Suisse : obligation, audit",
+   "description": "Qui doit effectuer une analyse de l'égalité salariale, comment elle est vérifiée et communiquée et ce que la directive européenne sur la transparence salariale signifie pour les employeurs suisses.",
+   "intro": "Les femmes et les hommes ont droit à un salaire égal pour un travail de valeur égale. Depuis 2020, les grands employeurs doivent le démontrer au moyen d'une analyse de l'égalité salariale. Parallèlement, l'UE renforce les règles de transparence salariale, ce qui concerne directement les entreprises suisses ayant des sites dans l'UE.",
+   "sections": [
+    {
+     "h": "Qui doit effectuer l'analyse",
+     "p": "Les employeurs qui occupent au moins 100 travailleurs au début d'une année doivent effectuer une analyse interne de l'égalité salariale ; les apprentis ne sont pas comptés (art. 13a LEg). L'analyse doit être répétée tous les quatre ans, sauf si elle a montré que l'égalité salariale est respectée. Elle doit suivre une méthode scientifique et conforme au droit ; la Confédération met gratuitement à disposition l'outil d'analyse standard Logib."
+    },
+    {
+     "h": "Vérification et information",
+     "p": "L'analyse doit être vérifiée par un organe indépendant, par exemple une entreprise de révision ou une organisation reconnue. Dans l'année suivant la vérification, les collaborateurs doivent être informés par écrit du résultat. Les sociétés cotées en bourse publient en outre le résultat dans l'annexe des comptes annuels. Les obligations sont limitées dans le temps par la loi et s'appliquent jusqu'à mi-2032."
+    },
+    {
+     "h": "Regard vers l'UE",
+     "p": "La directive européenne sur la transparence salariale oblige les États membres à introduire d'ici juin 2026 notamment des indications salariales dans les offres d'emploi, des droits d'information des travailleurs et des obligations de rapport sur l'écart salarial. Les entreprises suisses sont concernées dans la mesure où elles emploient des collaborateurs dans des États de l'UE. Même qui n'est actif qu'en Suisse devrait documenter ses systèmes salariaux de manière compréhensible."
+    }
+   ],
+   "faq": [
+    {
+     "q": "À partir de combien de collaborateurs une analyse de l'égalité salariale est-elle obligatoire ?",
+     "a": "Dès 100 travailleurs au début de l'année, sans les apprentis (art. 13a LEg)."
+    },
+    {
+     "q": "À quelle fréquence l'analyse doit-elle être répétée ?",
+     "a": "Tous les quatre ans. Si l'analyse montre que l'égalité salariale est respectée, l'obligation de la répéter tombe."
+    },
+    {
+     "q": "La directive européenne sur la transparence salariale s'applique-t-elle aux entreprises suisses ?",
+     "a": "Directement seulement pour les collaborateurs dans des États de l'UE. Pour les sites suisses, la loi sur l'égalité continue de s'appliquer."
+    },
+    {
+     "q": "Quelle est la différence entre analyse, vérification et audit de l'égalité salariale ?",
+     "a": "L'analyse de l'égalité salariale est l'évaluation interne des salaires selon une méthode scientifique et conforme au droit, par exemple avec l'outil d'analyse standard Logib de la Confédération (art. 13a LEg). La vérification, souvent aussi appelée audit, est le contrôle ultérieur de cette analyse par un organe indépendant : une entreprise de révision agréée, une organisation reconnue ou la représentation des travailleurs (art. 13d LEg). Il existe en outre des certifications volontaires, p. ex. Fair-ON-Pay ou EQUAL-SALARY, qui vont au-delà de l'obligation légale."
+    },
+    {
+     "q": "Que règle la révision de la loi sur l'égalité ?",
+     "a": "Depuis le 1er juillet 2020, la loi sur l'égalité (LEg) révisée oblige les employeurs d'au moins 100 collaborateurs, apprentis non compris, à effectuer une analyse de l'égalité salariale, à la faire vérifier de manière indépendante et à informer les collaborateurs et, pour les sociétés cotées en bourse, les actionnaires. Les dispositions sont limitées dans le temps et s'appliquent jusqu'au 30 juin 2032. Si l'analyse ne révèle aucun écart, l'obligation de la répéter tombe."
+    }
+   ],
+   "_src": "fa8821961c68"
   }
  }
 }
