@@ -291,5 +291,47 @@
   "Kryptowerte (CARF): Erste Meldung der Anbieter an die ESTV für das Jahr 2027": "Cryptoactifs (CARF) : première déclaration des prestataires à l'AFC pour l'année 2027",
   "Transparenzregister: Frist, wenn alle wirtschaftlich Berechtigten im Handelsregister eingetragen sind": "Registre de transparence : délai lorsque tous les ayants droit économiques sont inscrits au registre du commerce",
   "Zustellung am Wochenende: Fristen beginnen im ganzen Bundesrecht erst am nächsten Werktag": "Notification le week-end : dans tout le droit fédéral, les délais ne commencent à courir que le jour ouvrable suivant"
+ },
+ "weeks": {
+  "2026-51": {
+   "title": "Loi sur le travail au Conseil des États, paquet UE au Conseil national",
+   "intro": "La dernière semaine de la session d'hiver a posé des jalons pour le quotidien professionnel : le Conseil des États a dit oui à de nouvelles règles sur le télétravail avec une plage journalière de 17 heures, mais a refusé l'exemption de saisie du temps de travail dès un salaire de CHF 120'000, douze ouvertures dominicales et une sixième semaine de vacances pour les apprentis. Le Conseil national a biffé la taxe sur l'immigration pour les employeurs et accepté le paquet Suisse-UE au vote sur l'ensemble ; rien n'est encore décidé pour autant, une votation populaire est attendue en 2028. Pour le changement d'année, la semaine a apporté le nouveau guide du certificat de salaire avec un allègement pour les cadeaux et un bilan des négociations salariales, le plus souvent limitées à la compensation du renchérissement. Le Tribunal fédéral a livré plusieurs cas pratiques, du licenciement immédiat peu après une naissance à la responsabilité en cas d'accident du travail en passant par la saisie du temps de travail en cas de chômage partiel. Dans le domaine Legal, l'échange de renseignements sur les cryptoactifs et les modifications légales dès le 1er janvier étaient au centre.",
+   "_src": "1632a4a68d8f"
+  },
+  "2026-50": {
+   "title": "Protection des salaires réglée, temps de repos sous pression",
+   "intro": "La deuxième semaine de la session d'hiver a apporté l'aiguillage le plus important de l'année en droit du travail : le Conseil national a approuvé la protection des salaires du paquet Suisse-UE et, de justesse, aussi la meilleure protection contre le licenciement des représentantes et représentants du personnel ; la protection des salaires est ainsi réglée entre les conseils. Une enquête du SECO montre qu'on travaille beaucoup en Suisse, généralement dans de bonnes conditions, mais qu'une personne sur quatre ne respecte pas le temps de repos ; une autre étude du SECO explique une partie de l'écart salarial inexpliqué entre femmes et hommes par l'expérience professionnelle. Les tribunaux ont fourni de la matière pour la pratique, du certificat médical modifié après coup aux motifs invoqués ultérieurement en cas de licenciement immédiat, en passant par une nouvelle période de protection pour une maladie indépendante de l'accident, le congé-représailles après un litige sur les frais et la responsabilité d'un conseiller pour une amende de compliance. Pour le changement d'année, les barèmes d'impôt à la source 2027 et les nouveaux salaires minimums à Neuchâtel et à Lucerne entrent en ligne de compte ; dans le domaine Legal, de nouvelles sanctions contre la Russie et un arrêt sur l'obligation d'informer les personnes concernées après une fuite de données.",
+   "_src": "7ce75f84eaaa"
+  },
+  "2026-49": {
+   "title": "Certificats médicaux, service de piquet et un maigre bilan salarial",
+   "intro": "La première semaine de la session d'hiver a apporté plusieurs décisions ayant des conséquences pour les RH : le Parlement veut assouplir le secret médical envers les employeurs pour lutter contre les certificats de complaisance, et le Conseil des États dit oui, au second essai, à la convention de l'OIT contre le harcèlement au travail. Pour le changement d'année, la liste définitive des professions soumises à l'obligation d'annoncer 2027 et les contingents inchangés pour les États tiers sont désormais fixés ; dans le domaine Legal, le seuil de chiffre d'affaires de la redevance radio-TV des entreprises augmente. Le Tribunal fédéral a livré une série d'arrêts pertinents pour la pratique, notamment sur le service de piquet dans un logement du personnel, le licenciement en cas de maladie et le chômage partiel dans une entreprise familiale. Après les votations du 29 novembre, les cotisations salariales, les salaires minimums et l'imposition individuelle passent au premier plan, et en fin de semaine l'OFS confirme que les salaires nominaux n'ont augmenté que de 0,4 % en 2026.",
+   "_src": "4ab7e273a2d4"
+  },
+  "2026-48": {
+   "title": "Responsabilité des entreprises, prévoyance et un marché du travail dans l'expectative",
+   "intro": "La semaine précédant la votation sur le financement de la 13e rente AVS était placée sous le signe de la prévoyance : près de la moitié des nouveaux retraités ne perçoivent plus que du capital, et la réforme de l'intégration AI doit augmenter les cotisations salariales. Dans le domaine Legal, le Conseil fédéral a présenté la loi sur la gouvernance d'entreprise durable, qui limite l'obligation de rapport à environ 110 entreprises ; parallèlement, des échéances comme le registre de transparence, le nouveau droit des brevets, le règlement européen sur les machines et l'ordonnance sur les emballages se rapprochent. Les données du marché du travail donnent une image contrastée : plus de personnes occupées qu'il y a un an, mais davantage d'entreprises prévoyant des suppressions. En fin de semaine, le « Baromètre Bon travail » a montré que plus de la moitié des employés s'inquiètent pour leur emploi, alors que le télétravail se fait plus rare dans les offres d'emploi, bien qu'il ait beaucoup de valeur pour les personnes en recherche d'emploi. Et dès le 2 décembre, la présomption d'emploi s'applique dans l'UE pour le travail de plateforme.",
+   "_src": "a1e7b4a06854"
+  }
+ },
+ "newsletters": {
+  "2026-51": {
+   "label": "Semaine 51/2026",
+   "title": "Certificat de salaire 2027, CCT distribution, non à la taxe sur l'immigration",
+   "intro": "Deux semaines avant le changement d'année, les règles pour 2027 se précisent : le nouveau guide du certificat de salaire assouplit la limite pour les cadeaux, et la CCT distribution s'applique dès janvier à toute la branche. Au Parlement, le Conseil national rejette une taxe sur l'immigration pour les employeurs, le Conseil des États veut au maximum 45 heures par semaine dans les soins. Le Tribunal fédéral juge injustifié un licenciement immédiat après un lancer de téléphone portable. Important pour le Legal : après une fuite de données, les personnes concernées doivent être informées, au besoin publiquement.",
+   "_src": "05d3fb855c24"
+  },
+  "2026-50": {
+   "label": "Semaine 50/2026",
+   "title": "Grève chez Just Eat, protection contre le licenciement dans le paquet UE, salaire minimum 2027",
+   "intro": "Le conflit de travail chez Just Eat montre à quel point licenciement collectif, obligation de plan social et droit de grève sont liés, et marque la semaine. Au Conseil national, l'examen du paquet Suisse-UE a commencé ; pour les RH, la question est surtout de savoir si la nouvelle protection contre le licenciement des représentants du personnel (mesure 14) sera maintenue. Pour le changement d'année, de nouvelles valeurs sont fixées : des salaires minimums plus élevés à Neuchâtel et en ville de Lucerne, la liste définitive des professions soumises à l'obligation d'annoncer 2027 et un taux de chômage en légère hausse à 3,1 %. S'y ajoutent deux nouveaux arrêts du Tribunal fédéral sur le licenciement immédiat et le service de piquet ainsi que, pour le Legal, les nouvelles recommandations de l'OFCS contre les cyberattaques au moyen d'agents d'IA.",
+   "_src": "f9fbce7ff147"
+  },
+  "2026-49": {
+   "label": "Semaine 49/2026",
+   "title": "Non AVS, salaire minimum 2027, registre de transparence et deux arrêts du TF",
+   "intro": "Les votations du 29 novembre marquent la semaine : le non à la TVA pour la 13e rente AVS remet les cotisations salariales au premier plan, l'imposition individuelle arrive en 2032, et le salaire minimum démarre en ville de Zurich en 2027, tandis que le Valais le refuse de justesse. Pour le Legal, le temps presse pour le registre de transparence, où le premier délai d'annonce expire le 1er janvier 2027 pour de nombreuses sociétés anonymes, et l'ordonnance sur les emballages apporte de nouvelles obligations dès 2027. Deux nouveaux arrêts du Tribunal fédéral montrent quand un licenciement après des signalements de sécurité est admissible et jusqu'où doit aller la réinsertion en cas de longue maladie. En outre : des aides pratiques sur le licenciement collectif, les soldes d'heures supplémentaires en fin d'année et les certificats médicaux douteux.",
+   "_src": "6250acd3c4a2"
+  }
  }
 }

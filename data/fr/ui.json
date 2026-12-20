@@ -1212,7 +1212,23 @@
   "Befristeter oder unbefristeter Vertrag?": "Contrat de durée déterminée ou indéterminée ?",
   "Stellen ausschreiben und Bewerbungen verwalten.": "Publier des postes et gérer les candidatures.",
   "Tools für Arbeitszeugnisse und Arbeitsbestätigungen.": "Outils pour certificats et attestations de travail.",
-  "Quellensteuer für alle Kantone automatisch abrechnen.": "Décompter automatiquement l'impôt à la source pour tous les cantons."
+  "Quellensteuer für alle Kantone automatisch abrechnen.": "Décompter automatiquement l'impôt à la source pour tous les cantons.",
+  "Zum Thema": "Sur le thème",
+  "Mehr dazu:": "Pour en savoir plus :",
+  "Die Checkliste als PDF": "La check-list en PDF",
+  "Art. {n} Abs. {n} bis {n} GlG": "Art. {n} al. {n} à {n} LEg",
+  "Alle Beiträge auf HR Radar": "Tous les articles sur HR Radar",
+  "Leitfaden als Word und PDF": "Guide en Word et PDF",
+  "Vorlage Kündigungsschreiben": "Modèle de lettre de licenciement",
+  "Vorschau und Hinweise zum Leitfaden": "Aperçu et remarques sur le guide",
+  "Newsletter abonnieren und PDF erhalten": "S'abonner à la newsletter et recevoir le PDF",
+  "Leiter/in HR mit eidg. Diplom oder MAS HRM?": "Responsable RH avec diplôme fédéral ou MAS GRH ?",
+  "Bundesgesetz über die Allgemeinverbindlicherklärung von GAV": "Loi fédérale permettant d'étendre le champ d'application de la CCT",
+  "Alle Schulen für Leiter/in HR und die Hochschulen mit CAS und MAS.": "Toutes les écoles pour responsable RH et les hautes écoles avec CAS et MAS.",
+  "Schulen für HR-Assistent/in, HR-Fachleute und Leiter/in HR nach Region filtern.": "Filtrer par région les écoles pour assistant·e RH, spécialistes RH et responsables RH.",
+  "Checkliste, Ablauf mit Formulierungen, Merkblatt für die betroffene Person und Gesprächsprotokoll. Ohne Gewähr.": "Check-list, déroulement avec formulations, aide-mémoire pour la personne concernée et procès-verbal d'entretien. Sans garantie.",
+  "Die Beiträge fassen öffentlich zugängliche Quellen zusammen und ersetzen keine Rechtsberatung. Sie erhalten nur die Rubriken, die Sie gewählt haben.": "Les articles résument des sources accessibles au public et ne remplacent pas un conseil juridique. Vous ne recevez que les rubriques que vous avez choisies.",
+  "Zum Ausdrucken und Abhaken im Team. Sie erhalten das PDF als Dankeschön, wenn Sie den HR Radar Newsletter abonnieren – jeden Dienstag die wichtigsten News für HR und Legal.": "À imprimer et cocher en équipe. Vous recevez le PDF en remerciement si vous vous abonnez à la newsletter HR Radar – chaque mardi l'essentiel de l'actualité pour les RH et le Legal."
  },
  "sub": {
   "Ereignis vom ": "Événement du ",
@@ -1232,6 +1248,7 @@
   "Lois · ab ": "Lois · dès le ",
   "Salaire · ab ": "Salaire · dès le ",
   "Pratique · ab ": "Pratique · dès le ",
-  "Droit du travail · ab ": "Droit du travail · dès le "
+  "Droit du travail · ab ": "Droit du travail · dès le ",
+  "Der HR-Newsletter  ·  ": "La newsletter RH  ·  "
  }
 }
