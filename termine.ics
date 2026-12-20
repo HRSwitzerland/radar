@@ -305,6 +305,21 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-mindestlohn-2027-neuenburg-luzern@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Salaire minimum 2027 : Neuchâtel passe à CHF 21.52\, la ville de 
+ Lucerne à CHF 23
+DESCRIPTION:Les derniers montants sont désormais connus : Neuchâtel augme
+ nte le salaire minimum de 17 centimes pour 2027\, la ville de Lucerne de 2
+ 5 centimes\, le Jura reste inchangé. L'aperçu pour les négociations sal
+ ariales.\n\nhttps://hr-radar.ch/artikel/mindestlohn-2027-neuenburg-luzern.
+ html
+URL:https://hr-radar.ch/artikel/mindestlohn-2027-neuenburg-luzern.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-e5aeb618037366be@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270101
