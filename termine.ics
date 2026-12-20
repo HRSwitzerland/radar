@@ -286,6 +286,22 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-verpackungsverordnung-2027@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Nouvelle ordonnance sur les emballages dès 2027 : quelles obligati
+ ons attendent les fabricants et les commerçants
+DESCRIPTION:Le 1er janvier 2027 entre en vigueur la nouvelle ordonnance sur
+  les emballages. Elle remplace les règles sur les emballages pour boisson
+ s et couvre pour la première fois tous les emballages. Les principales ob
+ ligations arrivent de manière échelonnée jusqu'en 2032\, mais les entre
+ prises devraient se préparer dès maintenant.\n\nhttps://hr-radar.ch/arti
+ kel/verpackungsverordnung-2027.html
+URL:https://hr-radar.ch/artikel/verpackungsverordnung-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-831dc1641ba2686f@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -352,6 +368,23 @@ SUMMARY:Registre de transparence : délai d'annonce pour les SA avec contr
  forfaitaires
 DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-transparenzregister-konzernstrukturen@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Registre de transparence dans le groupe : comment le service juridi
+ que détermine correctement les ayants droit économiques à travers les c
+ haînes de sociétés
+DESCRIPTION:Le 1er janvier 2027 expire le premier délai d'annonce pour les
+  sociétés anonymes soumises au contrôle ordinaire. L'annonce n'est simp
+ le que dans des situations claires – dans les structures de holding\, av
+ ec des conventions d'actionnaires ou des sociétés mères étrangères\, 
+ les pièges se cachent dans les détails.\n\nhttps://hr-radar.ch/artikel/t
+ ransparenzregister-konzernstrukturen.html
+URL:https://hr-radar.ch/artikel/transparenzregister-konzernstrukturen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
