@@ -50,16 +50,24 @@ def main():
             continue
         path = os.path.join(OUTBOX, name)
         job = json.load(open(path, encoding="utf-8"))
+        if job.get("lang") == "fr":
+            # Französische Ausgabe: eigene Liste und eigenes Eilmeldungs-Segment
+            lid, seg = os.environ.get("BREVO_LIST_ID_FR", "").strip(), os.environ.get("BREVO_ALERT_SEGMENT_ID_FR", "").strip()
+            if not lid:
+                print(f"{name}: keine französische Liste (BREVO_LIST_ID_FR) konfiguriert, übersprungen.")
+                continue
+        else:
+            lid, seg = list_id, alert_seg
         if job["type"] == "test":
             # Testversand: Kampagne anlegen, aber nur als Test an die angegebenen Adressen schicken, nie an die Liste.
-            recipients = {"listIds": [int(list_id)]}
+            recipients = {"listIds": [int(lid)]}
         elif job["type"] == "alert":
-            if not alert_seg:
+            if not seg:
                 print(f"{name}: kein Eilmeldungs-Segment konfiguriert, übersprungen.")
                 continue
-            recipients = {"segmentIds": [int(alert_seg)]}
+            recipients = {"segmentIds": [int(seg)]}
         else:
-            recipients = {"listIds": [int(list_id)]}
+            recipients = {"listIds": [int(lid)]}
         body = {"name": job["id"], "subject": job["subject"], "previewText": job.get("preheader", ""),
                 "sender": sender, "replyTo": sender["email"], "htmlContent": job["html"], "recipients": recipients, "inlineImageActivation": False}
         try:

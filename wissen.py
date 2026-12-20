@@ -11,7 +11,7 @@ DISCLAIMER = ("Alle Angaben wurden sorgfältig zusammengestellt, können aber un
 
 
 def _load(name):
-    return json.load(open(os.path.join(B.ROOT, "data", name), encoding="utf-8"))
+    return json.load(open(B.i18n.data_path(name), encoding="utf-8"))
 
 
 def gewaehr(extra=""):
@@ -232,6 +232,7 @@ def build_urteile():
 def build_all(b):
     global B
     B = b
-    build_vorlagen()
+    if not B.FR:
+        build_vorlagen()  # Vorlagen (Word/PDF) gibt es vorerst nur auf Deutsch
     build_feiertage()
     build_zulagen()

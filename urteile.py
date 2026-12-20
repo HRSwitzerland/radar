@@ -65,6 +65,7 @@ def bger_url(az):
 def all_items(B):
     path = os.path.join(B.ROOT, "data", "urteile.json")
     cur = json.load(open(path, encoding="utf-8")).get("items", []) if os.path.exists(path) else []
+    cur = B.i18n.overlay(cur, B.i18n._load("urteile.json", {}).get("items", {}), "az") if B.FR else cur
     out = []
     for it in cur:
         d = dict(it)

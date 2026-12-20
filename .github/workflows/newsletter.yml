@@ -26,6 +26,8 @@ jobs:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           BREVO_LIST_ID: ${{ vars.BREVO_LIST_ID }}
           BREVO_ALERT_SEGMENT_ID: ${{ vars.BREVO_ALERT_SEGMENT_ID }}
+          BREVO_LIST_ID_FR: ${{ vars.BREVO_LIST_ID_FR }}
+          BREVO_ALERT_SEGMENT_ID_FR: ${{ vars.BREVO_ALERT_SEGMENT_ID_FR }}
           SENDER_EMAIL: ${{ vars.SENDER_EMAIL }}
           SENDER_NAME: ${{ vars.SENDER_NAME }}
         run: python send_newsletter.py

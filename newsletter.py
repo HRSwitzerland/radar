@@ -242,7 +242,7 @@ def build_doi_html(site_name, site_url):
     return _shell(site_name, site_url, "Ein Klick, dann sind Sie dabei.", inner, unsubscribe=False, footer_text="Sie erhalten diese E-Mail, weil diese Adresse auf hr-radar.ch für den Newsletter angemeldet wurde.")
 
 
-def write_outbox(root, data, articles, cats, palette, order, site_name, site_url, upcoming):
+def write_outbox(root, data, articles, cats, palette, order, site_name, site_url, upcoming, lang="de", transform=None):
     """Legt Versandaufträge in newsletter/outbox/ ab, wenn sie noch nicht verschickt wurden."""
     global SUPPORT_URL
     SUPPORT_URL = data.get("site", {}).get("support_url", "")
@@ -262,7 +262,9 @@ def write_outbox(root, data, articles, cats, palette, order, site_name, site_url
             jobs.append(("eilmeldung-" + a["id"], a["published"], lambda x=a: {
                 "type": "alert", "subject": f"Eilmeldung HR Radar: {x['title']}", "preheader": x["teaser"][:120],
                 "date": x["published"], "html": build_alert_html(x, cats, palette, site_name, site_url)}))
+    sfx = "" if lang == "de" else "-" + lang
     for job_id, d, make in jobs:
+        job_id += sfx
         if os.path.exists(os.path.join(sent, job_id + ".json")):
             continue
         age = (today - datetime.strptime(d, "%Y-%m-%d").date()).days
@@ -273,5 +275,11 @@ def write_outbox(root, data, articles, cats, palette, order, site_name, site_url
             continue
         payload = make()
         payload["id"] = job_id
+        if transform:
+            payload["html"] = transform(payload["html"])
+            payload["subject"] = transform(payload["subject"])
+            payload["preheader"] = transform(payload.get("preheader", ""))
+        if lang != "de":
+            payload["lang"] = lang
         with open(path, "w", encoding="utf-8") as f:
             json.dump(payload, f, ensure_ascii=False, indent=1)

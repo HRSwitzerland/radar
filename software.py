@@ -45,7 +45,11 @@ SIZE = {"k": "Kleinbetriebe", "m": "KMU", "g": "Grossunternehmen"}
 
 
 def load(B):
-    return json.load(open(os.path.join(B.ROOT, "data", "software.json"), encoding="utf-8"))
+    d = json.load(open(os.path.join(B.ROOT, "data", "software.json"), encoding="utf-8"))
+    if B.FR:
+        tr = B.i18n._load("software.json", {}).get("tools", {})
+        d["tools"] = [dict(t, **tr.get(t["n"], {})) for t in d["tools"]]
+    return d
 
 
 def card(t, up, primary=None):

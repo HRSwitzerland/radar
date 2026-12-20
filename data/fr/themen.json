@@ -1,0 +1,327 @@
+{
+ "themen": {
+  "arbeitsrecht-schweiz": {
+   "title": "Droit du travail en Suisse : l'essentiel pour les employeurs et les RH",
+   "short": "Droit du travail en Suisse",
+   "seo_title": "Droit du travail suisse : aperçu pour employeurs et RH",
+   "kicker": "Aperçu",
+   "description": "Le droit du travail suisse en bref : sources du droit, contrat de travail, salaire, temps de travail, maladie et licenciement, avec calculateurs, jugements et toutes les pages thématiques.",
+   "intro": "Comparé aux pays voisins, le droit du travail suisse est libéral, mais densément réglementé : le Code des obligations régit le contrat de travail, la loi sur le travail la protection de la santé et la durée du travail, s'y ajoutent les conventions collectives, les assurances sociales et les prescriptions cantonales. Cette page montre où se trouve chaque règle et renvoie aux pages thématiques, aux calculateurs et aux arrêts du Tribunal fédéral sur HR Radar, classés selon les phases des rapports de travail.",
+   "sections": [
+    {
+     "h": "Où le droit du travail est réglé",
+     "p": "Le cœur du droit privé du travail se trouve dans les dispositions sur le contrat individuel de travail du Code des obligations (art. 319–362 CO). La loi sur le travail (LTr) et ses ordonnances règlent, en tant que droit public, la protection de la santé, les durées du travail et du repos ainsi que la protection des jeunes, des femmes enceintes et des mères qui allaitent ; elle ne s'applique pas à toutes les entreprises et personnes : sont notamment exclues les administrations publiques, l'agriculture, les ménages privés et les cadres supérieurs (art. 2 et 3 LTr). D'autres lois importantes sont la loi sur l'égalité, la loi sur la protection des données, la loi sur la participation et les lois sur les assurances sociales (LAVS, LPP, LAA, LAFam).",
+     "p2": "De nombreuses branches ont en outre des conventions collectives de travail (CCT), parfois déclarées de force obligatoire, ou des contrats-types de travail (CTT). Certains cantons connaissent un salaire minimum, et les jours fériés sont réglés au niveau cantonal."
+    },
+    {
+     "h": "Droit impératif : ce que le contrat ne peut pas modifier",
+     "p": "Une grande partie du droit des contrats peut être réglée librement dans le contrat de travail. Les dispositions de l'art. 361 CO sont toutefois absolument impératives et ne peuvent être modifiées ni en faveur ni au détriment d'une partie ; celles de l'art. 362 CO sont relativement impératives et ne peuvent être modifiées qu'en faveur des travailleurs, par exemple le maintien du salaire en cas de maladie, les vacances ou les périodes de protection. Une CCT prime le contrat individuel, mais les accords dérogatoires en faveur des travailleurs restent valables (art. 357 CO). Si une clause contractuelle viole le droit impératif, seule cette clause est nulle ; la règle légale la remplace et le reste du contrat demeure valable.",
+     "items": [
+      {
+       "t": "Différence entre CCT, CTT et contrat de travail",
+       "u": "unterschied-gav-nav-arbeitsvertrag.html",
+       "d": "quelle règle prime et quand"
+      }
+     ]
+    },
+    {
+     "h": "Engagement et contrat de travail",
+     "p": "Le contrat de travail est en principe valable sans forme particulière, mais certains accords exigent la forme écrite, par exemple un temps d'essai plus long, des délais de congé différents ou une prohibition de concurrence. L'employeur doit en outre informer par écrit sur les principaux éléments des rapports de travail (art. 330b CO).",
+     "items": [
+      {
+       "t": "Contrat de travail",
+       "u": "arbeitsvertrag.html",
+       "d": "contenu, forme et clauses types"
+      },
+      {
+       "t": "Temps d'essai",
+       "u": "probezeit.html",
+       "d": "durée, prolongation et résiliation"
+      },
+      {
+       "t": "Durée déterminée ou indéterminée",
+       "u": "unterschied-befristet-unbefristet.html",
+       "d": "contrats en chaîne et résiliation"
+      },
+      {
+       "t": "Contrat de travail ou mandat",
+       "u": "unterschied-arbeitsvertrag-auftrag.html",
+       "d": "délimitation"
+      },
+      {
+       "t": "Faux indépendants",
+       "u": "scheinselbstaendigkeit.html",
+       "d": "risques avec les freelances"
+      },
+      {
+       "t": "Obligation d'annoncer les postes vacants",
+       "u": "stellenmeldepflicht.html",
+       "d": "annonce à l'ORP"
+      },
+      {
+       "t": "Protection des données dans les rapports de travail",
+       "u": "datenschutz-arbeitsverhaeltnis.html",
+       "d": "candidature, dossier du personnel, surveillance"
+      },
+      {
+       "t": "Mobbing et harcèlement sexuel",
+       "u": "mobbing-sexuelle-belaestigung.html",
+       "d": "devoir de protection, enquête et responsabilité"
+      },
+      {
+       "t": "Prohibition de concurrence",
+       "u": "konkurrenzverbot.html",
+       "d": "conditions et limites"
+      }
+     ]
+    },
+    {
+     "h": "Salaire et assurances sociales",
+     "p": "Le salaire se convient librement, tant qu'aucune CCT ni aucun salaire minimum cantonal ne s'applique. Les employeurs doivent verser aux femmes et aux hommes le même salaire pour un travail de valeur égale ; dès 100 collaborateurs, une analyse de l'égalité salariale est obligatoire. Les cotisations aux assurances sociales sont déduites du salaire et décomptées par l'employeur.",
+     "items": [
+      {
+       "t": "Assurances sociales et valeurs 2027",
+       "u": "sozialversicherungen-lohn.html",
+       "d": "AVS, AC, LPP, LAA"
+      },
+      {
+       "t": "Salaires minimums",
+       "u": "mindestloehne.html",
+       "d": "cantons et montants"
+      },
+      {
+       "t": "13e salaire et bonus",
+       "u": "dreizehnter-monatslohn-bonus.html",
+       "d": "élément du salaire ou gratification"
+      },
+      {
+       "t": "Égalité salariale",
+       "u": "lohngleichheit.html",
+       "d": "analyse et obligations"
+      },
+      {
+       "t": "Impôt à la source",
+       "u": "quellensteuer.html",
+       "d": "retenue et décompte"
+      },
+      {
+       "t": "Frais",
+       "u": "spesen.html",
+       "d": "remboursement et règlement"
+      },
+      {
+       "t": "Certificat de salaire",
+       "u": "lohnausweis.html",
+       "d": "remplissage et nouveautés"
+      },
+      {
+       "t": "Calculateur brut-net",
+       "u": "../rechner/brutto-netto.html",
+       "d": "calculer les déductions"
+      }
+     ]
+    },
+    {
+     "h": "Temps de travail, vacances et famille",
+     "p": "La loi sur le travail limite la durée maximale de la semaine de travail à 45 ou 50 heures selon l'entreprise et prescrit des temps de repos. Les heures supplémentaires au-delà de la durée contractuelle doivent, selon le CO, être compensées ou payées avec un supplément, sauf accord écrit contraire. Le droit aux vacances est d'au moins quatre semaines par an, et de cinq semaines jusqu'à 20 ans révolus (art. 329a CO).",
+     "items": [
+      {
+       "t": "Heures supplémentaires et travail supplémentaire",
+       "u": "ueberstunden-ueberzeit.html",
+       "d": "compensation et supplément"
+      },
+      {
+       "t": "Saisie du temps de travail",
+       "u": "arbeitszeiterfassung.html",
+       "d": "obligation et exceptions"
+      },
+      {
+       "t": "Vacances",
+       "u": "ferien.html",
+       "d": "droit, réduction, paiement"
+      },
+      {
+       "t": "Télétravail",
+       "u": "homeoffice.html",
+       "d": "règles et frais"
+      },
+      {
+       "t": "Maternité et paternité",
+       "u": "mutterschaft-vaterschaft.html",
+       "d": "congé et protection contre le licenciement"
+      },
+      {
+       "t": "Calculateur de vacances",
+       "u": "../rechner/ferien.html",
+       "d": "calculer le droit"
+      }
+     ]
+    },
+    {
+     "h": "Maladie et accident",
+     "p": "En cas d'incapacité de travail non fautive, l'employeur doit continuer à verser le salaire pendant un temps limité ; la durée suit les échelles des tribunaux (échelles bâloise, bernoise, zurichoise), à moins qu'une assurance d'indemnités journalières maladie équivalente n'existe (art. 324a CO). En cas d'accident, l'assurance-accidents obligatoire verse dès le troisième jour suivant celui de l'accident une indemnité journalière de 80 % du gain assuré (art. 16 et 17 LAA).",
+     "items": [
+      {
+       "t": "Maintien du salaire en cas de maladie",
+       "u": "lohnfortzahlung-krankheit.html",
+       "d": "échelles et solution d'indemnités journalières"
+      },
+      {
+       "t": "Assurance d'indemnités journalières maladie",
+       "u": "krankentaggeldversicherung.html",
+       "d": "délai d'attente et prestations"
+      },
+      {
+       "t": "Certificat médical",
+       "u": "arztzeugnis.html",
+       "d": "dès quand, doutes, médecin-conseil"
+      },
+      {
+       "t": "Accident et LAA",
+       "u": "unfall-uvg.html",
+       "d": "accident professionnel et non professionnel"
+      },
+      {
+       "t": "Maladie ou accident",
+       "u": "unterschied-krankheit-unfall.html",
+       "d": "la différence"
+      },
+      {
+       "t": "Calculateur du maintien du salaire",
+       "u": "../rechner/lohnfortzahlung.html",
+       "d": "calculer la durée selon l'échelle"
+      }
+     ]
+    },
+    {
+     "h": "Licenciement et départ",
+     "p": "Les rapports de travail de durée indéterminée peuvent être résiliés par les deux parties de manière ordinaire, sans motif particulier. Après le temps d'essai, les délais sont d'un, deux ou trois mois selon l'année de service (art. 335c CO). Les limites sont les périodes de protection en cas de maladie, d'accident, de grossesse et de service militaire (art. 336c CO) et l'interdiction du congé abusif (art. 336 CO). Un licenciement immédiat n'est admis que pour de justes motifs (art. 337 CO).",
+     "items": [
+      {
+       "t": "Licenciement et délais de congé",
+       "u": "kuendigung.html",
+       "d": "délais, forme, motivation"
+      },
+      {
+       "t": "Périodes de protection",
+       "u": "sperrfristen.html",
+       "d": "protection contre le licenciement en cas de maladie"
+      },
+      {
+       "t": "Congé abusif",
+       "u": "missbraeuchliche-kuendigung.html",
+       "d": "motifs et indemnité"
+      },
+      {
+       "t": "Licenciement immédiat",
+       "u": "fristlose-kuendigung.html",
+       "d": "justes motifs et conséquences"
+      },
+      {
+       "t": "Licenciement de collaborateurs âgés",
+       "u": "kuendigung-aeltere-mitarbeitende.html",
+       "d": "devoir d'assistance accru"
+      },
+      {
+       "t": "Congé-modification",
+       "u": "aenderungskuendigung.html",
+       "d": "adapter le contrat"
+      },
+      {
+       "t": "Convention de résiliation",
+       "u": "aufhebungsvertrag.html",
+       "d": "fin d'un commun accord"
+      },
+      {
+       "t": "Libération de l'obligation de travailler",
+       "u": "freistellung.html",
+       "d": "salaire, vacances, heures supplémentaires"
+      },
+      {
+       "t": "Licenciement collectif",
+       "u": "massenentlassung.html",
+       "d": "consultation et annonce"
+      },
+      {
+       "t": "Entretien de licenciement",
+       "u": "kuendigungsgespraech.html",
+       "d": "déroulement et guide"
+      },
+      {
+       "t": "Certificat de travail",
+       "u": "arbeitszeugnis.html",
+       "d": "contenu et formulations"
+      },
+      {
+       "t": "Calculateur de licenciement",
+       "u": "../rechner/kuendigung.html",
+       "d": "échéance du congé et période de protection"
+      }
+     ]
+    },
+    {
+     "h": "Jurisprudence et nouveautés",
+     "p": "De nombreuses questions du droit du travail ne trouvent pas leur réponse dans la loi, mais dans la jurisprudence du Tribunal fédéral. HR Radar résume en continu les nouveaux arrêts et montre quelles modifications légales entrent en vigueur et quand.",
+     "items": [
+      {
+       "t": "Arrêts du Tribunal fédéral en droit du travail",
+       "u": "../urteile/index.html",
+       "d": "nouveaux arrêts, classés par mois"
+      },
+      {
+       "t": "Arrêts de principe",
+       "u": "../leitentscheide.html",
+       "d": "les ATF les plus importants pour les RH"
+      },
+      {
+       "t": "Actualités du droit du travail",
+       "u": "../rubrik/arbeitsrecht.html",
+       "d": "tous les articles de la rubrique"
+      },
+      {
+       "t": "Ce qui change",
+       "u": "../aenderungen.html",
+       "d": "entrées en vigueur et délais"
+      },
+      {
+       "t": "Check-list de fin d'année 2027",
+       "u": "jahreswechsel-checkliste-2027.html",
+       "d": "ce que les RH doivent faire maintenant"
+      },
+      {
+       "t": "Questions pratiques",
+       "u": "../praxis/index.html",
+       "d": "réponses courtes aux questions fréquentes"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Où le droit du travail est-il réglé en Suisse ?",
+     "a": "Principalement dans le Code des obligations (contrat individuel de travail, art. 319–362 CO) et dans la loi sur le travail et ses ordonnances. S'y ajoutent la loi sur l'égalité, la loi sur la protection des données, les lois sur les assurances sociales, les conventions collectives et les contrats-types de travail ainsi que des règles cantonales, par exemple sur les salaires minimums et les jours fériés."
+    },
+    {
+     "q": "La loi sur le travail s'applique-t-elle à tous les travailleurs ?",
+     "a": "Non. Sont notamment exclus les administrations publiques, les exploitations agricoles et les ménages privés ainsi que des personnes comme les cadres supérieurs (art. 2 et 3 LTr). Le Code des obligations s'applique en revanche à tous les rapports de travail de droit privé."
+    },
+    {
+     "q": "Quels délais de congé s'appliquent ?",
+     "a": "Pendant le temps d'essai, sept jours. Ensuite, un mois la première année de service, deux mois de la deuxième à la neuvième année et trois mois dès la dixième année, chaque fois pour la fin d'un mois (art. 335b et 335c CO). Le contrat, un CTT ou une CCT peuvent prévoir d'autres délais."
+    },
+    {
+     "q": "Combien de vacances les travailleurs ont-ils au minimum ?",
+     "a": "Au moins quatre semaines par année de service, et cinq semaines jusqu'à 20 ans révolus (art. 329a CO). Les CCT et contrats de travail prévoient souvent davantage, par exemple à partir d'un certain âge."
+    },
+    {
+     "q": "Existe-t-il un salaire minimum légal en Suisse ?",
+     "a": "Pas au niveau national. Certains cantons ont introduit un salaire minimum cantonal, par exemple Neuchâtel, le Jura, le Tessin, Genève et Bâle-Ville. S'y ajoutent les salaires minimums des conventions collectives déclarées de force obligatoire."
+    },
+    {
+     "q": "Que se passe-t-il si le contrat de travail viole le droit impératif ?",
+     "a": "Seule la clause concernée est nulle. La règle légale la remplace et le reste du contrat demeure. Il ne peut être dérogé aux dispositions relativement impératives (art. 362 CO) qu'en faveur des travailleurs."
+    }
+   ]
+  }
+ }
+}

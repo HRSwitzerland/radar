@@ -190,7 +190,8 @@ $('f').addEventListener('submit',function(ev){ev.preventDefault();
 
 # ---------- Brutto-Netto- und Arbeitgeberkosten-Rechner ----------
 import json as _json, os as _os
-_FZ = _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "data", "familienzulagen.json"), encoding="utf-8"))
+import i18n as _i18n
+_FZ = _json.load(open(_i18n.data_path("familienzulagen.json"), encoding="utf-8"))
 _KT_OPTS = "".join(
     f'<option value="{r["fak"].replace(",", ".")}"{" selected" if r["k"] == "ZH" else ""}>{r["name"]} ({r["fak"]} %)</option>'
     for r in sorted(_FZ["rows"], key=lambda r: r["name"]))

@@ -36,6 +36,26 @@ CONTACT_LINK = f'<a href="mailto:{e(CONTACT_EMAIL)}">{e(CONTACT_EMAIL)}</a>' if 
 PUBLISHER_ABOUT = SITE.get("publisher_about", "")
 _TH_PATH = os.path.join(ROOT, "data", "themen.json")
 THEMEN = json.load(open(_TH_PATH, encoding="utf-8")).get("themen", []) if os.path.exists(_TH_PATH) else []
+import i18n
+FR = i18n.FR
+BASE_URL = SITE_URL  # Wurzel der Website (gemeinsame Dateien in assets/)
+if FR:
+    _FA = i18n._load("articles.json", {})
+    DATA["articles"] = i18n.overlay(DATA["articles"], _FA.get("articles", {}), "id")
+    DATA["weeks"] = i18n.overlay(DATA.get("weeks", []), _FA.get("weeks", {}), "id")
+    _FN = _FA.get("newsletters", {})
+    DATA["newsletters"] = [dict(i, **_FN[i["id"]]) for i in DATA.get("newsletters", []) if i["id"] in _FN]
+    NL_ACTION = SITE.get("newsletter_form_action_fr", "")  # eigene Brevo-Liste und eigenes Formular für die französische Ausgabe
+    _TT = _FA.get("termine", {})
+    DATA["termine"] = [dict(t, label=_TT.get(t["label"], t["label"])) for t in DATA.get("termine", [])]
+    if _FA.get("kennzahlen"):
+        DATA["kennzahlen"] = _FA["kennzahlen"]
+    THEMEN = i18n.overlay(THEMEN, i18n._load("themen.json", {}).get("themen", {}), "slug")
+    for _k in ("tagline",):
+        if _FA.get("site", {}).get(_k):
+            SITE[_k] = _FA["site"][_k]
+    if _FA.get("site", {}).get("publisher_about"):
+        PUBLISHER_ABOUT = _FA["site"]["publisher_about"]
 SITEMAP = {}   # url -> lastmod
 LASTMOD = {}   # path -> lastmod (für Artikel)
 DEFAULT_DESC = "HR Radar ist die Plattform für HR in der Schweiz: tägliche News zu Arbeitsrecht, Lohn und Sozialversicherungen, dazu Fristenkalender, Rechner, Vorlagen, Themenseiten und Karriere. Für HR- und Legal-Verantwortliche, immer mit Quellen."
@@ -85,6 +105,9 @@ SHORT_MONTHS = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", 
 WEEKDAYS = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 WAVE = '<svg class="wave" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46 V20 C 150 0 300 40 450 22 S 750 0 900 20 S 1100 40 1200 18 V46 Z" fill="currentColor"/></svg>'
 WAVE_FLIP = WAVE.replace('class="wave"', 'class="wave flip"')
+if FR:
+    CATS = i18n.CATS_FR
+    MONTHS, SHORT_MONTHS, WEEKDAYS = i18n.MONTHS_FR, i18n.SHORT_MONTHS_FR, i18n.WEEKDAYS_FR
 
 
 def d_short(iso):
@@ -94,11 +117,15 @@ def d_short(iso):
 
 def d_long(iso):
     y, m, d = (int(x) for x in iso.split("-"))
+    if FR:
+        return f"{'1er' if d == 1 else d} {MONTHS[m - 1]} {y}"
     return f"{d}. {MONTHS[m - 1]} {y}"
 
 
 def d_day(iso):
     dt = datetime.strptime(iso, "%Y-%m-%d")
+    if FR:
+        return f"{WEEKDAYS[dt.weekday()].capitalize()} {d_long(iso)}"
     return f"{WEEKDAYS[dt.weekday()]}, {d_long(iso)}"
 
 
@@ -118,7 +145,7 @@ def by_cat(k):
 
 
 def page_url(path):
-    path = path.replace(os.sep, "/")
+    path = i18n.PREFIX + path.replace(os.sep, "/")
     if path == "index.html":
         return SITE_URL
     if path.endswith("/index.html"):
@@ -251,7 +278,9 @@ def write(path, content):
         content = content.replace("<!--SEO:CANON-->", f'<link rel="canonical" href="{e(url)}">\n<meta property="og:url" content="{e(url)}">')
         if 'name="robots" content="noindex' not in content and path != "404.html":
             SITEMAP[url] = LASTMOD.get(path, DATA.get("updated", date.today().isoformat()))
-    full = os.path.join(ROOT, path)
+    if FR and path.endswith(".html"):
+        content = i18n.fix_paths(i18n.translate_html(content), BASE_URL)
+    full = os.path.join(ROOT, i18n.PREFIX + path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     with open(full, "w", encoding="utf-8") as f:
         f.write(content)
@@ -339,7 +368,7 @@ def tag(k, up):
     return f'<a class="tag" href="{up}rubrik/{k}.html" style="{cat_style(k)}">{e(CATS[k][1])}</a>'
 
 
-OG_ART_DIR = "assets/og/artikel"
+OG_ART_DIR = "assets/og/fr/artikel" if FR else "assets/og/artikel"
 OG_VERSION = "1"  # erhöhen, wenn sich die Gestaltung in og.py ändert: dann werden alle Bilder neu erzeugt
 _OG_MAN = os.path.join(ROOT, OG_ART_DIR, "manifest.json")
 OG_MANIFEST = json.load(open(_OG_MAN, encoding="utf-8")) if os.path.exists(_OG_MAN) else {}
@@ -359,11 +388,11 @@ def article_og(a):
             fg, bg = PALETTE[k]
             pills = []
             if a.get("alert"):
-                pills.append(("Eilmeldung", "#2b2540", "#ff6f59"))
+                pills.append(("Flash info" if FR else "Eilmeldung", "#2b2540", "#ff6f59"))
             if a.get("type") == "hintergrund":
-                pills.append(("Hintergrund", "#ffd76e", "#2b2540"))
+                pills.append(("Analyse" if FR else "Hintergrund", "#ffd76e", "#2b2540"))
             if a.get("effective"):
-                pills.append((f"gilt ab {d_short(a['effective'])}", "#c0392b", "#ffe8e2"))
+                pills.append(((f"dès le {d_short(a['effective'])}" if FR else f"gilt ab {d_short(a['effective'])}"), "#c0392b", "#ffe8e2"))
             og.render(full, a["title"], CATS[k][0], d_short(a["published"]), light_variant(fg, bg), bg, pills)
             OG_MANIFEST[a["id"]] = key
         except Exception as ex:
@@ -473,6 +502,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
 <link rel="icon" href="{up}assets/og/favicon.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="{up}apple-touch-icon.png">
 {extra_head}{palette_css()}{ld_html}
+<!--LANGALT-->
 <link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{up}feed.xml">
 <link rel="preload" href="{up}assets/fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{up}assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -495,6 +525,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
       {nav("newsletter.html", "Newsletter", "newsletter", "cta")}
       <button type="button" class="icon-link theme-toggle" id="theme-toggle" aria-label="Dunkel- oder Hellmodus umschalten" title="Hell/Dunkel umschalten"><span class="t-moon">{MOON}</span><span class="t-sun">{SUN}</span></button>
       <a href="{up}suche.html" class="icon-link{' is-active' if active == 'suche' else ''}" aria-label="Suche">{SEARCH}</a>
+      <a href="{{{{LANGALT}}}}" class="lang-switch" hreflang="{'de' if FR else 'fr'}" lang="{'de' if FR else 'fr'}" title="{'Deutsch' if FR else 'Français'}">{'DE' if FR else 'FR'}</a>
     </nav>
   </div>
 </header>
@@ -818,7 +849,7 @@ def build_home():
     kz_rows = [r for r in kz.get("rows", []) if r["label"] in pick][:3]
     kz_html = "".join(f'<li><span>{e(r["label"].replace(" / Monat", ""))}</span><b>{e(r["neu"])}</b></li>' for r in kz_rows)
     try:
-        vl = json.load(open(os.path.join(ROOT, "data", "vorlagen.json"), encoding="utf-8"))["vorlagen"]
+        vl = json.load(open(i18n.data_path("vorlagen.json"), encoding="utf-8"))["vorlagen"]
     except Exception:
         vl = []
     vor_html = "".join(f'<li>{e(v["title"])}</li>' for v in vl[:4])
@@ -892,7 +923,7 @@ def nl_inline(up="", heading="Das Wichtigste der Woche im Postfach",
     <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required><span>Ich bin einverstanden, dass meine E-Mail-Adresse für den Newsletter gespeichert und vom Versanddienst Brevo verarbeitet wird. Abmelden ist jederzeit möglich.{dse}</span></label>
     {topics}<input type="hidden" name="{nl.ALERT_ATTR}" value="1">
     <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-    <input type="hidden" name="locale" value="de"><input type="hidden" name="html_type" value="simple">
+    <input type="hidden" name="locale" value="{'fr' if FR else 'de'}"><input type="hidden" name="html_type" value="simple">
     <p class="nl-small">Sie erhalten alle Rubriken und seltene Eilmeldungen. <a href="{up}newsletter.html#anmelden">Themen selbst wählen</a></p>
   </form>
 </div>"""
@@ -937,8 +968,8 @@ def build_jobs():
     jobs = data.get("jobs", [])
     firms = sorted({j["c"] for j in jobs})
     rows = "".join(
-        f'<li class="job" data-q="{e((j["t"] + " " + j["c"] + " " + j["o"]).lower())}"><a href="{e(j["u"])}" target="_blank" rel="noopener nofollow{' sponsored' if j.get('s') == 'Jooble' else ''}">'
-        f'<span class="job-t">{e(j["t"])}</span><span class="job-m"><b>{e(j["c"])}</b>{(" · " + e(j["o"])) if j["o"] else ""}{(" · " + d_short(j["d"])) if j.get("d") else ""}</span></a></li>'
+        f'<!--notr--><li class="job" data-q="{e((j["t"] + " " + j["c"] + " " + j["o"]).lower())}"><a href="{e(j["u"])}" target="_blank" rel="noopener nofollow{' sponsored' if j.get('s') == 'Jooble' else ''}">'
+        f'<span class="job-t">{e(j["t"])}</span><span class="job-m"><b>{e(j["c"])}</b>{(" · " + e(j["o"])) if j["o"] else ""}{(" · " + d_short(j["d"])) if j.get("d") else ""}</span></a></li><!--/notr-->'
         for j in jobs)
     empty = '<p class="job-empty">Im Moment sind keine passenden HR-Stellen erfasst. Die Liste wird täglich aktualisiert.</p>'
     upd = f' Stand: {d_short(data["updated"])}.' if data.get("updated") else ""
@@ -1141,7 +1172,7 @@ def build_article(a, draft=False):
     {toc}
     <div class="body">{secs}</div>
     <div class="practice" id="praxis"><span class="icon">{BULB}</span><h2>{practice_h}</h2><ul>{takeaways}</ul></div>
-    <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Quellen</h2><ol>{srcs}</ol>{refs_block}</section>
+    <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Quellen</h2><!--notr--><ol>{srcs}</ol><!--/notr-->{refs_block}</section>
     <div class="post-foot"><div class="topics">{themes_html}{tags_html}</div><button class="btn ghost" id="copy-link" type="button">{LINK}<span>Link kopieren</span></button></div>
     {"" if draft else nl_inline(up, f"Neues zu {CATS[k][0]} jeden Dienstag im Postfach", "Die wichtigsten Urteile, Gesetzesänderungen und Fristen der Woche, kompakt und mit Quellen. Kostenlos und jederzeit abbestellbar.", narrow=True)}
     {support_box(up)}
@@ -1400,7 +1431,7 @@ def build_tools_hub():
     """Seite «Tools»: Rechner, Vorlagen, HR-Software und Nachschlagewerke an einem Ort."""
     import json as _json
     import software
-    V = _json.load(open(os.path.join(ROOT, "data", "vorlagen.json"), encoding="utf-8"))["vorlagen"]
+    V = _json.load(open(i18n.data_path("vorlagen.json"), encoding="utf-8"))["vorlagen"]
     def card(href, k, title, desc, more):
         return f'<a class="tool-card" href="{href}" style="{cat_style(k)}"><span class="mini-ico" aria-hidden="true">{ICONS[k]}</span><h3>{e(title)}</h3><p>{e(desc)}</p><span class="more">{more}</span></a>'
     rechner = "".join(card(f"rechner/{k}.html", c, t, d, "Rechner öffnen") for k, t, d, c in tools.RECHNER)
@@ -1494,7 +1525,7 @@ def search_pages():
         add(theme_href(t), t.get("seo_title") or t["title"], t.get("description"), t.get("category", "praxis"), "Thema", t.get("match", [])[:8] if isinstance(t.get("match"), list) else [])
     for k, t, d, c in tools.RECHNER:
         add(f"rechner/{k}.html", t, d, c, "Rechner", ["Rechner"])
-    for v in json.load(open(os.path.join(ROOT, "data", "vorlagen.json"), encoding="utf-8"))["vorlagen"]:
+    for v in json.load(open(i18n.data_path("vorlagen.json"), encoding="utf-8"))["vorlagen"]:
         add(f"vorlagen/{v['slug']}.html", v["title"], v.get("description"), "praxis", "Vorlage", ["Vorlage", "Muster"])
     for u in urteile.all_items(me):
         if u.get("auto"):
@@ -1680,6 +1711,8 @@ def build_newsletter():
     else:
         action = 'action="#" onsubmit="return false"'
         notice = '<p class="notice">Der Newsletter startet in Kürze. Bis dahin finden Sie alle Beiträge hier auf der Seite und im <a href="feed.xml">RSS-Feed</a>.</p>'
+        if FR:
+            notice = '<p class="notice">La newsletter en français démarre prochainement. D\'ici là, vous trouvez tous les articles ici sur le site et dans le <a href="feed.xml">flux RSS</a>.</p>'
         disabled = " disabled"
     archive = ''  # Liste bisheriger Ausgaben auf Wunsch entfernt; Archivseiten bleiben für Links aus den Mails erreichbar
     body = f"""<div class="narrow page">
@@ -1697,7 +1730,7 @@ def build_newsletter():
   </details>
   <label class="consent"><input type="checkbox" id="nl-consent" name="OPT_IN" value="1" required><span>Ich möchte den Newsletter erhalten und bin einverstanden, dass meine E-Mail-Adresse, mein Vorname und meine Themenwahl dafür gespeichert und vom Versanddienst Brevo verarbeitet werden. Abmelden ist jederzeit über den Link in jeder E-Mail möglich.{" Mehr dazu in der <a href='datenschutz.html'>Datenschutzerklärung</a>." if HAS_PUBLISHER else ""}</span></label>
   <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-  <input type="hidden" name="locale" value="de"><input type="hidden" name="html_type" value="simple">
+  <input type="hidden" name="locale" value="{'fr' if FR else 'de'}"><input type="hidden" name="html_type" value="simple">
   <div><button class="btn red" type="submit"{disabled}>Newsletter abonnieren</button></div>
   <p class="nl-hint">Nach dem Absenden erhalten Sie eine E-Mail mit einem Bestätigungslink. Erst nach dem Klick darauf ist die Anmeldung aktiv.</p>
 </form>
@@ -2093,6 +2126,7 @@ def praxisfragen():
     if not os.path.exists(_PF_PATH):
         return []
     fs = json.load(open(_PF_PATH, encoding="utf-8")).get("fragen", [])
+    fs = i18n.overlay(fs, i18n._load("praxisfragen.json", {}).get("fragen", {}), "id")
     return [f for f in fs if f.get("date", "") <= date.today().isoformat()]
 
 
@@ -2202,7 +2236,7 @@ def build_sitemap():
     _llms += ["", "## Neueste Beiträge"]
     _llms += [f"- [{a['title']}]({SITE_URL}artikel/{a['id']}.html) ({a['published']}): {a.get('teaser', '')}" for a in articles()[:40]]
     write("llms.txt", "\n".join(_llms) + "\n")
-    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: {base}vorschau/\nDisallow: {base}assets/downloads/\nDisallow: {base}newsletter/vorlagen/\n\nSitemap: {SITE_URL}sitemap.xml\nSitemap: {SITE_URL}news-sitemap.xml\n")
+    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: {base}vorschau/\nDisallow: {base}assets/downloads/\nDisallow: {base}newsletter/vorlagen/\n\nSitemap: {SITE_URL}sitemap.xml\nSitemap: {SITE_URL}news-sitemap.xml\nSitemap: {SITE_URL}fr/sitemap.xml\nSitemap: {SITE_URL}fr/news-sitemap.xml\n")
 
 
 def check():
@@ -2220,7 +2254,7 @@ def main():
     check()
     check_contrast()
     for d in ("artikel", "rubrik", "thema", "feeds", "meldungen", "ausgaben", "woche", "rechner", "praxis", "urteile", "software", "vorschau", "vorlagen", os.path.join("newsletter", "archiv")):
-        shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
+        shutil.rmtree(os.path.join(ROOT, i18n.PREFIX + d), ignore_errors=True)
     build_home()
     build_news()
     for a in DATA["articles"]:
@@ -2237,7 +2271,12 @@ def main():
     build_background_page()
     drafts = build_drafts()
     build_newsletter()
-    nl.write_outbox(ROOT, DATA, articles(), CATS, PALETTE, ORDER, SITE_NAME, SITE_URL, upcoming_list())
+    if not FR:
+        nl.write_outbox(ROOT, DATA, articles(), CATS, PALETTE, ORDER, SITE_NAME, SITE_URL, upcoming_list())
+    elif NL_ACTION:
+        # Französische Ausgabe: gleiche Aufträge, übersetzt, für die französische Liste (send_newsletter.py: BREVO_LIST_ID_FR)
+        nl.write_outbox(ROOT, DATA, articles(), CATS, PALETTE, ORDER, SITE_NAME, SITE_URL, upcoming_list(),
+                        lang="fr", transform=lambda h: i18n.fix_paths(i18n.translate_html(h), BASE_URL))
     build_about()
     build_redaktion()
     build_legal()
@@ -2256,6 +2295,19 @@ def main():
     build_tools_hub()
     build_404()
     build_sitemap()
+    if FR:
+        print(f"FR: {len(DATA['articles'])} articles, {len(THEMEN)} pages thématiques, {len(i18n.MISSING)} textes d'interface sans traduction")
+        with open(os.path.join(ROOT, "fr", "_missing_ui.json"), "w", encoding="utf-8") as f:
+            json.dump(sorted(i18n.MISSING), f, ensure_ascii=False, indent=0)
+        return
+    import subprocess
+    r = subprocess.run([sys.executable, os.path.abspath(__file__)], env=dict(os.environ, HR_LANG="fr"), capture_output=True, text=True)
+    if r.returncode != 0:
+        print(r.stdout[-2000:], r.stderr[-4000:])
+        raise SystemExit("FEHLER im französischen Build")
+    print((r.stdout.strip().splitlines() or [""])[-1])
+    n = i18n.link_languages(ROOT, BASE_URL)
+    print(f"Sprachverknüpfung: {n} Seiten")
     print(f"OK: {len(DATA['articles'])} Artikel in {len(CATS)} Rubriken, {drafts} Entwürfe")
 
 
