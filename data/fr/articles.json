@@ -3572,6 +3572,575 @@
     }
    ],
    "_src": "71688343d707"
+  },
+  "transparenzregister-fristen-2027": {
+   "title": "Registre de transparence : pour de nombreuses SA, le délai d'annonce expire le 1er janvier 2027",
+   "seo_title": "Registre de transparence : délai au 1er janvier 2027 pour les SA",
+   "teaser": "Depuis le 1er octobre 2026, la nouvelle loi sur la transparence s'applique. Les sociétés existantes doivent annoncer leurs ayants droit économiques de manière échelonnée jusqu'en avril 2027, une SA soumise au contrôle ordinaire déjà dans cinq semaines.",
+   "summary": "La loi fédérale sur la transparence des personnes morales (LTPM) et la loi révisée sur le blanchiment d'argent sont entrées en vigueur le 1er octobre 2026. Les SA, Sàrl et coopératives doivent annoncer leurs ayants droit économiques via EasyGov au registre de transparence non public. Pour les sociétés existantes, des délais échelonnés courent du 1er janvier au 1er avril 2027 ; si tous les ayants droit sont déjà inscrits au registre du commerce, il reste deux ans. Les infractions intentionnelles peuvent être punies d'une amende jusqu'à CHF 500'000.",
+   "takeaways": [
+    "Vérifiez maintenant pour chaque société du groupe la forme juridique, le type de contrôle et le délai ; les SA soumises au contrôle ordinaire doivent avoir annoncé d'ici au 1er janvier 2027.",
+    "Pour les sociétés mères étrangères, clarifiez la chaîne de participations jusqu'aux personnes physiques et documentez la clarification.",
+    "Créez tôt les logins AGOV et les autorisations EasyGov ; les procurations pour les fiduciaires prennent du temps.",
+    "Ancrez un processus qui annonce les changements (transferts d'actions, augmentations de capital, nouveaux contrats) dans le mois ; la responsabilité incombe au conseil d'administration ou à la gérance."
+   ],
+   "sections": [
+    {
+     "h": "Ce qui s'applique depuis le 1er octobre",
+     "p": "Le 12 juin 2026, le Conseil fédéral a décidé de mettre en vigueur la loi révisée sur le blanchiment d'argent et la nouvelle loi sur la transparence au 1er octobre 2026 ; seules les dispositions sur les notariats officiels en sont exclues, car les cantons doivent adapter leurs lois à cet effet. Il existe ainsi pour la première fois un registre fédéral central des ayants droit économiques. Il est tenu par l'Office fédéral de la justice, n'est pas public et n'est accessible qu'aux autorités et aux intermédiaires financiers. Jusqu'ici, les sociétés ne devaient tenir ces indications que dans une liste interne ; les obligations d'annonce actuelles des actionnaires et associés selon les art. 697j et 790a CO ont été transférées dans la LTPM."
+    },
+    {
+     "h": "Qui doit annoncer et quoi",
+     "p": "Sont notamment tenues d'annoncer les sociétés anonymes, Sàrl et coopératives ainsi que les sociétés étrangères ayant un lien avec la Suisse, par exemple une succursale. Ne sont en règle générale pas visées les associations, fondations, entreprises individuelles et sociétés de personnes ; les sociétés cotées en bourse sont en outre exemptées. Est considéré comme ayant droit économique quiconque détient directement ou indirectement au moins 25 % du capital ou des voix ou contrôle la société d'une autre manière, par exemple via des conventions d'actionnaires ou des droits de veto. Si personne ne peut être identifié, le membre le plus haut placé de l'organe de direction doit être annoncé subsidiairement. L'organe supérieur de direction est responsable d'une annonce correcte et en temps voulu, même s'il délègue le travail."
+    },
+    {
+     "h": "Les délais pour les sociétés existantes",
+     "p": "Les délais transitoires courent dès le 1er octobre 2026 et sont échelonnés selon la forme juridique et le type de contrôle : sociétés anonymes soumises au contrôle ordinaire jusqu'au 1er janvier 2027, autres sociétés soumises au contrôle ordinaire jusqu'au 1er février 2027, sociétés anonymes non soumises au contrôle ordinaire jusqu'au 1er mars 2027 et toutes les autres jusqu'au 1er avril 2027. Si tous les ayants droit économiques sont déjà inscrits au registre du commerce comme associés ou organes, un délai de deux ans s'applique, soit jusqu'au 1er octobre 2028. Attention : qui modifie auparavant son inscription au registre du commerce doit annoncer dans le mois. Après l'annonce initiale, les changements doivent chaque fois être annoncés dans le mois."
+    },
+    {
+     "h": "Annonce simplifiée et EasyGov",
+     "p": "Pour les situations simples, une procédure simplifiée existe : pour une Sàrl dont tous les associés sont des personnes physiques et qui est contrôlée par le capital, une confirmation suffit. Il en va de même pour la SA unipersonnelle dont l'actionnaire unique est aussi l'unique membre du conseil d'administration. L'annonce passe par la plateforme EasyGov ; chaque personne qui annonce a besoin d'un login AGOV personnel. Des fiduciaires ou des avocats peuvent annoncer pour la société, mais la procuration par voie postale peut prendre jusqu'à deux semaines."
+    },
+    {
+     "h": "Ce qui menace en cas d'infraction",
+     "p": "Outre des mesures de surveillance, la loi prévoit des amendes jusqu'à CHF 500'000. Selon la présentation répandue, est punissable la violation intentionnelle des obligations d'annonce. Précisément dans les groupes avec une société mère étrangère, il vaut la peine de clarifier tôt la chaîne jusqu'aux personnes physiques, car les participations indirectes sont prises en compte : il y a par exemple contrôle lorsque quelqu'un détient plus de 50 % d'une société intermédiaire qui détient elle-même au moins 25 %."
+    }
+   ],
+   "_src": "a54da61ac6cf"
+  },
+  "patentrecht-2027": {
+   "title": "Nouveau droit des brevets dès le 1er janvier 2027 : chaque demande fait l'objet d'une recherche",
+   "seo_title": "Nouveau droit des brevets 2027 : recherche pour chaque demande",
+   "teaser": "Dès janvier, l'IPI examine l'état de la technique pour chaque demande de brevet, sur demande aussi de manière complète selon les standards internationaux. Ce que les PME et les inventeurs devraient savoir avant l'échéance.",
+   "summary": "La loi révisée sur les brevets et l'ordonnance totalement révisée sur les brevets entrent en vigueur le 1er janvier 2027. Désormais, la recherche sur l'état de la technique est obligatoire pour chaque demande (CHF 500). Les déposants peuvent toujours choisir un brevet partiellement examiné ou demander désormais un examen complet de la nouveauté et de l'activité inventive. Pour les demandes pendantes, des règles transitoires s'appliquent avec des délais jusqu'au 1er avril 2027.",
+   "takeaways": [
+    "Adapter le budget PI 2027 ; chaque demande de brevet suisse coûte désormais obligatoirement la taxe de recherche de CHF 500.",
+    "Examiner les options transitoires pour les demandes pendantes d'ici au 1er avril 2027 au plus tard.",
+    "Examiner si le nouvel examen complet est judicieux pour les inventions centrales, par exemple en vue de l'application des droits ou de la patent box."
+   ],
+   "sections": [
+    {
+     "h": "Ce que le Conseil fédéral a décidé",
+     "p": "Le 20 mai 2026, le Conseil fédéral a approuvé l'ordonnance totalement révisée sur les brevets et mis en vigueur la loi modifiée sur les brevets au 1er janvier 2027. Les objectifs sont davantage de sécurité juridique et des procédures allégées. La révision doit offrir de meilleures conditions-cadres précisément aux PME ainsi qu'aux inventrices et inventeurs individuels."
+    },
+    {
+     "h": "La recherche devient obligatoire, l'examen complet devient possible",
+     "p": "À l'avenir, une recherche sur l'état de la technique complète chaque demande de brevet. Jusqu'ici, elle était facultative ; la taxe reste de CHF 500, mais devient obligatoire. Les déposants ont en outre désormais le choix : ils peuvent demander comme aujourd'hui un brevet partiellement examiné ou faire examiner entièrement la demande, donc aussi quant à la nouveauté et à l'activité inventive. La recherche donne tôt une indication sur la protégeabilité réelle d'une invention et crée aussi davantage de transparence pour les tiers."
+    },
+    {
+     "h": "Taxes et droit transitoire",
+     "p": "Selon l'aperçu des taxes de l'IPI, la taxe de dépôt reste de CHF 200 ; les revendications supplémentaires ne coûtent désormais CHF 50 chacune qu'à partir de la 16e au lieu de la 11e. Les annuités augmentent légèrement, et pour les taxes échues dès le 1er mars 2027, une annuité est due dès la troisième année après le dépôt. Pour les demandes déjà pendantes, des dispositions transitoires s'appliquent ; certaines requêtes doivent être déposées au plus tard trois mois après l'entrée en vigueur, soit d'ici au 1er avril 2027."
+    },
+    {
+     "h": "Ce que les entreprises devraient faire maintenant",
+     "p": "Qui dépose des brevets devrait adapter le budget 2027 et clarifier avec sa conseillère ou son conseil en brevets si un passage au nouveau droit est judicieux pour les demandes pendantes. Pour la patent box, le nouvel examen complet peut être intéressant, car un brevet examiné est considéré comme un droit de protection plus fort ; les conséquences fiscales doivent être examinées au cas par cas."
+    }
+   ],
+   "_src": "2882e8f02988"
+  },
+  "kartellgesetz-revision-2027": {
+   "title": "Loi sur les cartels : la révision arrive probablement en 2027, les fusions seront examinées plus sévèrement",
+   "seo_title": "Révision de la loi sur les cartels 2027 : contrôle des fusions durci",
+   "teaser": "Le Parlement a adopté la révision partielle de la loi sur les cartels, les ordonnances sont en préparation. Ce qui change pour les entreprises, du contrôle des fusions aux consortiums.",
+   "summary": "Le 19 décembre 2025, le Parlement a adopté la révision partielle de la loi sur les cartels. Le cœur en est le passage au test SIEC dans le contrôle des fusions, tel que le connaît l'UE. Par ailleurs, le droit civil des cartels est renforcé et les droits procéduraux étendus. La consultation sur les ordonnances a duré jusqu'au 17 septembre 2026 ; le Conseil fédéral veut tout mettre en vigueur probablement en 2027. Une date précise n'est pas encore fixée.",
+   "takeaways": [
+    "Planifier dans le temps les reprises prévues avec des parts de marché élevées en vue de l'entrée en vigueur en 2027 et tenir compte du nouveau seuil d'intervention.",
+    "Documenter les consortiums pour les appels d'offres : pourquoi la collaboration permet-elle ou renforce-t-elle la concurrence ?",
+    "Revoir en 2027 les formations de conformité et les contrats de distribution au regard des dispositions révisées."
+   ],
+   "sections": [
+    {
+     "h": "Où en est la révision",
+     "p": "Le Parlement a adopté la révision partielle au vote final le 19 décembre 2025. Le Conseil fédéral a ensuite ouvert le 27 mai 2026 la consultation sur la révision des ordonnances en matière de cartels, qui a duré jusqu'au 17 septembre 2026. Selon le SECO, les nouvelles dispositions légales doivent entrer en vigueur avec les ordonnances probablement en 2027 ; le Conseil fédéral fixera la date exacte. Parallèlement, le Conseil fédéral a adopté le 20 mai 2026 un message séparé sur la réforme des autorités de la concurrence, qui veut notamment réduire la taille de la COMCO et la séparer davantage de son secrétariat ; il est encore au Parlement."
+    },
+    {
+     "h": "Contrôle des fusions : le test SIEC",
+     "p": "Jusqu'ici, la COMCO ne pouvait interdire une concentration que si elle créait ou renforçait une position dominante susceptible de supprimer une concurrence efficace. Désormais, c'est le test de l'entrave significative à une concurrence effective (SIEC) qui s'applique, comme dans l'UE. Des interventions sont ainsi aussi possibles en dessous du seuil de la position dominante, tandis que les gains d'efficience peuvent être pris en compte de manière plus systématique. Les spécialistes conseillent de planifier les transactions délicates en tenant compte de la date d'entrée en vigueur."
+    },
+    {
+     "h": "Accords, puissance de marché et procédure",
+     "p": "Pour les accords en matière de concurrence et l'abus de puissance de marché, la loi exige désormais expressément une analyse des effets. Les consortiums de soumissionnaires et de travail qui permettent ou renforcent la concurrence ne sont pas considérés comme des accords en matière de concurrence, ce qui est pertinent pour les PME lors des appels d'offres. Le droit civil des cartels est renforcé, afin que les lésés puissent plus facilement faire valoir leurs prétentions en justice. Dans les enquêtes de la COMCO, il y aura désormais des dépens, et des délais d'ordre doivent accélérer les procédures."
+    },
+    {
+     "h": "Mise en perspective",
+     "p": "L'organisation faîtière de l'économie economiesuisse salue la modernisation matérielle et demande maintenant des réformes institutionnelles plus étendues des procédures en matière de cartels. Pour les entreprises, la règle de base reste la même : les accords sur les prix, les quantités et les territoires restent délicats, et les contrats de distribution devraient toujours être mesurés à la communication de la COMCO sur les accords verticaux."
+    }
+   ],
+   "_src": "9d068abb6d27"
+  },
+  "e-id-zeitplan-2027": {
+   "title": "e-ID reportée : l'infrastructure de confiance doit démarrer au premier semestre 2027",
+   "seo_title": "e-ID 2027 : lancement reporté au premier semestre",
+   "teaser": "Le lancement de l'e-ID étatique au 1er décembre 2026 n'aura pas lieu. La Confédération privilégie la sécurité sur la rapidité. Ce que cela signifie pour les entreprises qui veulent vérifier ou émettre des preuves électroniques.",
+   "summary": "Initialement, l'e-ID devait être mise en service le 1er décembre 2026. Fin juin, la Confédération a communiqué un nouveau calendrier : l'infrastructure de confiance doit être opérationnelle au premier semestre 2027, la loi sur l'e-ID sera alors mise en vigueur au moins partiellement. L'Office fédéral de la justice communiquera plus tard la date de l'e-ID elle-même. La raison en est des mesures de protection supplémentaires, par exemple contre les deepfakes.",
+   "takeaways": [
+    "Replanifier pour 2027 les projets qui misent sur l'e-ID (onboarding de clients, conclusion de contrats, processus RH numériques) et maintenir les solutions transitoires.",
+    "Penser tôt à la protection des données : ne demander que les indications nécessaires au but.",
+    "Suivre la documentation pour développeurs de swiyu si vous voulez vous-même émettre ou vérifier des preuves."
+   ],
+   "sections": [
+    {
+     "h": "Ce qui a été reporté",
+     "p": "La loi sur l'e-ID a été acceptée de justesse lors de la votation populaire du 28 septembre 2025 avec 50,39 % de oui. En février 2026, la Confédération tablait encore sur un lancement au 1er décembre 2026. Le 30 juin 2026, elle a publié un nouveau calendrier : l'introduction de l'e-ID est reportée, l'Office fédéral de la justice communiquera la date exacte dès que les travaux seront largement terminés."
+    },
+    {
+     "h": "Pourquoi",
+     "p": "Les progrès de l'intelligence artificielle posent des exigences supplémentaires pour l'émission d'une e-ID. Lors de l'émission en ligne, d'autres mesures techniques doivent compliquer les logiciels malveillants sur les terminaux et mieux détecter les deepfakes. Selon la Confédération, la protection des données et la sécurité priment sur la date initiale ; un groupe de travail interdépartemental dirigé par l'OFJ travaille aux solutions."
+    },
+    {
+     "h": "Ce qui s'applique aux entreprises",
+     "p": "Indépendamment du lancement de l'e-ID, l'infrastructure de confiance doit être opérationnelle au premier semestre 2027. La Confédération, les cantons, les communes et les privés pourront alors y émettre et vérifier des preuves électroniques, par exemple un permis de conduire électronique. Pour les entreprises qui veulent identifier numériquement des clients, des collaborateurs ou des partenaires contractuels, par exemple lors de l'onboarding, de contrôles d'âge ou pour des documents RH numériques, l'horizon de planification réaliste se déplace ainsi en 2027."
+    }
+   ],
+   "_src": "c518b2eaf2a5"
+  },
+  "lohnrunde-2027": {
+   "title": "Négociations salariales 2027 : les entreprises prévoient environ 1 %, les syndicats exigent nettement plus",
+   "seo_title": "Négociations salariales 2027 : les entreprises prévoient +1 %",
+   "teaser": "Les grandes enquêtes sont là : pour 2027, les entreprises budgètent en moyenne des hausses de salaire de 1 %. Les syndicats demandent 2 à 2,5 %. Ce que cela signifie pour vos propres négociations salariales.",
+   "summary": "Selon l'enquête salariale d'UBS, les entreprises suisses prévoient pour 2027 en moyenne 1,0 % de salaire en plus, après 1,1 % effectif en 2026. L'enquête du KOF aboutit à 1,2 % attendu. Les syndicats exigent 2 à 2,5 %, l'Union patronale table sur environ 1 % et veut surtout tenir compte des personnes les plus performantes.",
+   "takeaways": [
+    "Comparer son propre budget salarial avec les valeurs par branche de l'enquête UBS et pouvoir justifier l'écart.",
+    "Communiquer clairement comment se composent les parts générales et individuelles, cela réduit les discussions dans les équipes.",
+    "Lors d'augmentations ciblées pour des personnes clés, garder l'égalité salariale à l'œil et documenter les critères."
+   ],
+   "sections": [
+    {
+     "h": "Ce que montrent les enquêtes",
+     "p": "Début novembre, UBS a interrogé près de 400 entreprises. En moyenne, des hausses de salaire de 1,0 % sont prévues pour 2027, après 1,1 % effectivement accordé cette année. En haut de l'échelle figurent l'énergie et l'élimination des déchets avec 1,5 % ainsi que la chimie/pharma et la métallurgie avec 1,2 % chacune. Le commerce de détail prévoit 0,8 %, l'horlogerie 0,7 %. Après déduction du renchérissement attendu, il reste selon UBS une hausse réelle d'environ 0,2 %."
+    },
+    {
+     "h": "Le deuxième étalon : le KOF",
+     "p": "Le Centre de recherches conjoncturelles KOF de l'EPF Zurich relève les attentes salariales chaque trimestre. Pour juillet 2027, les entreprises interrogées tablent sur une hausse moyenne des salaires nominaux de 1,2 %, un peu moins que l'année précédente (1,3 %). La médiane reste inchangée à 1 %, la moitié des entreprises attend entre 0,6 et 1,4 %."
+    },
+    {
+     "h": "Les positions des partenaires sociaux",
+     "p": "L'Union syndicale suisse exige des hausses générales de salaire de 2,5 % et les justifie par la faible évolution des salaires de ces dernières années et la meilleure conjoncture. Elle demande en outre un salaire mensuel d'au moins CHF 5'000 pour les personnes ayant fait un apprentissage. Travail.Suisse exige 2 %, l'association Employés Suisse 1,5 %. L'Union patronale part d'environ 1 % et veut répartir les hausses surtout de manière individuelle et en fonction de la performance."
+    },
+    {
+     "h": "Tendance : ciblé plutôt qu'arrosoir",
+     "p": "Plusieurs relevés montrent que les entreprises utilisent de plus en plus le budget restreint de manière ciblée. Selon une analyse de Michael Page, ce sont surtout les spécialistes recherchés qui en profitent. UBS constate que les compétences en IA ne conduisent jusqu'ici que ponctuellement à des hausses de salaire plus fortes."
+    }
+   ],
+   "_src": "f58a9cf2e559"
+  },
+  "arbeitsmarkt-oktober-2026": {
+   "title": "Marché du travail à l'arrêt : le taux de chômage est à 3 % depuis des mois",
+   "seo_title": "Marché du travail octobre 2026 : taux de chômage de 3 %",
+   "teaser": "Le chômage ne bouge presque plus, la pénurie de main-d'œuvre qualifiée s'est détendue, mais dans certaines professions cela reste tendu. Les chiffres les plus importants pour votre planification du personnel.",
+   "summary": "Fin octobre 2026, 141'015 personnes étaient inscrites au chômage, le taux est resté à 3,0 %. Selon le SECO, la situation est pratiquement à l'arrêt depuis environ six mois. La pénurie de main-d'œuvre qualifiée s'est nettement détendue selon l'indice Adecco, mais les professions de la santé, la direction dans le secteur de la construction et les spécialistes techniques restent des domaines en pénurie.",
+   "takeaways": [
+    "Pour les postes hors des professions en pénurie, le marché des candidats est actuellement plus favorable : un bon moment pour affiner les profils d'exigences.",
+    "Dans les professions en pénurie, planifier tout de même à long terme : relève, développement interne et fidélisation des personnes clés.",
+    "Dès 2027, une liste élargie de professions soumises à l'obligation d'annoncer s'applique : vérifier les postes vacants avant de les mettre au concours."
+   ],
+   "sections": [
+    {
+     "h": "Les chiffres d'octobre",
+     "p": "En octobre, le nombre de chômeurs a augmenté de 535 par rapport au mois précédent pour atteindre 141'015, et de 4,3 % par rapport à l'année précédente. Le taux est resté à 3,0 %. Le taux de chômage des jeunes est descendu à 3,2 %. Au total, 230'001 demandeurs d'emploi étaient inscrits. Corrigé des variations saisonnières, le taux s'établissait à 3,1 %."
+    },
+    {
+     "h": "Presque aucun mouvement depuis mai",
+     "p": "La hausse a été inhabituellement faible pour un mois d'octobre. Jérôme Cosandey, chef de la Direction du travail du SECO, a parlé d'un arrêt pratique depuis six mois, indépendamment de l'âge, du sexe ou de la région. Le taux reste toutefois légèrement au-dessus du niveau qui serait attendu en moyenne d'un cycle conjoncturel."
+    },
+    {
+     "h": "Pénurie de main-d'œuvre : détendue, mais pas terminée",
+     "p": "L'indice de pénurie de main-d'œuvre qualifiée d'Adecco et de l'Université de Zurich a baissé de 22 % et se rapproche du niveau d'avant la pandémie. Dans les professions de la santé, la direction dans le secteur de la construction et chez les expertes et experts techniques, la situation reste toutefois tendue. À long terme, la démographie agit comme moteur, par exemple pour les besoins dans les soins et les infrastructures. L'Adecco Swiss Job Market Index a en outre montré au deuxième trimestre 2026 2,4 % de postes vacants en moins qu'au trimestre précédent."
+    }
+   ],
+   "_src": "142a75bfad14"
+  },
+  "ki-bewerbungen-recruiting": {
+   "title": "Candidatures IA : deux tiers des demandeurs d'emploi utilisent l'IA, seulement 13 % des entreprises",
+   "seo_title": "Candidatures IA : deux tiers des demandeurs d'emploi utilisent l'IA",
+   "teaser": "Les candidates et candidats utilisent l'IA depuis longtemps, de nombreuses entreprises encore à peine. Une étude de Suisse orientale montre comment le recrutement se déplace ainsi.",
+   "summary": "Selon une étude de l'observatoire du marché du travail de Suisse orientale, d'Argovie, de Zoug et de Zurich (AMOSA), environ deux tiers des demandeurs d'emploi ont déjà utilisé l'IA pour leur recherche d'emploi ; les utilisateurs réguliers ont reçu nettement plus d'invitations. Parmi les entreprises, seules 13 % utilisent l'IA dans le recrutement, et seulement 7 % ont adapté leur processus de sélection.",
+   "takeaways": [
+    "La lettre de motivation perd en valeur informative : accorder plus de poids aux entretiens structurés, aux travaux d'essai ou aux tests d'aptitude.",
+    "Qui utilise l'IA dans le recrutement devrait examiner la protection des données (LPD) et une éventuelle discrimination et garantir une décision finale humaine.",
+    "Informer les candidats de manière transparente si et pour quoi l'IA est utilisée dans la procédure de sélection."
+   ],
+   "sections": [
+    {
+     "h": "Comment les demandeurs d'emploi utilisent l'IA",
+     "p": "Environ 6'000 demandeurs d'emploi et 700 entreprises ont été interrogés. Environ deux tiers des demandeurs d'emploi ont utilisé l'IA au moins une fois, 34 % régulièrement. Elle sert le plus souvent à rédiger et optimiser les dossiers de candidature (61 %), suivi de la recherche d'emploi (35 %) et de la préparation aux entretiens (29 %). Selon l'étude, les utilisateurs réguliers ont reçu environ 48 % d'invitations en plus. Selon les données, ils n'ont toutefois pas retrouvé un emploi plus rapidement."
+    },
+    {
+     "h": "Le point de vue des entreprises",
+     "p": "Seules 13 % des entreprises utilisent l'IA dans le recrutement, dans les grandes entreprises c'est près d'un quart. Il s'agit le plus souvent de la rédaction d'annonces d'emploi, la présélection des candidatures est rare (3,6 %). Les entreprises estiment qu'environ 39 % des candidatures reçues sont au moins partiellement rédigées avec l'IA. Plus de la moitié trouve que les candidatures paraissent de plus en plus uniformes et que l'authenticité est plus difficile à évaluer."
+    },
+    {
+     "h": "Des chiffres différents, une tendance claire",
+     "p": "D'autres relevés aboutissent à des valeurs plus élevées : selon les chiffres de Manpower, environ 66 % des entreprises suisses utilisent l'IA dans un processus RH quelconque. La différence tient surtout à la définition : l'étude AMOSA interroge spécifiquement sur le recrutement. Les études s'accordent sur le fait que les tests d'aptitude, les références et l'impression personnelle gagnent en importance, car l'IA les influence moins."
+    }
+   ],
+   "_src": "2a7ad1c21492"
+  },
+  "psychische-absenzen-kmu": {
+   "title": "Les absences d'origine psychique augmentent, mais les PME agissent moins",
+   "seo_title": "Absences psychiques dans les PME en hausse",
+   "teaser": "Plus d'un tiers des PME ressent des absences dues à une charge psychique. Pourtant, les contre-mesures reculent. Ce que montre l'étude AXA et où le management fait la différence.",
+   "summary": "Selon l'étude 2026 d'AXA sur le marché du travail des PME, 35 % des PME sont moyennement ou fortement touchées par des absences d'origine psychique, contre 25 % en 2023. 42 % signalent une hausse des coûts liés aux absences pour maladie. Parallèlement, seules 14 % proposent des programmes ciblés pour la santé psychique.",
+   "takeaways": [
+    "Ne pas seulement compter les absences, mais analyser les schémas : concentrations dans des équipes, durée, entretiens de retour.",
+    "Former spécifiquement les cadres à reconnaître tôt les signaux de surcharge et à mener des entretiens ; selon l'étude, c'est la mesure la plus négligée.",
+    "Ne pas considérer automatiquement de faibles taux d'absence comme un bon signe, mais les compléter par des enquêtes sur le climat et la charge.",
+    "Associer tôt le case management de l'assurance d'indemnités journalières et les offres de détection précoce de l'AI."
+   ],
+   "sections": [
+    {
+     "h": "Les chiffres clés",
+     "p": "Plus de deux PME sur cinq (42 %) disent que les coûts des absences pour maladie ont augmenté au cours des cinq dernières années. Plus d'un tiers est moyennement ou fortement touché par des absences dues à l'état psychique des collaborateurs, nettement plus qu'en 2023. Comme cause principale, 46 % citent des charges privées, 36 % la forte charge de travail. D'autres raisons sont les conflits dans l'équipe ou avec les supérieurs, le manque de reconnaissance et l'insécurité quant à l'emploi."
+    },
+    {
+     "h": "Moins de mesures au lieu de plus",
+     "p": "Malgré cette évolution, de nombreuses contre-mesures reculent. Encourager un climat de travail agréable n'est plus cité que par 36 % (2023 : 41 %), une culture du feedback ouverte par 28 % (35 %). La formation des supérieurs stagne à 11 %, un quart des PME ne prend aucune mesure. Seules les enquêtes auprès des collaborateurs ont augmenté."
+    },
+    {
+     "h": "Le management comme amortisseur",
+     "p": "Le lien avec le style de management est frappant : les PME qui citent la liberté et la responsabilité individuelle comme principe de management important signalent moins souvent des absences d'origine psychique. Une étude de la ZHAW auprès d'organisations d'aide et de soins à domicile appelle toutefois à la prudence dans l'interprétation de faibles absences : là où les supérieurs étaient moins bien évalués, les jours de maladie étaient plus bas. Les chercheurs y voient un signe de présentéisme, c'est-à-dire de travail malgré la maladie."
+    }
+   ],
+   "_src": "c58cc00abdcc"
+  },
+  "eu-lohntransparenz-schweiz": {
+   "title": "Directive européenne sur la transparence salariale : ce que les employeurs suisses ayant des sites dans l'UE doivent savoir",
+   "seo_title": "Directive UE sur la transparence salariale : conséquences pour la Suisse",
+   "teaser": "Depuis juin 2026, la directive européenne sur la transparence salariale s'applique, les premiers rapports sont dus en 2027. Les entreprises suisses sont concernées là où elles emploient du personnel dans l'UE.",
+   "summary": "Les États membres de l'UE devaient transposer la directive sur la transparence salariale d'ici au 7 juin 2026, beaucoup ont manqué le délai. Dès le 7 juin 2027, les entreprises de 150 salariés et plus doivent faire rapport sur l'écart de rémunération entre femmes et hommes. Cela touche les employeurs suisses pour leurs collaborateurs dans l'UE, mais les standards marquent aussi de plus en plus le marché suisse.",
+   "takeaways": [
+    "Vérifier dans quels États de l'UE combien de collaborateurs sont employés et quels seuils s'appliquent.",
+    "Mettre en place une architecture des fonctions compréhensible avec évaluation des fonctions ; elle aide aussi pour l'analyse suisse de l'égalité salariale.",
+    "Préparer les données salariales de manière à pouvoir analyser les écarts de salaire par sexe et par groupe de fonctions."
+   ],
+   "sections": [
+    {
+     "h": "De quoi s'agit-il",
+     "p": "La directive doit faire respecter le principe « salaire égal pour un travail égal ou de valeur égale ». Les employeurs ont besoin pour cela de structures de rémunération fondées sur des critères objectifs et neutres du point de vue du genre, comme les compétences, les efforts, les responsabilités et les conditions de travail. S'y ajoutent des obligations d'information envers les candidats et les collaborateurs ainsi que des rapports réguliers."
+    },
+    {
+     "h": "Les délais",
+     "p": "Les entreprises de 250 salariés et plus font rapport chaque année dès le 7 juin 2027, celles de 150 à 249 salariés tous les trois ans à partir de la même date. Pour 100 à 149 salariés, l'obligation de rapport commence en 2031. La transposition est hétérogène : l'Italie, la Slovaquie, la Lituanie et Malte ont été parmi les premiers États dotés d'une loi de transposition, l'Allemagne a manqué le délai et prévoit la loi probablement seulement début 2027. Pour les employeurs publics, la directive s'applique directement en Allemagne depuis juin 2026."
+    },
+    {
+     "h": "Importance pour la Suisse",
+     "p": "La directive s'applique aux entreprises actives dans l'UE, indépendamment du siège. Les employeurs suisses sont donc concernés dans les États membres où ils emploient du personnel. Les cabinets de conseil soulignent en outre que les standards européens façonnent aussi les attentes sur le marché du travail suisse, par exemple pour les indications de salaire dans les annonces d'emploi."
+    }
+   ],
+   "_src": "1ce2c30ae2dd"
+  },
+  "lohngleichheitsanalyse-schichtzulagen": {
+   "title": "Analyse de l'égalité salariale : les primes d'équipe disparaissent, le rapport d'évaluation arrive fin 2027",
+   "seo_title": "Analyse de l'égalité salariale : les primes d'équipe disparaissent",
+   "teaser": "Le Parlement a adapté l'analyse de l'égalité salariale, et le Conseil fédéral avance son évaluation des effets. Un aperçu de ce qui change pour les employeurs dès 100 collaborateurs.",
+   "summary": "Avec la motion Schilliger, les indemnités pour inconvénients comme les primes d'équipe ne devront plus obligatoirement être intégrées dans l'analyse de l'égalité salariale ; le Conseil des États a donné son accord le 17 juin 2026. Le Conseil fédéral veut présenter son rapport sur l'effet de l'obligation d'analyse dès fin 2027. Selon l'Office fédéral de la statistique, les écarts salariaux entre femmes et hommes ont encore diminué en 2024.",
+   "takeaways": [
+    "Qui doit effectuer une analyse répétée en 2026 : planifier dans les délais la vérification et l'information des collaborateurs.",
+    "Attendre la modification de l'ordonnance sur les primes d'équipe avant d'adapter la méthode d'analyse.",
+    "Même sans obligation, une comparaison salariale interne régulière en vaut la peine, en particulier au regard de la transparence salariale européenne."
+   ],
+   "sections": [
+    {
+     "h": "Ce que le Parlement a décidé",
+     "p": "Jusqu'ici, les entreprises dès 100 collaborateurs devaient aussi tenir compte des indemnités pour inconvénients comme les primes d'équipe dans l'analyse. La motion Schilliger supprime cette obligation. Le Conseil national l'avait adoptée en mai 2025 contre l'avis du Conseil fédéral, le Conseil des États a suivi le 17 juin 2026. Le Conseil fédéral doit maintenant adapter l'ordonnance sur la vérification de l'analyse de l'égalité des salaires."
+    },
+    {
+     "h": "Évaluation des effets avancée",
+     "p": "Une évaluation des effets doit montrer si l'obligation d'analyse conduit à davantage d'égalité salariale. Le Conseil fédéral veut adopter le rapport fin 2027 au lieu de 2029 comme initialement prévu. Les obligations de la loi sur l'égalité sont limitées dans le temps ; selon une dépêche d'agence de juin 2026, il ne devrait plus y avoir d'analyses obligatoires de l'égalité salariale après 2032."
+    },
+    {
+     "h": "Qui doit encore agir",
+     "p": "Les entreprises dont la première analyse a montré que l'égalité salariale n'était pas respectée doivent répéter l'analyse après quatre ans, soit avec le mois de référence 2025 et une vérification en 2026. Qui a respecté l'égalité salariale est libéré d'autres analyses. Selon l'OFS, les écarts salariaux entre femmes et hommes ont encore diminué en 2024."
+    }
+   ],
+   "_src": "41d756601d51"
+  },
+  "4a-445-2025": {
+   "title": "Congé-modification abusif : l'employeur ne peut pas exploiter ses propres manquements",
+   "seo_title": "TF 4A_445/2025 : congé-modification abusif",
+   "teaser": "Un hôpital voulait rétrograder la responsable de la chirurgie viscérale au rang de médecin-cheffe avec un salaire annuel inférieur d'environ CHF 28'600 et l'a licenciée lorsqu'elle n'a pas accepté sans réserve. Les motifs invoqués n'ont pas pu être prouvés, et l'hôpital n'avait jamais donné suite aux signes de conflits dans l'équipe. Le Tribunal fédéral confirme une indemnité de CHF 100'000 : un congé-modification est abusif lorsque l'employeur exploite une violation de son propre devoir d'assistance pour imposer des conditions très défavorables.",
+   "summary": "Un hôpital voulait rétrograder la responsable de la chirurgie viscérale au rang de médecin-cheffe avec un salaire annuel inférieur d'environ CHF 28'600 et l'a licenciée lorsqu'elle n'a pas accepté sans réserve. Les motifs invoqués n'ont pas pu être prouvés, et l'hôpital n'avait jamais donné suite aux signes de conflits dans l'équipe. Le Tribunal fédéral confirme une indemnité de CHF 100'000 : un congé-modification est abusif lorsque l'employeur exploite une violation de son propre devoir d'assistance pour imposer des conditions très défavorables.",
+   "takeaways": [
+    "Avant un congé-modification, clarifier et documenter d'abord les conflits, rendre les motifs prouvables et examiner la proportionnalité des nouvelles conditions."
+   ],
+   "sections": [
+    {
+     "h": "Faits",
+     "p": "Un hôpital valaisan voulait rétrograder la responsable de la chirurgie viscérale au niveau de médecin-cheffe. Son salaire annuel aurait ainsi diminué d'environ CHF 28'600. Comme elle n'a pas accepté l'offre sans réserve, l'hôpital a prononcé le licenciement. Dans la procédure, l'hôpital n'a pu prouver aucun des motifs invoqués. En outre, malgré des signaux d'alerte, il n'avait jamais clarifié ce qui se cachait derrière les conflits dans l'équipe."
+    },
+    {
+     "h": "Décision",
+     "p": "Le Tribunal fédéral a rejeté le recours de l'hôpital et confirmé l'indemnité pour licenciement abusif de CHF 100'000. Un congé-modification est abusif lorsque l'employeur exploite une violation de son propre devoir d'assistance pour imposer de nouvelles conditions très défavorables. Le Tribunal se rattache ainsi à l'ATF 123 III 246."
+    },
+    {
+     "h": "Importance pour la pratique",
+     "p": "Un congé-modification ne remplace pas la gestion des conflits. Qui ne regarde pas les tensions dans l'équipe et confronte ensuite la personne concernée à des conditions moins bonnes risque une indemnité élevée. Avant un congé-modification, il faut donc clarifier proprement les faits, documenter les entretiens et examiner l'objectivité et la proportionnalité des nouvelles conditions."
+    }
+   ],
+   "_src": "aa2c56d1c0e3"
+  },
+  "4a-223-2026": {
+   "title": "Un licenciement immédiat peu après un certificat médical est considéré comme une mesure de rétorsion",
+   "seo_title": "TF 4A_223/2026 : licenciement immédiat après certificat = rétorsion",
+   "teaser": "Une étude d'avocats a licencié une assistante avec effet immédiat. Pour la première erreur, elle n'avait donné qu'un avertissement, la deuxième n'était pas postérieure à l'avertissement, et l'étude avait trop attendu après sa découverte. Le licenciement a suivi le premier jour ouvrable après la réception d'un certificat médical ; les instances inférieures l'ont qualifié de rétorsion. Le Tribunal fédéral rejette le recours.",
+   "summary": "Une étude d'avocats a licencié une assistante avec effet immédiat. Pour la première erreur, elle n'avait donné qu'un avertissement, la deuxième n'était pas postérieure à l'avertissement, et l'étude avait trop attendu après sa découverte. Le licenciement a suivi le premier jour ouvrable après la réception d'un certificat médical ; les instances inférieures l'ont qualifié de rétorsion. Le Tribunal fédéral rejette le recours.",
+   "takeaways": [
+    "Ne licencier avec effet immédiat qu'immédiatement après avoir eu connaissance du motif, consigner proprement la chronologie et examiner d'un œil critique la proximité temporelle avec un arrêt maladie."
+   ],
+   "sections": [
+    {
+     "h": "Faits",
+     "p": "Une étude d'avocats genevoise a licencié une assistante juridique avec effet immédiat. Pour une première erreur, elle n'avait prononcé qu'un avertissement. La deuxième erreur reprochée ne s'est pas produite après cet avertissement, et l'étude avait trop attendu après sa découverte. Le licenciement est intervenu le premier jour ouvrable après la réception d'un certificat médical pour burnout."
+    },
+    {
+     "h": "Décision",
+     "p": "Les tribunaux cantonaux ont qualifié le licenciement immédiat de rétorsion au certificat médical. Le Tribunal fédéral a rejeté le recours de l'étude. Il a laissé ouverte la question de savoir si une quittance de l'automate MyPost24 prouve qu'une lettre recommandée perdue contenait un appel déposé dans les délais."
+    },
+    {
+     "h": "Importance pour la pratique",
+     "p": "Pour un licenciement immédiat selon l'art. 337 CO, la rapidité et la chronologie comptent. L'employeur doit agir rapidement, et un avertissement ne porte que si le nouvel incident survient ensuite. Si le licenciement coïncide dans le temps avec un arrêt maladie, il est examiné de manière particulièrement critique."
+    }
+   ],
+   "_src": "f00137a18d88"
+  },
+  "4a-139-2026": {
+   "title": "Indemnités journalières maladie : sans police ni CGA, l'action en dommages-intérêts échoue",
+   "seo_title": "TF 4A_139/2026 : indemnités journalières sans police ni CGA",
+   "teaser": "Un travailleur demandait environ CHF 20'900 de dommages-intérêts parce que l'employeur n'avait pas annoncé à l'assurance d'indemnités journalières maladie des heures supplémentaires allouées en justice. Sans la police et les conditions générales d'assurance, il n'était pas possible d'examiner si une solution équivalente existait. Une partie représentée par un avocat doit produire elle-même ces documents ; la maxime inquisitoire sociale n'oblige pas le tribunal à les requérir.",
+   "summary": "Un travailleur demandait environ CHF 20'900 de dommages-intérêts parce que l'employeur n'avait pas annoncé à l'assurance d'indemnités journalières maladie des heures supplémentaires allouées en justice. Sans la police et les conditions générales d'assurance, il n'était pas possible d'examiner si une solution équivalente existait. Une partie représentée par un avocat doit produire elle-même ces documents ; la maxime inquisitoire sociale n'oblige pas le tribunal à les requérir.",
+   "takeaways": [
+    "Tenir complètes les annonces de salaire à l'assurance d'indemnités journalières (y compris les heures supplémentaires, si elles sont assurées) et archiver la police et les CGA à portée de main."
+   ],
+   "sections": [
+    {
+     "h": "Faits",
+     "p": "Dans une procédure antérieure, des heures supplémentaires avaient été allouées à un travailleur vaudois. Il faisait valoir que l'employeur n'avait pas annoncé ces heures supplémentaires à l'assurance d'indemnités journalières maladie et demandait environ CHF 20'900 de dommages-intérêts."
+    },
+    {
+     "h": "Décision",
+     "p": "L'action a échoué faute de preuves : sans la police et les conditions générales d'assurance, les tribunaux ne pouvaient pas examiner si l'assurance constituait une solution équivalente au maintien légal du salaire. Une partie représentée par un avocat doit produire elle-même ces documents. La maxime inquisitoire sociale de la procédure simplifiée n'oblige pas le tribunal à les requérir d'office."
+    },
+    {
+     "h": "Importance pour la pratique",
+     "p": "L'arrêt a été rendu en faveur de l'employeur, mais pour des motifs de procédure. Sur le fond, le risque subsiste lorsque des éléments de salaire assurés ne sont pas annoncés. Les RH devraient vérifier quels éléments de salaire la police d'indemnités journalières couvre et tenir les annonces complètes en conséquence."
+    }
+   ],
+   "_src": "53221cae02d9"
+  },
+  "4d-105-2026": {
+   "title": "Certificat de travail : une contestation générale ne suffit pas",
+   "seo_title": "TF 4D_105/2026 : certificat de travail contesté de manière générale",
+   "teaser": "Deux comptables ont agi en justice pour obtenir un certificat de travail bienveillant et ont chacune produit leur propre projet. Les tribunaux ont repris les deux projets, car l'employeur ne les a contestés que de manière générale, sans proposer sa propre formulation ni prouver d'erreurs. Le Tribunal fédéral n'est pas entré en matière sur les recours (valeur litigieuse inférieure à CHF 15'000, grief insuffisamment motivé).",
+   "summary": "Deux comptables ont agi en justice pour obtenir un certificat de travail bienveillant et ont chacune produit leur propre projet. Les tribunaux ont repris les deux projets, car l'employeur ne les a contestés que de manière générale, sans proposer sa propre formulation ni prouver d'erreurs. Le Tribunal fédéral n'est pas entré en matière sur les recours (valeur litigieuse inférieure à CHF 15'000, grief insuffisamment motivé).",
+   "takeaways": [
+    "Qui refuse un projet de certificat devrait faire sa propre proposition et motiver chaque divergence par des faits."
+   ],
+   "sections": [
+    {
+     "h": "Faits",
+     "p": "Deux comptables ont démissionné et ont chacune agi en justice dans le canton de Fribourg pour obtenir un certificat de travail bienveillant. Toutes deux ont présenté leur propre projet de certificat. L'employeur n'a contesté les projets que de manière générale, sans proposer ses propres formulations ni exposer concrètement ce qui était faux."
+    },
+    {
+     "h": "Décision",
+     "p": "Les tribunaux cantonaux ont repris les deux projets. Comme la valeur litigieuse était inférieure à CHF 15'000, seul le recours constitutionnel subsidiaire était ouvert. Le Tribunal fédéral n'est pas entré en matière, car les recours ne contenaient pas de grief suffisamment motivé."
+    },
+    {
+     "h": "Importance pour la pratique",
+     "p": "Dans un procès sur le certificat, celui qui devient concret l'emporte souvent. Qui refuse un projet de la partie adverse devrait proposer ses propres formulations et prouver chaque divergence par des faits, par exemple avec des entretiens d'évaluation ou des conventions d'objectifs."
+    }
+   ],
+   "_src": "86d047e33181"
+  },
+  "4a-450-2025": {
+   "title": "Un prêt à un collaborateur n'est pas automatiquement un litige de droit du travail",
+   "seo_title": "TF 4A_450/2025 : prêt à des collaborateurs",
+   "teaser": "Une banque a prêté CHF 481'000 à un gestionnaire de fortune retraité pour qu'il puisse faire lever un séquestre au Liban. Le Tribunal fédéral n'a pas jugé arbitraire de ne pas rattacher le litige sur le remboursement au droit du travail : le prêt servait des fins personnelles (réputation) et ne constituait pas un remboursement de frais.",
+   "summary": "Une banque a prêté CHF 481'000 à un gestionnaire de fortune retraité pour qu'il puisse faire lever un séquestre au Liban. Le Tribunal fédéral n'a pas jugé arbitraire de ne pas rattacher le litige sur le remboursement au droit du travail : le prêt servait des fins personnelles (réputation) et ne constituait pas un remboursement de frais.",
+   "takeaways": [
+    "Pour les prêts à des collaborateurs, régler par écrit le but et le remboursement et les distinguer clairement du remboursement de frais."
+   ],
+   "sections": [
+    {
+     "h": "Faits",
+     "p": "Une banque a prêté CHF 481'000 à un gestionnaire de fortune retraité. Il s'agissait de faire lever un séquestre au Liban lié à une action d'un client. Il a gagné le procès, mais n'a pas pu rembourser le prêt en raison de la crise bancaire libanaise."
+    },
+    {
+     "h": "Décision",
+     "p": "Le Tribunal fédéral n'a pas jugé arbitraire que les tribunaux genevois n'aient pas traité le litige comme une affaire de droit du travail. Le prêt aurait été accordé pour des raisons personnelles, à savoir la protection de la réputation, et non comme remboursement de frais selon l'art. 327a CO."
+    },
+    {
+     "h": "Importance pour la pratique",
+     "p": "La qualification d'un prêt à un collaborateur en droit du travail détermine la compétence et la procédure. Un contrat de prêt écrit avec un but clair et un plan de remboursement apporte ici de la clarté."
+    }
+   ],
+   "_src": "9091e38edec3"
+  },
+  "egmr-alonso-radesca": {
+   "title": "La CourEDH condamne la Suisse pour sa jurisprudence sur la grève (grève de l'hôpital de Neuchâtel)",
+   "seo_title": "La CourEDH condamne la Suisse : droit de grève à l'hôpital",
+   "teaser": "La Cour européenne des droits de l'homme a constaté une violation de la liberté syndicale selon l'art. 11 CEDH. L'affaire trouve son origine dans un conflit de travail à l'hôpital privé de la Providence. Selon la Cour, l'application du droit par les tribunaux suisses (notamment TF 4A_64/2018) n'était pas suffisamment prévisible pour les syndicats et les travailleurs.",
+   "summary": "La Cour européenne des droits de l'homme a constaté une violation de la liberté syndicale selon l'art. 11 CEDH. L'affaire trouve son origine dans un conflit de travail à l'hôpital privé de la Providence. Selon la Cour, l'application du droit par les tribunaux suisses (notamment TF 4A_64/2018) n'était pas suffisamment prévisible pour les syndicats et les travailleurs.",
+   "takeaways": [
+    "En cas de conflit de travail avec menace de grève, ne pas nier hâtivement la licéité de la grève et faire accompagner étroitement sur le plan juridique des mesures comme des licenciements."
+   ],
+   "sections": [
+    {
+     "h": "Contexte",
+     "p": "À l'hôpital privé de la Providence à Neuchâtel, une grève a éclaté en raison d'une détérioration des conditions de travail. Les tribunaux suisses, dont le Tribunal fédéral dans l'arrêt 4A_64/2018, ont jugé admissibles les mesures prises par l'employeuse contre les grévistes."
+    },
+    {
+     "h": "Décision de la CourEDH",
+     "p": "La Cour a rappelé que le droit de grève est un élément important de la liberté syndicale selon l'art. 11 CEDH. L'interprétation des autorités suisses aurait créé une incertitude pour les syndicats et les travailleurs quant à la licéité de la grève. L'application du droit n'aurait pas été suffisamment prévisible. L'hypothèse d'une grève politique ne justifierait pas la restriction."
+    },
+    {
+     "h": "Importance pour la pratique",
+     "p": "L'arrêt devrait influencer la jurisprudence suisse sur le droit de grève. Les employeurs devraient être particulièrement prudents lors de conflits collectifs avant de qualifier une grève d'illicite et de prononcer des licenciements."
+    }
+   ],
+   "_src": "541e9c909842"
+  },
+  "argv2-32c": {
+   "title": "Start-up : nouvelles dérogations aux durées du travail et du repos dès le 1er décembre 2026",
+   "seo_title": "Start-up : nouvelles dérogations aux durées du travail et du repos",
+   "teaser": "Par une révision de l'OLT 2, le Conseil fédéral a mis en œuvre l'initiative parlementaire 16.442. Les dérogations aux prescriptions générales sur la durée du travail et du repos ne s'appliquent que si les conditions suivantes sont réunies cumulativement : des compétences spécifiques, une grande autonomie, une participation au capital via un plan de participation des collaborateurs et le travail dans des projets spécifiques et limités dans le temps.",
+   "summary": "Par une révision de l'OLT 2, le Conseil fédéral a mis en œuvre l'initiative parlementaire 16.442. Les dérogations aux prescriptions générales sur la durée du travail et du repos ne s'appliquent que si les conditions suivantes sont réunies cumulativement : des compétences spécifiques, une grande autonomie, une participation au capital via un plan de participation des collaborateurs et le travail dans des projets spécifiques et limités dans le temps.",
+   "takeaways": [
+    "Pertinent uniquement pour les jeunes entreprises dotées de plans de participation. Qui veut utiliser la dérogation devrait documenter chaque condition par personne."
+   ],
+   "_src": "22892a2eab1f"
+  },
+  "eo-angleichung": {
+   "title": "Les prestations APG pour les parents seront harmonisées au 1er juillet 2027",
+   "teaser": "Le Parlement a adopté une révision de la loi sur les allocations pour perte de gain qui uniformise les prestations pour les différents groupes d'ayants droit. Les mères, les pères, l'épouse de la mère, les parents adoptifs ainsi que les parents d'enfants gravement atteints dans leur santé recevront désormais aussi des prestations accessoires des APG comme les allocations pour enfants et pour frais d'exploitation, que seules les personnes faisant du service recevaient jusqu'ici.",
+   "summary": "Le Parlement a adopté une révision de la loi sur les allocations pour perte de gain qui uniformise les prestations pour les différents groupes d'ayants droit. Les mères, les pères, l'épouse de la mère, les parents adoptifs ainsi que les parents d'enfants gravement atteints dans leur santé recevront désormais aussi des prestations accessoires des APG comme les allocations pour enfants et pour frais d'exploitation, que seules les personnes faisant du service recevaient jusqu'ici.",
+   "takeaways": [
+    "D'ici mi-2027, aligner sur les nouvelles prestations APG les règles sur le maintien du salaire et la maternité dans les règlements et le logiciel salarial."
+   ],
+   "_src": "0e00f4b3a721"
+  },
+  "bvv-anpassungen": {
+   "title": "Pilier 3a : plus de flexibilité pour les bénéficiaires dès le 1er juin 2027",
+   "teaser": "Le Conseil fédéral a adapté l'OPP 3 et plusieurs ordonnances LPP. Dès juin 2027, les assurés pourront désigner de manière plus flexible les bénéficiaires de leurs prestations 3a. L'OPP 2 est coordonnée avec la 13e rente de vieillesse AVS, et les institutions de prévoyance obtiennent un accès à des liquidités à court terme pour les risques de change.",
+   "summary": "Le Conseil fédéral a adapté l'OPP 3 et plusieurs ordonnances LPP. Dès juin 2027, les assurés pourront désigner de manière plus flexible les bénéficiaires de leurs prestations 3a. L'OPP 2 est coordonnée avec la 13e rente de vieillesse AVS, et les institutions de prévoyance obtiennent un accès à des liquidités à court terme pour les risques de change.",
+   "takeaways": [
+    "Lors des conseils de retraite et de prévoyance aux collaborateurs, signaler le nouvel ordre des bénéficiaires du pilier 3a."
+   ],
+   "_src": "805d53d7a866"
+  },
+  "grenzgaenger-frankreich": {
+   "title": "Frontaliers de France : les jours de télétravail et les données salariales doivent être annoncés",
+   "seo_title": "Frontaliers de France : annonce des jours de télétravail",
+   "teaser": "Dès 2027, les employeurs annoncent aux administrations fiscales cantonales les jours de télétravail et les données salariales des collaborateurs domiciliés en France ; l'échange automatique de données salariales avec la France démarre le 1er janvier 2027. Les seuils déterminants sont de 40 % du temps de travail pour l'impôt et de 49,9 % pour les assurances sociales. La première transmission pour l'année 2026 a lieu début 2027, dans le canton de Vaud d'ici au 28 février 2027.",
+   "summary": "Dès 2027, les employeurs annoncent aux administrations fiscales cantonales les jours de télétravail et les données salariales des collaborateurs domiciliés en France ; l'échange automatique de données salariales avec la France démarre le 1er janvier 2027. Les seuils déterminants sont de 40 % du temps de travail pour l'impôt et de 49,9 % pour les assurances sociales. La première transmission pour l'année 2026 a lieu début 2027, dans le canton de Vaud d'ici au 28 février 2027.",
+   "takeaways": [
+    "Saisir dès maintenant sans lacune les jours de télétravail 2026 des frontaliers français et clarifier le délai d'annonce de son propre canton."
+   ],
+   "_src": "d7e8fff17bdf"
+  },
+  "gav-mindestlohn-referendum": {
+   "title": "Primauté des CCT étendues sur les salaires minimaux cantonaux : le référendum a abouti",
+   "seo_title": "Primauté des CCT sur le salaire minimum : référendum abouti",
+   "teaser": "La loi qui donnerait la primauté aux CCT déclarées de force obligatoire sur les salaires minimaux cantonaux n'entre pour l'instant pas en vigueur, car le référendum a abouti. Jusqu'à la votation populaire, le droit actuel s'applique.",
+   "summary": "La loi qui donnerait la primauté aux CCT déclarées de force obligatoire sur les salaires minimaux cantonaux n'entre pour l'instant pas en vigueur, car le référendum a abouti. Jusqu'à la votation populaire, le droit actuel s'applique.",
+   "takeaways": [
+    "Dans les cantons dotés d'un salaire minimum, continuer à respecter le salaire minimum cantonal, même si une CCT prévoit des salaires inférieurs."
+   ],
+   "_src": "a4d9a44f49e2"
+  },
+  "abgangsentschaedigung-bund": {
+   "title": "Indemnités de départ largement interdites pour les cadres supérieurs de la Confédération",
+   "seo_title": "Indemnités de départ des cadres fédéraux largement interdites",
+   "teaser": "Le 2 octobre 2026, le Parlement a décidé d'interdire largement les indemnités de départ pour les cadres supérieurs de la Confédération et des entreprises proches de la Confédération.",
+   "summary": "Le 2 octobre 2026, le Parlement a décidé d'interdire largement les indemnités de départ pour les cadres supérieurs de la Confédération et des entreprises proches de la Confédération.",
+   "takeaways": [
+    "Pertinent pour les entreprises proches de la Confédération : vérifier les contrats de cadres et les conventions de départ au regard de la nouvelle réglementation."
+   ],
+   "_src": "5e5076e5a010"
+  },
+  "ahv-renten-2027": {
+   "title": "Les rentes AVS/AI augmentent d'environ 1,59 %, le taux de cotisation reste à 10,6 %",
+   "seo_title": "Rentes AVS 2027 : +1,59 %, taux de cotisation 10,6 %",
+   "teaser": "Le Conseil fédéral augmente les rentes au 1er janvier 2027 : la rente minimale passe à CHF 1'280, la rente maximale à CHF 2'560 par mois. Le taux de cotisation AVS/AI/APG reste à 10,6 % (5,3 % chacun pour l'employeur et le salarié). La 13e rente AVS sera versée pour la première fois en décembre 2026.",
+   "summary": "Le Conseil fédéral augmente les rentes au 1er janvier 2027 : la rente minimale passe à CHF 1'280, la rente maximale à CHF 2'560 par mois. Le taux de cotisation AVS/AI/APG reste à 10,6 % (5,3 % chacun pour l'employeur et le salarié). La 13e rente AVS sera versée pour la première fois en décembre 2026.",
+   "takeaways": [
+    "Comptabilité salariale : les taux de cotisation restent les mêmes, mais les montants-limites LPP qui en dépendent et les maxima 3a changent (voir chiffres clés)."
+   ],
+   "_src": "500028d50e1f"
+  },
+  "bvg-mindestzins": {
+   "title": "Le taux d'intérêt minimal LPP passe à 2 %",
+   "teaser": "Dès janvier 2027, le Conseil fédéral relève le taux d'intérêt minimal dans le régime obligatoire LPP de 1,25 % à 2 %. Il va ainsi au-delà de la recommandation de 1,75 % de la Commission LPP.",
+   "summary": "Dès janvier 2027, le Conseil fédéral relève le taux d'intérêt minimal dans le régime obligatoire LPP de 1,25 % à 2 %. Il va ainsi au-delà de la recommandation de 1,75 % de la Commission LPP.",
+   "takeaways": [
+    "Clarifier avec la caisse de pension l'effet du taux minimal plus élevé sur la rémunération et le financement, et informer les collaborateurs."
+   ],
+   "_src": "86c0e177b616"
+  },
+  "bvg-grenzbetraege": {
+   "title": "Nouveaux montants-limites LPP et maxima 3a dès 2027",
+   "teaser": "Avec la hausse des rentes, les valeurs LPP augmentent : seuil d'entrée CHF 23'040, déduction de coordination CHF 26'880, montant-limite supérieur CHF 92'160, salaire coordonné maximal CHF 65'280, salaire coordonné minimal CHF 3'840. La déduction maximale 3a s'élève à CHF 7'373 avec et à CHF 36'864 sans caisse de pension.",
+   "summary": "Avec la hausse des rentes, les valeurs LPP augmentent : seuil d'entrée CHF 23'040, déduction de coordination CHF 26'880, montant-limite supérieur CHF 92'160, salaire coordonné maximal CHF 65'280, salaire coordonné minimal CHF 3'840. La déduction maximale 3a s'élève à CHF 7'373 avec et à CHF 36'864 sans caisse de pension.",
+   "takeaways": [
+    "Vérifier au 1.1.2027 l'assujettissement LPP des collaborateurs à temps partiel dont le salaire est proche du seuil d'entrée."
+   ],
+   "_src": "817bd4effff3"
+  },
+  "kurzarbeit-2027": {
+   "title": "Chômage partiel : la tolérance pour l'horaire mobile disparaît, la durée d'indemnisation prolongée prend fin",
+   "seo_title": "Chômage partiel 2027 : fin de la tolérance pour l'horaire mobile",
+   "teaser": "Dès 2027, la tolérance de 20 heures de solde positif d'horaire mobile disparaît ; les soldes positifs doivent être réduits avant la perception. La durée maximale d'indemnisation prolongée à 24 mois s'applique jusqu'au 31 janvier 2027 ; du 1er février au 31 juillet 2027, au maximum 18 mois s'appliquent selon la décision du Conseil fédéral du 18 décembre 2026. Dès 2028, une part plus élevée de l'employeur pour le délai d'attente (3 jours au lieu de 1) est prévue ; la consultation suivra au printemps 2027.",
+   "summary": "Dès 2027, la tolérance de 20 heures de solde positif d'horaire mobile disparaît ; les soldes positifs doivent être réduits avant la perception. La durée maximale d'indemnisation prolongée à 24 mois s'applique jusqu'au 31 janvier 2027 ; du 1er février au 31 juillet 2027, au maximum 18 mois s'appliquent selon la décision du Conseil fédéral du 18 décembre 2026. Dès 2028, une part plus élevée de l'employeur pour le délai d'attente (3 jours au lieu de 1) est prévue ; la consultation suivra au printemps 2027.",
+   "takeaways": [
+    "Entreprises en chômage partiel ou sur le point d'y recourir : faire réduire dès maintenant les soldes d'horaire mobile et replanifier la durée d'indemnisation dès février 2027."
+   ],
+   "_src": "601a237dc220"
+  },
+  "mindestloehne-2027": {
+   "title": "Salaires minimaux cantonaux 2027",
+   "teaser": "Genève : CHF 24.73 de l'heure. Bâle-Ville : CHF 22.50 (jusqu'ici 22.20), le salaire minimum doit être atteint chaque mois, un 13e salaire ne compense pas. Neuchâtel : CHF 21.52 (jusqu'ici 21.35). Jura : CHF 21.40 (inchangé). Tessin : selon la branche CHF 20.50 à 21.00. Ville de Lucerne : CHF 23.00 (jusqu'ici 22.75). En Valais, l'initiative sur le salaire minimum a été rejetée le 29 novembre 2026.",
+   "summary": "Genève : CHF 24.73 de l'heure. Bâle-Ville : CHF 22.50 (jusqu'ici 22.20), le salaire minimum doit être atteint chaque mois, un 13e salaire ne compense pas. Neuchâtel : CHF 21.52 (jusqu'ici 21.35). Jura : CHF 21.40 (inchangé). Tessin : selon la branche CHF 20.50 à 21.00. Ville de Lucerne : CHF 23.00 (jusqu'ici 22.75). En Valais, l'initiative sur le salaire minimum a été rejetée le 29 novembre 2026.",
+   "takeaways": [
+    "Vérifier au 1.1.2027 les salaires horaires des collaborateurs dans ces cantons par rapport aux nouveaux minima."
+   ],
+   "_src": "b291d2b5ab78"
+  },
+  "familienzulagen-2027": {
+   "title": "Allocations familiales : les montants minimaux fédéraux restent inchangés",
+   "teaser": "Au niveau fédéral, il n'y a pas de hausse en 2027 : allocation pour enfant d'au moins CHF 215, allocation de formation professionnelle d'au moins CHF 268. Une initiative parlementaire pour CHF 250 et 300 est pendante ; les cantons peuvent prévoir des montants plus élevés.",
+   "summary": "Au niveau fédéral, il n'y a pas de hausse en 2027 : allocation pour enfant d'au moins CHF 215, allocation de formation professionnelle d'au moins CHF 268. Une initiative parlementaire pour CHF 250 et 300 est pendante ; les cantons peuvent prévoir des montants plus élevés.",
+   "takeaways": [
+    "Contrôler les taux cantonaux de la caisse d'allocations familiales pour 2027."
+   ],
+   "_src": "6531996bae69"
+  },
+  "referenzalter-frauen": {
+   "title": "Âge de référence des femmes : classe 1963 à 64 ans et 9 mois",
+   "seo_title": "Âge de référence des femmes : classe 1963 à 64 ans et 9 mois",
+   "teaser": "Depuis 2025, l'âge de référence des femmes augmente par paliers de trois mois par classe d'âge jusqu'à 65 ans. Classe 1962 : 64 ans et 6 mois, classe 1963 : 64 ans et 9 mois, dès la classe 1964 : 65 ans. En 2027, les femmes nées au second semestre 1962 ainsi que de janvier à mars 1963 atteignent l'âge de référence.",
+   "summary": "Depuis 2025, l'âge de référence des femmes augmente par paliers de trois mois par classe d'âge jusqu'à 65 ans. Classe 1962 : 64 ans et 6 mois, classe 1963 : 64 ans et 9 mois, dès la classe 1964 : 65 ans. En 2027, les femmes nées au second semestre 1962 ainsi que de janvier à mars 1963 atteignent l'âge de référence.",
+   "takeaways": [
+    "Aligner la planification des départs à la retraite et les fins de contrat automatiques dans les règlements sur l'âge de référence échelonné."
+   ],
+   "_src": "887b26fde304"
+  },
+  "stellenmeldepflicht-2027": {
+   "title": "Obligation d'annoncer les postes vacants 2027 : désormais aussi le commerce de détail",
+   "teaser": "Selon la liste provisoire, environ 14,7 % des personnes actives relèvent en 2027 de genres de professions soumis à l'obligation d'annoncer (2026 : 10,8 %). S'y ajoutent notamment le commerce de détail, le personnel de sécurité, les barmaids et barmen, les spécialistes de la planification stratégique ainsi que la réalisation et la production. Le DEFR a confirmé la liste sans changement le 2 décembre 2026 (voir article de suivi).",
+   "summary": "Selon la liste provisoire, environ 14,7 % des personnes actives relèvent en 2027 de genres de professions soumis à l'obligation d'annoncer (2026 : 10,8 %). S'y ajoutent notamment le commerce de détail, le personnel de sécurité, les barmaids et barmen, les spécialistes de la planification stratégique ainsi que la réalisation et la production. Le DEFR a confirmé la liste sans changement le 2 décembre 2026 (voir article de suivi).",
+   "takeaways": [
+    "Dès janvier 2027, vérifier les postes vacants avec le Check-Up sur travail.swiss ; ne mettre au concours publiquement les postes soumis à l'obligation d'annoncer qu'après le délai d'interdiction de cinq jours."
+   ],
+   "_src": "00f10f75f008"
+  },
+  "kontingente-2027": {
+   "title": "Contingents pour les États tiers 2027 : article préalable (entre-temps décidé)",
+   "seo_title": "Contingents États tiers 2027 : article préalable de novembre",
+   "teaser": "Complément : le Conseil fédéral a décidé le 25 novembre 2026 et a laissé les contingents pour 2027 inchangés. Les chiffres actuels figurent dans l'article « Contingents pour les États tiers 2027 inchangés ». Cet article préalable du 22 novembre reste en ligne à titre d'archive.",
+   "summary": "Complément : le Conseil fédéral a décidé le 25 novembre 2026 et a laissé les contingents pour 2027 inchangés. Les chiffres actuels figurent dans l'article « Contingents pour les États tiers 2027 inchangés ». Cet article préalable du 22 novembre reste en ligne à titre d'archive. État de l'article préalable : en 2026, 8'500 autorisations s'appliquaient aux États tiers, 3'500 au Royaume-Uni ainsi que 3'000 autorisations L et 500 autorisations B pour les prestataires de services UE/AELE de plus de 120 jours.",
+   "takeaways": [
+    "Déposer tôt auprès de l'office cantonal des migrations les recrutements prévus d'États tiers pour début 2027."
+   ],
+   "_src": "fd4b56b4ae04"
   }
  },
  "termine": {

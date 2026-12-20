@@ -24,6 +24,24 @@ URL:https://hr-radar.ch/artikel/abstimmung-ahv-mwst-29-november.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-argv2-32c@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Start-up : nouvelles dérogations aux durées du travail et du repo
+ s dès le 1er décembre 2026
+DESCRIPTION:Par une révision de l'OLT 2\, le Conseil fédéral a mis en œ
+ uvre l'initiative parlementaire 16.442. Les dérogations aux prescriptions
+  générales sur la durée du travail et du repos ne s'appliquent que si l
+ es conditions suivantes sont réunies cumulativement : des compétences sp
+ écifiques\, une grande autonomie\, une participation au capital via un pl
+ an de participation des collaborateurs et le travail dans des projets spé
+ cifiques et limités dans le temps.\n\nhttps://hr-radar.ch/artikel/argv2-3
+ 2c.html
+URL:https://hr-radar.ch/artikel/argv2-32c.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-eu-plattformrichtlinie-2-dezember-2026@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20261202
@@ -182,6 +200,25 @@ URL:https://hr-radar.ch/artikel/lohnausweis-2027-wegleitung-naturalgeschenk
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-kurzarbeit-2027@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Chômage partiel : la tolérance pour l'horaire mobile disparaît\,
+  la durée d'indemnisation prolongée prend fin
+DESCRIPTION:Dès 2027\, la tolérance de 20 heures de solde positif d'horai
+ re mobile disparaît \; les soldes positifs doivent être réduits avant l
+ a perception. La durée maximale d'indemnisation prolongée à 24 mois s'a
+ pplique jusqu'au 31 janvier 2027 \; du 1er février au 31 juillet 2027\, a
+ u maximum 18 mois s'appliquent selon la décision du Conseil fédéral du 
+ 18 décembre 2026. Dès 2028\, une part plus élevée de l'employeur pour 
+ le délai d'attente (3 jours au lieu de 1) est prévue \; la consultation 
+ suivra au printemps 2027.\n\nhttps://hr-radar.ch/artikel/kurzarbeit-2027.h
+ tml
+URL:https://hr-radar.ch/artikel/kurzarbeit-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-drittstaatenkontingente-2027-unveraendert@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -207,6 +244,24 @@ SUMMARY:Entrée en vigueur de la nouvelle ordonnance sur les emballages \;
  autres obligations échelonnées jusqu'en 2032
 DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-grenzgaenger-frankreich@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Frontaliers de France : les jours de télétravail et les données 
+ salariales doivent être annoncés
+DESCRIPTION:Dès 2027\, les employeurs annoncent aux administrations fiscal
+ es cantonales les jours de télétravail et les données salariales des co
+ llaborateurs domiciliés en France \; l'échange automatique de données s
+ alariales avec la France démarre le 1er janvier 2027. Les seuils détermi
+ nants sont de 40 % du temps de travail pour l'impôt et de 49\,9 % pour le
+ s assurances sociales. La première transmission pour l'année 2026 a lieu
+  début 2027\, dans le canton de Vaud d'ici au 28 février 2027.\n\nhttps:
+ //hr-radar.ch/artikel/grenzgaenger-frankreich.html
+URL:https://hr-radar.ch/artikel/grenzgaenger-frankreich.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -275,6 +330,35 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-bvg-mindestzins@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Le taux d'intérêt minimal LPP passe à 2 %
+DESCRIPTION:Dès janvier 2027\, le Conseil fédéral relève le taux d'int
+ érêt minimal dans le régime obligatoire LPP de 1\,25 % à 2 %. Il va ai
+ nsi au-delà de la recommandation de 1\,75 % de la Commission LPP.\n\nhttp
+ s://hr-radar.ch/artikel/bvg-mindestzins.html
+URL:https://hr-radar.ch/artikel/bvg-mindestzins.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-ahv-renten-2027@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Les rentes AVS/AI augmentent d'environ 1\,59 %\, le taux de cotisat
+ ion reste à 10\,6 %
+DESCRIPTION:Le Conseil fédéral augmente les rentes au 1er janvier 2027 : 
+ la rente minimale passe à CHF 1'280\, la rente maximale à CHF 2'560 par 
+ mois. Le taux de cotisation AVS/AI/APG reste à 10\,6 % (5\,3 % chacun pou
+ r l'employeur et le salarié). La 13e rente AVS sera versée pour la premi
+ ère fois en décembre 2026.\n\nhttps://hr-radar.ch/artikel/ahv-renten-202
+ 7.html
+URL:https://hr-radar.ch/artikel/ahv-renten-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-rechtsaenderungen-2027-unternehmen-1-januar-ueberblick@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -292,6 +376,20 @@ URL:https://hr-radar.ch/artikel/rechtsaenderungen-2027-unternehmen-1-januar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-patentrecht-2027@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Nouveau droit des brevets dès le 1er janvier 2027 : chaque demande
+  fait l'objet d'une recherche
+DESCRIPTION:Dès janvier\, l'IPI examine l'état de la technique pour chaqu
+ e demande de brevet\, sur demande aussi de manière complète selon les st
+ andards internationaux. Ce que les PME et les inventeurs devraient savoir 
+ avant l'échéance.\n\nhttps://hr-radar.ch/artikel/patentrecht-2027.html
+URL:https://hr-radar.ch/artikel/patentrecht-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-1ec0e83cde3f9e0d@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -301,6 +399,21 @@ SUMMARY:Nouveau guide du certificat de salaire : pour les cadeaux en nature
   l'année fiscale 2027)
 DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-bvg-grenzbetraege@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Nouveaux montants-limites LPP et maxima 3a dès 2027
+DESCRIPTION:Avec la hausse des rentes\, les valeurs LPP augmentent : seuil 
+ d'entrée CHF 23'040\, déduction de coordination CHF 26'880\, montant-lim
+ ite supérieur CHF 92'160\, salaire coordonné maximal CHF 65'280\, salair
+ e coordonné minimal CHF 3'840. La déduction maximale 3a s'élève à CHF
+  7'373 avec et à CHF 36'864 sans caisse de pension.\n\nhttps://hr-radar.c
+ h/artikel/bvg-grenzbetraege.html
+URL:https://hr-radar.ch/artikel/bvg-grenzbetraege.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -340,6 +453,24 @@ SUMMARY:Nouvelles valeurs AVS/LPP\, taux d'intérêt minimal LPP 2 %\, supp
  l
 DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-stellenmeldepflicht-2027@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Obligation d'annoncer les postes vacants 2027 : désormais aussi le
+  commerce de détail
+DESCRIPTION:Selon la liste provisoire\, environ 14\,7 % des personnes activ
+ es relèvent en 2027 de genres de professions soumis à l'obligation d'ann
+ oncer (2026 : 10\,8 %). S'y ajoutent notamment le commerce de détail\, le
+  personnel de sécurité\, les barmaids et barmen\, les spécialistes de l
+ a planification stratégique ainsi que la réalisation et la production. L
+ e DEFR a confirmé la liste sans changement le 2 décembre 2026 (voir arti
+ cle de suivi).\n\nhttps://hr-radar.ch/artikel/stellenmeldepflicht-2027.htm
+ l
+URL:https://hr-radar.ch/artikel/stellenmeldepflicht-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -400,6 +531,21 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-transparenzregister-fristen-2027@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Registre de transparence : pour de nombreuses SA\, le délai d'anno
+ nce expire le 1er janvier 2027
+DESCRIPTION:Depuis le 1er octobre 2026\, la nouvelle loi sur la transparenc
+ e s'applique. Les sociétés existantes doivent annoncer leurs ayants droi
+ t économiques de manière échelonnée jusqu'en avril 2027\, une SA soumi
+ se au contrôle ordinaire déjà dans cinq semaines.\n\nhttps://hr-radar.c
+ h/artikel/transparenzregister-fristen-2027.html
+URL:https://hr-radar.ch/artikel/transparenzregister-fristen-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-transparenzregister-konzernstrukturen@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -444,6 +590,22 @@ DESCRIPTION:Le Valais n'introduit pas de salaire minimum cantonal. En même
  mande et à Zurich doivent maintenant observer.\n\nhttps://hr-radar.ch/art
  ikel/mindestlohn-wallis-nein-zuerich-2027.html
 URL:https://hr-radar.ch/artikel/mindestlohn-wallis-nein-zuerich-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-mindestloehne-2027@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Salaires minimaux cantonaux 2027
+DESCRIPTION:Genève : CHF 24.73 de l'heure. Bâle-Ville : CHF 22.50 (jusqu'
+ ici 22.20)\, le salaire minimum doit être atteint chaque mois\, un 13e sa
+ laire ne compense pas. Neuchâtel : CHF 21.52 (jusqu'ici 21.35). Jura : CH
+ F 21.40 (inchangé). Tessin : selon la branche CHF 20.50 à 21.00. Ville d
+ e Lucerne : CHF 23.00 (jusqu'ici 22.75). En Valais\, l'initiative sur le s
+ alaire minimum a été rejetée le 29 novembre 2026.\n\nhttps://hr-radar.c
+ h/artikel/mindestloehne-2027.html
+URL:https://hr-radar.ch/artikel/mindestloehne-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -622,6 +784,22 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-bvv-anpassungen@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Pilier 3a : plus de flexibilité pour les bénéficiaires dès le 1
+ er juin 2027
+DESCRIPTION:Le Conseil fédéral a adapté l'OPP 3 et plusieurs ordonnances
+  LPP. Dès juin 2027\, les assurés pourront désigner de manière plus fl
+ exible les bénéficiaires de leurs prestations 3a. L'OPP 2 est coordonné
+ e avec la 13e rente de vieillesse AVS\, et les institutions de prévoyance
+  obtiennent un accès à des liquidités à court terme pour les risques d
+ e change.\n\nhttps://hr-radar.ch/artikel/bvv-anpassungen.html
+URL:https://hr-radar.ch/artikel/bvv-anpassungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-f419636a026368c6@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270701
@@ -640,6 +818,24 @@ SUMMARY:Indemnités journalières maladie : les entreprises déjà non assu
  rées au 1.1.2027 peuvent demander une attribution
 DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-eo-angleichung@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Les prestations APG pour les parents seront harmonisées au 1er jui
+ llet 2027
+DESCRIPTION:Le Parlement a adopté une révision de la loi sur les allocati
+ ons pour perte de gain qui uniformise les prestations pour les différents
+  groupes d'ayants droit. Les mères\, les pères\, l'épouse de la mère\,
+  les parents adoptifs ainsi que les parents d'enfants gravement atteints d
+ ans leur santé recevront désormais aussi des prestations accessoires des
+  APG comme les allocations pour enfants et pour frais d'exploitation\, que
+  seules les personnes faisant du service recevaient jusqu'ici.\n\nhttps://
+ hr-radar.ch/artikel/eo-angleichung.html
+URL:https://hr-radar.ch/artikel/eo-angleichung.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
