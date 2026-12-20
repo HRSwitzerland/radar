@@ -18,14 +18,14 @@ SPEC = {
     "articles": ("articles.json", "articles", "id", ["title", "seo_title", "teaser", "summary", "takeaways", "sections"], "published"),
     "themen": ("themen.json", "themen", "slug", ["title", "short", "seo_title", "kicker", "description", "intro", "sections", "checklist", "compare", "faq"], None),
     "urteile": ("urteile.json", "items", "az", None, None),
-    "praxisfragen": ("praxisfragen.json", "fragen", "slug", None, None),
+    "praxisfragen": ("praxisfragen.json", "fragen", "id", None, "date"),
     "weeks": ("articles.json", "weeks", "id", None, "id"),
     "newsletters": ("articles.json", "newsletters", "id", ["label", "title", "intro"], "date"),
 }
 TARGET = {"articles": ("articles.json", "articles"), "themen": ("themen.json", "themen"),
           "urteile": ("urteile.json", "items"), "praxisfragen": ("praxisfragen.json", "fragen"),
           "weeks": ("articles.json", "weeks"), "newsletters": ("articles.json", "newsletters")}
-SKIP = {"id", "slug", "az", "category", "date", "published", "effective", "stand", "match", "refs", "sources", "see_also", "tags", "pdf", "tools", "vorlage", "url", "u", "th", "img", "lead", "top", "articles", "label_short"}
+SKIP = {"id", "slug", "az", "category", "date", "published", "effective", "stand", "match", "refs", "sources", "see_also", "tags", "pdf", "tools", "vorlage", "url", "u", "th", "img", "lead", "top", "articles", "label_short", "herkunft", "themen"}
 
 
 def src_hash(kind, x):

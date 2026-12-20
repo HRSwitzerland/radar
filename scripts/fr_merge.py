@@ -39,7 +39,7 @@ def save(p, d):
 
 LINKS = {"a", "th", "u", "url", "id", "slug", "az", "href"}
 SRC = {"articles": ("articles.json", "articles", "id"), "themen": ("themen.json", "themen", "slug"),
-       "urteile": ("urteile.json", "items", "az"), "praxisfragen": ("praxisfragen.json", "fragen", "slug"),
+       "urteile": ("urteile.json", "items", "az"), "praxisfragen": ("praxisfragen.json", "fragen", "id"),
        "weeks": ("articles.json", "weeks", "id"), "newsletters": ("articles.json", "newsletters", "id")}
 
 
