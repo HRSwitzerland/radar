@@ -546,6 +546,117 @@
     }
    ],
    "_src": "f53171df0964"
+  },
+  "4a-193-2026-arbeitsunfall-haftung-arbeitgeber-kontrolle": {
+   "title": "TF 4A_193/2026 : accident du travail, l'employeur ne doit pas surveiller chaque intervention",
+   "seo_title": "TF 4A_193/2026 : responsabilité de l'employeur en cas d'accident",
+   "teaser": "Un monteur expérimenté fait une chute en abattant un arbre et est depuis lors en incapacité de travail. Son action contre l'employeur échoue devant le Tribunal fédéral, bien que l'entreprise l'ait insuffisamment contrôlé. Les cours documentés et la question de savoir si un contrôle aurait évité l'accident ont été déterminants.",
+   "summary": "Le 12 octobre 2026, le Tribunal fédéral a définitivement rejeté l'action d'un employé gravement accidenté contre son employeur. En 2017, l'homme ne s'était assuré qu'avec une corde au lieu de deux lors de l'élagage d'un arbre et avait sectionné la corde par inadvertance avec la tronçonneuse. L'employeur doit une surveillance minimale, mais pas étroite. Un contrôle par sondage n'aurait évité l'accident que s'il avait eu lieu précisément ce jour-là ; le lien entre le manquement et l'accident faisait donc défaut.",
+   "takeaways": [
+    "Documenter sans lacune les cours de sécurité : date, durée, contenu, participants et rafraîchissements. Conserver longtemps ces preuves, car les procès après des accidents graves peuvent durer de nombreuses années.",
+    "Prévoir des contrôles réguliers par sondage sur place et les consigner brièvement (date, lieu, travail observé, défauts, mesures). Sans aucun contrôle, l'employeur viole son obligation.",
+    "Si les règles de protection sont violées à répétition, intervenir immédiatement, reformer et avertir. Qui tolère les infractions augmente nettement son risque de responsabilité.",
+    "Tenir à jour descriptions de poste et contrats : dans le cas jugé, le contrat avait 16 ans, et la description de poste datait d'après l'accident."
+   ],
+   "sections": [
+    {
+     "h": "Le cas : une corde au lieu de deux",
+     "p": "L'employé travaillait depuis 1999 pour l'entreprise ou ses devancières et était spécialisé dans les lignes aériennes. Le 23 novembre 2017, il sciait un arbre à proximité de lignes électriques. Il a alors sectionné avec la tronçonneuse son unique corde d'assurage et a chuté. Il a subi de très graves blessures à la tête et est depuis lors incapable de travailler et de discernement. Une double assurance était prescrite ; selon les tribunaux, une seconde corde aurait très vraisemblablement empêché la chute. Devant le tribunal, il réclamait notamment une indemnité pour tort moral de CHF 121'440 ainsi que la réparation de frais de ménage et de soins. Jusqu'au bout, les procédures ont porté uniquement sur la question de savoir si l'employeur était responsable."
+    },
+    {
+     "h": "Formation et équipement étaient en ordre",
+     "p": "L'employeur doit protéger la santé de son personnel et prendre les mesures nécessaires et raisonnablement exigibles (art. 328 al. 2 CO, art. 82 LAA). Cela comprend l'instruction lors de l'engagement et lors de changements importants ; elle doit être répétée si nécessaire (art. 6 OPA). Ici, l'entreprise a pu prouver plusieurs cours, notamment cinq jours de tronçonneuse en 2006, cinq jours de travail en hauteur en 2014 et un rafraîchissement en 2016. L'année de l'accident, l'homme avait même donné lui-même un exposé sur l'équipement de protection. Qu'il connaissait la règle des deux cordes ressortait aussi de son propre mémoire : il y était question d'avoir oublié la seconde corde. Selon le tribunal, les directives n'exigent pas une nouvelle instruction avant chaque intervention. La corde était également conforme au feuillet d'information de la Suva ; celui-ci ne prescrit pas de protection absolue contre les coupures."
+    },
+    {
+     "h": "Trop peu contrôlé, mais pas de responsabilité",
+     "p": "La surveillance était le point délicat pour l'entreprise. Le Tribunal cantonal des Grisons avait déjà constaté en 2024 qu'elle avait violé son obligation de surveillance. Mais qui demande des dommages-intérêts doit aussi démontrer qu'avec un comportement correct, l'accident ne se serait, selon une vraisemblance prépondérante, pas produit. C'est là qu'a échoué l'action : l'homme respectait d'ordinaire les règles de sécurité, la corde manquante était une exception. Un contrôle n'aurait donc aidé que s'il avait eu lieu exactement le jour de l'accident. La loi n'exige pas de surveiller étroitement chaque intervention. Le Tribunal fédéral a rejeté le recours et mis à la charge du demandeur CHF 15'500 de frais judiciaires et CHF 17'500 de dépens."
+    },
+    {
+     "h": "Pas un blanc-seing pour les employeurs",
+     "p": "L'arrêt dépend fortement du cas d'espèce. Si l'homme avait régulièrement ignoré les règles, un contrôle par sondage l'aurait peut-être révélé, et le lien de causalité aurait pu être apprécié différemment. Il en va de même pour les collaborateurs nouveaux, mal formés ou temporaires, pour lesquels l'instruction et la surveillance devraient être examinées plus sévèrement. Indépendamment d'une action, les violations des prescriptions de sécurité peuvent en outre avoir des conséquences auprès de la Suva, des autorités ou en droit pénal. Pour l'entreprise, la procédure a duré près de neuf ans de l'accident à l'arrêt. Le fait qu'elle ait pu produire des cours et leurs contenus sur plus de dix ans a été central."
+    }
+   ],
+   "_src": "55f467c11466"
+  },
+  "kuendigung-schlechte-leistung-arbeitgeber": {
+   "title": "Licenciement pour mauvaises prestations : ce que les employeurs peuvent faire et comment procéder correctement",
+   "seo_title": "Licenciement pour mauvaises prestations : guide pour employeurs",
+   "teaser": "Les entretiens annuels révèlent qui ne répond pas aux attentes. Le droit suisse laisse ici une grande marge de manœuvre aux employeurs : des prestations faibles constituent un motif de licenciement admissible, et un avertissement n'est pas une condition légale. Cela devient coûteux en cas de licenciement immédiat, de retenues salariales unilatérales et de collaborateurs âgés de longue date.",
+   "summary": "Dans le secteur privé, qui travaille mal peut être licencié de manière ordinaire ; le Code des obligations ne connaît pas d'obligation générale d'avertir ou d'entendre (TF 4A_44/2021). En revanche, des prestations insuffisantes ne suffisent en règle générale pas pour un licenciement immédiat. Le salaire ne peut pas non plus être simplement réduit parce que la qualité n'est pas au rendez-vous. La voie la plus sûre consiste à fixer des objectifs clairs, à accorder une période probatoire avec menace de licenciement et à tout consigner.",
+   "takeaways": [
+    "Des prestations faibles sont un motif admissible de licenciement ordinaire. Le CO n'exige pas d'avertissement, mais c'est la protection la moins coûteuse.",
+    "Rédiger honnêtement les évaluations annuelles : une bonne note de janvier est difficile à contester en mai.",
+    "Fixer par écrit une période probatoire, avec des objectifs mesurables, une menace de licenciement et la réserve de pouvoir licencier plus tôt.",
+    "Avec les collaborateurs âgés comptant de nombreuses années de service, toujours rechercher le dialogue, examiner des alternatives et documenter une dernière chance.",
+    "Pas de retenues salariales ni de licenciement immédiat pour de simples mauvaises prestations. Bonus, changement de fonction ou licenciement ordinaire sont les bons instruments.",
+    "Le motif du licenciement, le dossier personnel et le certificat de travail doivent raconter la même histoire."
+   ],
+   "sections": [
+    {
+     "h": "Situation de départ : la diligence est due, pas le succès",
+     "p": "En décembre et janvier, de nombreuses entreprises évaluent les prestations de leurs collaborateurs. Pour la plupart, il s'agit d'objectifs et de développement, pour certains de savoir si cela peut continuer ainsi. Souvent, cette question est reportée trop longtemps : le supérieur est agacé depuis des mois, mais l'évaluation indique malgré tout « répond aux exigences ». Qui veut licencier plus tard a alors en main un document qui dit le contraire. S'y ajoute que de nombreux guides proviennent d'Allemagne, où s'applique la loi sur la protection contre le licenciement et où un avertissement formel est en règle générale nécessaire. En Suisse, la situation juridique est nettement plus favorable aux employeurs. Le point de départ est l'obligation de travailler : les collaborateurs doivent exécuter avec soin le travail qui leur est confié (art. 321a al. 1 CO) et observer les instructions selon les règles de la bonne foi (art. 321d CO). L'employeur peut donc définir quoi, comment et avec quelle qualité travailler, fixer des objectifs et contrôler les résultats. Les employés ne doivent en revanche pas un résultat déterminé. La diligence exigible se détermine selon chaque rapport de travail, notamment selon le niveau de formation et les aptitudes que l'employeur connaissait ou aurait dû connaître (art. 321e al. 2 CO). D'une spécialiste expérimentée avec un salaire correspondant, il peut donc attendre davantage que d'une débutante."
+    },
+    {
+     "h": "Licenciement ordinaire : admissible, même sans avertissement",
+     "p": "Dans le secteur privé, la liberté de résiliation s'applique. Un contrat de durée indéterminée peut être résilié sans motif particulier en respectant le délai ; seul un motif ou un procédé abusif donne droit à une indemnité de six mois de salaire au plus (art. 336 et 336a CO). Des prestations faibles ne sont pas un tel motif. Dans l'arrêt 4A_44/2021 du 2 juin 2021, le Tribunal fédéral a retenu que le Code des obligations ne connaît pas d'obligation d'entendre ou d'avertir l'autre partie avant un licenciement. Dans cette ligne, le Tribunal du travail de Zurich a rejeté le 8 janvier 2026 l'action d'un travailleur temporaire (AH250092, première instance). Il voyait dans le licenciement une mesure de représailles pour avoir signalé un incident dans l'entreprise locataire de services ; selon le tribunal, la bailleuse de services n'en savait rien. Elle a en revanche pu se référer à un procès-verbal d'entretien signé par lui avec des objectifs, qui constatait des prestations en baisse et l'absence de progrès. Le motif abusif doit en principe être prouvé par la personne licenciée. Il en va autrement dans la fonction publique. À la Confédération, un licenciement ordinaire nécessite des motifs objectivement suffisants, par exemple des manquements dans les prestations ou le comportement, et en règle générale un avertissement préalable (art. 10 al. 3 LPers). Les cantons et les communes ont leurs propres règles, et une convention collective de travail ou le propre règlement du personnel peut aussi prescrire des étapes supplémentaires."
+    },
+    {
+     "h": "Où s'arrête la liberté : collaborateurs âgés et maladie",
+     "p": "Avec les collaborateurs âgés comptant de nombreuses années de service, les tribunaux exigent davantage d'égards. Dans l'affaire 4A_384/2014 du 12 novembre 2014, une entreprise a licencié un key account manager de 59 ans. Les manquements étaient réels, et l'employeuse avait entrepris beaucoup pour l'aider. Mais elle ne lui avait jamais dit clairement que son poste était en jeu et ne lui avait pas accordé de dernière chance. Cela lui a coûté deux mois de salaire. Avec l'arrêt 4A_44/2021, le Tribunal fédéral a relativisé cette pratique : ce sont l'ensemble des circonstances qui sont déterminantes, pas l'âge seul. Avec les collaborateurs âgés de longue date, une dernière chance avec délai et menace de licenciement fait néanmoins partie de la manière sûre de procéder. La seconde limite est la maladie. Pendant une incapacité de travail, après le temps d'essai, le licenciement est interdit pendant 30 jours la première année de service, 90 jours de la deuxième à la cinquième et 180 jours dès la sixième, et il est donc nul (art. 336c CO). Si quelqu'un se déclare malade après un entretien critique, la procédure est interrompue, mais pas terminée : après le retour ou l'expiration de la période de protection, l'employeur peut reprendre là où il s'est arrêté. Ce qui compte alors, c'est que les manquements aient été consignés avant l'annonce de maladie. Plus de détails dans l'article « Malade et licencié : comment les RH gèrent en toute sécurité les périodes de protection, les certificats médicaux et les risques de représailles »."
+    },
+    {
+     "h": "Le licenciement immédiat n'est en règle générale pas possible",
+     "p": "Un licenciement immédiat suppose un manquement particulièrement grave, ou un manquement moins grave répété malgré un avertissement (art. 337 CO). Dans l'ATF 127 III 351, le Tribunal fédéral n'a en principe pas admis le reproche d'avoir freiné sa production comme motif de renvoi immédiat et a renvoyé à sa pratique antérieure (ATF 97 II 142) ; le renvoi n'y a été confirmé que parce que l'homme avait gravement menacé un collègue. De petits retards auraient dû se répéter après un avertissement. La différence entre ne pas pouvoir et ne pas vouloir est décisive : qui ignore obstinément des instructions malgré un avertissement clair viole ses obligations ; qui est dépassé est licencié de manière ordinaire. Si le licenciement immédiat est injustifié, l'employeur doit le salaire jusqu'à l'échéance du délai ordinaire et en outre généralement une indemnité allant jusqu'à six mois de salaire (art. 337c CO)."
+    },
+    {
+     "h": "Réduire le salaire ? Seulement avec une modification du contrat",
+     "p": "Qui travaille a droit au salaire convenu, même si le résultat déçoit. Le 9 juin 2026, le Tribunal du travail de Dielsdorf a alloué à un collaborateur des soins le salaire retenu pendant trois mois (AH260006). Des rapports lacunaires et la crainte que l'assurance réclame de l'argent ne justifiaient pas un arrêt du salaire. Trois autres voies restent ouvertes à l'employeur. Premièrement, les dommages-intérêts : les collaborateurs répondent du dommage causé intentionnellement ou par négligence (art. 321e CO). Le dommage doit être chiffré et prouvé, et l'employeur ne peut le compenser qu'avec la part saisissable du salaire, sauf si le dommage a été causé intentionnellement (art. 323b al. 2 CO). Deuxièmement, le salaire variable : une véritable gratification peut être plus basse en cas de prestations faibles ou, en l'absence de droit, être entièrement supprimée. Troisièmement, l'adaptation de la fonction et du salaire, d'un commun accord ou par congé-modification. Elle nécessite un motif objectif et ne prend effet qu'après l'expiration du délai de congé. Qui menace de licencier pour imposer une baisse de salaire immédiate agit de manière abusive (ATF 123 III 246)."
+    },
+    {
+     "h": "La période probatoire : facultative, mais la meilleure assurance",
+     "p": "Même si la loi ne l'exige pas, une période probatoire, souvent appelée Performance Improvement Plan, vaut la peine. Dans le meilleur des cas, les prestations s'améliorent, dans l'autre le motif du licenciement repose sur une base solide. En 2020, le Tribunal supérieur de Zurich a confirmé le licenciement d'un enseignant d'école professionnelle dont les manquements ont persisté après la période probatoire fixée (LA190012 ; engagement de droit privé avec renvois au droit cantonal du personnel). Il n'existe pas de durée légale ; selon la tâche, un à trois mois sont généralement judicieux. La formulation est décisive. L'employeur devrait se réserver expressément de licencier aussi avant l'échéance et ne promettre aucune poursuite de l'emploi. Dans l'affaire 4A_189/2023 du 4 octobre 2023, une entreprise a licencié une collaboratrice après un avertissement, sans qu'un nouvel incident se soit produit. Le Tribunal fédéral a jugé la démarche discutable, mais pas abusive. Il ne faut pas s'y fier : un comportement contradictoire peut rendre un licenciement abusif."
+    },
+    {
+     "h": "Erreurs typiques",
+     "p": "L'évaluation annuelle est enjolivée pour éviter un conflit. La critique reste générale (« montrer plus d'engagement »), sans exemples, objectif ni échéance. Les conséquences ne sont pas énoncées, de sorte que la personne ne mesure pas la gravité de la situation. L'entreprise ne réagit qu'après une annonce de maladie ou une plainte, et le licenciement a alors l'air de représailles. La motivation indique « réorganisation » alors qu'il s'agit des prestations : cela affaiblit la crédibilité devant le tribunal. Et le certificat final contient un éloge qui ne correspond pas au motif du licenciement. Le certificat doit être bienveillant, mais avant tout véridique ; les manquements importants et établis doivent y figurer."
+    },
+    {
+     "h": "Procédure en sept étapes",
+     "p": "1. Utiliser le temps d'essai : aborder tôt les doutes sur l'aptitude et, en cas de doute, licencier avec le délai court, en règle générale de sept jours. 2. Clarifier la cause : manque-t-il la compétence, la volonté, ou l'initiation et les moyens de travail ? Un avertissement ne remédie pas à un manque de connaissances ; une formation, une autre tâche ou la séparation aident ici. 3. Mener l'entretien : citer trois à cinq exemples concrets datés et laisser la personne prendre position. 4. Fixer des objectifs : mesurables, atteignables, avec délai, entretiens intermédiaires et le soutien nécessaire. 5. Annoncer les conséquences : consigner par écrit qu'en cas d'amélioration insuffisante le licenciement suivra et qu'un licenciement anticipé reste réservé ; faire confirmer la réception. 6. Évaluer et décider : à l'échéance, un oui ou un non clair, sans prolongation tacite. 7. Vérifier avant le licenciement : période de protection, âge et années de service, plaintes en cours, CCT et règlement. Ensuite licencier dans les délais et, sur demande, motiver par écrit et conformément à la vérité (art. 335 al. 2 CO)."
+    }
+   ],
+   "_src": "dccbf22102fb"
+  },
+  "obergericht-zh-ra260009-lohnforderung-substanziierung": {
+   "title": "Prétention salariale en justice : 2'000 pages de pièces ne suffisent pas (Tribunal supérieur ZH RA260009)",
+   "seo_title": "Prétention salariale : 2'000 pages ne suffisent pas (RA260009)",
+   "teaser": "Un ouvrier du bâtiment réclamait des indemnités de repas de midi pour 581 jours de travail et a produit environ 2'000 pages de documents. Le Tribunal supérieur de Zurich le déboute, car il n'a pas expliqué pour quels jours le droit existait et pourquoi. Ce que les employeurs en retiennent pour les actions en paiement de salaire et leur propre documentation.",
+   "summary": "Qui réclame en justice des éléments de salaire pour de nombreux jours isolés doit exposer pour chaque jour, ou pour des groupes clairement délimités de jours similaires, pourquoi le droit existe. Une pile d'annexes ne remplace pas cette explication, pas même dans la procédure simplifiée pour les valeurs litigieuses modestes. C'est ce qu'a décidé le Tribunal supérieur de Zurich le 27 juillet 2026. Pour les employeurs, c'est une ligne de défense importante, mais pas une raison de décompter les indemnités de manière peu claire.",
+   "takeaways": [
+    "En cas de prétentions groupées après le départ (indemnités, frais, heures supplémentaires), exiger d'abord un relevé par jour, lieu et motif avant de négocier ou de payer.",
+    "En procédure, contester tôt et concrètement : indiquer quelles indications manquent, au lieu de seulement rejeter la prétention en bloc.",
+    "Faire figurer séparément les indemnités dans le décompte de salaire. Si un forfait couvre plusieurs droits, cela doit figurer dans le contrat ou le règlement des frais, en accord avec la CCT.",
+    "Consigner pour chaque chantier ou lieu d'intervention si une restauration est disponible et quelle indemnité s'applique. Et vérifier la prescription : dans le cas jugé, les indemnités jusqu'à mi-novembre 2019 n'étaient plus exigibles."
+   ],
+   "sections": [
+    {
+     "h": "Le cas : CHF 16 par jour, 581 jours",
+     "p": "Un collaborateur d'une entreprise de construction a travaillé de 2018 à 2024 à plein temps sur des chantiers changeants. Pour chaque journée complète de travail, il avait droit à CHF 16 d'indemnité de repas de midi, pour autant que les conditions de la Convention nationale du secteur principal de la construction soient remplies. Est notamment déterminant si l'entreprise offre une restauration et si la personne peut rentrer chez elle à midi. Après son départ, il a réclamé CHF 9'296, d'abord sans avocat. Le Tribunal du travail d'Andelfingen a rejeté l'action en décembre 2025. Devant le Tribunal supérieur, il ne réclamait plus que CHF 5'968, une partie de la prétention étant prescrite, et a de nouveau succombé."
+    },
+    {
+     "h": "Les annexes ne remplacent pas une explication",
+     "p": "L'homme avait déposé un tableau structuré par mois et environ 2'000 pages de rapports de travail et de décomptes de salaire. Cela ne suffisait pas : le tribunal n'a pas à reconstituer lui-même les faits à partir d'une montagne de dossiers. Le demandeur aurait dû exposer pour chaque jour qu'il n'y avait pas de restauration en entreprise et que les autres conditions étaient remplies. On peut regrouper des jours similaires, mais seulement s'il est clair quelle affirmation vaut pour quels jours. Pour des chantiers avec des temps de trajet différents, cette attribution faisait défaut. Que l'effort soit important et la valeur litigieuse faible n'y change rien."
+    },
+    {
+     "h": "La maxime inquisitoire sociale a ses limites",
+     "p": "Dans les procédures de droit du travail jusqu'à CHF 30'000, le tribunal établit les faits d'office (art. 247 al. 2 CPC) et aide les profanes par des questions. La première instance l'avait fait : elle a signalé les lacunes et fixé des délais supplémentaires. Mais le tribunal n'a pas à rechercher les faits, et les exigences de motivation sont les mêmes qu'en procédure ordinaire. Les obligations de documentation de l'employeur n'ont pas non plus aidé le demandeur. La question des preuves ne se pose que lorsque la prétention est suffisamment motivée. Le fait qu'une indemnité n'ait pas été payée pourrait en outre être démontré sans autre au moyen des décomptes de salaire."
+    },
+    {
+     "h": "Ce que cela signifie pour les employeurs",
+     "p": "Pour la défense, ce qui compte, c'est l'objection précoce et concrète. L'entreprise défenderesse avait expressément fait valoir que la prétention était insuffisamment motivée. Elle aurait aussi soutenu que l'indemnité était couverte par un forfait de déplacement ; le tribunal n'a pas eu à trancher ce point. Il ne faut pas s'y fier. Avec une liste propre, par exemple « chantier A, 12 mars au 30 avril, pas de cantine, retour à midi impossible », le cas aurait pu se terminer autrement. Il n'y a pas eu de frais judiciaires dans cette procédure, et aucuns dépens n'ont été alloués. L'entreprise supporte donc ses propres frais même en cas de victoire."
+    }
+   ],
+   "_src": "5eb3ff27fd6a"
   }
  },
  "termine": {
