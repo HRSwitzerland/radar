@@ -315,6 +315,22 @@ URL:https://hr-radar.ch/artikel/stellenmeldepflicht-2027-definitive-liste.h
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-unternehmensabgabe-radio-tv-2027-schwelle@hr-radar.ch
+DTSTAMP:20261219T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Redevance radio-TV des entreprises 2027 : le seuil passe à 1\,2 mi
+ llion de chiffre d'affaires
+DESCRIPTION:Dès le 1er janvier 2027\, les entreprises dont le chiffre d'af
+ faires est inférieur à 1\,2 million de francs ne paient plus de redevanc
+ e radio-TV. Plus de 60'000 entreprises ne recevront plus de facture\, un n
+ ouveau tarif est prévu pour 2028.\n\nhttps://hr-radar.ch/artikel/unterneh
+ mensabgabe-radio-tv-2027-schwelle.html
+URL:https://hr-radar.ch/artikel/unternehmensabgabe-radio-tv-2027-schwelle.h
+ tml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-4b10e18f12587ef4@hr-radar.ch
 DTSTAMP:20261219T060000Z
 DTSTART;VALUE=DATE:20270101

@@ -2431,6 +2431,99 @@
     }
    ],
    "_src": "e28e597bde49"
+  },
+  "4a-333-2025-gewerkschaft-sozialpartner-loyalitaet": {
+   "title": "TF 4A_333/2025 : un syndicat ne peut pas être exclu durablement de la table des négociations de la CCT",
+   "seo_title": "TF 4A_333/2025 : syndicat et négociations de la CCT",
+   "teaser": "Une entreprise genevoise du secteur aérien ne voulait plus reconnaître un syndicat comme partenaire social en raison d'un comportement fautif antérieur. Le Tribunal fédéral précise : la déloyauté passée est un indice, mais pas un motif d'exclusion à vie.",
+   "summary": "Dans l'arrêt 4A_333/2025 du 24 juillet 2026 (publié fin novembre), le Tribunal fédéral confirme qu'un employeur doit admettre un syndicat aux négociations de la CCT s'il est apte à conclure des conventions, compétent, suffisamment représentatif et loyal. La loyauté est présumée ; l'employeur doit prouver qu'il existe des doutes sérieux. Un comportement déloyal antérieur peut être pris en compte, mais peut être compensé par un comportement constructif ultérieur. Le recours de l'employeur a été rejeté.",
+   "takeaways": [
+    "Ne pas exclure un syndicat des négociations de la CCT uniquement en raison de conflits passés ; le fardeau de la preuve du manque de loyauté incombe à l'employeur.",
+    "Documenter de manière objective et rapide les incidents indiquant une déloyauté actuelle (p. ex. ultimatums, violations de la paix du travail) et les faire évaluer juridiquement avant une exclusion.",
+    "Lors de l'examen, tenir compte aussi des évolutions positives récentes, par exemple des reconnaissances par d'autres employeurs ou des accords conclus.",
+    "En cas d'arrêts de travail, coordonner étroitement la communication et d'éventuelles sanctions avec un conseil juridique, car la licéité de la grève comme le partenariat social ultérieur sont en jeu."
+   ],
+   "sections": [
+    {
+     "h": "Le cas : litige sur le temps d'habillage et bref arrêt de travail",
+     "p": "Une entreprise du secteur aérien à Genève dotée d'une CCT d'entreprise est entrée en conflit avec un syndicat, notamment sur la question de savoir si le temps nécessaire pour enfiler les vêtements de protection compte comme temps de travail et doit être rémunéré rétroactivement. En juillet 2022 a eu lieu un bref arrêt de travail que l'employeur a considéré comme une violation de la CCT. Il a ensuite remis en question le statut de partenaire social du syndicat et l'a exclu fin 2022 des négociations sur une nouvelle CCT. Sur la base de mesures provisionnelles, le syndicat a néanmoins participé aux négociations, qui ont abouti en octobre 2023 à un accord global ; il n'a pas été autorisé à signer. Les juridictions genevoises du travail ont donné raison au syndicat en deux instances."
+    },
+    {
+     "h": "Quatre conditions, et la loyauté est présumée",
+     "p": "Selon la jurisprudence (notamment ATF 140 I 257), un syndicat a le droit d'être admis aux négociations collectives si quatre conditions cumulatives sont remplies : aptitude à conclure des conventions, compétence à raison du lieu et de la matière, représentativité suffisante et comportement loyal. Dans les rapports de travail de droit privé, le droit se fonde sur la protection de la personnalité (art. 28 CC), dont bénéficient aussi les personnes morales. Dans le cas concret, seule la loyauté était litigieuse. Le Tribunal fédéral retient qu'elle est en principe présumée et que l'employeur doit prouver les circonstances permettant sérieusement de conclure à une déloyauté future."
+    },
+    {
+     "h": "Le passé compte, mais pas éternellement",
+     "p": "L'employeur invoquait un arrêt antérieur (2C_868/2021), dans lequel le Tribunal fédéral avait confirmé le refus d'un autre employeur genevois de reconnaître le même syndicat, notamment en raison de condamnations pénales de responsables syndicaux et de leur comportement lors de négociations. Il n'en découle pas une exclusion durable, a maintenant jugé le Tribunal fédéral : un comportement fautif antérieur est un élément de l'appréciation globale, pas une présomption irréfragable. C'est le comportement global jusqu'à la décision qui est déterminant. Ici, le fait que le syndicat avait entre-temps conclu des accords avec d'autres employeurs et avait été reconnu comme partenaire social par deux autres entreprises a pesé. Le fait qu'il ait obtenu l'accès aux négociations par voie judiciaire n'est pas considéré comme déloyal."
+    },
+    {
+     "h": "Mise en perspective pour les employeurs soumis à une CCT",
+     "p": "L'arrêt concerne surtout les entreprises avec une CCT d'entreprise ou d'association et plusieurs syndicats dans l'entreprise. Il restreint la marge de manœuvre pour tenir un syndicat dérangeant à l'écart des négociations en invoquant des conflits antérieurs. Il s'inscrit dans une évolution dans laquelle la Cour européenne des droits de l'homme souligne aussi la liberté syndicale ; en novembre, elle a condamné la Suisse dans une affaire de grève neuchâteloise (voir notre article du 22 novembre). En même temps, l'arrêt confirme qu'une déloyauté réelle et actuelle peut toujours être un motif d'exclusion ; l'employeur doit toutefois la prouver concrètement."
+    }
+   ],
+   "_src": "cf48820acb2d"
+  },
+  "8c-731-2024-kurzarbeit-familienunternehmen": {
+   "title": "TF 8C_731/2024 : réduction de l'horaire de travail dans l'entreprise familiale, la vente à la fille ne suffit pas",
+   "seo_title": "TF 8C_731/2024 : réduction de l'horaire dans l'entreprise familiale",
+   "teaser": "Un propriétaire d'entreprise a vendu ses parts à une société de sa fille et s'est ensuite fait verser à nouveau des indemnités en cas de réduction de l'horaire de travail comme employé. Le Tribunal fédéral confirme la restitution de plus de 92'000 francs.",
+   "summary": "Les personnes occupant une position assimilable à celle d'un employeur et leurs conjoints travaillant dans l'entreprise n'ont pas droit à l'indemnité en cas de réduction de l'horaire de travail (art. 31 al. 3 let. c LACI). Dans l'arrêt 8C_731/2024 du 5 novembre 2026, le Tribunal fédéral retient qu'une vente formelle des parts de l'entreprise au sein de la famille ne supprime pas automatiquement cette exclusion si l'ancien propriétaire peut de fait continuer à exercer une influence. La caisse de chômage pouvait réclamer environ CHF 92'945. Pour les PME et les entreprises familiales, c'est un signal d'alarme, précisément maintenant que davantage d'entreprises demandent à nouveau la réduction de l'horaire de travail.",
+   "takeaways": [
+    "Avant chaque préavis, vérifier si des associés, des membres de la direction ou du conseil d'administration et leurs conjoints travaillant dans l'entreprise figurent sur la liste ; ils sont en principe exclus du droit.",
+    "Lors de successions au sein de la famille, documenter que l'ancien propriétaire n'a plus de pouvoir de décision (registre du commerce, droits de signature, organigramme, niveau de salaire).",
+    "Classer rapidement et sans modification les paiements de salaire et les rapports de temps de travail ; des rapports adaptés après coup affaiblissent considérablement la position lors d'un contrôle.",
+    "Des restitutions sont possibles même des années après le versement ; conserver les documents relatifs à la réduction de l'horaire de travail au moins jusqu'à l'expiration des délais de restitution."
+   ],
+   "sections": [
+    {
+     "h": "Le cas : transmission de l'entreprise en pleine pandémie",
+     "p": "Une Sàrl a perçu au printemps 2020 des indemnités en cas de réduction de l'horaire de travail pour son gérant et associé ainsi que pour son épouse travaillant dans l'entreprise. Cette exception pour les personnes occupant une position assimilable à celle d'un employeur n'était valable que temporairement et a pris fin le 1er juin 2020. En octobre 2020, l'associé a vendu toutes les parts à une Sàrl appartenant à sa fille et dirigée par elle ; elle a aussi repris la gérance. Dès novembre 2020, les deux parents travaillaient comme employés à 100 % chacun, et l'entreprise a de nouveau demandé des indemnités en cas de réduction de l'horaire de travail pour décembre 2020 à octobre 2021. Après un contrôle, la caisse de chômage a réclamé en 2023 environ CHF 92'945."
+    },
+    {
+     "h": "Ce que le Tribunal fédéral a décidé",
+     "p": "Comme le Tribunal des assurances sociales du canton de Zurich auparavant, le Tribunal fédéral confirme la restitution et rejette le recours en procédure simplifiée. Ce qui est décisif n'est pas qu'un abus concret soit prouvé, mais qu'une personne puisse déterminer ou influencer de manière déterminante les décisions de l'employeur. L'instance précédente avait apprécié à cet égard toute une série d'indices : étroite imbrication familiale et commerciale, domicile et siège commun, salaires élevés malgré des difficultés financières, hausse de salaire après la perte de la fonction dirigeante, absence de justificatifs des paiements de salaire effectifs et rapports de temps de travail adaptés après coup. Le Tribunal fédéral précise que la parenté seule (sauf pour les conjoints) ne fonde pas une exclusion, mais peut être prise en compte pour la question de l'influence effective."
+    },
+    {
+     "h": "Restitution même des années plus tard",
+     "p": "La restitution se fonde sur l'art. 95 LACI en relation avec l'art. 25 LPGA. Le versement initial étant manifestement erroné, la caisse pouvait revenir sur sa décision (reconsidération selon l'art. 53 LPGA), et la restitution est intervenue à temps selon le tribunal. Les questions de bonne foi ou de situation difficile n'ont pas leur place dans cette procédure, mais dans une éventuelle demande de remise séparée. En outre, l'entreprise n'avait pas fourni pour la période dès juin 2021 les chiffres d'affaires exigés pour des pertes supérieures à 50 %. Le cas montre que les caisses examinent les décomptes de réduction de l'horaire de travail même longtemps après le versement."
+    },
+    {
+     "h": "Pourquoi cela compte au-delà de la pandémie",
+     "p": "La réduction de l'horaire de travail est à nouveau un sujet dans l'industrie, et la durée maximale prolongée de perception prend fin fin janvier 2027 ; dès 2027, la tolérance pour l'horaire variable disparaît en outre (voir notre article sur la réduction de l'horaire de travail 2027). Précisément dans les entreprises familiales et les petites entreprises, les propriétaires, conjoints et enfants travaillent souvent ensemble. Qui donne un préavis de réduction de l'horaire de travail doit donc distinguer proprement qui a droit et qui non. Les restructurations comme les ventes de parts ou les changements de gérance ne créent un nouveau droit que si l'influence est aussi effectivement abandonnée."
+    }
+   ],
+   "_src": "29501fa32e33"
+  },
+  "unternehmensabgabe-radio-tv-2027-schwelle": {
+   "title": "Redevance radio-TV des entreprises 2027 : le seuil passe à 1,2 million de chiffre d'affaires",
+   "seo_title": "Redevance radio-TV des entreprises 2027 : seuil de 1,2 mio",
+   "teaser": "Dès le 1er janvier 2027, les entreprises dont le chiffre d'affaires est inférieur à 1,2 million de francs ne paient plus de redevance radio-TV. Plus de 60'000 entreprises ne recevront plus de facture, un nouveau tarif est prévu pour 2028.",
+   "summary": "Le 1er décembre, l'AFC a confirmé que le seuil de chiffre d'affaires pour la redevance radio-télévision des entreprises passe au 1er janvier 2027 de CHF 500'000 à CHF 1,2 million. Les deux échelons tarifaires les plus bas disparaissent, il en reste 16 ; plus de 60'000 entreprises ne recevront plus de facture dès la période de redevance 2027. Dès 2028, le Conseil fédéral veut en outre introduire un tarif progressif avec 60 échelons de chiffre d'affaires, après que le Tribunal fédéral a jugé le tarif actuel contraire à l'égalité de traitement.",
+   "takeaways": [
+    "Comparer le chiffre d'affaires total 2026 (chiffre 200 du décompte TVA, au niveau mondial) avec le nouveau seuil de CHF 1,2 million et adapter les budgets 2027 en conséquence.",
+    "Dans les groupes, vérifier si un groupe d'entreprises pour la redevance existe ou serait judicieux, car c'est alors le chiffre d'affaires du groupe qui compte et non celui de chaque société.",
+    "Les grandes entreprises (dès environ CHF 111 millions de chiffre d'affaires) devraient suivre la décision du Conseil fédéral sur le tarif 2028 et s'attendre à des redevances plus élevées.",
+    "Vérifier que les factures 2027 de l'AFC correspondent au bon échelon tarifaire ; en cas de classement erroné, réagir à temps."
+   ],
+   "sections": [
+    {
+     "h": "Ce qui change au 1er janvier 2027",
+     "p": "Sont aujourd'hui assujetties à la redevance toutes les entreprises assujetties à la TVA ayant leur siège, leur domicile ou un établissement stable en Suisse dont le chiffre d'affaires total mondial atteint au moins CHF 500'000. Dès la période de redevance 2027, ce seuil s'élève à CHF 1,2 million. En même temps, l'AFC supprime les deux échelons tarifaires les plus bas, le système tarifaire ne comprend alors plus que 16 échelons au lieu de 18. Selon l'AFC, plus de 60'000 entreprises ne recevront ainsi plus de facture. L'autorité met en œuvre une décision du Conseil fédéral qui faisait partie de son contre-projet à l'initiative « 200 francs, ça suffit », rejetée en mars 2026."
+    },
+    {
+     "h": "Quel chiffre d'affaires compte",
+     "p": "Ce n'est pas le chiffre d'affaires imposable qui est déterminant, mais le chiffre d'affaires total selon le chiffre 200 du décompte TVA, déduction faite des diminutions de la contre-prestation. En font aussi partie les exportations, les prestations à l'étranger, les opérations exclues du champ de l'impôt, les valeurs transférées en procédure de déclaration et les ventes d'immeubles. Une entreprise avec un faible chiffre d'affaires en Suisse, mais beaucoup d'affaires à l'exportation, peut donc toujours dépasser le seuil. La base est chaque fois le chiffre d'affaires de l'année précédente ; une inscription n'est pas nécessaire, l'AFC établit la facture automatiquement. Si une entreprise corrige son chiffre d'affaires, un rappel ou un crédit suit automatiquement."
+    },
+    {
+     "h": "Le remboursement pour les entreprises peu rentables disparaît de fait",
+     "p": "Jusqu'ici, les entreprises ayant un faible bénéfice pouvaient, sous certaines conditions, demander le remboursement de la redevance. Selon l'AFC, cette possibilité disparaît de facto avec le nouveau seuil, car les entreprises concernées ne sont de toute façon plus assujetties. Qui demandait jusqu'ici des remboursements devrait vérifier si son chiffre d'affaires 2026 est inférieur à CHF 1,2 million. Les entreprises sous direction unique peuvent toujours former un groupe d'entreprises pour la redevance ; c'est alors le chiffre d'affaires du groupe qui compte."
+    },
+    {
+     "h": "Perspective : tarif progressif dès 2028",
+     "p": "En novembre 2024, le Tribunal fédéral a jugé que le tarif dégressif actuel viole l'égalité de traitement ; pour la sécurité juridique, il reste en vigueur jusqu'à la prochaine modification de l'ordonnance. Le Conseil fédéral a donc ouvert en juin 2026 une consultation sur un tarif progressif avec 60 échelons de chiffre d'affaires au lieu de 18, qui a duré jusqu'au 27 octobre 2026. Les petites et moyennes entreprises paieraient alors moins, les entreprises dès environ CHF 111 millions de chiffre d'affaires davantage ; les recettes doivent rester à environ CHF 180 millions par an. Le nouveau tarif doit entrer en vigueur le 1er janvier 2028 ; le Conseil fédéral fixera les montants concrets avec la décision définitive."
+    }
+   ],
+   "_src": "f5e2484c838a"
   }
  },
  "termine": {
