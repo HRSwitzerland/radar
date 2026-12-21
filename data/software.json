@@ -816,6 +816,48 @@
     "de",
     "fr"
    ]
+  },
+  {
+   "n": "imc Learning Suite",
+   "v": "imc AG (Scheer IMC), Saarbrücken, mit imc Schweiz",
+   "c": [
+    "lernen"
+   ],
+   "s": [
+    "g"
+   ],
+   "p": "auf Anfrage",
+   "d": "Grosses Unternehmens-LMS mit Autorentools und Content-Produktion, eigene Schweizer Gesellschaft seit 2008 und Schweizer Kunden wie swissstaffing. Eher für grössere Organisationen mit komplexen Schulungsprozessen.",
+   "u": "https://www.scheer-imc.com",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de",
+    "fr",
+    "en"
+   ]
+  },
+  {
+   "n": "TÜV SÜD Akademie Schweiz",
+   "v": "TÜV SÜD Schweiz AG",
+   "c": [
+    "lernen"
+   ],
+   "s": [
+    "k",
+    "m",
+    "g"
+   ],
+   "p": "pro Kurs",
+   "d": "Fertige E-Learnings und Kurse für Mitarbeitende, darunter eigene Kurse zum Schweizer Datenschutzgesetz (DSG und DSV). Schulungen auf Deutsch, Englisch und Französisch, mit Teilnahmebestätigung.",
+   "u": "https://www.tuvsud.com/de-ch/store/akademie-ch",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de",
+    "fr",
+    "en"
+   ]
   }
  ]
 }

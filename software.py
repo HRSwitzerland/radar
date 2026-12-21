@@ -40,7 +40,7 @@ CATS = [
       "Sprachen: Zeugnisse auch auf Französisch, Italienisch oder Englisch?",
       "Datenschutz: Zeugnisse enthalten Beurteilungen, also besonders schützenswerte Personendaten."]),
     ("lernen", "lernplattform", "Schulung und E-Learning", "Lernplattform und E-Learning Schweiz",
-     "Lernplattformen (LMS), Lern-Apps und fertige Online-Kurse, mit denen Sie Mitarbeitende schulen: Onboarding, Pflichtschulungen, Arbeitssicherheit und Weiterbildung.",
+     "Lernplattformen (LMS), Lern-Apps und fertige Online-Kurse, mit denen Sie Mitarbeitende schulen: Onboarding, Pflichtschulungen, Arbeitssicherheit und Weiterbildung. Anbieter aus der Schweiz und aus dem nahen Ausland mit eigenem Schweizer Angebot.",
      ["Ziel zuerst: Geht es um Pflichtschulungen mit Nachweis, um Onboarding oder um freiwillige Weiterbildung? Danach richtet sich, ob ein schlankes Tool reicht oder ein ganzes LMS nötig ist.",
       "Inhalte: Gibt es fertige Kurse für die Schweiz (z.B. Datenschutz nach DSG, Arbeitssicherheit), oder müssen Sie alles selbst erstellen? Ist ein Autorentool dabei?",
       "Nachweis: Lassen sich Teilnahmen, Tests und Zertifikate dokumentieren, etwa für Audits, die Suva oder die Fürsorgepflicht nach Art. 328 OR und Art. 6 ArG?",
