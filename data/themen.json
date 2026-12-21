@@ -126,8 +126,8 @@
             },
             {
               "t": "EU-Maschinenverordnung",
-              "d": "Gilt ab 20. Januar 2027; ohne aktualisiertes Abkommen mit der EU können Zusatzzertifizierungen nötig werden.",
-              "a": "maschinenverordnung-mra-2027"
+              "d": "Gilt ab 20. Januar 2027, gleichzeitig mit der revidierten Schweizer Maschinenverordnung; dank aktualisiertem MRA werden Schweizer Zertifikate in der EU vorerst bis Ende 2028 weiter anerkannt.",
+              "a": "maschinenverordnung-2027-mra-einigung-schweizer-zertifikate"
             }
           ]
         },
@@ -194,7 +194,7 @@
         ]
       },
       "pdf": "assets/downloads/hr-radar-jahreswechsel-checkliste-2027.pdf",
-      "stand": "2026-12-03"
+      "stand": "2026-12-21"
     },
     {
       "slug": "mindestloehne",

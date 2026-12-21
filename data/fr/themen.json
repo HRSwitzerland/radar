@@ -2949,8 +2949,8 @@
       },
       {
        "t": "Règlement européen sur les machines",
-       "d": "S'applique dès le 20 janvier 2027 ; sans accord actualisé avec l'UE, des certifications supplémentaires peuvent être nécessaires.",
-       "a": "maschinenverordnung-mra-2027"
+       "d": "S'applique dès le 20 janvier 2027, en même temps que l'ordonnance suisse révisée sur les machines ; grâce à l'ARM actualisé, les certificats suisses restent reconnus dans l'UE, pour l'instant jusqu'à fin 2028.",
+       "a": "maschinenverordnung-2027-mra-einigung-schweizer-zertifikate"
       }
      ]
     },
@@ -2994,7 +2994,7 @@
      "a": "Seuil d'entrée CHF 23'040, déduction de coordination CHF 26'880, montant limite supérieur CHF 92'160 et taux d'intérêt minimal de 2 %."
     }
    ],
-   "_src": "a0368fa219f5"
+   "_src": "85d8a09c2db7"
   },
   "krankentaggeldversicherung": {
    "title": "Assurance d'indemnités journalières maladie du point de vue de l'employeur : obligations, équivalence et pièges de responsabilité",

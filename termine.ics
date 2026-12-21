@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:a-abstimmung-ahv-mwst-29-november@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:13e rente AVS : dimanche\, le peuple se prononce sur le financement
@@ -25,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-argv2-32c@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Start-up : nouvelles dérogations aux durées du travail et du repo
@@ -43,7 +43,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-eu-plattformrichtlinie-2-dezember-2026@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Directive européenne sur le travail via une plateforme : la préso
@@ -58,7 +58,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-127e3ca655e3fc7a@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Le Conseil national examine le paquet Suisse-UE\, y compris la prot
@@ -70,7 +70,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-9c8dcb08b2596945@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Sanctions contre la Russie : 1'569 nouvelles inscriptions à l'anne
@@ -81,7 +81,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-sanktionen-russland-1569-neue-listungen-dezember-2026@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Sanctions contre la Russie : la Suisse gèle les avoirs de 826 entr
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-6c464daa6be89c81@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Le Conseil national approuve la protection des salaires du paquet S
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-3c587a1eca87e3f0@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Le Conseil national approuve le paquet Suisse-UE (112 contre 81) et
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-8f219b712faa0e35@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Suspension des délais en droit des assurances sociales jusqu'au 2.
@@ -134,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-quellensteuertarife-2027-lohnlauf-januar@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Barèmes de l'impôt à la source 2027 : Zurich et Thurgovie sont l
@@ -151,9 +151,25 @@ URL:https://hr-radar.ch/artikel/quellensteuertarife-2027-lohnlauf-januar.ht
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-quellensteuertarife-2027-alle-kantone-wallis-korrektur@hr-radar.ch
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Barèmes de l'impôt à la source 2027 : les 26 cantons sont là\, 
+ le Valais a corrigé son fichier
+DESCRIPTION:Depuis le 18 décembre\, les barèmes de l'impôt à la source 
+ 2027 sont disponibles pour tous les cantons. Qui a importé tôt les barè
+ mes valaisans sur les salaires doit corriger : le canton a adapté les tau
+ x de plusieurs codes de barème.\n\nhttps://hr-radar.ch/artikel/quellenste
+ uertarife-2027-alle-kantone-wallis-korrektur.html
+URL:https://hr-radar.ch/artikel/quellensteuertarife-2027-alle-kantone-walli
+ s-korrektur.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-gav-zustellung-2027-allgemeinverbindlich-kuriere-lieferdienste@hr-rad
  ar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:CCT Distribution 2027 : salaires minimaux\, enregistrement du temps
@@ -171,7 +187,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-1126e8f5a1541e3d@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:CCT distribution déclarée de force obligatoire : salaires minimum
@@ -183,7 +199,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-lohnausweis-2027-wegleitung-naturalgeschenke@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Certificat de salaire 2027 : pour les cadeaux de plus de CHF 600\, 
@@ -201,7 +217,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-kurzarbeit-2027@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Chômage partiel : la tolérance pour l'horaire mobile disparaît\,
@@ -220,7 +236,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-drittstaatenkontingente-2027-unveraendert@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Contingents pour les États tiers 2027 : le Conseil fédéral maint
@@ -237,7 +253,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-dfc6e0bd40f37167@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Entrée en vigueur de la nouvelle ordonnance sur les emballages \; 
@@ -248,7 +264,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-grenzgaenger-frankreich@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Frontaliers de France : les jours de télétravail et les données 
@@ -266,7 +282,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-grenzgaenger-homeoffice-lohndatenaustausch-2027@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Frontaliers en télétravail : ce que l'échange de données salari
@@ -286,7 +302,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a-streik-swiss-piloten-lohn-kuendigung-was-arbeitgeber-wissen@hr-radar.
  ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Grève possible dès janvier : ce que le conflit autour de la CCT c
@@ -302,7 +318,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-krankentaggeld-2027-freizuegigkeitsabkommen-zuweisung@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Indemnités journalières maladie 2027 : un nouvel accord de libre 
@@ -319,7 +335,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-393f755b66afd9e9@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Indemnités journalières maladie : la convention de libre passage 
@@ -331,7 +347,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-bvg-mindestzins@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Le taux d'intérêt minimal LPP passe à 2 %
@@ -344,7 +360,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-ahv-renten-2027@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Les rentes AVS/AI augmentent d'environ 1\,59 %\, le taux de cotisat
@@ -360,7 +376,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-rechtsaenderungen-2027-unternehmen-1-januar-ueberblick@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Modifications légales 2027 : ce qui s'applique dès le 1er janvier
@@ -377,7 +393,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-patentrecht-2027@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Nouveau droit des brevets dès le 1er janvier 2027 : chaque demande
@@ -391,7 +407,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-1ec0e83cde3f9e0d@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Nouveau guide du certificat de salaire : pour les cadeaux en nature
@@ -403,7 +419,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-bvg-grenzbetraege@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Nouveaux montants-limites LPP et maxima 3a dès 2027
@@ -418,7 +434,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-c72c312eda79d82b@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Nouvelle liste des genres de professions soumis à l'obligation d'a
@@ -429,7 +445,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-verpackungsverordnung-2027@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Nouvelle ordonnance sur les emballages dès 2027 : quelles obligati
@@ -445,7 +461,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-831dc1641ba2686f@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Nouvelles valeurs AVS/LPP\, taux d'intérêt minimal LPP 2 %\, supp
@@ -457,7 +473,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-stellenmeldepflicht-2027@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Obligation d'annoncer les postes vacants 2027 : désormais aussi le
@@ -475,7 +491,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-stellenmeldepflicht-2027-definitive-liste@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Obligation d'annoncer les postes vacants 2027 : la liste est défin
@@ -492,7 +508,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-unternehmensabgabe-radio-tv-2027-schwelle@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Redevance radio-TV des entreprises 2027 : le seuil passe à 1\,2 mi
@@ -508,7 +524,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-4b10e18f12587ef4@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Redevance radio-TV des entreprises : le seuil de chiffre d'affaires
@@ -519,7 +535,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-182b69661a3e33a2@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Registre de transparence : délai d'annonce pour les SA avec contr
@@ -532,7 +548,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-transparenzregister-fristen-2027@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Registre de transparence : pour de nombreuses SA\, le délai d'anno
@@ -547,7 +563,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-transparenzregister-konzernstrukturen@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Registre de transparence dans le groupe : comment le service juridi
@@ -564,7 +580,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-mindestlohn-2027-neuenburg-luzern@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Salaire minimum 2027 : Neuchâtel passe à CHF 21.52\, la ville de 
@@ -579,7 +595,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-mindestlohn-wallis-nein-zuerich-2027@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Salaire minimum : le Valais dit non de justesse\, Zurich démarre e
@@ -594,7 +610,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-mindestloehne-2027@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Salaires minimaux cantonaux 2027
@@ -610,7 +626,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-e5aeb618037366be@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Ville de Zurich : entrée en vigueur de l'ordonnance sur le salaire
@@ -621,7 +637,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-krypto-informationsaustausch-2027-estv-wegleitung-firmen@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Échange de renseignements sur les cryptoactifs 2027 : ce que les p
@@ -638,20 +654,20 @@ URL:https://hr-radar.ch/artikel/krypto-informationsaustausch-2027-estv-wegl
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:t-d97a64bdac0f92f4@hr-radar.ch
-DTSTAMP:20261220T060000Z
+UID:t-a1f6858d1c7c9e91@hr-radar.ch
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:Le règlement européen sur les machines (UE) 2023/1230 s'applique 
- \; sans mise à jour de l'ARM\, certification supplémentaire et représen
- tant dans l'UE pour certaines machines
+SUMMARY:Le règlement européen sur les machines et l'ordonnance suisse ré
+ visée sur les machines s'appliquent \; grâce à l'actualisation de l'ARM
+ \, les évaluations de la conformité suisses restent reconnues dans l'UE
 DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-maschinenverordnung-mra-2027@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Nouveau règlement européen sur les machines dès le 20 janvier 20
@@ -665,8 +681,26 @@ URL:https://hr-radar.ch/artikel/maschinenverordnung-mra-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-maschinenverordnung-2027-mra-einigung-schweizer-zertifikate@hr-radar.
+ ch
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Ordonnance sur les machines 2027 : la Suisse et l'UE trouvent un ac
+ cord\, les certificats suisses restent valables
+DESCRIPTION:Un mois avant l'échéance\, l'obstacle pour les exportateurs d
+ e machines est levé : la Suisse et l'UE ont actualisé le chapitre Machin
+ es de l'accord de reconnaissance mutuelle. Aucun représentant dans l'UE n
+ 'est nécessaire\, mais la solution est limitée à fin 2028.\n\nhttps://h
+ r-radar.ch/artikel/maschinenverordnung-2027-mra-einigung-schweizer-zertifi
+ kate.html
+URL:https://hr-radar.ch/artikel/maschinenverordnung-2027-mra-einigung-schwe
+ izer-zertifikate.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-008b0427feb9e7d7@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Fin de la durée de perception prolongée à 24 mois pour le chôma
@@ -677,7 +711,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-kurzarbeit-hoechstbezugsdauer-18-monate-februar-2027@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Chômage partiel 2027 : dès le 1er février\, 18 mois au maximum a
@@ -693,7 +727,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-7f7ea3aed3e5910a@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Registre de transparence : délai d'annonce pour les autres sociét
@@ -704,7 +738,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-b7777c244f7b07fe@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Fin de la consultation sur la réforme de l'intégration AI (notamm
@@ -715,7 +749,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-iv-integrationsreform-lohnbeitraege@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Réforme de l'AI axée sur l'intégration : les cotisations salaria
@@ -731,7 +765,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-d473af8e28d11aa5@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Vaud : délai pour l'annonce des jours de télétravail des frontal
@@ -742,7 +776,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-f62b03a50714e604@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Votation populaire notamment sur la primauté des salaires minimums
@@ -753,7 +787,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-e205a8a22252e5ca@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Registre de transparence : délai d'annonce pour les SA sans contr
@@ -764,7 +798,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-39490c74237c9019@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Registre de transparence : délai d'annonce pour toutes les autres 
@@ -775,7 +809,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-13d61a35b8532800@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:OPP 3 : ordre des bénéficiaires plus flexible pour le pilier 3a
@@ -785,7 +819,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-bvv-anpassungen@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Pilier 3a : plus de flexibilité pour les bénéficiaires dès le 1
@@ -801,7 +835,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-f419636a026368c6@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Harmonisation des prestations APG pour les parents
@@ -811,7 +845,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-a73f25415d181a13@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Indemnités journalières maladie : les entreprises déjà non assu
@@ -822,7 +856,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-eo-angleichung@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Les prestations APG pour les parents seront harmonisées au 1er jui
@@ -840,7 +874,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-433b4d8b28d07951@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:Chômage partiel : fin de la durée maximale temporaire de 18 mois 
@@ -851,7 +885,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-eu-ki-verordnung-schweizer-firmen-hr-recruiting-2027@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271203
 SUMMARY:Règlement européen sur l'IA : ce que les entreprises suisses et l
@@ -868,7 +902,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-3e473584108adc4f@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:Cryptoactifs (CARF) : les autocertifications des clients existants 
@@ -880,7 +914,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-54f450ad5ec509be@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:Ville de Zurich : fin du délai transitoire pour la mise en œuvre 
@@ -891,7 +925,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-2a1343f1bfda1ce2@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:Ville de Saint-Gall : suppression de la part employeur à la prime 
@@ -902,7 +936,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-93ca0a1be29160d3@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20280630
 DTEND;VALUE=DATE:20280701
 SUMMARY:Cryptoactifs (CARF) : première déclaration des prestataires à l'
@@ -913,7 +947,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-ea36371b2923c483@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20281001
 DTEND;VALUE=DATE:20281002
 SUMMARY:Registre de transparence : délai lorsque tous les ayants droit éc
@@ -923,8 +957,19 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:t-613c144f4dae02d9@hr-radar.ch
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20281231
+DTEND;VALUE=DATE:20290101
+SUMMARY:ARM Suisse-UE : fin de l'actualisation limitée dans le temps du ch
+ apitre Machines (réévaluation avec le paquet Suisse-UE)
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-fristenlauf-wochenendzustellung-2029@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20290101
 DTEND;VALUE=DATE:20290102
 SUMMARY:Courrier le samedi dans la boîte aux lettres : dès 2029\, les dé
@@ -939,7 +984,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:t-8268d772e637b7fa@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20290101
 DTEND;VALUE=DATE:20290102
 SUMMARY:Notification le week-end : dans tout le droit fédéral\, les déla
@@ -950,7 +995,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a-fairness-nein-individualbesteuerung-2032-hr@hr-radar.ch
-DTSTAMP:20261220T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20320101
 DTEND;VALUE=DATE:20320102
 SUMMARY:Non à l'initiative « Fairness » : l'imposition individuelle arri

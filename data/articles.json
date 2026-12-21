@@ -12,8 +12,149 @@
     "brevo_list_id_fr": 6,
     "brevo_alert_segment_id_fr": 2
   },
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "articles": [
+    {
+      "id": "quellensteuertarife-2027-alle-kantone-wallis-korrektur",
+      "published": "2026-12-21",
+      "date": "2026-12-18",
+      "category": "lohn",
+      "featured": true,
+      "tags": [
+        "Quellensteuer",
+        "Jahreswechsel",
+        "2027",
+        "Grenzgänger",
+        "Lohnbuchhaltung"
+      ],
+      "title": "Quellensteuertarife 2027: Alle 26 Kantone sind da, Wallis hat seine Tarifdatei korrigiert",
+      "seo_title": "Quellensteuertarife 2027: Alle Kantone da, Wallis korrigiert",
+      "teaser": "Seit dem 18. Dezember stehen die Quellensteuertarife 2027 für alle Kantone bereit. Wer die Walliser Lohntarife schon früh eingespielt hat, muss nachbessern: Der Kanton hat die Steuersätze für mehrere Tarifcodes angepasst.",
+      "summary": "Die ESTV hat am 17. Dezember 2026 die Tarifdateien von Basel-Landschaft und Schwyz aufgeschaltet und am 18. Dezember jene von St. Gallen, jeweils für Löhne und übrige Einkünfte. Damit sind die Quellensteuertarife 2027 aller 26 Kantone verfügbar. Gleichzeitig hat der Kanton Wallis seine Lohntarifdatei korrigiert: Die Steuerprozente der Tarifcodes A, B, C, H, R, S, T und U wurden angepasst. Arbeitgeber mit quellensteuerpflichtigen Mitarbeitenden im Wallis sollten die Datei vor dem Januar-Lohnlauf neu importieren.",
+      "sections": [
+        {
+          "h": "Die letzten drei Kantone sind geliefert",
+          "p": "Die Eidgenössische Steuerverwaltung (ESTV) publiziert die Quellensteuertarife der Kantone als Importdateien für Lohnbuchhaltungs- und ERP-Systeme. Bis zum 16. Dezember 2026 waren 23 Kantone aufgeschaltet, es fehlten Basel-Landschaft, Schwyz und St. Gallen. Am 17. Dezember folgten Basel-Landschaft und Schwyz, am 18. Dezember St. Gallen, jeweils mit Dateien für Löhne und für übrige Einkünfte. Auf der Seite der ESTV für den Import in Lohnbuchhaltungssysteme sind damit die Tarifdateien 2027 aller 26 Kantone abrufbar. Wie bisher prüft die ESTV die Dateien nur formal; für den Inhalt sind die kantonalen Steuerverwaltungen zuständig."
+        },
+        {
+          "h": "Wallis: korrigierte Lohntarife",
+          "p": "Mit der Lieferung vom 17. Dezember hat die ESTV auch eine korrigierte Lohntarifdatei des Kantons Wallis veröffentlicht. Angepasst wurden laut Mitteilung die Steuerprozente der Tarifcodes A, B, C und H sowie R, S, T und U. A, B, C und H sind die Grundtarife für Alleinstehende, für Verheiratete mit einem oder zwei Einkommen und für Alleinstehende mit Kindern; R bis U gelten für Grenzgängerinnen und Grenzgänger aus Italien nach dem neuen Abkommen. Wer die ursprüngliche Walliser Datei aus der ersten Lieferung vom 3. Dezember bereits importiert hat, rechnet damit unter Umständen mit falschen Sätzen. Wie stark die Sätze abweichen, nennt die Mitteilung nicht; Auskunft gibt die kantonale Steuerverwaltung des Wallis."
+        },
+        {
+          "h": "Warum sich ein Kontrollimport lohnt",
+          "p": "Der Arbeitgeber zieht die Quellensteuer als Steuereinzieher vom Lohn ab und haftet für die korrekte Erhebung (Art. 88 DBG). Wird im Januar mit einer veralteten oder fehlerhaften Tarifdatei gerechnet, müssen die Abzüge später korrigiert werden, was Mehraufwand in der Lohnbuchhaltung und Rückfragen von Mitarbeitenden auslöst. Viele Softwareanbieter verteilen die Tarife per Update; ob ein Update schon die korrigierte Walliser Datei enthält, sollte man beim Anbieter oder anhand des Dateistands prüfen. Gerade über die Feiertage, wenn der Januarlohn oft früh vorbereitet wird, ist eine Testabrechnung mit je einem Fall pro Kanton und Tarifcode ein einfacher Kontrollschritt."
+        }
+      ],
+      "takeaways": [
+        "Tarifdateien 2027 für Basel-Landschaft, Schwyz und St. Gallen importieren, falls noch nicht geschehen, und danach für jeden Kanton mit quellensteuerpflichtigen Mitarbeitenden prüfen, ob der Jahrgang 2027 aktiv ist.",
+        "Bei Mitarbeitenden im Wallis die korrigierte Lohntarifdatei vom 17. Dezember 2026 einspielen und mit einer Testabrechnung kontrollieren, ob die neuen Sätze der Codes A, B, C, H und R bis U übernommen wurden.",
+        "Wurde der Januarlohn bereits vorgerechnet, die Quellensteuer der Walliser Fälle vor der Auszahlung nachrechnen und Differenzen korrigieren.",
+        "Fragen zur Tarifanwendung an die kantonale Steuerverwaltung richten; die ESTV prüft die Dateien nur formal."
+      ],
+      "refs": [
+        "Art. 83 ff. DBG",
+        "Art. 88 DBG",
+        "Kreisschreiben ESTV Nr. 45"
+      ],
+      "effective": "2027-01-01",
+      "see_also": [
+        "quellensteuertarife-2027-lohnlauf-januar",
+        "grenzgaenger-homeoffice-lohndatenaustausch-2027",
+        "lohnausweis-2027-wegleitung-naturalgeschenke"
+      ],
+      "sources": [
+        {
+          "label": "ESTV: Quellensteuertarife 2027 für BL und SZ, Korrektur VS (17.12.2026)",
+          "url": "https://www.estv.admin.ch/de/newnsb/2PbH21BXcNZJ"
+        },
+        {
+          "label": "Bundesrat/ESTV: Quellensteuertarife 2027, St. Gallen (18.12.2026)",
+          "url": "https://www.admin.ch/de/newnsb/vRuGuduDIDth"
+        },
+        {
+          "label": "ESTV: Quellensteuertarife für den Import in Lohnbuchhaltungssysteme",
+          "url": "https://www.estv.admin.ch/de/quellensteuertarife-import-in-lohnbuchhaltungssysteme"
+        },
+        {
+          "label": "ESTV: Quellensteuer (Übersicht)",
+          "url": "https://www.estv.admin.ch/de/quellensteuer"
+        },
+        {
+          "label": "ESTV: Aufbau und Recordformate der Quellensteuer-Tarife, gültig ab 1.1.2027 (PDF)",
+          "url": "https://www.estv.admin.ch/dam/de/sd-web/RstQtKFUkAUH/qst-tarife-recordformate-loehne-2027-de.pdf"
+        }
+      ]
+    },
+    {
+      "id": "maschinenverordnung-2027-mra-einigung-schweizer-zertifikate",
+      "published": "2026-12-21",
+      "date": "2026-12-18",
+      "category": "legal",
+      "tags": [
+        "Maschinenverordnung",
+        "MRA",
+        "EU-Recht",
+        "Export",
+        "Produktsicherheit"
+      ],
+      "title": "Maschinenverordnung 2027: Schweiz und EU einigen sich, Schweizer Zertifikate gelten weiter",
+      "seo_title": "Maschinenverordnung 2027: Zertifikate gelten in EU weiter",
+      "teaser": "Einen Monat vor dem Stichtag ist die Hürde für Maschinenexporteure weg: Die Schweiz und die EU haben das Kapitel Maschinen im Abkommen über die gegenseitige Anerkennung aktualisiert. Ein EU-Vertreter ist nicht nötig, die Lösung ist aber bis Ende 2028 befristet.",
+      "summary": "Am 18. Dezember 2026 haben die Schweiz und die EU im Gemischten Ausschuss das Maschinenkapitel des MRA an die neue EU-Maschinenverordnung (EU) 2023/1230 angepasst. Gleichzeitig hat der Bundesrat mitgeteilt, dass die revidierte Schweizer Maschinenverordnung am 20. Januar 2027 in Kraft tritt, am selben Tag, an dem das neue EU-Recht gilt. Eine Konformitätsbewertung in der Schweiz oder in der EU genügt damit weiterhin für beide Märkte, und Schweizer Exporteure müssen keinen Bevollmächtigten in der EU benennen. Die Aktualisierung gilt vorerst bis 31. Dezember 2028.",
+      "sections": [
+        {
+          "h": "Was am 18. Dezember beschlossen wurde",
+          "p": "Der Gemischte Ausschuss zum Abkommen über die gegenseitige Anerkennung von Konformitätsbewertungen (MRA) hat das Kapitel Maschinen aktualisiert. Bisher verwies es auf die alte Maschinenrichtlinie 2006/42/EG, die in der EU ab dem 20. Januar 2027 durch die Verordnung (EU) 2023/1230 abgelöst wird. Ende November hatte das SECO noch gewarnt, ohne Aktualisierung würden für bestimmte Maschinen zusätzliche Zertifizierungen in der EU und ein Vertreter mit Sitz in der EU nötig, weil die EU-Kommission die Anpassung an das Inkrafttreten des Pakets Schweiz-EU knüpfen wollte. Nun liegt eine befristete Lösung vor. Den Entscheid des Gemischten Ausschusses hat das SECO vorerst auf Englisch veröffentlicht, die Fassungen in den Landessprachen sollen folgen."
+        },
+        {
+          "h": "Was das für Exporteure konkret bedeutet",
+          "p": "Zertifikate von akkreditierten, nach dem MRA anerkannten Konformitätsbewertungsstellen werden gegenseitig anerkannt: Eine einzige Bewertung in der Schweiz oder in der EU reicht für den Verkauf in beiden Märkten. Schweizer Hersteller müssen keinen Bevollmächtigten in der EU benennen und dessen Kontaktdaten nicht auf der Maschine angeben. Die Erleichterungen beim Handel mit gebrauchten Maschinen bleiben bestehen, und die Marktüberwachungsbehörden sollen enger zusammenarbeiten. Laut Bundesrat gingen 2025 Maschinen im Wert von rund CHF 10,6 Milliarden in die EU, etwa 53 Prozent aller Schweizer Maschinenexporte. Der Branchenverband Swissmem zeigte sich erleichtert: Ohne Einigung wäre die Branche ab 2027 wie ein Drittstaat behandelt worden, betroffen gewesen wären vor allem Firmen ohne Niederlassung in der EU."
+        },
+        {
+          "h": "Die neuen technischen Anforderungen gelten trotzdem",
+          "p": "Die Einigung löst das Anerkennungsproblem, nicht die Umstellung auf das neue Recht. Die revidierte Maschinenverordnung (MaschV) ist gemäss Bundesrat der EU-Verordnung gleichwertig und berücksichtigt neue Technologien wie maschinelles Lernen und Robotik. Für sechs Maschinenkategorien, etwa abnehmbare Gelenkwellen und Hebebühnen für Fahrzeuge, ist eine Konformitätsbewertung durch eine Drittstelle vorgeschrieben. Massgebend ist der Zeitpunkt des Inverkehrbringens: Maschinen, die ab dem 20. Januar 2027 in der EU auf den Markt kommen, brauchen eine Konformitätserklärung nach neuem Recht. Welche Übergangsbestimmungen die Schweizer Verordnung vorsieht, geht aus der Mitteilung des Bundesrats nicht hervor; Hersteller sollten das im Erlasstext prüfen."
+        },
+        {
+          "h": "Befristet bis Ende 2028",
+          "p": "Die Aktualisierung gilt vorerst bis zum 31. Dezember 2028. Bis dahin wollen die Schweiz und die EU die Lage im Licht der Ratifikation des Pakets Schweiz-EU (Bilaterale III) neu beurteilen. Das Paket sieht vor, EU-Recht im MRA künftig dynamisch zu übernehmen und das Abkommen regelmässig nachzuführen. Der Nationalrat hat dem Paket in der Wintersession zugestimmt, die Differenzbereinigung im Ständerat folgt im Frühjahr 2027. Für die Planung heisst das: Die Erleichterung ist für die nächsten zwei Jahre gesichert, längerfristig hängt sie vom weiteren Weg des Pakets ab."
+        }
+      ],
+      "takeaways": [
+        "Produktion und Vertrieb informieren: Lieferungen in die EU sind ab dem 20. Januar 2027 weiterhin mit einer Schweizer Konformitätsbewertung möglich; vorsorglich eingeleitete EU-Zertifizierungen oder Mandate für einen EU-Bevollmächtigten können überprüft werden.",
+        "Konformitätserklärungen, Betriebsanleitungen und Risikobeurteilungen trotzdem auf das neue Recht umstellen; massgebend ist das Datum des Inverkehrbringens.",
+        "Prüfen, ob eigene Maschinen unter die sechs Kategorien mit Pflicht zur Drittprüfung fallen, und Termine bei der Konformitätsbewertungsstelle frühzeitig planen.",
+        "Die Befristung bis 31. Dezember 2028 in Verträgen mit Händlern und Kunden berücksichtigen, etwa mit einer Anpassungsklausel für den Fall, dass die Anerkennung entfällt."
+      ],
+      "refs": [
+        "MaschV (SR 819.14)",
+        "Verordnung (EU) 2023/1230",
+        "MRA (SR 0.946.526.81)"
+      ],
+      "effective": "2027-01-20",
+      "see_also": [
+        "maschinenverordnung-mra-2027",
+        "rechtsaenderungen-2027-unternehmen-1-januar-ueberblick",
+        "paket-schweiz-eu-nationalrat-ja-arbeitgeber-was-offen-ist"
+      ],
+      "sources": [
+        {
+          "label": "Bundesrat: Inkrafttreten der revidierten Maschinenverordnung und erleichterter Zugang zum EU-Markt, 18.12.2026",
+          "url": "https://www.admin.ch/de/newnsb/iuDswIxO0THw"
+        },
+        {
+          "label": "Cash.ch/AWP: Schweiz und EU einigen sich auf Konformitätsbewertung im Bereich Maschinen, 18.12.2026",
+          "url": "https://www.cash.ch/news/schweiz-und-eu-einigen-sich-auf-konformitatsbewertung-im-bereich-maschinen-994046"
+        },
+        {
+          "label": "SECO: MRA Schweiz-EU (Entscheid des Gemischten Ausschusses)",
+          "url": "https://www.seco.admin.ch/de/mra-schweiz-eu"
+        },
+        {
+          "label": "SECO: Maschinen",
+          "url": "https://www.seco.admin.ch/de/maschinen"
+        }
+      ]
+    },
     {
       "id": "konkurs-arbeitgeber-betriebsuebernahme-arbeitsvertraege-spital-wetzikon",
       "published": "2026-12-20",
@@ -487,7 +628,6 @@
       "published": "2026-12-18",
       "date": "2026-12-16",
       "category": "gesetze",
-      "featured": true,
       "tags": [
         "Paket Schweiz-EU",
         "Lohnschutz",
@@ -583,7 +723,7 @@
         },
         {
           "h": "Patente, Verpackungen und Maschinen",
-          "p": "Das revidierte Patentgesetz und die totalrevidierte Patentverordnung gelten ab 1. Januar 2027. Neu ist für jede Patentanmeldung eine Recherche zum Stand der Technik obligatorisch (CHF 500); Anmelder können weiterhin ein teilgeprüftes Patent wählen oder neu eine Vollprüfung auf Neuheit und erfinderische Tätigkeit beantragen. Die Anmeldegebühr bleibt bei CHF 200, deckt aber neu 15 statt 10 Patentansprüche. Ab Anfang 2027 gilt zudem die neue Verpackungsverordnung, die die Getränkeverpackungsverordnung ersetzt; die Kernpflichten greifen laut Branchenverbänden gestaffelt bis 2032. Exporteure von Maschinen in die EU sollten den 20. Januar 2027 im Blick haben: Dann gilt die EU-Maschinenverordnung, und ohne aktualisiertes Abkommen über technische Handelshemmnisse (MRA) kann es für bestimmte Maschinen zusätzliche Anforderungen in der EU geben."
+          "p": "Das revidierte Patentgesetz und die totalrevidierte Patentverordnung gelten ab 1. Januar 2027. Neu ist für jede Patentanmeldung eine Recherche zum Stand der Technik obligatorisch (CHF 500); Anmelder können weiterhin ein teilgeprüftes Patent wählen oder neu eine Vollprüfung auf Neuheit und erfinderische Tätigkeit beantragen. Die Anmeldegebühr bleibt bei CHF 200, deckt aber neu 15 statt 10 Patentansprüche. Ab Anfang 2027 gilt zudem die neue Verpackungsverordnung, die die Getränkeverpackungsverordnung ersetzt; die Kernpflichten greifen laut Branchenverbänden gestaffelt bis 2032. Exporteure von Maschinen sollten den 20. Januar 2027 im Blick haben: Dann gelten die EU-Maschinenverordnung und die revidierte Schweizer Maschinenverordnung; dank der am 18. Dezember 2026 vereinbarten Aktualisierung des Abkommens über technische Handelshemmnisse (MRA) werden Schweizer Konformitätsbewertungen in der EU vorerst bis Ende 2028 weiter anerkannt."
         },
         {
           "h": "Was 2027 kommt, aber noch ohne Datum",
@@ -636,7 +776,8 @@
           "label": "Bundesrat: Neue Verpackungsverordnung (24.06.2026)",
           "url": "https://www.admin.ch/de/newnsb/eE-NjVjEsGK1BJKzk1ITa"
         }
-      ]
+      ],
+      "updated": "2026-12-21"
     },
     {
       "id": "nachlassstundung-loehne-mitarbeitende-leclanche",
@@ -3452,7 +3593,7 @@
       "title": "Quellensteuertarife 2027: Zürich und Thurgau sind da, drei Kantone fehlen, was HR vor dem Januarlohn tun muss",
       "seo_title": "Quellensteuertarife 2027: Was HR vor dem Januarlohn tun muss",
       "teaser": "Die ESTV hat die Quellensteuertarife 2027 von 23 Kantonen aufgeschaltet, seit dem 16. Dezember auch Zürich und Thurgau. Basel-Landschaft, St. Gallen und Schwyz fehlen noch. Neu sind vier Tarifcodes im Tessin. Eine Checkliste für den ersten Lohnlauf im neuen Jahr.",
-      "summary": "Die Eidgenössische Steuerverwaltung (ESTV) hat die Quellensteuertarife 2027 für Löhne in vier Schritten am 3., 10., 14. und 16. Dezember 2026 für insgesamt 23 Kantone publiziert. Noch nicht gemeldet waren bis dahin Basel-Landschaft, St. Gallen und Schwyz. Ab 1. Januar 2027 gelten im Kanton Tessin die neuen Tarifcodes W, X, Y und Z. Arbeitgeber sollten die Tarifdateien vor dem Januar-Lohnlauf einspielen und die Stammdaten ihrer quellensteuerpflichtigen Mitarbeitenden prüfen.",
+      "summary": "Die Eidgenössische Steuerverwaltung (ESTV) hat die Quellensteuertarife 2027 für Löhne in vier Schritten am 3., 10., 14. und 16. Dezember 2026 für insgesamt 23 Kantone publiziert. Noch nicht gemeldet waren bis dahin Basel-Landschaft, St. Gallen und Schwyz. Ab 1. Januar 2027 gelten im Kanton Tessin die neuen Tarifcodes W, X, Y und Z. Arbeitgeber sollten die Tarifdateien vor dem Januar-Lohnlauf einspielen und die Stammdaten ihrer quellensteuerpflichtigen Mitarbeitenden prüfen. Nachtrag 21.12.2026: Inzwischen sind auch Basel-Landschaft, Schwyz (17. Dezember) und St. Gallen (18. Dezember) aufgeschaltet; der Kanton Wallis hat seine Lohntarifdatei korrigiert.",
       "sections": [
         {
           "h": "Was die ESTV publiziert hat",
@@ -3472,7 +3613,7 @@
         }
       ],
       "takeaways": [
-        "Vor dem Januar-Lohnlauf für jeden Kanton prüfen, ob die Quellensteuertarife 2027 im Lohnsystem aktiv sind; für die noch fehlenden Kantone (BL, SG, SZ) die ESTV-Seite bis Ende Dezember im Auge behalten.",
+        "Vor dem Januar-Lohnlauf für jeden Kanton prüfen, ob die Quellensteuertarife 2027 im Lohnsystem aktiv sind; seit dem 18. Dezember 2026 liegen alle 26 Kantone vor, für das Wallis gilt die korrigierte Datei vom 17. Dezember.",
         "Stammdaten aller quellensteuerpflichtigen Mitarbeitenden aktualisieren (Zivilstand, Kinder, Konfession, Partnereinkommen, Bewilligung, Wohnkanton) und sich Änderungen schriftlich bestätigen lassen.",
         "Bei Mitarbeitenden mit Wohnsitz im Ausland, die im Tessin arbeiten, die neuen Tarifcodes W, X, Y und Z mit dem Softwareanbieter klären.",
         "Bei Unklarheiten zur Tarifanwendung die kantonale Steuerverwaltung kontaktieren; die ESTV haftet nicht für den Inhalt der Tarifdateien, der Arbeitgeber aber für korrekte Abzüge."
@@ -3484,6 +3625,7 @@
       ],
       "effective": "2027-01-01",
       "see_also": [
+        "quellensteuertarife-2027-alle-kantone-wallis-korrektur",
         "grenzgaenger-frankreich",
         "grenzgaenger-homeoffice-lohndatenaustausch-2027",
         "lohnausweis-2027-wegleitung-naturalgeschenke"
@@ -3522,7 +3664,7 @@
           "url": "https://www.zh.ch/de/steuern-finanzen/steuern/quellensteuer/quellensteuer-tarife.html"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-21"
     },
     {
       "id": "kuendigungsschutz-personalvertreter-nationalrat-ja-massnahme-14",
@@ -7891,7 +8033,7 @@
       ],
       "title": "Neue EU-Maschinenverordnung ab 20. Januar 2027: Schweizer Zertifikate könnten nicht mehr reichen",
       "teaser": "In acht Wochen gilt in der EU die neue Maschinenverordnung. Weil Brüssel das Abkommen über die gegenseitige Anerkennung nicht aktualisiert, drohen Schweizer Exporteuren zusätzliche Zertifizierungen und eine Vertretung in der EU.",
-      "summary": "Ab dem 20. Januar 2027 ersetzt die Verordnung (EU) 2023/1230 die bisherige Maschinenrichtlinie. Laut SECO müssen Schweizer Hersteller bestimmte Hochrisiko-Maschinen dann zusätzlich in der EU zertifizieren lassen und einen Vertreter in der EU angeben, falls das MRA bis dahin nicht aktualisiert wird. Die EU-Kommission will das erst tun, wenn die neuen bilateralen Verträge in Kraft sind; Bundespräsident Parmelin hat bei Kommissionspräsidentin von der Leyen interveniert.",
+      "summary": "Ab dem 20. Januar 2027 ersetzt die Verordnung (EU) 2023/1230 die bisherige Maschinenrichtlinie. Laut SECO müssen Schweizer Hersteller bestimmte Hochrisiko-Maschinen dann zusätzlich in der EU zertifizieren lassen und einen Vertreter in der EU angeben, falls das MRA bis dahin nicht aktualisiert wird. Die EU-Kommission will das erst tun, wenn die neuen bilateralen Verträge in Kraft sind; Bundespräsident Parmelin hat bei Kommissionspräsidentin von der Leyen interveniert. Nachtrag 21.12.2026: Am 18. Dezember 2026 haben sich die Schweiz und die EU auf die Aktualisierung des MRA-Kapitels Maschinen geeinigt; Schweizer Zertifikate werden weiter anerkannt, ein EU-Vertreter ist nicht nötig (vorerst bis Ende 2028).",
       "sections": [
         {
           "h": "Was am 20. Januar 2027 passiert",
@@ -7912,7 +8054,7 @@
       ],
       "takeaways": [
         "Prüfen Sie mit Produktion und Vertrieb, welche Maschinen ab dem 20. Januar 2027 in die EU geliefert werden und ob sie unter die Kategorien mit Pflicht zur Drittprüfung fallen.",
-        "Klären Sie vorsorglich, wer als Vertreter oder Bevollmächtigter in der EU auftreten kann, und passen Sie Verträge mit Händlern, Importeuren und Kunden an (Verantwortung, Dokumentation, Haftung).",
+        "Ein Vertreter in der EU ist nach der Einigung vom 18. Dezember 2026 nicht nötig; Verträge mit Händlern, Importeuren und Kunden (Verantwortung, Dokumentation, Haftung) trotzdem auf das neue Recht abstimmen.",
         "Lassen Sie Konformitätserklärungen, Betriebsanleitungen und Risikobeurteilungen auf das neue Recht umstellen, inklusive Cybersicherheit; Lieferdatum vor oder nach dem Stichtag ist entscheidend.",
         "Verfolgen Sie die Inkraftsetzung der revidierten Schweizer MaschV und allfällige Übergangsregeln des SECO; diese können sich kurzfristig ergeben."
       ],
@@ -7945,7 +8087,11 @@
           "url": "https://muri-anwaelte.ch/de/Publikationen/Publikationen_Inhalte/Neue-EU-Maschinenverordnung-Auch-fuer-Schweizer-Unternehmen-besteht-Handlungsbedarf.php"
         }
       ],
-      "seo_title": "EU-Maschinenverordnung 2027: Folgen für Schweizer Firmen"
+      "seo_title": "EU-Maschinenverordnung 2027: Folgen für Schweizer Firmen",
+      "see_also": [
+        "maschinenverordnung-2027-mra-einigung-schweizer-zertifikate"
+      ],
+      "updated": "2026-12-21"
     },
     {
       "id": "scheinselbstaendigkeit-plattformen-just-eat",
@@ -9611,7 +9757,7 @@
     },
     {
       "date": "2027-01-20",
-      "label": "EU-Maschinenverordnung (EU) 2023/1230 gilt; ohne MRA-Aktualisierung Zusatzzertifizierung und EU-Vertreter für bestimmte Maschinen"
+      "label": "EU-Maschinenverordnung und revidierte Schweizer Maschinenverordnung gelten; dank MRA-Aktualisierung werden Schweizer Konformitätsbewertungen in der EU weiter anerkannt"
     },
     {
       "date": "2027-01-31",
@@ -9676,6 +9822,10 @@
     {
       "date": "2028-10-01",
       "label": "Transparenzregister: Frist, wenn alle wirtschaftlich Berechtigten im Handelsregister eingetragen sind"
+    },
+    {
+      "date": "2028-12-31",
+      "label": "MRA Schweiz-EU: Befristete Aktualisierung des Kapitels Maschinen läuft aus (Neubeurteilung mit dem Paket Schweiz-EU)"
     },
     {
       "date": "2029-01-01",
