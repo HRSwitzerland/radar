@@ -15,6 +15,81 @@
   "updated": "2026-12-21",
   "articles": [
     {
+      "id": "8c-264-2026-kurzarbeit-zeiterfassung-unauffindbar-rueckforderung",
+      "published": "2026-12-21",
+      "date": "2026-12-02",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Kurzarbeit",
+        "Arbeitszeiterfassung",
+        "Bundesgericht",
+        "Rückforderung",
+        "Aufbewahrungsfristen"
+      ],
+      "title": "BGer 8C_264/2026: Kurzarbeit zurückzahlen, weil die Zeiterfassung nicht mehr auffindbar war",
+      "seo_title": "BGer 8C_264/2026: Kurzarbeit zurück ohne Zeiterfassung",
+      "teaser": "Ein Betrieb muss CHF 53'006 Kurzarbeitsentschädigung zurückzahlen. Die Zeiterfassung lag bei einem Mitarbeiter, der plötzlich starb, und war bei der SECO-Kontrolle drei Jahre später nicht greifbar. Das Bundesgericht lässt das nicht als Entschuldigung gelten.",
+      "summary": "Wer Kurzarbeitsentschädigung bezieht, muss die betriebliche Arbeitszeitkontrolle fünf Jahre lang aufbewahren und bei einer Kontrolle vorlegen können. Ein Einzelunternehmen konnte das nicht, weil die Unterlagen in der Wohnung des zuständigen, verstorbenen Mitarbeiters lagen. Das Bundesgericht hat am 2. Dezember 2026 die Rückforderung von CHF 53'006.45 bestätigt: Der Ausfall einer Schlüsselperson ist ein Organisationsrisiko des Arbeitgebers.",
+      "sections": [
+        {
+          "h": "Der Fall: Kontrolle drei Jahre nach dem letzten Bezug",
+          "p": "Ein Einzelunternehmen bezog von März 2020 bis März 2022 für seine Mitarbeitenden insgesamt CHF 220'767.90 Kurzarbeitsentschädigung. Im Mai 2025 prüfte eine externe Prüfstelle im Auftrag des SECO die Abrechnungen vor Ort. Eine betriebliche Arbeitszeitkontrolle für die ganze Bezugsdauer konnte der Inhaber nicht vorlegen. Das SECO forderte daraufhin CHF 53'006.45 zurück: CHF 51'341.30 wegen der fehlenden Zeiterfassung und CHF 1'665.15, weil bei der Berechnung der Sollstunden in drei Monaten einzelne Feiertage nicht berücksichtigt worden waren. Das Bundesverwaltungsgericht (B-7870/2025) und nun das Bundesgericht bestätigten die Rückforderung."
+        },
+        {
+          "h": "Warum der Tod des Verantwortlichen nichts änderte",
+          "p": "Der Inhaber machte geltend, die Unterlagen hätten sich in der Wohnung des Mitarbeiters befunden, der die Zeiterfassung führte und im Juni 2022 plötzlich starb. Danach seien sie nicht mehr zugänglich gewesen. Das Bundesgericht übernimmt die Begründung der Vorinstanz: Das betrifft die betriebsinterne Organisation, und die Folgen organisatorischer Mängel oder des Ausfalls einer Schlüsselperson trägt der Arbeitgeber. Zumutbar wäre gewesen, die Unterlagen nachträglich zu sichern oder wiederzubeschaffen. Zudem gilt eine Zeiterfassung nur als Beweis, wenn sie täglich fortlaufend und zeitgleich geführt wurde. Weil sie gar nicht vorlag, liess sich nicht einmal prüfen, ob es überhaupt ein genügendes System gegeben hatte."
+        },
+        {
+          "h": "Was das SECO trotzdem stehen liess",
+          "p": "Ganz ohne Differenzierung ging das SECO nicht vor. Für Mitarbeitende und Monate, in denen nachweislich die ganze Arbeit ausgefallen war, verzichtete es trotz fehlender Zeiterfassung auf eine Rückforderung. Bei einem vollständigen Ausfall gibt es keine geleisteten Stunden, die zu kontrollieren wären. Zurückgefordert wurde die Entschädigung für die Monate mit teilweisem Ausfall, wo sich ohne Aufzeichnungen nicht feststellen lässt, wie viel tatsächlich gearbeitet wurde. Die zusätzliche Kürzung wegen der Feiertage zeigt, dass Prüfstellen auch die Berechnung der Sollstunden nachrechnen."
+        },
+        {
+          "h": "Erlass ist ein eigenes Verfahren",
+          "p": "Der Inhaber argumentierte auch, es sei stossend, ihm in dieser besonderen Lage eine solche Summe aufzuerlegen. Das Bundesgericht trat darauf nicht ein: Ob eine Rückzahlung wegen guten Glaubens und grosser Härte erlassen wird (Art. 25 Abs. 1 Satz 2 ATSG), ist eine eigene Frage, über die im angefochtenen Entscheid nicht entschieden worden war. Wer einen Erlass will, muss ihn gesondert beantragen. Wie streng die Gerichte dabei sind, zeigt das Urteil 8C_305/2026: Eine fehlende verlässliche Zeitkontrolle schliesst den guten Glauben in der Regel aus. Das Urteil 8C_264/2026 erging im vereinfachten Verfahren mit summarischer Begründung."
+        }
+      ],
+      "takeaways": [
+        "Zeiterfassung aus der Kurzarbeit zentral und zugriffsgeschützt ablegen, nicht bei einzelnen Personen, auf privaten Geräten oder in privaten Räumen. Die Aufbewahrungspflicht beträgt fünf Jahre (Art. 46b Abs. 2 AVIV).",
+        "Stellvertretung regeln: Mindestens zwei Personen sollten wissen, wo die Unterlagen liegen, und darauf zugreifen können. Bei Austritt oder Ausfall einer Schlüsselperson die Unterlagen sofort sichern.",
+        "Mit Kontrollen noch Jahre später rechnen: Rückforderungen sind bis fünf Jahre nach der Auszahlung möglich (Art. 25 Abs. 2 ATSG). Ältere Kurzarbeitsdossiers jetzt auf Vollständigkeit prüfen.",
+        "Bei der Abrechnung die Sollstunden mit Feiertagen korrekt berechnen; Prüfstellen rechnen das nach."
+      ],
+      "refs": [
+        "BGer 8C_264/2026",
+        "BVGer B-7870/2025",
+        "Art. 31 Abs. 3 lit. a AVIG",
+        "Art. 46b AVIV",
+        "Art. 25 ATSG"
+      ],
+      "see_also": [
+        "8c-305-2026-kurzarbeit-arbeitszeiterfassung-rueckforderung",
+        "kurzarbeit-hoechstbezugsdauer-18-monate-februar-2027",
+        "aufbewahrungsfristen-personaldossier-arbeitgeber"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 8C_264/2026 vom 2. Dezember 2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F02-12-2026-8C_264-2026"
+        },
+        {
+          "label": "Opencaselaw: Urteil 8C_264/2026 im Volltext",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bger_8C_264_2026"
+        },
+        {
+          "label": "Fedlex: Art. 46b AVIV (Kontrollierbarkeit des Arbeitsausfalles)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1983/1205_1205_1205/de#art_46_b"
+        },
+        {
+          "label": "Fedlex: Art. 25 ATSG (Rückerstattung)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/2002/510/de#art_25"
+        },
+        {
+          "label": "SECO: Kurzarbeitsentschädigung, Information für Arbeitgeber (Broschüre 2024, PDF)",
+          "url": "https://www.secoalv.admin.ch/dam/secoalv/en/dokumente/publikationen/broschueren/arbeitgeber/2024-SECO_716%20400_D_web.pdf.download.pdf/2024-SECO_716%20400_D_web.pdf"
+        }
+      ]
+    },
+    {
       "id": "appger-bs-zb-2026-6-sperrfrist-kurze-arbeitsunfaehigkeit",
       "published": "2026-12-21",
       "date": "2026-07-15",
@@ -2233,7 +2308,8 @@
         "arbeitszeiterfassung-kader-120000-staenderat-nein",
         "8c-731-2024-kurzarbeit-familienunternehmen",
         "kurzarbeit-2027",
-        "bvger-b-3301-2026-kurzarbeit-stundenwerte-rueckforderung"
+        "bvger-b-3301-2026-kurzarbeit-stundenwerte-rueckforderung",
+        "8c-264-2026-kurzarbeit-zeiterfassung-unauffindbar-rueckforderung"
       ],
       "sources": [
         {

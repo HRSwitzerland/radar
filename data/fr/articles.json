@@ -4337,6 +4337,37 @@
     }
    ],
    "_src": "47d2258e6d75"
+  },
+  "8c-264-2026-kurzarbeit-zeiterfassung-unauffindbar-rueckforderung": {
+   "title": "TF 8C_264/2026: rembourser la RHT, faute d'enregistrement du temps de travail retrouvable",
+   "seo_title": "TF 8C_264/2026: RHT à rembourser sans contrôle du temps",
+   "teaser": "Une entreprise doit rembourser CHF 53'006 d'indemnités en cas de réduction de l'horaire de travail. L'enregistrement du temps de travail était chez un collaborateur décédé subitement et n'était pas disponible lors du contrôle du SECO trois ans plus tard. Le Tribunal fédéral n'y voit pas une excuse.",
+   "summary": "Qui perçoit des indemnités en cas de réduction de l'horaire de travail doit conserver le contrôle du temps de travail de l'entreprise pendant cinq ans et pouvoir le présenter lors d'un contrôle. Une entreprise individuelle n'en était pas capable, parce que les documents se trouvaient dans l'appartement du collaborateur responsable, décédé. Le Tribunal fédéral a confirmé le 2 décembre 2026 la restitution de CHF 53'006.45: la défaillance d'une personne clé est un risque d'organisation de l'employeur.",
+   "takeaways": [
+    "Classer l'enregistrement du temps de travail de la période de RHT de manière centralisée et protégée, pas chez des personnes individuelles, sur des appareils privés ou dans des locaux privés. L'obligation de conservation est de cinq ans (art. 46b al. 2 OACI).",
+    "Régler la suppléance: au moins deux personnes devraient savoir où se trouvent les documents et pouvoir y accéder. En cas de départ ou de défaillance d'une personne clé, sécuriser immédiatement les documents.",
+    "S'attendre à des contrôles encore des années plus tard: une restitution peut être exigée jusqu'à cinq ans après le versement (art. 25 al. 2 LPGA). Vérifier dès maintenant que les anciens dossiers RHT sont complets.",
+    "Lors du décompte, calculer correctement les heures normales en tenant compte des jours fériés; les organes de contrôle les recalculent."
+   ],
+   "sections": [
+    {
+     "h": "Le cas: un contrôle trois ans après la dernière perception",
+     "p": "Une entreprise individuelle a perçu de mars 2020 à mars 2022, pour ses collaborateurs, un total de CHF 220'767.90 d'indemnités en cas de réduction de l'horaire de travail. En mai 2025, un organe de contrôle externe mandaté par le SECO a vérifié les décomptes sur place. Le titulaire n'a pas pu présenter de contrôle du temps de travail de l'entreprise pour toute la durée de perception. Le SECO a alors exigé la restitution de CHF 53'006.45: CHF 51'341.30 en raison de l'absence d'enregistrement du temps de travail et CHF 1'665.15 parce que certains jours fériés n'avaient pas été pris en compte dans le calcul des heures normales durant trois mois. Le Tribunal administratif fédéral (B-7870/2025) et désormais le Tribunal fédéral ont confirmé la restitution."
+    },
+    {
+     "h": "Pourquoi le décès du responsable n'a rien changé",
+     "p": "Le titulaire a fait valoir que les documents se trouvaient dans l'appartement du collaborateur qui tenait l'enregistrement du temps de travail et qui est décédé subitement en juin 2022. Ils n'auraient plus été accessibles ensuite. Le Tribunal fédéral reprend la motivation de l'instance précédente: cela relève de l'organisation interne de l'entreprise, et les conséquences de défauts d'organisation ou de la défaillance d'une personne clé sont à la charge de l'employeur. Il aurait été exigible de sécuriser ou de récupérer les documents après coup. De plus, un enregistrement du temps de travail n'a valeur probante que s'il a été tenu quotidiennement, de manière continue et simultanée. Comme il n'a pas été présenté du tout, il n'a même pas été possible de vérifier s'il existait un système suffisant."
+    },
+    {
+     "h": "Ce que le SECO a tout de même laissé de côté",
+     "p": "Le SECO n'a pas procédé sans nuance. Pour les collaborateurs et les mois où la totalité du travail avait manifestement été perdue, il a renoncé à une restitution malgré l'absence d'enregistrement du temps de travail. En cas de perte totale de travail, il n'y a pas d'heures effectuées à contrôler. Ce qui a été réclamé, ce sont les indemnités pour les mois de perte partielle, où l'on ne peut pas établir sans enregistrements combien de temps a effectivement été travaillé. La réduction supplémentaire liée aux jours fériés montre que les organes de contrôle recalculent aussi les heures normales."
+    },
+    {
+     "h": "La remise est une procédure distincte",
+     "p": "Le titulaire a aussi fait valoir qu'il serait choquant de lui imposer une telle somme dans cette situation particulière. Le Tribunal fédéral n'est pas entré en matière: la question de savoir si une restitution est remise en raison de la bonne foi et d'une situation difficile (art. 25 al. 1, 2e phrase, LPGA) est distincte et n'avait pas été tranchée dans la décision attaquée. Qui souhaite une remise doit la demander séparément. L'arrêt 8C_305/2026 montre la sévérité des tribunaux à cet égard: l'absence d'un contrôle fiable du temps de travail exclut en règle générale la bonne foi. L'arrêt 8C_264/2026 a été rendu en procédure simplifiée, avec une motivation sommaire."
+    }
+   ],
+   "_src": "bcfdd7f6ad24"
   }
  },
  "termine": {
