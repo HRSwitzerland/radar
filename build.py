@@ -1885,14 +1885,14 @@ def rss(path, title, items):
         return format_datetime(datetime.strptime(iso, "%Y-%m-%d").replace(hour=6))
     entries = ""
     for a in items:
-        link = f"{SITE_URL}artikel/{a['id']}.html"
+        link = f"{SITE_URL}{i18n.PREFIX}artikel/{a['id']}.html"
         desc = f"<p>{e(a['teaser'])}</p>"
         entries += f"""<item><title>{e(a['title'])}</title><link>{link}</link><guid isPermaLink="true">{link}</guid>
-<pubDate>{rfc(a['published'])}</pubDate><category>{e(CATS[a['category']][0])}</category><description>{e(desc)}</description></item>
+<pubDate>{rfc(a['published'])}</pubDate><category>{e(i18n._tr_text(CATS[a['category']][0]) if FR else CATS[a['category']][0])}</category><description>{e(desc)}</description></item>
 """
     write(path, f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>{e(title)}</title><link>{SITE_URL}</link>
-<description>Täglich das Wichtigste für HR-Profis in der Schweiz</description><language>de-ch</language>
+<rss version="2.0"><channel><title>{e(title)}</title><link>{SITE_URL}{i18n.PREFIX}</link>
+<description>{"L'essentiel du jour pour les professionnels RH en Suisse" if FR else "Täglich das Wichtigste für HR-Profis in der Schweiz"}</description><language>{"fr-ch" if FR else "de-ch"}</language>
 <lastBuildDate>{rfc(DATA['updated'])}</lastBuildDate>
 {entries}</channel></rss>
 """)
@@ -2225,8 +2225,8 @@ def build_sitemap():
     # Google-News-Sitemap: Beiträge der letzten 2 Tage
     cutoff = (datetime.strptime(DATA.get("updated", date.today().isoformat()), "%Y-%m-%d") - timedelta(days=2)).strftime("%Y-%m-%d")
     news = "".join(
-        f'<url><loc>{e(SITE_URL)}artikel/{e(a["id"])}.html</loc><news:news><news:publication><news:name>{e(SITE_NAME)}</news:name>'
-        f'<news:language>de</news:language></news:publication><news:publication_date>{a["published"]}</news:publication_date>'
+        f'<url><loc>{e(SITE_URL + i18n.PREFIX)}artikel/{e(a["id"])}.html</loc><news:news><news:publication><news:name>{e(SITE_NAME)}</news:name>'
+        f'<news:language>{"fr" if FR else "de"}</news:language></news:publication><news:publication_date>{a["published"]}</news:publication_date>'
         f'<news:title>{e(a["title"])}</news:title></news:news></url>'
         for a in DATA["articles"] if a["published"] >= cutoff)
     write("news-sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
