@@ -858,6 +858,46 @@
     "fr",
     "en"
    ]
+  },
+  {
+   "n": "Swisscom Security Awareness Training",
+   "v": "Swisscom (Schweiz) AG, Bern",
+   "c": [
+    "lernen"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "auf Anfrage; kurzes Gratis-E-Learning zur IT-Sicherheit",
+   "d": "Online-Trainings zu Phishing, Passwörtern und Homeoffice, dazu Phishing-Simulationen, die auf Schweizer Unternehmen zugeschnitten sind. Automatische Erinnerungen und Auswertung des Lernfortschritts; Angebot für KMU.",
+   "u": "https://www.swisscom.ch/de/business/kmu/it-cloud/sicherheit/security-awareness.html",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de",
+    "fr"
+   ]
+  },
+  {
+   "n": "WEKA Business Media",
+   "v": "WEKA Business Media AG, Zürich",
+   "c": [
+    "lernen"
+   ],
+   "s": [
+    "k",
+    "m",
+    "g"
+   ],
+   "p": "pro Kurs oder Abo",
+   "d": "Schweizer Fachverlag für Fach- und Führungskräfte mit Seminaren, Online-Kursen und Lern-Coachings, etwa für neue Führungskräfte, sowie Fachnewslettern zu Arbeitsrecht und Lohn. Eher für einzelne Mitarbeitende als für ganze Belegschaften.",
+   "u": "https://www.weka.ch",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
   }
  ]
 }
