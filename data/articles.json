@@ -15,6 +15,115 @@
   "updated": "2026-12-21",
   "articles": [
     {
+      "id": "aufbewahrungsfristen-personaldossier-arbeitgeber",
+      "published": "2026-12-21",
+      "type": "hintergrund",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Personaldossier",
+        "Aufbewahrungsfristen",
+        "Datenschutz",
+        "DSG",
+        "Arbeitszeugnis"
+      ],
+      "title": "Aufbewahrungsfristen Personaldossier: Was Arbeitgeber behalten dürfen und was weg muss",
+      "seo_title": "Aufbewahrungsfristen Personaldossier: Was HR behalten darf",
+      "teaser": "Zum Jahreswechsel räumen viele HR-Abteilungen Archive und Laufwerke auf. Wer weiss, welche Personaldaten wie lange nötig sind, löscht nicht zu viel, behält nicht zu lange und hat bei Streit und Auskunftsbegehren die richtigen Unterlagen zur Hand.",
+      "summary": "Ein Gesetz mit einer einzigen Aufbewahrungsfrist für das Personaldossier gibt es nicht: Massgebend sind Buchführungs- und Arbeitsgesetzpflichten (10 bzw. 5 Jahre), die Verjährungsfristen allfälliger Ansprüche und das Datenschutzgesetz, das Löschen verlangt, sobald Daten nicht mehr nötig sind. Arbeitgeber dürfen deshalb gezielt aufbewahren, was sie zur Erfüllung von Pflichten und zur Abwehr von Forderungen brauchen. Auskunftsbegehren von Mitarbeitenden müssen in der Regel innert 30 Tagen beantwortet werden; das Bundesgericht hat aber klargestellt, dass ein Begehren, das nur der Beweisausforschung für einen Prozess dient, rechtsmissbräuchlich sein kann. Ein einfaches Fristenraster pro Datenkategorie schafft Rechtssicherheit.",
+      "sections": [
+        {
+          "h": "Ausgangslage: aufräumen, aber mit System",
+          "p": "Personaldossiers wachsen über Jahre: Bewerbungsunterlagen, Verträge, Lohnänderungen, Arztzeugnisse, Mitarbeitergespräche, Verwarnungen, Korrespondenz. Nach einem Austritt bleibt vieles liegen, oft verteilt auf HR-Software, Laufwerke, E-Mail-Postfächer und Papierarchive. Das ist doppelt riskant. Wer zu lange und zu viel aufbewahrt, verstösst gegen das Datenschutzgesetz und vergrössert den Schaden, wenn Daten abfliessen; die Cyberangriffe dieses Monats, bei denen auch Daten über Mitarbeitende betroffen waren (HR Radar berichtete), zeigen das deutlich. Wer zu früh löscht, steht dagegen mit leeren Händen da, wenn ein ehemaliger Mitarbeiter Jahre später Überstunden einklagt oder ein besseres Zeugnis verlangt. Der Jahreswechsel ist ein guter Zeitpunkt, beides mit einem klaren Fristenraster zu lösen."
+        },
+        {
+          "h": "Rechtsgrundlagen: drei Quellen, keine Einheitsfrist",
+          "p": "Art. 328b OR erlaubt dem Arbeitgeber, Daten über Mitarbeitende zu bearbeiten, soweit sie deren Eignung betreffen oder für die Durchführung des Arbeitsvertrags nötig sind; im Übrigen gilt das Datenschutzgesetz. Dieses verlangt in Art. 6 Abs. 4 DSG, dass Personendaten vernichtet oder anonymisiert werden, sobald sie für den Zweck nicht mehr erforderlich sind. Wie lange etwas erforderlich ist, ergibt sich aus anderen Gesetzen. Erstens die Buchführung: Geschäftsbücher und Buchungsbelege, darunter Lohnabrechnungen und Unterlagen zu Sozialversicherungsbeiträgen, sind nach Art. 958f OR zehn Jahre aufzubewahren, gerechnet ab Ende des Geschäftsjahres. Zweitens das Arbeitsgesetz: Nach Art. 46 ArG und Art. 73 ArGV 1 müssen Verzeichnisse und Unterlagen, etwa zu Personalien, Arbeits- und Ruhezeiten, Lohnzuschlägen und medizinischen Abklärungen, während mindestens fünf Jahren nach Ablauf ihrer Gültigkeit für die Behörden verfügbar sein. Drittens, und in der Praxis entscheidend, die Verjährung: Solange ein Anspruch gegen den Arbeitgeber noch durchsetzbar ist, hat dieser ein berechtigtes Interesse, die Unterlagen zur Abwehr zu behalten."
+        },
+        {
+          "h": "Verjährung als Massstab: so lange darf der Arbeitgeber vorsorgen",
+          "p": "Lohnforderungen von Mitarbeitenden, also auch Ansprüche aus Überstunden, Ferien oder Zulagen, verjähren nach Art. 128 Ziff. 3 OR in fünf Jahren ab Fälligkeit. Arbeitszeitnachweise, Ferienlisten und Überstundensaldi sind deshalb mindestens so lange zu behalten; zusammen mit der Fünfjahresfrist aus dem Arbeitsgesetz ergibt sich für diese Unterlagen ein klarer Richtwert. Für den Anspruch auf ein Arbeitszeugnis gilt nach überwiegender Lehre die allgemeine Verjährung von zehn Jahren (Art. 127 OR). Wer ein Zeugnis Jahre später berichtigen oder neu ausstellen muss, braucht die Grundlagen: Funktionsbeschreibungen, Beurteilungen, Verwarnungen. Bei Personenschäden, etwa nach einem Arbeitsunfall oder bei gesundheitsschädlicher Exposition, verjähren vertragliche Schadenersatzansprüche seit 2020 absolut erst nach 20 Jahren (Art. 128a OR). Für Unterlagen zu Arbeitssicherheit, Schutzmassnahmen und Unfällen kann eine entsprechend lange Aufbewahrung deshalb gerechtfertigt sein. Kurze Fristen gelten dagegen bei abgelehnten Bewerbungen: Wer sich wegen des Geschlechts diskriminiert fühlt, muss innert drei Monaten nach der Absage klagen (Art. 8 GlG). Ein schlankes Absagedossier während etwa drei bis vier Monaten aufzubewahren, ist deshalb vertretbar; danach gehören die Unterlagen zurückgegeben oder vernichtet, ausser die Person hat einer längeren Aufbewahrung zugestimmt."
+        },
+        {
+          "h": "Auskunftsbegehren: Rechte kennen, Grenzen nutzen",
+          "p": "Nach Art. 25 DSG können Mitarbeitende jederzeit Auskunft verlangen, welche Daten über sie bearbeitet werden, zu welchem Zweck, wie lange sie aufbewahrt werden und an wen sie gehen. Die Antwort ist in der Regel innert 30 Tagen fällig und grundsätzlich kostenlos. Lässt sich die Frist nicht einhalten, darf der Arbeitgeber sie verlängern, muss das aber vor Ablauf mitteilen (Art. 18 DSV). Bei unverhältnismässigem Aufwand ist eine Kostenbeteiligung von höchstens 300 Franken zulässig, wenn sie vorher angekündigt wird (Art. 19 DSV). Wichtig für Arbeitgeber sind die Grenzen: Nach Art. 26 Abs. 1 lit. c DSG kann die Auskunft verweigert oder eingeschränkt werden, wenn das Gesuch offensichtlich unbegründet ist, namentlich weil es einen datenschutzwidrigen Zweck verfolgt, oder offensichtlich querulatorisch ist. Private Arbeitgeber können die Auskunft zudem einschränken, soweit eigene überwiegende Interessen es erfordern und sie die Daten nicht an Dritte weitergeben (Art. 26 Abs. 2 lit. a DSG), etwa bei internen Notizen für eine laufende Entscheidung. Schutzinteressen Dritter, zum Beispiel von Hinweisgebenden in einer internen Untersuchung, können ebenfalls eine Schwärzung rechtfertigen (Art. 26 Abs. 1 lit. b DSG). Jede Einschränkung ist zu begründen (Art. 26 Abs. 4 DSG)."
+        },
+        {
+          "h": "Rechtsprechung: Auskunft ist kein Beweisbeschaffungsinstrument",
+          "p": "Das Bundesgericht hat im Urteil 4A_277/2020 vom 18. November 2020 ein Auskunftsbegehren als offensichtlich rechtsmissbräuchlich beurteilt, weil es unbestritten nur dazu diente, die Aussichten eines Prozesses abzuklären. Das datenschutzrechtliche Auskunftsrecht soll die Kontrolle über die eigenen Daten ermöglichen, nicht die Beweisführung erleichtern oder das Zivilprozessrecht umgehen. Das Urteil erging noch zum alten Recht, das Gericht stützte sich aber ausdrücklich auch auf den Wortlaut des revidierten Gesetzes. Im Urteil 4A_125/2020 (BGE 147 III 139) hielt es zudem fest, dass das Auskunftsrecht sich auf vorhandene, gespeicherte Daten bezieht und keinen allgemeinen Anspruch darauf gibt, zu erfahren, wer wem was gesagt hat. Für die Praxis heisst das: Verlangt ein gekündigter Mitarbeiter mitten im Konflikt das gesamte Personaldossier samt aller E-Mails, darf HR genau prüfen und nachfragen. Die Schwelle für eine Verweigerung bleibt aber hoch, denn ein Missbrauch muss offensichtlich sein, und wer neben dem Prozess auch ein echtes Kontrollinteresse hat, erhält Auskunft. Vorsicht ist auch aus strafrechtlicher Sicht geboten: Wer vorsätzlich eine falsche oder unvollständige Auskunft erteilt, kann auf Antrag mit Busse bis 250'000 Franken bestraft werden (Art. 60 DSG). Daten nach Eingang eines Begehrens noch rasch zu löschen, ist tabu."
+        },
+        {
+          "h": "Typische Fehler in der Praxis",
+          "p": "Erstens: alles «für alle Fälle» behalten. Das widerspricht Art. 6 DSG und macht jedes Auskunftsbegehren aufwendiger, weil mehr Material zu sichten ist. Zweitens: das Gegenteil, nämlich das ganze Dossier nach dem Austritt sofort zu vernichten; dann fehlen bei einer Lohnklage die Arbeitszeitbelege, und die Beweislast trifft den Arbeitgeber oft empfindlich. Drittens: Gesundheitsdaten im allgemeinen Dossier. Arztzeugnisse und Angaben aus dem Case Management sind besonders schützenswerte Personendaten und gehören in ein separates, zugriffsbeschränktes Dossier; der Arbeitgeber braucht in der Regel die Arbeitsunfähigkeit, nicht die Diagnose. Viertens: Schattenablagen in Postfächern von Vorgesetzten, die nie gelöscht werden und bei Auskunft oder Datenleck plötzlich mitzählen. Fünftens: alte Bewerbungsunterlagen und Referenzen früherer Arbeitgeber bleiben über Jahre im Dossier, obwohl sie nach der Probezeit kaum mehr nötig sind."
+        },
+        {
+          "h": "Vorgehen in fünf Schritten",
+          "p": "1. Datenkategorien festlegen: Vertrag und Mutationen, Lohn und Sozialversicherungen, Arbeitszeit und Ferien, Beurteilungen und Verwarnungen, Gesundheit, Bewerbung, Arbeitssicherheit. 2. Pro Kategorie eine Frist und den Startzeitpunkt bestimmen, zum Beispiel Lohnbelege zehn Jahre ab Ende des Geschäftsjahres, Zeiterfassung fünf Jahre, Zeugnisgrundlagen zehn Jahre ab Austritt, Absagedossiers drei bis vier Monate. Die Fristen lassen sich im Bearbeitungsverzeichnis nach Art. 12 DSG festhalten; Unternehmen mit weniger als 250 Mitarbeitenden sind davon zwar in der Regel befreit (Art. 24 DSV), ein kurzes internes Raster lohnt sich trotzdem. 3. Beim Austritt das Dossier ausdünnen: was keiner Frist unterliegt, löschen; den Rest sperren und nur noch HR zugänglich machen. 4. Laufende oder angedrohte Verfahren ausnehmen: Bei einem Rechtsstreit bleiben alle relevanten Unterlagen bis zum rechtskräftigen Abschluss. 5. Einmal jährlich, etwa im Januar, die abgelaufenen Fristen löschen und das dokumentieren. Ein Musterprozess für Auskunftsbegehren mit Eingangsdatum, Fristkontrolle, Prüfung von Einschränkungen und Begründung gehört ins gleiche Paket."
+        }
+      ],
+      "takeaways": [
+        "Ein Fristenraster pro Datenkategorie erstellen: Lohn- und Buchhaltungsbelege 10 Jahre (Art. 958f OR), Arbeitszeit- und Ferienunterlagen mindestens 5 Jahre (Art. 73 ArGV 1, Art. 128 OR), Zeugnisgrundlagen 10 Jahre ab Austritt.",
+        "Unterlagen zu Arbeitsunfällen und Arbeitssicherheit länger behalten, weil Schadenersatzansprüche bei Personenschäden bis zu 20 Jahre durchsetzbar sind (Art. 128a OR).",
+        "Absagedossiers schlank halten und nach rund drei bis vier Monaten zurückgeben oder vernichten; längere Aufbewahrung im Bewerberpool nur mit Einwilligung.",
+        "Auskunftsbegehren sofort mit Eingangsdatum erfassen, innert 30 Tagen beantworten oder die Fristverlängerung rechtzeitig mitteilen; Einschränkungen nur mit schriftlicher Begründung.",
+        "Bei Begehren mitten im Konflikt den Zweck prüfen: Dient es offensichtlich nur der Beweisausforschung, ist eine Verweigerung gestützt auf BGer 4A_277/2020 möglich, aber gut zu begründen.",
+        "Gesundheitsdaten getrennt und zugriffsbeschränkt ablegen und nach einem Begehren nichts mehr löschen, was davon erfasst sein könnte."
+      ],
+      "refs": [
+        "Art. 328b OR",
+        "Art. 958f OR",
+        "Art. 127, 128 und 128a OR",
+        "Art. 46 ArG",
+        "Art. 73 ArGV 1",
+        "Art. 6, 12, 25, 26 und 60 DSG",
+        "Art. 18, 19 und 24 DSV",
+        "Art. 8 GlG",
+        "BGer 4A_277/2020",
+        "BGE 147 III 139"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgesetz über den Datenschutz (DSG), SR 235.1, fedlex",
+          "url": "https://www.fedlex.admin.ch/eli/cc/2022/491/de"
+        },
+        {
+          "label": "Datenschutzverordnung (DSV), SR 235.11, fedlex",
+          "url": "https://www.fedlex.admin.ch/eli/cc/2022/568/de"
+        },
+        {
+          "label": "Obligationenrecht (OR), SR 220, fedlex",
+          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+        },
+        {
+          "label": "Verordnung 1 zum Arbeitsgesetz (ArGV 1), SR 822.111, fedlex",
+          "url": "https://www.fedlex.admin.ch/eli/cc/2000/243/de"
+        },
+        {
+          "label": "SECO, Wegleitung zum Arbeitsgesetz, Art. 46 ArG",
+          "url": "https://www.seco.admin.ch/dam/de/sd-web/tnjpF1kR107p/ArG-Artikel-46-SECO-AB-2012-DE.pdf"
+        },
+        {
+          "label": "EDÖB, Leitfaden über die Bearbeitung von Personendaten im Arbeitsbereich (Stand Oktober 2014, altes Recht)",
+          "url": "https://www.edoeb.admin.ch/dam/edoeb/de/Dokumente/aDSG/leitfaden_ueber_diebearbeitungvonpersonendatenimarbeitsbereich_DE.pdf.download.pdf/leitfaden_ueber_diebearbeitungvonpersonendatenimarbeitsbereich_DE.pdf"
+        },
+        {
+          "label": "Arbeitsrecht aktuell: BGer 4A_277/2020, missbräuchliches Herausverlangen des Personaldossiers",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/2020/12/10/missbraeuchliches-herausverlangen-des-personaldossiers/"
+        },
+        {
+          "label": "BGE 147 III 139 (4A_125/2020) vom 10. Dezember 2020",
+          "url": "https://servat.unibe.ch/dfr/bge/c3147139.html"
+        },
+        {
+          "label": "Onlinekommentar zu Art. 25 DSG",
+          "url": "https://onlinekommentar.ch/de/kommentare/dsg25"
+        },
+        {
+          "label": "Onlinekommentar zu Art. 26 DSG",
+          "url": "https://onlinekommentar.ch/de/kommentare/dsg26"
+        }
+      ]
+    },
+    {
       "id": "quellensteuertarife-2027-alle-kantone-wallis-korrektur",
       "published": "2026-12-21",
       "date": "2026-12-18",
