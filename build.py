@@ -1452,7 +1452,7 @@ def build_tools_hub():
 </div></section>
 {sec("rechner", "Rechner", "Fristen, Lohn und Ferien in Sekunden berechnet, mit Rechtsgrundlagen.", rechner, '<a class="more-link" href="rechner/index.html">Alle Rechner →</a>')}
 {sec("vorlagen", "Vorlagen", "Muster als Word und PDF, mit Hinweisen zur Verwendung.", vorl, '<a class="more-link" href="vorlagen/index.html">Alle Vorlagen →</a>')}
-{sec("software", "HR-Software", f"{n_sw} Tools für Recruiting, Personaladministration, Lohn, Zeiterfassung und Zeugnisse, mit Preisrahmen und Tipps.", sw, '<a class="more-link" href="software/index.html">Alle Tools mit Filter →</a>')}
+{sec("software", "HR-Software", f"{n_sw} Tools für Recruiting, Personaladministration, Lohn, Zeiterfassung, Zeugnisse und Schulung, mit Preisrahmen und Tipps.", sw, '<a class="more-link" href="software/index.html">Alle Tools mit Filter →</a>')}
 {sec("nachschlagen", "Nachschlagen", "Werte und Daten, die im HR immer wieder gebraucht werden.", ref, "")}
 {nl_inline("", "Möchten Sie auf dem Laufenden bleiben?", "Neue Rechner, Vorlagen und die wichtigsten HR-News jeden Dienstag im Postfach. Kostenlos und jederzeit abbestellbar.")}"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Tools für HR", "url": SITE_URL + "tools.html", "inLanguage": "de-CH", "publisher": PUBLISHER_LD},

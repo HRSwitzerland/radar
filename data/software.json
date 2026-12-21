@@ -675,6 +675,147 @@
    "l": [
     "de"
    ]
+  },
+  {
+   "n": "easylearn",
+   "v": "easylearn schweiz ag, Hünenberg",
+   "c": [
+    "lernen"
+   ],
+   "s": [
+    "m",
+    "g"
+   ],
+   "p": "auf Anfrage",
+   "d": "Lernplattform mit LMS, Lern-App, Autorentool und Veranstaltungsmanagement sowie fertigen E-Learnings. Rund 500 Kundenorganisationen, vor allem in der Schweiz; laut Anbieter sinnvoll ab etwa 100 Mitarbeitenden.",
+   "u": "https://www.easylearn.ch",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de"
+   ]
+  },
+  {
+   "n": "Global Teach",
+   "v": "Swissteach AG, Nidau",
+   "c": [
+    "lernen"
+   ],
+   "s": [
+    "k",
+    "m",
+    "g"
+   ],
+   "p": "auf Anfrage",
+   "d": "LMS für E-Learning, Präsenzkurse und Blended Learning mit Workflow-Automatisierung. Pakete für rund 50, 500 oder 2500 Nutzende; Server in der Schweiz oder im Ausland.",
+   "u": "https://www.swissteach.com/globalteach",
+   "host": "CH oder Ausland",
+   "sd": false,
+   "l": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "n": "MaxBrain",
+   "v": "MaxBrain AG, Zürich",
+   "c": [
+    "lernen"
+   ],
+   "s": [
+    "m",
+    "g"
+   ],
+   "p": "auf Anfrage",
+   "d": "Lernplattform (LMS/LXP) aus einem Spin-off der Universität St. Gallen, für Unternehmen, Bildungszentren und Verbände. Kurse lassen sich auch an Kunden und Partner verkaufen.",
+   "u": "https://www.maxbrain.com",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "n": "Micromate",
+   "v": "Taskbase AG, Zürich",
+   "c": [
+    "lernen"
+   ],
+   "s": [
+    "m",
+    "g"
+   ],
+   "p": "auf Anfrage",
+   "d": "Microlearning direkt in Microsoft Teams: kurze Lerneinheiten und Quiz im Arbeitsalltag. Seit Dezember 2025 Teil der Zürcher Edtech-Firma Taskbase (ETH-Spin-off), die adaptive KI beisteuert.",
+   "u": "https://www.taskbase.com",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "n": "OpenOlat",
+   "v": "frentix GmbH, Zürich",
+   "c": [
+    "lernen"
+   ],
+   "s": [
+    "m",
+    "g"
+   ],
+   "p": "Software kostenlos (Open Source), Hosting und Betreuung auf Anfrage",
+   "d": "Open-Source-Lernplattform, ursprünglich an der Universität Zürich entwickelt, für Firmen, Schulen und Verwaltungen. frentix bietet Hosting in der Schweiz, Einführung und Support.",
+   "u": "https://www.openolat.com",
+   "host": "CH",
+   "sd": false,
+   "l": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "n": "LerNetz",
+   "v": "LerNetz AG, Bern",
+   "c": [
+    "lernen"
+   ],
+   "s": [
+    "m",
+    "g"
+   ],
+   "p": "projektbezogen",
+   "d": "Agentur für massgeschneiderte E-Learnings, Lernvideos und Lernmedien, mit Büros in Bern, Zürich und St. Gallen. Kein eigenes LMS, sondern Inhalte für Ihre bestehende Plattform.",
+   "u": "https://www.lernetz.ch",
+   "host": "",
+   "sd": false,
+   "l": [
+    "de",
+    "fr"
+   ]
+  },
+  {
+   "n": "Suva Lernprogramme",
+   "v": "Suva, Luzern",
+   "c": [
+    "lernen"
+   ],
+   "s": [
+    "k",
+    "m",
+    "g"
+   ],
+   "p": "Sicherheitspass kostenlos",
+   "d": "Interaktive, branchenspezifische Lernprogramme zu den lebenswichtigen Regeln mit Abschlusstest. Über den Sicherheitspass in mySuva können Betriebe Mitarbeitenden Instruktionen zuweisen und den Stand einsehen.",
+   "u": "https://www.suva.ch/de-ch/praevention/lebenswichtige-regeln-und-bestimmungen/lebenswichtige-regeln-am-arbeitsplatz/uebersicht-lernprogramme",
+   "host": "CH",
+   "sd": false,
+   "l": [
+    "de",
+    "fr"
+   ]
   }
  ]
 }

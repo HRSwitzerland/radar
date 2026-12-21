@@ -39,6 +39,13 @@ CATS = [
       "Workflow: Anforderung durch HR, Entwurf durch Vorgesetzte, Freigabe und Unterschrift in einem Ablauf.",
       "Sprachen: Zeugnisse auch auf Französisch, Italienisch oder Englisch?",
       "Datenschutz: Zeugnisse enthalten Beurteilungen, also besonders schützenswerte Personendaten."]),
+    ("lernen", "lernplattform", "Schulung und E-Learning", "Lernplattform und E-Learning Schweiz",
+     "Lernplattformen (LMS), Lern-Apps und fertige Online-Kurse, mit denen Sie Mitarbeitende schulen: Onboarding, Pflichtschulungen, Arbeitssicherheit und Weiterbildung.",
+     ["Ziel zuerst: Geht es um Pflichtschulungen mit Nachweis, um Onboarding oder um freiwillige Weiterbildung? Danach richtet sich, ob ein schlankes Tool reicht oder ein ganzes LMS nötig ist.",
+      "Inhalte: Gibt es fertige Kurse für die Schweiz (z.B. Datenschutz nach DSG, Arbeitssicherheit), oder müssen Sie alles selbst erstellen? Ist ein Autorentool dabei?",
+      "Nachweis: Lassen sich Teilnahmen, Tests und Zertifikate dokumentieren, etwa für Audits, die Suva oder die Fürsorgepflicht nach Art. 328 OR und Art. 6 ArG?",
+      "Zugang ohne Büro-PC: Können Mitarbeitende in Produktion, Verkauf oder Logistik mobil lernen, ohne eigenes Firmenkonto?",
+      "Sprachen und Daten: Kurse auf Deutsch und Französisch, Hosting in der Schweiz oder der EU, Anbindung an HR-Software und Single Sign-on."]),
 ]
 CAT = {c[0]: c for c in CATS}
 SIZE = {"k": "Kleinbetriebe", "m": "KMU", "g": "Grossunternehmen"}
@@ -140,7 +147,7 @@ def build(B):
            "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": t["n"], "url": t["u"]} for i, t in enumerate(tools)]}},
           B.breadcrumb([("Home", B.SITE_URL), ("HR-Software", url)])]
     B.write("software/index.html", B.layout("HR-Software Schweiz: Recruiting, Lohn, Zeiterfassung im Vergleich", body, 1,
-            desc="Die wichtigsten HR-Tools für die Schweiz: Bewerbermanagement, HR-Suiten, Swissdec-Lohnsoftware, Zeiterfassung, Zeugnisgeneratoren. Mit Firmengrösse, Preisrahmen, Hosting und Links.",
+            desc="Die wichtigsten HR-Tools für die Schweiz: Bewerbermanagement, HR-Suiten, Swissdec-Lohnsoftware, Zeiterfassung, Zeugnisgeneratoren, Lernplattformen. Mit Firmengrösse, Preisrahmen, Hosting und Links.",
             ld=ld, cat="digital", active="software"))
     # Kategorieseiten
     for key, slug, name, h1, intro, tips in CATS:
