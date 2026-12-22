@@ -227,7 +227,9 @@ SEO_OVERRIDES.update({
                             "Kostenlose HR-Vorlagen für die Schweiz als Word und PDF: Kündigung, Verwarnung, Freistellung, Arbeitsbestätigung, Aufhebungsvereinbarung und Gesprächsleitfaden."),
     "hintergrund.html": ("Arbeitsrecht und HR erklärt: Hintergrund und Analysen · HR Radar",
                          "Ausführliche Hintergrundartikel zu Arbeitsrecht, HR-Praxis und Legal in der Schweiz: Rechtslage, Rechtsprechung, Praxisbeispiele, typische Fehler und Checklisten."),
-    "newsletter.html": ("HR-Newsletter Schweiz: Arbeitsrecht kostenlos, jeden Dienstag",
+    "arbeitsrecht-newsletter.html": ("Arbeitsrecht-Newsletter Schweiz: kostenlos, jeden Dienstag",
+                                     "Kostenloser Arbeitsrecht-Newsletter für die Schweiz: jeden Dienstag neue Bundesgerichtsurteile, Gesetzesänderungen und was sie für Arbeitgeber bedeuten."),
+    "newsletter.html": ("HR-Newsletter Schweiz: kostenlos, jeden Dienstag · HR Radar",
                         "Kostenloser HR- und Arbeitsrecht-Newsletter für die Schweiz: jeden Dienstag neue Urteile, neue Gesetze, Lohn und Sozialversicherungen. Themen frei wählbar."),
 })
 SEO_OVERRIDES["woche/index.html"] = ("Wochenrückblicke: die HR-Woche in der Schweiz · HR Radar",
@@ -450,7 +452,7 @@ TOOLS_GROUP = {"rechner", "vorlagen", "software", "feiertage", "familienzulagen"
 NO_CATS_BAR = {"vorlagen", "leitentscheide", "feiertage", "familienzulagen", "aenderungen", "tools", "rechner", "praxis", "urteile", "software", "karriere", "newsletter", "ueber"}
 
 
-FOOT_LINKS = [("thema/arbeitsrecht-schweiz.html", "Arbeitsrecht Schweiz"), ("tools.html", "Tools"), ("thema/index.html", "Themen"), ("praxis/index.html", "Praxisfragen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
+FOOT_LINKS = [("thema/arbeitsrecht-schweiz.html", "Arbeitsrecht Schweiz"), ("newsletter.html", "HR-Newsletter"), ("arbeitsrecht-newsletter.html", "Arbeitsrecht-Newsletter"), ("tools.html", "Tools"), ("thema/index.html", "Themen"), ("praxis/index.html", "Praxisfragen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
               ("vorlagen/index.html", "Vorlagen"), ("urteile/index.html", "Urteile"), ("software/index.html", "HR-Software"), ("feiertage.html", "Feiertage"), ("familienzulagen.html", "Familienzulagen"),
               ("karriere.html", "Karriere im HR")] + ([("stellen.html", "HR-Jobs")] if JOBS_ON else []) + [("weiterbildung.html", "HR-Weiterbildung"), ("ausbildung.html", "HR-Studium")] + \
              [("suche.html", "Suche"), ("feed.xml", "RSS-Feed"), ("ueber.html", "Über"), ("redaktion.html", "Redaktion")] + ([("unterstuetzen.html", "Unterstützen")] if SUPPORT_URL else []) + \
@@ -1713,6 +1715,66 @@ NL_INFO = """<h2>Das bekommen Sie jeden Dienstag</h2>
 </ul>"""
 
 
+def nl_latest_issue():
+    issues = sorted(DATA.get("newsletters", []), key=lambda i: i["date"], reverse=True)
+    return issues[0] if issues else None
+
+
+def nl_more_links(page):
+    last = nl_latest_issue()
+    parts = []
+    if last:
+        parts.append(f'<a href="newsletter/archiv/{last["id"]}.html">Beispiel ansehen: die letzte Ausgabe ({e(last["label"])})</a>')
+    if page == "newsletter":
+        parts.append('<a href="arbeitsrecht-newsletter.html">Nur Arbeitsrecht? Zum Arbeitsrecht-Newsletter</a>')
+    else:
+        parts.append('<a href="newsletter.html">Alle Themen: zum HR-Newsletter Schweiz</a>')
+    return '<p class="nl-more">' + " &nbsp;·&nbsp; ".join(parts) + "</p>"
+
+
+AR_NL_FAQ = [
+    ("Was kostet der Arbeitsrecht-Newsletter?", "Nichts. Der Arbeitsrecht-Newsletter von HR Radar ist kostenlos und werbefrei, ohne Abo und ohne Mindestlaufzeit. Abbestellen geht jederzeit mit einem Klick."),
+    ("Welche Urteile kommen im Newsletter vor?", "Neue Urteile des Bundesgerichts, des Bundesverwaltungsgerichts und kantonaler Gerichte zum Arbeitsrecht und zu den Sozialversicherungen, jeweils mit Geschäftsnummer, Link zum Urteil und dem Abschnitt «Das heisst für HR»."),
+    ("Wie oft erscheint der Arbeitsrecht-Newsletter?", "Jeden Dienstagmorgen mit allen Beiträgen der letzten sieben Tage. Bei sehr wichtigen Entscheiden gibt es auf Wunsch eine Eilmeldung, höchstens wenige Male pro Jahr."),
+    ("Kann ich nur Arbeitsrecht abonnieren?", "Ja. Unter «Ihre Themen» auf «Anpassen» klicken und nur «Arbeitsrecht & Urteile» (und bei Bedarf «Gesetze & Politik») ausgewählt lassen. Dann erhalten Sie nur diese Rubriken."),
+    ("Für wen ist der Newsletter gedacht?", "Für HR-Leitungen, HR-Fachleute, Payroll, Führungskräfte sowie Juristinnen und Juristen in Schweizer Unternehmen, die das Arbeitsrecht aus Arbeitgebersicht im Blick behalten wollen."),
+]
+
+
+def build_arbeitsrecht_newsletter(form_html, notice):
+    """Eigene Landingpage für die Suche «Arbeitsrecht Newsletter Schweiz» (gleiches Anmeldeformular)."""
+    recent = sorted((a for a in articles() if a["category"] == "arbeitsrecht" and a.get("type") != "entwurf"),
+                    key=lambda a: a["published"], reverse=True)[:6]
+    rows = "".join(
+        f'<a class="list-row" href="artikel/{a["id"]}.html"><div class="meta"><span>{d_long(a["published"])}</span></div><h3>{e(a["title"])}</h3><p>{e(a["teaser"])}</p></a>'
+        for a in recent)
+    faq_html = '<h2>Häufige Fragen zum Arbeitsrecht-Newsletter</h2>' + "".join(
+        f'<details class="faq-item"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in AR_NL_FAQ)
+    faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in AR_NL_FAQ]}
+    body = f"""<div class="narrow page">
+<span class="eyebrow"><span class="pill">Newsletter</span>kostenlos, jeden Dienstag</span>
+<h1>Arbeitsrecht-Newsletter Schweiz</h1>
+<p class="lead">Der kostenlose Arbeitsrecht-Newsletter für Arbeitgeber und HR in der Schweiz: jeden Dienstag die neuen Urteile des Bundesgerichts und kantonaler Gerichte, Änderungen im OR und im Arbeitsgesetz und was das für Ihre Praxis heisst. Kurz eingeordnet, mit Quellen, ohne Abo und ohne Kosten.</p>
+{notice}
+{form_html}
+<h2>Das steht im Arbeitsrecht-Newsletter</h2>
+<ul class="edu-list">
+<li><b>Neue Urteile.</b> – Bundesgericht, Bundesverwaltungsgericht und kantonale Gerichte, mit Geschäftsnummer und Link zum Entscheid.</li>
+<li><b>Aus Arbeitgebersicht eingeordnet.</b> – Zu jedem Beitrag der Abschnitt «Das heisst für HR» mit konkreten Hinweisen für Kündigung, Lohnfortzahlung, Arbeitszeit und Zeugnisse.</li>
+<li><b>Gesetze und Fristen.</b> – Was sich im Obligationenrecht, im Arbeitsgesetz und bei den Sozialversicherungen ändert und ab wann es gilt.</li>
+<li><b>Kostenlos.</b> – Kein kostenpflichtiger Fachdienst, keine Werbung, jederzeit abbestellbar.</li>
+</ul>
+<h2>Zuletzt im Arbeitsrecht-Newsletter</h2>
+<div class="list">{rows}</div>
+{nl_more_links("arbeitsrecht")}
+<p>Mehr zum Thema: <a href="thema/arbeitsrecht-schweiz.html">Arbeitsrecht Schweiz im Überblick</a> und die <a href="urteile/index.html">Sammlung wichtiger Urteile zum Arbeitsrecht</a>.</p>
+{faq_html}
+</div>"""
+    write("arbeitsrecht-newsletter.html", layout("Arbeitsrecht-Newsletter", body, 0, active="newsletter", ld=[faq_ld],
+          desc="Kostenloser Arbeitsrecht-Newsletter für die Schweiz: jeden Dienstag neue Urteile des Bundesgerichts, Gesetzesänderungen und was sie für Arbeitgeber bedeuten."))
+
+
 def build_newsletter():
     archive_rows = build_newsletter_archive()
     interests = "".join(
@@ -1726,14 +1788,7 @@ def build_newsletter():
         if FR:
             notice = '<p class="notice">La newsletter en français démarre prochainement. D\'ici là, vous trouvez tous les articles ici sur le site et dans le <a href="feed.xml">flux RSS</a>.</p>'
         disabled = " disabled"
-    archive = ''  # Liste bisheriger Ausgaben auf Wunsch entfernt; Archivseiten bleiben für Links aus den Mails erreichbar
-    body = f"""<div class="narrow page">
-<span class="eyebrow"><span class="pill">Newsletter</span>kostenlos, jeden Dienstag</span>
-<h1>HR-Newsletter Schweiz: Arbeitsrecht, Lohn und HR-News</h1>
-<p class="lead">Der kostenlose Newsletter für HR und Arbeitsrecht in der Schweiz: jeden Dienstagmorgen die wichtigsten Urteile, Gesetzesänderungen, Sozialversicherungswerte und HR-News der Woche. Kompakt, mit Link zu jedem Beitrag und nur aus den Rubriken, die Sie wählen.</p>
-{notice}
-<p class="nl-gift"><b>Dankeschön:</b> Nach der Bestätigung erhalten Sie die Jahreswechsel-Checkliste 2027 für HR und Legal als PDF, zum Ausdrucken und Abhaken.</p>
-<form class="nl" id="anmelden" {action}>
+    form_html = f"""<form class="nl" id="anmelden" {action}>
   <div class="field"><label for="nl-email">E-Mail-Adresse</label><input type="email" id="nl-email" name="EMAIL" required autocomplete="email" placeholder="vorname.name@firma.ch"></div>
   <div class="field"><label for="nl-name">Vorname (optional)</label><input type="text" id="nl-name" name="VORNAME" autocomplete="given-name"></div>
   <details class="nl-topics"><summary><span class="nl-topics-label">Ihre Themen</span><span class="nl-topics-now" data-nl-count>Alle {len(CATS)} Rubriken, mit Eilmeldungen</span><span class="nl-topics-edit">Anpassen</span></summary>
@@ -1745,12 +1800,22 @@ def build_newsletter():
   <input type="hidden" name="locale" value="{'fr' if FR else 'de'}"><input type="hidden" name="html_type" value="simple">
   <div><button class="btn red" type="submit"{disabled}>Newsletter abonnieren</button></div>
   <p class="nl-hint">Nach dem Absenden erhalten Sie eine E-Mail mit einem Bestätigungslink. Erst nach dem Klick darauf ist die Anmeldung aktiv.</p>
-</form>
+</form>"""
+    archive = ''  # Liste bisheriger Ausgaben auf Wunsch entfernt; Archivseiten bleiben für Links aus den Mails erreichbar
+    body = f"""<div class="narrow page">
+<span class="eyebrow"><span class="pill">Newsletter</span>kostenlos, jeden Dienstag</span>
+<h1>HR-Newsletter Schweiz: Arbeitsrecht, Lohn und HR-News</h1>
+<p class="lead">Der kostenlose Newsletter für HR und Arbeitsrecht in der Schweiz: jeden Dienstagmorgen die wichtigsten Urteile, Gesetzesänderungen, Sozialversicherungswerte und HR-News der Woche. Kompakt, mit Link zu jedem Beitrag und nur aus den Rubriken, die Sie wählen.</p>
+{notice}
+<p class="nl-gift"><b>Dankeschön:</b> Nach der Bestätigung erhalten Sie die Jahreswechsel-Checkliste 2027 für HR und Legal als PDF, zum Ausdrucken und Abhaken.</p>
+{form_html}
 {NL_INFO}
+{nl_more_links("newsletter")}
 {support_box("", "Gefällt Ihnen HR Radar?")}
 {NL_FAQ_HTML}
 </div>"""
     write("newsletter.html", layout("Newsletter", body, 0, active="newsletter", ld=[NL_FAQ_LD], desc="Der HR Radar Newsletter: jeden Dienstag die wichtigsten News zu Arbeitsrecht, HR und Legal in der Schweiz, nur aus den Rubriken, die Sie wählen. Kostenlos, jederzeit abbestellbar."))
+    build_arbeitsrecht_newsletter(form_html, notice)
     GIFT = """<div class="pdf-cta"><div><b>Ihr Dankeschön: Jahreswechsel-Checkliste 2027</b><p>Alles, was HR, Lohn und Legal zum Jahreswechsel erledigen müssen, zum Ausdrucken und Abhaken.</p></div><a class="btn red" href="assets/downloads/hr-radar-jahreswechsel-checkliste-2027.pdf" download>PDF herunterladen</a></div>"""
     for slug, title, lead, text in (
         ("newsletter-danke", "Fast geschafft: Bitte bestätigen Sie Ihre Anmeldung",
