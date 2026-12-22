@@ -8,6 +8,7 @@ Erzeugt: index.html, artikel/, rubrik/, woche/, rechner/, aenderungen.html, arch
 import hashlib
 import html
 import re
+import urllib.parse
 import json
 import os
 import random
@@ -17,6 +18,7 @@ from datetime import date, datetime, timedelta
 from email.utils import format_datetime
 
 import tools
+import urteile
 import newsletter as nl
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -457,6 +459,8 @@ FOOT_LINKS = [("thema/arbeitsrecht-schweiz.html", "Arbeitsrecht Schweiz"), ("new
               ("karriere.html", "Karriere im HR")] + ([("stellen.html", "HR-Jobs")] if JOBS_ON else []) + [("weiterbildung.html", "HR-Weiterbildung"), ("ausbildung.html", "HR-Studium")] + \
              [("suche.html", "Suche"), ("feed.xml", "RSS-Feed"), ("ueber.html", "Über"), ("redaktion.html", "Redaktion")] + ([("unterstuetzen.html", "Unterstützen")] if SUPPORT_URL else []) + \
              ([("impressum.html", "Impressum"), ("datenschutz.html", "Datenschutz")] if HAS_PUBLISHER else [])
+if FR:  # Vorlagen gibt es nur auf Deutsch
+    FOOT_LINKS = [x for x in FOOT_LINKS if not x[0].startswith("vorlagen/")]
 
 
 def layout(title, body, depth=0, desc="", active="", article=False, noindex=False, ld=None, og_type="website", cat=None, extra_head="", show_cats=None, og=None):
@@ -1143,7 +1147,13 @@ def build_article(a, draft=False):
     tldr = f'<div class="tldr"><span class="hand">In 30 Sekunden</span><p>{e(a["summary"])}</p></div>' if a.get("sections") else f'<div class="body"><p>{e(a["summary"])}</p></div>'
     _tk = [re.sub(r"^\s*Das heisst für (HR|Legal|HR und Legal|Arbeitgeber)\s*[:–-]\s*", "", t) for t in a.get("takeaways", [])]
     takeaways = "".join(f"<li>{e(t[:1].upper() + t[1:])}</li>" for t in _tk)
-    refs = "".join(f'<span class="ref">{e(r)}</span>' for r in a.get("refs", []))
+    _uidx = urteile.page_index(sys.modules[__name__])
+    def _ref(r):
+        d = _uidx.get(urteile.az_key(r))
+        if d and d["href"] != f"artikel/{a['id']}.html":
+            return f'<a class="ref" href="{up}{d["href"]}">{e(r)}</a>'
+        return f'<span class="ref">{e(r)}</span>'
+    refs = "".join(_ref(r) for r in a.get("refs", []))
     srcs = "".join(f'<li><a href="{e(s["url"])}" rel="noopener">{e(s["label"])}</a></li>' for s in a.get("sources", []))
     tags_html = "".join(f'<a class="topic" href="{up}suche.html#{e(t)}">{e(t)}</a>' for t in a.get("tags", []))
     _all = {x["id"]: x for x in articles()}
@@ -1192,7 +1202,7 @@ def build_article(a, draft=False):
         og_url = article_og(a)
         mod = a.get("updated", a["published"])
         LASTMOD[f"artikel/{a['id']}.html"] = mod
-        art_ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"][:110],
+        art_ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": a["title"] if len(a["title"]) <= 110 else a["title"][:110].rsplit(" ", 1)[0].rstrip(",;:"),
                   "description": a["teaser"], "datePublished": a["published"], "dateModified": mod,
                   "inLanguage": "de-CH", "articleSection": CATS[k][0], "keywords": ", ".join(a.get("tags", [])),
                   "image": [og_url], "mainEntityOfPage": url,
@@ -1359,7 +1369,7 @@ def build_changes():
         blocks += f'<section class="chg-month"><h2 class="hand">{MONTHS[int(m) - 1]} {y}</h2><ul class="chg-list">{rows}</ul></section>'
     body = f"""<section class="cat-hero chg-hero"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS['gesetze']}</span>
-  <div><span class="hand">Fristenkalender</span><h1>Das ändert sich: Fristen und Inkrafttreten</h1><p class="lead">Alle kommenden Inkrafttreten, Fristen und Termine für HR auf einen Blick, nach Monat geordnet. Zum Ausdrucken für Lohnbuchhaltung und Geschäftsleitung.</p>
+  <div><span class="hand">Fristenkalender</span><h1>Das ändert sich: Fristen und Inkrafttreten</h1><p class="lead">Alle kommenden Inkrafttreten, Fristen und Termine für HR auf einen Blick, nach Monat geordnet. Zum Ausdrucken für Lohnbuchhaltung und Geschäftsleitung.</p>{jahreswechsel_links()}
   <div class="btn-row no-print"><button class="btn" id="print-btn" type="button">Seite drucken</button><a class="btn ghost" href="rubrik/gesetze.html">Alle Gesetzesbeiträge</a></div></div>
 </div></section>
 <div class="narrow page">{cal_subscribe_box()}{blocks or '<p class="empty">Aktuell sind keine kommenden Änderungen erfasst.</p>'}
@@ -1977,6 +1987,15 @@ def neuerungen_year():
     return t.year + 1 if t.month >= 9 else t.year
 
 
+def jahreswechsel_links(up=""):
+    y = neuerungen_year()
+    have = {t["slug"] for t in THEMEN}
+    links = [f'<a href="{up}thema/{neuerungen_slug()}.html">Neuerungen {y} im Überblick</a>']
+    if f"jahreswechsel-checkliste-{y}" in have:
+        links.append(f'<a href="{up}thema/jahreswechsel-checkliste-{y}.html">Jahreswechsel-Checkliste {y}</a>')
+    return f'<p class="theme-note">Zum Jahreswechsel: {" · ".join(links)}</p>'
+
+
 def neuerungen_slug():
     return f"neuerungen-{neuerungen_year()}"
 
@@ -2126,6 +2145,7 @@ def build_themes():
   {f'<h2>Passender Rechner</h2><div class="tool-grid">{tools_html}</div>' if tools_html else ''}
   {theme_tool_links(t["slug"], "" if root else up)}
   {urteile.theme_block(sys.modules[__name__], t["slug"], "" if root else up)}
+  {praxis_theme_block(t["slug"], "" if root else up)}
   <p class="theme-note">Ohne Gewähr. Allgemeine Information, keine Rechtsberatung. Massgebend sind Gesetz, Vertrag, GAV und die Umstände des Einzelfalls. Stand: {d_short(t.get('stand') or DATA['updated'])}.</p>
   {nl_inline(up, "Änderungen zu diesem Thema nicht verpassen", "Jeden Dienstag die neuen Urteile, Gesetzesänderungen und Fristen für HR, kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}
 </div>
@@ -2197,6 +2217,14 @@ def build_themes():
 
 # ---------- Praxisfragen («Frage der Woche») ----------
 _PF_PATH = os.path.join(ROOT, "data", "praxisfragen.json")
+
+
+def praxis_theme_block(slug, up):
+    fs = [f for f in praxisfragen() if slug in f.get("themen", [])]
+    if not fs:
+        return ""
+    lis = "".join(f'<li><a href="{up}praxis/{f["id"]}.html">{e(f["title"])}</a></li>' for f in fs[:6])
+    return f'<h2>Praxisfragen zum Thema</h2><ul class="ur-theme">{lis}</ul>'
 
 
 def praxisfragen():
@@ -2280,7 +2308,7 @@ def build_404():
 <div class="search-box">{SEARCH}<form action="{SITE_URL}suche.html" method="get"><input type="search" name="q" placeholder="z.B. Kündigung, BVG, Transparenzregister" aria-label="Suche"></form></div>
 <p><a class="btn" href="{SITE_URL}index.html">Zur Startseite</a> <a class="btn ghost" href="{SITE_URL}thema/index.html">Themen</a></p></div>"""
     html_ = layout("Seite nicht gefunden", body, 0, noindex=True)
-    html_ = re.sub(r'(href|src)="(?!https?:|#|mailto:|/)([^"]+)"', lambda m: f'{m.group(1)}="{SITE_URL}{m.group(2)}"', html_)
+    html_ = re.sub(r'(href|src)="(?!https?:|#|mailto:|/|\{\{)([^"]+)"', lambda m: f'{m.group(1)}="{urllib.parse.urljoin(SITE_URL, m.group(2))}"', html_)
     write("404.html", html_)
 
 

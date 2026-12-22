@@ -95,6 +95,28 @@ def all_items(B):
     return out
 
 
+def az_key(s):
+    """Vergleichsschlüssel für Urteilsnummern (DE/FR): «BGE 132 III 115», «ATF 132 III 115», «BGer 4A_44/2021», «TF 4A_44/2021»."""
+    s = re.sub(r"^(BGer|TF|Urteil|arrêt)\s+", "", (s or "").strip())
+    s = re.sub(r"^ATF\b", "BGE", s)
+    return re.sub(r"\s+", " ", s).upper()
+
+
+_AZ_IN_TEXT = re.compile(r"\b(?:BGE|ATF) \d{3} (?:I{1,3}|IV|V) \d+|\b\d[A-Z]_\d+/\d{4}\b")
+
+
+def article_mentions(a):
+    """Alle Urteilsnummern, die ein Beitrag nennt (Titel, Text, Rechtsgrundlagen)."""
+    blob = " ".join([a.get("title", ""), a.get("teaser", ""), a.get("summary", "")] + [x.get("p", "") for x in a.get("sections", [])] +
+                    a.get("refs", []) + a.get("takeaways", []))
+    return {az_key(m) for m in _AZ_IN_TEXT.findall(blob)}
+
+
+def page_index(B):
+    """Urteilsnummer -> Seite (kuratierte Urteilsseite oder Beitrag), für klickbare Rechtsgrundlagen."""
+    return {az_key(d["az"]): d for d in all_items(B)}
+
+
 def for_theme(B, slug):
     return [d for d in all_items(B) if slug in d.get("themen", [])]
 
@@ -169,6 +191,9 @@ def build(B):
         same = [x for x in items if x["thema"] == d["thema"] and x is not d][:6]
         rel = "".join(f'<li><a href="{up}{x["href"]}"><b>{e(x["az"])}</b> {e(x["titel"])}</a></li>' for x in same)
         date_txt = f' · {B.d_short(d["date"])}' if d.get("date") else ""
+        k = az_key(d["az"])
+        arts = sorted((a for a in B.articles() if k in article_mentions(a)), key=lambda a: a["published"], reverse=True)[:6]
+        arts_html = "".join(f'<li><a href="{up}artikel/{a["id"]}.html">{e(a["title"])}</a></li>' for a in arts)
         body = f"""<div class="narrow page ur-page" style="{B.cat_style('arbeitsrecht')}">
 <div class="crumbs"><a href="{up}index.html">Home</a> › <a href="index.html">Urteile</a></div>
 <span class="eyebrow"><span class="pill">{e(d["thema"])}</span>{e(d["gericht"])}{date_txt}</span>
@@ -176,6 +201,7 @@ def build(B):
 <div class="pf-short"><span class="pf-label">{"Das hat das Bundesgericht entschieden" if d["gericht"] == "Bundesgericht" else "Das hat das Gericht entschieden"}</span><p>{e(d["kern"])}</p></div>
 {f'<div class="pf-box pf-do"><h2>Das heisst für HR</h2><p>{e(d["praxis"])}</p></div>' if d.get("praxis") else ''}
 <p><a class="btn ghost" href="{d['url']}" target="_blank" rel="noopener">{"Originalentscheid auf bger.ch" if d["gericht"] == "Bundesgericht" else "Zum Entscheid"}</a></p>
+{f'<h2>Beiträge zu diesem Urteil</h2><ul class="ur-theme">{arts_html}</ul>' if arts_html else ''}
 {f'<h2>Mehr zum Thema</h2><div class="tool-chips">{themes}</div>' if themes else ''}
 {f'<h2>Weitere Urteile: {e(d["thema"])}</h2><ul class="ur-theme">{rel}</ul>' if rel else ''}
 <p class="theme-note">Vereinfachte Zusammenfassung, keine Rechtsberatung. Massgebend ist der Originalentscheid; spätere Rechtsprechung kann die Praxis präzisiert haben.</p>

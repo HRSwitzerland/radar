@@ -1579,7 +1579,21 @@
   "– Bundesgericht, Bundesverwaltungsgericht und kantonale Gerichte, mit Geschäftsnummer und Link zum Entscheid.": "– Tribunal fédéral, Tribunal administratif fédéral et tribunaux cantonaux, avec numéro de dossier et lien vers la décision.",
   "– Was sich im Obligationenrecht, im Arbeitsgesetz und bei den Sozialversicherungen ändert und ab wann es gilt.": "– Ce qui change dans le Code des obligations, la loi sur le travail et les assurances sociales, et à partir de quand.",
   "– Zu jedem Beitrag der Abschnitt «Das heisst für HR» mit konkreten Hinweisen für Kündigung, Lohnfortzahlung, Arbeitszeit und Zeugnisse.": "– Pour chaque article, la rubrique « Ce que cela signifie pour les RH » avec des conseils concrets sur le licenciement, le maintien du salaire, le temps de travail et les certificats.",
-  "– Kein kostenpflichtiger Fachdienst, keine Werbung, jederzeit abbestellbar.": "– Pas de service spécialisé payant, pas de publicité, désabonnement à tout moment."
+  "– Kein kostenpflichtiger Fachdienst, keine Werbung, jederzeit abbestellbar.": "– Pas de service spécialisé payant, pas de publicité, désabonnement à tout moment.",
+  "Bundesgerichtsurteile Arbeitsrecht": "Arrêts du Tribunal fédéral en droit du travail",
+  "Feiertage 2027 Schweiz nach Kanton": "Jours fériés 2027 en Suisse par canton",
+  "Lohn und Lohnadministration": "Salaire et administration des salaires",
+  "Neuerungen 2027 für HR und Unternehmen in der Schweiz": "Nouveautés 2027 pour les RH et les entreprises en Suisse",
+  "Temporärarbeit": "Travail temporaire",
+  "Unabhängige Plattform für HR und Arbeitsrecht in der Schweiz: News, Bundesgerichtsurteile, Themenseiten, Rechner und Vorlagen für HR-Verantwortliche.": "Plateforme indépendante pour les RH et le droit du travail en Suisse : actualités, arrêts du Tribunal fédéral, pages thématiques, calculateurs et modèles pour les responsables RH.",
+  "Neue Urteile des Bundesgerichts, des Bundesverwaltungsgerichts und kantonaler Gerichte zum Arbeitsrecht und zu den Sozialversicherungen, jeweils mit Geschäftsnummer, Link zum Urteil und dem Abschnitt «Das heisst für HR».": "Les nouveaux arrêts du Tribunal fédéral, du Tribunal administratif fédéral et des tribunaux cantonaux en droit du travail et des assurances sociales, chaque fois avec le numéro de dossier, le lien vers la décision et la rubrique « Ce que cela signifie pour les RH ».",
+  "Quelle voie convient ?": "Quelle voie convient ?",
+  "Die Frage der Woche und die wichtigsten HR-News jeden Dienstag im Postfach. Kostenlos und jederzeit abbestellbar.": "La question de la semaine et l'essentiel de l'actualité RH chaque mardi dans votre boîte mail. Gratuit et résiliable à tout moment.",
+  "Beiträge zu diesem Urteil": "Articles sur cet arrêt",
+  "Zum Jahreswechsel:": "Pour le changement d'année :",
+  "Neuerungen {n} im Überblick": "Nouveautés {n} en bref",
+  "Jahreswechsel-Checkliste {n}": "Check-list changement d'année {n}",
+  "Praxisfragen zum Thema": "Questions pratiques sur ce thème"
  },
  "sub": {
   "Ereignis vom ": "Événement du ",
@@ -1627,6 +1641,7 @@
   "Urteil ": "Arrêt ",
   " Juni ": " juin ",
   " November ": " novembre ",
-  "Themenseite: ": "Page thématique : "
+  "Themenseite: ": "Page thématique : ",
+  " und den anderen HR-Themen jeden Dienstag kompakt im Postfach. Kostenlos und jederzeit abbestellbar.": " et les autres thèmes RH chaque mardi, en bref, dans votre boîte mail. Gratuit et résiliable à tout moment."
  }
 }

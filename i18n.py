@@ -123,9 +123,42 @@ def _tr_attr(m):
     return f'{name}="{_h.escape(legal_fr(_tr_text(_h.unescape(val))), quote=True)}"'
 
 
+_LD_KEYS = {"name", "description", "text", "knowsAbout", "about", "keywords", "alternateName", "headline",
+            "articleSection", "genre", "jobTitle", "disambiguatingDescription", "abstract", "educationalLevel"}
+
+
+def _tr_ldjson(block):
+    """Strukturierte Daten (JSON-LD) auf französischen Seiten mitübersetzen (ohne URLs, Daten, Namen von Typen)."""
+    m = re.match(r'(<script[^>]*>)(.*)(</script>)$', block, re.S)
+    if not m:
+        return block
+    try:
+        data = json.loads(m.group(2))
+    except Exception:
+        return block
+
+    def tr(v):
+        if not isinstance(v, str) or v.startswith(("http", "/", "#")) or not re.search(r"[A-Za-zÄÖÜäöü]{2}", v):
+            return v
+        return legal_fr(_tr_text(v))
+
+    def walk(o, key=""):
+        if isinstance(o, dict):
+            return {k: walk(v, k) for k, v in o.items()}
+        if isinstance(o, list):
+            return [walk(v, key) for v in o]
+        if key in _LD_KEYS and isinstance(o, str):
+            if key == "keywords" and ", " in o:
+                return ", ".join(tr(x) for x in o.split(", "))
+            return tr(o)
+        return o
+
+    return m.group(1) + json.dumps(walk(data), ensure_ascii=False) + m.group(3)
+
+
 def _tr_script(block):
     if 'type="application/ld+json"' in block[:80]:
-        return block
+        return _tr_ldjson(block)
     def rep(m):
         q, s = m.group(1), m.group(2)
         if not re.search(r"[A-Za-zÄÖÜäöü]{3}", s) or s.startswith(("http", ".", "#", "/")) or re.fullmatch(r"[\w.\-/:]+", s):
@@ -298,6 +331,8 @@ def link_languages(root, site_url):
             other = (fr_path if has_fr else "fr/index.html") if not is_fr else (de_path if has_de else "index.html")
             href = up + other
             href = re.sub(r"index\.html$", "", href) or "./"
+            if base == "404.html":  # 404 wird unter beliebigen Pfaden ausgeliefert: absolut verlinken
+                href = page_url(other)
             c = c.replace("{{LANGALT}}", href)
             alt = ""
             noindex = 'name="robots" content="noindex' in c
