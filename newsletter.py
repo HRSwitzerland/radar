@@ -180,6 +180,16 @@ def _rubric_block(k, group, site_url, cats, palette):
 {"".join(_entry(a, site_url, i == 0) for i, a in enumerate(group))}</table>"""
 
 
+def _hook(issue):
+    """Aufhänger: kurzer, gern augenzwinkernder Wochenrückblick (issue["aufhaenger"]), ersetzt die nüchterne Einleitung."""
+    text = (issue.get("aufhaenger") or "").strip()
+    if not text:
+        return ""
+    return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{SUN_SOFT};border-radius:18px;border-collapse:separate;"><tr><td class="cardpad" style="padding:16px 22px 18px;">
+<div style="font-family:{SANS};font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:{CORAL};margin:0 0 6px;">Die Woche mit einem Augenzwinkern</div>
+<div style="font-family:{SANS};font-size:15px;line-height:1.65;color:{INK};">{e(text)}</div></td></tr></table>"""
+
+
 def build_issue_html(issue, articles, cats, palette, order, site_name, site_url, upcoming, personalized=True):
     """Kompakte Ausgabe: Titel, kurzes Editorial, Top-Thema, pro gewählter Rubrik höchstens 3 Beiträge
     (je Titel, ein Satz Übersicht, Weiterlesen)."""
@@ -198,7 +208,7 @@ def build_issue_html(issue, articles, cats, palette, order, site_name, site_url,
     d = issue["date"]
     inner = f"""<div style="font-family:{SANS};font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:{CORAL};">Der HR-Newsletter &nbsp;·&nbsp; {e(issue['label'])}</div>
 <h1 class="h1" style="font-family:{SERIF};font-size:28px;line-height:1.2;font-weight:700;margin:8px 0 10px;color:{INK};">{e(issue.get('title') or 'Die wichtigsten HR-News der Woche')}</h1>
-<p style="margin:0;color:{MUTED};font-size:15px;line-height:1.55;">{e(intro)}</p>
+{_hook(issue) or f'<p style="margin:0;color:{MUTED};font-size:15px;line-height:1.55;">{e(intro)}</p>'}
 {top}
 {sections}
 <p style="margin:30px 0 0;text-align:center;">{_btn(site_url, 'Alle Beiträge auf HR Radar')}</p>
