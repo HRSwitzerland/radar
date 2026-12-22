@@ -15,6 +15,139 @@
   "updated": "2026-12-22",
   "articles": [
     {
+      "id": "2c-33-2026-streikrecht-notdienst-gesetzliche-grundlage",
+      "published": "2026-12-22",
+      "date": "2026-11-17",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Bundesgericht",
+        "Streik",
+        "Personalrecht",
+        "Arbeitskonflikt"
+      ],
+      "title": "BGer 2C_33/2026: Notdienst bei Streik braucht ein Gesetz, eine Weisung genügt nicht",
+      "seo_title": "BGer 2C_33/2026: Streik-Notdienst braucht ein Gesetz",
+      "teaser": "Die Stadt Genf wollte bei einem Streik ihres Personals per Weisung einen Mindestdienst in 19 von 45 Dienststellen anordnen. Das Bundesgericht bestätigt: Wer das Streikrecht von Angestellten einschränkt, braucht dafür eine formelle gesetzliche Grundlage.",
+      "summary": "Mit Urteil 2C_33/2026 vom 17. November 2026 hat das Bundesgericht eine Beschwerde der Stadt Genf abgewiesen. Ein Mindestdienst bei Streik, der bestimmten Angestellten die Teilnahme verwehrt, schränkt das Grundrecht aus Art. 28 BV ein und braucht deshalb eine Grundlage in einem Gesetz im formellen Sinn. Eine Weisung der Exekutive, die sich auf eine offene Delegationsnorm im Personalstatut stützt, reicht nicht. Das Urteil betrifft öffentliche Arbeitgeber direkt; privaten Arbeitgebern zeigt es, wie eng die Spielräume beim Streik sind.",
+      "sections": [
+        {
+          "h": "Der Fall: Mindestdienst per Weisung",
+          "p": "Der Stadtrat (Conseil administratif) von Genf hatte 2021 eine Weisung erlassen, die bei Streiks Lohnabzüge und einen Mindestdienst regelt. In einem Anhang legte er fest, welche Dienststellen im Streikfall weiterarbeiten müssen, welche Aufgaben unverzichtbar sind und wie viele Mitarbeitende es dafür braucht. Nach Gesprächen mit den Gewerkschaften SIT und SSP reduzierte die Stadt den Kreis im März 2025 auf 19 von 45 Dienststellen und rund 306 bis 333 von knapp 4000 Mitarbeitenden, hielt aber am Grundsatz fest. Die Gewerkschaften gingen vor Gericht. Die Genfer Cour de justice hob den Mindestdienst auf: Er sei zwar im öffentlichen Interesse und in dieser Form verhältnismässig, es fehle aber die gesetzliche Grundlage."
+        },
+        {
+          "h": "Was das Bundesgericht entschieden hat",
+          "p": "Das Bundesgericht wies die Beschwerde der Stadt ab. Nach Art. 28 Abs. 4 BV kann nur «das Gesetz» bestimmten Kategorien von Personen den Streik verbieten. Gemeint ist ein Gesetz im formellen Sinn, also ein vom Parlament beschlossener Erlass, der dem Referendum untersteht, oder ein gleichwertiger Akt. Jede Einschränkung muss zudem die Voraussetzungen von Art. 36 BV erfüllen: öffentliches Interesse, Verhältnismässigkeit und gesetzliche Grundlage. Die allgemeine Bestimmung im Genfer Personalstatut, wonach die Exekutive Ausführungsbestimmungen erlassen kann, genügt dafür nicht. Will die Stadt einen Mindestdienst, muss das Gemeindeparlament ihn regeln."
+        },
+        {
+          "h": "Auch eine interne Weisung ist anfechtbar",
+          "p": "Die Stadt hatte argumentiert, ihre Weisung sei nur ein internes Arbeitsdokument für die Dienstchefs und deshalb gar nicht anfechtbar. Das Bundesgericht folgte dem nicht. Die Genfer Vorinstanz durfte ohne Willkür annehmen, dass die Weisung zusammen mit dem Schreiben an die Gewerkschaften eine Allgemeinverfügung ist: Sie verpflichtet einen bestimmbaren Kreis von Angestellten in einer konkreten Situation und schränkt ein Grundrecht ein. Zudem hielt das Gericht fest, dass Streitigkeiten über das Streikrecht zum kollektiven Arbeitsrecht gehören. Die Ausnahme für nicht vermögensrechtliche Streitigkeiten aus öffentlichen Arbeitsverhältnissen (Art. 83 lit. g BGG) greift deshalb nicht, der Weg ans Bundesgericht steht offen."
+        },
+        {
+          "h": "Einordnung für öffentliche und private Arbeitgeber",
+          "p": "Für Kantone, Gemeinden und öffentliche Unternehmen mit öffentlich-rechtlichem Personal ist die Botschaft klar: Notdienste, die Angestellten den Streik verwehren, gehören ins Personalgesetz oder in einen gleichwertigen Erlass, nicht in ein Reglement oder eine Weisung. Bestehende Streikregelungen sollten auf ihre Grundlage geprüft werden. Private Arbeitgeber sind nicht an Art. 28 Abs. 4 BV gebunden, für sie gelten die Regeln zum rechtmässigen Streik und die Friedenspflicht aus dem GAV. Das Urteil passt aber zu einer Entwicklung, die HR Radar zuletzt beim GAV-Streit bei der Swiss beschrieben hat: Arbeitskämpfe werden juristisch genauer geführt, und wer Notdienste plant, sollte das frühzeitig und mit den Sozialpartnern tun."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR im öffentlichen Dienst: Prüfen, ob ein vorgesehener Notdienst bei Streik in einem formellen Gesetz verankert ist (etwa im Personalgesetz oder einem dem Referendum unterstellten Erlass des Gemeindeparlaments); eine Weisung oder Verordnung der Exekutive reicht nach diesem Urteil nicht.",
+        "Listen mit Dienststellen und Personalbestand für den Streikfall nicht als blosses internes Dokument behandeln: Sie können als anfechtbare Allgemeinverfügung gelten.",
+        "Notdienste mit den Personalverbänden besprechen und die unverzichtbaren Aufgaben konkret begründen; das öffentliche Interesse und die Verhältnismässigkeit muss der Arbeitgeber belegen können.",
+        "Private Arbeitgeber: Notdienste und Streikfolgen (Lohn, Friedenspflicht) im GAV oder in einer Vereinbarung mit den Sozialpartnern regeln, statt sie im Konflikt einseitig anzuordnen."
+      ],
+      "refs": [
+        "BGer 2C_33/2026 vom 17.11.2026",
+        "Art. 28 BV",
+        "Art. 36 BV",
+        "Art. 83 lit. g BGG",
+        "BGE 144 I 306"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 2C_33/2026 vom 17. November 2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F17-11-2026-2C_33-2026"
+        },
+        {
+          "label": "opencaselaw: BGer 2C_33/2026 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bger_2C_33_2026"
+        },
+        {
+          "label": "Cour de justice Genève: Vorinstanz ATA/1301/2025 vom 25. November 2025",
+          "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_013_A-1508-2025_2025-11-25.pdf"
+        },
+        {
+          "label": "Fedlex: Art. 28 Bundesverfassung (Koalitionsfreiheit)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_28"
+        }
+      ]
+    },
+    {
+      "id": "verpflegungsabzug-mittagessen-zuhause-vgr-zh-sb-2025-00106",
+      "published": "2026-12-22",
+      "date": "2026-10-14",
+      "category": "lohn",
+      "tags": [
+        "Lohnausweis",
+        "Spesen",
+        "Steuern",
+        "Verpflegung"
+      ],
+      "title": "Verpflegungsabzug: Wer 5 Minuten vom Büro wohnt, erhält keine Pauschale (VGr ZH SB.2025.00106)",
+      "seo_title": "Verpflegungsabzug: Kein Abzug bei kurzem Arbeitsweg",
+      "teaser": "Ein Journalist wohnt 350 Meter von der Redaktion entfernt und wollte trotzdem die Pauschale von CHF 3'200 für auswärtige Verpflegung abziehen. Das Zürcher Verwaltungsgericht sagt nein. Für HR wird der Fall bei Arbeitgeberbestätigungen und beim Lohnausweis praktisch.",
+      "summary": "Das Verwaltungsgericht Zürich hat mit Urteil SB.2025.00106 vom 14. Oktober 2026 entschieden, dass der Pauschalabzug für Verpflegung nur zusteht, wenn die Verpflegung zu Hause nicht möglich oder nicht zumutbar ist. Bleiben nach Abzug des Arbeitswegs 50 Minuten Mittagspause, ist das Essen zu Hause zumutbar. Gegen das Urteil ist eine Beschwerde beim Bundesgericht hängig. Für Arbeitgeber zählen vor allem korrekte Angaben zu Pausen, Auswärtseinsätzen und Lunch-Checks.",
+      "sections": [
+        {
+          "h": "Der Fall: Fünf Gehminuten zur Arbeit",
+          "p": "Ein lediger Journalist mit 100-Prozent-Pensum wohnt rund 350 Meter von seinem Arbeitsplatz. In der Steuererklärung 2022 machte er den Pauschalabzug von CHF 3'200 für die Mehrkosten der auswärtigen Verpflegung geltend. Das Steueramt strich den Abzug, weil der Mann eine übliche Mittagspause von einer Stunde angegeben hatte. Im Verfahren berief er sich darauf, die Pause variiere, der Arbeitgeber verlange mindestens 30 Minuten und er habe häufig Auswärtstermine. Steuerrekursgericht und Verwaltungsgericht wiesen seine Rechtsmittel ab. Das Gericht entschied in Dreierbesetzung, weil die Frage viele Steuerpflichtige betrifft."
+        },
+        {
+          "h": "Was das Gericht entschieden hat",
+          "p": "Abziehbar sind nach Art. 26 Abs. 1 lit. b DBG und dem Zürcher Steuergesetz nur die notwendigen Mehrkosten für Verpflegung ausserhalb der Wohnstätte. Die Berufskostenverordnung des Bundes gewährt die Pauschale, wenn eine Hauptmahlzeit wegen grosser Entfernung oder kurzer Essenspause nicht zu Hause eingenommen werden kann. Massgebend ist, wie viel Zeit nach Abzug von Hin- und Rückweg für das Essen bleibt; die Zürcher Praxis verlangt dafür mindestens 40 Minuten. Beim Journalisten blieben 50 Minuten, was laut Gericht für eine warme Mahlzeit reicht. Die Auswärtstermine halfen nicht, weil er nicht belegte, wie oft sie in die Mittagszeit fielen. Eine verfassungswidrige Ungleichbehandlung verneinte das Gericht: Pauschalen seien im Steuerrecht als Massenverwaltung zulässig."
+        },
+        {
+          "h": "Wo Arbeitgeber ins Spiel kommen",
+          "p": "Im Fall verlangte das Steueramt vom Arbeitnehmer Belege zu den Mittagspausen, zu allfälligen Vorgaben des Arbeitgebers und zu Entschädigungen für Verpflegung; der Arbeitgeber stellte entsprechende Bestätigungen aus. Solche Anfragen erreichen HR regelmässig. Zudem beeinflusst der Lohnausweis den Abzug direkt: Kann jemand in einer Kantine oder einem Personalrestaurant des Arbeitgebers essen oder erhält er Lunch-Checks, ist nur der halbe Abzug zulässig (Art. 6 Abs. 2 Berufskostenverordnung). Bei Lunch-Checks bis CHF 180 pro Monat ist im Lohnausweis Feld G anzukreuzen. Ausbezahlte Mittagszulagen gehören dagegen zum Lohn in Ziffer 1, Feld G bleibt leer. Liegen die Kantinenpreise unter den Ansätzen der Steuerbehörden, entfällt der Abzug ganz."
+        },
+        {
+          "h": "Was noch offen ist",
+          "p": "Das Urteil ist nicht rechtskräftig, eine Beschwerde in öffentlich-rechtlichen Angelegenheiten ist beim Bundesgericht hängig. Der Steuerpflichtige hatte verlangt, von der 40-Minuten-Praxis wegen veränderter Essgewohnheiten abzurücken. Das Verwaltungsgericht sah dafür keinen Raum, weil das Erfordernis der Notwendigkeit im Gesetzestext steht. Entscheidet das Bundesgericht anders, könnte das die Praxis in vielen Kantonen betreffen. Bis dahin bleibt es dabei: Die kurze Distanz zum Arbeitsplatz kann den Abzug kosten."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Bestätigungen für Steuerbehörden zu Pausenregelungen, Arbeitsort und Auswärtseinsätzen sachlich und vollständig ausstellen; sie können über einen Abzug entscheiden.",
+        "Feld G im Lohnausweis korrekt setzen: ankreuzen bei Kantinenverpflegung oder Lunch-Checks bis CHF 180 pro Monat, nicht ankreuzen bei bar ausbezahlten Mittagszulagen.",
+        "Bei Mitarbeitenden mit vielen Auswärtseinsätzen über Mittag festhalten, an welchen Tagen sie unterwegs waren; ohne Belege tragen sie das Beweisrisiko.",
+        "Fragen zur Steuererklärung einzelner Mitarbeitender nicht beraten, sondern auf das Steueramt verweisen; das Bundesgerichtsurteil zum Fall abwarten."
+      ],
+      "refs": [
+        "VGr ZH SB.2025.00106/00107 vom 14.10.2026",
+        "Art. 26 Abs. 1 lit. b DBG",
+        "Art. 6 Berufskostenverordnung (SR 642.118.1)",
+        "§ 26 StG ZH"
+      ],
+      "sources": [
+        {
+          "label": "Verwaltungsgericht Zürich: Urteil SB.2025.00106 vom 14. Oktober 2026",
+          "url": "https://vgrzh.djiktzh.ch/cgi-bin/nph-omniscgi.exe?OmnisPlatform=WINDOWS&WebServerUrl=&WebServerScript=/cgi-bin/nph-omniscgi.exe&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,127.0.0.1:7000&Parametername=WWW&Schema=ZH_VG_WEB&Source=&Aufruf=getMarkupDocument&cSprache=GER&nF30_KEY=226286&W10_KEY=15738824&nTrefferzeile=20&Template=standard/results/document.fiw"
+        },
+        {
+          "label": "opencaselaw: VGr ZH SB.2025.00106 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/zh_verwaltungsgericht_SB.2025.00106"
+        },
+        {
+          "label": "Radio Central (SDA): Zürcher Gericht verweigert einem Journalisten den Verpflegungsabzug",
+          "url": "https://www.radiocentral.ch/news/schweiz/zuercher-gericht-verweigert-einem-journalisten-den-verpflegungsabzug-166325887"
+        },
+        {
+          "label": "Fedlex: Berufskostenverordnung, Art. 6",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1993/1363_1363_1363/de#art_6"
+        },
+        {
+          "label": "ESTV: FAQ Lohnausweis 2026",
+          "url": "https://www.estv.admin.ch/dam/estv/de/dokumente/dbst/formulare/dbst-form-lohna-faq-2026.pdf.download.pdf/dbst-form-lohna-faq-2026.pdf"
+        }
+      ]
+    },
+    {
       "id": "bvger-a-5964-2024-kuendigung-sicherheitspruefung-strafregister",
       "published": "2026-12-22",
       "date": "2026-11-25",

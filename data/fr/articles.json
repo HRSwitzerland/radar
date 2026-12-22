@@ -4461,6 +4461,68 @@
     }
    ],
    "_src": "66fdf289fab6"
+  },
+  "2c-33-2026-streikrecht-notdienst-gesetzliche-grundlage": {
+   "title": "TF 2C_33/2026 : un service minimum en cas de grève exige une loi, une directive ne suffit pas",
+   "seo_title": "TF 2C_33/2026 : service minimum de grève et loi",
+   "teaser": "La Ville de Genève voulait imposer par directive un service minimum dans 19 de ses 45 services en cas de grève de son personnel. Le Tribunal fédéral le confirme : restreindre le droit de grève du personnel exige une base légale formelle.",
+   "summary": "Par arrêt 2C_33/2026 du 17 novembre 2026, le Tribunal fédéral a rejeté un recours de la Ville de Genève. Un service minimum en cas de grève qui empêche certains collaborateurs d'y participer restreint le droit fondamental de l'art. 28 Cst. et doit donc reposer sur une loi au sens formel. Une directive de l'exécutif fondée sur une norme de délégation ouverte du statut du personnel ne suffit pas. L'arrêt concerne directement les employeurs publics ; aux employeurs privés, il montre à quel point la marge de manœuvre est étroite en cas de grève.",
+   "sections": [
+    {
+     "h": "Le cas : un service minimum par directive",
+     "p": "En 2021, le Conseil administratif de la Ville de Genève avait adopté une directive réglant les retenues de salaire et un service minimum en cas de grève. Dans une annexe, il fixait quels services devaient continuer à travailler en cas de grève, quelles tâches étaient indispensables et combien de collaborateurs étaient nécessaires. Après des discussions avec les syndicats SIT et SSP, la Ville a réduit en mars 2025 le périmètre à 19 services sur 45 et à environ 306 à 333 collaborateurs sur près de 4000, tout en maintenant le principe. Les syndicats ont saisi la justice. La Cour de justice genevoise a annulé le service minimum : il répondait certes à un intérêt public et était proportionné sous cette forme, mais la base légale faisait défaut."
+    },
+    {
+     "h": "Ce que le Tribunal fédéral a décidé",
+     "p": "Le Tribunal fédéral a rejeté le recours de la Ville. Selon l'art. 28 al. 4 Cst., seule « la loi » peut interdire la grève à certaines catégories de personnes. Il s'agit d'une loi au sens formel, c'est-à-dire d'un acte adopté par le parlement et soumis au référendum, ou d'un acte équivalent. Toute restriction doit en outre remplir les conditions de l'art. 36 Cst. : intérêt public, proportionnalité et base légale. La disposition générale du statut du personnel genevois, selon laquelle l'exécutif peut adopter des dispositions d'exécution, ne suffit pas. Si la Ville veut un service minimum, c'est au Conseil municipal de le régler."
+    },
+    {
+     "h": "Même une directive interne peut être attaquée",
+     "p": "La Ville soutenait que sa directive n'était qu'un document de travail interne destiné aux chefs de service et qu'elle n'était donc pas attaquable. Le Tribunal fédéral ne l'a pas suivie. L'instance genevoise pouvait admettre sans arbitraire que la directive, avec le courrier adressé aux syndicats, constituait une décision générale : elle oblige un cercle déterminable de collaborateurs dans une situation concrète et restreint un droit fondamental. Le Tribunal a en outre retenu que les litiges sur le droit de grève relèvent du droit collectif du travail. L'exception pour les contestations non pécuniaires en matière de rapports de travail de droit public (art. 83 let. g LTF) ne s'applique donc pas, et la voie du Tribunal fédéral est ouverte."
+    },
+    {
+     "h": "Portée pour les employeurs publics et privés",
+     "p": "Pour les cantons, les communes et les entreprises publiques employant du personnel de droit public, le message est clair : un service minimum qui prive des collaborateurs du droit de grève doit figurer dans la loi sur le personnel ou dans un acte équivalent, et non dans un règlement ou une directive. Les réglementations existantes en cas de grève devraient être vérifiées quant à leur base légale. Les employeurs privés ne sont pas liés par l'art. 28 al. 4 Cst. ; pour eux s'appliquent les règles sur la grève licite et l'obligation de paix découlant de la CCT. L'arrêt s'inscrit toutefois dans une évolution que HR Radar a décrite récemment à propos du conflit sur la CCT chez Swiss : les conflits du travail sont menés de manière plus juridique, et qui prévoit un service minimum devrait le faire tôt et avec les partenaires sociaux."
+    }
+   ],
+   "takeaways": [
+    "Ce que cela signifie pour les RH dans le secteur public : vérifier qu'un service minimum prévu en cas de grève est ancré dans une loi formelle (par exemple la loi sur le personnel ou un acte du conseil municipal soumis au référendum) ; selon cet arrêt, une directive ou une ordonnance de l'exécutif ne suffit pas.",
+    "Ne pas traiter les listes de services et d'effectifs prévues pour le cas de grève comme un simple document interne : elles peuvent être considérées comme une décision générale attaquable.",
+    "Discuter du service minimum avec les associations du personnel et justifier concrètement les tâches indispensables ; l'employeur doit pouvoir démontrer l'intérêt public et la proportionnalité.",
+    "Employeurs privés : régler le service minimum et les conséquences d'une grève (salaire, obligation de paix) dans la CCT ou dans un accord avec les partenaires sociaux, plutôt que de les imposer unilatéralement en plein conflit."
+   ],
+   "_src": "67d50d52241b"
+  },
+  "verpflegungsabzug-mittagessen-zuhause-vgr-zh-sb-2025-00106": {
+   "title": "Déduction pour repas : qui habite à 5 minutes du bureau n'a pas droit au forfait (VGr ZH SB.2025.00106)",
+   "seo_title": "Déduction pour repas : pas de forfait si trajet court",
+   "teaser": "Un journaliste habite à 350 mètres de la rédaction et voulait malgré tout déduire le forfait de CHF 3'200 pour les repas pris à l'extérieur. Le Tribunal administratif zurichois dit non. Pour les RH, le cas devient concret pour les attestations de l'employeur et le certificat de salaire.",
+   "summary": "Par arrêt SB.2025.00106 du 14 octobre 2026, le Tribunal administratif du canton de Zurich a jugé que la déduction forfaitaire pour repas n'est accordée que si le repas à domicile n'est pas possible ou pas raisonnablement exigible. S'il reste 50 minutes de pause de midi après déduction du trajet, manger à la maison est exigible. Un recours contre l'arrêt est pendant devant le Tribunal fédéral. Pour les employeurs, ce qui compte surtout, ce sont des indications correctes sur les pauses, les déplacements et les chèques-repas.",
+   "sections": [
+    {
+     "h": "Le cas : cinq minutes à pied jusqu'au travail",
+     "p": "Un journaliste célibataire travaillant à 100 % habite à environ 350 mètres de son lieu de travail. Dans sa déclaration d'impôt 2022, il a fait valoir la déduction forfaitaire de CHF 3'200 pour les frais supplémentaires de repas pris à l'extérieur. L'office des impôts a supprimé la déduction, car l'homme avait indiqué une pause de midi habituelle d'une heure. En procédure, il a fait valoir que la pause variait, que l'employeur exigeait au moins 30 minutes et qu'il avait souvent des rendez-vous à l'extérieur. Le Tribunal de recours en matière fiscale et le Tribunal administratif ont rejeté ses recours. Le tribunal a statué à trois juges, parce que la question concerne de nombreux contribuables."
+    },
+    {
+     "h": "Ce que le tribunal a décidé",
+     "p": "Selon l'art. 26 al. 1 let. b LIFD et la loi fiscale zurichoise, seuls les frais supplémentaires nécessaires de repas pris hors du domicile sont déductibles. L'ordonnance fédérale sur les frais professionnels accorde le forfait lorsqu'un repas principal ne peut pas être pris à domicile en raison d'une grande distance ou d'une courte pause. Ce qui est déterminant, c'est le temps qui reste pour le repas après déduction du trajet aller et retour ; la pratique zurichoise exige au moins 40 minutes. Dans le cas du journaliste, il restait 50 minutes, ce qui suffit selon le tribunal pour un repas chaud. Les rendez-vous à l'extérieur ne l'ont pas aidé, car il n'a pas prouvé à quelle fréquence ils tombaient à midi. Le tribunal a nié une inégalité de traitement contraire à la Constitution : les forfaits sont admissibles en droit fiscal en tant qu'administration de masse."
+    },
+    {
+     "h": "Où les employeurs entrent en jeu",
+     "p": "Dans ce cas, l'office des impôts a demandé au salarié des justificatifs sur ses pauses de midi, sur d'éventuelles directives de l'employeur et sur des indemnités de repas ; l'employeur a délivré les attestations correspondantes. De telles demandes arrivent régulièrement aux RH. En outre, le certificat de salaire influence directement la déduction : si une personne peut manger dans une cantine ou un restaurant du personnel de l'employeur ou reçoit des chèques-repas, seule la moitié de la déduction est admise (art. 6 al. 2 de l'ordonnance sur les frais professionnels). Pour des chèques-repas jusqu'à CHF 180 par mois, la case G du certificat de salaire doit être cochée. Les indemnités de repas versées en espèces font en revanche partie du salaire au chiffre 1, et la case G reste vide. Si les prix de la cantine sont inférieurs aux taux fixés par les autorités fiscales, la déduction est entièrement exclue."
+    },
+    {
+     "h": "Ce qui reste ouvert",
+     "p": "L'arrêt n'est pas entré en force, un recours en matière de droit public est pendant devant le Tribunal fédéral. Le contribuable avait demandé que l'on abandonne la pratique des 40 minutes en raison de l'évolution des habitudes alimentaires. Le Tribunal administratif n'y a vu aucune marge, car l'exigence de nécessité figure dans le texte de la loi. Si le Tribunal fédéral en décide autrement, cela pourrait toucher la pratique de nombreux cantons. D'ici là, la règle demeure : la courte distance jusqu'au lieu de travail peut coûter la déduction."
+    }
+   ],
+   "takeaways": [
+    "Ce que cela signifie pour les RH : établir de manière factuelle et complète les attestations destinées aux autorités fiscales sur le régime des pauses, le lieu de travail et les déplacements ; elles peuvent décider d'une déduction.",
+    "Remplir correctement la case G du certificat de salaire : la cocher en cas de repas à la cantine ou de chèques-repas jusqu'à CHF 180 par mois, ne pas la cocher en cas d'indemnités de repas versées en espèces.",
+    "Pour les collaborateurs souvent en déplacement à midi, consigner les jours où ils étaient à l'extérieur ; sans justificatifs, ce sont eux qui supportent le risque de la preuve.",
+    "Ne pas conseiller les collaborateurs individuellement sur leur déclaration d'impôt, mais les renvoyer à l'office des impôts ; attendre l'arrêt du Tribunal fédéral dans cette affaire."
+   ],
+   "_src": "7e8f0873356e"
   }
  },
  "termine": {
