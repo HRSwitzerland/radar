@@ -92,13 +92,21 @@ def main():
             os.remove(path)
             print(f"{name}: {'Test verschickt an ' + ', '.join(job['test_to']) if job['type'] == 'test' else 'versendet'} (Kampagne {cid}).")
         except Exception as exc:  # Fehler melden, aber andere Aufträge weiter versuchen
-            failures += 1
             detail = ""
             if hasattr(exc, "read"):
                 try:
                     detail = " " + exc.read().decode()[:500]
                 except Exception:
                     pass
+            if "no contacts associated" in detail:
+                # Liste/Segment ist (noch) leer: kein Fehler, Auftrag als erledigt ablegen, damit er nicht endlos wiederholt wird
+                job["skipped"] = "keine Empfänger in Liste/Segment"
+                with open(os.path.join(SENT, name), "w", encoding="utf-8") as f:
+                    json.dump({k: v for k, v in job.items() if k != "html"}, f, ensure_ascii=False, indent=1)
+                os.remove(path)
+                print(f"{name}: keine Empfänger in der Liste bzw. im Segment, nichts versendet.")
+                continue
+            failures += 1
             print(f"{name}: Fehler beim Versand: {exc}{detail}", file=sys.stderr)
     return 1 if failures else 0
 
