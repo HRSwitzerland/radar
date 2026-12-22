@@ -4368,6 +4368,68 @@
     }
    ],
    "_src": "bcfdd7f6ad24"
+  },
+  "bonus-zurueckfordern-fifa-urteil-arbeitsgericht-zuerich-ag210003": {
+   "title": "Récupérer un bonus: ce que le jugement FIFA sur CHF 23 millions enseigne aux employeurs",
+   "seo_title": "Récupérer un bonus: les leçons du jugement FIFA",
+   "teaser": "La FIFA réclamait à deux anciens hauts dirigeants CHF 23 millions de bonus liés à la Coupe du monde et a perdu devant le Tribunal du travail de Zurich. Le jugement montre quand un bonus accordé de manière douteuse reste malgré tout valable et comment un employeur perd son droit à restitution.",
+   "summary": "Le Tribunal du travail de Zurich a entièrement rejeté l'action de la FIFA en restitution de CHF 23 millions de bonus spéciaux (AG210003-L du 10 juillet 2025). Un bonus était certes entaché d'un conflit d'intérêts, mais la FIFA avait ensuite ratifié tacitement les paiements en concluant de nouveaux contrats de bonus en connaissance des montants. La FIFA a fait appel auprès du Tribunal cantonal (Obergericht), le jugement n'est pas définitif. Pour les RH et les comités de rémunération, sa motivation détaillée livre néanmoins des enseignements clairs.",
+   "takeaways": [
+    "Ne jamais laisser fixer les rémunérations des cadres dirigeants de manière croisée: une personne qui perçoit elle-même une rémunération variable ne devrait pas décider de la rémunération d'une personne qui décide à son tour de la sienne. Consigner par écrit les décisions et les récusations.",
+    "Les comités de rémunération devraient examiner activement les paiements spéciaux avant d'adopter de nouveaux plans de bonus. Celui qui ne fait rien en connaissant les montants et les contrats et conclut de nouveaux contrats risque de ratifier tacitement d'anciens paiements.",
+    "En cas de soupçon de paiements douteux, réserver expressément les prétentions au plus tard lors du départ ou du licenciement, faute de quoi une renonciation tacite menace. Mentionner les enquêtes internes en cours dans la lettre de licenciement ou de motivation.",
+    "Garder un règlement des frais clair: les coûts de négociation de son propre contrat de travail ne sont pas des frais professionnels. Faire approuver un échelon plus haut les frais auxquels la personne qui les autorise a elle-même un intérêt."
+   ],
+   "sections": [
+    {
+     "h": "Le cas: des bonus spéciaux des mois après la Coupe du monde 2010",
+     "p": "Le 1er décembre 2010, des mois après la finale de la Coupe du monde de football en Afrique du Sud, trois hauts dirigeants de la FIFA se sont vu attribuer des bonus spéciaux de CHF 23 millions au total: CHF 11 millions au président de l'époque, CHF 9 millions au secrétaire général et CHF 3 millions au directeur financier. Ils ont été versés par tranches de 2010 à 2013. La FIFA, une association inscrite au registre du commerce, a réclamé l'argent à l'ancien président et à l'ancien directeur financier; le secrétaire général n'était pas attaqué. Son reproche: les bonus avaient été décidés par des organes en situation de conflit d'intérêts. Elle réclamait en outre au directeur financier près de CHF 10'000 de frais d'avocat qu'il avait décomptés comme frais professionnels."
+    },
+    {
+     "h": "Conflit d'intérêts: des bonus réciproques valent des bonus pour soi-même",
+     "p": "Le tribunal constate d'abord que le droit privé suisse ne connaît pas de plafond pour les salaires des cadres et que des recommandations comme le Swiss Code of Best Practice vont au-delà du droit impératif. Des bonus élevés ne sont donc pas nuls du seul fait de leur montant. Il en va autrement de la procédure: le bonus du président avait été attribué par le vice-président, qui avait lui-même reçu du président un bonus d'un million de dollars. Celui qui décide de la rémunération de l'autre et inversement se trouve, selon le tribunal, dans le même conflit que s'il fixait son propre salaire. Un tel acte n'engage d'abord pas l'employeur. Pour le bonus du directeur financier, le tribunal n'a en revanche vu aucun conflit pertinent: il avait été décidé par ses supérieurs, qui ne dépendaient pas de lui."
+    },
+    {
+     "h": "Ratifié tacitement: ce que la FIFA savait ou aurait pu savoir",
+     "p": "Un acte entaché d'un conflit d'intérêts peut être ratifié après coup par un organe lui-même exempt de conflit, y compris tacitement. C'est précisément ce qui s'était produit selon le tribunal. La FIFA avait créé un comité de rémunération comprenant des membres indépendants, qui connaissait les montants litigieux par personne et au franc près, a approuvé les bonus de 2013 et a conclu en 2013 et 2014 de nouveaux contrats de bonus renvoyant expressément aux contrats de 2010. De plus, la FIFA avait fait examiner les salaires des cadres par un tiers et les avait publiquement qualifiés de conformes au marché. Est imputé à l'employeur non seulement ce que certains organes savaient effectivement, mais tout ce qui était accessible dans l'organisation à des personnes sans conflit, par exemple dans des contrats et documents bancaires classés normalement. Celui qui, dans ces circonstances, ne pose pas de questions signale que les paiements sont en ordre. Avec la ratification, tant la prétention pour enrichissement illégitime que celle en dommages-intérêts sont tombées."
+    },
+    {
+     "h": "Ce que la FIFA a bien fait et ce que montrent les frais d'avocat",
+     "p": "Le droit du travail connaît une particularité: l'employeur qui se tait sur des prétentions connues à la fin des rapports de travail y renonce en règle générale tacitement selon la jurisprudence (ATF 110 II 344). Le tribunal n'a pas retenu cette objection, car la FIFA menait déjà une enquête interne et s'était expressément réservé des dommages-intérêts dans la lettre motivant le licenciement. S'agissant des frais d'avocat, le tribunal a précisé que les coûts de négociation de son propre contrat de travail ne sont pas des frais au sens de l'art. 327a CO. La prise en charge avait en outre été autorisée par un supérieur qui profitait du même contrat. Le directeur financier n'a pourtant rien dû rembourser: une prétention pour enrichissement illégitime était prescrite, et il n'y avait pas de violation du contrat, car il avait seulement demandé le remboursement sans l'autoriser lui-même. La FIFA a fait appel du jugement à l'automne 2025 auprès du Tribunal cantonal (Obergericht) de Zurich; aucune décision n'a été publiée à ce jour."
+    }
+   ],
+   "_src": "f9efdeb83ac3"
+  },
+  "8c-509-2025-wartetage-arbeitslosenversicherung-arbeitsunfaehigkeit": {
+   "title": "TF 8C_509/2025: le délai d'attente de l'assurance-chômage se calcule sur le plein salaire, même en cas de maladie",
+   "seo_title": "TF 8C_509/2025: délai d'attente AC sur le plein salaire",
+   "teaser": "Un comptable était en incapacité de travail à 50 % au début de son chômage. Son indemnité journalière a été réduite de moitié, mais le délai d'attente de 15 jours est resté. Le Tribunal fédéral le confirme après une délibération publique.",
+   "summary": "Le nombre de jours d'attente qu'une personne au chômage sans obligation d'entretien envers des enfants doit observer dépend du gain assuré. Selon l'arrêt 8C_509/2025 du 27 octobre 2026, c'est le plein gain assuré qui est déterminant, même si l'indemnité journalière est réduite de moitié en raison d'une incapacité de travail partielle attestée médicalement. Une adaptation n'a lieu que si l'assurance-invalidité ou une autre assurance sociale a instruit une limitation durable de la capacité de gain.",
+   "takeaways": [
+    "Signaler le délai d'attente lors de l'entretien de départ: sans obligation d'entretien envers des enfants de moins de 25 ans, il s'agit de 10, 15 ou 20 jours sans indemnité de chômage selon le gain assuré.",
+    "Si une personne est en arrêt maladie au moment de son départ, vérifier si l'assurance d'indemnités journalières maladie continue de verser des prestations après le départ ou si un passage dans l'assurance individuelle est possible, et signaler ce délai à la personne.",
+    "En cas de limitation probablement longue ou durable, examiner la détection précoce de l'AI: seule une incapacité de gain instruite par l'AI modifie le gain assuré dans l'assurance-chômage.",
+    "Remplir l'attestation de l'employeur pour la caisse de chômage de manière complète et avec tous les éléments réguliers du salaire, car la caisse en déduit l'indemnité journalière et le délai d'attente."
+   ],
+   "sections": [
+    {
+     "h": "Le cas: une demi-indemnité, mais 15 jours d'attente",
+     "p": "Fin février 2023, après la fin de ses rapports de travail, un comptable s'est inscrit comme demandeur d'emploi à plein temps. Quelques jours plus tard, il a remis un certificat médical attestant une incapacité de travail de 50 % pour tout le mois de mars. L'ORP a alors réduit son aptitude au placement à 50 %. La caisse de chômage a calculé l'indemnité journalière de CHF 140 sur un gain assuré réduit de moitié de CHF 4'116 par mois, mais a retenu le plein gain assuré de CHF 8'232 pour le délai d'attente. Il en est résulté 15 jours d'attente au lieu des 5 demandés. Le Tribunal cantonal vaudois puis le Tribunal fédéral ont rejeté le recours."
+    },
+    {
+     "h": "Comment fonctionne le délai d'attente",
+     "p": "L'indemnité de chômage n'est versée qu'après un délai d'attente de cinq jours de chômage contrôlé en principe (art. 18 al. 1 LACI). Les personnes sans obligation d'entretien envers des enfants de moins de 25 ans attendent plus longtemps: 10 jours pour un gain assuré annuel de CHF 60'001 à 90'000, 15 jours jusqu'à CHF 125'000 et 20 jours au-delà. Le législateur part du principe que les personnes aux revenus plus élevés peuvent assumer elles-mêmes la première perte de gain. Le délai d'attente ne doit être observé qu'une fois par délai-cadre. Le gain assuré découle du salaire moyen des six derniers mois de cotisation ou, s'il est plus élevé, des douze derniers mois (art. 37 OACI)."
+    },
+    {
+     "h": "Pourquoi le certificat médical ne suffit pas",
+     "p": "L'assuré se fondait sur l'art. 40b OACI, selon lequel le gain déterminant pour les personnes atteintes dans leur santé est celui qu'elles pourraient obtenir compte tenu de leur capacité de gain effective. Cette disposition vise à empêcher une surindemnisation et à délimiter l'assurance-chômage par rapport à l'assurance-invalidité. Selon le Tribunal fédéral, elle suppose une incapacité de gain instruite par l'AI ou une autre assurance sociale. Des certificats médicaux attestant une incapacité de travail ne suffisent pas à eux seuls, et l'assuré ne s'était pas annoncé à l'AI. L'assurance-chômage couvre en principe la perte de gain due à la perte d'emploi, et non à la maladie. Le tribunal a laissé ouverte la question de savoir si la réduction de moitié de l'indemnité journalière était correcte; elle n'aurait de toute façon eu aucune influence sur le délai d'attente."
+    },
+    {
+     "h": "Pourquoi l'arrêt compte pour les employeurs",
+     "p": "Le Tribunal fédéral a délibéré sur le cas en audience publique à cinq juges, ce qui indique une clarification de principe. Pour les RH, l'arrêt est surtout important dans le processus de départ: celui à qui l'on demande, lors d'un licenciement, d'une convention de résiliation ou de la fin d'un engagement de durée déterminée, ce qui attend la personne concernée ne devrait pas sous-estimer le délai d'attente. Pour les collaborateurs aux salaires moyens et élevés sans obligation d'entretien envers des enfants, il faut jusqu'à 20 jours avant le versement de la première indemnité journalière, même en cas d'incapacité de travail partielle. Le cas montre en outre qu'une maladie au début du chômage peut réduire l'indemnité journalière, alors que la lacune du délai d'attente subsiste. Pour les maladies de longue durée, il est déterminant de clarifier à temps la situation avec l'assurance d'indemnités journalières maladie et l'AI."
+    }
+   ],
+   "_src": "5855408fa1d2"
   }
  },
  "termine": {
@@ -4404,7 +4466,8 @@
   "Transparenzregister: Frist, wenn alle wirtschaftlich Berechtigten im Handelsregister eingetragen sind": "Registre de transparence : délai lorsque tous les ayants droit économiques sont inscrits au registre du commerce",
   "Zustellung am Wochenende: Fristen beginnen im ganzen Bundesrecht erst am nächsten Werktag": "Notification le week-end : dans tout le droit fédéral, les délais ne commencent à courir que le jour ouvrable suivant",
   "EU-Maschinenverordnung und revidierte Schweizer Maschinenverordnung gelten; dank MRA-Aktualisierung werden Schweizer Konformitätsbewertungen in der EU weiter anerkannt": "Le règlement européen sur les machines et l'ordonnance suisse révisée sur les machines s'appliquent ; grâce à l'actualisation de l'ARM, les évaluations de la conformité suisses restent reconnues dans l'UE",
-  "MRA Schweiz-EU: Befristete Aktualisierung des Kapitels Maschinen läuft aus (Neubeurteilung mit dem Paket Schweiz-EU)": "ARM Suisse-UE : fin de l'actualisation limitée dans le temps du chapitre Machines (réévaluation avec le paquet Suisse-UE)"
+  "MRA Schweiz-EU: Befristete Aktualisierung des Kapitels Maschinen läuft aus (Neubeurteilung mit dem Paket Schweiz-EU)": "ARM Suisse-UE : fin de l'actualisation limitée dans le temps du chapitre Machines (réévaluation avec le paquet Suisse-UE)",
+  "SECO: Arbeitslosenzahlen Dezember 2026 und Jahresbilanz 2026 zu Arbeitslosigkeit und Kurzarbeit": "SECO: chiffres du chômage de décembre 2026 et bilan 2026 du chômage et du chômage partiel"
  },
  "weeks": {
   "2026-51": {
@@ -4446,6 +4509,12 @@
    "title": "Non AVS, salaire minimum 2027, registre de transparence et deux arrêts du TF",
    "intro": "Les votations du 29 novembre marquent la semaine : le non à la TVA pour la 13e rente AVS remet les cotisations salariales au premier plan, l'imposition individuelle arrive en 2032, et le salaire minimum démarre en ville de Zurich en 2027, tandis que le Valais le refuse de justesse. Pour le Legal, le temps presse pour le registre de transparence, où le premier délai d'annonce expire le 1er janvier 2027 pour de nombreuses sociétés anonymes, et l'ordonnance sur les emballages apporte de nouvelles obligations dès 2027. Deux nouveaux arrêts du Tribunal fédéral montrent quand un licenciement après des signalements de sécurité est admissible et jusqu'où doit aller la réinsertion en cas de longue maladie. En outre : des aides pratiques sur le licenciement collectif, les soldes d'heures supplémentaires en fin d'année et les certificats médicaux douteux.",
    "_src": "6250acd3c4a2"
+  },
+  "2026-52": {
+   "label": "Semaine 52/2026",
+   "title": "Chômage partiel 2027, barèmes de l'impôt à la source et conflit CCT chez Swiss",
+   "intro": "Peu avant le changement d'année, les règles pour 2027 sont fixées: pour le chômage partiel, la durée maximale est de 18 mois au lieu de 24 dès le 1er février, et les 26 cantons ont publié leurs barèmes de l'impôt à la source. Le Parlement a clos la session d'hiver avec les votations finales, le Conseil national a dit oui au paquet Suisse-UE, et le Conseil fédéral met l'allocation de prise en charge en consultation. Chez Swiss, une grève des pilotes est possible dès janvier. Le Tribunal fédéral confirme dans deux arrêts des exigences strictes pour l'enregistrement du temps de travail en cas de chômage partiel, et le jugement FIFA sur CHF 23 millions de bonus montre ce à quoi les comités de rémunération doivent veiller.",
+   "_src": "14dac7909dcc"
   }
  }
 }

@@ -12,8 +12,157 @@
     "brevo_list_id_fr": 6,
     "brevo_alert_segment_id_fr": 2
   },
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "articles": [
+    {
+      "id": "bonus-zurueckfordern-fifa-urteil-arbeitsgericht-zuerich-ag210003",
+      "published": "2026-12-22",
+      "date": "2025-07-10",
+      "category": "lohn",
+      "featured": true,
+      "tags": [
+        "Bonus",
+        "Rückforderung",
+        "Interessenkonflikt",
+        "Spesen",
+        "Kader"
+      ],
+      "title": "Bonus zurückfordern: Was das FIFA-Urteil über CHF 23 Millionen Arbeitgebern zeigt",
+      "seo_title": "Bonus zurückfordern: Lehren aus dem FIFA-Urteil",
+      "teaser": "Die FIFA verlangte von zwei früheren Spitzenfunktionären CHF 23 Millionen an WM-Boni zurück und verlor vor dem Arbeitsgericht Zürich. Das Urteil zeigt, wann ein fragwürdig zustande gekommener Bonus trotzdem gilt und wie ein Arbeitgeber seine Rückforderung verspielt.",
+      "summary": "Das Arbeitsgericht Zürich hat die Klage der FIFA auf Rückzahlung von CHF 23 Millionen Sonderboni vollständig abgewiesen (AG210003-L vom 10. Juli 2025). Ein Bonus war zwar mit einem Interessenkonflikt behaftet, die FIFA hatte die Zahlungen aber später stillschweigend genehmigt, indem sie in Kenntnis der Beträge neue Bonusverträge abschloss. Die FIFA hat das Urteil ans Obergericht weitergezogen, es ist nicht rechtskräftig. Für HR und Vergütungsausschüsse liefert die ausführliche Begründung dennoch klare Lehren.",
+      "sections": [
+        {
+          "h": "Der Fall: Sonderboni Monate nach der WM 2010",
+          "p": "Am 1. Dezember 2010, Monate nach dem Final der Fussball-WM in Südafrika, wurden drei Spitzenfunktionären der FIFA Sonderboni von zusammen CHF 23 Millionen zugesprochen: dem damaligen Präsidenten CHF 11 Millionen, dem Generalsekretär CHF 9 Millionen und dem Finanzdirektor CHF 3 Millionen. Ausbezahlt wurde in Tranchen von 2010 bis 2013. Die FIFA, ein im Handelsregister eingetragener Verein, verlangte das Geld vom früheren Präsidenten und vom früheren Finanzdirektor zurück; der Generalsekretär war nicht eingeklagt. Ihr Vorwurf: Die Boni seien von Organen beschlossen worden, die sich in Interessenkonflikten befanden. Zusätzlich forderte sie vom Finanzdirektor knapp CHF 10'000 Anwaltskosten zurück, die er als Spesen abgerechnet hatte."
+        },
+        {
+          "h": "Interessenkonflikt: Gegenseitige Boni sind wie eigene Boni",
+          "p": "Das Gericht hält zuerst fest, dass das Schweizer Privatrecht keine Obergrenze für Kaderlöhne kennt und dass Empfehlungen wie der Swiss Code of Best Practice über das zwingende Recht hinausgehen. Hohe Boni sind deshalb nicht schon wegen ihrer Höhe ungültig. Anders beim Verfahren: Der Bonus des Präsidenten war vom Vizepräsidenten zugesprochen worden, der seinerseits vom Präsidenten einen Bonus von einer Million Dollar erhalten hatte. Wer über die Vergütung des anderen entscheidet und umgekehrt, steckt nach dem Gericht im selben Konflikt, wie wenn er seinen eigenen Lohn festsetzen würde. Ein solches Geschäft verpflichtet den Arbeitgeber zunächst nicht. Beim Bonus des Finanzdirektors sah das Gericht dagegen keinen relevanten Konflikt: Ihn hatten seine Vorgesetzten beschlossen, die nicht von ihm abhängig waren."
+        },
+        {
+          "h": "Stillschweigend genehmigt: Was die FIFA wusste oder hätte wissen können",
+          "p": "Ein Geschäft mit Interessenkonflikt kann nachträglich durch ein Organ genehmigt werden, das selbst frei von Konflikten ist, und zwar auch stillschweigend. Genau das war hier nach dem Gericht geschehen. Die FIFA hatte einen Vergütungsausschuss mit unabhängigen Mitgliedern geschaffen, der die strittigen Beträge nach Person und Franken kannte, die Boni für 2013 genehmigte und 2013 und 2014 neue Bonusverträge abschloss, die ausdrücklich auf die Verträge von 2010 verwiesen. Zudem hatte die FIFA die Kaderlöhne extern prüfen lassen und öffentlich als marktüblich bezeichnet. Dem Arbeitgeber wird dabei nicht nur zugerechnet, was einzelne Organe tatsächlich wussten, sondern alles, was für konfliktfreie Personen in der Organisation abrufbar war, etwa in ordentlich abgelegten Verträgen und Bankunterlagen. Wer unter diesen Umständen nicht nachfragt, signalisiert, dass die Zahlungen in Ordnung sind. Mit der Genehmigung fielen sowohl der Bereicherungs- als auch der Schadenersatzanspruch weg."
+        },
+        {
+          "h": "Was die FIFA richtig machte und was die Anwaltskosten zeigen",
+          "p": "Im Arbeitsrecht gilt eine Besonderheit: Wer als Arbeitgeber bei Ende des Arbeitsverhältnisses zu bekannten Ansprüchen schweigt, verzichtet nach der Rechtsprechung in der Regel stillschweigend darauf (BGE 110 II 344). Diesen Einwand liess das Gericht nicht gelten, weil die FIFA bereits eine interne Untersuchung führte und sich im Begründungsschreiben zur Entlassung Schadenersatz ausdrücklich vorbehalten hatte. Bei den Anwaltskosten stellte das Gericht klar, dass Kosten für die Verhandlung des eigenen Arbeitsvertrags keine Spesen im Sinn von Art. 327a OR sind. Die Kostenübernahme hatte zudem ein Vorgesetzter bewilligt, der vom gleichen Vertrag profitierte. Zurückzahlen musste der Finanzdirektor trotzdem nichts: Ein Bereicherungsanspruch war verjährt, und eine Vertragsverletzung lag nicht vor, weil er die Abrechnung nur beantragt und nicht selbst bewilligt hatte. Die FIFA hat das Urteil im Herbst 2025 ans Obergericht des Kantons Zürich weitergezogen; ein Entscheid ist bisher nicht veröffentlicht."
+        }
+      ],
+      "takeaways": [
+        "Vergütungen der obersten Kader nie über Kreuz festlegen lassen: Wer selbst eine variable Vergütung erhält, sollte nicht über die Vergütung einer Person entscheiden, die wiederum über seine eigene befindet. Entscheide und Ausstände schriftlich festhalten.",
+        "Vergütungsausschüsse sollten Sonderzahlungen aktiv prüfen, bevor sie neue Bonuspläne beschliessen. Wer in Kenntnis von Beträgen und Verträgen nichts unternimmt und neue Verträge abschliesst, riskiert, alte Zahlungen stillschweigend zu genehmigen.",
+        "Bei Verdacht auf fragwürdige Zahlungen Ansprüche spätestens bei Austritt oder Kündigung ausdrücklich vorbehalten, sonst droht ein stillschweigender Verzicht. Laufende interne Untersuchungen im Kündigungs- oder Begründungsschreiben erwähnen.",
+        "Spesenreglement klar halten: Kosten für die Verhandlung des eigenen Arbeitsvertrags sind keine Spesen. Spesen, an denen die bewilligende Person selbst ein Interesse hat, eine Stufe höher genehmigen lassen."
+      ],
+      "refs": [
+        "Arbeitsgericht ZH AG210003-L",
+        "Obergericht ZH LA250026",
+        "Art. 327a OR",
+        "Art. 1 Abs. 2 OR",
+        "Art. 127 OR",
+        "Art. 68 ZGB",
+        "BGE 110 II 344",
+        "BGE 127 III 332"
+      ],
+      "see_also": [
+        "bonus-gratifikation-lohn-bger-praxis",
+        "4a-129-2025-mitarbeiteraktien-geldleistung"
+      ],
+      "sources": [
+        {
+          "label": "Arbeitsgericht Zürich: Urteil AG210003-L vom 10. Juli 2025 (Entscheidsammlung)",
+          "url": "https://www.gerichte-zh.ch/entscheide/entscheide-drucken.html?tx_frpentscheidsammlungextended_pi3[entscheidDrucken]=41831"
+        },
+        {
+          "label": "Opencaselaw: Urteil AG210003-L im Volltext",
+          "url": "https://mcp.opencaselaw.ch/entscheid/zh_arbeitsgericht_AG210003-L"
+        },
+        {
+          "label": "Arbeitsrecht Aktuell: FIFA-Millionenboni, wann können Arbeitgeber Boni zurückfordern? (22.12.2026)",
+          "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/12/22/fifa-millionenboni-wann-koennen-arbeitgeber-ausbezahlte-boni-zurueckfordern/"
+        },
+        {
+          "label": "cash.ch (AWP): Fifa verliert Millionen-Klage",
+          "url": "https://www.cash.ch/news/fifa-verliert-millionen-klage-gegen-blatter-und-kattner-856371"
+        },
+        {
+          "label": "Inside Paradeplatz: FIFA zieht Bonus-Urteil ans Obergericht weiter (24.10.2025)",
+          "url": "https://insideparadeplatz.ch/2025/10/24/fifa-praesident-infantino-zerrt-sepp-blatter-vors-obergericht/"
+        }
+      ]
+    },
+    {
+      "id": "8c-509-2025-wartetage-arbeitslosenversicherung-arbeitsunfaehigkeit",
+      "published": "2026-12-22",
+      "date": "2026-10-27",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Arbeitslosenversicherung",
+        "Arbeitslosigkeit",
+        "Bundesgericht",
+        "Krankheit",
+        "Austritt"
+      ],
+      "title": "BGer 8C_509/2025: Wartetage beim Arbeitslosengeld richten sich nach dem vollen Lohn, auch bei Krankheit",
+      "seo_title": "BGer 8C_509/2025: Wartetage ALV nach vollem Lohn",
+      "teaser": "Ein Buchhalter war beim Start der Arbeitslosigkeit zu 50 Prozent krankgeschrieben. Sein Taggeld wurde halbiert, die Wartezeit von 15 Tagen blieb trotzdem. Das Bundesgericht bestätigt das nach öffentlicher Beratung.",
+      "summary": "Wie viele Wartetage eine arbeitslose Person ohne Unterhaltspflichten gegenüber Kindern bestehen muss, hängt vom versicherten Verdienst ab. Massgebend ist nach dem Urteil 8C_509/2025 vom 27. Oktober 2026 der volle versicherte Verdienst, auch wenn das Taggeld wegen einer ärztlich bescheinigten Teilarbeitsunfähigkeit halbiert wird. Eine Anpassung gibt es nur, wenn die Invalidenversicherung oder eine andere Sozialversicherung eine dauerhafte Einschränkung der Erwerbsfähigkeit abgeklärt hat.",
+      "sections": [
+        {
+          "h": "Der Fall: Halbes Taggeld, aber 15 Wartetage",
+          "p": "Ein Buchhalter meldete sich Ende Februar 2023 nach dem Ende seines Arbeitsverhältnisses als vollzeitlich stellensuchend an. Wenige Tage später reichte er ein Arztzeugnis ein, das ihm für den ganzen März eine Arbeitsunfähigkeit von 50 Prozent bescheinigte. Das RAV reduzierte darauf seine Vermittlungsfähigkeit auf 50 Prozent. Die Arbeitslosenkasse berechnete das Taggeld von CHF 140 auf einem halbierten versicherten Verdienst von CHF 4'116 pro Monat, legte für die Wartezeit aber den vollen versicherten Verdienst von CHF 8'232 zugrunde. Daraus ergaben sich 15 statt der verlangten 5 Wartetage. Das Waadtländer Kantonsgericht und nun das Bundesgericht wiesen die Beschwerde ab."
+        },
+        {
+          "h": "So funktionieren die Wartetage",
+          "p": "Arbeitslosengeld gibt es erst nach einer Wartezeit von grundsätzlich fünf Tagen kontrollierter Arbeitslosigkeit (Art. 18 Abs. 1 AVIG). Wer keine Unterhaltspflichten gegenüber Kindern unter 25 Jahren hat, wartet länger: 10 Tage bei einem versicherten Jahresverdienst von CHF 60'001 bis 90'000, 15 Tage bis CHF 125'000 und 20 Tage darüber. Der Gesetzgeber geht davon aus, dass Personen mit höherem Einkommen den ersten Lohnausfall selbst überbrücken können. Die Wartezeit muss pro Rahmenfrist nur einmal bestanden werden. Der versicherte Verdienst ergibt sich aus dem Durchschnittslohn der letzten sechs oder, wenn höher, der letzten zwölf Beitragsmonate (Art. 37 AVIV)."
+        },
+        {
+          "h": "Warum das Arztzeugnis nicht reicht",
+          "p": "Der Versicherte stützte sich auf Art. 40b AVIV, wonach bei gesundheitlich beeinträchtigten Personen der Verdienst massgebend ist, den sie mit ihrer tatsächlichen Erwerbsfähigkeit erzielen könnten. Diese Bestimmung soll eine Überentschädigung verhindern und die Arbeitslosenversicherung von der Invalidenversicherung abgrenzen. Sie setzt nach dem Bundesgericht eine Erwerbsunfähigkeit voraus, die von der IV oder einer anderen Sozialversicherung abgeklärt wurde. Arztzeugnisse über eine Arbeitsunfähigkeit allein genügen nicht, und der Versicherte hatte sich nicht bei der IV angemeldet. Die Arbeitslosenversicherung deckt grundsätzlich den Lohnausfall wegen Stellenverlust, nicht wegen Krankheit. Ob die Halbierung des Taggelds richtig war, liess das Gericht offen; auf die Wartetage hätte sie ohnehin keinen Einfluss."
+        },
+        {
+          "h": "Warum das Urteil für Arbeitgeber zählt",
+          "p": "Das Bundesgericht hat den Fall in öffentlicher Sitzung mit fünf Richterinnen und Richtern beraten, was auf eine grundsätzliche Klärung hinweist. Für HR ist das Urteil vor allem im Austrittsprozess wichtig: Wer bei Kündigung, Aufhebungsvertrag oder Ende einer befristeten Anstellung gefragt wird, was auf die betroffene Person zukommt, sollte die Wartezeit nicht unterschätzen. Bei Mitarbeitenden mit mittleren und höheren Löhnen ohne Kinderunterhaltspflicht dauert es bis zu 20 Tage, bis das erste Taggeld fliesst, auch bei einer Teilarbeitsunfähigkeit. Zudem zeigt der Fall, dass eine Krankheit bei Stellenantritt in der Arbeitslosigkeit das Taggeld kürzen kann, während die Lücke über die Wartezeit bleibt. Für längere Erkrankungen ist die rechtzeitige Klärung mit Krankentaggeld- und IV-Versicherung entscheidend."
+        }
+      ],
+      "takeaways": [
+        "Im Austrittsgespräch auf die Wartezeit hinweisen: Ohne Unterhaltspflicht gegenüber Kindern unter 25 Jahren sind es je nach versichertem Verdienst 10, 15 oder 20 Tage ohne Arbeitslosengeld.",
+        "Ist jemand beim Austritt krankgeschrieben, prüfen, ob die Krankentaggeldversicherung nach dem Austritt weiterleistet oder ein Übertritt in die Einzelversicherung möglich ist, und die Person auf diese Frist hinweisen.",
+        "Bei voraussichtlich längerer oder dauerhafter Einschränkung die IV-Früherfassung prüfen: Nur eine von der IV abgeklärte Erwerbsunfähigkeit verändert den versicherten Verdienst in der Arbeitslosenversicherung.",
+        "Arbeitgeberbescheinigung für die Arbeitslosenkasse vollständig und mit allen regelmässigen Lohnbestandteilen ausfüllen, denn daraus berechnet die Kasse Taggeld und Wartetage."
+      ],
+      "refs": [
+        "BGer 8C_509/2025",
+        "Art. 18 Abs. 1 AVIG",
+        "Art. 23 Abs. 1 AVIG",
+        "Art. 37 AVIV",
+        "Art. 40b AVIV",
+        "Art. 6a AVIV"
+      ],
+      "see_also": [
+        "8c-446-2026-arztzeugnis-rueckwirkend",
+        "8c-283-2026-insolvenzentschaedigung-schadenminderungspflicht"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 8C_509/2025 vom 27. Oktober 2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F27-10-2026-8C_509-2025"
+        },
+        {
+          "label": "Opencaselaw: Urteil 8C_509/2025 im Volltext",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bger_8C_509_2025"
+        },
+        {
+          "label": "Fedlex: Art. 18 AVIG (Wartezeit)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1982/2184_2184_2184/de#art_18"
+        },
+        {
+          "label": "Fedlex: Art. 40b AVIV (Versicherter Verdienst bei Behinderten)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1983/1205_1205_1205/de#art_40_b"
+        }
+      ]
+    },
     {
       "id": "8c-264-2026-kurzarbeit-zeiterfassung-unauffindbar-rueckforderung",
       "published": "2026-12-21",
@@ -348,7 +497,6 @@
       "published": "2026-12-21",
       "date": "2026-12-18",
       "category": "lohn",
-      "featured": true,
       "tags": [
         "Quellensteuer",
         "Jahreswechsel",
@@ -10030,10 +10178,6 @@
   },
   "termine": [
     {
-      "date": "2026-12-07",
-      "label": "Nationalrat berät das Paket Schweiz-EU inkl. Lohnschutz und Kündigungsschutz für Arbeitnehmervertretungen (Massnahme 14)"
-    },
-    {
       "date": "2026-12-08",
       "label": "Sanktionen Russland: 1'569 neue Einträge in Anhang 8 der Ukraine-Verordnung gelten ab 23 Uhr"
     },
@@ -10084,6 +10228,10 @@
     {
       "date": "2027-01-01",
       "label": "Neue Wegleitung zum Lohnausweis: Bei Naturalgeschenken über CHF 600 ist nur noch der Mehrbetrag zu deklarieren (ab Steuerjahr 2027)"
+    },
+    {
+      "date": "2027-01-08",
+      "label": "SECO: Arbeitslosenzahlen Dezember 2026 und Jahresbilanz 2026 zu Arbeitslosigkeit und Kurzarbeit"
     },
     {
       "date": "2027-01-20",
@@ -10207,6 +10355,14 @@
       "title": "Lohnausweis 2027, GAV Zustellung, Nein zur Zuwanderungsabgabe",
       "intro": "Zwei Wochen vor dem Jahreswechsel klären sich die Regeln für 2027: Die neue Wegleitung zum Lohnausweis entschärft die Grenze bei Geschenken, und der GAV Zustellung gilt ab Januar für die ganze Branche. Im Parlament lehnt der Nationalrat eine Zuwanderungsabgabe für Arbeitgeber ab, der Ständerat will in der Pflege höchstens 45 Stunden pro Woche. Das Bundesgericht beurteilt eine fristlose Kündigung nach einem Handywurf als ungerechtfertigt. Für Legal wichtig: Nach einem Datenleck müssen Betroffene informiert werden, notfalls öffentlich.",
       "lead": "lohnausweis-2027-wegleitung-naturalgeschenke"
+    },
+    {
+      "id": "2026-52",
+      "label": "KW 52/2026",
+      "date": "2026-12-22",
+      "title": "Kurzarbeit 2027, Quellensteuer-Tarife und der GAV-Streit bei der Swiss",
+      "intro": "Kurz vor dem Jahreswechsel stehen die Regeln für 2027 fest: Bei der Kurzarbeit gelten ab 1. Februar höchstens 18 statt 24 Monate, und alle 26 Kantone haben ihre Quellensteuertarife veröffentlicht. Das Parlament hat die Wintersession mit den Schlussabstimmungen abgeschlossen, der Nationalrat sagte Ja zum Paket Schweiz-EU, und der Bundesrat schickt die Betreuungszulage in die Vernehmlassung. Bei der Swiss ist ab Januar ein Pilotenstreik möglich. Das Bundesgericht bestätigt in zwei Urteilen strenge Anforderungen an die Zeiterfassung bei Kurzarbeit, und das FIFA-Urteil zu CHF 23 Millionen Boni zeigt, worauf Vergütungsausschüsse achten müssen.",
+      "lead": "kurzarbeit-hoechstbezugsdauer-18-monate-februar-2027"
     }
   ]
 }
