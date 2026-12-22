@@ -15,6 +15,73 @@
   "updated": "2026-12-22",
   "articles": [
     {
+      "id": "bvger-a-5964-2024-kuendigung-sicherheitspruefung-strafregister",
+      "published": "2026-12-22",
+      "date": "2026-11-25",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Kündigung",
+        "Missbräuchliche Kündigung",
+        "Arbeitsvertrag",
+        "Sicherheitsprüfung",
+        "Personalrecht"
+      ],
+      "title": "Kündigung nach Sicherheitsprüfung: Vorbehalt im Prüfbericht genügt, eine Mahnung braucht es nicht (BVGer A-5964/2024)",
+      "seo_title": "Kündigung nach Sicherheitsprüfung (BVGer A-5964/2024)",
+      "teaser": "Eine IT-Spezialistin der Armee erhielt nach einer Personensicherheitsprüfung nur eine Sicherheitserklärung mit Vorbehalt und wurde entlassen, gut drei Monate nach einer Lohnerhöhung. Das Bundesverwaltungsgericht stützt die Kündigung. Was Arbeitgeber mit sicherheitsempfindlichen Funktionen daraus lernen können.",
+      "summary": "Das Bundesverwaltungsgericht hat am 25. November 2026 die Kündigung einer ICT-Systemingenieurin beim Kommando Cyber bestätigt. Ihr Arbeitsvertrag machte eine Sicherheitserklärung ohne Vorbehalt zur Bedingung; nach fünf Strafregistereinträgen gab es nur noch eine Erklärung mit Vorbehalt. Weil das Vertrauen zerstört war, durfte der Arbeitgeber ohne Mahnung und ohne Weiterbeschäftigung unter Auflagen kündigen. Eine kurz zuvor gewährte Lohnerhöhung machte die Kündigung nicht widersprüchlich.",
+      "sections": [
+        {
+          "h": "Der Fall: Strafverfahren gemeldet, Prüfung ausgelöst",
+          "p": "Die Frau hatte ihre Informatiklehre bei der Armee gemacht und arbeitete danach rund acht Jahre beim Kommando Cyber, zuletzt als ICT-Systemingenieurin. Ihr Arbeitsvertrag hielt fest, dass die Funktion eine Sicherheitserklärung ohne Sicherheitsrisiko voraussetzt und ein abweichendes Ergebnis ein Kündigungsgrund sein kann. Nachdem sie ihren Vorgesetzten über ein Strafverfahren wegen Drohung und Beschimpfung informiert hatte, liess der Arbeitgeber im April 2023 eine ausserordentliche Personensicherheitsprüfung durchführen. Diese ergab fünf Einträge im Strafregister zwischen 2017 und 2023: neben Drohung und Beschimpfung zwei Delikte nach dem Betäubungsmittelgesetz und zwei Auffahrunfälle. Im Mai 2024 stellte die Fachstelle eine Sicherheitserklärung mit Vorbehalt aus und schlug Auflagen vor, etwa die Meldung neuer Polizeikontakte und einen jährlichen Strafregisterauszug. Der Arbeitgeber stellte die Frau im Juli 2024 frei und kündigte im August auf Ende November 2024; sie verlangte mindestens zehn Monatslöhne Entschädigung."
+        },
+        {
+          "h": "Das Urteil: Kündigungsgrund gegeben, Mahnung entbehrlich",
+          "p": "Im Bundespersonalrecht braucht eine ordentliche Kündigung einen sachlich hinreichenden Grund, etwa den Wegfall einer vertraglichen Anstellungsbedingung (Art. 10 Abs. 3 lit. f BPG). Weil der Vertrag nur von einem möglichen Kündigungsgrund sprach, musste der Arbeitgeber sein Ermessen verhältnismässig ausüben, und das hat er nach Ansicht des Gerichts getan. Die Frau habe in sechs Jahren fünf Straftaten begangen, zuletzt mit zunehmender Schwere, und arbeite in einer Funktion mit erweiterter Sicherheitsprüfung. Dass der Arbeitgeber die Details der Delikte schon früher gekannt habe, konnte sie nicht belegen. Mildere Massnahmen wie die vorgeschlagenen Auflagen oder eine Mahnung waren nicht nötig, weil sie den Vertrauensverlust nicht hätten beheben können. Auch die lange Anstellungsdauer änderte daran nichts."
+        },
+        {
+          "h": "Lohnerhöhung und Stellenangebot: kein widersprüchliches Verhalten",
+          "p": "Die Frau machte geltend, die Kündigung sei missbräuchlich, weil sie kurz zuvor mehr Lohn und das Angebot einer anderen Stelle erhalten habe und der wahre Grund ein Konflikt mit ihrem Vorgesetzten sei. Das Gericht sah das anders. Lohnerhöhung und Stellenangebot kamen vor dem Prüfergebnis; der Lohn wurde nach einer abgeschlossenen Weiterbildung angepasst, der Stellenwechsel war wegen ihrer Entwicklung im Team angedacht. Ein Arbeitgeber muss während einer laufenden Prüfung nicht alles anhalten, zumal das Ergebnis auch positiv hätte ausfallen können. Die zwei Monate zwischen Prüfbericht und Kündigungsabsicht erklärte das Gericht mit dem Abwarten eines Rechtsmittels und internen Abklärungen. Den behaupteten Konflikt als eigentlichen Grund konnte die Frau nicht beweisen; diese Beweislast trägt nach dem Urteil die gekündigte Person."
+        },
+        {
+          "h": "Was das für private Arbeitgeber bedeutet",
+          "p": "Das Urteil betrifft Bundespersonal, die Überlegungen lassen sich aber übertragen. Unsere Einordnung: Im Privatrecht braucht eine ordentliche Kündigung keinen Grund, sie darf aber nicht missbräuchlich sein, etwa wenn ein Vorwand vorgeschoben wird (Art. 336 OR). Eine klare Vertragsklausel, dokumentierte Gründe und ein nachvollziehbarer Zeitablauf helfen in beiden Fällen. Das Bundesamt für Cybersicherheit empfiehlt Unternehmen mit Compliance-Pflichten, etwa in der Strom- und Gasversorgung, Sicherheitsüberprüfungen mit Einwilligung bereits im Bewerbungsverfahren, Wiederholungen je nach Kritikalität alle zwei bis fünf Jahre und vorab festgelegte Kriterien, welche Einträge kritisch sind. Daten über Mitarbeitende dürfen Arbeitgeber nur bearbeiten, soweit sie die Eignung für die Stelle betreffen oder für den Vertrag nötig sind (Art. 328b OR). Ob das Urteil ans Bundesgericht weitergezogen wurde, ist nicht bekannt."
+        }
+      ],
+      "takeaways": [
+        "Bei sicherheitsempfindlichen Funktionen im Arbeitsvertrag festhalten, dass eine positive Sicherheitsüberprüfung Voraussetzung ist, wie oft sie wiederholt wird und welche Folgen ein negatives Ergebnis haben kann.",
+        "Für jede Prüfung im Voraus festlegen, welche Einträge kritisch sind, Entscheide nach dem Vier-Augen-Prinzip treffen und die Gründe schriftlich festhalten.",
+        "Personalentscheide während einer laufenden Prüfung (Lohn, Stellenwechsel) sachlich begründen und dokumentieren, damit sie später nicht als widersprüchlich erscheinen.",
+        "Prüfunterlagen nur so lange aufbewahren, wie sie für die Beurteilung nötig sind, und danach löschen."
+      ],
+      "refs": [
+        "BVGer A-5964/2024",
+        "Art. 10 Abs. 3 lit. f BPG",
+        "Art. 34b und 34c BPG",
+        "Art. 39 und 41 ISG",
+        "Art. 336 OR",
+        "Art. 328b OR"
+      ],
+      "see_also": [
+        "1c-6-2026-kuendigung-krankheit-wiedereingliederung",
+        "aufbewahrungsfristen-personaldossier-arbeitgeber"
+      ],
+      "sources": [
+        {
+          "label": "Bundesverwaltungsgericht: Urteil A-5964/2024 vom 25. November 2026 (PDF)",
+          "url": "https://bvger.weblaw.ch/pdf/A-5964-2024_2026-11-25_e629cd26-b382-412a-bb92-506a88f183cf.pdf"
+        },
+        {
+          "label": "Staatssekretariat für Sicherheitspolitik SEPOS: Merkblatt Personensicherheitsprüfung nach ISG (PDF)",
+          "url": "https://www.sepos.admin.ch/dam/de/sd-web/DmCKUhETIyls/Merkblatt-Personensicherheitspr%C3%BCfung-ISG-d.pdf"
+        },
+        {
+          "label": "Bundesamt für Cybersicherheit: Empfehlung zur Personensicherheitsüberprüfung in Unternehmen (PDF)",
+          "url": "https://www.ncsc.admin.ch/dam/ncsc/de/dokumente/infos-unternehmen/empfehlungen/Empfehlung_zur_Personensicherheitsueberpruefung_1-0-DE.pdf.download.pdf/Empfehlung_zur_Personensicherheitsueberpruefung_1-0-DE.pdf"
+        }
+      ]
+    },
+    {
       "id": "bonus-zurueckfordern-fifa-urteil-arbeitsgericht-zuerich-ag210003",
       "published": "2026-12-22",
       "date": "2025-07-10",

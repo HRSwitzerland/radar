@@ -4430,6 +4430,37 @@
     }
    ],
    "_src": "5855408fa1d2"
+  },
+  "bvger-a-5964-2024-kuendigung-sicherheitspruefung-strafregister": {
+   "title": "Licenciement après un contrôle de sécurité: une réserve dans le rapport suffit, aucun avertissement n'est nécessaire (TAF A-5964/2024)",
+   "seo_title": "Licenciement après contrôle de sécurité (TAF A-5964/2024)",
+   "teaser": "Une spécialiste informatique de l'armée n'a obtenu, après un contrôle de sécurité relatif aux personnes, qu'une déclaration de sécurité assortie d'une réserve et a été licenciée, un peu plus de trois mois après une augmentation de salaire. Le Tribunal administratif fédéral confirme le licenciement. Ce que les employeurs ayant des fonctions sensibles peuvent en retenir.",
+   "summary": "Le 25 novembre 2026, le Tribunal administratif fédéral a confirmé le licenciement d'une ingénieure système TIC du Commandement Cyber. Son contrat de travail faisait d'une déclaration de sécurité sans réserve une condition; après cinq inscriptions au casier judiciaire, elle n'a plus obtenu qu'une déclaration avec réserve. La confiance étant détruite, l'employeur pouvait licencier sans avertissement et sans poursuivre les rapports de travail avec des conditions. Une augmentation de salaire accordée peu avant ne rendait pas le licenciement contradictoire.",
+   "takeaways": [
+    "Pour les fonctions sensibles, prévoir dans le contrat de travail qu'un contrôle de sécurité positif est une condition, à quelle fréquence il est répété et quelles conséquences peut avoir un résultat négatif.",
+    "Définir à l'avance, pour chaque contrôle, quelles inscriptions sont critiques, prendre les décisions selon le principe des quatre yeux et consigner les motifs par écrit.",
+    "Motiver objectivement et documenter les décisions RH prises pendant un contrôle en cours (salaire, changement de poste), afin qu'elles ne paraissent pas contradictoires par la suite.",
+    "Ne conserver les documents du contrôle qu'aussi longtemps qu'ils sont nécessaires à l'évaluation, puis les supprimer."
+   ],
+   "sections": [
+    {
+     "h": "Les faits: procédure pénale annoncée, contrôle déclenché",
+     "p": "La femme avait fait son apprentissage d'informaticienne à l'armée et avait ensuite travaillé environ huit ans au Commandement Cyber, en dernier lieu comme ingénieure système TIC. Son contrat de travail précisait que la fonction exige une déclaration de sécurité attestant l'absence de risque et qu'un résultat différent peut constituer un motif de licenciement. Après qu'elle eut informé son supérieur d'une procédure pénale pour menaces et injure, l'employeur a fait effectuer en avril 2023 un contrôle de sécurité relatif aux personnes extraordinaire. Celui-ci a révélé cinq inscriptions au casier judiciaire entre 2017 et 2023: outre les menaces et l'injure, deux infractions à la loi sur les stupéfiants et deux collisions par l'arrière. En mai 2024, le service spécialisé a émis une déclaration de sécurité avec réserve et proposé des conditions, comme l'annonce de nouveaux contacts avec la police et un extrait annuel du casier judiciaire. L'employeur a libéré la femme de son obligation de travailler en juillet 2024 et l'a licenciée en août pour fin novembre 2024; elle réclamait une indemnité d'au moins dix mois de salaire."
+    },
+    {
+     "h": "Le jugement: motif de licenciement donné, avertissement superflu",
+     "p": "En droit du personnel de la Confédération, un licenciement ordinaire nécessite un motif objectivement suffisant, par exemple la disparition d'une condition d'engagement contractuelle (art. 10, al. 3, let. f LPers). Comme le contrat ne parlait que d'un motif de licenciement possible, l'employeur devait exercer son pouvoir d'appréciation de manière proportionnée, et il l'a fait selon le tribunal. La femme a commis cinq infractions en six ans, en dernier lieu d'une gravité croissante, et occupe une fonction soumise à un contrôle de sécurité élargi. Elle n'a pas pu prouver que l'employeur connaissait déjà auparavant les détails des infractions. Des mesures plus douces comme les conditions proposées ou un avertissement n'étaient pas nécessaires, car elles n'auraient pas pu remédier à la perte de confiance. La longue durée d'engagement n'y changeait rien non plus."
+    },
+    {
+     "h": "Augmentation de salaire et offre de poste: pas de comportement contradictoire",
+     "p": "La femme faisait valoir que le licenciement était abusif, car elle avait reçu peu avant un salaire plus élevé et l'offre d'un autre poste, et que le vrai motif était un conflit avec son supérieur. Le tribunal ne l'a pas suivie. L'augmentation de salaire et l'offre de poste étaient antérieures au résultat du contrôle; le salaire avait été adapté après une formation continue achevée, et le changement de poste était envisagé en raison de son évolution au sein de l'équipe. Un employeur n'est pas tenu de tout suspendre pendant un contrôle en cours, d'autant que le résultat aurait aussi pu être positif. Le tribunal a expliqué les deux mois entre le rapport de contrôle et l'annonce de l'intention de licencier par l'attente d'un éventuel recours et par des clarifications internes. La femme n'a pas pu prouver que le conflit allégué était le véritable motif; selon le jugement, ce fardeau de la preuve incombe à la personne licenciée."
+    },
+    {
+     "h": "Ce que cela signifie pour les employeurs privés",
+     "p": "Le jugement concerne le personnel de la Confédération, mais ses réflexions peuvent être transposées. Notre appréciation: en droit privé, un licenciement ordinaire ne nécessite pas de motif, mais il ne doit pas être abusif, par exemple lorsqu'un prétexte est invoqué (art. 336 CO). Une clause contractuelle claire, des motifs documentés et un déroulement chronologique compréhensible aident dans les deux cas. L'Office fédéral de la cybersécurité recommande aux entreprises soumises à des obligations de conformité, par exemple dans l'approvisionnement en électricité et en gaz, des contrôles de sécurité avec consentement dès la procédure de recrutement, des répétitions tous les deux à cinq ans selon la criticité et des critères fixés à l'avance sur les inscriptions jugées critiques. Les employeurs ne peuvent traiter des données concernant le personnel que dans la mesure où elles portent sur les aptitudes à l'emploi ou sont nécessaires à l'exécution du contrat (art. 328b CO). On ignore si le jugement a été porté devant le Tribunal fédéral."
+    }
+   ],
+   "_src": "66fdf289fab6"
   }
  },
  "termine": {
