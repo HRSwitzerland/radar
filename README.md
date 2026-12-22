@@ -101,7 +101,7 @@ Optional ergänzt die Freitags-Ausgabe eine redaktionelle Einordnung in `weeks`:
 
 
 ## Redaktionsplan und Suchbegriffe (SEO), Stand 30.11.2026
-Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projekt-Dokument «seo-keyword-plan.md». Für jeden Artikel-Lauf gilt:
+Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projekt-Dokument «seo-keyword-plan.md». Hintergrund-Aufgabe und Frage der Woche: zuerst den Plan «Themenlücken schliessen» weiter unten prüfen und das nächste offene Thema nehmen. Für jeden Artikel-Lauf gilt:
 
 **Herausgeber**
 - Den Herausgeber auf der Seite nie mit Namen nennen, auch nicht in Artikeln, Newslettern oder Bildern. Erlaubt ist nur die Beschreibung aus `site.publisher_about`.
@@ -142,6 +142,28 @@ Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projek
   - [ ] Lernende: Rechte und Pflichten im Betrieb
   - [ ] Austritt und Offboarding (Checkliste)
 - Erledigt am 30.11.2026: `mindestloehne`, `lohnausweis`, Ausbau `sozialversicherungen-lohn` (Werte 2026/2027), Seite `redaktion.html`.
+
+**Themenlücken schliessen (Plan vom 22.12.2026, von Marc beauftragt)**
+Zu einigen Themenseiten gibt es kaum Beiträge, deshalb fehlen dort Querverweise. Die Hintergrund-Aufgabe (Mo/Mi/Fr) und die Frage der Woche (Fr) nehmen diese Themen in der folgenden Reihenfolge. Der Plan gilt verbindlich, ausser es gibt an dem Tag ein deutlich dringenderes Thema; dann wird das geplante Thema auf den nächsten Lauf verschoben, nicht gestrichen. Erledigtes hier abhaken ([x], Datum, id).
+Pflicht für jeden dieser Beiträge: `tags` so setzen, dass sie zu `match.tags` der genannten Themenseite passen (sonst entsteht kein Querverweis), in `refs` die einschlägigen Gesetzesartikel, Arbeitgebersicht. Bei Praxisfragen `themen` mit dem slug der Themenseite.
+
+Hintergrundartikel (montags und mittwochs; freitags gilt weiter die Regel mit Hintergrund, neuer Themenseite und Prüfung):
+  - [ ] Mi 23.12.2026 · Lohnausweis 2027 ohne Fehler ausfüllen: häufige Fehler, Gehaltsnebenleistungen, Geschenke (neue Regel erst ab Steuerjahr 2027) → `lohnausweis`
+  - [ ] Mo 28.12.2026 · Konkurrenzverbot: Voraussetzungen, Dauer und Gebiet, Karenzentschädigung, Konventionalstrafe, BGer-Praxis → `konkurrenzverbot`
+  - [ ] Mi 30.12.2026 · Arbeitsvertrag: Was hinein muss (Informationspflicht Art. 330b OR), Schriftform, typische Klauseln aus Arbeitgebersicht → `arbeitsvertrag`
+  - [ ] Mo 04.01.2027 · Probezeit: Dauer, Verlängerung bei Krankheit, Kündigung in der Probezeit, Fehler bei Vertragsklauseln → `probezeit`
+  - [ ] Mi 06.01.2027 · Aufhebungsvertrag: wann er gültig ist (gleichwertige Zugeständnisse), Folgen für ALV und Sperrfrist, Mustervorgehen → `aufhebungsvertrag`
+  - [ ] Mo 11.01.2027 · Freistellung: Lohn, Anrechnung von Ferien und Überstunden, Zwischenverdienst, Rückruf → `freistellung`
+  - [ ] Mi 13.01.2027 · Mutterschaft und Vaterschaft im Betrieb: Kündigungsschutz, EO, Ferienkürzung, Rückkehr → `mutterschaft-vaterschaft`
+  - [ ] Mo 18.01.2027 · Krankentaggeldversicherung in der Praxis: Leistungsende, Übertritt in die Einzelversicherung, Kündigung bei langer Krankheit → `krankentaggeldversicherung`
+  - [ ] Mi 20.01.2027 · Kündigung älterer Mitarbeitender: Vorgehen Schritt für Schritt, aktuelle Rechtsprechung → `kuendigung-aeltere-mitarbeitende`
+
+Frage der Woche (freitags):
+  - [ ] Fr 25.12.2026 · «Müssen Ferien während der Freistellung bezogen werden?» → `freistellung`, `ferien`
+  - [ ] Fr 01.01.2027 · «Verlängert sich die Probezeit, wenn jemand krank ist?» → `probezeit`
+  - [ ] Fr 08.01.2027 · «Gilt ein Konkurrenzverbot auch ohne Entschädigung?» → `konkurrenzverbot`
+  - [ ] Fr 15.01.2027 · «Gehören Geschenke und Gutscheine in den Lohnausweis?» → `lohnausweis`
+  - [ ] Fr 22.01.2027 · «Darf man nach der Rückkehr aus dem Mutterschaftsurlaub kündigen?» → `mutterschaft-vaterschaft`
 
 ## SEO-Feinschliff
 - `SEO_OVERRIDES` in build.py setzt Suchmaschinen-Titel und -Beschreibungen für Übersichtsseiten, Rubriken und Rechner.
