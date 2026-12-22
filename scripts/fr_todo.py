@@ -20,7 +20,7 @@ SPEC = {
     "urteile": ("urteile.json", "items", "az", None, None),
     "praxisfragen": ("praxisfragen.json", "fragen", "id", None, "date"),
     "weeks": ("articles.json", "weeks", "id", None, "id"),
-    "newsletters": ("articles.json", "newsletters", "id", ["label", "title", "intro"], "date"),
+    "newsletters": ("articles.json", "newsletters", "id", ["label", "title", "intro", "aufhaenger"], "date"),
 }
 TARGET = {"articles": ("articles.json", "articles"), "themen": ("themen.json", "themen"),
           "urteile": ("urteile.json", "items"), "praxisfragen": ("praxisfragen.json", "fragen"),
@@ -28,11 +28,15 @@ TARGET = {"articles": ("articles.json", "articles"), "themen": ("themen.json", "
 SKIP = {"id", "slug", "az", "category", "date", "published", "effective", "stand", "match", "refs", "sources", "see_also", "tags", "pdf", "tools", "vorlage", "url", "u", "th", "img", "lead", "top", "articles", "label_short", "herkunft", "themen"}
 
 
+OPTIONAL = {"aufhaenger"}
+
+
 def src_hash(kind, x):
     """Fingerabdruck der deutschen Texte eines Eintrags: ändert sich das Original, wird neu übersetzt."""
     import hashlib
     fields = SPEC[kind][3] or sorted(k for k, v in x.items() if k not in SKIP and isinstance(v, (str, list, dict)))
-    blob = json.dumps({f: x.get(f) for f in fields}, ensure_ascii=False, sort_keys=True)
+    # später ergänzte, optionale Felder nur mitzählen, wenn vorhanden (sonst gälten alle alten Einträge als geändert)
+    blob = json.dumps({f: x.get(f) for f in fields if f not in OPTIONAL or f in x}, ensure_ascii=False, sort_keys=True)
     return hashlib.sha1(blob.encode("utf-8")).hexdigest()[:12]
 
 
