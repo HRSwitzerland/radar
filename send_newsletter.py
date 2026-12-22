@@ -93,7 +93,13 @@ def main():
             print(f"{name}: {'Test verschickt an ' + ', '.join(job['test_to']) if job['type'] == 'test' else 'versendet'} (Kampagne {cid}).")
         except Exception as exc:  # Fehler melden, aber andere Aufträge weiter versuchen
             failures += 1
-            print(f"{name}: Fehler beim Versand: {exc}", file=sys.stderr)
+            detail = ""
+            if hasattr(exc, "read"):
+                try:
+                    detail = " " + exc.read().decode()[:500]
+                except Exception:
+                    pass
+            print(f"{name}: Fehler beim Versand: {exc}{detail}", file=sys.stderr)
     return 1 if failures else 0
 
 
