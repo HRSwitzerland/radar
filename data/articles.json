@@ -664,7 +664,8 @@
       "see_also": [
         "8c-305-2026-kurzarbeit-arbeitszeiterfassung-rueckforderung",
         "kurzarbeit-hoechstbezugsdauer-18-monate-februar-2027",
-        "aufbewahrungsfristen-personaldossier-arbeitgeber"
+        "aufbewahrungsfristen-personaldossier-arbeitgeber",
+        "bvger-b-3301-2026-kurzarbeit-stundenwerte-rueckforderung"
       ],
       "sources": [
         {
@@ -702,7 +703,7 @@
         "Kündigungsfrist",
         "Kündigung"
       ],
-      "title": "Sperrfrist bei kurzer Krankheit: Drei Tage nach Zahn-OP zählen nicht (AppGer BS ZB.2026.6)",
+      "title": "Sperrfrist bei kurzer Krankheit: Wann drei Tage die Kündigungsfrist nicht verlängern (AppGer BS ZB.2026.6)",
       "seo_title": "Sperrfrist bei kurzer Krankheit: AppGer BS ZB.2026.6",
       "teaser": "Eine Arbeitnehmerin war während der Kündigungsfrist drei Tage nach einer Weisheitszahn-Operation krankgeschrieben. Hätte das die Frist verlängert, wäre eine spätere Schwangerschaft noch ins Arbeitsverhältnis gefallen. Das Appellationsgericht Basel-Stadt verneinte das gleich doppelt.",
       "summary": "Das Appellationsgericht Basel-Stadt hat am 15. Juli 2026 entschieden, dass eine dreitägige Arbeitsunfähigkeit nach einem zahnärztlichen Routineeingriff die Kündigungsfrist nicht unterbricht (ZB.2026.6, publiziert am 17. Dezember 2026). Die Berufung auf die Sperrfrist sei rechtsmissbräuchlich, wenn ausgeschlossen erscheint, dass die Arbeitsunfähigkeit die Stellensuche merklich beeinträchtigt. Zudem habe die Arbeitnehmerin nicht dargelegt, dass die Operation medizinisch nötig und die Arbeitsunfähigkeit damit unverschuldet war. Gegen den Entscheid ist eine Beschwerde beim Bundesgericht hängig.",
@@ -753,7 +754,8 @@
           "label": "Arbeitsrecht-Aktuell: Keine Sperrwirkung von kurzfristiger Arbeitsunfähigkeit?, 19.12.2026",
           "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/12/19/keine-sperrwirkung-von-kurzfristiger-arbeitsunfaehigkeit/"
         }
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     {
       "id": "arbeit-trotz-krankheit-arbeitgeber-pflichten-coop-vorwuerfe",
@@ -1103,7 +1105,7 @@
       "sections": [
         {
           "h": "Was in Wetzikon passiert ist",
-          "p": "Das Bezirksgericht Hinwil hat am Freitag, 18. Dezember, den Nachlassvertrag der GZO AG nicht bestätigt und den Konkurs über das Spital eröffnet. Gläubiger mit Forderungen von rund 195 Millionen Franken hatten dem Vertrag nicht zugestimmt; das Spital war seit 2024 in Nachlassstundung. Am Samstag teilte das Konkursamt mit, es habe einen Vertrag mit der Klinikgruppe Swiss Medical Network und dem Immobilienunternehmen Infracore geschlossen: Ab Montag führt Swiss Medical Network das Spital unter Aufsicht des Konkursamts, die bisherige Spitalleitung und die Teams bleiben im Einsatz, und die beiden Firmen tragen das wirtschaftliche Risiko. Grundstück und Betrieb sollen an die beiden Firmen verkauft werden, die Gläubiger stimmen voraussichtlich Anfang Februar 2027 darüber ab. Wie die rund 900 Arbeitsverhältnisse in dieser Übergangszeit rechtlich ausgestaltet sind, ist öffentlich nicht bekannt."
+          "p": "Das Bezirksgericht Hinwil hat am Freitag, 18. Dezember, den Nachlassvertrag der GZO AG nicht bestätigt und den Konkurs über das Spital eröffnet. Gläubiger mit Forderungen von rund 195 Millionen Franken hatten dem Vertrag nicht zugestimmt; das Spital war seit 2024 in Nachlassstundung. Am Samstag teilte das Konkursamt mit, es habe einen Vertrag mit der Klinikgruppe Swiss Medical Network und dem Immobilienunternehmen Infracore geschlossen. Ab Montag führt Swiss Medical Network das Spital unter Aufsicht des Konkursamts. Die bisherige Spitalleitung und die Teams bleiben im Einsatz, das wirtschaftliche Risiko tragen die beiden Firmen. Grundstück und Betrieb sollen an die beiden Firmen verkauft werden, die Gläubiger stimmen voraussichtlich Anfang Februar 2027 darüber ab. Wie die rund 900 Arbeitsverhältnisse in dieser Übergangszeit rechtlich ausgestaltet sind, ist öffentlich nicht bekannt."
         },
         {
           "h": "Der Konkurs beendet die Verträge nicht",
@@ -1512,10 +1514,10 @@
         }
       ],
       "takeaways": [
-        "Das heisst für HR: Für die Anstellung von Personen mit Status S genügt schon heute eine Meldung an die kantonale Behörde, etwa über EasyGov.swiss. Der neue Anspruch auf Kantonswechsel gilt erst nach Ablauf der Referendumsfrist und dem Inkrafttreten.",
-        "Das heisst für HR: Wer Absolventinnen und Absolventen höherer Fachschulen oder Postdocs aus Drittstaaten halten will, sollte die Verordnungsanpassungen des Bundesrats zur Umsetzung verfolgen; bis dahin gelten die bisherigen Zulassungsregeln.",
-        "Das heisst für HR: Mit der E-Plattform können Mitarbeitende ab frühestens 2028 jederzeit kontrollieren, ob Löhne korrekt mit der Ausgleichskasse abgerechnet wurden. Saubere Lohnmeldungen und eine rasche Korrektur von Fehlern werden damit noch wichtiger.",
-        "Das heisst für HR: Weisen Sie Mitarbeitende, die Beitragslücken vermuten, schon heute auf den bestellbaren Auszug aus dem individuellen Konto hin; Lücken lassen sich nur für die letzten fünf Jahre schliessen."
+        "Für die Anstellung von Personen mit Status S genügt schon heute eine Meldung an die kantonale Behörde, etwa über EasyGov.swiss. Der neue Anspruch auf Kantonswechsel gilt erst nach Ablauf der Referendumsfrist und dem Inkrafttreten.",
+        "Wer Absolventinnen und Absolventen höherer Fachschulen oder Postdocs aus Drittstaaten halten will, sollte die Verordnungsanpassungen des Bundesrats zur Umsetzung verfolgen; bis dahin gelten die bisherigen Zulassungsregeln.",
+        "Mit der E-Plattform können Mitarbeitende ab frühestens 2028 jederzeit kontrollieren, ob Löhne korrekt mit der Ausgleichskasse abgerechnet wurden. Saubere Lohnmeldungen und eine rasche Korrektur von Fehlern werden damit noch wichtiger.",
+        "Weisen Sie Mitarbeitende, die Beitragslücken vermuten, schon heute auf den bestellbaren Auszug aus dem individuellen Konto hin; Lücken lassen sich nur für die letzten fünf Jahre schliessen."
       ],
       "refs": [
         "26.045",
@@ -1550,7 +1552,10 @@
           "url": "https://www.parlament.ch/poly/AbstimmungSR/52/out/Abstimmung_52_8645.pdf"
         }
       ],
-      "seo_title": "Schlussabstimmungen Wintersession 2026: Was HR wissen muss"
+      "seo_title": "Schlussabstimmungen Wintersession 2026: Was HR wissen muss",
+      "see_also": [
+        "status-s-arbeitsmarkt-staenderat-2026"
+      ]
     },
     {
       "id": "paket-schweiz-eu-nationalrat-ja-arbeitgeber-was-offen-ist",
@@ -2146,7 +2151,8 @@
       ],
       "see_also": [
         "8c-305-2026-kurzarbeit-arbeitszeiterfassung-rueckforderung",
-        "8c-731-2024-kurzarbeit-familienunternehmen"
+        "8c-731-2024-kurzarbeit-familienunternehmen",
+        "8c-264-2026-kurzarbeit-zeiterfassung-unauffindbar-rueckforderung"
       ],
       "sources": [
         {
@@ -2482,7 +2488,7 @@
         },
         {
           "h": "Fristlos geht es in der Regel nicht",
-          "p": "Eine fristlose Kündigung setzt eine besonders schwere Verfehlung voraus oder eine leichtere, die trotz Verwarnung wiederholt wird (Art. 337 OR). Den Vorwurf, jemand habe seine Produktion gedrosselt, liess das Bundesgericht in BGE 127 III 351 grundsätzlich nicht als Grund für eine sofortige Entlassung gelten und verwies auf seine ältere Praxis (BGE 97 II 142); geschützt wurde die Entlassung dort nur, weil der Mann einen Kollegen schwer bedroht hatte. Kleine Verspätungen hätten sich nach einer Verwarnung wiederholen müssen. Entscheidend ist der Unterschied zwischen Nichtkönnen und Nichtwollen: Wer Weisungen trotz klarer Verwarnung beharrlich missachtet, verletzt seine Pflichten; wer überfordert ist, wird ordentlich entlassen. Ist die fristlose Kündigung ungerechtfertigt, schuldet der Arbeitgeber den Lohn bis zum Ablauf der ordentlichen Frist und dazu meist eine Entschädigung von bis zu sechs Monatslöhnen (Art. 337c OR)."
+          "p": "Eine fristlose Kündigung setzt eine besonders schwere Verfehlung voraus oder eine leichtere, die trotz Verwarnung wiederholt wird (Art. 337 OR). Den Vorwurf, jemand habe seine Produktion gedrosselt, liess das Bundesgericht in BGE 127 III 351 grundsätzlich nicht als Grund für eine sofortige Entlassung gelten und verwies auf seine ältere Praxis (BGE 97 II 142). Geschützt wurde die Entlassung dort nur, weil der Mann einen Kollegen schwer bedroht hatte. Kleine Verspätungen hätten sich nach einer Verwarnung wiederholen müssen. Entscheidend ist der Unterschied zwischen Nichtkönnen und Nichtwollen: Wer Weisungen trotz klarer Verwarnung beharrlich missachtet, verletzt seine Pflichten; wer überfordert ist, wird ordentlich entlassen. Ist die fristlose Kündigung ungerechtfertigt, schuldet der Arbeitgeber den Lohn bis zum Ablauf der ordentlichen Frist und dazu meist eine Entschädigung von bis zu sechs Monatslöhnen (Art. 337c OR)."
         },
         {
           "h": "Lohn kürzen? Nur mit Vertragsänderung",
@@ -3306,7 +3312,8 @@
       ],
       "see_also": [
         "kuendigungsschutz-personalvertreter-nationalrat-ja-massnahme-14",
-        "drittstaatenkontingente-2027-unveraendert"
+        "drittstaatenkontingente-2027-unveraendert",
+        "paket-schweiz-eu-nationalrat-ja-arbeitgeber-was-offen-ist"
       ],
       "sources": [
         {
@@ -3436,10 +3443,10 @@
         }
       ],
       "takeaways": [
-        "Das heisst für HR: Prüfen Sie bis Ende Dezember, ob Ihr Betrieb oder ein Betriebsteil Zustelldienste erbringt, auch als Subunternehmer oder mit eigener Paket- und Kurierlogistik.",
-        "Das heisst für HR: Lohnlisten mit der GAV-Lohntabelle und allfälligen kantonalen Mindestlöhnen abgleichen; bei Stundenlöhnern Ferien- und Feiertagszuschläge sowie den Vollzugskostenabzug im Januar-Lohnlauf korrekt einrichten.",
-        "Das heisst für HR: Einsatzplanung auf die Zwei-Stunden-Regel ausrichten und eine Zeiterfassung bereitstellen, die bei Kontrollen der paritätischen Kommission vorgewiesen werden kann.",
-        "Das heisst für HR: Wer mit selbständigen Kurieren arbeitet, sollte die Abgrenzung zum Arbeitsverhältnis sorgfältig dokumentieren, denn wird ein Kurier als Arbeitnehmer eingestuft, kann er die GAV-Mindeststandards einfordern."
+        "Prüfen Sie bis Ende Dezember, ob Ihr Betrieb oder ein Betriebsteil Zustelldienste erbringt, auch als Subunternehmer oder mit eigener Paket- und Kurierlogistik.",
+        "Lohnlisten mit der GAV-Lohntabelle und allfälligen kantonalen Mindestlöhnen abgleichen; bei Stundenlöhnern Ferien- und Feiertagszuschläge sowie den Vollzugskostenabzug im Januar-Lohnlauf korrekt einrichten.",
+        "Einsatzplanung auf die Zwei-Stunden-Regel ausrichten und eine Zeiterfassung bereitstellen, die bei Kontrollen der paritätischen Kommission vorgewiesen werden kann.",
+        "Wer mit selbständigen Kurieren arbeitet, sollte die Abgrenzung zum Arbeitsverhältnis sorgfältig dokumentieren, denn wird ein Kurier als Arbeitnehmer eingestuft, kann er die GAV-Mindeststandards einfordern."
       ],
       "refs": [
         "Art. 356 ff. OR",
@@ -4040,7 +4047,8 @@
       ],
       "see_also": [
         "streik-sozialplan-stellenabbau-just-eat",
-        "sbb-lohnverhandlungen-2027-schiedsgericht"
+        "sbb-lohnverhandlungen-2027-schiedsgericht",
+        "streik-swiss-piloten-lohn-kuendigung-was-arbeitgeber-wissen"
       ],
       "sources": [
         {
@@ -4327,7 +4335,7 @@
         "Krankheit",
         "Arztzeugnis"
       ],
-      "title": "BGer 4A_236/2026: Neue Krankheit nach Unfall löst neue Sperrfrist aus, Kündigung nichtig",
+      "title": "BGer 4A_236/2026: Neue, vom Unfall unabhängige Krankheit löst neue Sperrfrist aus",
       "seo_title": "BGer 4A_236/2026: Neue Krankheit, neue Sperrfrist",
       "teaser": "Eine Arbeitgeberin kündigte einem Pflegefachmann kurz nach Ablauf der Sperrfrist wegen eines Arbeitsunfalls. Weil gleichzeitig eine neue, vom Unfall unabhängige Arbeitsunfähigkeit begann, war die Kündigung nichtig. Das Bundesgericht zeigt, wie Gerichte die Unabhängigkeit zweier Arbeitsunfähigkeiten beurteilen und welche Rolle der Vertrauensarzt spielt.",
       "summary": "Mit Urteil 4A_236/2026 vom 17. November 2026 hat das Bundesgericht eine Genfer Lohnforderung bestätigt: Die Kündigung eines Pflegefachmanns fiel in eine neue Sperrfrist nach Art. 336c Abs. 1 lit. b OR und war daher nichtig. Nach einem Treppensturz folgte eine zweite Arbeitsunfähigkeit mit anderen Beschwerden, die die kantonalen Gerichte als unabhängig vom Unfall werteten. Die Beweislast dafür trägt zwar der Arbeitnehmer, an den Nachweis dürfen aber keine zu absoluten Anforderungen gestellt werden. Dass der Vertrauensarzt der Arbeitgeberin selbst von einer neuen Pathologie sprach, wog schwer.",
@@ -4351,7 +4359,7 @@
       ],
       "takeaways": [
         "Vor einer Kündigung prüfen, ob in den Tagen um den Zugang eine Arbeitsunfähigkeit läuft oder angekündigt ist, auch eine teilweise; im Zweifel den Zugang verschieben.",
-        "Eine neue Diagnose mit anderen Beschwerden kann eine neue Sperrfrist auslösen, auch wenn sie direkt an eine frühere Arbeitsunfähigkeit anschliesst.",
+        "Eine neue Diagnose mit anderen Beschwerden kann eine neue Sperrfrist auslösen, auch wenn sie direkt an eine frühere Arbeitsunfähigkeit anschliesst, sofern sie auf einer eigenständigen, von der ersten unabhängigen Ursache beruht.",
         "Beim Vertrauensarzt konkrete Fragen stellen (Zusammenhang mit früherer Arbeitsunfähigkeit, Grad und Dauer) und Zweifel schriftlich festhalten lassen; seine Einschätzung wirkt im Prozess auch gegen den Arbeitgeber.",
         "Bei einer möglicherweise nichtigen Kündigung rasch reagieren und nach Ablauf der Sperrfrist vorsorglich neu kündigen, statt Lohnrisiken bis zum Prozess auflaufen zu lassen."
       ],
@@ -4363,7 +4371,8 @@
       ],
       "see_also": [
         "krankheit-kuendigung-sperrfristen",
-        "1c-6-2026-kuendigung-krankheit-wiedereingliederung"
+        "1c-6-2026-kuendigung-krankheit-wiedereingliederung",
+        "appger-bs-zb-2026-6-sperrfrist-kurze-arbeitsunfaehigkeit"
       ],
       "sources": [
         {
@@ -4374,7 +4383,8 @@
           "label": "Arbeitsrecht-Aktuell: Kündigung zur Unzeit, wann löst eine neue Erkrankung eine neue Sperrfrist aus? (10.12.2026)",
           "url": "https://www.arbeitsrecht-aktuell.ch/de/2026/12/10/kuendigung-zur-unzeit-wann-loest-eine-neue-erkrankung-eine-neue-sperrfrist-aus/"
         }
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     {
       "id": "bvger-a-3790-2024-datenleck-information-betroffene",
@@ -4645,7 +4655,8 @@
       ],
       "see_also": [
         "kuendigungsschutz-arbeitnehmervertreter-massnahme-14-nationalrat",
-        "zuwanderungsabgabe-arbeitgeber-nationalrat-schutzklausel-eu-paket"
+        "zuwanderungsabgabe-arbeitgeber-nationalrat-schutzklausel-eu-paket",
+        "paket-schweiz-eu-nationalrat-ja-arbeitgeber-was-offen-ist"
       ],
       "sources": [
         {
@@ -4931,7 +4942,7 @@
         "Gefälligkeitszeugnis",
         "Wiedereingliederung"
       ],
-      "title": "BGer 8C_446/2026: Nachträglich geändertes Arztzeugnis verliert seine Beweiskraft",
+      "title": "BGer 8C_446/2026: Wann ein nachträglich geändertes Arztzeugnis nicht mehr zählt",
       "seo_title": "BGer 8C_446/2026: Rückwirkend geändertes Arztzeugnis",
       "teaser": "Ein Arzt hatte ein Zeugnis zwei Monate später rückwirkend angepasst, damit sein Patient Arbeitslosengeld erhält. Das Bundesgericht lässt das nicht gelten: Ohne neuen medizinischen Befund zählt das erste Zeugnis.",
       "summary": "Das Bundesgericht hat ein Arztzeugnis verworfen, das rund zwei Monate nach Behandlungsende rückwirkend geändert worden war, nachdem die Arbeitslosenkasse Leistungen abgelehnt hatte. Wird die Arbeitsfähigkeit nicht wegen einer Besserung oder neuen Erkenntnis angepasst, sondern um ein versicherungsrechtliches Ergebnis zu erreichen, verliert das Attest seine Funktion als objektives Beweismittel. Zudem hält das Gericht fest: Ein therapeutischer Arbeitsversuch ist keine Arbeitsfähigkeit. Für HR ist das Urteil eine Bestätigung, dass auch Arztzeugnisse kritisch gewürdigt werden dürfen.",
@@ -4966,7 +4977,8 @@
         "Art. 70 Abs. 2 lit. b ATSG"
       ],
       "see_also": [
-        "gefaelschte-arztzeugnisse"
+        "gefaelschte-arztzeugnisse",
+        "arztgeheimnis-lockerung-motion-26-3002"
       ],
       "sources": [
         {
@@ -4977,7 +4989,8 @@
           "label": "entscheidsuche.ch, Volltext 8C_446/2026",
           "url": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-446-2026_2026-11-18.html"
         }
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     {
       "id": "obergericht-zh-la250008-arbeitnehmerhaftung-kyc",
@@ -5282,7 +5295,7 @@
         },
         {
           "h": "Geschenke und Steuern",
-          "p": "Übliche Weihnachtsgeschenke in Form von Naturalgeschenken müssen bis CHF 600 pro Kalenderjahr nicht im Lohnausweis deklariert werden; liegt der Wert darüber, gehört für 2026 der ganze Betrag in Ziffer 2.3 (Rz 72 der Wegleitung zum Lohnausweis); ab dem Steuerjahr 2027 ist nur noch der Teil über CHF 600 anzugeben. Bargeldgeschenke sind dagegen immer Lohn und gehören in Ziffer 1, mit den entsprechenden Sozialversicherungsbeiträgen. Das gilt auch für Gutscheine, die faktisch wie Bargeld eingesetzt werden können; im Zweifel die kantonale Steuerverwaltung fragen. Wer zum Weihnachtsessen Geschenke oder Gutscheine verteilt, sollte die Beträge deshalb mit der Lohnbuchhaltung abstimmen, bevor die Lohnausweise im Januar erstellt werden."
+          "p": "Übliche Weihnachtsgeschenke in Form von Naturalgeschenken müssen bis CHF 600 pro Kalenderjahr nicht im Lohnausweis deklariert werden. Liegt der Wert darüber, gehört für 2026 der ganze Betrag in Ziffer 2.3 (Rz 72 der Wegleitung zum Lohnausweis). Ab dem Steuerjahr 2027 ist nur noch der Teil über CHF 600 anzugeben. Bargeldgeschenke sind dagegen immer Lohn und gehören in Ziffer 1, mit den entsprechenden Sozialversicherungsbeiträgen. Das gilt auch für Gutscheine, die faktisch wie Bargeld eingesetzt werden können; im Zweifel die kantonale Steuerverwaltung fragen. Wer zum Weihnachtsessen Geschenke oder Gutscheine verteilt, sollte die Beträge deshalb mit der Lohnbuchhaltung abstimmen, bevor die Lohnausweise im Januar erstellt werden."
         }
       ],
       "takeaways": [
@@ -6342,7 +6355,10 @@
           "url": "https://www.srf.ch/news/schweiz/buero-fuer-gleichstellung-sexuelle-belaestigung-am-arbeitsplatz-ist-weit-verbreitet"
         }
       ],
-      "seo_title": "Interne Untersuchung bei Belästigung und Mobbing: Leitfaden"
+      "seo_title": "Interne Untersuchung bei Belästigung und Mobbing: Leitfaden",
+      "see_also": [
+        "ilo-uebereinkommen-190-belaestigung-staenderat"
+      ]
     },
     {
       "id": "lohnentwicklung-2026-nominalloehne-reallohn",
@@ -6478,7 +6494,10 @@
           "url": "https://law.ch/lawnews/2026/06/arbeitnehmer-belaestigung-arbeitssicherheit-bundesrat-will-zwei-iao-uebereinkommen-ratifizieren/"
         }
       ],
-      "seo_title": "ILO-Übereinkommen 190: Ständerat will Ratifikation"
+      "seo_title": "ILO-Übereinkommen 190: Ständerat will Ratifikation",
+      "see_also": [
+        "interne-untersuchung-belaestigung-mobbing"
+      ]
     },
     {
       "id": "stellenmeldepflicht-2027-definitive-liste",
@@ -6620,7 +6639,8 @@
       ],
       "seo_title": "Arztgeheimnis gegenüber Arbeitgebern: Parlament lockert",
       "see_also": [
-        "wiedereingliederung-krankheit-rework-profil-arbeitgeber"
+        "wiedereingliederung-krankheit-rework-profil-arbeitgeber",
+        "8c-446-2026-arztzeugnis-rueckwirkend"
       ]
     },
     {
@@ -6702,7 +6722,7 @@
         "Sozialpartnerschaft",
         "Streikrecht"
       ],
-      "title": "BGer 4A_333/2025: Gewerkschaft darf nicht dauerhaft vom GAV-Tisch ausgeschlossen werden",
+      "title": "BGer 4A_333/2025: Wann ein Arbeitgeber eine Gewerkschaft zu GAV-Verhandlungen zulassen muss",
       "teaser": "Ein Genfer Unternehmen der Luftfahrtbranche wollte eine Gewerkschaft wegen früheren Fehlverhaltens nicht mehr als Sozialpartnerin anerkennen. Das Bundesgericht stellt klar: Vergangene Illoyalität ist ein Indiz, aber kein lebenslanger Ausschlussgrund.",
       "summary": "Im Urteil 4A_333/2025 vom 24. Juli 2026 (publiziert Ende November) bestätigt das Bundesgericht, dass ein Arbeitgeber eine Gewerkschaft zu GAV-Verhandlungen zulassen muss, wenn sie tariffähig, zuständig, ausreichend repräsentativ und loyal ist. Loyalität wird vermutet; der Arbeitgeber muss beweisen, dass ernsthafte Zweifel bestehen. Früheres illoyales Verhalten darf berücksichtigt werden, kann aber durch späteres konstruktives Verhalten aufgewogen werden. Die Beschwerde des Arbeitgebers wurde abgewiesen.",
       "sections": [
@@ -6755,7 +6775,8 @@
           "url": "https://www.servat.unibe.ch/dfr/bge/c1140257.html"
         }
       ],
-      "seo_title": "BGer 4A_333/2025: Gewerkschaft und GAV-Verhandlungen"
+      "seo_title": "BGer 4A_333/2025: Gewerkschaft am GAV-Tisch",
+      "updated": "2026-12-23"
     },
     {
       "id": "8c-731-2024-kurzarbeit-familienunternehmen",
@@ -7016,7 +7037,7 @@
         "Ruhezeit",
         "Gesundheitswesen"
       ],
-      "title": "BGer 1C_505/2025: Pikettdienst in der Personalwohnung zählt voll als Arbeitszeit",
+      "title": "BGer 1C_505/2025: Pikett in der Personalwohnung ist Arbeitszeit, wenn die Ausrückzeit kurz ist",
       "teaser": "Eine Rettungssanitäterin leistete Pikett in einer Personalwohnung ausserhalb des Spitals, mit wenigen Minuten Ausrückzeit. Das Bundesgericht bestätigt: Die ganze Pikettzeit ist Arbeitszeit. Der Arbeitgeber muss rund CHF 79'000 nachzahlen.",
       "summary": "Mit Urteil 1C_505/2025 vom 24. August 2026 hat das Bundesgericht die Beschwerde eines Bündner Spitals abgewiesen. Eine Rettungssanitäterin hatte Pikett in einer vom Arbeitgeber gestellten, gemeinsam genutzten Personalwohnung geleistet und musste in Uniform innert 2 bis 10 Minuten ausrücken. Entscheidend ist nicht, ob die Wohnung ausserhalb des Betriebs liegt, sondern wie frei die Mitarbeiterin über ihre Zeit verfügen konnte. Weil das kaum der Fall war, zählt die gesamte Pikettzeit als Arbeitszeit, samt Folgen für Überzeit und Ruhezeiten.",
       "sections": [
@@ -7072,10 +7093,11 @@
           "url": "https://www.seco.admin.ch/dam/de/sd-web/HGckQGGgpIei/ArGV2-Artikel-08a-SECO-AB-2017-DE.pdf"
         }
       ],
-      "seo_title": "BGer 1C_505/2025: Pikettdienst zählt als Arbeitszeit",
+      "seo_title": "BGer 1C_505/2025: Pikett in der Personalwohnung",
       "see_also": [
         "pikettdienst-feiertage-it-patch-24-stunden-bacs"
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     {
       "id": "designwerk-stellenabbau-massenentlassung-winterthur",
@@ -7174,7 +7196,7 @@
         },
         {
           "h": "Was für Arbeitgeber schon heute gilt",
-          "p": "Unabhängig von der neuen Vorlage hat der Bundesrat die Anstellung von Personen mit Status S bereits vereinfacht: Seit der Verordnungsänderung, die am 1. Dezember 2025 in Kraft trat, braucht es keine Arbeitsbewilligung mehr, sondern eine Meldung an die kantonale Behörde, etwa über EasyGov.swiss. Nach der Meldung kann die Arbeit ohne Wartezeit beginnen. Die neuen Gesetzesbestimmungen gelten dagegen noch nicht: Der Nationalrat muss sich zur verbliebenen Differenz äussern, danach folgen die Schlussabstimmung und die Referendumsfrist. Das Inkrafttreten legt später der Bundesrat fest."
+          "p": "Unabhängig von der neuen Vorlage hat der Bundesrat die Anstellung von Personen mit Status S bereits vereinfacht: Seit der Verordnungsänderung, die am 1. Dezember 2025 in Kraft trat, braucht es keine Arbeitsbewilligung mehr, sondern eine Meldung an die kantonale Behörde, etwa über EasyGov.swiss. Nach der Meldung kann die Arbeit ohne Wartezeit beginnen. Die neuen Gesetzesbestimmungen gelten dagegen noch nicht: Der Nationalrat muss sich zur verbliebenen Differenz äussern, danach folgen die Schlussabstimmung und die Referendumsfrist. Das Inkrafttreten legt später der Bundesrat fest. Nachtrag vom 23. Dezember 2026: Die Räte haben die Differenz bereinigt und die Vorlage am 18. Dezember 2026 in den Schlussabstimmungen verabschiedet. Sie untersteht dem fakultativen Referendum; in Kraft ist sie noch nicht."
         }
       ],
       "takeaways": [
@@ -7215,7 +7237,11 @@
           "url": "https://www.arbeitgeber.ch/arbeitsmarkt/schutzstatus-s-die-arbeitgeber-begruessen-meldepflicht-anstelle-bewilligungspflicht/"
         }
       ],
-      "seo_title": "Status S: Ständerat erleichtert Arbeitsmarktzugang"
+      "seo_title": "Status S: Ständerat erleichtert Arbeitsmarktzugang",
+      "updated": "2026-12-23",
+      "see_also": [
+        "schlussabstimmungen-wintersession-2026-status-s-ahv-konto-arbeitgeber"
+      ]
     },
     {
       "id": "4a-31-2026-rachekuendigung-sicherheitsmaengel",
