@@ -10,7 +10,7 @@
     },
     {
      "h": "Votre marge de manœuvre : ordonner la prise",
-     "p": "L'employeur fixe la date des vacances (art. 329c al. 2 CO). Il doit certes tenir compte des souhaits des collaborateurs dans la mesure compatible avec les intérêts de l'entreprise, mais peut aussi fixer le solde de vacances contre leur volonté. En pratique, on attend un préavis d'environ trois mois ; les ordres à court terme ne sont admissibles qu'exceptionnellement. Qui constate des soldes élevés en fin d'année fixe donc maintenant par écrit quand ils seront pris au premier semestre 2027, ou planifie des vacances d'entreprise. Cela réduit l'avoir, empêche l'accumulation de droits sur des années et fait en même temps courir la prescription."
+     "p": "L'employeur fixe la date des vacances (art. 329c al. 2 CO). Il doit certes tenir compte des souhaits des collaborateurs dans la mesure compatible avec les intérêts de l'entreprise, mais peut aussi fixer le solde de vacances contre leur volonté. En pratique, on attend un préavis d'environ trois mois ; les ordres à court terme ne sont admissibles qu'exceptionnellement. Qui constate des soldes élevés en fin d'année fixe donc maintenant par écrit quand ils seront pris au premier semestre 2027, ou planifie des vacances d'entreprise. Cela réduit l'avoir et empêche l'accumulation de droits sur des années. Pour la prescription, c'est l'exigibilité qui compte : le droit devient exigible à la date de vacances fixée de manière contraignante et communiquée aux collaborateurs, et le délai de cinq ans court dès cette date (ATF 136 III 94 consid. 4.1). Une simple planification interne ne suffit pas."
     },
     {
      "h": "Paiement : interdit pendant les rapports de travail",
@@ -40,7 +40,7 @@
     "Cacher le salaire afférent aux vacances par la mention « vacances comprises » dans le salaire horaire au lieu de l'indiquer séparément."
    ],
    "seo_title": "Les vacances expirent-elles en fin d'année ? Peut-on les payer ?",
-   "_src": "d75b6a010cfe"
+   "_src": "4f6b55f4d4f2"
   },
   "kuendigung-waehrend-krankheit": {
    "title": "Puis-je licencier une collaboratrice en arrêt maladie ?",

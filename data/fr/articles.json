@@ -4536,7 +4536,7 @@
     },
     {
      "h": "La règle: franchise de CHF 148'200, le reste compte en salaires mensuels",
-     "p": "Tant qu'il existe des prétentions de salaire ou d'indemnisation jusqu'à la fin du délai de congé ordinaire, il n'y a pas de perte de travail à prendre en considération (art. 11 al. 3 LACI, art. 10h OACI). Ce que l'employeur verse en sus est une prestation volontaire et repousse le droit dans la mesure où elle dépasse le montant maximum du gain assuré de CHF 148'200 (art. 11a LACI, art. 10a OACI). Les montants affectés à la prévoyance professionnelle peuvent être déduits jusqu'au montant-limite supérieur LPP (art. 10b OACI). La durée de la période se calcule en divisant le montant restant par le salaire mensuel de l'activité qui a donné lieu à la prestation (art. 10c al. 2 OACI). Est déterminant le salaire effectif, bonus compris, même s'il dépasse le salaire maximal assuré; le délai court dès le lendemain de la fin des rapports de travail, quelle que soit la date d'inscription."
+     "p": "Tant qu'il existe des prétentions de salaire ou d'indemnisation jusqu'à la fin du délai de congé ordinaire, il n'y a pas de perte de travail à prendre en considération (art. 11 al. 3 LACI, art. 10h OACI). Ce que l'employeur verse en sus est une prestation volontaire et repousse le droit dans la mesure où elle dépasse le montant maximum du gain assuré de CHF 148'200 (art. 11a LACI, art. 10a OACI). Les montants affectés à la prévoyance professionnelle peuvent être déduits jusqu'au montant-limite supérieur LPP (art. 10b OACI). Il s'agit d'un report du droit à l'indemnité (art. 11a LACI), et non d'une suspension du droit à l'indemnité pour faute (art. 30 LACI). La durée du report se calcule en divisant le montant restant par le salaire mensuel de l'activité qui a donné lieu à la prestation (art. 10c al. 2 OACI). Est déterminant le salaire effectif, bonus compris, même s'il dépasse le salaire maximal assuré; le délai court dès le lendemain de la fin des rapports de travail, quelle que soit la date d'inscription."
     },
     {
      "h": "Ce que le tribunal a décidé et pourquoi la situation s'est aggravée",
@@ -4553,7 +4553,7 @@
     "Si une partie de l'indemnité doit être versée dans la caisse de pension, le régler dans la convention et l'exécuter rapidement; la déduction est plafonnée au montant-limite supérieur LPP (2027: CHF 92'160).",
     "Remplir intégralement les attestations d'employeur, bonus et indemnités compris: la caisse et le tribunal fondent leur calcul sur celles-ci."
    ],
-   "_src": "9afe1434f0a7"
+   "_src": "8fa1aae07ac3"
   },
   "bvger-c-5250-2024-bvg-zwangsanschluss-auffangeinrichtung": {
    "title": "Affiliation d'office LPP: sans caisse de pension, affiliation rétroactive à l'institution supplétive (TAF C-5250/2024)",

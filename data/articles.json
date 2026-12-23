@@ -145,7 +145,7 @@
         },
         {
           "h": "Die Regel: Freibetrag CHF 148'200, der Rest zählt in Monatslöhnen",
-          "p": "Solange Lohn- oder Entschädigungsansprüche bis zum Ende der ordentlichen Kündigungsfrist bestehen, gibt es keinen anrechenbaren Arbeitsausfall (Art. 11 Abs. 3 AVIG, Art. 10h AVIV). Was der Arbeitgeber darüber hinaus bezahlt, gilt als freiwillige Leistung und schiebt den Anspruch hinaus, soweit es den Höchstbetrag des versicherten Verdienstes von CHF 148'200 übersteigt (Art. 11a AVIG, Art. 10a AVIV). Beträge, die für die berufliche Vorsorge verwendet werden, darf man bis zum oberen BVG-Grenzbetrag abziehen (Art. 10b AVIV). Die Sperrzeit ergibt sich, indem man den Restbetrag durch den Monatslohn der Stelle teilt, welche die Leistung ausgelöst hat (Art. 10c Abs. 2 AVIV). Massgebend ist der effektive Lohn inklusive Boni, auch wenn er über dem versicherten Höchstlohn liegt; die Frist läuft ab dem Tag nach dem Ende des Arbeitsverhältnisses, egal wann sich jemand anmeldet."
+          "p": "Solange Lohn- oder Entschädigungsansprüche bis zum Ende der ordentlichen Kündigungsfrist bestehen, gibt es keinen anrechenbaren Arbeitsausfall (Art. 11 Abs. 3 AVIG, Art. 10h AVIV). Was der Arbeitgeber darüber hinaus bezahlt, gilt als freiwillige Leistung und schiebt den Anspruch hinaus, soweit es den Höchstbetrag des versicherten Verdienstes von CHF 148'200 übersteigt (Art. 11a AVIG, Art. 10a AVIV). Beträge, die für die berufliche Vorsorge verwendet werden, darf man bis zum oberen BVG-Grenzbetrag abziehen (Art. 10b AVIV). Es handelt sich dabei um einen Aufschub des Anspruchs (Art. 11a AVIG), nicht um eine Einstellung in der Anspruchsberechtigung wegen Selbstverschuldens (Art. 30 AVIG). Wie lange der Anspruch aufgeschoben wird, ergibt sich, indem man den Restbetrag durch den Monatslohn der Stelle teilt, welche die Leistung ausgelöst hat (Art. 10c Abs. 2 AVIV). Massgebend ist der effektive Lohn inklusive Boni, auch wenn er über dem versicherten Höchstlohn liegt; die Frist läuft ab dem Tag nach dem Ende des Arbeitsverhältnisses, egal wann sich jemand anmeldet."
         },
         {
           "h": "Was das Gericht entschied und warum es schlechter wurde",
@@ -186,7 +186,8 @@
           "label": "Fedlex: Arbeitslosenversicherungsverordnung (AVIV), Art. 10a ff.",
           "url": "https://www.fedlex.admin.ch/eli/cc/1983/1205_1205_1205/de#art_10_a"
         }
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     {
       "id": "bvger-c-5250-2024-bvg-zwangsanschluss-auffangeinrichtung",
