@@ -4697,6 +4697,68 @@
     "Si une faillite intervient malgré tout après le sursis, un nouveau délai de 60 jours court dès la publication ; en informer les collaborateurs."
    ],
    "_src": "cdb98e29da9f"
+  },
+  "4a-161-2026-mindestlohn-scheinteilzeit-einarbeitung": {
+   "title": "TF 4A_161/2026 : salaire minimum – un contrat à 30 % pour un plein temps est nul, la formation initiale doit être payée",
+   "seo_title": "TF 4A_161/2026 : salaire minimum malgré un contrat à 30 %",
+   "teaser": "Une société genevoise de conseil financier faisait travailler un conseiller à plein temps, mais inscrivait 30 % dans le contrat et ne versait que des commissions. Le Tribunal fédéral confirme : le taux d'activité réellement convenu est déterminant, et les deux mois de formation initiale constituaient aussi du temps de travail rémunéré.",
+   "summary": "Par arrêt 4A_161/2026 du 18 novembre 2026, le Tribunal fédéral a rejeté le recours d'une employeuse qui doit verser à un conseiller financier un rattrapage de salaire minimum genevois, au total CHF 16'284.20 brut. Le contrat écrit prévoyant un taux de 30 % était un acte simulé et donc nul (art. 18 CO) ; en réalité, un plein temps de 40 heures par semaine avait été convenu. La phase de formation dès le premier jour de travail n'était pas un stage non rémunéré, car elle servait principalement les intérêts de l'employeuse (art. 320 al. 2 CO).",
+   "takeaways": [
+    "Inscrire dans le contrat le taux d'activité réellement applicable et enregistrer le temps de travail ; un taux plus bas sur le papier est nul en cas de plein temps et ne protège pas contre des prétentions en rattrapage.",
+    "Rémunérer en principe comme temps de travail la formation initiale, les cours et les jours d'essai en entreprise ; un stage non rémunéré n'est admissible que s'il sert principalement la formation de la personne.",
+    "En cas de rémunération à la commission dans les cantons connaissant un salaire minimum, vérifier que le taux cantonal est atteint au minimum par heure de travail et compenser les écarts par un salaire de base garanti.",
+    "Les offres d'emploi, projets de contrat et messages de chat peuvent servir de preuves ; ils devraient concorder avec le contrat signé."
+   ],
+   "sections": [
+    {
+     "h": "Le cas : plein temps travaillé, temps partiel signé",
+     "p": "Une Sàrl genevoise de conseil financier et en prévoyance avait mis au concours un poste à plein temps, avec un salaire annuel compris entre CHF 40'000 et 120'000 plus une prime de performance. Un premier projet de contrat, non signé, prévoyait 42 heures par semaine et un salaire horaire de CHF 23.14. En décembre 2021, c'est toutefois un contrat à 30 % (12 heures par semaine) avec une rémunération exclusivement à la commission qui a été signé, avec effet rétroactif au 1er décembre. Or le conseiller suivait déjà une formation dans l'entreprise depuis septembre, travaillait sur des stands et menait des entretiens avec des clients. Dans une procédure séparée, l'Office cantonal de l'inspection et des relations du travail (OCIRT) a infligé à la société une amende de CHF 30'000, principalement pour violation du salaire minimum cantonal, pour des semaines de formation non rémunérées et pour l'absence d'enregistrement du temps de travail."
+    },
+    {
+     "h": "Acte simulé : ce qui figure dans le contrat ne compte pas toujours",
+     "p": "Le Tribunal des prud'hommes et la Cour de justice de Genève ont constaté que les parties avaient en réalité convenu d'un plein temps. Ils se sont fondés sur des témoignages, l'offre d'emploi et le premier projet de contrat ; plusieurs témoins ont rapporté que la société avait procédé de la même manière avec d'autres employés. Le Tribunal fédéral n'a rien trouvé d'arbitraire dans cette appréciation des preuves. Le contrat à 30 % était un acte simulé destiné à donner l'apparence d'un salaire conforme au salaire minimum ; un tel acte simulé est nul, sans que le travailleur doive l'invalider. L'argument selon lequel le conseiller aurait adopté un comportement contradictoire en signant lui-même le contrat n'a pas été retenu : celui qui rédige délibérément un contrat simulé ne peut pas se fier à son exactitude."
+    },
+    {
+     "h": "La formation initiale est du temps de travail",
+     "p": "La société contestait en outre que les rapports de travail aient commencé dès septembre. Le Tribunal fédéral a rappelé qu'un stage n'échappe au droit du travail que s'il est effectué dans l'intérêt prépondérant de la stagiaire ou du stagiaire, par exemple pour acquérir une expérience pratique. Si l'entreprise a un intérêt objectif à la prestation, l'art. 320 al. 2 CO s'applique : il existe un contrat de travail donnant droit à un salaire. Ici, la formation servait à intégrer le conseiller dans l'équipe et à le rendre rapidement opérationnel ; des messages WhatsApp et son intégration au groupe de discussion du personnel ont confirmé le début de l'activité en septembre. La société devait donc, pour toute la période de septembre 2021 à janvier 2022, le salaire minimum genevois, qui s'élevait alors à CHF 4'010.93 (2021) et 4'033.47 (2022) par mois pour un plein temps, sous déduction des commissions versées."
+    },
+    {
+     "h": "Mise en perspective pour les employeurs",
+     "p": "L'arrêt concerne un cas particulier, mais il illustre deux risques récurrents. Premièrement, un taux d'activité contractuel réduit ne protège pas contre des prétentions fondées sur le salaire minimum lorsque le travail effectif est plus important ; les inspections du travail et les tribunaux s'appuient sur des témoins, des chats, des offres d'emploi et des données de temps de travail. Deuxièmement, une formation initiale, une formation ou une phase d'essai non rémunérée en entreprise est délicate dès qu'elle profite à l'entreprise. En cas de rémunération exclusivement à la commission, le minimum garanti par heure effectuée doit être atteint dans les cantons connaissant un salaire minimum (Genève, Neuchâtel, Jura, Tessin, Bâle-Ville). Les entreprises qui rémunèrent leurs collaborateurs entièrement ou principalement à la commission devraient vérifier dès maintenant ce point au regard des nouveaux taux de salaire minimum 2027."
+    }
+   ],
+   "_src": "a6487402204f"
+  },
+  "4a-4-2026-datenschutz-auskunftsrecht-firmen-einpersonen-gmbh": {
+   "title": "TF 4A_4/2026 : pas de droit d'accès LPD pour les entreprises – pas non plus par le détenteur d'une Sàrl unipersonnelle",
+   "seo_title": "TF 4A_4/2026 : pas de droit d'accès LPD pour les sociétés",
+   "teaser": "Depuis la nouvelle loi sur la protection des données, la LPD ne protège plus que les personnes physiques. Dans un arrêt destiné à la publication, le Tribunal fédéral en tire des conséquences claires : une Sàrl ne peut pas demander l'accès à ses données, et son gérant ne peut pas passer par son propre droit d'accès pour contourner cette limite.",
+   "summary": "Par arrêt 4A_4/2026 du 17 novembre 2026, destiné à la publication au recueil officiel, le Tribunal fédéral a rejeté l'action en droit d'accès d'une Sàrl genevoise et de son gérant contre une commission paritaire. Les personnes morales n'ont plus de droit d'accès selon la LPD en vigueur depuis le 1er septembre 2023 ; le nouveau droit s'applique aussi aux procédures dans lesquelles aucune décision de première instance n'avait été rendue lors de son entrée en vigueur (art. 70 LPD). Le gérant et détenteur unique n'obtient que ses propres données personnelles, et non les données de la société, même dans une Sàrl unipersonnelle.",
+   "takeaways": [
+    "Ne répondre aux demandes d'accès selon l'art. 25 LPD que de personnes physiques ; en cas de demande d'une société, examiner s'il existe une autre base, par exemple un contrat ou une procédure en cours.",
+    "Si une personne présente la demande en qualité d'organe ou de détenteur, ne communiquer que ses propres données personnelles, et non les données concernant la société ou des tiers, par exemple des collaborateurs.",
+    "Documenter en interne la délimitation dans le processus d'accès : quelles données concernent la personne et lesquelles non ; cela facilite la motivation en cas d'action.",
+    "L'entreprise qui veut savoir ce qu'une autorité a enregistré à son sujet devrait examiner la consultation du dossier ou la loi sur la transparence ; la LPD n'aide plus les personnes morales."
+   ],
+   "sections": [
+    {
+     "h": "Le cas : un contrôle de chantier et une dénonciation",
+     "p": "Lors d'un contrôle de chantier à Genève en septembre 2021, les contrôleurs de la commission paritaire du second œuvre ont mis en doute le statut d'indépendants de trois ouvriers. La commission a d'abord infligé une peine conventionnelle de CHF 3'000, avant de l'annuler après avoir constaté que la société n'était pas active dans le second œuvre. Elle a néanmoins dénoncé la société à l'autorité cantonale de lutte contre le travail au noir, qui a ensuite renoncé à donner suite. La Sàrl et son gérant, qui la détient seul par l'intermédiaire d'une holding, ont alors demandé l'accès à toutes les données que la commission avait traitées à leur sujet. L'action a été introduite en décembre 2022, le jugement de première instance a été rendu en décembre 2024."
+    },
+    {
+     "h": "La nouvelle LPD s'applique aussi aux actions pendantes",
+     "p": "L'ancienne loi sur la protection des données protégeait aussi les personnes morales, la nouvelle LPD ne protège plus que les personnes physiques (art. 5 let. b LPD). La société faisait valoir que l'ancien droit restait applicable à son action introduite avant l'entrée en vigueur. Le Tribunal fédéral l'a nié : l'art. 70 LPD ne réserve l'ancien droit que pour les recours contre des décisions de première instance rendues avant le 1er septembre 2023, et cette règle vaut aussi pour les procédures civiles. Si l'action était alors encore pendante en première instance, le nouveau droit s'applique. Vu la teneur claire de la disposition, il n'y avait pas de place pour un recours aux principes généraux du droit transitoire. La Sàrl n'avait donc pas la légitimation active."
+    },
+    {
+     "h": "Les données de la société ne sont pas celles du détenteur",
+     "p": "Le gérant soutenait que, dans une Sàrl unipersonnelle, les données de la société seraient en même temps les siennes. Le Tribunal fédéral a certes confirmé que la notion de données personnelles doit être interprétée largement et couvre aussi des informations professionnelles. Ses données personnelles se limitaient toutefois ici à deux mentions en qualité de gérant. Les autres informations, par exemple sur les ouvriers contrôlés et le respect de la convention collective de travail, concernaient la société ou les travailleurs. En raison de l'indépendance juridique des personnes morales (art. 52 CC), leurs données doivent être distinguées de celles de la personne qui se trouve derrière elles. Un accès par le détenteur n'est possible que si des données se rapportent en réalité à lui personnellement ; sinon, il s'agirait d'une demande d'accès inadmissible aux données d'un tiers."
+    },
+    {
+     "h": "Mise en perspective pour les entreprises",
+     "p": "L'arrêt clarifie une question ouverte depuis la révision de la LPD et devrait être publié comme arrêt de principe. Pour les entreprises, il a deux faces. Celle qui traite elle-même des données n'a pas à répondre selon la LPD aux demandes d'accès de sociétés, par exemple de concurrents, de fournisseurs ou de parties adverses dans un litige. En même temps, une entreprise ne peut plus utiliser la LPD pour savoir ce que des autorités, des associations ou des organes de contrôle ont enregistré à son sujet ; d'autres voies restent ouvertes, comme la consultation du dossier dans la procédure administrative, la loi sur la transparence auprès des autorités ou la protection civile de la personnalité et contre la concurrence déloyale. Les organes et les collaborateurs conservent leur droit d'accès, mais seulement pour les données qui les concernent personnellement. Dans les rapports de travail, le droit d'accès des collaborateurs à leur dossier personnel reste inchangé."
+    }
+   ],
+   "_src": "d327f5cd37ea"
   }
  },
  "termine": {
