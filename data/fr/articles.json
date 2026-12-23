@@ -4635,6 +4635,68 @@
     "Corriger les erreurs après l'envoi au moyen d'un nouveau certificat de salaire qui remplace expressément l'ancien, et servir aussi les cantons avec remise directe."
    ],
    "_src": "dde84bca61e2"
+  },
+  "1c-168-2026-kuendigung-probezeit-konflikt-fuersorgepflicht": {
+   "title": "TF 1C_168/2026 : licenciement pendant le temps d'essai après un conflit avec des supérieurs – quand il était admissible",
+   "seo_title": "TF 1C_168/2026 : congé pendant le temps d'essai après conflit",
+   "teaser": "Une greffière du Tribunal administratif fédéral a reproché du mobbing à une juge et a perdu son poste encore pendant le temps d'essai. Le Tribunal fédéral confirme le licenciement : l'employeur avait réagi, et la confiance était manifestement rompue. L'affaire relève du droit du personnel de la Confédération, mais montre ce qui compte en cas de conflit pendant le temps d'essai.",
+   "summary": "Par arrêt 1C_168/2026 du 24 novembre 2026, le Tribunal fédéral a confirmé le licenciement d'une greffière pendant le temps d'essai et rejeté une indemnité d'environ CHF 120'000 pour congé abusif. Selon l'instance précédente, un pronostic fondé sur des faits concrets, selon lequel aucune relation de travail constructive ne se développerait, suffisait. Le Tribunal a nié une violation du devoir d'assistance, car l'employeur avait immédiatement libéré la collaboratrice, à sa demande, du travail pour la juge concernée et organisé plusieurs entretiens. Il s'agit d'un rapport de travail de droit public régi par la loi sur le personnel de la Confédération ; pour les employeurs privés, les critères sont en partie différents.",
+   "sections": [
+    {
+     "h": "Les faits : souhait de télétravail, reproche de mobbing, libération",
+     "p": "Dès juin 2024, la femme travaillait à 80 pour cent comme greffière, pour moitié pour un juge et pour moitié pour une juge. Pendant le temps d'essai de six mois, une directive interne ne prévoyait pas de télétravail. Lors de l'entretien intermédiaire fin août, ses prestations et son comportement ont été jugés bons ; la juge ne voulait toutefois pas lui garantir qu'elle pourrait travailler deux jours par semaine à domicile après le temps d'essai. Peu après, la collaboratrice a reproché à la juge de la harceler. Dès le lendemain, elle n'a plus dû travailler pour celle-ci ; ont suivi un entretien modéré auprès de l'organe de confiance et un entretien formel de gestion du conflit. Le conflit s'étant étendu à son supérieur direct, elle a été libérée de son obligation de travailler début novembre et licenciée fin novembre 2024 avec un délai de sept jours."
+    },
+    {
+     "h": "Ce que le Tribunal fédéral a examiné",
+     "p": "L'instance précédente, le Tribunal pénal fédéral, a retenu qu'en droit du personnel de la Confédération, un licenciement pendant le temps d'essai doit certes être motivé, mais peut aussi reposer sur des motifs personnels objectivés, par exemple lorsqu'une collaboration sans heurts n'est manifestement pas possible. La collaboratrice partait elle-même de ces principes ; le Tribunal fédéral ne les a donc pas redéfinis. Il a surtout examiné si les constatations de fait étaient arbitraires, ce qu'il a nié : il ressort du dossier que le supérieur direct avait lui aussi perdu confiance en raison d'un ton ressenti comme inapproprié et avait donc renoncé à son travail. Elle ne s'était pas opposée à la libération de l'obligation de travailler. Que la juge ait aussi eu des conflits avec d'autres collaborateurs ne jouait aucun rôle pour ce pronostic."
+    },
+    {
+     "h": "Pas de violation du devoir d'assistance",
+     "p": "Un licenciement peut être abusif lorsque l'employeur, en cas de conflit, ne prend pas toutes les mesures raisonnables pour le désamorcer (ATF 132 III 115). L'instance précédente a retenu que d'autres critères s'appliquent pendant le temps d'essai : l'employeur doit s'efforcer de concilier, mais n'a pas à s'engager durablement si des difficultés de collaboration apparaissent tôt. Le Tribunal fédéral a confirmé que l'employeur avait fait assez, puisqu'il avait donné suite dès le lendemain au souhait de ne plus travailler pour la juge. Le supérieur n'avait pas à soutenir, lors de l'entretien intermédiaire, le souhait de télétravail après le temps d'essai, car la poursuite de l'engagement était alors encore ouverte. D'autres reproches, par exemple un certificat bienveillant prétendument promis seulement en cas de signature d'une convention de résiliation, n'ont pas non plus rendu le licenciement abusif dans le cas concret : la décision formelle ne contenait pas un tel lien, et la femme ne faisait pas valoir qu'elle n'avait pas reçu de certificat."
+    },
+    {
+     "h": "Ce qui vaut pour les employeurs privés",
+     "p": "L'arrêt concerne un rapport de travail de droit public régi par la loi sur le personnel de la Confédération (LPers), dans lequel le Code des obligations ne s'applique que par analogie. En droit privé du travail, un licenciement pendant le temps d'essai ne requiert pas de motif particulier ; le délai est de sept jours (art. 335b CO). Un licenciement pendant le temps d'essai peut toutefois aussi être abusif, compte tenu du but du temps d'essai (ATF 134 III 108). Ce qui est surtout transposable, c'est la ligne relative au devoir d'assistance : qui protège rapidement en cas de reproche de mobbing, propose des entretiens et le documente se trouve dans une bien meilleure position en cas de litige. L'affaire montre aussi à quelle vitesse un conflit avec une personne peut s'étendre à toute l'équipe."
+    }
+   ],
+   "takeaways": [
+    "Ce que cela signifie pour les RH : prendre immédiatement au sérieux un reproche de mobbing ou de harcèlement, même pendant le temps d'essai, et prendre une mesure de protection, par exemple suspendre provisoirement la collaboration avec la personne mise en cause.",
+    "Consigner par écrit les entretiens, les entretiens de gestion de conflit et les libérations de l'obligation de travailler, avec date, participants et résultat ; en cas de litige, c'est le dossier qui compte.",
+    "Dans le service public, pouvoir établir concrètement les motifs d'un licenciement pendant le temps d'essai ; dans un rapport de travail privé, aucun motif n'est nécessaire, mais un congé abusif reste possible même pendant le temps d'essai.",
+    "Ne pas lier certificat de travail et convention de résiliation : la collaboratrice peut demander un certificat indépendamment d'un accord (art. 330a CO)."
+   ],
+   "_src": "99c5d3b14833"
+  },
+  "insolvenzentschaedigung-freistellung-nachlassstundung-kger-vd-casso-2026-1035": {
+   "title": "Indemnité en cas d'insolvabilité : rien pour le salaire de la libération après le début du sursis concordataire (TC VD CASSO 2026/1035)",
+   "seo_title": "Indemnité d'insolvabilité, libération et sursis concordataire",
+   "teaser": "Un collaborateur libéré de son obligation de travailler n'a reçu son salaire pour les trois dernières semaines et demie du délai de congé ni de l'employeur ni de la caisse de chômage. La Cour des assurances sociales vaudoise le confirme : l'indemnité en cas d'insolvabilité ne couvre le salaire que jusqu'à la veille du sursis concordataire provisoire. L'arrêt d'un juge unique peut encore être porté devant le Tribunal fédéral.",
+   "summary": "Par arrêt CASSO 2026/1035 du 30 novembre 2026, la Cour des assurances sociales du Tribunal cantonal vaudois a rejeté le recours d'un travailleur. Il avait été libéré de son obligation de travailler pendant le délai de congé ; dès le 7 janvier 2025, son employeur était en sursis concordataire provisoire. La caisse de chômage a versé l'indemnité en cas d'insolvabilité jusqu'au 6 janvier, mais pas pour le reste du mois. Le Tribunal lui a donné raison : ne sont en principe couvertes que les créances de salaire pour la période antérieure à l'événement déclencheur, et l'exception pour les travailleurs de bonne foi après une déclaration de faillite ne s'applique pas au sursis concordataire. La décision est cantonale ; un recours au Tribunal fédéral était possible dans les 30 jours, on ignore s'il a été déposé.",
+   "sections": [
+    {
+     "h": "Les faits : libéré, puis sursis concordataire",
+     "p": "L'employeur, une société anonyme vaudoise, a licencié l'acheteur fin novembre 2024 pour fin janvier 2025 et l'a libéré de son obligation de travailler pendant le délai de congé, sous réserve d'un éventuel rappel. Le 7 janvier 2025, le tribunal d'arrondissement a accordé à la société un sursis concordataire provisoire, devenu ensuite définitif et prolongé jusqu'en mai 2026. Les salaires de décembre et janvier sont restés impayés. La caisse de chômage a versé une indemnité en cas d'insolvabilité de CHF 12'832.45 bruts : le salaire de décembre, le salaire du 1er au 6 janvier ainsi que des avoirs de vacances et d'heures. Pour la période du 7 au 31 janvier, elle a refusé. Le commissaire, de son côté, n'a pas traité cette créance comme une dette de la masse, mais comme une créance concordataire ordinaire."
+    },
+    {
+     "h": "Ce que le Tribunal a décidé",
+     "p": "L'indemnité en cas d'insolvabilité couvre les créances de salaire des quatre derniers mois d'un rapport de travail (art. 52 al. 1 LACI) et s'applique par analogie au sursis concordataire (art. 58 LACI). Selon le Tribunal, ne sont en principe couvertes que les créances pour la période antérieure à l'événement déclencheur, ici le sursis provisoire ; le passage au sursis définitif et sa prolongation n'ouvrent pas de nouveau droit. Le travailleur invoquait l'art. 52 al. 1bis LACI, selon lequel le salaire postérieur à la déclaration de faillite est exceptionnellement couvert lorsque la personne, de bonne foi, n'en savait rien. Le Tribunal n'applique pas cette exception au sursis concordataire, car celui-ci vise la poursuite de l'activité de la société et non sa liquidation. Il relève toutefois qu'une faillite ultérieure constituerait un événement déclencheur distinct, pour lequel une demande serait possible dans les 60 jours dès la publication dans la Feuille officielle suisse du commerce (art. 53 al. 1 LACI)."
+    },
+    {
+     "h": "Libération de l'obligation de travailler et assurance-chômage",
+     "p": "Le Tribunal rappelle la jurisprudence du Tribunal fédéral (ATF 132 V 82, ATF 137 V 96) : l'indemnité en cas d'insolvabilité garantit le salaire pour le travail fourni ou pour la période pendant laquelle la personne doit se tenir à la disposition de l'employeur. Qui est libéré de son obligation de travailler pendant le délai de congé est en principe réputé apte au placement et peut se mettre à la disposition du service de placement ; pour cette période, il est en règle générale renvoyé à l'indemnité de chômage. Il peut en aller autrement lorsque l'employeur n'accepte pas le travail offert et retient la personne par des promesses (demeure de l'employeur au sens de l'art. 324 CO). La créance de salaire envers l'employeur subsiste dans tous les cas, mais dans le cas concret uniquement comme créance dans la procédure concordataire."
+    },
+    {
+     "h": "Mise en perspective pour les RH",
+     "p": "L'arrêt montre une lacune qui surprend de nombreux collaborateurs : en droit du travail, le salaire est dû jusqu'à la fin du délai de congé, mais la caisse de chômage n'intervient que pour une partie. Précisément dans les entreprises en difficulté, les collaborateurs sont souvent renvoyés à la maison, comme récemment dans le cas Leclanché, dont HR Radar a rendu compte. Pour les personnes concernées, il est décisif de s'annoncer tôt à l'ORP, afin que l'indemnité de chômage puisse le cas échéant être versée pour la période de libération. Il s'agit d'une décision cantonale d'un juge unique ; le Tribunal fédéral n'a donc pas tranché la question de l'art. 52 al. 1bis LACI en cas de sursis concordataire."
+    }
+   ],
+   "takeaways": [
+    "Ce que cela signifie pour les RH : en cas de sursis concordataire imminent, rendre les collaborateurs libérés de leur obligation de travailler attentifs par écrit à l'inscription à l'ORP ; selon cet arrêt, l'indemnité en cas d'insolvabilité ne couvre pas la période postérieure au début du sursis.",
+    "Arrêter les décomptes de salaire, les avoirs de vacances et d'heures à la veille du sursis concordataire provisoire ; la caisse sépare les créances précisément à cette date.",
+    "Formuler clairement les libérations de l'obligation de travailler (dès quand, avec ou sans réserve de rappel, autorisation de prendre un nouvel emploi) ; c'est de cela que dépend la manière dont la caisse de chômage apprécie la période.",
+    "Si une faillite intervient malgré tout après le sursis, un nouveau délai de 60 jours court dès la publication ; en informer les collaborateurs."
+   ],
+   "_src": "cdb98e29da9f"
   }
  },
  "termine": {
