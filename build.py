@@ -2001,6 +2001,9 @@ def neuerungen_slug():
 
 
 def themes_for(a):
+    if a.get("themen"):  # redaktionell festgelegte Themenseiten haben Vorrang vor der automatischen Zuordnung
+        by_slug = {t["slug"]: t for t in THEMEN}
+        return [by_slug[s] for s in a["themen"] if s in by_slug][:3]
     tags = {x.lower() for x in a.get("tags", [])}
     title = a["title"].lower()
     by_tag, by_word = [], []

@@ -28,6 +28,19 @@ Tägliche Newsplattform für HR-Profis in der Schweiz: Arbeitsrecht, Gesetze, Lo
   "sources": [{"label": "Quelle, Datum", "url": "https://..."}]
 }
 ```
+Optional `"themen": ["slug", ...]` (höchstens 3): legt die Themenseiten-Verweise eines Beitrags fest, wenn die automatische Zuordnung über Tags und Titelwörter falsch läuft (z.B. «Krankheit» im Titel eines ALV-Urteils führt sonst zur Themenseite Sperrfristen).
+
+## Juristische Qualitätskontrolle (Pflicht vor jedem Push, seit 23.12.2026)
+Nach einer externen Prüfung von Marc so festgelegt. Jeder neue oder geänderte Beitrag zu einem Urteil oder einer Rechtsfrage (DE und FR) wird vor dem Commit gegen diese Liste geprüft; Unstimmigkeiten werden korrigiert, nicht nur gemeldet:
+1. Originalentscheid bzw. Gesetzestext vollständig lesen (bei Urteilen über opencaselaw `get_decision`, nicht nur Regeste oder Zusammenfassung). Sachverhalt und Erwägungen auseinanderhalten.
+2. Jede zitierte Bestimmung prüfen: Sieht sie die behauptete Rechtsfolge wirklich vor? Fachbegriffe exakt verwenden (z.B. AVIG: «Aufschub» nach Art. 11a ≠ «Einstellung in der Anspruchsberechtigung» nach Art. 30; «Mindestdienst» ≠ «Notdienst»; «Sperrfrist» nur für Art. 336c OR).
+3. Keine Verallgemeinerung eines Einzelfalls: Titel und Takeaways dürfen nicht weiter gehen als das Urteil. Hängt das Ergebnis von den Umständen ab, das im Text und im Titel sagen («Wann …», «Unter welchen Voraussetzungen …»).
+4. Offengelassene Fragen als offen kennzeichnen, auch in Takeaways und Newsletter-Texten. Hängige Rechtsmittel (Weiterzug ans Bundesgericht/Obergericht) in Teaser oder Zusammenfassung erwähnen.
+5. Übertragbarkeit prüfen: Urteile zu öffentlichem Personalrecht (BPG, kantonale Personalgesetze), Steuer- oder Sozialversicherungsrecht nicht ungeprüft auf privatrechtliche Arbeitsverhältnisse übertragen; den Unterschied ausdrücklich benennen. Bei Empfehlungen zu Personendaten die Grenzen von Art. 328b OR und DSG (Zweck, Erforderlichkeit, Verhältnismässigkeit) nennen; eine Einwilligung rechtfertigt nicht jede Bearbeitung.
+6. Takeaways, Teaser und Titel zuletzt gegen den Haupttext abgleichen: keine Abweichung im Inhalt (z.B. «nur die IV» im Takeaway, wenn das Urteil «IV oder eine andere Sozialversicherung» sagt).
+7. Themenseiten-Verweise des Beitrags kontrollieren (Artikelseite nach dem Build ansehen); bei falscher Zuordnung `themen` setzen.
+8. Die französische Fassung muss dieselben Präzisierungen enthalten.
+
 `featured: true` macht einen Artikel zum Top-Thema auf der Startseite, aber nur am Tag seiner Veröffentlichung (Erscheinungstag = neuester Tag). Sobald neuere Artikel erscheinen, rückt automatisch der neueste Artikel nach oben.
 
 Legal-Beiträge (`category: "legal"`) werden **nie Top-Thema**: `featured` bei Legal-Artikeln nicht setzen; build.py überspringt sie ohnehin. Auch sonst zeigt die Startseite Legal zurückhaltend (höchstens 1 Legal-Beitrag bei «Ebenfalls wichtig», 2 bei «Neueste Beiträge», keiner in der Wochenkarte, 1 im Hintergrund-Block; einstellbar in `HOME_MAX` in build.py). In der Rubrik Legal, im Archiv und im Newsletter erscheinen weiterhin alle Legal-Beiträge.
@@ -101,7 +114,7 @@ Optional ergänzt die Freitags-Ausgabe eine redaktionelle Einordnung in `weeks`:
 
 
 ## Redaktionsplan und Suchbegriffe (SEO), Stand 30.11.2026
-Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projekt-Dokument «seo-keyword-plan.md». Hintergrund-Aufgabe und Frage der Woche: zuerst den Plan «Themenlücken schliessen» weiter unten prüfen und das nächste offene Thema nehmen. Für jeden Artikel-Lauf gilt:
+Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projekt-Dokument «seo-keyword-plan.md». Vor jedem Push gilt die Liste «Juristische Qualitätskontrolle» oben. Hintergrund-Aufgabe und Frage der Woche: zuerst den Plan «Themenlücken schliessen» weiter unten prüfen und das nächste offene Thema nehmen. Für jeden Artikel-Lauf gilt:
 
 **Herausgeber**
 - Den Herausgeber auf der Seite nie mit Namen nennen, auch nicht in Artikeln, Newslettern oder Bildern. Erlaubt ist nur die Beschreibung aus `site.publisher_about`.

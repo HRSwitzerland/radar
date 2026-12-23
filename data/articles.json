@@ -265,8 +265,8 @@
         "Personalrecht",
         "Arbeitskonflikt"
       ],
-      "title": "BGer 2C_33/2026: Notdienst bei Streik braucht ein Gesetz, eine Weisung genügt nicht",
-      "seo_title": "BGer 2C_33/2026: Streik-Notdienst braucht ein Gesetz",
+      "title": "BGer 2C_33/2026: Mindestdienst bei Streik braucht ein Gesetz, eine Weisung genügt nicht",
+      "seo_title": "BGer 2C_33/2026: Mindestdienst bei Streik nur per Gesetz",
       "teaser": "Die Stadt Genf wollte bei einem Streik ihres Personals per Weisung einen Mindestdienst in 19 von 45 Dienststellen anordnen. Das Bundesgericht bestätigt: Wer das Streikrecht von Angestellten einschränkt, braucht dafür eine formelle gesetzliche Grundlage.",
       "summary": "Mit Urteil 2C_33/2026 vom 17. November 2026 hat das Bundesgericht eine Beschwerde der Stadt Genf abgewiesen. Ein Mindestdienst bei Streik, der bestimmten Angestellten die Teilnahme verwehrt, schränkt das Grundrecht aus Art. 28 BV ein und braucht deshalb eine Grundlage in einem Gesetz im formellen Sinn. Eine Weisung der Exekutive, die sich auf eine offene Delegationsnorm im Personalstatut stützt, reicht nicht. Das Urteil betrifft öffentliche Arbeitgeber direkt; privaten Arbeitgebern zeigt es, wie eng die Spielräume beim Streik sind.",
       "sections": [
@@ -284,14 +284,14 @@
         },
         {
           "h": "Einordnung für öffentliche und private Arbeitgeber",
-          "p": "Für Kantone, Gemeinden und öffentliche Unternehmen mit öffentlich-rechtlichem Personal ist die Botschaft klar: Notdienste, die Angestellten den Streik verwehren, gehören ins Personalgesetz oder in einen gleichwertigen Erlass, nicht in ein Reglement oder eine Weisung. Bestehende Streikregelungen sollten auf ihre Grundlage geprüft werden. Private Arbeitgeber sind nicht an Art. 28 Abs. 4 BV gebunden, für sie gelten die Regeln zum rechtmässigen Streik und die Friedenspflicht aus dem GAV. Das Urteil passt aber zu einer Entwicklung, die HR Radar zuletzt beim GAV-Streit bei der Swiss beschrieben hat: Arbeitskämpfe werden juristisch genauer geführt, und wer Notdienste plant, sollte das frühzeitig und mit den Sozialpartnern tun."
+          "p": "Für Kantone, Gemeinden und öffentliche Unternehmen mit öffentlich-rechtlichem Personal ist die Botschaft klar: Mindestdienste, die Angestellten den Streik verwehren, gehören ins Personalgesetz oder in einen gleichwertigen Erlass, nicht in ein Reglement oder eine Weisung. Bestehende Streikregelungen sollten auf ihre Grundlage geprüft werden. Das Urteil betrifft das öffentlich-rechtliche Personal der Stadt Genf; die Anforderungen an die formelle gesetzliche Grundlage lassen sich nicht unbesehen auf private Arbeitgeber übertragen. Private Arbeitgeber sind nicht an Art. 28 Abs. 4 BV gebunden, für sie gelten die Regeln zum rechtmässigen Streik und die Friedenspflicht aus dem GAV. Das Urteil passt aber zu einer Entwicklung, die HR Radar zuletzt beim GAV-Streit bei der Swiss beschrieben hat: Arbeitskämpfe werden juristisch genauer geführt, und wer Mindestdienste plant, sollte das frühzeitig und mit den Sozialpartnern tun."
         }
       ],
       "takeaways": [
-        "Das heisst für HR im öffentlichen Dienst: Prüfen, ob ein vorgesehener Notdienst bei Streik in einem formellen Gesetz verankert ist (etwa im Personalgesetz oder einem dem Referendum unterstellten Erlass des Gemeindeparlaments); eine Weisung oder Verordnung der Exekutive reicht nach diesem Urteil nicht.",
+        "Das heisst für HR im öffentlichen Dienst: Prüfen, ob ein vorgesehener Mindestdienst bei Streik in einem formellen Gesetz verankert ist (etwa im Personalgesetz oder einem dem Referendum unterstellten Erlass des Gemeindeparlaments); eine Weisung oder Verordnung der Exekutive reicht nach diesem Urteil nicht.",
         "Listen mit Dienststellen und Personalbestand für den Streikfall nicht als blosses internes Dokument behandeln: Sie können als anfechtbare Allgemeinverfügung gelten.",
-        "Notdienste mit den Personalverbänden besprechen und die unverzichtbaren Aufgaben konkret begründen; das öffentliche Interesse und die Verhältnismässigkeit muss der Arbeitgeber belegen können.",
-        "Private Arbeitgeber: Notdienste und Streikfolgen (Lohn, Friedenspflicht) im GAV oder in einer Vereinbarung mit den Sozialpartnern regeln, statt sie im Konflikt einseitig anzuordnen."
+        "Mindestdienste mit den Personalverbänden besprechen und die unverzichtbaren Aufgaben konkret begründen; das öffentliche Interesse und die Verhältnismässigkeit muss der Arbeitgeber belegen können.",
+        "Private Arbeitgeber: Mindestdienste und Streikfolgen (Lohn, Friedenspflicht) im GAV oder in einer Vereinbarung mit den Sozialpartnern regeln, statt sie im Konflikt einseitig anzuordnen."
       ],
       "refs": [
         "BGer 2C_33/2026 vom 17.11.2026",
@@ -317,7 +317,8 @@
           "label": "Fedlex: Art. 28 Bundesverfassung (Koalitionsfreiheit)",
           "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_28"
         }
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     {
       "id": "verpflegungsabzug-mittagessen-zuhause-vgr-zh-sb-2025-00106",
@@ -330,9 +331,9 @@
         "Steuern",
         "Verpflegung"
       ],
-      "title": "Verpflegungsabzug: Wer 5 Minuten vom Büro wohnt, erhält keine Pauschale (VGr ZH SB.2025.00106)",
-      "seo_title": "Verpflegungsabzug: Kein Abzug bei kurzem Arbeitsweg",
-      "teaser": "Ein Journalist wohnt 350 Meter von der Redaktion entfernt und wollte trotzdem die Pauschale von CHF 3'200 für auswärtige Verpflegung abziehen. Das Zürcher Verwaltungsgericht sagt nein. Für HR wird der Fall bei Arbeitgeberbestätigungen und beim Lohnausweis praktisch.",
+      "title": "Verpflegungsabzug: Wann das Mittagessen zu Hause zumutbar ist (VGr ZH SB.2025.00106)",
+      "seo_title": "Verpflegungsabzug: Wann die Heimkehr zumutbar ist",
+      "teaser": "Ein Journalist wohnt 350 Meter von der Redaktion entfernt und wollte trotzdem die Pauschale von CHF 3'200 für auswärtige Verpflegung abziehen. Das Zürcher Verwaltungsgericht sagt nein, weil ihm genug Zeit für das Essen zu Hause blieb. Das Urteil ist noch nicht rechtskräftig. Für HR wird der Fall bei Arbeitgeberbestätigungen und beim Lohnausweis praktisch.",
       "summary": "Das Verwaltungsgericht Zürich hat mit Urteil SB.2025.00106 vom 14. Oktober 2026 entschieden, dass der Pauschalabzug für Verpflegung nur zusteht, wenn die Verpflegung zu Hause nicht möglich oder nicht zumutbar ist. Bleiben nach Abzug des Arbeitswegs 50 Minuten Mittagspause, ist das Essen zu Hause zumutbar. Gegen das Urteil ist eine Beschwerde beim Bundesgericht hängig. Für Arbeitgeber zählen vor allem korrekte Angaben zu Pausen, Auswärtseinsätzen und Lunch-Checks.",
       "sections": [
         {
@@ -349,7 +350,7 @@
         },
         {
           "h": "Was noch offen ist",
-          "p": "Das Urteil ist nicht rechtskräftig, eine Beschwerde in öffentlich-rechtlichen Angelegenheiten ist beim Bundesgericht hängig. Der Steuerpflichtige hatte verlangt, von der 40-Minuten-Praxis wegen veränderter Essgewohnheiten abzurücken. Das Verwaltungsgericht sah dafür keinen Raum, weil das Erfordernis der Notwendigkeit im Gesetzestext steht. Entscheidet das Bundesgericht anders, könnte das die Praxis in vielen Kantonen betreffen. Bis dahin bleibt es dabei: Die kurze Distanz zum Arbeitsplatz kann den Abzug kosten."
+          "p": "Das Urteil ist nicht rechtskräftig, eine Beschwerde in öffentlich-rechtlichen Angelegenheiten ist beim Bundesgericht hängig. Der Steuerpflichtige hatte verlangt, von der 40-Minuten-Praxis wegen veränderter Essgewohnheiten abzurücken. Das Verwaltungsgericht sah dafür keinen Raum, weil das Erfordernis der Notwendigkeit im Gesetzestext steht. Entscheidet das Bundesgericht anders, könnte das die Praxis in vielen Kantonen betreffen. Bis dahin gilt: Nicht die Distanz allein entscheidet, sondern ob nach Abzug des Arbeitswegs genug Zeit für eine Mahlzeit zu Hause bleibt; massgebend sind die Mittagspause und die Umstände im Einzelfall."
         }
       ],
       "takeaways": [
@@ -385,7 +386,8 @@
           "label": "ESTV: FAQ Lohnausweis 2026",
           "url": "https://www.estv.admin.ch/dam/estv/de/dokumente/dbst/formulare/dbst-form-lohna-faq-2026.pdf.download.pdf/dbst-form-lohna-faq-2026.pdf"
         }
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     {
       "id": "bvger-a-5964-2024-kuendigung-sicherheitspruefung-strafregister",
@@ -399,10 +401,10 @@
         "Sicherheitsprüfung",
         "Personalrecht"
       ],
-      "title": "Kündigung nach Sicherheitsprüfung: Vorbehalt im Prüfbericht genügt, eine Mahnung braucht es nicht (BVGer A-5964/2024)",
-      "seo_title": "Kündigung nach Sicherheitsprüfung (BVGer A-5964/2024)",
+      "title": "Kündigung nach negativer Sicherheitsprüfung: Wann es keine Mahnung braucht (BVGer A-5964/2024)",
+      "seo_title": "Sicherheitsprüfung: Wann Kündigung ohne Mahnung geht",
       "teaser": "Eine IT-Spezialistin der Armee erhielt nach einer Personensicherheitsprüfung nur eine Sicherheitserklärung mit Vorbehalt und wurde entlassen, gut drei Monate nach einer Lohnerhöhung. Das Bundesverwaltungsgericht stützt die Kündigung. Was Arbeitgeber mit sicherheitsempfindlichen Funktionen daraus lernen können.",
-      "summary": "Das Bundesverwaltungsgericht hat am 25. November 2026 die Kündigung einer ICT-Systemingenieurin beim Kommando Cyber bestätigt. Ihr Arbeitsvertrag machte eine Sicherheitserklärung ohne Vorbehalt zur Bedingung; nach fünf Strafregistereinträgen gab es nur noch eine Erklärung mit Vorbehalt. Weil das Vertrauen zerstört war, durfte der Arbeitgeber ohne Mahnung und ohne Weiterbeschäftigung unter Auflagen kündigen. Eine kurz zuvor gewährte Lohnerhöhung machte die Kündigung nicht widersprüchlich.",
+      "summary": "Das Bundesverwaltungsgericht hat am 25. November 2026 die Kündigung einer ICT-Systemingenieurin beim Kommando Cyber bestätigt. Ihr Arbeitsvertrag machte eine Sicherheitserklärung ohne Vorbehalt zur Bedingung; nach fünf Strafregistereinträgen gab es nur noch eine Erklärung mit Vorbehalt. Grundsätzlich verlangt das Bundespersonalrecht vor einer ordentlichen Kündigung eine Mahnung. Hier durfte der Arbeitgeber darauf und auf eine Weiterbeschäftigung unter Auflagen verzichten, weil das Vertrauen wegen Art und Zahl der Straftaten in einer sicherheitsempfindlichen Funktion unwiederbringlich zerstört war. Eine kurz zuvor gewährte Lohnerhöhung machte die Kündigung nicht widersprüchlich.",
       "sections": [
         {
           "h": "Der Fall: Strafverfahren gemeldet, Prüfung ausgelöst",
@@ -410,7 +412,7 @@
         },
         {
           "h": "Das Urteil: Kündigungsgrund gegeben, Mahnung entbehrlich",
-          "p": "Im Bundespersonalrecht braucht eine ordentliche Kündigung einen sachlich hinreichenden Grund, etwa den Wegfall einer vertraglichen Anstellungsbedingung (Art. 10 Abs. 3 lit. f BPG). Weil der Vertrag nur von einem möglichen Kündigungsgrund sprach, musste der Arbeitgeber sein Ermessen verhältnismässig ausüben, und das hat er nach Ansicht des Gerichts getan. Die Frau habe in sechs Jahren fünf Straftaten begangen, zuletzt mit zunehmender Schwere, und arbeite in einer Funktion mit erweiterter Sicherheitsprüfung. Dass der Arbeitgeber die Details der Delikte schon früher gekannt habe, konnte sie nicht belegen. Mildere Massnahmen wie die vorgeschlagenen Auflagen oder eine Mahnung waren nicht nötig, weil sie den Vertrauensverlust nicht hätten beheben können. Auch die lange Anstellungsdauer änderte daran nichts."
+          "p": "Im Bundespersonalrecht braucht eine ordentliche Kündigung einen sachlich hinreichenden Grund, etwa den Wegfall einer vertraglichen Anstellungsbedingung (Art. 10 Abs. 3 lit. f BPG). Weil der Vertrag nur von einem möglichen Kündigungsgrund sprach, musste der Arbeitgeber sein Ermessen verhältnismässig ausüben, und das hat er nach Ansicht des Gerichts getan. Die Frau habe in sechs Jahren fünf Straftaten begangen, zuletzt mit zunehmender Schwere, und arbeite in einer Funktion mit erweiterter Sicherheitsprüfung. Dass der Arbeitgeber die Details der Delikte schon früher gekannt habe, konnte sie nicht belegen. Einer ordentlichen Kündigung muss im Bundespersonalrecht in der Regel eine Mahnung vorausgehen; verzichten darf der Arbeitgeber nur, wenn sie von vornherein aussichtslos ist oder das Vertrauensverhältnis bereits unwiederbringlich zerstört ist (E. 4.2). Das bejahte das Gericht hier: Mildere Massnahmen wie die vorgeschlagenen Auflagen oder eine Mahnung hätten den Vertrauensverlust nicht beheben können. Ein Vorbehalt in der Sicherheitserklärung führt also nicht automatisch zur Kündigung ohne Mahnung; entscheidend waren die konkreten Umstände. Auch die lange Anstellungsdauer änderte daran nichts."
         },
         {
           "h": "Lohnerhöhung und Stellenangebot: kein widersprüchliches Verhalten",
@@ -418,7 +420,7 @@
         },
         {
           "h": "Was das für private Arbeitgeber bedeutet",
-          "p": "Das Urteil betrifft Bundespersonal, die Überlegungen lassen sich aber übertragen. Unsere Einordnung: Im Privatrecht braucht eine ordentliche Kündigung keinen Grund, sie darf aber nicht missbräuchlich sein, etwa wenn ein Vorwand vorgeschoben wird (Art. 336 OR). Eine klare Vertragsklausel, dokumentierte Gründe und ein nachvollziehbarer Zeitablauf helfen in beiden Fällen. Das Bundesamt für Cybersicherheit empfiehlt Unternehmen mit Compliance-Pflichten, etwa in der Strom- und Gasversorgung, Sicherheitsüberprüfungen mit Einwilligung bereits im Bewerbungsverfahren, Wiederholungen je nach Kritikalität alle zwei bis fünf Jahre und vorab festgelegte Kriterien, welche Einträge kritisch sind. Daten über Mitarbeitende dürfen Arbeitgeber nur bearbeiten, soweit sie die Eignung für die Stelle betreffen oder für den Vertrag nötig sind (Art. 328b OR). Ob das Urteil ans Bundesgericht weitergezogen wurde, ist nicht bekannt."
+          "p": "Das Urteil betrifft Bundespersonal, die Überlegungen lassen sich aber übertragen. Unsere Einordnung: Im Privatrecht braucht eine ordentliche Kündigung keinen Grund, sie darf aber nicht missbräuchlich sein, etwa wenn ein Vorwand vorgeschoben wird (Art. 336 OR). Eine klare Vertragsklausel, dokumentierte Gründe und ein nachvollziehbarer Zeitablauf helfen in beiden Fällen. Das Bundesamt für Cybersicherheit empfiehlt Unternehmen mit Compliance-Pflichten, etwa in der Strom- und Gasversorgung, Sicherheitsüberprüfungen mit Einwilligung bereits im Bewerbungsverfahren, Wiederholungen je nach Kritikalität alle zwei bis fünf Jahre und vorab festgelegte Kriterien, welche Einträge kritisch sind. Daten über Mitarbeitende dürfen Arbeitgeber nur bearbeiten, soweit sie die Eignung für die Stelle betreffen oder für den Vertrag nötig sind (Art. 328b OR). Eine Einwilligung rechtfertigt deshalb nicht jede Prüfung: Ein Strafregisterauszug darf nur verlangt werden, wenn die Stelle es sachlich erfordert, etwa bei Zugang zu kritischen Systemen, Vermögenswerten oder schutzbedürftigen Personen, und nur so weit, wie es für diese Beurteilung nötig ist (Zweckbindung und Verhältnismässigkeit nach dem Datenschutzgesetz). Die Personensicherheitsprüfung nach dem Informationssicherheitsgesetz steht privaten Arbeitgebern nur in gesetzlich vorgesehenen Fällen offen, etwa bei Aufträgen des Bundes. Ob das Urteil ans Bundesgericht weitergezogen wurde, ist nicht bekannt."
         }
       ],
       "takeaways": [
@@ -452,7 +454,8 @@
           "label": "Bundesamt für Cybersicherheit: Empfehlung zur Personensicherheitsüberprüfung in Unternehmen (PDF)",
           "url": "https://www.ncsc.admin.ch/dam/ncsc/de/dokumente/infos-unternehmen/empfehlungen/Empfehlung_zur_Personensicherheitsueberpruefung_1-0-DE.pdf.download.pdf/Empfehlung_zur_Personensicherheitsueberpruefung_1-0-DE.pdf"
         }
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     {
       "id": "bonus-zurueckfordern-fifa-urteil-arbeitsgericht-zuerich-ag210003",
@@ -481,7 +484,7 @@
         },
         {
           "h": "Stillschweigend genehmigt: Was die FIFA wusste oder hätte wissen können",
-          "p": "Ein Geschäft mit Interessenkonflikt kann nachträglich durch ein Organ genehmigt werden, das selbst frei von Konflikten ist, und zwar auch stillschweigend. Genau das war hier nach dem Gericht geschehen. Die FIFA hatte einen Vergütungsausschuss mit unabhängigen Mitgliedern geschaffen, der die strittigen Beträge nach Person und Franken kannte, die Boni für 2013 genehmigte und 2013 und 2014 neue Bonusverträge abschloss, die ausdrücklich auf die Verträge von 2010 verwiesen. Zudem hatte die FIFA die Kaderlöhne extern prüfen lassen und öffentlich als marktüblich bezeichnet. Dem Arbeitgeber wird dabei nicht nur zugerechnet, was einzelne Organe tatsächlich wussten, sondern alles, was für konfliktfreie Personen in der Organisation abrufbar war, etwa in ordentlich abgelegten Verträgen und Bankunterlagen. Wer unter diesen Umständen nicht nachfragt, signalisiert, dass die Zahlungen in Ordnung sind. Mit der Genehmigung fielen sowohl der Bereicherungs- als auch der Schadenersatzanspruch weg."
+          "p": "Ein Geschäft mit Interessenkonflikt kann nachträglich durch ein Organ genehmigt werden, das selbst frei von Konflikten ist, und zwar auch stillschweigend. Genau das war hier nach dem Gericht geschehen. Die FIFA hatte einen Vergütungsausschuss mit unabhängigen Mitgliedern geschaffen, der die strittigen Beträge nach Person und Franken kannte, die Boni für 2013 genehmigte und 2013 und 2014 neue Bonusverträge abschloss, die ausdrücklich auf die Verträge von 2010 verwiesen. Zudem hatte die FIFA die Kaderlöhne extern prüfen lassen und öffentlich als marktüblich bezeichnet. Dem Arbeitgeber wird dabei nicht nur zugerechnet, was einzelne Organe tatsächlich wussten, sondern alles, was für konfliktfreie Personen in der Organisation abrufbar war, etwa in ordentlich abgelegten Verträgen und Bankunterlagen. Wer unter diesen Umständen nicht nachfragt, signalisiert, dass die Zahlungen in Ordnung sind. Mit der Genehmigung fielen sowohl der Bereicherungs- als auch der Schadenersatzanspruch weg. Eine allgemeine Regel, wonach Untätigkeit immer als Genehmigung gilt, ergibt sich daraus nicht: Entscheidend waren die Umstände des Falls, nämlich dass zuständige und konfliktfreie Organe die konkreten Beträge und Vertragsgrundlagen kannten oder kennen konnten und danach trotzdem neue Bonusverträge abschlossen."
         },
         {
           "h": "Was die FIFA richtig machte und was die Anwaltskosten zeigen",
@@ -529,7 +532,8 @@
           "label": "Inside Paradeplatz: FIFA zieht Bonus-Urteil ans Obergericht weiter (24.10.2025)",
           "url": "https://insideparadeplatz.ch/2025/10/24/fifa-praesident-infantino-zerrt-sepp-blatter-vors-obergericht/"
         }
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     {
       "id": "8c-509-2025-wartetage-arbeitslosenversicherung-arbeitsunfaehigkeit",
@@ -540,7 +544,8 @@
         "Arbeitslosenversicherung",
         "Arbeitslosigkeit",
         "Bundesgericht",
-        "Krankheit",
+        "Arbeitsunfähigkeit",
+        "Krankentaggeldversicherung",
         "Austritt"
       ],
       "title": "BGer 8C_509/2025: Wartetage beim Arbeitslosengeld richten sich nach dem vollen Lohn, auch bei Krankheit",
@@ -558,23 +563,24 @@
         },
         {
           "h": "Warum das Arztzeugnis nicht reicht",
-          "p": "Der Versicherte stützte sich auf Art. 40b AVIV, wonach bei gesundheitlich beeinträchtigten Personen der Verdienst massgebend ist, den sie mit ihrer tatsächlichen Erwerbsfähigkeit erzielen könnten. Diese Bestimmung soll eine Überentschädigung verhindern und die Arbeitslosenversicherung von der Invalidenversicherung abgrenzen. Sie setzt nach dem Bundesgericht eine Erwerbsunfähigkeit voraus, die von der IV oder einer anderen Sozialversicherung abgeklärt wurde. Arztzeugnisse über eine Arbeitsunfähigkeit allein genügen nicht, und der Versicherte hatte sich nicht bei der IV angemeldet. Die Arbeitslosenversicherung deckt grundsätzlich den Lohnausfall wegen Stellenverlust, nicht wegen Krankheit. Ob die Halbierung des Taggelds richtig war, liess das Gericht offen; auf die Wartetage hätte sie ohnehin keinen Einfluss."
+          "p": "Der Versicherte stützte sich auf Art. 40b AVIV, wonach bei gesundheitlich beeinträchtigten Personen der Verdienst massgebend ist, den sie mit ihrer tatsächlichen Erwerbsfähigkeit erzielen könnten. Diese Bestimmung soll eine Überentschädigung verhindern und die Arbeitslosenversicherung von der Invalidenversicherung abgrenzen. Sie setzt nach dem Bundesgericht eine Erwerbsunfähigkeit voraus, die von der IV oder einer anderen Sozialversicherung abgeklärt wurde. Arztzeugnisse über eine Arbeitsunfähigkeit allein genügen nicht, und der Versicherte hatte sich nicht bei der IV angemeldet. Die Arbeitslosenversicherung deckt grundsätzlich den Lohnausfall wegen Stellenverlust, nicht wegen Krankheit. Ob die Halbierung des Taggelds richtig war, liess das Gericht ausdrücklich offen; auf die Wartetage hätte sie ohnehin keinen Einfluss. Als Ausnahmen nennt das Urteil die Vorleistung der Arbeitslosenversicherung, wenn jemand bei einer anderen Sozialversicherung angemeldet ist (Art. 15 Abs. 2 AVIG), und die vorübergehende Arbeitsunfähigkeit nach Art. 28 AVIG, für die unter bestimmten Voraussetzungen ein volles Taggeld vorgesehen ist."
         },
         {
           "h": "Warum das Urteil für Arbeitgeber zählt",
-          "p": "Das Bundesgericht hat den Fall in öffentlicher Sitzung mit fünf Richterinnen und Richtern beraten, was auf eine grundsätzliche Klärung hinweist. Für HR ist das Urteil vor allem im Austrittsprozess wichtig: Wer bei Kündigung, Aufhebungsvertrag oder Ende einer befristeten Anstellung gefragt wird, was auf die betroffene Person zukommt, sollte die Wartezeit nicht unterschätzen. Bei Mitarbeitenden mit mittleren und höheren Löhnen ohne Kinderunterhaltspflicht dauert es bis zu 20 Tage, bis das erste Taggeld fliesst, auch bei einer Teilarbeitsunfähigkeit. Zudem zeigt der Fall, dass eine Krankheit bei Stellenantritt in der Arbeitslosigkeit das Taggeld kürzen kann, während die Lücke über die Wartezeit bleibt. Für längere Erkrankungen ist die rechtzeitige Klärung mit Krankentaggeld- und IV-Versicherung entscheidend."
+          "p": "Das Bundesgericht hat den Fall in öffentlicher Sitzung mit fünf Richterinnen und Richtern beraten, was auf eine grundsätzliche Klärung hinweist. Für HR ist das Urteil vor allem im Austrittsprozess wichtig: Wer bei Kündigung, Aufhebungsvertrag oder Ende einer befristeten Anstellung gefragt wird, was auf die betroffene Person zukommt, sollte die Wartezeit nicht unterschätzen. Bei Mitarbeitenden mit mittleren und höheren Löhnen ohne Kinderunterhaltspflicht dauert es bis zu 20 Tage, bis das erste Taggeld fliesst, auch bei einer Teilarbeitsunfähigkeit. Zudem zeigt der Fall, dass die Arbeitslosenkasse bei einer Krankheit zu Beginn der Arbeitslosigkeit das Taggeld kürzen kann, während die Wartezeit unverändert bleibt. Ob diese Kürzung im konkreten Fall richtig war, hat das Bundesgericht nicht entschieden; bei vorübergehender Krankheit kann Art. 28 AVIG ein volles Taggeld vorsehen. Für längere Erkrankungen ist die rechtzeitige Klärung mit Krankentaggeld- und IV-Versicherung entscheidend."
         }
       ],
       "takeaways": [
         "Im Austrittsgespräch auf die Wartezeit hinweisen: Ohne Unterhaltspflicht gegenüber Kindern unter 25 Jahren sind es je nach versichertem Verdienst 10, 15 oder 20 Tage ohne Arbeitslosengeld.",
         "Ist jemand beim Austritt krankgeschrieben, prüfen, ob die Krankentaggeldversicherung nach dem Austritt weiterleistet oder ein Übertritt in die Einzelversicherung möglich ist, und die Person auf diese Frist hinweisen.",
-        "Bei voraussichtlich längerer oder dauerhafter Einschränkung die IV-Früherfassung prüfen: Nur eine von der IV abgeklärte Erwerbsunfähigkeit verändert den versicherten Verdienst in der Arbeitslosenversicherung.",
+        "Bei voraussichtlich längerer oder dauerhafter Einschränkung die IV-Früherfassung prüfen: Eine Anpassung des versicherten Verdienstes nach Art. 40b AVIV setzt eine Erwerbsunfähigkeit im Sinne des IV-Rechts voraus, die von der IV oder einer anderen Sozialversicherung abgeklärt wurde; ein Arztzeugnis allein genügt nicht.",
         "Arbeitgeberbescheinigung für die Arbeitslosenkasse vollständig und mit allen regelmässigen Lohnbestandteilen ausfüllen, denn daraus berechnet die Kasse Taggeld und Wartetage."
       ],
       "refs": [
         "BGer 8C_509/2025",
         "Art. 18 Abs. 1 AVIG",
         "Art. 23 Abs. 1 AVIG",
+        "Art. 28 AVIG",
         "Art. 37 AVIV",
         "Art. 40b AVIV",
         "Art. 6a AVIV"
@@ -600,6 +606,11 @@
           "label": "Fedlex: Art. 40b AVIV (Versicherter Verdienst bei Behinderten)",
           "url": "https://www.fedlex.admin.ch/eli/cc/1983/1205_1205_1205/de#art_40_b"
         }
+      ],
+      "updated": "2026-12-23",
+      "themen": [
+        "krankentaggeldversicherung",
+        "aufhebungsvertrag"
       ]
     },
     {
@@ -638,6 +649,7 @@
       ],
       "takeaways": [
         "Zeiterfassung aus der Kurzarbeit zentral und zugriffsgeschützt ablegen, nicht bei einzelnen Personen, auf privaten Geräten oder in privaten Räumen. Die Aufbewahrungspflicht beträgt fünf Jahre (Art. 46b Abs. 2 AVIV).",
+        "Aufbewahren allein genügt nicht: Beweiskraft hat nur eine Zeiterfassung, die täglich, fortlaufend und zeitgleich geführt wurde. Nachträglich erstellte Listen oder Schätzungen ersetzen sie nicht.",
         "Stellvertretung regeln: Mindestens zwei Personen sollten wissen, wo die Unterlagen liegen, und darauf zugreifen können. Bei Austritt oder Ausfall einer Schlüsselperson die Unterlagen sofort sichern.",
         "Mit Kontrollen noch Jahre später rechnen: Rückforderungen sind bis fünf Jahre nach der Auszahlung möglich (Art. 25 Abs. 2 ATSG). Ältere Kurzarbeitsdossiers jetzt auf Vollständigkeit prüfen.",
         "Bei der Abrechnung die Sollstunden mit Feiertagen korrekt berechnen; Prüfstellen rechnen das nach."
@@ -675,7 +687,8 @@
           "label": "SECO: Kurzarbeitsentschädigung, Information für Arbeitgeber (Broschüre 2024, PDF)",
           "url": "https://www.secoalv.admin.ch/dam/secoalv/en/dokumente/publikationen/broschueren/arbeitgeber/2024-SECO_716%20400_D_web.pdf.download.pdf/2024-SECO_716%20400_D_web.pdf"
         }
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     {
       "id": "appger-bs-zb-2026-6-sperrfrist-kurze-arbeitsunfaehigkeit",
