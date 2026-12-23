@@ -12,8 +12,139 @@
     "brevo_list_id_fr": 6,
     "brevo_alert_segment_id_fr": 2
   },
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "articles": [
+    {
+      "id": "abgangsentschaedigung-arbeitslosengeld-148200-versger-sg-avi-2025-35",
+      "published": "2026-12-23",
+      "date": "2026-11-11",
+      "category": "arbeitsrecht",
+      "featured": true,
+      "tags": [
+        "Abgangsentschädigung",
+        "Aufhebungsvertrag",
+        "Arbeitslosenversicherung",
+        "Stellenabbau"
+      ],
+      "title": "Abgangsentschädigung: Über CHF 148'200 verzögert sie das Arbeitslosengeld (VersGer SG AVI 2025/35)",
+      "seo_title": "Abgangsentschädigung verzögert Arbeitslosengeld: Urteil SG",
+      "teaser": "Ein Manager erhielt beim Austritt Abfindungen von über CHF 630'000 und meldete sich arbeitslos. Das St. Galler Versicherungsgericht rechnet nach: Taggelder gibt es erst rund 22 Monate nach dem Ende der Stelle. Was HR beim Aufhebungsvertrag wissen sollte.",
+      "summary": "Mit Entscheid AVI 2025/35 vom 11. November 2026 hat das Versicherungsgericht St. Gallen bestätigt, dass Abfindungen beim Austritt den Beginn der Arbeitslosenentschädigung hinausschieben, soweit sie den Freibetrag von CHF 148'200 übersteigen. Massgebend ist, wie viele Monatslöhne der Restbetrag abdeckt; im Fall waren es 22,48 Monate. Weder die Bezeichnung im Aufhebungsvertrag noch der Hinweis auf ausländisches Kündigungsschutzrecht änderten daran etwas. Für HR heisst das: Abgangsentschädigungen sauber aufschlüsseln und Betroffene früh auf die Folgen hinweisen.",
+      "sections": [
+        {
+          "h": "Der Fall: drei Stellen, zwei Abfindungen",
+          "p": "Der Versicherte hatte bis Ende Februar 2024 parallel drei Arbeitsverhältnisse bei Gesellschaften derselben Unternehmensgruppe in der Schweiz und in Deutschland. Alle drei endeten mit Aufhebungsverträgen per 29. Februar 2024, unterzeichnet wurden diese aber erst im November 2024. Von zwei Arbeitgebern erhielt er Abfindungen: rund CHF 77'000 (plus CHF 1'527 für Vorsorgebeiträge) und EUR 590'000, umgerechnet rund CHF 554'000. Bis Dezember 2024 war er wegen seiner Verwaltungsratsmandate in der Gruppe ohnehin vom Arbeitslosengeld ausgeschlossen, was das Bundesgericht im April 2026 bestätigte (8C_303/2025). Für die Zeit danach zählte die Arbeitslosenkasse die Abfindungen zusammen und schob den Beginn der Rahmenfrist auf April 2025 hinaus; der Versicherte verlangte Taggelder schon ab Oktober 2024."
+        },
+        {
+          "h": "Die Regel: Freibetrag CHF 148'200, der Rest zählt in Monatslöhnen",
+          "p": "Solange Lohn- oder Entschädigungsansprüche bis zum Ende der ordentlichen Kündigungsfrist bestehen, gibt es keinen anrechenbaren Arbeitsausfall (Art. 11 Abs. 3 AVIG, Art. 10h AVIV). Was der Arbeitgeber darüber hinaus bezahlt, gilt als freiwillige Leistung und schiebt den Anspruch hinaus, soweit es den Höchstbetrag des versicherten Verdienstes von CHF 148'200 übersteigt (Art. 11a AVIG, Art. 10a AVIV). Beträge, die für die berufliche Vorsorge verwendet werden, darf man bis zum oberen BVG-Grenzbetrag abziehen (Art. 10b AVIV). Die Sperrzeit ergibt sich, indem man den Restbetrag durch den Monatslohn der Stelle teilt, welche die Leistung ausgelöst hat (Art. 10c Abs. 2 AVIV). Massgebend ist der effektive Lohn inklusive Boni, auch wenn er über dem versicherten Höchstlohn liegt; die Frist läuft ab dem Tag nach dem Ende des Arbeitsverhältnisses, egal wann sich jemand anmeldet."
+        },
+        {
+          "h": "Was das Gericht entschied und warum es schlechter wurde",
+          "p": "Der Versicherte wollte die grosse Abfindung aufteilen: sieben Monatslöhne für die Kündigungsfrist nach deutschem Recht und zwölf Monatslöhne als «unfreiwillige» Abfindung, die nicht zählen sollte. Das Gericht folgte dem nicht; auch eine solche Abfindung wäre zu berücksichtigen, und die Aufteilung spielt vor allem für die Abzüge eine Rolle, die hier ohnehin voll gewährt wurden. Ebenso wenig durfte er den Teil ausklammern, der rechnerisch auf seine Jahre in Deutschland entfiel: Der Anspruch entstand erst 2024, als er längst in der Schweiz versichert war. Einkäufe in die Pensionskasse von CHF 50'000 blieben unberücksichtigt, weil er sie erst nach dem Einspracheentscheid getätigt hatte. Schliesslich berechnete das Gericht den Monatslohn neu aus den Lohnabrechnungen der beiden zahlenden Arbeitgeber und kam auf CHF 21'485 statt rund CHF 36'000; damit deckt der anrechenbare Betrag von CHF 482'991 22,48 Monate ab, und Taggelder gibt es frühestens ab 15. Januar 2026. Ob der Entscheid ans Bundesgericht weitergezogen wurde, geht aus der Publikation nicht hervor."
+        },
+        {
+          "h": "Einordnung für Arbeitgeber",
+          "p": "Bei den meisten Abgangsentschädigungen bleibt der Freibetrag von CHF 148'200 unerreicht, und es ändert sich nichts. Bei Kaderaustritten, grosszügigen Sozialplänen oder langjährigen Mitarbeitenden kann eine Abfindung den Bezug von Arbeitslosengeld aber um Monate verschieben, was die Betroffenen oft überrascht und Verhandlungen belastet. Der Fall zeigt auch, wie heikel Aufhebungsverträge sind, die erst Monate nach dem Austritt unterschrieben werden: Das Gericht konnte nicht mehr feststellen, wann gekündigt worden war und welche Ansprüche bestanden. Klare Verträge und korrekte Arbeitgeberbescheinigungen sind deshalb im Interesse beider Seiten. Die Berechnung im Einzelfall macht die Arbeitslosenkasse, nicht der Arbeitgeber."
+        }
+      ],
+      "takeaways": [
+        "Im Aufhebungsvertrag Datum der Kündigung, Ende der ordentlichen Kündigungsfrist und die einzelnen Zahlungen getrennt festhalten: Lohn bis Fristende, gesetzliche Entschädigungen und freiwillige Abfindung.",
+        "Mitarbeitende bei Abfindungen über CHF 148'200 darauf hinweisen, dass sich das Arbeitslosengeld verschieben kann, und sie für Berechnungen an die Arbeitslosenkasse verweisen.",
+        "Soll ein Teil der Abfindung in die Pensionskasse fliessen, das im Vertrag regeln und rasch umsetzen; abziehbar ist höchstens der obere BVG-Grenzbetrag (2027: CHF 92'160).",
+        "Arbeitgeberbescheinigungen vollständig ausfüllen, inklusive Boni und Abfindungen: Kasse und Gericht stützen die Berechnung darauf."
+      ],
+      "refs": [
+        "Versicherungsgericht SG AVI 2025/35 vom 11.11.2026",
+        "Art. 11 Abs. 3 AVIG",
+        "Art. 11a AVIG",
+        "Art. 10a–10c und 10h AVIV",
+        "BGer 8C_303/2025"
+      ],
+      "sources": [
+        {
+          "label": "Versicherungsgericht St. Gallen: Entscheid AVI 2025/35 vom 11. November 2026",
+          "url": "https://publikationen.sg.ch/rechtsprechung-gerichte-detail/15073/"
+        },
+        {
+          "label": "opencaselaw: Versicherungsgericht SG AVI 2025/35 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/sg_publikationen_AVI%202025_35"
+        },
+        {
+          "label": "Fedlex: Arbeitslosenversicherungsgesetz (AVIG), Art. 11a",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1982/2184_2184_2184/de#art_11_a"
+        },
+        {
+          "label": "Fedlex: Arbeitslosenversicherungsverordnung (AVIV), Art. 10a ff.",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1983/1205_1205_1205/de#art_10_a"
+        }
+      ]
+    },
+    {
+      "id": "bvger-c-5250-2024-bvg-zwangsanschluss-auffangeinrichtung",
+      "published": "2026-12-23",
+      "date": "2026-12-03",
+      "category": "lohn",
+      "tags": [
+        "BVG",
+        "Pensionskasse",
+        "Sozialversicherungen",
+        "Jahreswechsel"
+      ],
+      "title": "BVG-Zwangsanschluss: Pensionskasse weg, rückwirkend Auffangeinrichtung (BVGer C-5250/2024)",
+      "seo_title": "BVG-Zwangsanschluss: Lehren aus BVGer C-5250/2024",
+      "teaser": "Eine Pensionskasse kündigte einem Gastrobetrieb wegen offener Beiträge den Anschlussvertrag. Weil die Firma keinen neuen Vertrag vorlegte, wurde sie rückwirkend der Auffangeinrichtung angeschlossen, und das Bundesverwaltungsgericht bestätigt das. Eine Lehre für jeden Pensionskassenwechsel per 1. Januar.",
+      "summary": "Mit Urteil C-5250/2024 vom 3. Dezember 2026 hat das Bundesverwaltungsgericht den Zwangsanschluss einer GmbH an die Stiftung Auffangeinrichtung BVG rückwirkend per 1. Juli 2023 bestätigt. Die bisherige Pensionskasse hatte den Vertrag wegen Beitragsrückständen aufgelöst, und die Firma konnte keinen neuen Anschluss nachweisen. Für die Anschlusspflicht genügt eine einzige BVG-pflichtige Person; ob die Kündigung der alten Kasse rechtens war, prüft das Gericht in diesem Verfahren nicht. Die Firma trägt die Kosten des Anschlusses und des Verfahrens.",
+      "sections": [
+        {
+          "h": "Der Fall: Vertrag gekündigt, kein Nachweis",
+          "p": "Eine GmbH führte ein Restaurant und ein Hotel. Ihre Pensionskasse löste beide Anschlussverträge per 30. Juni 2023 auf, laut Akten wegen Beitragsrückständen von CHF 7'500 und CHF 19'000, und meldete der Auffangeinrichtung, eine neue Vorsorgeeinrichtung sei nicht bekannt. Die Auffangeinrichtung forderte die Firma im Juli 2023 und erneut im Mai 2024 auf, einen neuen Anschlussvertrag oder eine Bestätigung der Ausgleichskasse vorzulegen, dass kein BVG-pflichtiges Personal mehr beschäftigt wird. Sie wies dabei auf Kosten von mindestens CHF 1'075 hin. Weil nichts kam, verfügte sie im Juli 2024 den Zwangsanschluss rückwirkend per 1. Juli 2023. Die Firma wehrte sich mit dem Argument, die Kündigung der alten Kasse sei unrechtmässig gewesen und sie habe dagegen Einsprache erhoben."
+        },
+        {
+          "h": "Was das Bundesverwaltungsgericht entschied",
+          "p": "Das Gericht wies die Beschwerde ab. Laut Lohndeklaration an die Ausgleichskasse beschäftigte die Firma nach dem 30. Juni 2023 mehrere Mitarbeitende, deren Lohn auf ein Jahr hochgerechnet über der damaligen Eintrittsschwelle von CHF 22'050 lag (Art. 2 Abs. 2 BVG). Für die Anschlusspflicht nach Art. 11 BVG genügt bereits eine einzige obligatorisch zu versichernde Person, weitere Abklärungen zu Kurzanstellungen waren deshalb nicht nötig. Einen Vertrag mit einer anderen Vorsorgeeinrichtung konnte die Firma nicht belegen, obwohl sie zur Mitwirkung verpflichtet ist. Ob die alte Pensionskasse den Vertrag zu Recht gekündigt hatte, ist nicht Gegenstand dieses Verfahrens; dieser Streit muss separat geführt werden."
+        },
+        {
+          "h": "Ausgetretene Mitarbeitende machen den Anschluss endgültig",
+          "p": "Weil mehrere Arbeitsverhältnisse noch vor Jahresende endeten, war bereits ein Leistungsfall eingetreten, etwa Freizügigkeitsleistungen für Ausgetretene. In diesem Fall ist der Arbeitgeber von Gesetzes wegen der Auffangeinrichtung angeschlossen (Art. 60 Abs. 2 lit. d BVG und Art. 12 BVG), und zwar rückwirkend auf den Zeitpunkt, ab dem er hätte versichert sein müssen. Ein späterer freiwilliger Anschluss bei einer anderen Kasse ist dann nicht mehr möglich. Die Firma muss die Kosten der Auffangeinrichtung nach deren Kostenreglement und Gerichtskosten von CHF 800 tragen. Das Urteil kann innert 30 Tagen nach Eröffnung beim Bundesgericht angefochten werden."
+        },
+        {
+          "h": "Einordnung zum Jahreswechsel",
+          "p": "Viele KMU wechseln die Pensionskasse auf den 1. Januar. Die bisherige Kasse meldet die Auflösung eines Anschlussvertrags der Auffangeinrichtung, die dann mit der sogenannten Wiederanschlusskontrolle prüft, ob ein neuer Vertrag besteht. Fehlt der Nachweis, droht ein Zwangsanschluss mit Zusatzkosten, auch wenn der Wechsel eigentlich organisiert ist und nur die Unterlagen fehlen. Die Kontrolle läuft zudem über die AHV-Ausgleichskasse, die prüft, ob die von ihr erfassten Arbeitgeber einer registrierten Vorsorgeeinrichtung angeschlossen sind (Art. 11 Abs. 4 bis 6 BVG). Ab 2027 liegt die Eintrittsschwelle bei CHF 23'040; bei unterjährigen Anstellungen gilt der auf ein Jahr hochgerechnete Lohn."
+        }
+      ],
+      "takeaways": [
+        "Beim Pensionskassenwechsel per 1. Januar 2027 den neuen Anschlussvertrag vor Ablauf des alten unterschreiben und eine Kopie griffbereit halten.",
+        "Schreiben der Auffangeinrichtung oder der Ausgleichskasse zur Anschlusskontrolle fristgerecht beantworten: mit der Anschlussvereinbarung oder mit der Bestätigung, dass kein BVG-pflichtiges Personal beschäftigt wird.",
+        "PK-Beiträge pünktlich überweisen; Rückstände können zur Kündigung des Anschlussvertrags führen, und ein Streit darüber schützt nicht vor dem Zwangsanschluss.",
+        "Bei Aushilfen und unterjährigen Anstellungen den Lohn auf ein Jahr hochrechnen und mit der Eintrittsschwelle 2027 von CHF 23'040 vergleichen."
+      ],
+      "refs": [
+        "BVGer C-5250/2024 vom 3.12.2026",
+        "Art. 2 Abs. 2 BVG",
+        "Art. 11 BVG",
+        "Art. 12 BVG",
+        "Art. 60 Abs. 2 BVG"
+      ],
+      "sources": [
+        {
+          "label": "Bundesverwaltungsgericht: Urteil C-5250/2024 vom 3. Dezember 2026",
+          "url": "https://bvger.weblaw.ch/cache?id=e3f6be3a-f99d-4748-be02-8933a26bdb4b&guiLanguage=de"
+        },
+        {
+          "label": "opencaselaw: BVGer C-5250/2024 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bvger_C-5250_2024"
+        },
+        {
+          "label": "Stiftung Auffangeinrichtung BVG: Infobroschüre Wiederanschlusskontrolle",
+          "url": "https://aeis.ch/application/files/4317/3554/7551/BVG-Infobroschuere-WAK-DE-final.pdf"
+        },
+        {
+          "label": "Fedlex: Bundesgesetz über die berufliche Vorsorge (BVG)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1983/797_797_797/de"
+        }
+      ]
+    },
     {
       "id": "2c-33-2026-streikrecht-notdienst-gesetzliche-grundlage",
       "published": "2026-12-22",
@@ -219,7 +350,6 @@
       "published": "2026-12-22",
       "date": "2025-07-10",
       "category": "lohn",
-      "featured": true,
       "tags": [
         "Bonus",
         "Rückforderung",
@@ -10377,10 +10507,6 @@
     "note": "Beträge in CHF pro Jahr, sofern nicht anders angegeben."
   },
   "termine": [
-    {
-      "date": "2026-12-08",
-      "label": "Sanktionen Russland: 1'569 neue Einträge in Anhang 8 der Ukraine-Verordnung gelten ab 23 Uhr"
-    },
     {
       "date": "2026-12-10",
       "label": "Nationalrat sagt Ja zum Lohnschutz im Paket Schweiz-EU, inkl. Kündigungsschutz für Arbeitnehmervertretungen (Massnahme 14); Lohnschutz bereinigt"
