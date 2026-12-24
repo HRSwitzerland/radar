@@ -1,0 +1,146 @@
+{
+ "items": {
+  "BGE 132 III 115": {
+   "thema": "Dismissal and protection against dismissal",
+   "titel": "Age-related dismissal after 44 years of service",
+   "kern": "Dismissing a 63-year-old employee after 44 years of service, shortly before retirement and without sufficient reasons, is unfair. Employers owe an increased duty of care towards older, long-serving employees.",
+   "praxis": "Inform and consult older long-serving employees early and consider milder solutions before giving notice; document the process.",
+   "_src": "e567c63c6685"
+  },
+  "BGE 125 III 70": {
+   "thema": "Dismissal and protection against dismissal",
+   "titel": "Dismissal in conflict situations",
+   "kern": "Bullying does not automatically make a dismissal unfair. However, a disruption of the working atmosphere only justifies dismissal for reasons relating to the person's characteristics if the employer has first taken all reasonable measures to ease the situation.",
+   "praxis": "In conflicts, first consider and document meetings, mediation, clear responsibilities or a transfer; only then give notice.",
+   "_src": "61a9a5a18800"
+  },
+  "BGE 132 III 257": {
+   "thema": "Dismissal and protection against dismissal",
+   "titel": "Dismissal because of an allergy to smoke",
+   "kern": "Dismissing an employee because of her allergy to smoke is unfair if the employer has not done what could reasonably be expected to protect her health.",
+   "praxis": "Tackle health-related problems at work with protective measures first; dismissing someone because of the consequences of your own failings is risky.",
+   "_src": "20deb0cef82f"
+  },
+  "BGE 125 III 277": {
+   "thema": "Dismissal and protection against dismissal",
+   "titel": "Dismissal for taking part in a strike",
+   "kern": "If taking part in a lawful strike is the decisive motive for a dismissal, the dismissal is unfair.",
+   "praxis": "In industrial disputes, do not dismiss people for taking part in a strike; have the lawfulness of a strike legally assessed.",
+   "_src": "bc28ee6b16ef"
+  },
+  "BGE 123 III 246": {
+   "thema": "Dismissal and protection against dismissal",
+   "titel": "Dismissal with an offer of new terms",
+   "kern": "The Federal Supreme Court deals with dismissal with an offer of new terms (Änderungskündigung) and the consequences of unfair dismissals. According to case law, such a dismissal can be unfair if it is used to impose an unreasonable change to the contract.",
+   "praxis": "Give objective reasons for contract changes, observe the notice period and only let changes for the worse take effect after it has expired.",
+   "_src": "19c0a1706fe1"
+  },
+  "BGE 142 III 579": {
+   "thema": "Summary dismissal",
+   "titel": "Only serious misconduct, or repetition after a warning",
+   "kern": "Summary dismissal is only justified in cases of particularly serious misconduct. Less serious misconduct only justifies it if repeated despite a warning.",
+   "praxis": "For less serious breaches of duty, first issue a written warning and spell out the consequences.",
+   "seo": "Summary dismissal only for serious misconduct",
+   "_src": "98dabb73e3ea"
+  },
+  "BGE 130 III 28": {
+   "thema": "Summary dismissal",
+   "titel": "Secretly redirecting emails, acting quickly",
+   "kern": "The summary dismissal of an employee who, without his manager's knowledge, had redirected all of the manager's emails to his own mailbox was justified. The decision also states that the party giving notice must act quickly after learning of the reason.",
+   "praxis": "Decide within a few working days of learning of good cause; in practice, two to three working days usually apply.",
+   "_src": "58d79c95151d"
+  },
+  "BGE 138 I 113": {
+   "thema": "Summary dismissal",
+   "titel": "Investigate suspicions without delay",
+   "kern": "Where there is a specific suspicion, the necessary investigations must be initiated without delay. Anyone who waits forfeits the right to summary dismissal. The decision concerns a public-law employment relationship but is also relied on in private law.",
+   "praxis": "If there is a suspicion, immediately start a fair internal investigation in which the person concerned is heard, and document the timeline.",
+   "_src": "5f7944e1b16c"
+  },
+  "BGE 129 III 276": {
+   "thema": "Pay, bonuses and expenses",
+   "titel": "Discretionary bonus or salary",
+   "kern": "A discretionary bonus (Gratifikation) depends to a certain extent on the employer's will. If it is paid regularly, a reservation that it is voluntary can become a mere formula when repeated over many years. The decision also addresses equal treatment.",
+   "praxis": "Do not simply repeat voluntariness reservations as a formality; actually vary the amount and payment.",
+   "_src": "9c6dc1dbeaa9"
+  },
+  "BGE 139 III 155": {
+   "thema": "Pay, bonuses and expenses",
+   "titel": "Ancillary nature of the discretionary bonus",
+   "kern": "A discretionary bonus may only be of secondary importance alongside salary. If it is too high in relation to salary, it is treated wholly or partly as salary owed.",
+   "praxis": "For low and middle incomes, make sure a voluntary bonus remains significantly smaller than the fixed salary.",
+   "_src": "a074a6e80c4a"
+  },
+  "BGE 141 III 407": {
+   "thema": "Pay, bonuses and expenses",
+   "titel": "Bonus for very high incomes",
+   "kern": "If total annual remuneration reaches at least five times the private-sector median wage, a bonus left to the employer's discretion counts as a discretionary bonus; its ancillary nature is then not examined.",
+   "praxis": "For top earners, a clearly voluntary bonus is permissible as a discretionary bonus; draft the contract wording carefully.",
+   "_src": "584d4cebaf7c"
+  },
+  "BGE 142 III 456": {
+   "thema": "Pay, bonuses and expenses",
+   "titel": "Relevant income",
+   "kern": "To determine whether income is very high, the actual remuneration is decisive, usually the income earned over one year.",
+   "praxis": "For the distinction, use the annual income actually paid out, not just the contractual fixed salary.",
+   "_src": "fcd805f08c66"
+  },
+  "BGE 138 III 67": {
+   "thema": "Non-competition clauses and duty of loyalty",
+   "titel": "Non-competition clause where customers are tied to the person",
+   "kern": "A non-competition clause based on knowledge of the customer base is not binding if customers value mainly the employee's personal skills, as in the case of a coach decided here. The duty of loyalty ends with the employment relationship; the decision also defines the concept of a business secret.",
+   "praxis": "Only agree non-competition clauses where customers are tied to the company rather than the person; keep their scope narrow.",
+   "_src": "68516a1fb035"
+  },
+  "BGE 123 III 469": {
+   "thema": "Working time, holidays and garden leave",
+   "titel": "Flexitime credits are not overtime",
+   "kern": "A flexitime surplus must in principle be compensated with time off and does not automatically count as overtime that must be paid.",
+   "praxis": "Include caps and compensation rules in flexitime regulations and have balances reduced before an employee leaves.",
+   "_src": "99f56c2d54c0"
+  },
+  "BGE 128 III 271": {
+   "thema": "Working time, holidays and garden leave",
+   "titel": "Proof of overtime, holidays during garden leave",
+   "kern": "The decision concerns entitlements to holidays and days off during garden leave and the proof of overtime. If the amount cannot be quantified precisely, an estimate is possible by analogy with Art. 42 para. 2 CO.",
+   "praxis": "Record working time properly; without time recording, the employer risks the court estimating the overtime.",
+   "_src": "a0bc14def3dc"
+  },
+  "BGE 136 III 94": {
+   "thema": "Working time, holidays and garden leave",
+   "titel": "Limitation period for holiday entitlement",
+   "kern": "The entitlement to holiday or to compensation for it becomes time-barred after five years.",
+   "praxis": "Have holiday balances reduced continuously and keep balances transparent; old entitlements can still be claimed years later.",
+   "_src": "60cbd185d847"
+  },
+  "BGer 1C_595/2023": {
+   "thema": "Protection periods, illness and pregnancy",
+   "titel": "No protection period for workplace-specific incapacity",
+   "kern": "If a person is unable to work only in their specific job, for example because of a conflict, but could start a new job, this does not trigger a protection period under Art. 336c CO. The employer must prove that the incapacity is workplace-specific.",
+   "praxis": "Where incapacity arises in a conflict, have the doctor asked whether it only concerns the current workplace and, if in doubt, involve a medical examiner. Record the result in writing before giving notice.",
+   "seo": "No protection period for workplace-specific illness",
+   "_src": "d7e47a650a14"
+  },
+  "BGer 4A_549/2024": {
+   "thema": "Protection periods, illness and pregnancy",
+   "titel": "Several illnesses, several protection periods",
+   "kern": "An illness is new and triggers its own protection period if it has no connection with an earlier illness. A relapse of the same illness, by contrast, does not start a new protection period.",
+   "praxis": "Where absences are repeated, clarify whether it is the same illness or a new one and calculate the protection periods separately.",
+   "_src": "c66b446cb07d"
+  },
+  "BGE 136 III 510": {
+   "thema": "Employment reference",
+   "titel": "Illness in the employment reference",
+   "kern": "An employment reference must be true and complete. A longer absence due to illness may be mentioned if it is so significant in relation to the length of employment that a false impression of the professional experience gained would otherwise arise. Illnesses that have healed and had no effect on performance and conduct do not belong in the reference.",
+   "praxis": "Only mention absences if they are significant in relation to the length of employment, and then word them neutrally, without a diagnosis.",
+   "_src": "78f305d58d3e"
+  },
+  "BGE 130 II 425": {
+   "thema": "Personality protection and monitoring",
+   "titel": "GPS tracking of company vehicles",
+   "kern": "Art. 26 ArGV 3 does not prohibit all technical monitoring. A GPS system can be permissible if it is needed for other reasons, such as organisation or safety, and is used proportionately. Tracking outside working hours is a serious intrusion into privacy and amounts to spying.",
+   "praxis": "Define the purpose of tracking, inform employees in advance, limit tracking to working hours and set out the rules in regulations.",
+   "_src": "5766f22915a0"
+  }
+ }
+}
