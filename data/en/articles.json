@@ -1865,6 +1865,192 @@
     }
    ],
    "_src": "36eb5f04b7cf"
+  },
+  "krankentaggeld-2027-freizuegigkeitsabkommen-zuweisung": {
+   "title": "Sickness benefit 2027: new free-transfer agreement helps companies that cannot find an insurer",
+   "seo_title": "Sickness benefit 2027: new free-transfer agreement",
+   "teaser": "From 1 January 2027, a revised free-transfer agreement applies among sickness benefit insurers. It regulates who pays for ongoing cases when the insurer changes and assigns employers who, through no fault of their own, can no longer obtain collective insurance to an insurer.",
+   "summary": "The Swiss Insurance Association (SIA) has revised the free-transfer agreement for collective sickness benefit insurance; it enters into force on 1 January 2027. In future, if there is a dispute over responsibility, the previous insurer continues to pay first. Employers who have been turned down by at least three participating insurers can apply for allocation; applications are possible from 4 January 2027. There is still no compulsory insurance, and the basic cover under an allocation is narrower than many policies.",
+   "takeaways": [
+    "Do not simply accept cancellations and premium increases on sickness benefit insurance: collect insurers' rejections in writing, because allocation requires at least three rejections from participating insurers.",
+    "When switching insurer on 1 January, report ongoing illness cases to both the new and the old insurer and check that both have joined the new agreement (list available from the SIA).",
+    "Compare employment contracts and staff regulations with the cover: if the contract promises daily allowances from day one or 90 percent, but allocated basic cover only provides 80 percent after 30 days, the employer owes the difference.",
+    "Pay premiums on time and answer health questions correctly: premium arrears or a breach of the duty of disclosure rule out allocation for two or five years respectively."
+   ],
+   "sections": [
+    {
+     "h": "What changes on 1 January 2027",
+     "p": "Sickness benefit insurance is voluntary in Switzerland, but insurers have coordinated through a free-transfer agreement since 2006. The SIA has revised this agreement; the new version applies from 1 January 2027 between the insurers that have joined, which according to the association together cover over 98 percent of the market. It covers collective daily allowance insurance under the VVG and KVG, but not individual insurance for the self-employed. The old agreement remains in place during a transitional period for insurers that have not yet joined the new one. Two points are new in particular: an obligation to pay in advance for ongoing cases and an allocation procedure for employers without an insurer."
+    },
+    {
+     "h": "Ongoing illness cases when changing insurer",
+     "p": "Until now, it sometimes happened that the old and new insurers could not agree after a switch on who would take over an ongoing illness case, and the person concerned received no daily allowance in the meantime. This was tricky for employers, because they remain liable towards their employees. From 2027, in such a dispute the previous insurer will continue to pay first, to the existing extent, with the existing waiting period and benefit duration. The insurers then settle accounts between themselves. This reduces the risk of changing policy, but does not replace a careful review of reservations and subsequent benefits in the new contract."
+    },
+    {
+     "h": "Allocation: who gets it and on what terms",
+     "p": "An employer based in Switzerland can apply for allocation if at least three participating VVG insurers have not made it an offer and the lack of cover is not its own fault. Fault includes, for example, unpaid premiums, a breach of the duty of disclosure, insurance abuse or deception; after a cancellation for premium arrears, allocation is only possible again after two calendar years, and in the other cases after five. If the previous insurer cancelled through no fault of the employer, or the employer refused a premium increase of more than 200 percent, the allocation goes back to the previous insurer within six months of the end of the contract: with at least the previous cover, without new personal reservations and with a premium surcharge of no more than 200 percent. Otherwise, another insurer is designated according to a fixed order and must offer basic cover: a 30-day waiting period, 80 percent of the insured payroll and benefits for 720 or 730 days minus the waiting period, at a risk-based premium. Companies that are already uninsured on 1 January 2027 can only apply from 1 July 2027."
+    },
+    {
+     "h": "Assessment: closing a targeted gap rather than changing the system",
+     "p": "In a report on postulate 24.3465 in August 2026, the Federal Council stated that the current system had proven itself and rejected compulsory insurance. According to this report, around 0.5 percent of companies were unable to take out insurance; this affects about 0.13 percent of employees, mainly in micro-enterprises with one or two employees. The agreement is aimed precisely at these cases. Important for HR: an allocation only obliges the insurer to make an offer, and a contract only comes into being if the employer accepts it in time. Until then, statutory continued pay under Art. 324a CO remains the minimum, and anyone promising more than the basic cover in the employment contract bears the difference themselves."
+    }
+   ],
+   "_src": "35a494818e1b"
+  },
+  "cyberangriffe-dezember-2026-nestle-abacus-mobiliar": {
+   "title": "Cyberattacks December 2026: what the Nestlé, Abacus and Mobiliar cases mean for companies",
+   "seo_title": "Cyberattacks December 2026: Nestlé, Abacus, Mobiliar",
+   "teaser": "Within three days, Nestlé, the software maker Abacus and Mobiliar made cyberattacks public, and at Nestlé employee data are also affected. The cases show where companies should tighten up shortly before the holidays: personnel data, service providers and communication to staff.",
+   "summary": "On 10 December 2026, Nestlé confirmed unauthorised access to company data, including information about employees. On 9 December, Abacus Research reported an AI-assisted attack on its own network that took down its EDI and e-business services but, according to the company, did not affect customers' ERP systems. On 11 December, Mobiliar announced that attackers had gained access to data of more than 10,000 policyholders. For companies, this means reviewing reporting obligations, contracts with service providers and information for their own employees now.",
+   "takeaways": [
+    "Actively warn staff about phishing, especially messages requesting changes to pay or bank details, passwords or urgent payments; only change an IBAN after calling back on a known number.",
+    "List the service providers that process personnel data (payroll, time recording, applicant portal, cloud) and check their contracts for reporting deadlines, duties to cooperate and fallback solutions.",
+    "Draw up a contingency plan for the January payroll: how will wages be paid if the payroll software or service provider goes down?",
+    "Update the crisis team, deputies and templates (notification to the FDPIC and NCSC, information for those affected and staff) before the holidays."
+   ],
+   "sections": [
+    {
+     "h": "Three incidents in one week",
+     "p": "At Nestlé, the incident became known early in the week through reports on a French specialist portal; on 10 December, the group confirmed that unauthorised persons had accessed certain company data, according to initial findings information about employees and certain data on consumers and business partners. Nestlé has called in external specialists and says it is informing the relevant authorities and, where necessary, those affected; business operations are not impaired. Two ransomware groups claim responsibility for the attack on their leak sites and are demanding a ransom, which Nestlé does not confirm. Abacus Research, a provider of ERP and payroll software widely used by SMEs, reported an AI-assisted attack on its internal network on 9 December: the server for EDI and e-business was isolated, customer ERP systems, mobile apps and the AbaClock time-recording system were said not to be affected, and according to current information no documents such as invoices or orders were stolen. Early in the week, Mobiliar detected unusual access to an interface used for customer identification, blocked its customer portal and app as a precaution and is still investigating whether and which data have been leaked."
+    },
+    {
+     "h": "What the cases show from a legal perspective",
+     "p": "All three companies communicated publicly at an early stage, before the extent was known. This is in line with the logic of the Data Protection Act: a data security breach likely to result in a high risk must be reported to the FDPIC as soon as possible, with missing information supplied later (Art. 24 para. 1 FADP). Abacus says it informed both the Federal Office for Cybersecurity (NCSC) and the FDPIC. Operators of critical infrastructure, which under Art. 74b ISA include insurance companies, are also required to report to the NCSC within 24 hours. Those affected must be informed if they can protect themselves, for example by being wary of fake messages (Art. 24 para. 4 FADP); the Federal Administrative Court recently confirmed this duty. Nestlé put exactly this self-protection centre stage and warned employees and partners to be suspicious of unexpected emails, text messages or calls asking for login or payment details."
+    },
+    {
+     "h": "Personnel data and service providers as weak points",
+     "p": "The Nestlé case makes it clear that attackers are also deliberately targeting HR data. This creates a concrete risk for the workforce: with names, roles and contact details, attackers can build credible phishing emails, fake pay or IBAN change requests and calls in the name of the HR department. Employers must protect personnel data appropriately under Art. 328b CO and Art. 8 FADP, and this also applies where payroll bureaus, HR software or cloud providers process the data (Art. 9 FADP). The Abacus case shows the other side: even if, according to the company, customer data remained untouched, services that customers rely on day to day went down. A processor must inform the controller of every breach (Art. 24 para. 3 FADP), but only the contract regulates fallback solutions and deadlines."
+    },
+    {
+     "h": "Assessment before the holidays",
+     "p": "The cluster of cases in December is a prompt for companies to check their readiness for the period between Christmas and New Year, when teams are thinly staffed and the January payroll with new figures is being prepared at the same time. It is not known whether the cases are connected, and investigations into causes and scope are ongoing. For your own organisation, the individual case matters less than whether the reporting channel, responsibilities and templates are in place. We have described how notification to the FDPIC and NCSC works in detail in our article on reporting data protection breaches."
+    }
+   ],
+   "_src": "840bc8e6fa87"
+  },
+  "einstellungsplaene-q1-2027-manpower-fachkraefte": {
+   "title": "Hiring plans Q1 2027: companies are hesitant, but two thirds struggle to find suitable specialists",
+   "seo_title": "Hiring plans Q1 2027: Manpower outlook for Switzerland",
+   "teaser": "ManpowerGroup's employment outlook for the first quarter of 2027 shows Swiss employers more cautious than a year ago. At the same time, just over two thirds report recruitment difficulties. How the two fit together and what HR can take from this for workforce planning in 2027.",
+   "summary": "Switzerland's net employment outlook for January to March 2027 is 23 percent: 2 points above the previous quarter, but 2 points below the previous year and well below the global figure of 31 percent. Just over two thirds of the 552 employers surveyed find too few qualified applicants for vacancies, most often in skilled trades, engineering and AI application skills. Companies are responding mainly with training, more flexible working hours and more entry-level programmes.",
+   "takeaways": [
+    "Base workforce planning for 2027 on profiles rather than headcount: where exactly are trade, technical or AI skills lacking, and where is the market relaxed?",
+    "Budget for internal training, especially in the safe use of AI tools; according to the survey, this is companies' most common response to the shortage.",
+    "Use apprenticeships, internships and entry-level programmes as a recruitment channel to build up scarce profiles yourself.",
+    "With more applications, streamline the selection process: clear job profiles and structured interviews save time and improve fit."
+   ],
+   "sections": [
+    {
+     "h": "The figures at a glance",
+     "p": "ManpowerGroup published the results of its quarterly employment outlook for the first quarter of 2027 on 8 December 2026. The net employment outlook is the percentage of employers planning to hire more staff minus those expecting to reduce headcount, seasonally adjusted. For Switzerland, the result is plus 23 percent; that is 2 points more than in the fourth quarter of 2026, but 2 points less than a year ago. The figure has therefore risen slightly for four quarters without reaching the previous year's level. In international comparison, Switzerland is just above the European average of 21 percent but 8 points below the global figure of 31 percent. In Switzerland, 552 employers were surveyed between 22 October and 13 November 2026, and worldwide around 38,000 companies in 42 countries."
+    },
+    {
+     "h": "Caution and shortage at the same time",
+     "p": "At first glance, the signals contradict each other: appetite for hiring is subdued, yet just over two thirds of companies report that they can only fill vacancies with difficulty because of a lack of qualified applicants. According to the survey, the biggest shortages are in skilled trades (24 percent of companies), engineers (20 percent) and employees who can use AI tools safely (17 percent). Classic IT skills, HR, customer contact and the development of AI applications are also mentioned. This fits with the skills shortage index from Adecco and the University of Zurich, which at the end of November showed a broad decline in shortages because more people are looking for work: the bottleneck is shifting from quantity to fit. There are more applications, but not necessarily with the profiles being sought."
+    },
+    {
+     "h": "How employers are responding",
+     "p": "As their most important responses to the shortage, the companies surveyed cite training their own workforce, more flexible working hours and more apprenticeships, internships and entry-level programmes. Around one in ten companies is relying more on temporary staff. According to the survey, automation plays only a minor role in workforce planning, even at companies planning to cut jobs. Worldwide, 14 percent of employers expect to reduce staff in the first quarter of 2027. The environment remains mixed: the federal government expects economic growth of 1.6 percent in 2027, while the unemployment rate rose to 3.1 percent in November."
+    },
+    {
+     "h": "Assessment for workforce planning",
+     "p": "Surveys of hiring intentions are snapshots of sentiment, not forecasts of jobs actually created; the information published so far does not include a breakdown by sector or region for Switzerland. For HR, however, the key message is clear: anyone hiring in 2027 will find more applicants but will have to select more carefully and fill gaps internally more often. Particularly for trade and technical profiles and for AI skills, it pays not just to search externally but to build training and the development of young talent firmly into workforce planning. At the same time, a more relaxed labour market in many other occupations offers an opportunity to reduce recruitment costs and time-to-hire."
+    }
+   ],
+   "_src": "33572e1cd39c"
+  },
+  "gav-ohne-nachfolger-swiss-piloten-friedenspflicht-2027": {
+   "title": "CLA without a successor: what the contract-free situation at Swiss means for employers",
+   "seo_title": "CLA without a successor: what applies at Swiss from 2027",
+   "teaser": "Swiss and its pilots have not agreed on a new collective labour agreement, so from January there will be no contract. What happens to employment contracts, when the peace obligation ends and what HR in companies with a CLA can learn from this.",
+   "summary": "Negotiations on a new CLA for Swiss's cockpit crew have failed; the existing agreement expires at the end of 2026, and from 1 January 2027 there will be no CLA. According to the airline, the existing rules will continue to apply for the time being, and talks are to resume in early 2027. The peace obligation also lapses with the CLA, so a strike would in principle be possible, but remains subject to strict conditions. The case shows what applies legally when a CLA ends without a successor.",
+   "takeaways": [
+    "Check your own CLA for its term, notice periods, any after-effect clause and the peace obligation after it ends, before negotiations begin.",
+    "After an agreement ends without a successor, continue to apply the existing terms; only worsen them by agreement or by termination with altered terms observing the notice period and, with many people affected, after checking the mass redundancy rules.",
+    "Inform employees in writing before the key date which rules will apply from the first day without a CLA and what the state of negotiations is.",
+    "Prepare for industrial action: operational planning, communication and a legal check of whether a strike meets the requirements of case law."
+   ],
+   "sections": [
+    {
+     "h": "What happened at Swiss",
+     "p": "The pilots' association Aeropers terminated the collective labour agreement (CLA) for Swiss pilots around a year ago, and negotiations had been under way since the spring. On Thursday 10 December, the last scheduled day of negotiations, the talks ended without result. Swiss CEO Jens Fehlinger confirmed on Friday on Radio SRF's «Tagesgespräch» that the airline and cockpit crew would be without a CLA from January; the existing rules would continue seamlessly for the time being. The pilots want more predictable free time, better working conditions and market-rate pay. Swiss says it has made a pay offer and wants to reconcile the demands with its growth plans; talks are to continue in early 2027."
+    },
+    {
+     "h": "What happens to employment contracts",
+     "p": "When a CLA ends, the individual employment contracts do not end. The law does not expressly regulate what happens to the CLA provisions after it expires; the social partners can agree a so-called after-effect in the CLA itself. If there is no such clause, then according to the view favoured by the Federal Supreme Court, the existing terms continue to apply as part of the individual employment contracts, at least for pay, working hours and other benefits. The employer therefore cannot worsen them unilaterally: any change requires agreement with employees or a termination with altered terms observing the notice periods. If many contracts are changed at the same time by termination with altered terms, HR should also check whether the mass redundancy rules (Art. 335d ff. CO) apply."
+    },
+    {
+     "h": "End of the peace obligation: strikes possible, but not without conditions",
+     "p": "As long as a CLA applies, the parties must refrain from any industrial action on matters regulated in the agreement (relative peace obligation under Art. 357a para. 2 CO); many CLAs go further with an absolute peace obligation. When the agreement expires, this obligation lapses unless the CLA provides otherwise. A strike is not then automatically lawful, however: under Art. 28 para. 3 Cst. and case law, it must concern employment relations, be backed by an organisation capable of concluding collective agreements, pursue an aim that can be regulated in a CLA and be proportionate, i.e. only be used as a last resort after negotiations have failed. Fehlinger told SRF that he did not expect strikes at the beginning of the year; according to aeroTELEGRAPH, Aeropers describes industrial action as a last resort that cannot be ruled out. Swiss already had a contract-free phase in 2022; at that time, the parties reached agreement after a strike ballot in the autumn, shortly before an escalation."
+    },
+    {
+     "h": "What HR in companies with a CLA can take from this",
+     "p": "An expiring CLA without a successor is not unique to aviation; it can affect any company or sector CLA if one party terminates it. What matters is what the agreement itself says: notice periods, any after-effect clause, rules on the peace obligation beyond the end of the agreement and procedures if no agreement is reached, such as conciliation or arbitration. For employees, it is above all important to know which terms continue to apply after the key date; clear and early information prevents uncertainty and departures. Provisions that only concern the social partners among themselves, such as contributions to joint funds or monitoring mechanisms, generally lapse when the agreement ends and must be clarified separately."
+    }
+   ],
+   "_src": "007605420d54"
+  },
+  "lohnabschluesse-2027-coop-migros-aldi-swiss": {
+   "title": "Pay settlements 2027: Coop 1.1, Migros 1.6, Aldi 0.5 percent – what the first figures show for your pay round",
+   "seo_title": "Pay settlements 2027: Coop, Migros, Aldi at a glance",
+   "teaser": "The first large employers have announced their 2027 pay rounds. The range is wide, and besides the percentage, working hours, pensions and additional benefits matter. An overview with context for HR.",
+   "summary": "For 2027, Coop is increasing its payroll by 1.1 percent, the Migros Group is investing 1.6 percent together with company-specific measures, and Aldi Suisse announced a 0.5 percent pay rise on 10 December. At Swiss (ground staff) and SBB, negotiations have failed; Swiss is nevertheless increasing its payroll by 1.3 percent, while at SBB an arbitration tribunal will decide. The settlements are therefore around the roughly 1 percent that companies budgeted according to surveys.",
+   "takeaways": [
+    "Do not compare your pay round only with other companies' percentages, but with the overall package of pay, working hours, pensions and additional benefits.",
+    "A general increase up to a pay threshold and individual adjustments above it are a proven model when the budget is tight; set the criteria in writing and check for equal pay.",
+    "Under a CLA, check which minimum increases, deadlines and procedures apply if no agreement is reached.",
+    "For communication in January, prepare a short explanation of inflation in 2026 and how the increase is made up."
+   ],
+   "sections": [
+    {
+     "h": "The settlements known so far",
+     "p": "In October, Coop agreed on 1.1 percent of payroll with Syna/OCST, Unia, the Swiss Commercial Association and the Coop employees' association: those earning less than CHF 4,900 a month under the CLA receive a general increase of at least 1.1 percent, while higher salaries are adjusted individually. The Migros Group has renewed its national collective labour agreement for 2027 to 2031 and is investing 1.6 percent of payroll for 2027 together with company-specific increases; the national range for individual companies is up to 0.3 percent in food retail and up to 0.7 percent in other areas. Aldi Suisse is raising pay by 0.5 percent, the company announced on 10 December. At Swiss, talks with the unions on the CLA for ground staff broke down in early December; the airline nevertheless intends to increase payroll by 1.3 percent, compared with the 0.5 percent minimum increase set in the CLA."
+    },
+    {
+     "h": "More than a percentage",
+     "p": "The settlements show that in a tight year employers are increasingly using elements other than pay. With its new national CLA, Migros is reducing weekly working hours for many employees from 43 to 41 with no loss of pay and, from 1 January 2027, is effectively granting a 10 percent staff discount on its supermarket range in the form of Cumulus points. In addition to pay, Aldi Suisse is also increasing pension savings contributions by 0.5 percent, paying 5.25 percent interest on active members' retirement assets and giving a Christmas voucher. Such benefits are often noticeable for employees but do not appear in any pay statistics. Anyone comparing their pay round with other companies should therefore look at the overall package."
+    },
+    {
+     "h": "Context: within the range of the surveys",
+     "p": "According to UBS's pay survey, companies are planning an average pay rise of 1.0 percent for 2027, and retail 0.8 percent; the KOF survey comes to an expected 1.2 percent. The trade unions are demanding 2 to 2.5 percent, as HR Radar reported in its article on the 2027 pay round. The settlements known so far are therefore mostly within the range of employers' plans. At Swiss and SBB, the offer and the demand were so far apart that no agreement was reached; at SBB, an arbitration tribunal will decide under the CLA by mid-April 2027 at the latest. Given that, according to the FSO, nominal wages rose by only 0.4 percent in 2026, pressure in the negotiations is high."
+    },
+    {
+     "h": "What HR can take from the examples",
+     "p": "Many companies combine a general increase for low salaries with individual adjustments for everyone else, as Coop does with its CHF 4,900 threshold. This supports purchasing power where it is tightest and leaves room for performance and market value. Clear communication is key: employees should understand how the payroll increase is distributed and which additional benefits are added. Anyone covered by a CLA must observe the minimum increases, procedures and any conciliation or arbitration rules agreed in it. The FSO will publish definitive annual inflation for 2026 in early January; it is likely to shape the discussion about real wages once again."
+    }
+   ],
+   "_src": "adcf96e4f810"
+  },
+  "bvg-reform-transparenz-broker-kosten-bundesrat-2026": {
+   "title": "BVG reform: Federal Council wants broker costs disclosed and insured persons better informed",
+   "seo_title": "BVG reform: Federal Council wants transparency on broker costs",
+   "teaser": "The Federal Council has set out the key parameters for a new bill on the second pillar. The focus is on clearer information for insured persons, transparent intermediary costs and stricter supervision. Employers affiliated to a collective foundation through a broker would do well to look at their contracts now.",
+   "summary": "On 11 December 2026, the Federal Council adopted key parameters for a reform of occupational pensions and instructed the Federal Department of Home Affairs (FDHA) to draft a bill. Insured persons are to be better informed about the benefits they can expect, intermediaries' costs are to become transparent and no longer simply passed on to insured persons, and supervision is to be strengthened, including with a rotation requirement for auditors. There is no draft legislation or timetable yet.",
+   "takeaways": [
+    "Get out the broker mandate and affiliation agreement and clarify how and by whom the intermediary is paid and whether commissions are passed on to insured persons via administrative costs.",
+    "When you next tender or renew your pension fund solution, make cost transparency a criterion and ask for offers with intermediary costs disclosed.",
+    "Explain the pension certificate clearly together with the fund, for example at an information event; the reform targets exactly this knowledge gap.",
+    "Wait for and follow the consultation; only the draft law will show whether employers will have to pay brokers themselves in future."
+   ],
+   "sections": [
+    {
+     "h": "What the Federal Council decided",
+     "p": "At its meeting on Friday, the Federal Council set the guidelines for a bill on the second pillar; the FDHA is now to draw up a draft. According to news agency reports, three thrusts are in the foreground. First, insured persons should better understand what benefits they can expect from their pension fund, as many know little about this today. Second, costs should become more transparent, in particular those of intermediaries whom employers call in when looking for a pension fund. Their remuneration is often not transparent and is frequently passed on to insured persons, which the Federal Council considers inappropriate. Third, supervision is to be strengthened, including with a rotation requirement for auditors. The reports so far leave open what the rules will look like in detail and when a consultation will follow."
+    },
+    {
+     "h": "Background: fewer company funds, more collective foundations",
+     "p": "The Federal Council justifies the bill with the changing pension fund landscape: instead of many company pension funds, there are now fewer but larger institutions, and more and more employers are joining a collective or joint foundation. On 1 April 2026, the Federal Council had already adopted an evaluation report on the BVG structural reform. Overall, it drew a positive conclusion but identified risks at certain collective and joint foundations, above all regarding financial stability and conflicts of interest. On broker remuneration, the report recommended avoiding false incentives towards employers and insured persons. According to an analysis in the specialist journal «Schweizer Personalvorsorge», the report proposes that brokers be paid for ongoing advice on a time-spent basis by the employer that instructed them; in practice today, it is usually the pension fund that pays."
+    },
+    {
+     "h": "An old dispute returns",
+     "p": "Regulating broker remuneration is politically controversial. The Federal Council had already wanted to create a legal basis for it in an earlier bill; the National Council rejected this in the spring 2022 session. Opponents argued at the time that a restriction would burden SMEs with additional costs or lead them to forgo advice. The industry relies on self-regulation: Inter-Pension and the broker associations SIBA and ACA have published a guideline on this. According to «Schweizer Personalvorsorge», the Occupational Pension Supervisory Commission (OAK BV) considers this insufficient and is calling for statutory rules. In the end, Parliament will have to decide this time too."
+    },
+    {
+     "h": "What employers can already check now",
+     "p": "Legally, nothing changes for now; the bill must first be drafted and debated by Parliament. However, as a party to the affiliation agreement and through the joint bodies, employers already bear responsibility for a good solution for their workforce. Anyone affiliated through a broker should know how the broker is paid: one-off or ongoing, as a percentage of premiums or on a time-spent basis, and whether the costs end up with insured persons via the fund's administrative costs. It is also worth taking a critical look at the pension certificate and communication to employees, because clear information about benefits is a stated aim of the reform."
+    }
+   ],
+   "_src": "c3cf00379b05"
   }
  },
  "termine": {
