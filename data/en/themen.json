@@ -1204,6 +1204,162 @@
     }
    ],
    "_src": "e55a58438311"
+  },
+  "ferien": {
+   "title": "Holidays in employment law: entitlement, reduction and payment",
+   "seo_title": "Holiday entitlement in Switzerland: age 50/60, part-time, payout",
+   "description": "How much holiday employees are entitled to at minimum, when the employer may reduce it, whether holiday may be paid out and how holiday is calculated pro rata.",
+   "intro": "Holidays are for rest and recovery and are therefore specially protected by law. Minimum entitlement, taking holiday and reductions are regulated in the Code of Obligations; deviations to the detriment of employees are not permitted.",
+   "sections": [
+    {
+     "h": "Minimum entitlement",
+     "p": "Employees are entitled to at least four weeks' holiday per year of service, and to at least five weeks up to the age of 20 (Art. 329a CO). For incomplete years of service, holiday is calculated pro rata. At least two weeks of holiday must be consecutive, and the employer decides when holiday is taken, taking employees' wishes into account (Art. 329c CO)."
+    },
+    {
+     "h": "Reduction for absence",
+     "p": "If the employee is at fault for being prevented from working, the employer may reduce holiday by one twelfth for each full month of absence. If the employee is not at fault, for example because of illness, a reduction is only possible if the absence lasts more than one month in total in the year of service, and then by one twelfth for each further full month. For pregnancy, two months apply without reduction, and no reduction is permitted for maternity leave (Art. 329b CO)."
+    },
+    {
+     "h": "No payout during the employment relationship",
+     "p": "As long as the employment relationship continues, holiday may not be replaced by money or other benefits (Art. 329d para. 2 CO). There are exceptions, for example for very irregular part-time work, if the holiday pay component is clearly shown. At the end of the employment relationship, untaken holiday may be paid out to the extent that it could not reasonably be taken during the notice period."
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the minimum holiday entitlement in Switzerland?",
+     "a": "Four weeks a year, or five weeks up to the age of 20 (Art. 329a CO). Contracts, regulations and CLAs often provide for more."
+    },
+    {
+     "q": "May the employer pay out holiday?",
+     "a": "In principle not during the employment relationship. At the end of the employment relationship, remaining holiday may be paid out if it could no longer be taken."
+    },
+    {
+     "q": "Is holiday reduced during illness?",
+     "a": "Only if the absence through no fault of the employee lasts more than one month in the year of service, and then by one twelfth for each further full month."
+    },
+    {
+     "q": "Do employees aged 50 or 60 get more holiday?",
+     "a": "Not by law. The Code of Obligations only gives young people up to 20 five weeks, and everyone else at least four weeks (Art. 329a CO). More holiday from age 45, 50 or 60 is only available if the employment contract, staff regulations or CLA provide for it; many CLAs and larger employers have such age bands."
+    },
+    {
+     "q": "How is holiday entitlement calculated for part-time work, e.g. 80 percent?",
+     "a": "Part-time employees have the same number of weeks' holiday as full-time employees. Converted into days, it is calculated pro rata: with four weeks' holiday and an 80 percent workload over four days a week, it is 16 working days, and with five weeks 20 working days. If the workload changes during the year, the entitlement is calculated pro rata for each period. Irregularly employed staff paid by the hour receive a holiday pay supplement of 8.33 percent (4 weeks) or 10.64 percent (5 weeks) instead of holiday days."
+    }
+   ],
+   "_src": "55bb6ae46d7a"
+  },
+  "arbeitszeugnis": {
+   "title": "Employment reference: entitlement, content and disputes",
+   "seo_title": "Employment reference in Switzerland: entitlement and wording",
+   "description": "When employees can ask for an employment reference, what belongs in a full reference, how truthful and favourable fit together, and how to avoid reference disputes.",
+   "intro": "The employment reference (Arbeitszeugnis) accompanies employees throughout their careers. Accordingly, it is often the subject of disputes. The rules are set out in Art. 330a CO and have been fleshed out by the courts over the years.",
+   "sections": [
+    {
+     "h": "Entitlement at any time",
+     "p": "Employees can ask for a reference at any time, including during the employment relationship (Art. 330a CO). The full reference covers the nature and duration of the employment relationship as well as performance and conduct. On specific request, only a confirmation of employment covering the nature and duration must be issued."
+    },
+    {
+     "h": "True, complete and favourable",
+     "p": "The reference must be true and complete and should not unnecessarily hinder the employee's career progress. Being favourable does not, however, mean that significant negative points may be omitted if they are material to the overall picture. Coded wording that secretly says something else is not permitted."
+    },
+    {
+     "h": "Avoiding disputes",
+     "p": "A clear internal process, feedback from the manager and regular interim references when the role or manager changes all help. In a dispute, whoever wants to obtain a better or worse assessment than the usual one must in principle prove it; a blanket denial is not enough in court."
+    }
+   ],
+   "faq": [
+    {
+     "q": "When can an employment reference be requested?",
+     "a": "At any time, including during the employment relationship. The entitlement becomes time-barred after ten years."
+    },
+    {
+     "q": "What is the difference between an employment reference and a confirmation of employment?",
+     "a": "The confirmation of employment only states the nature and duration of the employment. The full reference also assesses performance and conduct."
+    },
+    {
+     "q": "May a reference contain negative points?",
+     "a": "Yes, if they are true and material to the overall assessment. Being favourable must not displace the truth."
+    }
+   ],
+   "_src": "b9a2ad4ff9a5"
+  },
+  "datenschutz-arbeitsverhaeltnis": {
+   "title": "Data protection in employment",
+   "seo_title": "Data protection in employment: the FADP for HR",
+   "description": "Which personnel data the employer may process, what the Data Protection Act means for HR, how the right of access works and when data breaches must be reported.",
+   "intro": "HR processes particularly sensitive data every day: health information, pay data, appraisals, application documents. The Federal Act on Data Protection (FADP) and Art. 328b CO set clear limits, which become even more important with AI tools and new HR systems.",
+   "sections": [
+    {
+     "h": "What the employer may process",
+     "p": "Under Art. 328b CO, the employer may only process data about employees insofar as it concerns their suitability for the employment relationship or is necessary to perform the employment contract. On top of this come the general principles of the FADP, such as purpose limitation, proportionality and data security. Health data and other sensitive personal data require particular care."
+    },
+    {
+     "h": "Obligations under the Data Protection Act",
+     "p": "The revised FADP has applied since 1 September 2023. Employers must inform employees and applicants appropriately about data processing, for example with a privacy notice for employees. Companies with 250 or more employees must in principle keep a record of processing activities; smaller companies only for high-risk processing. If a data security breach is likely to result in a high risk, it must be reported to the FDPIC as quickly as possible."
+    },
+    {
+     "h": "Right of access and AI",
+     "p": "Employees can ask what data about them is being processed; a reply must usually be given within 30 days. Anyone using AI tools for applications or HR decisions should check whether automated individual decisions are involved, about which people must be informed, and whether the data leaves the country."
+    }
+   ],
+   "faq": [
+    {
+     "q": "May the employer store health data?",
+     "a": "Only insofar as it is necessary for the employment relationship, for example the duration of incapacity for work. Diagnoses generally do not belong in the personnel file."
+    },
+    {
+     "q": "How quickly must an access request be answered?",
+     "a": "Usually within 30 days. An extension is possible, but it must be justified and communicated."
+    },
+    {
+     "q": "Does every company have to keep a record of processing activities?",
+     "a": "Companies with 250 or more employees in principle do. Smaller companies only if they process sensitive personal data on a large scale or carry out high-risk profiling."
+    }
+   ],
+   "_src": "be83da48f4a1"
+  },
+  "lohngleichheit": {
+   "title": "Equal pay: analysis obligation and EU pay transparency",
+   "seo_title": "Equal pay analysis in Switzerland: obligation, review, audit",
+   "description": "Who must carry out an equal pay analysis, how it is reviewed and communicated, and what the EU Pay Transparency Directive means for Swiss employers.",
+   "intro": "Women and men are entitled to equal pay for work of equal value. Since 2020, larger employers have had to demonstrate this with an equal pay analysis. At the same time, the EU is tightening its rules on pay transparency, which directly affects Swiss companies with EU sites.",
+   "sections": [
+    {
+     "h": "Who must carry out an analysis",
+     "p": "Employers with at least 100 employees at the beginning of a year must carry out an internal equal pay analysis; apprentices are not counted (Art. 13a GEA). The analysis must be repeated every four years unless it has shown that pay equality is respected. It must use a scientific and legally compliant method; the federal government provides the standard analysis tool Logib free of charge."
+    },
+    {
+     "h": "Review and information",
+     "p": "The analysis must be reviewed by an independent body, such as an audit firm or a recognised organisation. Within one year of completing the review, employees must be informed of the result in writing. Listed companies also publish the result in the notes to their annual accounts. The obligations are time-limited by law and apply until mid-2032."
+    },
+    {
+     "h": "A look at the EU",
+     "p": "The EU Pay Transparency Directive requires member states to introduce, by June 2026, among other things, pay information in job advertisements, information rights for employees and reporting obligations on the pay gap. Swiss companies are affected insofar as they employ staff in EU states. Even companies operating only in Switzerland should document their pay systems transparently."
+    }
+   ],
+   "faq": [
+    {
+     "q": "From how many employees is an equal pay analysis mandatory?",
+     "a": "From 100 employees at the beginning of the year, excluding apprentices (Art. 13a GEA)."
+    },
+    {
+     "q": "How often must the analysis be repeated?",
+     "a": "Every four years. If the analysis shows that pay equality is respected, the obligation to repeat it no longer applies."
+    },
+    {
+     "q": "Does the EU Pay Transparency Directive apply to Swiss firms?",
+     "a": "Directly, only for employees in EU states. For Swiss sites, the Gender Equality Act continues to apply."
+    },
+    {
+     "q": "What is the difference between an equal pay analysis, review and audit?",
+     "a": "The equal pay analysis is the internal evaluation of pay using a scientific and legally compliant method, for example with the federal government's standard analysis tool Logib (Art. 13a GEA). The review, often also called an audit, is the subsequent check of this analysis by an independent body: an approved audit firm, a recognised organisation or the employee representatives (Art. 13d GEA). In addition, there are voluntary certifications, e.g. Fair-ON-Pay or EQUAL-SALARY, which go beyond the legal obligation."
+    },
+    {
+     "q": "What does the revision of the equal pay law regulate?",
+     "a": "Since 1 July 2020, the revised Gender Equality Act (GEA) has required employers with at least 100 employees, not counting apprentices, to carry out an equal pay analysis, have it independently reviewed and inform employees and, for listed companies, shareholders. The provisions are time-limited and apply until 30 June 2032. If the analysis finds no issue, the obligation to repeat it no longer applies."
+    }
+   ],
+   "_src": "fa8821961c68"
   }
  }
 }
