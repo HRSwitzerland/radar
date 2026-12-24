@@ -4124,6 +4124,314 @@
     }
    ],
    "_src": "fe9804bfef7e"
+  },
+  "unterschied-missbraeuchliche-ungerechtfertigte-kuendigung": {
+   "title": "Unfair dismissal or unjustified summary dismissal: the difference",
+   "short": "Unfair vs. unjustified",
+   "seo_title": "Unfair dismissal vs. unjustified summary dismissal",
+   "description": "Unfair dismissal and unjustified summary dismissal compared: requirements, consequences, compensation and deadlines under Arts. 336 and 337c CO.",
+   "intro": "Both terms describe defective dismissals, but they concern different cases. An ordinary dismissal for a disapproved motive is unfair (missbräuchlich). A summary dismissal without good cause is unjustified (ungerechtfertigt).",
+   "sections": [
+    {
+     "h": "Why the difference matters in practice",
+     "p": "With unfair dismissal, employees lose their claims if they miss the objection deadline. With unjustified summary dismissal, the financial risk for the employer is greater, because salary is also owed until the end of the ordinary notice period."
+    },
+    {
+     "h": "Further reading",
+     "items": [
+      {
+       "t": "Topic page: unfair dismissal",
+       "u": "missbraeuchliche-kuendigung.html"
+      },
+      {
+       "t": "All differences at a glance",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Unfair dismissal",
+     "Unjustified summary dismissal"
+    ],
+    "rows": [
+     [
+      "Concerns",
+      "Ordinary dismissal",
+      "Summary dismissal"
+     ],
+     [
+      "Defect",
+      "Impermissible motive, e.g. a personal characteristic, retaliation, exercise of constitutional rights (Art. 336 CO)",
+      "No good cause, or waiting too long (Art. 337 CO)"
+     ],
+     [
+      "Is the dismissal valid?",
+      "Yes, employment ends when the notice period expires",
+      "Yes, employment ends immediately"
+     ],
+     [
+      "Claims",
+      "Compensation of up to 6 months' salary (Art. 336a CO)",
+      "Pay in lieu until the end of the ordinary notice period plus compensation of up to 6 months' salary (Art. 337c CO)"
+     ],
+     [
+      "Procedure",
+      "Written objection by the end of the notice period, action within 180 days of the end (Art. 336b CO)",
+      "Assert the claim; in the event of a dispute, bring an action at the labour court"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Can an unfair dismissal be reversed?",
+     "a": "In principle, no. The law provides for compensation, not continued employment. An exception is retaliatory dismissal under the Gender Equality Act, which can be challenged."
+    },
+    {
+     "q": "How much is compensation typically?",
+     "a": "The courts frequently award two to four months' salary; the maximum is six months' salary."
+    },
+    {
+     "q": "Is an objection also required for summary dismissal?",
+     "a": "The obligation to object under Art. 336b CO applies to unfair ordinary dismissals. In the case of summary dismissal, however, the employee should react quickly and offer to continue working."
+    }
+   ],
+   "_src": "c4132b75eba2"
+  },
+  "unterschied-gav-nav-arbeitsvertrag": {
+   "title": "CLA, NAV and individual employment contract: what applies when?",
+   "short": "CLA vs. NAV vs. employment contract",
+   "seo_title": "CLA vs. NAV vs. employment contract: the difference",
+   "description": "Collective labour agreement, standard employment contract and individual employment contract compared: who concludes them, whom they apply to and which rule takes precedence in a conflict.",
+   "intro": "In many employment relationships, several sets of rules apply at the same time. If you know who issues them and how binding they are, you can resolve conflicts between the contract, CLA and the law correctly.",
+   "sections": [
+    {
+     "h": "Which rule takes precedence?",
+     "p": "Mandatory statutory law applies first. An applicable CLA takes precedence over the individual employment contract, unless the individual contract is more favourable to the employee (favourability principle). A standard employment contract (NAV) only applies to the extent that the individual contract does not agree otherwise, except for mandatory minimum wages."
+    },
+    {
+     "h": "Practical tip",
+     "p": "You can check on the SECO website whether a generally binding CLA applies. Employers should check this for every new activity or sector, because a generally binding CLA applies even without membership of an association."
+    },
+    {
+     "h": "Further reading",
+     "items": [
+      {
+       "t": "All differences at a glance",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Individual employment contract",
+     "Collective labour agreement (CLA)",
+     "Standard employment contract (NAV)"
+    ],
+    "rows": [
+     [
+      "Who concludes it?",
+      "Employer and employee",
+      "Employers or employers' associations and trade unions",
+      "Issued by the federal government or a canton"
+     ],
+     [
+      "Whom does it apply to?",
+      "The contracting parties",
+      "Members; if declared generally binding, the whole sector",
+      "All employment relationships within its scope"
+     ],
+     [
+      "How binding?",
+      "Free within the limits of mandatory law",
+      "Mandatory; deviations only in favour of employees",
+      "Non-mandatory in principle; minimum wages under Art. 360a CO are mandatory"
+     ],
+     [
+      "Legal basis",
+      "Arts. 319 ff. CO",
+      "Arts. 356 ff. CO, AVEG",
+      "Arts. 359 ff. CO"
+     ],
+     [
+      "Typical content",
+      "Salary, workload, role, individual rules",
+      "Minimum wages, working time, supplements, holidays, continued pay",
+      "Working and rest times, e.g. agriculture or domestic work"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Does a CLA apply if my employer is not a member of the association?",
+     "a": "Only if the CLA has been declared generally binding or the employer has signed up to it."
+    },
+    {
+     "q": "May the employment contract deviate from the CLA?",
+     "a": "Only in favour of employees. Less favourable agreements are replaced by the CLA provisions."
+    },
+    {
+     "q": "Is there a statutory minimum wage in Switzerland?",
+     "a": "Not at federal level. Minimum wages result from CLAs, standard employment contracts and, in some cantons, cantonal minimum wage laws."
+    }
+   ],
+   "_src": "85830ec064c6"
+  },
+  "unterschied-freistellung-ferien": {
+   "title": "Garden leave or holiday: the difference",
+   "short": "Garden leave vs. holiday",
+   "seo_title": "Garden leave vs. holiday: what applies after notice?",
+   "description": "Garden leave and holiday compared: pay, the purpose of rest, offsetting holidays and overtime, and side income during garden leave.",
+   "intro": "After notice has been given, employees are often put on garden leave. The question then arises whether this also means their remaining holiday has been taken. Garden leave and holiday follow different rules.",
+   "sections": [
+    {
+     "h": "Holiday during garden leave",
+     "p": "According to case law, employees must take their remaining holiday during garden leave if the garden leave lasts significantly longer than the holiday balance and enough time remains for the job search. If garden leave is short and the holiday balance high, part of it must be paid out. It is best for the employer to state expressly in the garden leave notice that holidays and overtime are compensated by it."
+    },
+    {
+     "h": "Further reading",
+     "items": [
+      {
+       "t": "Topic page: garden leave",
+       "u": "freistellung.html"
+      },
+      {
+       "t": "All differences at a glance",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Garden leave",
+     "Holiday"
+    ],
+    "rows": [
+     [
+      "What is it?",
+      "The employer unilaterally waives the work",
+      "Paid time for rest"
+     ],
+     [
+      "Pay",
+      "Continues",
+      "Continues"
+     ],
+     [
+      "Legal basis",
+      "Not expressly regulated; employer's default under Art. 324 CO",
+      "Arts. 329a to 329d CO"
+     ],
+     [
+      "Purpose",
+      "Usually to protect business interests or ease the situation after notice",
+      "Rest"
+     ],
+     [
+      "Other earnings",
+      "Generally offset",
+      "Work for third parties that defeats the purpose of rest is not permitted"
+     ],
+     [
+      "Relationship between the two",
+      "Holiday counts as taken if the garden leave is long enough in relation to the remaining balance",
+      "May not be paid out during the employment relationship"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "May I start a new job during garden leave?",
+     "a": "Usually yes, if there is no competitive situation. However, the new salary is offset against the salary from the previous employer."
+    },
+    {
+     "q": "Does someone on garden leave have to be reachable?",
+     "a": "Only if the garden leave is revocable or this has been expressly agreed. With irrevocable garden leave, the person does not have to be available."
+    },
+    {
+     "q": "Is overtime lost during garden leave?",
+     "a": "It is also deemed compensated if the garden leave is long enough to reduce it."
+    }
+   ],
+   "_src": "54c4f3ab9b12"
+  },
+  "unterschied-temporaer-festanstellung": {
+   "title": "Temporary or permanent job: the difference",
+   "short": "Temporary vs. permanent",
+   "seo_title": "Temporary vs. permanent employment: differences at a glance",
+   "description": "Temporary work (staff leasing) and permanent employment compared: contracting party, notice periods, the staff leasing CLA, social insurance and instructions.",
+   "intro": "Temporary work involves a triangular relationship: you are employed by the staffing agency but work at the client company. This has consequences for notice, pay and responsibilities.",
+   "sections": [
+    {
+     "h": "Who temporary work suits",
+     "p": "Companies bridging peaks, projects or absences, and jobseekers as an entry point or bridge to permanent employment. Many temporary assignments later lead to the client company taking the person on."
+    },
+    {
+     "h": "Further reading",
+     "items": [
+      {
+       "t": "All differences at a glance",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Temporary employment (staff leasing)",
+     "Permanent employment"
+    ],
+    "rows": [
+     [
+      "Employer",
+      "Staffing agency, assignment at the client company",
+      "The business itself"
+     ],
+     [
+      "Legal basis",
+      "Employment Services Act (AVG) and CO, staff leasing CLA",
+      "CO, possibly sector CLA"
+     ],
+     [
+      "Notice periods",
+      "Shortened in the first 6 months: at least 2 days in the first 3 months, at least 7 days in months 4 to 6",
+      "Under the CO or contract, usually 1 to 3 months"
+     ],
+     [
+      "Instructions",
+      "Day to day from the client company",
+      "From the employer"
+     ],
+     [
+      "Pay and social insurance",
+      "Paid and settled by the agency",
+      "Paid and settled by the employer"
+     ],
+     [
+      "Taking on",
+      "The client company can hire the person; a placement fee is only permitted within narrow limits",
+      "–"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Who is responsible for the employment reference in temporary work?",
+     "a": "The staffing agency as employer. It usually obtains an assessment from the client company for this purpose."
+    },
+    {
+     "q": "Does the client company's CLA apply to temporary workers?",
+     "a": "For pay and working time, the provisions of a generally binding CLA of the client company apply; otherwise, the staff leasing CLA applies."
+    },
+    {
+     "q": "May the agency charge a fee if the client company hires the person permanently?",
+     "a": "Only within the narrow limits set by the AVG and its ordinance, depending in particular on how long the assignment has lasted."
+    }
+   ],
+   "_src": "6caf608ff58e"
   }
  }
 }

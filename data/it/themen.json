@@ -4124,6 +4124,314 @@
     }
    ],
    "_src": "fe9804bfef7e"
+  },
+  "unterschied-missbraeuchliche-ungerechtfertigte-kuendigung": {
+   "title": "Licenziamento abusivo o licenziamento immediato ingiustificato: la differenza",
+   "short": "Abusivo vs. ingiustificato",
+   "seo_title": "Licenziamento abusivo vs. immediato ingiustificato",
+   "description": "Licenziamento abusivo e licenziamento immediato ingiustificato a confronto: presupposti, conseguenze, indennità e termini secondo gli art. 336 e 337c CO.",
+   "intro": "Entrambi i termini descrivono licenziamenti viziati, ma riguardano casi diversi. Abusivo è un licenziamento ordinario per un motivo riprovato. Ingiustificato è un licenziamento immediato senza motivo grave.",
+   "sections": [
+    {
+     "h": "Perché la differenza conta nella pratica",
+     "p": "Nel licenziamento abusivo i lavoratori perdono i loro diritti se mancano l'opposizione. Nel licenziamento immediato ingiustificato il rischio finanziario per il datore di lavoro è maggiore, perché è dovuto in aggiunta il salario fino alla fine del termine ordinario."
+    },
+    {
+     "h": "Per approfondire",
+     "items": [
+      {
+       "t": "Pagina tematica licenziamento abusivo",
+       "u": "missbraeuchliche-kuendigung.html"
+      },
+      {
+       "t": "Tutte le differenze in sintesi",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Licenziamento abusivo",
+     "Licenziamento immediato ingiustificato"
+    ],
+    "rows": [
+     [
+      "Riguarda",
+      "Licenziamento ordinario",
+      "Licenziamento immediato"
+     ],
+     [
+      "Vizio",
+      "Motivo inammissibile, p.es. a causa di una caratteristica personale, licenziamento per vendetta, esercizio di diritti costituzionali (art. 336 CO)",
+      "Nessun motivo grave o attesa troppo lunga (art. 337 CO)"
+     ],
+     [
+      "Il licenziamento è valido?",
+      "Sì, il rapporto di lavoro termina dopo la scadenza del termine",
+      "Sì, il rapporto di lavoro termina immediatamente"
+     ],
+     [
+      "Pretese",
+      "Indennità fino a 6 salari mensili (art. 336a CO)",
+      "Salario fino alla fine del termine ordinario più indennità fino a 6 salari mensili (art. 337c CO)"
+     ],
+     [
+      "Modo di procedere",
+      "Opposizione scritta entro la fine del termine di disdetta, azione entro 180 giorni dalla fine (art. 336b CO)",
+      "Far valere la pretesa, in caso di controversia azione presso il tribunale del lavoro"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Un licenziamento abusivo può essere annullato?",
+     "a": "Di principio no. La legge prevede un'indennità, non la continuazione dell'impiego. Un'eccezione è il licenziamento per vendetta secondo la legge sulla parità dei sessi, che può essere impugnato."
+    },
+    {
+     "q": "A quanto ammonta tipicamente l'indennità?",
+     "a": "I tribunali riconoscono spesso da due a quattro salari mensili; il massimo è di sei salari mensili."
+    },
+    {
+     "q": "Anche in caso di licenziamento immediato occorre fare opposizione?",
+     "a": "L'obbligo di opposizione secondo l'art. 336b CO vale per i licenziamenti ordinari abusivi. In caso di licenziamento immediato il lavoratore dovrebbe però reagire rapidamente e offrire la propria prestazione lavorativa."
+    }
+   ],
+   "_src": "c4132b75eba2"
+  },
+  "unterschied-gav-nav-arbeitsvertrag": {
+   "title": "CCL, CNL e contratto individuale di lavoro: che cosa vale quando?",
+   "short": "CCL vs. CNL vs. contratto di lavoro",
+   "seo_title": "CCL vs. CNL vs. contratto di lavoro: la differenza",
+   "description": "Contratto collettivo di lavoro, contratto normale di lavoro e contratto individuale di lavoro a confronto: chi li conclude, per chi valgono e quale regola prevale in caso di conflitto.",
+   "intro": "In molti rapporti di lavoro valgono contemporaneamente più insiemi di regole. Chi sa chi li emana e quanto sono vincolanti può risolvere correttamente i conflitti tra contratto, CCL e legge.",
+   "sections": [
+    {
+     "h": "Quale regola prevale?",
+     "p": "Prima vale il diritto legale imperativo. Un CCL applicabile prevale sul contratto individuale di lavoro, salvo che il contratto individuale sia più favorevole ai lavoratori (principio di favore). Un CNL vale solo nella misura in cui il contratto individuale non convenga altrimenti, salvo per i salari minimi imperativi."
+    },
+    {
+     "h": "Consiglio pratico",
+     "p": "Se vale un CCL di obbligatorietà generale lo si può verificare sul sito della SECO. I datori di lavoro dovrebbero verificarlo per ogni nuova attività o settore, perché un CCL di obbligatorietà generale vale anche senza l'adesione a un'associazione."
+    },
+    {
+     "h": "Per approfondire",
+     "items": [
+      {
+       "t": "Tutte le differenze in sintesi",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Contratto individuale di lavoro",
+     "Contratto collettivo di lavoro (CCL)",
+     "Contratto normale di lavoro (CNL)"
+    ],
+    "rows": [
+     [
+      "Chi lo conclude?",
+      "Datore di lavoro e lavoratore/lavoratrice",
+      "Datori di lavoro o loro associazioni e sindacati",
+      "Lo emana la Confederazione o il Cantone"
+     ],
+     [
+      "Per chi vale?",
+      "Per le parti contrattuali",
+      "Per i membri; con il conferimento dell'obbligatorietà generale per l'intero settore",
+      "Per tutti i rapporti di lavoro del suo campo d'applicazione"
+     ],
+     [
+      "Carattere vincolante",
+      "Libero nei limiti del diritto imperativo",
+      "Imperativo; deroghe solo a favore dei lavoratori",
+      "Di principio dispositivo; salari minimi secondo l'art. 360a CO imperativi"
+     ],
+     [
+      "Base legale",
+      "Art. 319 segg. CO",
+      "Art. 356 segg. CO, LOCCL",
+      "Art. 359 segg. CO"
+     ],
+     [
+      "Contenuti tipici",
+      "Salario, grado d'occupazione, funzione, regole individuali",
+      "Salari minimi, durata del lavoro, supplementi, vacanze, continuazione del pagamento del salario",
+      "Durata del lavoro e del riposo, p.es. agricoltura o economia domestica"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Un CCL vale se il mio datore di lavoro non fa parte dell'associazione?",
+     "a": "Solo se il CCL è stato dichiarato di obbligatorietà generale o se il datore di lavoro vi ha aderito."
+    },
+    {
+     "q": "Il contratto di lavoro può derogare al CCL?",
+     "a": "Solo a favore dei lavoratori. Gli accordi più sfavorevoli sono sostituiti dalle disposizioni del CCL."
+    },
+    {
+     "q": "In Svizzera c'è un salario minimo legale?",
+     "a": "Non a livello federale. I salari minimi risultano da CCL, CNL e in singoli Cantoni da leggi cantonali sul salario minimo."
+    }
+   ],
+   "_src": "85830ec064c6"
+  },
+  "unterschied-freistellung-ferien": {
+   "title": "Esonero o vacanze: la differenza",
+   "short": "Esonero vs. vacanze",
+   "seo_title": "Esonero vs. vacanze: che cosa vale dopo la disdetta?",
+   "description": "Esonero e vacanze a confronto: salario, scopo di riposo, imputazione di vacanze e ore supplementari nonché guadagno accessorio durante l'esonero.",
+   "intro": "Dopo una disdetta i collaboratori vengono spesso esonerati. Si pone allora la questione se con ciò siano godute anche le vacanze residue. Esonero e vacanze seguono regole diverse.",
+   "sections": [
+    {
+     "h": "Vacanze durante l'esonero",
+     "p": "Secondo la giurisprudenza i lavoratori devono godere le vacanze residue durante un esonero se l'esonero dura nettamente più a lungo del credito di vacanze e resta ancora tempo sufficiente per la ricerca di un impiego. In caso di esonero breve e credito di vacanze elevato una parte va pagata. È meglio che il datore di lavoro stabilisca espressamente nella dichiarazione di esonero che vacanze e ore supplementari sono così compensate."
+    },
+    {
+     "h": "Per approfondire",
+     "items": [
+      {
+       "t": "Pagina tematica esonero",
+       "u": "freistellung.html"
+      },
+      {
+       "t": "Tutte le differenze in sintesi",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Esonero",
+     "Vacanze"
+    ],
+    "rows": [
+     [
+      "Che cos'è?",
+      "Il datore di lavoro rinuncia unilateralmente alla prestazione lavorativa",
+      "Tempo di riposo retribuito"
+     ],
+     [
+      "Salario",
+      "Continua a essere pagato",
+      "Continua a essere pagato"
+     ],
+     [
+      "Base legale",
+      "Non regolato espressamente; mora del datore di lavoro secondo l'art. 324 CO",
+      "Art. 329a-329d CO"
+     ],
+     [
+      "Scopo",
+      "Per lo più tutela di interessi aziendali o sgravio dopo la disdetta",
+      "Riposo"
+     ],
+     [
+      "Altro guadagno",
+      "Di principio viene imputato",
+      "Il lavoro per terzi che vanifica lo scopo di riposo è inammissibile"
+     ],
+     [
+      "Rapporto tra i due",
+      "Le vacanze sono considerate godute se l'esonero è sufficientemente lungo rispetto al credito residuo",
+      "Non possono essere pagate durante il rapporto di lavoro"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Durante l'esonero posso iniziare un nuovo impiego?",
+     "a": "Di regola sì, se non c'è una situazione di concorrenza. Il nuovo salario viene però imputato al salario del precedente datore di lavoro."
+    },
+    {
+     "q": "Una persona esonerata deve essere reperibile?",
+     "a": "Solo se l'esonero è revocabile o se ciò è stato espressamente convenuto. In caso di esonero irrevocabile la persona non deve essere a disposizione."
+    },
+    {
+     "q": "Le ore supplementari decadono in caso di esonero?",
+     "a": "Sono anch'esse considerate compensate, se l'esonero è abbastanza lungo per ridurle."
+    }
+   ],
+   "_src": "54c4f3ab9b12"
+  },
+  "unterschied-temporaer-festanstellung": {
+   "title": "Impiego temporaneo o fisso: la differenza",
+   "short": "Temporaneo vs. fisso",
+   "seo_title": "Temporaneo vs. impiego fisso: le differenze in sintesi",
+   "description": "Lavoro temporaneo (prestito di personale) e impiego fisso a confronto: parte contrattuale, termini di disdetta, CCL per il settore del prestito di personale, assicurazioni sociali e istruzioni.",
+   "intro": "Nel lavoro temporaneo c'è un rapporto triangolare: si è assunti dal prestatore di personale, si lavora nell'azienda acquisitrice. Ciò ha conseguenze per disdetta, salario e competenze.",
+   "sections": [
+    {
+     "h": "Per chi è adatto il lavoro temporaneo",
+     "p": "Per le aziende che devono coprire picchi, progetti o assenze, e per chi cerca lavoro come ingresso o ponte verso un impiego fisso. Molte missioni temporanee portano in seguito a un'assunzione da parte dell'azienda acquisitrice."
+    },
+    {
+     "h": "Per approfondire",
+     "items": [
+      {
+       "t": "Tutte le differenze in sintesi",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Impiego temporaneo (prestito di personale)",
+     "Impiego fisso"
+    ],
+    "rows": [
+     [
+      "Datore di lavoro",
+      "Prestatore di personale, missione presso l'azienda cliente",
+      "L'azienda stessa"
+     ],
+     [
+      "Base legale",
+      "Legge sul collocamento (LC) e CO, CCL per il settore del prestito di personale",
+      "CO, eventualmente CCL di settore"
+     ],
+     [
+      "Termini di disdetta",
+      "Ridotti nei primi 6 mesi: almeno 2 giorni nei primi 3 mesi, almeno 7 giorni dal 4° al 6° mese",
+      "Secondo il CO o il contratto, di regola da 1 a 3 mesi"
+     ],
+     [
+      "Istruzioni",
+      "Nella quotidianità dall'azienda acquisitrice",
+      "Dal datore di lavoro"
+     ],
+     [
+      "Salario e assicurazioni sociali",
+      "Li paga e conteggia il prestatore",
+      "Li paga e conteggia il datore di lavoro"
+     ],
+     [
+      "Assunzione",
+      "L'azienda acquisitrice può assumere; tassa di collocamento ammessa solo entro limiti stretti",
+      "–"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Chi è competente per il certificato di lavoro nel lavoro temporaneo?",
+     "a": "Il prestatore di personale in quanto datore di lavoro. A tal fine di regola chiede una valutazione all'azienda acquisitrice."
+    },
+    {
+     "q": "Per i lavoratori temporanei vale il CCL dell'azienda acquisitrice?",
+     "a": "Per salario e durata del lavoro valgono le disposizioni di un CCL di obbligatorietà generale dell'azienda acquisitrice; per il resto vale il CCL per il settore del prestito di personale."
+    },
+    {
+     "q": "Il prestatore può chiedere una tassa se l'azienda acquisitrice assume la persona in modo fisso?",
+     "a": "Solo entro i limiti stretti fissati dalla LC e dall'ordinanza, in particolare in funzione della durata della missione precedente."
+    }
+   ],
+   "_src": "6caf608ff58e"
   }
  }
 }
