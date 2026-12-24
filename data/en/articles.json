@@ -4522,6 +4522,106 @@
     }
    ],
    "_src": "c58cc00abdcc"
+  },
+  "eu-lohntransparenz-schweiz": {
+   "title": "EU Pay Transparency Directive: what Swiss employers with EU sites need to know now",
+   "seo_title": "EU Pay Transparency Directive: impact on Swiss firms",
+   "teaser": "The EU Pay Transparency Directive has applied since June 2026, and the first reports are due in 2027. Swiss companies are affected wherever they employ staff in the EU.",
+   "summary": "EU member states had to transpose the Pay Transparency Directive by 7 June 2026, and many missed the deadline. From 7 June 2027, companies with 150 or more employees must report on the gender pay gap. For Swiss employers this applies to their employees in the EU, but the standards are increasingly shaping the Swiss market too.",
+   "takeaways": [
+    "Check in which EU states you employ how many people and which thresholds apply.",
+    "Build a transparent job architecture with job evaluation; this also helps with the Swiss equal pay analysis.",
+    "Prepare pay data so that pay differences can be analysed by gender and job group."
+   ],
+   "sections": [
+    {
+     "h": "What it is about",
+     "p": "The directive aims to enforce the principle of «equal pay for equal work or work of equal value». To do so, employers need pay structures based on objective, gender-neutral criteria such as skills, effort, responsibility and working conditions. On top of this come information obligations towards applicants and employees and regular reports."
+    },
+    {
+     "h": "The deadlines",
+     "p": "Companies with 250 or more employees report annually from 7 June 2027, and those with 150 to 249 employees every three years from the same date. For 100 to 149 employees, the reporting obligation begins in 2031. Transposition is uneven: Italy, Slovakia, Lithuania and Malta were among the first states with implementing legislation, while Germany missed the deadline and expects to pass its law only in early 2027. In Germany, the directive has applied directly to public employers since June 2026."
+    },
+    {
+     "h": "Relevance for Switzerland",
+     "p": "The directive applies to companies operating in the EU, regardless of where their headquarters are. Swiss employers are therefore affected in the member states where they employ staff. Consultancies also point out that EU standards are shaping expectations in the Swiss labour market too, for example regarding salary information in job advertisements."
+    }
+   ],
+   "_src": "1ce2c30ae2dd"
+  },
+  "lohngleichheitsanalyse-schichtzulagen": {
+   "title": "Equal pay analysis: shift allowances to be excluded, impact report due at the end of 2027",
+   "seo_title": "Equal pay analysis: shift allowances excluded",
+   "teaser": "Parliament has amended the equal pay analysis, and the Federal Council is bringing forward its impact evaluation. An overview of what is changing for employers with 100 or more employees.",
+   "summary": "Under the Schilliger motion, allowances for difficult working conditions such as shift allowances will no longer necessarily have to be included in the equal pay analysis; the Council of States approved this on 17 June 2026. The Federal Council intends to present its report on the impact of the analysis requirement as early as the end of 2027. According to the Federal Statistical Office, gender pay differences continued to narrow in 2024.",
+   "takeaways": [
+    "If you have to carry out a repeat analysis in 2026: plan the review and the information of employees in good time.",
+    "Wait for the ordinance amendment on shift allowances before adjusting your analysis methodology.",
+    "Even without an obligation, a regular internal pay comparison is worthwhile, especially in view of EU pay transparency."
+   ],
+   "sections": [
+    {
+     "h": "What Parliament has decided",
+     "p": "Until now, companies with 100 or more employees also had to take into account allowances for difficult working conditions, such as shift allowances, in their analysis. The Schilliger motion removes this obligation. The National Council adopted it in May 2025 against the Federal Council's recommendation, and the Council of States followed on 17 June 2026. The Federal Council must now amend the ordinance on the review of equal pay analyses."
+    },
+    {
+     "h": "Impact evaluation brought forward",
+     "p": "An impact evaluation is to show whether the analysis requirement leads to greater pay equality. The Federal Council intends to adopt the report at the end of 2027 rather than in 2029 as originally planned. The obligations in the Gender Equality Act are time-limited; according to a news agency report from June 2026, there will be no more mandatory equal pay analyses after 2032."
+    },
+    {
+     "h": "Who still has to act",
+     "p": "Companies whose first analysis showed that pay equality was not respected must repeat the analysis after four years, i.e. with a reference month in 2025 and review in 2026. Those that complied with pay equality are exempt from further analyses. According to the FSO, gender pay differences continued to narrow in 2024."
+    }
+   ],
+   "_src": "41d756601d51"
+  },
+  "4a-445-2025": {
+   "title": "Unfair dismissal with an offer of new terms: employers may not exploit their own failings",
+   "seo_title": "FSC 4A_445/2025: unfair dismissal with new terms",
+   "teaser": "A hospital wanted to demote the head of visceral surgery to senior consultant with an annual salary around CHF 28,600 lower, and dismissed her when she did not agree without reservation. The reasons given could not be proved, and the hospital had never followed up on signs of conflict in the team. The Federal Supreme Court upholds compensation of CHF 100,000: a dismissal with an offer of new terms is unfair if the employer exploits a breach of its own duty of care to impose very unfavourable conditions.",
+   "summary": "A hospital wanted to demote the head of visceral surgery to senior consultant with an annual salary around CHF 28,600 lower, and dismissed her when she did not agree without reservation. The reasons given could not be proved, and the hospital had never followed up on signs of conflict in the team. The Federal Supreme Court upholds compensation of CHF 100,000: a dismissal with an offer of new terms is unfair if the employer exploits a breach of its own duty of care to impose very unfavourable conditions.",
+   "takeaways": [
+    "Before a dismissal with an offer of new terms, first investigate and document any conflicts, make sure the reasons can be proved and check the new conditions for proportionality."
+   ],
+   "sections": [
+    {
+     "h": "Facts",
+     "p": "A hospital in Valais wanted to move the head of visceral surgery back to senior consultant level. This would have reduced her annual salary by around CHF 28,600. Because she did not accept the offer without reservation, the hospital gave her notice. In the proceedings, the hospital was unable to prove any of the reasons it had given. Moreover, despite warning signs, it had never investigated what lay behind the conflicts in the team."
+    },
+    {
+     "h": "Decision",
+     "p": "The Federal Supreme Court dismissed the hospital's appeal and upheld compensation of CHF 100,000 for unfair dismissal. A dismissal with an offer of new terms is unfair if the employer exploits a breach of its own duty of care in order to impose very unfavourable new conditions. The Court thus builds on BGE 123 III 246."
+    },
+    {
+     "h": "Relevance for practice",
+     "p": "A dismissal with an offer of new terms is no substitute for conflict management. Anyone who ignores tensions in the team and then confronts the person concerned with worse conditions risks high compensation. Before such a dismissal, the facts should therefore be properly established, meetings documented and the new conditions checked for objectivity and proportionality."
+    }
+   ],
+   "_src": "aa2c56d1c0e3"
+  },
+  "4a-223-2026": {
+   "title": "Summary dismissal shortly after a medical certificate counts as retaliation",
+   "seo_title": "FSC 4A_223/2026: dismissal after sick note is retaliation",
+   "teaser": "A law firm summarily dismissed an assistant. For the first mistake it had only issued a warning, the second did not occur after the warning, and the firm had waited too long after discovering it. The dismissal came on the first working day after receipt of a medical certificate; the lower courts regarded it as retaliation. The Federal Supreme Court dismisses the appeal.",
+   "summary": "A law firm summarily dismissed an assistant. For the first mistake it had only issued a warning, the second did not occur after the warning, and the firm had waited too long after discovering it. The dismissal came on the first working day after receipt of a medical certificate; the lower courts regarded it as retaliation. The Federal Supreme Court dismisses the appeal.",
+   "takeaways": [
+    "Only dismiss summarily immediately after learning of the reason, record the chronology carefully and critically examine any closeness in time to sick notes."
+   ],
+   "sections": [
+    {
+     "h": "Facts",
+     "p": "A Geneva law firm summarily dismissed a legal assistant. For a first mistake it had merely issued a warning. The second alleged mistake did not occur after this warning, and the firm had waited too long after discovering it. The dismissal took place on the first working day after a medical certificate for burnout had been received."
+    },
+    {
+     "h": "Decision",
+     "p": "The cantonal courts regarded the summary dismissal as retaliation for the medical certificate. The Federal Supreme Court dismissed the firm's appeal. It left open whether a receipt from a MyPost24 machine proves that a lost registered letter contained an appeal filed in time."
+    },
+    {
+     "h": "Relevance for practice",
+     "p": "For a summary dismissal under Art. 337 CO, speed and chronology count. The employer must act quickly, and a warning only carries weight if the new incident happens afterwards. If the dismissal coincides in time with a sick note, it will be examined particularly critically."
+    }
+   ],
+   "_src": "f00137a18d88"
   }
  },
  "termine": {
