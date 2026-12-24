@@ -4168,6 +4168,99 @@
     }
    ],
    "_src": "3761353fd705"
+  },
+  "maschinenverordnung-mra-2027": {
+   "title": "New EU Machinery Regulation from 20 January 2027: Swiss certificates may no longer be enough",
+   "seo_title": "EU Machinery Regulation 2027: impact on Swiss firms",
+   "teaser": "In eight weeks, the new Machinery Regulation will apply in the EU. Because Brussels is not updating the Mutual Recognition Agreement, Swiss exporters face additional certification and the need for a representative in the EU.",
+   "summary": "From 20 January 2027, Regulation (EU) 2023/1230 replaces the previous Machinery Directive. According to SECO, Swiss manufacturers will then have to have certain high-risk machinery certified in the EU as well and name a representative in the EU, unless the MRA is updated by then. The European Commission only intends to do so once the new bilateral agreements are in force; Federal President Parmelin has raised the matter with Commission President von der Leyen. Update 21.12.2026: on 18 December 2026, Switzerland and the EU agreed to update the machinery chapter of the MRA; Swiss certificates will continue to be recognised and an EU representative is not required (for now until the end of 2028).",
+   "takeaways": [
+    "Check with production and sales which machines will be supplied to the EU from 20 January 2027 and whether they fall into the categories requiring third-party assessment.",
+    "Following the agreement of 18 December 2026, an EU representative is not required; nevertheless, align contracts with dealers, importers and customers (responsibility, documentation, liability) with the new law.",
+    "Have declarations of conformity, operating instructions and risk assessments converted to the new law, including cybersecurity; whether delivery is before or after the cut-off date is decisive.",
+    "Follow the entry into force of the revised Swiss Machinery Ordinance (MaschV) and any SECO transitional rules; these may emerge at short notice."
+   ],
+   "sections": [
+    {
+     "h": "What happens on 20 January 2027",
+     "p": "From that date, the new Machinery Regulation (EU) 2023/1230 applies in the EU, replacing Machinery Directive 2006/42/EC. The decisive point is when a machine is placed on the market: machines placed on the EU market from 20 January 2027 require a declaration of conformity under the new law. Switzerland intends to update its Machinery Ordinance (MaschV) to an equivalent standard; the Federal Council put the total revision out to consultation in September 2025. Six categories of machinery, such as vehicle lifts, are now to be assessed by a conformity assessment body as a mandatory requirement."
+    },
+    {
+     "h": "The problem with the MRA",
+     "p": "Until now, certification by a Swiss body has also been valid in the EU thanks to the Agreement on Mutual Recognition in relation to Conformity Assessment (MRA). The MRA covers 20 product categories and, according to SECO, around two thirds by value of trade in industrial products between Switzerland and the EU. The machinery chapter, however, still refers to the old directive. The European Commission is linking the update to the entry into force of the new bilateral agreements, which have been signed but not yet ratified. Without an update, according to SECO, exporters must have certain high-risk machinery certified in the EU as well and appoint a representative in the EU, whose contact details must appear on the machine or in the accompanying documents."
+    },
+    {
+     "h": "Political intervention, outcome open",
+     "p": "Federal President Guy Parmelin raised the issue with Ursula von der Leyen last week at the European Political Community summit in Dublin. According to SECO, it was agreed that the competent authorities would hold talks; no transitional solution is known. Medical devices have been in the same position since 2021, and the industry association Swiss Medtech has since pointed to considerable additional costs. SMEs without their own site in the EU would be particularly affected. At the time of going to press, it had not been publicly confirmed whether the revised Swiss MaschV will enter into force at the same time as the EU law."
+    },
+    {
+     "h": "New obligations regardless of the MRA",
+     "p": "Even if the MRA issue were resolved, the technical requirements are changing. Among other things, the new regulation requires protection against tampering and cyberattacks where these affect safety, and regulates machinery with self-learning systems that perform safety functions. Operating instructions and declarations of conformity may be provided digitally; a paper version must be supplied free of charge on request. Anyone who substantially modifies a machine can become a manufacturer themselves, with all the associated obligations, which also affects operators who carry out their own maintenance."
+    }
+   ],
+   "_src": "1963b627f567"
+  },
+  "scheinselbstaendigkeit-plattformen-just-eat": {
+   "title": "Self-employed or employed? The Just Eat case shows what compensation funds look at",
+   "seo_title": "Bogus self-employment: what the Just Eat case shows",
+   "teaser": "In German-speaking Switzerland, Just Eat is replacing some of its permanently employed couriers with self-employed ones. Trade unions speak of bogus self-employment, and the Zurich social insurance institution points out that the contract does not decide. What this means for all companies using freelancers.",
+   "summary": "Just Eat is cutting 373 jobs in Switzerland, including 193 permanently employed couriers, and will rely more on self-employed couriers in future. In the Zurich cantonal parliament, a question has been tabled asking how current law is being enforced. According to case law, status is determined by the actual circumstances, not the label in the contract; anyone who classifies wrongly risks having to pay social security contributions retrospectively.",
+   "takeaways": [
+    "Record everyone who regularly works for your company on a contract basis and check subordination to instructions, integration into processes and entrepreneurial risk.",
+    "Do not rely on the label in the contract: what matters is how the collaboration actually works in practice (working hours, pricing, control, exclusivity).",
+    "If in doubt, have the compensation fund confirm self-employed status for the specific engagement before claims for several years arise.",
+    "Anyone wanting to replace employees with self-employed workers must, in addition to the status risk, also observe the rules on mass redundancies (Arts. 335d ff. CO)."
+   ],
+   "sections": [
+    {
+     "h": "What happened",
+     "p": "On 9 November, Just Eat confirmed the loss of 373 of its roughly 700 jobs in Switzerland: 193 directly employed couriers and 180 people from external staffing providers in Zurich, Winterthur, Bern, Biel, Fribourg and St. Gallen. The company justifies the move by the lack of flexibility of its previous shift model and does not describe it as a cost-cutting measure; it says the consultation procedure has been completed and the social plan is still being negotiated. The trade unions Unia and Syndicom criticise the fact that they were not involved and accuse the company of replacing employees with bogus self-employed workers. In French-speaking Switzerland, couriers remain employed because Geneva and Vaud classify platforms as employers on the basis of Federal Supreme Court rulings."
+    },
+    {
+     "h": "Politics and the authorities",
+     "p": "On 11 November, the AL, Greens, SP and EVP tabled a question in the Zurich cantonal parliament asking why current law had not been enforced so far; the cantonal government will reply in the coming weeks. A motion on possible sanctions is also pending in St. Gallen. The Zurich social insurance institution (SVA) stresses that it is not the contract but the actual circumstances that determine status. Just Eat is sticking to its hybrid model, citing changing customer needs and competition."
+    },
+    {
+     "h": "The criteria in case law",
+     "p": "In the Uber case, the Federal Supreme Court ruled in 2023 that drivers under the model at the time were employed for AHV purposes (judgment 9C_70/2022 of 16 February 2023). The economic circumstances are decisive: binding instructions, control via the app, a relationship of subordination and the absence of any entrepreneurial risk of one's own point to employment. Substantial own investment, own business premises, own staff and working for several clients in one's own name point to self-employment. A contract clause stating «self-employed» does not help on its own if practice is different."
+    },
+    {
+     "h": "Why this affects all employers",
+     "p": "The question arises not only for platforms, but whenever freelancers, consultants or former employees are engaged on a contract basis. If the compensation fund classifies an activity as employment, the client owes the joint employer and employee contributions, retrospectively for up to five calendar years (Art. 16 AHVG), plus default interest. Under employment law, claims to holidays, sick pay and protection against dismissal may also arise. Status is assessed separately for each engagement; registration as self-employed with the compensation fund is an indication, but not a guarantee."
+    }
+   ],
+   "_src": "d88fe75d4773"
+  },
+  "abstimmung-ahv-mwst-29-november": {
+   "title": "13th AHV pension: on Sunday voters decide on the financing",
+   "seo_title": "13th AHV pension: vote on the financing",
+   "teaser": "On 29 November, voters will decide on 0.4 percentage points more VAT for the AHV (old-age and survivors' insurance). The polls show a close race. What the proposal means for employers and payroll, and what it does not.",
+   "summary": "The Federal Council and Parliament want to finance part of the 13th AHV pension through higher VAT: the standard rate is to rise from 8.1 to 8.5 percent from 2028 at the earliest. Payroll contributions are not affected by this proposal. Because the constitution is being amended, a majority of both voters and cantons is required; in the second SRG poll, the No side was narrowly ahead at 51 percent. The first 13th pension will be paid in December 2026 regardless of the result.",
+   "takeaways": [
+    "Nothing changes for 2027 payroll as a result of this vote; AHV contribution rates remain the same.",
+    "Expect questions from older employees and pensioners about the 13th pension: it will be paid once a year in December 2026, regardless of the outcome of the vote.",
+    "If the proposal is accepted: alert finance and purchasing early to the VAT changeover (2028 at the earliest).",
+    "Keep following AHV financing: if the proposal is rejected, alternative ways of financing, including payroll contributions, are likely to be discussed again."
+   ],
+   "sections": [
+    {
+     "h": "What it is about",
+     "p": "In March 2024, voters approved the 13th AHV pension. It will be paid for the first time in December 2026 to around 2.6 million pensioners and initially costs over CHF 4 billion a year. In June, Parliament decided to finance part of it by increasing VAT. Because this requires an amendment to the Federal Constitution, the proposal must go to a popular vote on 29 November."
+    },
+    {
+     "h": "What would change",
+     "p": "The standard rate of VAT would rise by 0.4 percentage points from 8.1 to 8.5 percent, and the special rate for the hotel sector from 3.8 to 4 percent. The reduced rate of 2.6 percent, for example for food and medicines, would remain unchanged. The increase could enter into force at the beginning of 2028 at the earliest; the federal government expects additional revenue of around CHF 1.4 billion a year from 2029. There is no additional financing for the 2026 and 2027 payments, which will be charged to the AHV fund."
+    },
+    {
+     "h": "What this means for employers",
+     "p": "The proposal changes nothing for payroll: financing is via VAT, not via higher payroll contributions. The AHV/IV/EO contribution rate remains unchanged in 2027. Companies would, however, be affected as VAT-registered businesses: if the proposal is accepted, till systems, price lists and contracts with price clauses would have to be switched to the new rate, probably for 2028. How the AHV will be further stabilised in the medium term remains open; the debate about additional sources of financing, including payroll contributions, is likely to continue after the vote."
+    },
+    {
+     "h": "The positions and the polls",
+     "p": "The Federal Council and Parliament recommend a Yes. Supporters argue that the popular decision for the 13th pension must also be financed, that all generations would contribute through consumption and that everyday essentials are exempt. Opponents maintain that the AHV needs structural reforms rather than new taxes, that VAT places a disproportionate burden on low incomes and that higher prices would hit trades and SMEs with low margins. In the second SRG poll by gfs.bern (4 to 11 November), 51 percent were against and 46 percent in favour; the Tamedia poll also showed a majority against."
+    }
+   ],
+   "_src": "28b849fc5a5a"
   }
  },
  "termine": {
