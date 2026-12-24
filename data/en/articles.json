@@ -4081,6 +4081,93 @@
     }
    ],
    "_src": "b511dc79fd30"
+  },
+  "eu-plattformrichtlinie-2-dezember-2026": {
+   "title": "EU Platform Work Directive: presumption of employment applies from 2 December",
+   "seo_title": "EU Platform Work Directive: presumption from 2 December",
+   "teaser": "In a week's time, the deadline for transposing the EU Platform Work Directive expires. Most member states are behind schedule, but Swiss companies that arrange work in the EU via apps would do well to look at it now.",
+   "summary": "Directive (EU) 2024/2831 must be transposed by 2 December 2026. It introduces a rebuttable presumption of an employment relationship where facts indicate direction and control by the platform, and sets limits on algorithmic management. It applies regardless of where the platform is based, as soon as the work is performed in the EU; in Switzerland, case-by-case assessment remains the rule, as the debate about Just Eat shows.",
+   "takeaways": [
+    "If you organise work in EU states through your own app or platform, review your contract models with self-employed workers now in the light of the presumption and follow transposition in each country.",
+    "Document which automated systems allocate tasks, assess performance or suspend accounts, and make sure that significant decisions are taken and explained by humans.",
+    "Nothing changes legally for assignments in Switzerland: what counts in each case remains subordination to instructions, integration and entrepreneurial risk.",
+    "Groups with EU companies should incorporate platform work into existing compliance with the EU AI Act and data protection, as the obligations overlap."
+   ],
+   "sections": [
+    {
+     "h": "What the directive requires",
+     "p": "The directive on improving working conditions in platform work of 23 October 2024 was published in the EU Official Journal on 11 November 2024; member states must transpose it into national law by 2 December 2026 (Art. 29). At its heart is a legal presumption (Art. 5): where facts indicating direction and control are found, the contractual relationship is deemed to be an employment relationship, and the platform must prove otherwise. The presumption applies in administrative and judicial proceedings on status; member states are not obliged to apply it in tax, criminal and social security proceedings, but may do so. It does not apply retroactively."
+    },
+    {
+     "h": "Limits on algorithms",
+     "p": "The second part regulates algorithmic management and also applies to the genuinely self-employed on platforms. Among other things, it is prohibited to use automated systems to infer emotional or psychological states, to analyse private conversations or to draw conclusions about trade union membership, health or political opinions (Art. 7). Platforms must disclose which automated monitoring and decision-making systems they use. Decisions to suspend an account or terminate a contractual relationship must be taken by a human, and those affected are entitled to an explanation and a review."
+    },
+    {
+     "h": "State of transposition",
+     "p": "Shortly before the deadline, according to an overview by the provider Teamed (as at 17 November), no member state had yet fully brought the directive into force; Italy and Slovakia have passed laws due to take effect on 2 December, and around a dozen states have submitted drafts, including France. In Germany and Austria there was no draft bill yet. Missed deadlines do not change the direction of travel, however: the European Commission can open infringement proceedings, and national courts take guidance from the directive."
+    },
+    {
+     "h": "What this means for Switzerland",
+     "p": "Switzerland is not adopting the directive; here, an overall assessment of the actual circumstances continues to decide, as in the Federal Supreme Court's Uber judgment (9C_70/2022). An SRF survey of 21 November shows how differently this is handled: only five cantons check couriers working for delivery services, while 17 do not. The EU rule affects Swiss companies that allocate jobs to people in EU states via an app or platform, such as delivery, ride, cleaning or freelancer platforms, because the directive applies regardless of where the platform is based. We reported on 24 November on the Just Eat case and the criteria used by the compensation funds."
+    }
+   ],
+   "_src": "bed3a28a2a7a"
+  },
+  "fristenlauf-wochenendzustellung-2029": {
+   "title": "Post in the letterbox on Saturday: from 2029, deadlines will only start on Monday",
+   "seo_title": "Deadlines for Saturday delivery: new rule from 2029",
+   "teaser": "The Federal Council is bringing the new delivery rule into force for all federal law on 1 January 2029. If you receive or send rulings, judgments or notices of termination by A-Post Plus, you should adjust how you calculate deadlines.",
+   "summary": "Items that trigger a deadline and are delivered without a signature on a Saturday, Sunday or public holiday will in future only be deemed delivered on the next working day. What has applied in civil proceedings since 2025 is being extended to administrative, tax and social security proceedings, the Federal Supreme Court and private-law deadlines. On 18 November 2026, the Federal Council set the entry into force for 1 January 2029 so that the cantons can adapt their law.",
+   "takeaways": [
+    "Until the end of 2028, for rulings from tax, social security and federal authorities that arrive by A-Post Plus on a Saturday, continue to count from Sunday; do not switch deadline monitoring and incoming mail to Monday.",
+    "From 2029, update the deadline rules in your deadline calendar, templates and training for incoming mail and the legal department, and follow cantonal implementation.",
+    "If you send letters that trigger deadlines yourself, such as notices of termination, expect a postponement for weekend delivery from 2029; where the time of receipt is decisive, registered post or personal delivery with acknowledgement of receipt remains the safer choice."
+   ],
+   "sections": [
+    {
+     "h": "What is changing",
+     "p": "Today, when something is delivered on a Saturday, a deadline starts running on the Sunday, whether or not the recipient has seen the letter. Under the new rule, an item placed in the letterbox without a signature at the weekend or on a recognised public holiday is only deemed delivered on the following working day. The deadline then runs from that working day. On 18 November 2026, the Federal Council decided to bring the rule into force on 1 January 2029."
+    },
+    {
+     "h": "Which laws are affected",
+     "p": "The Civil Procedure Code has had this rule since 1 January 2025 (Art. 142 para. 1bis CPC). It is now being carried over to the rest of federal law: among others, the Administrative Procedure Act, the Federal Supreme Court Act, the Direct Federal Tax Act, the Tax Harmonisation Act, the ATSG for social insurance and military criminal law are being amended. The Federal Act on the Running of Time Limits on Saturdays serves as a catch-all; according to the dispatch, it also covers private-law deadlines without their own calculation rule. The Criminal Procedure Code is excluded, because delivery there must be made against signature anyway."
+    },
+    {
+     "h": "Background: A-Post Plus",
+     "p": "The trigger is the A-Post Plus service: such items are delivered without a signature but with tracking, including on Saturdays, and the courts rely on the recorded delivery time for the start of the deadline. Registered items are not affected, because Swiss Post does not deliver them on Saturdays. The reform is based on motion 22.3381 of the National Council's Legal Affairs Committee on harmonising the calculation of deadlines. The dispatch gives the example of a notice of termination of a tenancy sent by A-Post Plus, where the 30-day challenge period under Art. 273 CO shifts accordingly."
+    },
+    {
+     "h": "Why not until 2029",
+     "p": "The Federal Council justifies the long lead time with reference to the cantons: they are to have enough time to adapt their own procedural and tax law so that the rule is applied uniformly throughout Switzerland. Until the end of 2028, the previous practice continues to apply outside civil proceedings. Companies will therefore have to work with two systems for just over two years: CPC deadlines under the new rule, and administrative, tax and social security deadlines under the old one."
+    }
+   ],
+   "_src": "c2a79124714e"
+  },
+  "erwerbslosenquote-ilo-q3-2026": {
+   "title": "ILO unemployment rate at 5.6 percent: why the second unemployment figure is almost twice as high",
+   "seo_title": "ILO unemployment 5.6%: why higher than the SECO rate",
+   "teaser": "While the SECO rate has been stuck at 3 percent for months, unemployment as defined by the ILO rose significantly in the third quarter of 2026. What lies behind the difference, and what it means for workforce planning.",
+   "summary": "According to the FSO's Swiss Labour Force Survey (SLFS), around 288,000 people were unemployed in the third quarter of 2026, 27,000 more than a year earlier. The ILO rate rose from 5.1 to 5.6 percent, or 5.3 percent seasonally adjusted. The number of people in employment grew by 0.5 percent, but fell slightly compared with the previous quarter on a seasonally adjusted basis.",
+   "takeaways": [
+    "The hidden candidate market is larger than the RAV (regional employment centre) figures show. If you only search via job portals, you often miss people returning to work and those whose benefits have run out; partnerships with RAVs and integration programmes can help.",
+    "Stagnating full-time equivalents alongside a growing number of people in work point to more part-time work. Part-time and job-sharing models remain a recruitment advantage.",
+    "When cutting jobs, expect those affected to take longer to find work, and plan outplacement and social plan benefits accordingly."
+   ],
+   "sections": [
+    {
+     "h": "The figures",
+     "p": "In the third quarter of 2026, Switzerland had 5.387 million people in employment, 0.5 percent more than in the same quarter of the previous year; in full-time equivalents the increase was only 0.1 percent. The employment rate of 15 to 64-year-olds fell from 79.8 to 79.2 percent. 288,000 people were unemployed, and the ILO rate rose from 5.1 to 5.6 percent. Seasonally adjusted, the number of people in employment fell by 0.3 percent compared with the previous quarter, and the unemployment rate rose from 5.1 to 5.3 percent."
+    },
+    {
+     "h": "Two rates, two methods of measurement",
+     "p": "The SECO rate, which stood at 3.0 percent in October, only counts people registered as unemployed with an RAV. The FSO's ILO rate, by contrast, is based on a survey and covers everyone who has no work, is actively looking and is available, even if they do not register with an RAV, such as people whose benefits have run out, people returning to work or young people after their training. That is why it is regularly significantly higher. According to the FSO, this level is not unprecedented; similar values were seen in the mid-2000s and during the pandemic. The seasonally adjusted data have shown a steady increase since 2023."
+    },
+    {
+     "h": "The European comparison",
+     "p": "In the EU, the unemployment rate in the same period was 6.2 percent. Germany recorded 4.2 percent, Austria 6.1, Italy 6.5 and France 8.4 percent. Switzerland therefore remains better off than the EU average, but the gap has narrowed. SECO expects a registered unemployment rate of 3.0 percent for 2027, after 3.1 percent in the current year."
+    }
+   ],
+   "_src": "3761353fd705"
   }
  },
  "termine": {
