@@ -19,7 +19,7 @@
   "Deine Rechte": "I tuoi diritti",
   "Deine Themen": "I tuoi temi",
   "Ohne Gewähr": "Senza garanzia",
-  "Zu den News": "Alle notizie",
+  "Zu den News": "Vai alle notizie",
   "auf Anfrage": "su richiesta",
   "bis und mit": "fino a e compreso",
   "Geeignet für": "Adatto per",
@@ -1613,7 +1613,11 @@
   "Probezeit, Fristen und Zugang": "Periodo di prova, termini e ricezione",
   "Sicherheitsprüfung": "Controllo di sicurezza",
   "Systeme, mit denen du Stellen ausschreibst, Bewerbungen sammelst, gemeinsam beurteilst und Absagen oder Zusagen verschickst.": "Sistemi con cui pubblichi offerte di lavoro, raccogli candidature, le valuti insieme e invii rifiuti o conferme.",
-  "Beispiel ansehen: die letzte Ausgabe (Sett. {n}/{n})": "Vedi un esempio: l'ultimo numero (settimana {n}/{n})"
+  "Beispiel ansehen: die letzte Ausgabe (Sett. {n}/{n})": "Vedi un esempio: l'ultimo numero (settimana {n}/{n})",
+  "Zu diesem Thema erscheinen laufend neue Beiträge.": "Su questo tema escono regolarmente nuovi articoli.",
+  "Schulfinder HR-Weiterbildung": "Cerca scuole per la formazione continua HR",
+  "BSV, Arten und Ansätze der Familienzulagen {n} (Stand {n}); bekannte Änderungen {n} gemäss kantonalen Mitteilungen bis November {n}": "UFAS, genere e importi degli assegni familiari {n} (stato {n}); modifiche note per il {n} secondo le comunicazioni cantonali fino a novembre {n}",
+  "Alle News": "Tutte le notizie"
  },
  "sub": {
   "Ereignis vom ": "Evento del ",
