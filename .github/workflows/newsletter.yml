@@ -28,6 +28,10 @@ jobs:
           BREVO_ALERT_SEGMENT_ID: ${{ vars.BREVO_ALERT_SEGMENT_ID }}
           BREVO_LIST_ID_FR: ${{ vars.BREVO_LIST_ID_FR }}
           BREVO_ALERT_SEGMENT_ID_FR: ${{ vars.BREVO_ALERT_SEGMENT_ID_FR }}
+          BREVO_LIST_ID_IT: ${{ vars.BREVO_LIST_ID_IT }}
+          BREVO_ALERT_SEGMENT_ID_IT: ${{ vars.BREVO_ALERT_SEGMENT_ID_IT }}
+          BREVO_LIST_ID_EN: ${{ vars.BREVO_LIST_ID_EN }}
+          BREVO_ALERT_SEGMENT_ID_EN: ${{ vars.BREVO_ALERT_SEGMENT_ID_EN }}
           SENDER_EMAIL: ${{ vars.SENDER_EMAIL }}
           SENDER_NAME: ${{ vars.SENDER_NAME }}
         run: python send_newsletter.py

@@ -13,6 +13,8 @@ Tägliche Newsplattform für HR-Profis in der Schweiz: Arbeitsrecht, Gesetze, Lo
 Marc hat am 24.12.2026 entschieden: **die ganze Website und der Newsletter duzen die Leserinnen und Leser, auf Deutsch und auf Französisch** («wirklich alles»).
 - **Deutsch:** «du», «dein», «dir», «dich»; Handlungsempfehlungen als Imperativ in der Du-Form («Prüfe, ob dein Reglement …», «Halte fest …», «Lass dir … bestätigen»), nicht «Prüfen Sie». Gilt für Titel, Teaser, Text, takeaways, Themenseiten, Praxisfragen, Aufhänger, Oberflächentexte und E-Mails. Grussformel in E-Mails: «Hallo».
 - **Französisch:** «tu», «ton/ta/tes», «toi»; Imperativ in der Tu-Form («Vérifie si ton règlement …», «Assure-toi que …», «Ne te fie pas …»), nicht «vous»/«Vérifiez»/«Veuillez». Grussformel: «Bonjour».
+- **Italienisch:** «tu», «tuo/tua», «ti»; Imperativ in der Tu-Form («Verifica se il tuo regolamento …», «Assicurati che …»), nicht «Lei»/«Verifichi». Grussformel: «Ciao».
+- **Englisch:** «you», Imperativ («Check whether your regulations …»), sachlich und ohne «Dear Sir or Madam». Grussformel: «Hello».
 - **Ausnahme:** Mustertexte, die HR an Mitarbeitende, Behörden oder Arbeitgeber schickt (Kündigungsschreiben, Verwarnung, Freistellung, Formulierungsbeispiele in Anführungszeichen für Gespräche), bleiben in der formellen Anrede «Sie» bzw. «vous». «Sie»/«sie» in der dritten Person (die Klägerin, die Behörde) ist davon nicht betroffen.
 
 ## Artikelformat (in `articles`, neue Artikel OBEN einfügen)
@@ -205,6 +207,17 @@ Seit 20.12.2026 gibt es die ganze Website auch auf Französisch (Wunsch von Marc
 - **Oberflächentexte:** Nach jedem Build listen `fr/_missing_ui.json` (sicher deutsch) und `data/fr/_kontrolle_unuebersetzt.json` (alle unverändert gebliebenen Texte, häufigste zuerst; enthält auch Namen) deutsche Oberflächentexte ohne Übersetzung; Übersetzungen als `{"exact": {...}}` (Zahlen als `{n}`) mit `fr_merge.py ui` ergänzen. Firmen- und Produktnamen bleiben.
 - **Newsletter FR:** eigene Ausgabe für eine eigene Brevo-Liste. Aktiv, sobald `site.newsletter_form_action_fr` (Brevo-Formular der französischen Liste) gesetzt ist und im Repository die Variablen `BREVO_LIST_ID_FR` (und optional `BREVO_ALERT_SEGMENT_ID_FR`) hinterlegt sind. Bis dahin zeigt fr/newsletter.html einen Hinweis.
 - Vorlagen (Word/PDF) gibt es vorerst nur auf Deutsch.
+
+## Vier Sprachen: Italienisch (hr-radar.ch/it/) und Englisch (hr-radar.ch/en/)
+
+Seit 24.12.2026 gibt es die Website zusätzlich auf Italienisch und Englisch (Wunsch von Marc: «so dass wir alle Sprachen haben»). Alles, was oben für Französisch steht, gilt sinngemäss auch für `it` und `en`:
+
+- **Aufbau:** `build.py` baut Deutsch und danach fr, it und en (`HR_LANG=it|en`). Überlagerungen in `data/it/` und `data/en/`, Wörterbücher `data/it/ui.json` und `data/en/ui.json`, fehlende Oberflächentexte in `it/_missing_ui.json` bzw. `en/_missing_ui.json`. hreflang verbindet alle vier Sprachen plus `x-default` (Deutsch); jede Sprache hat eine eigene Sitemap.
+- **Werkzeuge:** `fr_todo.py` und `fr_merge.py` haben die Option `--lang it|en` (ohne Option: fr). Beispiel: `python3 scripts/fr_todo.py articles 3 --lang it --ids id1`, danach `python3 scripts/fr_merge.py articles datei.json --lang it`.
+- **PFLICHT für alle Redaktionsaufgaben:** Was neu geschrieben oder geändert wird, im gleichen Lauf in **alle drei** Sprachen übersetzen (fr, it, en), jeweils mit `--ids`. Termine (`termine` in `data/<lang>/articles.json`, Schlüssel = deutsches Label) ebenfalls ergänzen.
+- **Italienisch (Svizzera italiana):** «CO», «LL» (ArG), «OLL 1», «LPD», «LPP», «LAINF», «LADI», «LAVS», «LAI», «LIPG», «LPar», «Tribunale federale», sentenze «TF 4A_123/2026», «DTF» (BGE), «CCL», «disdetta», «periodo di protezione», «licenziamento immediato», «disdetta abusiva», «URC», «IFPDT»; «art. 336c cpv. 1 lett. b CO»; Beträge «CHF 23'040»; Daten «1° gennaio 2027».
+- **Englisch (britische Schreibweise):** «CO» (Code of Obligations), «ArG» (Employment Act), «FADP», «GEA» (Gender Equality Act), «FDPIC»; Abkürzungen wie AHV, IV, BVG, UVG, AVIG, RAV bleiben und werden beim ersten Vorkommen erklärt; «Federal Supreme Court», Urteile «FSC 4A_123/2026», Leitentscheide «BGE 150 III 1»; «Art. 336c para. 1 let. b CO»; «CLA», «notice period», «protection period», «summary dismissal», «unfair dismissal»; Beträge «CHF 23,040»; Daten «1 January 2027».
+- **Newsletter IT/EN:** eigene Brevo-Listen und Segmente wie bei FR; Schalter `site.newsletter_form_action_it|en`, `site.brevo_list_id_it|en`, `site.brevo_alert_segment_id_it|en` (bzw. Repo-Variablen `BREVO_LIST_ID_IT|EN`, `BREVO_ALERT_SEGMENT_ID_IT|EN`). Double-Opt-in-Vorlagen: `newsletter/vorlagen/bestaetigung-it.html` und `-en.html`. Eingerichtet am 24.12.2026: IT = Liste #7, Segment «HR Radar Flash IT» #3, DOI-Vorlage #17, Formular «HR Radar Newsletter Iscrizione IT»; EN = Liste #8, Segment «HR Radar Flash EN» #4, DOI-Vorlage #18, Formular «HR Radar Newsletter Sign-up EN» (Weiterleitungen auf /it/ bzw. /en/newsletter-danke.html und newsletter-bestaetigt.html).
 
 ### Französischer Newsletter einschalten (Checkliste)
 
