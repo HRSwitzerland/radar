@@ -4357,6 +4357,92 @@
     }
    ],
    "_src": "2882e8f02988"
+  },
+  "kartellgesetz-revision-2027": {
+   "title": "Legge sui cartelli: la revisione arriva presumibilmente nel 2027, le fusioni saranno esaminate più severamente",
+   "seo_title": "Revisione della legge sui cartelli 2027: controllo più severo",
+   "teaser": "Il Parlamento ha adottato la revisione parziale della legge sui cartelli, le ordinanze sono in preparazione. Che cosa cambia per le aziende, dal controllo delle concentrazioni ai consorzi.",
+   "summary": "Il 19 dicembre 2025 il Parlamento ha accettato la revisione parziale della legge sui cartelli. Il nucleo è il passaggio al test SIEC nel controllo delle concentrazioni, come lo conosce l'UE. Inoltre vengono rafforzati il diritto civile dei cartelli e ampliati i diritti procedurali. La consultazione sulle ordinanze è durata fino al 17 settembre 2026; il Consiglio federale intende mettere tutto in vigore presumibilmente nel 2027. Una data precisa non c'è ancora.",
+   "takeaways": [
+    "Pianificare temporalmente le acquisizioni previste con quote di mercato elevate in vista dell'entrata in vigore nel 2027 e tenere conto della nuova soglia d'intervento.",
+    "Documentare i consorzi per gli appalti: perché la collaborazione rende possibile o rafforza la concorrenza?",
+    "Verificare nel 2027 le formazioni sulla compliance e i contratti di distribuzione alla luce delle disposizioni rivedute."
+   ],
+   "sections": [
+    {
+     "h": "A che punto è la revisione",
+     "p": "Il Parlamento ha accettato la revisione parziale nella votazione finale del 19 dicembre 2025. In seguito, il 27 maggio 2026 il Consiglio federale ha avviato la consultazione sulla revisione delle ordinanze in materia di cartelli, durata fino al 17 settembre 2026. Secondo la SECO le nuove disposizioni di legge dovrebbero entrare in vigore insieme alle ordinanze presumibilmente nel 2027; la data precisa la stabilisce il Consiglio federale. Parallelamente, il 20 maggio 2026 il Consiglio federale ha adottato un messaggio separato sulla riforma delle autorità della concorrenza, che tra l'altro intende ridurre la COMCO e separarla maggiormente dalla sua segreteria; è ancora in Parlamento."
+    },
+    {
+     "h": "Controllo delle concentrazioni: il test SIEC",
+     "p": "Finora la COMCO poteva vietare una concentrazione solo se creava o rafforzava una posizione dominante in grado di sopprimere una concorrenza efficace. Ora vale il test dell'ostacolo significativo a una concorrenza effettiva (SIEC), come nell'UE. Diventano così possibili interventi anche al di sotto della soglia della posizione dominante, e al tempo stesso si possono considerare più sistematicamente i vantaggi di efficienza. Gli esperti consigliano di pianificare le transazioni delicate tenendo conto del momento dell'entrata in vigore."
+    },
+    {
+     "h": "Accordi, potere di mercato e procedura",
+     "p": "Per gli accordi in materia di concorrenza e l'abuso di potere di mercato la legge esige ora espressamente un'analisi degli effetti. I consorzi di offerenti e di lavoro che rendono possibile o rafforzano la concorrenza non sono considerati accordi in materia di concorrenza, il che è rilevante per le PMI negli appalti. Il diritto civile dei cartelli viene rafforzato, affinché i danneggiati possano far valere più facilmente le loro pretese in giudizio. Nelle inchieste della COMCO ci sarà in futuro un'indennità di parte, e termini d'ordine dovrebbero accelerare le procedure."
+    },
+    {
+     "h": "Valutazione",
+     "p": "L'associazione mantello dell'economia economiesuisse accoglie con favore la modernizzazione materiale e chiede ora riforme istituzionali più ampie delle procedure in materia di cartelli. Per le aziende la regola di base resta la stessa: gli accordi su prezzi, quantità e territori restano delicati, e i contratti di distribuzione dovrebbero continuare a essere misurati sulla comunicazione sugli accordi verticali della COMCO."
+    }
+   ],
+   "_src": "9d068abb6d27"
+  },
+  "e-id-zeitplan-2027": {
+   "title": "Id-e rinviata: l'infrastruttura di fiducia dovrebbe partire nel primo semestre 2027",
+   "seo_title": "Id-e 2027: avvio rinviato al primo semestre",
+   "teaser": "L'avvio dell'Id-e statale il 1° dicembre 2026 non avrà luogo. La Confederazione mette la sicurezza davanti alla velocità. Che cosa significa per le aziende che vogliono verificare o rilasciare prove elettroniche.",
+   "summary": "Inizialmente l'Id-e avrebbe dovuto entrare in funzione il 1° dicembre 2026. A fine giugno la Confederazione ha comunicato un nuovo calendario: l'infrastruttura di fiducia dovrebbe essere operativa nel primo semestre 2027, e la legge sull'Id-e sarà allora messa in vigore almeno in parte. La data per l'Id-e stessa sarà comunicata più tardi dall'Ufficio federale di giustizia. Il motivo sono misure di protezione supplementari, per esempio contro i deepfake.",
+   "takeaways": [
+    "Ripianificare al 2027 i progetti che puntano sull'Id-e (onboarding dei clienti, conclusione di contratti, processi digitali del personale) e mantenere soluzioni transitorie.",
+    "Pensare presto alla protezione dei dati: richiedere solo i dati necessari allo scopo.",
+    "Seguire la documentazione per sviluppatori su swiyu, se vuoi rilasciare o verificare tu stesso prove elettroniche."
+   ],
+   "sections": [
+    {
+     "h": "Che cosa è stato rinviato",
+     "p": "La legge sull'Id-e è stata accettata di misura nella votazione popolare del 28 settembre 2025 con il 50,39 per cento di sì. Nel febbraio 2026 la Confederazione prevedeva ancora un avvio il 1° dicembre 2026. Il 30 giugno 2026 ha pubblicato un nuovo calendario: l'introduzione dell'Id-e viene rinviata, la data precisa sarà comunicata dall'Ufficio federale di giustizia non appena i lavori saranno in gran parte conclusi."
+    },
+    {
+     "h": "Perché",
+     "p": "I progressi dell'intelligenza artificiale pongono requisiti supplementari al rilascio di un'Id-e. Nel rilascio online ulteriori misure tecniche dovrebbero ostacolare i software dannosi sui dispositivi e rendere meglio riconoscibili i deepfake. Secondo la Confederazione, protezione dei dati e sicurezza hanno la precedenza sulla data originaria; un gruppo di lavoro interdipartimentale sotto la direzione dell'UFG lavora alle soluzioni."
+    },
+    {
+     "h": "Che cosa vale per le aziende",
+     "p": "Indipendentemente dall'avvio dell'Id-e, l'infrastruttura di fiducia dovrebbe essere operativa nel primo semestre 2027. Allora Confederazione, Cantoni, Comuni e privati potranno rilasciare e verificare tramite essa prove elettroniche, per esempio una licenza di condurre elettronica. Per le aziende che vogliono identificare digitalmente clienti, collaboratori o partner contrattuali, per esempio nell'onboarding, nelle verifiche dell'età o per documenti digitali del personale, l'orizzonte di pianificazione realistico si sposta così al 2027."
+    }
+   ],
+   "_src": "e5a8859bec9c"
+  },
+  "lohnrunde-2027": {
+   "title": "Tornata salariale 2027: le aziende prevedono circa l'1 per cento, i sindacati chiedono molto di più",
+   "seo_title": "Tornata salariale 2027: le aziende prevedono circa l'1 %",
+   "teaser": "Sono arrivati i grandi sondaggi: per il 2027 le aziende mettono a budget aumenti salariali in media dell'1 per cento. I sindacati chiedono dal 2 al 2,5 per cento. Che cosa significa per la tua tornata salariale.",
+   "summary": "Secondo il sondaggio salariale di UBS, per il 2027 le aziende svizzere prevedono in media l'1,0 per cento di salario in più, dopo l'1,1 per cento effettivo nel 2026. Il sondaggio del KOF arriva a un 1,2 per cento atteso. I sindacati chiedono dal 2 al 2,5 per cento, l'Unione svizzera degli imprenditori prevede circa l'1 per cento e vuole considerare soprattutto chi offre prestazioni elevate.",
+   "takeaways": [
+    "Confrontare il proprio budget salariale con i valori di settore del sondaggio UBS e saper motivare lo scostamento.",
+    "Comunicare chiaramente come si compongono la parte generale e quella individuale, riduce le discussioni nei team.",
+    "In caso di aumenti mirati per persone chiave tenere d'occhio la parità salariale e documentare i criteri."
+   ],
+   "sections": [
+    {
+     "h": "Che cosa mostrano i sondaggi",
+     "p": "A inizio novembre UBS ha interpellato quasi 400 aziende. Per il 2027 sono previsti in media aumenti salariali dell'1,0 per cento, dopo l'1,1 per cento effettivamente concesso nell'anno in corso. In cima si trovano le aziende dell'energia e dello smaltimento con l'1,5 per cento nonché chimica/farmaceutica e il settore metallurgico con l'1,2 per cento ciascuno. Il commercio al dettaglio prevede lo 0,8 per cento, il settore orologiero lo 0,7 per cento. Dedotto il rincaro atteso, secondo UBS resta un aumento reale di circa lo 0,2 per cento."
+    },
+    {
+     "h": "Il secondo metro di misura: il KOF",
+     "p": "Il Centro di ricerca congiunturale KOF del Politecnico di Zurigo rileva trimestralmente le aspettative salariali. Per luglio 2027 le aziende interpellate prevedono un aumento medio dei salari nominali dell'1,2 per cento, leggermente meno dell'anno precedente (1,3 per cento). La mediana resta invariata all'1 per cento, la metà delle aziende si aspetta tra lo 0,6 e l'1,4 per cento."
+    },
+    {
+     "h": "Le posizioni delle parti sociali",
+     "p": "L'Unione sindacale svizzera chiede aumenti salariali generali del 2,5 per cento e lo motiva con la debole evoluzione dei salari degli ultimi anni e con la congiuntura migliore. Chiede inoltre per le persone con un tirocinio un salario mensile di almeno CHF 5'000. Travail.Suisse chiede il 2 per cento, l'associazione Impiegati Svizzera l'1,5 per cento. L'Unione svizzera degli imprenditori parte da circa l'1 per cento e vuole distribuire gli aumenti soprattutto in modo individuale e legato alla prestazione."
+    },
+    {
+     "h": "Tendenza: mirato invece che a pioggia",
+     "p": "Diverse rilevazioni mostrano che le aziende impiegano sempre più in modo mirato il budget ridotto. Secondo un'analisi di Michael Page ne beneficiano soprattutto le specialiste e gli specialisti richiesti. UBS constata che finora le competenze in IA portano solo sporadicamente ad aumenti salariali più forti."
+    }
+   ],
+   "_src": "9c301f646590"
   }
  },
  "termine": {

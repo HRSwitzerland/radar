@@ -4357,6 +4357,92 @@
     }
    ],
    "_src": "2882e8f02988"
+  },
+  "kartellgesetz-revision-2027": {
+   "title": "Cartel Act: the revision is expected in 2027, and mergers will be scrutinised more strictly",
+   "seo_title": "Cartel Act revision 2027: stricter merger control",
+   "teaser": "Parliament has adopted the partial revision of the Cartel Act, and the ordinances are being drafted. What changes for companies, from merger control to joint ventures for tenders.",
+   "summary": "On 19 December 2025, Parliament adopted the partial revision of the Cartel Act. At its core is the switch to the SIEC test in merger control, as used in the EU. In addition, private cartel law enforcement is strengthened and procedural rights are extended. The consultation on the ordinances ran until 17 September 2026; the Federal Council intends to bring everything into force, probably in 2027. An exact date has yet to be set.",
+   "takeaways": [
+    "Time planned acquisitions involving high market shares with a view to entry into force in 2027, and factor in the new intervention threshold.",
+    "Document joint ventures for tenders: why does the cooperation enable or strengthen competition?",
+    "Review compliance training and distribution agreements in 2027 in light of the revised provisions."
+   ],
+   "sections": [
+    {
+     "h": "Where the revision stands",
+     "p": "Parliament adopted the partial revision in the final vote on 19 December 2025. The Federal Council then opened the consultation on the revision of the cartel law ordinances on 27 May 2026, which ran until 17 September 2026. According to SECO, the new statutory provisions are expected to enter into force together with the ordinances in 2027; the Federal Council will set the exact date. In parallel, on 20 May 2026 the Federal Council adopted a separate dispatch on reforming the competition authorities, which among other things would reduce the size of the Competition Commission (COMCO) and separate it more clearly from its secretariat; it is still before Parliament."
+    },
+    {
+     "h": "Merger control: the SIEC test",
+     "p": "Until now, COMCO could only prohibit a merger if it created or strengthened a dominant position capable of eliminating effective competition. The new test is that of a significant impediment to effective competition (SIEC), as in the EU. This makes intervention possible even below the threshold of dominance, while efficiency gains can be taken into account more systematically. Experts advise planning sensitive transactions with an eye to the date of entry into force."
+    },
+    {
+     "h": "Agreements, market power and procedure",
+     "p": "For agreements affecting competition and abuse of market power, the act now expressly requires an analysis of the effects. Bidding consortia and joint ventures that enable or strengthen competition are not deemed to be agreements affecting competition, which is relevant for SMEs in public tenders. Private enforcement of cartel law is being strengthened so that injured parties can bring claims more easily. In future, there will be compensation for parties' costs in COMCO investigations, and procedural deadlines are intended to speed up proceedings."
+    },
+    {
+     "h": "Assessment",
+     "p": "The business umbrella organisation economiesuisse welcomes the substantive modernisation and is now calling for further institutional reforms of cartel proceedings. For companies, the basic rule remains the same: agreements on prices, quantities and territories remain sensitive, and distribution agreements should continue to be measured against COMCO's Notice on Vertical Agreements."
+    }
+   ],
+   "_src": "9d068abb6d27"
+  },
+  "e-id-zeitplan-2027": {
+   "title": "E-ID postponed: the trust infrastructure is due to launch in the first half of 2027",
+   "seo_title": "E-ID 2027: launch postponed to the first half of the year",
+   "teaser": "The launch of the state e-ID on 1 December 2026 will not go ahead. The federal government is putting security before speed. What this means for companies that want to verify or issue electronic credentials.",
+   "summary": "The e-ID was originally due to go live on 1 December 2026. At the end of June, the federal government announced a new timetable: the trust infrastructure is to be operational in the first half of 2027, at which point the E-ID Act will enter into force at least in part. The Federal Office of Justice will announce the date for the e-ID itself later. The reason is additional protective measures, for example against deepfakes.",
+   "takeaways": [
+    "Reschedule projects that rely on the e-ID (customer onboarding, contract conclusion, digital HR processes) to 2027 and keep interim solutions in place.",
+    "Think about data protection early: only request the information needed for the purpose.",
+    "Follow the developer documentation on swiyu if you want to issue or verify credentials yourself."
+   ],
+   "sections": [
+    {
+     "h": "What has been postponed",
+     "p": "The E-ID Act was narrowly accepted in the popular vote of 28 September 2025 with 50.39 percent in favour. In February 2026, the federal government was still expecting a launch on 1 December 2026. On 30 June 2026, it published a new timetable: the introduction of the e-ID is being postponed, and the Federal Office of Justice will announce the exact date once the work is largely complete."
+    },
+    {
+     "h": "Why",
+     "p": "Advances in artificial intelligence place additional requirements on issuing an e-ID. For online issuance, further technical measures are intended to make malware on devices more difficult and deepfakes easier to detect. According to the federal government, data protection and security take precedence over the original date; an interdepartmental working group led by the Federal Office of Justice is working on solutions."
+    },
+    {
+     "h": "What applies to companies",
+     "p": "Regardless of the e-ID launch, the trust infrastructure is to be operational in the first half of 2027. The federal government, cantons, municipalities and private parties will then be able to issue and verify electronic credentials through it, such as an electronic driving licence. For companies that want to identify customers, employees or contractual partners digitally, for example during onboarding, for age checks or for digital HR documents, the realistic planning horizon therefore moves into 2027."
+    }
+   ],
+   "_src": "e5a8859bec9c"
+  },
+  "lohnrunde-2027": {
+   "title": "2027 pay round: firms plan around 1 percent, unions demand significantly more",
+   "seo_title": "2027 pay round: firms plan around 1 percent more",
+   "teaser": "The major surveys are in: companies are budgeting for pay rises averaging 1 percent in 2027. The trade unions are demanding 2 to 2.5 percent. What this means for your pay round.",
+   "summary": "According to the UBS salary survey, Swiss companies are planning an average pay rise of 1.0 percent for 2027, after an actual 1.1 percent in 2026. The KOF survey arrives at an expected 1.2 percent. The trade unions are demanding 2 to 2.5 percent, while the Employers' Association expects around 1 percent and wants to focus mainly on high performers.",
+   "takeaways": [
+    "Compare your own pay budget with the sector figures in the UBS survey and be able to justify any difference.",
+    "Communicate clearly how general and individual components are made up; this reduces discussion within teams.",
+    "When giving targeted increases to key people, keep equal pay in mind and document the criteria."
+   ],
+   "sections": [
+    {
+     "h": "What the surveys show",
+     "p": "At the beginning of November, UBS surveyed almost 400 companies. On average, pay rises of 1.0 percent are planned for 2027, after 1.1 percent actually granted in the current year. At the top end are energy and waste disposal companies with 1.5 percent, and chemicals/pharma and the metal sector with 1.2 percent each. Retail is planning 0.8 percent and the watch industry 0.7 percent. After deducting expected inflation, UBS says this leaves a real increase of around 0.2 percent."
+    },
+    {
+     "h": "The second benchmark: KOF",
+     "p": "The KOF Swiss Economic Institute at ETH Zurich surveys pay expectations every quarter. For July 2027, the firms surveyed expect an average increase in nominal wages of 1.2 percent, slightly less than the previous year (1.3 percent). The median remains unchanged at 1 percent, and half of firms expect between 0.6 and 1.4 percent."
+    },
+    {
+     "h": "The social partners' positions",
+     "p": "The Swiss Trade Union Federation is calling for general pay rises of 2.5 percent, citing weak wage growth in recent years and the improved economy. It is also demanding a monthly salary of at least CHF 5,000 for people who have completed an apprenticeship. Travail.Suisse is calling for 2 percent and the Employees Switzerland association for 1.5 percent. The Employers' Association expects around 1 percent and wants increases to be distributed mainly on an individual, performance-related basis."
+    },
+    {
+     "h": "Trend: targeted rather than across the board",
+     "p": "Several surveys show that companies are increasingly using their limited budgets in a targeted way. According to an analysis by Michael Page, sought-after specialists benefit most. UBS notes that AI skills have so far only occasionally led to larger pay rises."
+    }
+   ],
+   "_src": "9c301f646590"
   }
  },
  "termine": {
