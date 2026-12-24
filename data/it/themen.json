@@ -1360,6 +1360,270 @@
     }
    ],
    "_src": "fa8821961c68"
+  },
+  "transparenzregister": {
+   "title": "Registro per la trasparenza: chi deve notificare ed entro quando",
+   "seo_title": "Registro per la trasparenza Svizzera (LTPG): termini 2027",
+   "description": "Il registro per la trasparenza degli aventi economicamente diritto: chi è soggetto all'obbligo di notifica, i termini fino ad aprile 2027, la procedura semplificata tramite EasyGov e le multe.",
+   "intro": "Dal 1° ottobre 2026 in Svizzera esiste un registro centrale degli aventi economicamente diritto. SA, Sagl e cooperative devono notificare chi in ultima analisi le possiede o le controlla. Per le società esistenti decorrono termini transitori scaglionati.",
+   "sections": [
+    {
+     "h": "Chi deve notificare",
+     "p": "Sono soggette all'obbligo di notifica in particolare le società anonime, le Sagl e le cooperative nonché le società estere con determinati legami con la Svizzera. Di regola non sono contemplate associazioni, fondazioni, ditte individuali e società di persone; le società quotate in borsa sono escluse. Il registro è tenuto dall'Ufficio federale di giustizia e non è pubblico."
+    },
+    {
+     "h": "Chi è considerato avente economicamente diritto",
+     "p": "È avente economicamente diritto chi detiene direttamente o indirettamente almeno il 25 per cento del capitale o dei voti o controlla la società in altro modo. Le partecipazioni indirette tramite società intermedie vengono seguite fino alle persone fisiche. Se non si può determinare nessuno, va notificato sussidiariamente il membro più alto dell'organo direttivo."
+    },
+    {
+     "h": "Termini e procedura",
+     "p": "I termini transitori per le società esistenti decorrono in modo scaglionato dal 1° gennaio al 1° aprile 2027, a seconda della forma giuridica e dell'obbligo di revisione. Se tutti gli aventi economicamente diritto sono già iscritti nel registro di commercio, vale un termine fino al 1° ottobre 2028. La notifica avviene tramite EasyGov; per strutture semplici c'è una procedura semplificata. Le modifiche vanno notificate entro un mese, e le violazioni intenzionali possono essere punite con multe fino a CHF 500'000."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Entro quando deve notificare una Sagl esistente?",
+     "a": "Dipende dall'obbligo di revisione: società con revisione ordinaria entro il 1° febbraio 2027, le altre entro il 1° aprile 2027. Se tutti gli aventi diritto sono iscritti nel registro di commercio, vale il 1° ottobre 2028."
+    },
+    {
+     "q": "Il registro per la trasparenza è pubblico?",
+     "a": "No. Vi hanno accesso solo autorità e determinati intermediari finanziari."
+    },
+    {
+     "q": "Chi è responsabile della notifica?",
+     "a": "La società, rappresentata dall'organo superiore di direzione, quindi consiglio d'amministrazione o direzione, anche se delega la notifica."
+    }
+   ],
+   "_src": "d4029273b64c"
+  },
+  "sozialversicherungen-lohn": {
+   "title": "Assicurazioni sociali 2027: tutti i valori per salari e HR",
+   "short": "Assicurazioni sociali 2027",
+   "seo_title": "Assicurazioni sociali 2027: valori AVS, LPP, AD, LAINF",
+   "kicker": "Tema",
+   "description": "I valori 2027 per il conteggio salariale: contributi AVS/AI/IPG e AD, guadagno massimo LAINF, importi limite LPP, deduzione di coordinamento, tasso d'interesse minimo, pilastro 3a e assegni familiari, con confronto con il 2026.",
+   "intro": "Al cambio d'anno nella contabilità salariale cambiano regolarmente dei valori. Per il 2027 aumentano le rendite AVS e con esse gli importi limite LPP e i massimi del pilastro 3a, il tasso d'interesse minimo LPP sale al 2 per cento. Le aliquote di contribuzione restano invariate. Qui si trovano tutti i valori importanti a colpo d'occhio, con confronto con l'anno precedente.",
+   "sections": [
+    {
+     "h": "Che cosa cambia nel 2027",
+     "p": "Il Consiglio federale aumenta le rendite AVS/AI dal 1° gennaio 2027 di circa l'1,59 per cento. Poiché gli importi limite LPP sono legati alla rendita massima AVS, aumentano anche soglia d'entrata, deduzione di coordinamento e importo limite superiore, così come i massimi del pilastro 3a. Il Consiglio federale aumenta il tasso d'interesse minimo LPP dall'1,25 al 2 per cento. Restano invariati le aliquote di contribuzione AVS/AI/IPG e AD, il guadagno massimo per AD e LAINF nonché gli importi minimi degli assegni familiari.",
+     "p2": "Molti Cantoni pagano assegni familiari più alti del minimo federale; determinanti sono le aliquote della cassa di compensazione per assegni familiari. Le casse pensioni possono andare oltre il minimo LPP; determinante è il regolamento del proprio istituto di previdenza."
+    },
+    {
+     "h": "Che cosa va verificato ogni anno",
+     "p": "Prima del cambio d'anno conviene verificare le aliquote di contribuzione AVS/AI/IPG, gli importi limite LPP e la deduzione di coordinamento, i contributi massimi per il pilastro 3a, gli assegni familiari e i salari minimi cantonali. Anche le modifiche al lavoro ridotto, all'obbligo di annunciare i posti vacanti o ai contingenti per gli Stati terzi si ripercuotono sulla pianificazione HR.",
+     "items": [
+      {
+       "t": "Salari minimi 2027",
+       "u": "mindestloehne.html",
+       "d": "Cantoni e città con salario minimo e gli importi dal 1° gennaio 2027."
+      },
+      {
+       "t": "Certificato di salario 2026",
+       "u": "lohnausweis.html",
+       "d": "Novità delle direttive e checklist per l'invio a gennaio."
+      },
+      {
+       "t": "Checklist del cambio d'anno 2027",
+       "u": "jahreswechsel-checkliste-2027.html",
+       "d": "Tutto ciò che HR, salari e legal devono sbrigare entro fine gennaio."
+      }
+     ]
+    },
+    {
+     "h": "Che cosa potrebbe arrivare dopo il 2027",
+     "p": "Dopo il no all'aumento dell'IVA per la 13a rendita AVS del 29 novembre 2026 il finanziamento è aperto; il Consiglio federale intende presentare un'analisi della situazione nel primo trimestre 2027. Per l'AI il Consiglio federale propone in consultazione contributi salariali più alti, presumibilmente dal 2030. Dal 1° luglio 2027 le prestazioni IPG per i genitori vengono allineate. Per il conteggio salariale 2027 ciò non cambia ancora nulla."
+    },
+    {
+     "h": "Collocare la tornata salariale",
+     "p": "Per la tornata salariale i punti di riferimento più importanti sono i sondaggi delle grandi banche e del KOF, le richieste delle parti sociali e il rincaro atteso. Inoltre acquistano importanza la parità salariale e sistemi salariali comprensibili, anche a causa della direttiva UE sulla trasparenza retributiva."
+    }
+   ],
+   "compare": {
+    "h": "I valori 2026 e 2027 a colpo d'occhio (CHF)",
+    "cols": [
+     "2026",
+     "2027"
+    ],
+    "rows": [
+     [
+      "Aliquota di contribuzione AVS/AI/IPG",
+      "10,6 %",
+      "10,6 %"
+     ],
+     [
+      "Aliquota di contribuzione AD fino al guadagno massimo",
+      "2,2 %",
+      "2,2 %"
+     ],
+     [
+      "Guadagno massimo AD e LAINF all'anno",
+      "148'200",
+      "148'200"
+     ],
+     [
+      "Rendita minima AVS al mese",
+      "1'260",
+      "1'280"
+     ],
+     [
+      "Rendita massima AVS al mese",
+      "2'520",
+      "2'560"
+     ],
+     [
+      "Soglia d'entrata LPP",
+      "22'680",
+      "23'040"
+     ],
+     [
+      "Deduzione di coordinamento LPP",
+      "26'460",
+      "26'880"
+     ],
+     [
+      "Importo limite superiore LPP",
+      "90'720",
+      "92'160"
+     ],
+     [
+      "Salario coordinato massimo LPP",
+      "64'260",
+      "65'280"
+     ],
+     [
+      "Salario coordinato minimo LPP",
+      "3'780",
+      "3'840"
+     ],
+     [
+      "Tasso d'interesse minimo LPP",
+      "1,25 %",
+      "2,0 %"
+     ],
+     [
+      "Pilastro 3a con cassa pensioni",
+      "7'258",
+      "7'373"
+     ],
+     [
+      "Pilastro 3a senza cassa pensioni",
+      "36'288",
+      "36'864"
+     ],
+     [
+      "Assegno per i figli, minimo federale al mese",
+      "215",
+      "215"
+     ],
+     [
+      "Assegno di formazione, minimo federale al mese",
+      "268",
+      "268"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "I contributi AVS cambiano nel 2027?",
+     "a": "No. L'aliquota di contribuzione per AVS, AI e IPG resta al 10,6 per cento, sopportata per metà dal datore di lavoro e per metà dai lavoratori. Anche il contributo AD resta al 2,2 per cento fino a CHF 148'200."
+    },
+    {
+     "q": "A quanto ammonta la deduzione di coordinamento LPP nel 2027?",
+     "a": "CHF 26'880 (2026: CHF 26'460). La soglia d'entrata sale a CHF 23'040, l'importo limite superiore a CHF 92'160."
+    },
+    {
+     "q": "A quanto ammonta il tasso d'interesse minimo LPP nel 2027?",
+     "a": "Al 2 per cento. Il Consiglio federale l'ha aumentato il 4 novembre 2026 dall'1,25 al 2 per cento."
+    },
+    {
+     "q": "Quanto si può versare nel pilastro 3a nel 2027?",
+     "a": "Con cassa pensioni al massimo CHF 7'373, senza cassa pensioni al massimo il 20 per cento del reddito da attività lucrativa, al massimo CHF 36'864."
+    },
+    {
+     "q": "A quanto ammontano gli assegni familiari nel 2027?",
+     "a": "Il minimo federale resta a CHF 215 di assegno per i figli e CHF 268 di assegno di formazione al mese. Molti Cantoni pagano di più."
+    },
+    {
+     "q": "A quanto ammonta il tasso d'interesse minimo LPP 2026?",
+     "a": "All'1,25 per cento. Per il 2027 il Consiglio federale ha aumentato il tasso d'interesse minimo LPP al 2 per cento. Vale solo per l'avere di vecchiaia obbligatorio; per la parte sovraobbligatoria ogni cassa pensioni fissa autonomamente il tasso."
+    }
+   ],
+   "_src": "791d04d95bda"
+  },
+  "probezeit": {
+   "title": "Periodo di prova: durata, prolungamento e disdetta",
+   "seo_title": "Periodo di prova Svizzera: durata, prolungamento, disdetta",
+   "description": "Quanto dura il periodo di prova, quando si prolunga, quale termine di disdetta vale e perché la protezione dal licenziamento in caso di malattia non si applica ancora (art. 335b CO).",
+   "intro": "Il periodo di prova dà a entrambe le parti il tempo di verificare la collaborazione. È regolato in breve, ma nella pratica solleva regolarmente domande: sulla sua durata, sul prolungamento in caso di malattia e sul termine di disdetta.",
+   "sections": [
+    {
+     "h": "Durata: un mese, al massimo tre",
+     "p": "In assenza di accordo il primo mese di un rapporto di lavoro di durata indeterminata è considerato periodo di prova (art. 335b cpv. 1 CO). Per accordo scritto, contratto normale di lavoro o contratto collettivo di lavoro può essere prolungato o abbreviato, ma esteso al massimo a tre mesi (cpv. 2). Può anche essere escluso del tutto. Nei contratti di durata determinata c'è un periodo di prova solo se è convenuto."
+    },
+    {
+     "h": "Prolungamento in caso di malattia, infortunio e servizio",
+     "p": "Se il periodo di prova è effettivamente ridotto a causa di malattia, infortunio o adempimento di un obbligo legale non assunto volontariamente (per esempio il servizio militare), si prolunga della durata corrispondente (art. 335b cpv. 3 CO). Determinanti sono i giorni di lavoro persi; il prolungamento può così portare anche oltre tre mesi. Le vacanze durante il periodo di prova non lo prolungano invece automaticamente."
+    },
+    {
+     "h": "Disdetta nel periodo di prova",
+     "p": "Durante il periodo di prova il rapporto di lavoro può essere disdetto in ogni momento con un termine di sette giorni (art. 335b cpv. 1 CO); può essere convenuto un altro termine. La disdetta deve pervenire prima della scadenza del periodo di prova, la fine può poi cadere anche dopo. I periodi di protezione in caso di malattia o infortunio valgono solo dopo la scadenza del periodo di prova (art. 336c CO). Ma anche una disdetta nel periodo di prova non può essere abusiva."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quanto dura il periodo di prova in Svizzera?",
+     "a": "In assenza di accordo un mese. Per iscritto si può convenire un periodo di prova di al massimo tre mesi."
+    },
+    {
+     "q": "Quale termine di disdetta vale nel periodo di prova?",
+     "a": "Sette giorni, salvo diverso accordo. La disdetta deve giungere alla controparte prima della fine del periodo di prova."
+    },
+    {
+     "q": "Il periodo di prova si prolunga in caso di malattia?",
+     "a": "Sì. Se il lavoro viene meno per malattia, infortunio o un obbligo legale, il periodo di prova si prolunga di questo tempo."
+    }
+   ],
+   "_src": "426abe479ab2"
+  },
+  "ueberstunden-ueberzeit": {
+   "title": "Ore supplementari e lavoro straordinario: differenza, limiti, indennità",
+   "seo_title": "Ore supplementari e lavoro straordinario Svizzera: la differenza",
+   "description": "Ore supplementari secondo il CO e lavoro straordinario secondo la legge sul lavoro: quando il lavoro supplementare è ammesso, quali limiti massimi valgono e come viene indennizzato con tempo libero o con un supplemento del 25 per cento.",
+   "intro": "Nella quotidianità i termini vengono spesso usati come sinonimi, ma giuridicamente sono due cose diverse: le ore supplementari vanno oltre la durata del lavoro contrattuale, il lavoro straordinario oltre la durata massima legale del lavoro. Per l'HR la differenza è importante, perché solo l'indennità per le ore supplementari può essere esclusa per contratto.",
+   "sections": [
+    {
+     "h": "Ore supplementari secondo il CO",
+     "p": "Le ore supplementari sono ore di lavoro oltre la durata del lavoro convenuta per contratto o usuale. I collaboratori devono prestarle nella misura in cui sono necessarie e ragionevolmente esigibili (art. 321c cpv. 1 CO). Sono compensate con tempo libero di uguale durata, se entrambe le parti sono d'accordo, altrimenti con il salario più un supplemento di almeno il 25 per cento (cpv. 2 e 3). Per accordo scritto, CNL o CCL l'indennità può essere regolata diversamente o esclusa del tutto, per esempio per le funzioni di quadro."
+    },
+    {
+     "h": "Lavoro straordinario secondo la legge sul lavoro",
+     "p": "Il lavoro straordinario è il lavoro oltre la durata massima settimanale del lavoro della legge sul lavoro: 45 ore per il personale d'ufficio, gli impiegati tecnici e il personale di vendita delle grandi imprese, 50 ore per gli altri (art. 9 LL). Il lavoro straordinario è ammesso solo eccezionalmente, per esempio in caso di urgenza o di straordinaria mole di lavoro, al massimo due ore al giorno e complessivamente 170 o 140 ore per anno civile (art. 12 LL). È permesso solo di giorno e di sera nei giorni feriali, salvo in casi d'emergenza."
+    },
+    {
+     "h": "Indennità per il lavoro straordinario",
+     "p": "Il lavoro straordinario va indennizzato con un supplemento salariale di almeno il 25 per cento o, con il consenso dei collaboratori, compensato entro un termine adeguato con tempo libero di uguale durata (art. 13 LL). Per il personale d'ufficio, gli impiegati tecnici e il personale di vendita delle grandi imprese il supplemento è dovuto solo per il lavoro straordinario che supera 60 ore nell'anno civile. A differenza delle ore supplementari, l'indennità per il lavoro straordinario non può essere esclusa per contratto. Per i lavoratori con funzioni dirigenziali elevate non vale la legge sul lavoro."
+    },
+    {
+     "h": "Pratica: registrare e gestire",
+     "p": "Chi non registra il lavoro supplementare difficilmente potrà confutarlo in una controversia; i collaboratori devono sì provare le ore supplementari, ma il datore di lavoro deve documentare la durata del lavoro secondo la legge sul lavoro. I saldi dovrebbero essere controllati e ridotti regolarmente. Le clausole contrattuali sulla compensazione delle ore supplementari dovrebbero essere chiare e scritte ed escludere espressamente il lavoro straordinario."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Qual è la differenza tra ore supplementari e lavoro straordinario?",
+     "a": "Le ore supplementari vanno oltre la durata del lavoro contrattuale, il lavoro straordinario oltre la durata massima legale di 45 o 50 ore settimanali."
+    },
+    {
+     "q": "L'indennità per le ore supplementari può essere esclusa?",
+     "a": "Sì, con accordo scritto, CNL o CCL. Per il lavoro straordinario non è possibile; lì valgono imperativamente la compensazione con tempo libero o il supplemento del 25 per cento."
+    },
+    {
+     "q": "Quanto lavoro straordinario è permesso all'anno?",
+     "a": "Al massimo 170 ore con una durata massima di 45 ore settimanali e 140 ore con 50 ore, e di principio non più di due ore al giorno."
+    }
+   ],
+   "_src": "5052eb3ecb57"
   }
  }
 }

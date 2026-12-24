@@ -1360,6 +1360,270 @@
     }
    ],
    "_src": "fa8821961c68"
+  },
+  "transparenzregister": {
+   "title": "Transparency register: who must report and by when",
+   "seo_title": "Swiss transparency register (TJPG): 2027 deadlines",
+   "description": "The transparency register for beneficial owners: who is required to report, the deadlines up to April 2027, the simplified procedure via EasyGov and the fines.",
+   "intro": "Since 1 October 2026, Switzerland has had a central register of beneficial owners. Companies limited by shares, limited liability companies and cooperatives must report who ultimately owns or controls them. Staggered transitional deadlines apply to existing companies.",
+   "sections": [
+    {
+     "h": "Who must report",
+     "p": "Those required to report include in particular companies limited by shares, limited liability companies and cooperatives, as well as foreign companies with certain connections to Switzerland. Associations, foundations, sole proprietorships and partnerships are generally not covered; listed companies are exempt. The register is kept by the Federal Office of Justice and is not public."
+    },
+    {
+     "h": "Who counts as a beneficial owner",
+     "p": "A beneficial owner is anyone who directly or indirectly holds at least 25 percent of the capital or votes or controls the company in another way. Indirect holdings through intermediate companies are traced up to the natural persons. If no one can be identified, the most senior member of the executive body must be reported instead."
+    },
+    {
+     "h": "Deadlines and procedure",
+     "p": "The transitional deadlines for existing companies run in stages from 1 January to 1 April 2027, depending on legal form and audit requirement. If all beneficial owners are already entered in the commercial register, the deadline is 1 October 2028. Reporting is done via EasyGov; there is a simplified procedure for simple structures. Changes must be reported within one month, and intentional breaches can be fined up to CHF 500,000."
+    }
+   ],
+   "faq": [
+    {
+     "q": "By when must an existing limited liability company report?",
+     "a": "It depends on the audit requirement: companies with an ordinary audit by 1 February 2027, the rest by 1 April 2027. If all beneficial owners are entered in the commercial register, the deadline is 1 October 2028."
+    },
+    {
+     "q": "Is the transparency register public?",
+     "a": "No. Only authorities and certain financial intermediaries have access."
+    },
+    {
+     "q": "Who is responsible for reporting?",
+     "a": "The company, represented by its senior management body, i.e. the board of directors or management, even if it delegates the reporting."
+    }
+   ],
+   "_src": "d4029273b64c"
+  },
+  "sozialversicherungen-lohn": {
+   "title": "Social insurance 2027: all the figures for payroll and HR",
+   "short": "Social insurance 2027",
+   "seo_title": "Social insurance 2027: AHV, BVG, unemployment, UVG values",
+   "kicker": "Topic",
+   "description": "The 2027 figures for payroll: AHV/IV/EO and unemployment insurance contributions, UVG maximum insured salary, BVG threshold amounts, coordination deduction, minimum interest rate, pillar 3a and family allowances, compared with 2026.",
+   "intro": "Values in payroll regularly change at the turn of the year. For 2027, AHV pensions rise, and with them the BVG threshold amounts and the pillar 3a maximums, while the BVG minimum interest rate rises to 2 percent. Contribution rates stay the same. Here are all the key figures at a glance, compared with the previous year.",
+   "sections": [
+    {
+     "h": "What changes in 2027",
+     "p": "The Federal Council is raising AHV/IV pensions by around 1.59 percent from 1 January 2027. Because the BVG threshold amounts are linked to the maximum AHV pension, the entry threshold, coordination deduction and upper threshold also rise, as do the pillar 3a maximums. The Federal Council is raising the BVG minimum interest rate from 1.25 to 2 percent. Unchanged are the contribution rates for AHV/IV/EO and unemployment insurance, the maximum insured salary for unemployment and accident insurance, and the minimum amounts of family allowances.",
+     "p2": "Many cantons pay higher family allowances than the federal minimum; the rates of the family compensation fund are decisive. Pension funds may go beyond the BVG minimum; the regulations of your own pension fund are decisive."
+    },
+    {
+     "h": "What to check every year",
+     "p": "Before the turn of the year, it is worth checking AHV/IV/EO contribution rates, BVG threshold amounts and the coordination deduction, maximum pillar 3a contributions, family allowances and cantonal minimum wages. Changes to short-time work, the job registration requirement or third-country quotas also affect HR planning.",
+     "items": [
+      {
+       "t": "Minimum wages 2027",
+       "u": "mindestloehne.html",
+       "d": "Cantons and cities with a minimum wage and the amounts from 1 January 2027."
+      },
+      {
+       "t": "Salary certificate 2026",
+       "u": "lohnausweis.html",
+       "d": "Changes in the guidelines and a checklist for sending in January."
+      },
+      {
+       "t": "Year-end checklist 2027",
+       "u": "jahreswechsel-checkliste-2027.html",
+       "d": "Everything HR, payroll and legal need to do by the end of January."
+      }
+     ]
+    },
+    {
+     "h": "What could come after 2027",
+     "p": "After the rejection of the VAT increase for the 13th AHV pension on 29 November 2026, financing is open; the Federal Council intends to present an overview of options in the first quarter of 2027. For disability insurance, the Federal Council is proposing higher payroll contributions in the consultation, probably from 2030. From 1 July 2027, EO benefits for parents will be aligned. None of this changes 2027 payroll yet."
+    },
+    {
+     "h": "Putting the pay round in context",
+     "p": "For the pay round, the most important reference points are the surveys by the major banks and KOF, the social partners' demands and expected inflation. In addition, equal pay and transparent pay systems are becoming more important, partly because of the EU Pay Transparency Directive."
+    }
+   ],
+   "compare": {
+    "h": "The 2026 and 2027 figures at a glance (CHF)",
+    "cols": [
+     "2026",
+     "2027"
+    ],
+    "rows": [
+     [
+      "AHV/IV/EO contribution rate",
+      "10.6%",
+      "10.6%"
+     ],
+     [
+      "Unemployment insurance rate up to maximum salary",
+      "2.2%",
+      "2.2%"
+     ],
+     [
+      "Maximum insured salary for unemployment and accident insurance per year",
+      "148,200",
+      "148,200"
+     ],
+     [
+      "Minimum AHV pension per month",
+      "1,260",
+      "1,280"
+     ],
+     [
+      "Maximum AHV pension per month",
+      "2,520",
+      "2,560"
+     ],
+     [
+      "BVG entry threshold",
+      "22,680",
+      "23,040"
+     ],
+     [
+      "BVG coordination deduction",
+      "26,460",
+      "26,880"
+     ],
+     [
+      "BVG upper threshold",
+      "90,720",
+      "92,160"
+     ],
+     [
+      "Maximum BVG coordinated salary",
+      "64,260",
+      "65,280"
+     ],
+     [
+      "Minimum BVG coordinated salary",
+      "3,780",
+      "3,840"
+     ],
+     [
+      "BVG minimum interest rate",
+      "1.25%",
+      "2.0%"
+     ],
+     [
+      "Pillar 3a with pension fund",
+      "7,258",
+      "7,373"
+     ],
+     [
+      "Pillar 3a without pension fund",
+      "36,288",
+      "36,864"
+     ],
+     [
+      "Child allowance, federal minimum per month",
+      "215",
+      "215"
+     ],
+     [
+      "Training allowance, federal minimum per month",
+      "268",
+      "268"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Will AHV contributions change in 2027?",
+     "a": "No. The contribution rate for AHV, IV and EO remains at 10.6 percent, borne half by the employer and half by employees. The unemployment insurance contribution also remains at 2.2 percent up to CHF 148,200."
+    },
+    {
+     "q": "What is the BVG coordination deduction in 2027?",
+     "a": "CHF 26,880 (2026: CHF 26,460). The entry threshold rises to CHF 23,040 and the upper threshold to CHF 92,160."
+    },
+    {
+     "q": "What is the BVG minimum interest rate in 2027?",
+     "a": "2 percent. The Federal Council raised it from 1.25 to 2 percent on 4 November 2026."
+    },
+    {
+     "q": "How much can be paid into pillar 3a in 2027?",
+     "a": "With a pension fund, at most CHF 7,373; without a pension fund, at most 20 percent of earned income, up to CHF 36,864."
+    },
+    {
+     "q": "How high are family allowances in 2027?",
+     "a": "The federal minimum remains CHF 215 child allowance and CHF 268 training allowance per month. Many cantons pay more."
+    },
+    {
+     "q": "What is the BVG minimum interest rate for 2026?",
+     "a": "1.25 percent. For 2027, the Federal Council has raised the BVG minimum interest rate to 2 percent. It applies only to mandatory retirement savings; for the extra-mandatory part, each pension fund sets its own rate."
+    }
+   ],
+   "_src": "791d04d95bda"
+  },
+  "probezeit": {
+   "title": "Probation: length, extension and notice",
+   "seo_title": "Probation in Switzerland: length, extension, notice",
+   "description": "How long probation lasts, when it is extended, which notice period applies and why dismissal protection during illness does not yet apply (Art. 335b CO).",
+   "intro": "Probation gives both sides time to test the working relationship. The rules are brief, but in practice they regularly raise questions: about its length, its extension during illness and the notice period.",
+   "sections": [
+    {
+     "h": "Length: one month, at most three",
+     "p": "Without an agreement, the first month of a permanent employment relationship counts as probation (Art. 335b para. 1 CO). By written agreement, standard employment contract or collective labour agreement, it can be extended or shortened, but extended to a maximum of three months (para. 2). It can also be excluded altogether. Fixed-term contracts only have a probation period if one is agreed."
+    },
+    {
+     "h": "Extension for illness, accident and service",
+     "p": "If probation is actually shortened by illness, accident or the fulfilment of a legal obligation not undertaken voluntarily (such as military service), it is extended by the corresponding period (Art. 335b para. 3 CO). The working days missed are decisive; the extension may therefore go beyond three months. Holidays during probation, on the other hand, do not automatically extend it."
+    },
+    {
+     "h": "Notice during probation",
+     "p": "During probation, the employment relationship can be terminated at any time with seven days' notice (Art. 335b para. 1 CO); a different period can be agreed. The notice must be received before probation ends, although the end date can then fall afterwards. Protection periods for illness or accident only apply after probation has ended (Art. 336c CO). However, even a dismissal during probation must not be unfair."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long is probation in Switzerland?",
+     "a": "One month without an agreement. A probation period of up to three months can be agreed in writing."
+    },
+    {
+     "q": "What notice period applies during probation?",
+     "a": "Seven days, unless otherwise agreed. The notice must reach the other party before probation ends."
+    },
+    {
+     "q": "Is probation extended during illness?",
+     "a": "Yes. If work is missed because of illness, accident or a legal obligation, probation is extended by that time."
+    }
+   ],
+   "_src": "426abe479ab2"
+  },
+  "ueberstunden-ueberzeit": {
+   "title": "Overtime and excess hours: the difference, limits and compensation",
+   "seo_title": "Overtime and excess hours in Switzerland: the difference",
+   "description": "Overtime under the CO and excess hours under the Employment Act: when additional work is permitted, which caps apply and how it is compensated with time off or a 25 percent supplement.",
+   "intro": "In everyday language the terms are often used interchangeably, but legally they are two different things: overtime (Überstunden) goes beyond contractual working time, while excess hours (Überzeit) go beyond the statutory maximum working time. The difference matters for HR because only compensation for overtime can be excluded by contract.",
+   "sections": [
+    {
+     "h": "Overtime under the CO",
+     "p": "Overtime means hours worked beyond the contractually agreed or customary working time. Employees must work it insofar as it is necessary and reasonable (Art. 321c para. 1 CO). It is compensated with time off of equal length if both sides agree, otherwise with salary plus a supplement of at least 25 percent (paras. 2 and 3). By written agreement, standard employment contract or CLA, compensation can be regulated differently or excluded altogether, for example for management roles."
+    },
+    {
+     "h": "Excess hours under the Employment Act",
+     "p": "Excess hours are work beyond the weekly maximum working time under the Employment Act: 45 hours for office staff, technical employees and sales staff in large retail businesses, and 50 hours for all others (Art. 9 ArG). Excess hours are only permitted exceptionally, for example in urgent cases or when there is an extraordinary volume of work, up to a maximum of two hours a day and a total of 170 or 140 hours per calendar year (Art. 12 ArG). They are only allowed during the day and evening on working days, except in emergencies."
+    },
+    {
+     "h": "Compensation for excess hours",
+     "p": "Excess hours must be compensated with a pay supplement of at least 25 percent or, with the employee's consent, offset within a reasonable period by time off of equal length (Art. 13 ArG). For office staff, technical employees and sales staff in large retail businesses, the supplement is only due for excess hours exceeding 60 hours in the calendar year. Unlike overtime, compensation for excess hours cannot be excluded by contract. The Employment Act does not apply to senior executives."
+    },
+    {
+     "h": "In practice: record and manage",
+     "p": "If you do not record additional work, you will hardly be able to refute it in a dispute; although employees must prove overtime, the employer must document working time under the Employment Act. Balances should be checked and reduced regularly. Contract clauses on compensation for overtime should be clear and in writing and should expressly exclude excess hours."
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the difference between overtime and excess hours?",
+     "a": "Overtime goes beyond contractual working time, while excess hours go beyond the statutory maximum of 45 or 50 hours a week."
+    },
+    {
+     "q": "Can compensation for overtime be excluded?",
+     "a": "Yes, by written agreement, standard employment contract or CLA. This is not possible for excess hours, where time off in lieu or a 25 percent supplement is mandatory."
+    },
+    {
+     "q": "How many excess hours are permitted per year?",
+     "a": "At most 170 hours with a maximum working week of 45 hours and 140 hours with 50 hours, and in principle no more than two hours a day."
+    }
+   ],
+   "_src": "5052eb3ecb57"
   }
  }
 }
