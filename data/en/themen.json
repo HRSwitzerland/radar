@@ -305,6 +305,440 @@
     }
    ],
    "_src": "1bea3610b6c1"
+  },
+  "lohnausweis": {
+   "title": "Completing the 2026 salary certificate: what HR needs to know in January 2027",
+   "short": "Salary certificate",
+   "seo_title": "Completing the 2026 salary certificate: changes and tips",
+   "description": "Completing the 2026 salary certificate correctly: changes in the guidelines, company car, boxes F and G, expenses, gifts and remarks. With a checklist for HR and payroll.",
+   "intro": "Every employer must issue a salary certificate (Lohnausweis) to all employees, for 2026 usually by the end of January 2027. The guidelines of the Federal Tax Administration and the Swiss Tax Conference, valid from 1 January 2026, are decisive. This page sets out the changes, the most common sources of error and a checklist.",
+   "sections": [
+    {
+     "h": "Who, what and by when",
+     "p": "Every employer issues each employee with a salary certificate on official Form 11, including when someone leaves during the year. It is customary to issue it by the end of January; the requirements of the canton concerned apply. Incorrect or missing information can have tax and criminal law consequences. Employers without payroll software can use the tax authorities' free software for the electronic salary certificate."
+    },
+    {
+     "h": "New in the 2026 guidelines",
+     "items": [
+      {
+       "t": "Mileage rate of 75 centimes",
+       "d": "Applies to commuting with a company car (box F), to the logbook method and to reimbursement of business trips in a private car without declaration (marginal nos. 9, 22, 23 and 52)."
+      },
+      {
+       "t": "Approved expenses regulations",
+       "d": "The wording on approved expenses regulations has been clarified (marginal no. 59)."
+      },
+      {
+       "t": "Benefits from third parties",
+       "d": "Gifts in kind and tickets for events do not have to be declared up to a maximum of CHF 600 a year (marginal no. 72)."
+      }
+     ]
+    },
+    {
+     "h": "Company car",
+     "p": "For private use of a company car, 0.9 percent of the purchase price (excluding VAT, including optional extras) applies per month, with a minimum of CHF 150 a month. The amount goes in item 2.2. In addition, box F is usually ticked, because the employee no longer pays for commuting. Instead of the flat rate, it is also possible to account for private kilometres using a logbook."
+    },
+    {
+     "h": "Box F and box G",
+     "p": "Box F is ticked if the person has no commuting costs, for example because they drive to work in a company car and do not pay at least 75 centimes per kilometre for it, or where shared transport is provided. Box G is ticked for lunch vouchers, subsidised canteen meals and meal allowances for employees who work 40 to 60 percent of their working time away from base. Anyone working away for more than 60 percent instead receives the remark «Lunch paid by employer» in item 15."
+    },
+    {
+     "h": "Expenses (item 13)",
+     "p": "Actual expenses must in principle be declared unless the requirements of the guidelines are met, in which case only box 13.1.1 is ticked. Flat-rate expenses must always be stated with an amount, even if approved expenses regulations exist, and should roughly correspond to actual costs. Approved expenses regulations are approved in the canton of the employer's registered office and noted in item 15. If the employer reimburses costs for an external workplace against receipts, for example in home office, the remark «Expenses for external workplace» applies."
+    },
+    {
+     "h": "Gifts and discounts",
+     "p": "Customary gifts in kind for Christmas, birthdays or similar occasions do not have to be declared up to CHF 600 per calendar year; above that, for 2026 the full amount goes in item 2.3, and from 2027 only the excess. Cash gifts are always salary and go in item 1. Limits also apply to discounts on the company's own products (up to 20 percent and CHF 600 a year). Family allowances are part of salary in item 1."
+    },
+    {
+     "h": "Outlook: 2027 guidelines",
+     "p": "On 14 December 2026, the tax administration published the guidelines and FAQs for salary certificates from tax year 2027. The most important change: if gifts in kind exceed CHF 600 per calendar year, only the excess must be declared in item 2.3, no longer the full amount (marginal no. 72). For AHV purposes, the full value above CHF 600 remains subject to contributions. The private share for company cars (0.9 percent a month), the mileage rate (75 centimes) and lunch vouchers (CHF 180 a month) remain the same. For salary certificates for 2026, the guidelines valid from 1 January 2026 continue to apply."
+    }
+   ],
+   "checklist": [
+    {
+     "h": "Check before sending",
+     "items": [
+      {
+       "t": "Item 1 complete",
+       "d": "Salary including allowances, family allowances and cash gifts."
+      },
+      {
+       "t": "Company car",
+       "d": "0.9 percent of the purchase price per month (at least CHF 150) in item 2.2, and tick box F."
+      },
+      {
+       "t": "Box G",
+       "d": "Tick for lunch vouchers, subsidised canteen meals or meal allowances."
+      },
+      {
+       "t": "Expenses",
+       "d": "Flat-rate expenses with the amount in item 13.2; note approval of the expenses regulations in item 15.",
+       "th": "spesen"
+      },
+      {
+       "t": "Gifts over CHF 600",
+       "d": "For 2026: declare gifts in kind over CHF 600 a year in full in item 2.3. From 2027, only the part above CHF 600."
+      },
+      {
+       "t": "Remarks in item 15",
+       "d": "For example part-time work, days with loss of earnings compensation, employee share schemes or «One of several salary certificates»."
+      },
+      {
+       "t": "Meet the deadlines",
+       "d": "Issue salary certificates usually by the end of January; observe cantonal requirements.",
+       "th": "jahreswechsel-checkliste-2027"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When must the 2026 salary certificate be issued?",
+     "a": "It is customary to issue it by the end of January 2027. The cantons set the precise requirements."
+    },
+    {
+     "q": "What is new on the 2026 salary certificate?",
+     "a": "The mileage rate is now 75 centimes, the rules on approved expenses regulations have been clarified, and gifts in kind from third parties and event tickets do not have to be declared up to CHF 600 a year."
+    },
+    {
+     "q": "How is a company car recorded on the salary certificate?",
+     "a": "At 0.9 percent of the purchase price excluding VAT per month, at least CHF 150, in item 2.2. In addition, box F is usually ticked."
+    },
+    {
+     "q": "Do Christmas gifts have to appear on the salary certificate?",
+     "a": "Customary gifts in kind up to CHF 600 per calendar year do not. If the value is higher, the full amount must be declared for 2026, and from 2027 only the excess. Cash gifts are always salary and go in item 1."
+    },
+    {
+     "q": "Do family allowances go on the salary certificate?",
+     "a": "Yes, they are part of salary in item 1. The amount can also be stated in item 15."
+    }
+   ],
+   "_src": "4ac8312fdee6"
+  },
+  "arbeitsrecht-schweiz": {
+   "title": "Swiss employment law: an overview for employers and HR",
+   "short": "Swiss employment law",
+   "seo_title": "Swiss employment law: overview for employers and HR",
+   "kicker": "Overview",
+   "description": "Employment law in Switzerland at a glance: sources of law, employment contract, pay, working time, illness and dismissal, with calculators, judgments and all topic pages.",
+   "intro": "Compared with neighbouring countries, Swiss employment law is liberal but densely regulated: the Code of Obligations governs the employment contract, the Employment Act governs health protection and working time, and on top of that come collective labour agreements, social insurance and cantonal rules. This page shows where things are regulated and leads to the topic pages, calculators and Federal Supreme Court judgments on HR Radar, organised by the stages of an employment relationship.",
+   "sections": [
+    {
+     "h": "Where employment law is regulated",
+     "p": "The core of private employment law is the provisions on the individual employment contract in the Code of Obligations (Arts. 319–362 CO). As public law, the Employment Act (ArG) and its ordinances regulate health protection, working and rest times and the protection of young people, pregnant women and breastfeeding mothers; it does not apply to all businesses and people, with exceptions including public administrations, agriculture, private households and senior executives (Arts. 2 and 3 ArG). Other important laws include the Gender Equality Act, the Federal Act on Data Protection, the Participation Act and the social insurance acts (AHVG, BVG, UVG, FamZG).",
+     "p2": "Many sectors also have collective labour agreements (CLAs), some declared generally binding, or standard employment contracts (NAV). Some cantons have a minimum wage, and public holidays are regulated at cantonal level."
+    },
+    {
+     "h": "Mandatory law: what the contract cannot change",
+     "p": "Much of contract law can be freely regulated in the employment contract. However, the provisions in Art. 361 CO are absolutely mandatory and may not be changed in favour of or against either party; those in Art. 362 CO are relatively mandatory and may only be departed from in favour of employees, for example continued pay during illness, holidays or protection periods. A CLA takes precedence over the individual employment contract, but deviating agreements in favour of employees remain valid (Art. 357 CO). If a contractual clause breaches mandatory law, only that clause is void; the statutory rule takes its place and the rest of the contract remains valid.",
+     "items": [
+      {
+       "t": "Difference between CLA, NAV and employment contract",
+       "u": "unterschied-gav-nav-arbeitsvertrag.html",
+       "d": "which rule takes precedence when"
+      }
+     ]
+    },
+    {
+     "h": "Hiring and the employment contract",
+     "p": "The employment contract is in principle valid without any particular form, but certain agreements must be in writing, such as a longer probation period, different notice periods or a non-competition clause. The employer must also inform the employee in writing of the main points of the employment relationship (Art. 330b CO).",
+     "items": [
+      {
+       "t": "Employment contract",
+       "u": "arbeitsvertrag.html",
+       "d": "content, form and typical clauses"
+      },
+      {
+       "t": "Probation",
+       "u": "probezeit.html",
+       "d": "length, extension and notice"
+      },
+      {
+       "t": "Fixed-term or permanent",
+       "u": "unterschied-befristet-unbefristet.html",
+       "d": "chain contracts and termination"
+      },
+      {
+       "t": "Employment contract or mandate",
+       "u": "unterschied-arbeitsvertrag-auftrag.html",
+       "d": "the distinction"
+      },
+      {
+       "t": "Bogus self-employment",
+       "u": "scheinselbstaendigkeit.html",
+       "d": "risks with freelancers"
+      },
+      {
+       "t": "Job registration requirement",
+       "u": "stellenmeldepflicht.html",
+       "d": "notifying the RAV"
+      },
+      {
+       "t": "Data protection in employment",
+       "u": "datenschutz-arbeitsverhaeltnis.html",
+       "d": "applications, personnel files, monitoring"
+      },
+      {
+       "t": "Bullying and sexual harassment",
+       "u": "mobbing-sexuelle-belaestigung.html",
+       "d": "duty to protect, investigation and liability"
+      },
+      {
+       "t": "Non-competition clause",
+       "u": "konkurrenzverbot.html",
+       "d": "requirements and limits"
+      }
+     ]
+    },
+    {
+     "h": "Pay and social insurance",
+     "p": "Pay can be freely agreed unless a CLA or cantonal minimum wage applies. Employers must pay women and men the same for work of equal value; from 100 employees, an equal pay analysis is mandatory. Social insurance contributions, which the employer settles, are deducted from pay.",
+     "items": [
+      {
+       "t": "Social insurance and 2027 values",
+       "u": "sozialversicherungen-lohn.html",
+       "d": "AHV, unemployment insurance, BVG, UVG"
+      },
+      {
+       "t": "Minimum wages",
+       "u": "mindestloehne.html",
+       "d": "cantons and amounts"
+      },
+      {
+       "t": "13th month's salary and bonus",
+       "u": "dreizehnter-monatslohn-bonus.html",
+       "d": "salary component or discretionary bonus"
+      },
+      {
+       "t": "Equal pay",
+       "u": "lohngleichheit.html",
+       "d": "analysis and obligations"
+      },
+      {
+       "t": "Withholding tax",
+       "u": "quellensteuer.html",
+       "d": "deduction and settlement"
+      },
+      {
+       "t": "Expenses",
+       "u": "spesen.html",
+       "d": "reimbursement and regulations"
+      },
+      {
+       "t": "Salary certificate",
+       "u": "lohnausweis.html",
+       "d": "completing it and changes"
+      },
+      {
+       "t": "Gross-to-net calculator",
+       "u": "../rechner/brutto-netto.html",
+       "d": "calculate deductions"
+      }
+     ]
+    },
+    {
+     "h": "Working time, holidays and family",
+     "p": "The Employment Act limits maximum weekly working time to 45 or 50 hours, depending on the business, and prescribes rest periods. Under the CO, overtime beyond contractual working time must be compensated with time off or paid with a supplement, unless otherwise agreed in writing. Holiday entitlement is at least four weeks a year, or five weeks up to the age of 20 (Art. 329a CO).",
+     "items": [
+      {
+       "t": "Overtime and excess hours",
+       "u": "ueberstunden-ueberzeit.html",
+       "d": "compensation and supplement"
+      },
+      {
+       "t": "Working time recording",
+       "u": "arbeitszeiterfassung.html",
+       "d": "obligation and exceptions"
+      },
+      {
+       "t": "Holidays",
+       "u": "ferien.html",
+       "d": "entitlement, reduction, payment"
+      },
+      {
+       "t": "Home office",
+       "u": "homeoffice.html",
+       "d": "rules and costs"
+      },
+      {
+       "t": "Maternity and paternity",
+       "u": "mutterschaft-vaterschaft.html",
+       "d": "leave and protection against dismissal"
+      },
+      {
+       "t": "Holiday calculator",
+       "u": "../rechner/ferien.html",
+       "d": "calculate entitlement"
+      }
+     ]
+    },
+    {
+     "h": "Illness and accident",
+     "p": "In the case of incapacity for work through no fault of the employee, the employer must continue to pay salary for a limited time; the duration is based on the court scales (Basel, Bern, Zurich scale), unless an equivalent daily sickness allowance insurance is in place (Art. 324a CO). For accidents, mandatory accident insurance pays a daily allowance of 80 percent of insured earnings from the third day after the day of the accident (Arts. 16 and 17 UVG).",
+     "items": [
+      {
+       "t": "Continued pay during illness",
+       "u": "lohnfortzahlung-krankheit.html",
+       "d": "scales and daily allowance solution"
+      },
+      {
+       "t": "Daily sickness allowance insurance",
+       "u": "krankentaggeldversicherung.html",
+       "d": "waiting period and benefits"
+      },
+      {
+       "t": "Medical certificate",
+       "u": "arztzeugnis.html",
+       "d": "from when, doubts, medical examiner"
+      },
+      {
+       "t": "Accident and UVG",
+       "u": "unfall-uvg.html",
+       "d": "occupational and non-occupational accidents"
+      },
+      {
+       "t": "Illness or accident",
+       "u": "unterschied-krankheit-unfall.html",
+       "d": "the difference"
+      },
+      {
+       "t": "Continued pay calculator",
+       "u": "../rechner/lohnfortzahlung.html",
+       "d": "calculate duration by scale"
+      }
+     ]
+    },
+    {
+     "h": "Dismissal and leaving",
+     "p": "Either party may give ordinary notice to end a permanent employment relationship, without any particular reason. After probation, notice periods of one, two or three months apply, depending on the year of service (Art. 335c CO). Limits are set by protection periods during illness, accident, pregnancy and military service (Art. 336c CO) and by the prohibition of unfair dismissal (Art. 336 CO). Summary dismissal is only permitted for good cause (Art. 337 CO).",
+     "items": [
+      {
+       "t": "Dismissal and notice periods",
+       "u": "kuendigung.html",
+       "d": "periods, form, reasons"
+      },
+      {
+       "t": "Protection periods",
+       "u": "sperrfristen.html",
+       "d": "dismissal protection during illness"
+      },
+      {
+       "t": "Unfair dismissal",
+       "u": "missbraeuchliche-kuendigung.html",
+       "d": "grounds and compensation"
+      },
+      {
+       "t": "Summary dismissal",
+       "u": "fristlose-kuendigung.html",
+       "d": "good cause and consequences"
+      },
+      {
+       "t": "Dismissal of older employees",
+       "u": "kuendigung-aeltere-mitarbeitende.html",
+       "d": "increased duty of care"
+      },
+      {
+       "t": "Dismissal with an offer of new terms",
+       "u": "aenderungskuendigung.html",
+       "d": "changing the contract"
+      },
+      {
+       "t": "Termination agreement",
+       "u": "aufhebungsvertrag.html",
+       "d": "termination by mutual consent"
+      },
+      {
+       "t": "Garden leave",
+       "u": "freistellung.html",
+       "d": "pay, holidays, overtime"
+      },
+      {
+       "t": "Mass redundancies",
+       "u": "massenentlassung.html",
+       "d": "consultation and notification"
+      },
+      {
+       "t": "Dismissal meeting",
+       "u": "kuendigungsgespraech.html",
+       "d": "procedure and guide"
+      },
+      {
+       "t": "Employment reference",
+       "u": "arbeitszeugnis.html",
+       "d": "content and wording"
+      },
+      {
+       "t": "Notice calculator",
+       "u": "../rechner/kuendigung.html",
+       "d": "notice date and protection period"
+      }
+     ]
+    },
+    {
+     "h": "Case law and changes",
+     "p": "Many employment law questions are answered not by statute but by the case law of the Federal Supreme Court. HR Radar continuously summarises new judgments and shows which legislative changes enter into force and when.",
+     "items": [
+      {
+       "t": "Federal Supreme Court judgments on employment law",
+       "u": "../urteile/index.html",
+       "d": "new judgments, organised by month"
+      },
+      {
+       "t": "Leading cases",
+       "u": "../leitentscheide.html",
+       "d": "the most important BGE decisions for HR"
+      },
+      {
+       "t": "Employment law news",
+       "u": "../rubrik/arbeitsrecht.html",
+       "d": "all articles in the section"
+      },
+      {
+       "t": "What is changing",
+       "u": "../aenderungen.html",
+       "d": "entry into force and deadlines"
+      },
+      {
+       "t": "Year-end checklist 2027",
+       "u": "jahreswechsel-checkliste-2027.html",
+       "d": "what HR needs to do now"
+      },
+      {
+       "t": "Practical questions",
+       "u": "../praxis/index.html",
+       "d": "short answers to common questions"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Where is employment law regulated in Switzerland?",
+     "a": "Mainly in the Code of Obligations (individual employment contract, Arts. 319–362 CO) and in the Employment Act and its ordinances. In addition, there are the Gender Equality Act, the Data Protection Act, the social insurance acts, collective and standard employment contracts and cantonal rules, for example on minimum wages and public holidays."
+    },
+    {
+     "q": "Does the Employment Act apply to all employees?",
+     "a": "No. Exceptions include public administrations, agricultural businesses and private households, and people such as senior executives (Arts. 2 and 3 ArG). The Code of Obligations, by contrast, applies to all private-law employment relationships."
+    },
+    {
+     "q": "What notice periods apply?",
+     "a": "Seven days during probation. Thereafter, one month in the first year of service, two months from the second to the ninth year and three months from the tenth year, in each case to the end of a month (Arts. 335b and 335c CO). The contract, a standard employment contract or a CLA may provide for other periods."
+    },
+    {
+     "q": "What is the minimum holiday entitlement?",
+     "a": "At least four weeks per year of service, or five weeks up to the age of 20 (Art. 329a CO). CLAs and employment contracts often provide for more, for example from a certain age."
+    },
+    {
+     "q": "Is there a statutory minimum wage in Switzerland?",
+     "a": "Not at national level. Some cantons have introduced a cantonal minimum wage, such as Neuchâtel, Jura, Ticino, Geneva and Basel-Stadt. In addition, minimum wages from collective labour agreements declared generally binding apply."
+    },
+    {
+     "q": "What happens if the employment contract breaches mandatory law?",
+     "a": "Only the clause concerned is invalid. The statutory rule takes its place and the rest of the contract remains in force. Relatively mandatory provisions (Art. 362 CO) may only be departed from in favour of employees."
+    }
+   ],
+   "_src": "b90f96b9d948"
   }
  }
 }

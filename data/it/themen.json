@@ -305,6 +305,440 @@
     }
    ],
    "_src": "1bea3610b6c1"
+  },
+  "lohnausweis": {
+   "title": "Compilare il certificato di salario 2026: che cosa deve considerare l'HR a gennaio 2027",
+   "short": "Certificato di salario",
+   "seo_title": "Compilare il certificato di salario 2026: novità e consigli",
+   "description": "Compilare correttamente il certificato di salario 2026: novità delle direttive, auto aziendale, campi F e G, spese, regali e osservazioni. Con checklist per HR e contabilità salariale.",
+   "intro": "Ogni datore di lavoro deve rilasciare a tutti i collaboratori un certificato di salario, per l'anno 2026 di solito entro fine gennaio 2027. Determinanti sono le direttive dell'Amministrazione federale delle contribuzioni e della Conferenza svizzera delle imposte, valide dal 1° gennaio 2026. Qui si trovano le novità, le fonti d'errore più frequenti e una checklist.",
+   "sections": [
+    {
+     "h": "Chi, che cosa, entro quando",
+     "p": "Ogni datore di lavoro rilascia a ogni lavoratore un certificato di salario sul modulo ufficiale 11, anche in caso di uscita nel corso dell'anno. È usuale la consegna entro fine gennaio; determinanti sono le prescrizioni del rispettivo Cantone. Indicazioni errate o mancanti possono avere conseguenze fiscali e penali. Chi non dispone di un software salariale può usare il software gratuito delle autorità fiscali per il certificato di salario elettronico."
+    },
+    {
+     "h": "Novità nelle direttive 2026",
+     "items": [
+      {
+       "t": "Tariffa chilometrica di 75 centesimi",
+       "d": "Vale per il tragitto casa-lavoro con l'auto aziendale (campo F), per il metodo del registro di bordo e per il rimborso dei viaggi di lavoro con l'auto privata senza dichiarazione (n. marg. 9, 22, 23 e 52)."
+      },
+      {
+       "t": "Regolamento spese approvato",
+       "d": "La formulazione sui regolamenti spese approvati è stata precisata (n. marg. 59)."
+      },
+      {
+       "t": "Prestazioni di terzi",
+       "d": "I regali in natura e i biglietti d'ingresso per manifestazioni non devono essere dichiarati fino a un massimo di CHF 600 all'anno (n. marg. 72)."
+      }
+     ]
+    },
+    {
+     "h": "Auto aziendale",
+     "p": "Per l'uso privato dell'auto aziendale vale per ogni mese lo 0,9 per cento del prezzo d'acquisto (senza IVA, inclusi gli accessori speciali), almeno CHF 150 al mese. L'importo va alla cifra 2.2. Inoltre di regola si barra il campo F, perché il tragitto casa-lavoro non è più pagato personalmente. Invece del forfait è possibile anche il conteggio tramite un registro di bordo con i chilometri privati."
+    },
+    {
+     "h": "Campo F e campo G",
+     "p": "Il campo F va barrato se la persona non ha costi per il tragitto casa-lavoro, per esempio perché va al lavoro con l'auto aziendale e non paga almeno 75 centesimi al chilometro, o in caso di trasporto collettivo. Il campo G va barrato in caso di buoni pasto, di vitto in mensa a prezzo ridotto e di contributi per i pasti a collaboratori che lavorano dal 40 al 60 per cento del loro tempo di lavoro all'esterno. Chi lavora fuori sede per più del 60 per cento riceve invece l'indicazione «Pranzo pagato dal datore di lavoro» alla cifra 15."
+    },
+    {
+     "h": "Spese (cifra 13)",
+     "p": "Le spese effettive vanno di principio dichiarate, a meno che non siano adempiuti i presupposti delle direttive; allora si barra solo la casella 13.1.1. Le spese forfettarie vanno sempre indicate con l'importo, anche se esiste un regolamento spese approvato, e devono corrispondere approssimativamente ai costi effettivi. Un regolamento spese approvato è approvato nel Cantone della sede del datore di lavoro e menzionato alla cifra 15. Se il datore di lavoro rimborsa dietro giustificativo costi per un posto di lavoro esterno, per esempio in telelavoro, vale l'indicazione «Spese per posto di lavoro esterno»."
+    },
+    {
+     "h": "Regali e agevolazioni",
+     "p": "I consueti regali in natura per Natale, compleanno o occasioni simili non devono essere dichiarati fino a CHF 600 per anno civile; oltre tale importo, per il 2026 l'intero importo va alla cifra 2.3, dal 2027 solo la parte eccedente. I regali in denaro sono sempre salario e vanno alla cifra 1. Anche per gli sconti sui propri prodotti valgono dei limiti (fino al 20 per cento e CHF 600 all'anno). Gli assegni familiari sono parte del salario alla cifra 1."
+    },
+    {
+     "h": "Prospettiva: direttive 2027",
+     "p": "Il 14 dicembre 2026 l'Amministrazione delle contribuzioni ha pubblicato le direttive e le FAQ per i certificati di salario dall'anno fiscale 2027. La modifica principale: se i regali in natura superano CHF 600 per anno civile, va dichiarata alla cifra 2.3 solo la parte eccedente, non più l'intero importo (n. marg. 72). Per l'AVS oltre CHF 600 resta soggetto a contribuzione l'intero valore. Quota privata dell'auto aziendale (0,9 per cento al mese), tariffa chilometrica (75 centesimi) e buoni pasto (CHF 180 al mese) restano invariati. Per i certificati di salario dell'anno 2026 continuano a valere le direttive valide dal 1° gennaio 2026."
+    }
+   ],
+   "checklist": [
+    {
+     "h": "Da verificare prima dell'invio",
+     "items": [
+      {
+       "t": "Cifra 1 completa",
+       "d": "Salario incl. indennità, assegni familiari e regali in denaro."
+      },
+      {
+       "t": "Auto aziendale",
+       "d": "0,9 per cento del prezzo d'acquisto al mese (almeno CHF 150) alla cifra 2.2 e barrare il campo F."
+      },
+      {
+       "t": "Campo G",
+       "d": "Barrare in caso di buoni pasto, mensa a prezzo ridotto o contributi per i pasti."
+      },
+      {
+       "t": "Spese",
+       "d": "Spese forfettarie con importo alla cifra 13.2; menzionare l'approvazione del regolamento spese alla cifra 15.",
+       "th": "spesen"
+      },
+      {
+       "t": "Regali oltre CHF 600",
+       "d": "Per il 2026: dichiarare integralmente alla cifra 2.3 i regali in natura oltre CHF 600 all'anno. Dal 2027 solo la parte oltre CHF 600."
+      },
+      {
+       "t": "Osservazioni alla cifra 15",
+       "d": "Per esempio tempo parziale, giorni con indennità di perdita di guadagno, partecipazioni dei collaboratori o «Uno di più certificati di salario»."
+      },
+      {
+       "t": "Rispettare i termini",
+       "d": "Consegnare i certificati di salario di solito entro fine gennaio; rispettare le prescrizioni cantonali.",
+       "th": "jahreswechsel-checkliste-2027"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Entro quando va consegnato il certificato di salario 2026?",
+     "a": "È usuale la consegna entro fine gennaio 2027. Le prescrizioni precise le stabiliscono i Cantoni."
+    },
+    {
+     "q": "Che cosa c'è di nuovo nel certificato di salario 2026?",
+     "a": "La tariffa chilometrica è ora di 75 centesimi, le regole sul regolamento spese approvato sono state precisate, e i regali in natura di terzi nonché i biglietti d'ingresso non devono essere dichiarati fino a CHF 600 all'anno."
+    },
+    {
+     "q": "Come si registra l'auto aziendale nel certificato di salario?",
+     "a": "Con lo 0,9 per cento del prezzo d'acquisto senza IVA al mese, almeno CHF 150, alla cifra 2.2. Inoltre di regola si barra il campo F."
+    },
+    {
+     "q": "I regali di Natale devono figurare nel certificato di salario?",
+     "a": "I consueti regali in natura fino a CHF 600 per anno civile no. Se il valore è superiore, per il 2026 va dichiarato l'intero importo, dal 2027 solo la parte eccedente. I regali in denaro sono sempre salario e vanno alla cifra 1."
+    },
+    {
+     "q": "Gli assegni familiari vanno nel certificato di salario?",
+     "a": "Sì, sono parte del salario alla cifra 1. L'importo può essere indicato in aggiunta alla cifra 15."
+    }
+   ],
+   "_src": "4ac8312fdee6"
+  },
+  "arbeitsrecht-schweiz": {
+   "title": "Diritto del lavoro in Svizzera: la panoramica per datori di lavoro e HR",
+   "short": "Diritto del lavoro svizzero",
+   "seo_title": "Diritto del lavoro in Svizzera: panoramica per datori di lavoro e HR",
+   "kicker": "Panoramica",
+   "description": "Il diritto del lavoro in Svizzera in breve: fonti giuridiche, contratto di lavoro, salario, durata del lavoro, malattia e licenziamento, con calcolatori, sentenze e tutte le pagine tematiche.",
+   "intro": "Il diritto del lavoro svizzero è liberale rispetto ai Paesi vicini, ma regolato in modo fitto: il Codice delle obbligazioni disciplina il contratto di lavoro, la legge sul lavoro la protezione della salute e la durata del lavoro, a cui si aggiungono contratti collettivi di lavoro, assicurazioni sociali e prescrizioni cantonali. Questa pagina mostra dove è regolato che cosa e conduce alle pagine tematiche, ai calcolatori e alle sentenze del Tribunale federale su HR Radar, ordinati secondo le fasi di un rapporto di lavoro.",
+   "sections": [
+    {
+     "h": "Dove è regolato il diritto del lavoro",
+     "p": "Il nucleo del diritto privato del lavoro sono le disposizioni sul contratto individuale di lavoro nel Codice delle obbligazioni (art. 319–362 CO). La legge sul lavoro (LL) e le sue ordinanze disciplinano come diritto pubblico la protezione della salute, la durata del lavoro e del riposo nonché la protezione dei giovani, delle donne incinte e delle madri che allattano; non si applica a tutte le aziende e persone, ne sono escluse per esempio le amministrazioni pubbliche, l'agricoltura, le economie domestiche private e i lavoratori con funzioni dirigenziali elevate (art. 2 e 3 LL). Altre leggi importanti sono la legge sulla parità dei sessi, la legge sulla protezione dei dati, la legge sulla partecipazione e le leggi sulle assicurazioni sociali (LAVS, LPP, LAINF, LAFam).",
+     "p2": "Molti settori hanno inoltre contratti collettivi di lavoro (CCL), in parte dichiarati di obbligatorietà generale, o contratti normali di lavoro (CNL). Alcuni Cantoni prevedono un salario minimo, e i giorni festivi sono regolati a livello cantonale."
+    },
+    {
+     "h": "Diritto imperativo: che cosa il contratto non può modificare",
+     "p": "Gran parte del diritto contrattuale può essere regolata liberamente nel contratto di lavoro. Le disposizioni dell'art. 361 CO sono però assolutamente imperative e non possono essere modificate né a favore né a sfavore di una parte; quelle dell'art. 362 CO sono relativamente imperative e possono derogare solo a favore dei lavoratori, per esempio continuazione del pagamento del salario in caso di malattia, vacanze o periodi di protezione. Un CCL prevale sul contratto individuale di lavoro, ma gli accordi divergenti a favore dei lavoratori restano validi (art. 357 CO). Se una clausola contrattuale viola il diritto imperativo, è nulla solo questa clausola; al suo posto subentra la regola legale, il resto del contratto rimane valido.",
+     "items": [
+      {
+       "t": "Differenza tra CCL, CNL e contratto di lavoro",
+       "u": "unterschied-gav-nav-arbeitsvertrag.html",
+       "d": "quale regola prevale e quando"
+      }
+     ]
+    },
+    {
+     "h": "Assunzione e contratto di lavoro",
+     "p": "Il contratto di lavoro è di principio valido senza forma particolare, ma singoli accordi richiedono la forma scritta, per esempio un periodo di prova più lungo, termini di disdetta divergenti o un divieto di concorrenza. Il datore di lavoro deve inoltre informare per iscritto sui punti principali del rapporto di lavoro (art. 330b CO).",
+     "items": [
+      {
+       "t": "Contratto di lavoro",
+       "u": "arbeitsvertrag.html",
+       "d": "contenuto, forma e clausole tipiche"
+      },
+      {
+       "t": "Periodo di prova",
+       "u": "probezeit.html",
+       "d": "durata, prolungamento e disdetta"
+      },
+      {
+       "t": "Di durata determinata o indeterminata",
+       "u": "unterschied-befristet-unbefristet.html",
+       "d": "contratti a catena e disdetta"
+      },
+      {
+       "t": "Contratto di lavoro o mandato",
+       "u": "unterschied-arbeitsvertrag-auftrag.html",
+       "d": "delimitazione"
+      },
+      {
+       "t": "Falsa indipendenza",
+       "u": "scheinselbstaendigkeit.html",
+       "d": "rischi con i freelance"
+      },
+      {
+       "t": "Obbligo di annunciare i posti vacanti",
+       "u": "stellenmeldepflicht.html",
+       "d": "annuncio all'URC"
+      },
+      {
+       "t": "Protezione dei dati nel rapporto di lavoro",
+       "u": "datenschutz-arbeitsverhaeltnis.html",
+       "d": "candidatura, dossier del personale, sorveglianza"
+      },
+      {
+       "t": "Mobbing e molestie sessuali",
+       "u": "mobbing-sexuelle-belaestigung.html",
+       "d": "dovere di protezione, accertamento e responsabilità"
+      },
+      {
+       "t": "Divieto di concorrenza",
+       "u": "konkurrenzverbot.html",
+       "d": "presupposti e limiti"
+      }
+     ]
+    },
+    {
+     "h": "Salario e assicurazioni sociali",
+     "p": "Il salario è liberamente convenibile, finché non vale un CCL o un salario minimo cantonale. I datori di lavoro devono pagare a donne e uomini lo stesso salario per un lavoro di pari valore; da 100 collaboratori un'analisi della parità salariale è obbligatoria. Dal salario vengono dedotti i contributi alle assicurazioni sociali, che il datore di lavoro conteggia.",
+     "items": [
+      {
+       "t": "Assicurazioni sociali e valori 2027",
+       "u": "sozialversicherungen-lohn.html",
+       "d": "AVS, AD, LPP, LAINF"
+      },
+      {
+       "t": "Salari minimi",
+       "u": "mindestloehne.html",
+       "d": "Cantoni e importi"
+      },
+      {
+       "t": "13a mensilità e bonus",
+       "u": "dreizehnter-monatslohn-bonus.html",
+       "d": "componente del salario o gratifica"
+      },
+      {
+       "t": "Parità salariale",
+       "u": "lohngleichheit.html",
+       "d": "analisi e obblighi"
+      },
+      {
+       "t": "Imposta alla fonte",
+       "u": "quellensteuer.html",
+       "d": "trattenuta e conteggio"
+      },
+      {
+       "t": "Spese",
+       "u": "spesen.html",
+       "d": "rimborso e regolamento"
+      },
+      {
+       "t": "Certificato di salario",
+       "u": "lohnausweis.html",
+       "d": "compilazione e novità"
+      },
+      {
+       "t": "Calcolatore lordo-netto",
+       "u": "../rechner/brutto-netto.html",
+       "d": "calcolare le deduzioni"
+      }
+     ]
+    },
+    {
+     "h": "Durata del lavoro, vacanze e famiglia",
+     "p": "La legge sul lavoro limita la durata massima settimanale del lavoro a 45 o 50 ore, a seconda dell'azienda, e prescrive tempi di riposo. Le ore supplementari oltre la durata contrattuale del lavoro vanno secondo il CO compensate o pagate con un supplemento, salvo diverso accordo scritto. Il diritto alle vacanze è di almeno quattro settimane all'anno, fino ai 20 anni compiuti cinque settimane (art. 329a CO).",
+     "items": [
+      {
+       "t": "Ore supplementari e lavoro straordinario",
+       "u": "ueberstunden-ueberzeit.html",
+       "d": "compensazione e supplemento"
+      },
+      {
+       "t": "Registrazione della durata del lavoro",
+       "u": "arbeitszeiterfassung.html",
+       "d": "obbligo ed eccezioni"
+      },
+      {
+       "t": "Vacanze",
+       "u": "ferien.html",
+       "d": "diritto, riduzione, pagamento"
+      },
+      {
+       "t": "Telelavoro",
+       "u": "homeoffice.html",
+       "d": "regole e costi"
+      },
+      {
+       "t": "Maternità e paternità",
+       "u": "mutterschaft-vaterschaft.html",
+       "d": "congedo e protezione dal licenziamento"
+      },
+      {
+       "t": "Calcolatore delle vacanze",
+       "u": "../rechner/ferien.html",
+       "d": "calcolare il diritto"
+      }
+     ]
+    },
+    {
+     "h": "Malattia e infortunio",
+     "p": "In caso di incapacità al lavoro non colpevole il datore di lavoro deve continuare a pagare il salario per un tempo limitato; la durata si basa sulle scale giudiziarie (scala basilese, bernese, zurighese), se non esiste un'assicurazione d'indennità giornaliera di malattia equivalente (art. 324a CO). In caso di infortunio l'assicurazione obbligatoria contro gli infortuni paga dal terzo giorno dopo quello dell'infortunio un'indennità giornaliera dell'80 per cento del guadagno assicurato (art. 16 e 17 LAINF).",
+     "items": [
+      {
+       "t": "Continuazione del pagamento del salario in caso di malattia",
+       "u": "lohnfortzahlung-krankheit.html",
+       "d": "scale e soluzione con indennità giornaliera"
+      },
+      {
+       "t": "Assicurazione d'indennità giornaliera di malattia",
+       "u": "krankentaggeldversicherung.html",
+       "d": "termine d'attesa e prestazioni"
+      },
+      {
+       "t": "Certificato medico",
+       "u": "arztzeugnis.html",
+       "d": "da quando, dubbi, medico di fiducia"
+      },
+      {
+       "t": "Infortunio e LAINF",
+       "u": "unfall-uvg.html",
+       "d": "infortunio professionale e non professionale"
+      },
+      {
+       "t": "Malattia o infortunio",
+       "u": "unterschied-krankheit-unfall.html",
+       "d": "la differenza"
+      },
+      {
+       "t": "Calcolatore della continuazione del salario",
+       "u": "../rechner/lohnfortzahlung.html",
+       "d": "calcolare la durata secondo la scala"
+      }
+     ]
+    },
+    {
+     "h": "Licenziamento e uscita",
+     "p": "I rapporti di lavoro di durata indeterminata possono essere disdetti in via ordinaria da entrambe le parti, senza un motivo particolare. Dopo il periodo di prova valgono termini di uno, due o tre mesi a seconda dell'anno di servizio (art. 335c CO). Pongono limiti i periodi di protezione in caso di malattia, infortunio, gravidanza e servizio militare (art. 336c CO) e il divieto di licenziamento abusivo (art. 336 CO). Un licenziamento immediato è ammesso solo per motivi gravi (art. 337 CO).",
+     "items": [
+      {
+       "t": "Licenziamento e termini di disdetta",
+       "u": "kuendigung.html",
+       "d": "termini, forma, motivazione"
+      },
+      {
+       "t": "Periodi di protezione",
+       "u": "sperrfristen.html",
+       "d": "protezione dal licenziamento in caso di malattia"
+      },
+      {
+       "t": "Licenziamento abusivo",
+       "u": "missbraeuchliche-kuendigung.html",
+       "d": "motivi e indennità"
+      },
+      {
+       "t": "Licenziamento immediato",
+       "u": "fristlose-kuendigung.html",
+       "d": "motivo grave e conseguenze"
+      },
+      {
+       "t": "Licenziamento di collaboratori anziani",
+       "u": "kuendigung-aeltere-mitarbeitende.html",
+       "d": "dovere di assistenza accresciuto"
+      },
+      {
+       "t": "Disdetta con riserva di modifica",
+       "u": "aenderungskuendigung.html",
+       "d": "adeguare il contratto"
+      },
+      {
+       "t": "Accordo di risoluzione",
+       "u": "aufhebungsvertrag.html",
+       "d": "scioglimento consensuale"
+      },
+      {
+       "t": "Esonero dal lavoro",
+       "u": "freistellung.html",
+       "d": "salario, vacanze, ore supplementari"
+      },
+      {
+       "t": "Licenziamento collettivo",
+       "u": "massenentlassung.html",
+       "d": "consultazione e notifica"
+      },
+      {
+       "t": "Colloquio di licenziamento",
+       "u": "kuendigungsgespraech.html",
+       "d": "svolgimento e guida"
+      },
+      {
+       "t": "Certificato di lavoro",
+       "u": "arbeitszeugnis.html",
+       "d": "contenuto e formulazioni"
+      },
+      {
+       "t": "Calcolatore della disdetta",
+       "u": "../rechner/kuendigung.html",
+       "d": "termine di disdetta e periodo di protezione"
+      }
+     ]
+    },
+    {
+     "h": "Giurisprudenza e novità",
+     "p": "A molte questioni del diritto del lavoro non risponde la legge, ma la giurisprudenza del Tribunale federale. HR Radar riassume costantemente le nuove sentenze e mostra quali modifiche di legge entrano in vigore e quando.",
+     "items": [
+      {
+       "t": "Sentenze del Tribunale federale sul diritto del lavoro",
+       "u": "../urteile/index.html",
+       "d": "nuove sentenze, ordinate per mese"
+      },
+      {
+       "t": "Sentenze di principio",
+       "u": "../leitentscheide.html",
+       "d": "le DTF più importanti per l'HR"
+      },
+      {
+       "t": "Notizie sul diritto del lavoro",
+       "u": "../rubrik/arbeitsrecht.html",
+       "d": "tutti gli articoli della rubrica"
+      },
+      {
+       "t": "Che cosa cambia",
+       "u": "../aenderungen.html",
+       "d": "entrate in vigore e termini"
+      },
+      {
+       "t": "Checklist del cambio d'anno 2027",
+       "u": "jahreswechsel-checkliste-2027.html",
+       "d": "che cosa deve sbrigare ora l'HR"
+      },
+      {
+       "t": "Domande pratiche",
+       "u": "../praxis/index.html",
+       "d": "risposte brevi a domande frequenti"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Dove è regolato il diritto del lavoro in Svizzera?",
+     "a": "Principalmente nel Codice delle obbligazioni (contratto individuale di lavoro, art. 319–362 CO) e nella legge sul lavoro con le sue ordinanze. A ciò si aggiungono la legge sulla parità dei sessi, la legge sulla protezione dei dati, le leggi sulle assicurazioni sociali, i contratti collettivi e normali di lavoro nonché regole cantonali, per esempio su salari minimi e giorni festivi."
+    },
+    {
+     "q": "La legge sul lavoro vale per tutti i lavoratori?",
+     "a": "No. Sono esclusi tra l'altro le amministrazioni pubbliche, le aziende agricole e le economie domestiche private nonché persone come i lavoratori con funzioni dirigenziali elevate (art. 2 e 3 LL). Il Codice delle obbligazioni vale invece per tutti i rapporti di lavoro di diritto privato."
+    },
+    {
+     "q": "Quali termini di disdetta valgono?",
+     "a": "Nel periodo di prova sette giorni. In seguito nel primo anno di servizio un mese, dal secondo al nono anno due mesi e dal decimo anno di servizio tre mesi, ciascuno per la fine di un mese (art. 335b e 335c CO). Contratto, CNL o CCL possono prevedere altri termini."
+    },
+    {
+     "q": "Quante vacanze hanno almeno i lavoratori?",
+     "a": "Almeno quattro settimane per anno di servizio, fino ai 20 anni compiuti cinque settimane (art. 329a CO). CCL e contratti di lavoro prevedono spesso di più, per esempio a partire da una certa età."
+    },
+    {
+     "q": "In Svizzera c'è un salario minimo legale?",
+     "a": "Non a livello nazionale. Alcuni Cantoni hanno introdotto un salario minimo cantonale, per esempio Neuchâtel, Giura, Ticino, Ginevra e Basilea Città. Inoltre valgono salari minimi da contratti collettivi di lavoro dichiarati di obbligatorietà generale."
+    },
+    {
+     "q": "Che cosa vale se il contratto di lavoro viola il diritto imperativo?",
+     "a": "Solo la clausola interessata è invalida. Al suo posto subentra la regolamentazione legale, il resto del contratto rimane in essere. Dalle disposizioni relativamente imperative (art. 362 CO) si può derogare solo a favore dei lavoratori."
+    }
+   ],
+   "_src": "b90f96b9d948"
   }
  }
 }
