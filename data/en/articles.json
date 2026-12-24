@@ -92,6 +92,397 @@
     }
    ],
    "_src": "a6487402204f"
+  },
+  "4a-4-2026-datenschutz-auskunftsrecht-firmen-einpersonen-gmbh": {
+   "title": "FSC 4A_4/2026: no FADP right of access for companies – not even via the owner of a one-person limited company",
+   "seo_title": "FSC 4A_4/2026: no FADP right of access for companies",
+   "teaser": "Since the new Data Protection Act, the FADP only protects natural persons. In a ruling earmarked for publication, the Federal Supreme Court draws clear conclusions: a limited company cannot request information about its data, and its managing director cannot take a detour via his own right of access.",
+   "summary": "In ruling 4A_4/2026 of 17 November 2026, earmarked for publication in the official reports, the Federal Supreme Court dismissed a right-of-access claim brought by a Geneva limited company and its managing director against a joint committee. Under the FADP in force since 1 September 2023, legal entities no longer have a right of access; the new law also applies to proceedings in which no first-instance decision had been issued when it entered into force (Art. 70 FADP). The managing director and sole owner only receives his own personal data, not the company's data, even in a one-person limited company.",
+   "takeaways": [
+    "Only answer access requests under Art. 25 FADP from natural persons; for requests from a company, check whether there is another basis, such as a contract or ongoing proceedings.",
+    "If a person makes the request as an officer or owner, only release their own personal data, not data about the company or third parties such as employees.",
+    "Record internally how the data were split in the access process: which data concern the person and which do not; this makes it easier to justify the response if a claim is brought.",
+    "Companies that want to know what an authority has stored about them should consider inspection of files or the Freedom of Information Act; the FADP no longer helps legal entities."
+   ],
+   "sections": [
+    {
+     "h": "The case: a site inspection and a report",
+     "p": "During a construction site inspection in Geneva in September 2021, inspectors from the joint committee for the finishing trades doubted that three workers were really self-employed. The committee first imposed a contractual penalty of CHF 3,000 but withdrew it after establishing that the company did not belong to the finishing trades at all. Nevertheless, it reported the company to the cantonal authority against undeclared work, which later dropped the proceedings. The limited company and its managing director, who owns it alone through a holding company, then requested information about all the data the committee had processed about them. The claim was filed in December 2022 and the first-instance ruling was handed down in December 2024."
+    },
+    {
+     "h": "New FADP also applies to pending claims",
+     "p": "The old Data Protection Act also protected legal entities; the new FADP only protects natural persons (Art. 5 let. b FADP). The company argued that the old law still applied to its claim, filed before the new law entered into force. The Federal Supreme Court disagreed: Art. 70 FADP only preserves the old law for appeals against first-instance decisions issued before 1 September 2023, and this rule also applies to civil proceedings. If the claim was still pending at first instance at that time, the new law applies. Given this clear wording, there was no room to fall back on general principles of transitional law. The limited company therefore lacked standing to sue."
+    },
+    {
+     "h": "Company data are not the owner's data",
+     "p": "The managing director argued that in a one-person limited company, the company's data were also his own. The Federal Supreme Court confirmed that the concept of personal data is to be interpreted broadly and also covers professional information. Here, however, his personal data were limited to being named twice as managing director. The other information, such as that about the inspected workers and compliance with the collective labour agreement, concerned the company or the employees. Because legal entities are legally independent (Art. 52 CC), their data must be kept separate from those of the person behind them. Access via the owner is only possible if data actually relate to him personally; otherwise it would be an inadmissible request for third-party data."
+    },
+    {
+     "h": "What it means for companies",
+     "p": "The ruling settles a question left open since the FADP revision and is likely to be published as a leading decision. For companies it cuts both ways. Anyone processing data does not have to answer access requests from companies under the FADP, for example from competitors, suppliers or opponents in a dispute. At the same time, a company can no longer use the FADP to find out what authorities, associations or inspection bodies have stored about it; other routes remain, such as inspection of files in administrative proceedings, the Freedom of Information Act for authorities, or civil-law protection of personality and against unfair competition. Officers and employees keep their right of access, but only for data that concern them personally. In the employment relationship, employees' right of access to their personnel file is unchanged."
+    }
+   ],
+   "_src": "d327f5cd37ea"
+  },
+  "1c-168-2026-kuendigung-probezeit-konflikt-fuersorgepflicht": {
+   "title": "FSC 1C_168/2026: dismissal during probation after a conflict with superiors – when it was permissible",
+   "seo_title": "FSC 1C_168/2026: dismissal during probation after a conflict",
+   "teaser": "A court clerk at the Federal Administrative Court accused a judge of bullying and lost her job while still on probation. The Federal Supreme Court upholds the dismissal: the employer had responded, and trust had demonstrably broken down. The case concerns federal staff law but shows what matters in conflicts during probation.",
+   "summary": "In ruling 1C_168/2026 of 24 November 2026, the Federal Supreme Court upheld the dismissal of a court clerk during probation and refused compensation of around CHF 120,000 for unfair dismissal. According to the lower court, a prognosis based on concrete facts that no constructive working relationship would develop was sufficient. The court found no breach of the duty of care, because at her request the employer had immediately released the employee from working for the judge concerned and organised several clear-the-air meetings. This is a public-law employment relationship under the Federal Personnel Act; partly different standards apply to private employers.",
+   "takeaways": [
+    "What this means for HR: take an allegation of bullying or harassment seriously at once, even during probation, and take a protective measure, such as temporarily suspending cooperation with the accused person.",
+    "Record clear-the-air meetings, conflict discussions and garden leave in writing, with the date, participants and outcome; in a dispute, the file is what counts.",
+    "In the public sector, be able to prove the reasons for dismissal during probation in concrete terms; in private employment no reason is needed, but a dismissal during probation can still be unfair.",
+    "Do not link the reference letter to a termination agreement: the employee can demand a reference regardless of any agreement (Art. 330a CO)."
+   ],
+   "sections": [
+    {
+     "h": "The case: home-office request, bullying allegation, garden leave",
+     "p": "From June 2024, the woman worked 80 percent as a court clerk, half for a male judge and half for a female judge. Under an internal directive, no home office was allowed during the six-month probation period. At the interim review at the end of August, her performance and conduct were rated good; however, the female judge was unwilling to promise her that she could work from home two days a week after probation. Shortly afterwards, the employee accused the judge of harassment. From the following day she no longer had to work for her; a moderated meeting at the confidential counselling office and a formal conflict discussion followed. Because the conflict spread to her direct superior, she was placed on garden leave at the beginning of November and dismissed with seven days' notice at the end of November 2024."
+    },
+    {
+     "h": "What the Federal Supreme Court examined",
+     "p": "The lower court, the Federal Criminal Court, held that under federal staff law a dismissal during probation must be justified, but can also be based on objectified personal reasons, for example where smooth cooperation is foreseeably impossible. The employee herself started from these principles, so the Federal Supreme Court did not redefine them. It mainly examined whether the findings of fact were arbitrary, and concluded they were not: the file showed that her direct superior had also lost trust because of a tone he perceived as inappropriate, and therefore stopped using her work. She had not challenged the garden leave. Whether the judge also had conflicts with other employees was irrelevant to this prognosis."
+    },
+    {
+     "h": "No breach of the duty of care",
+     "p": "A dismissal can be unfair if, in a conflict, the employer does not take all reasonable measures to defuse it (BGE 132 III 115). The lower court held that different standards apply during probation: the employer must try to mediate, but need not commit itself for the long term if problems in cooperation emerge early. The Federal Supreme Court confirmed that the employer had done enough, as it had granted her wish to stop working for the judge from the following day. The superior did not have to support the home-office request for the period after probation at the interim review, because continued employment was still open at that point. Other allegations, such as a favourable reference supposedly offered only if she signed a termination agreement, did not make the dismissal unfair in this case either: the formal decision contained no such link, and the woman did not claim that she had not received a reference."
+    },
+    {
+     "h": "What applies to private employers",
+     "p": "The ruling concerns a public-law employment relationship under the Federal Personnel Act (FPersA), in which the Code of Obligations only applies by analogy. Under private employment law, dismissal during probation does not require any particular reason; the notice period is seven days (Art. 335b CO). However, a dismissal during probation can also be unfair, with the purpose of probation being taken into account (BGE 134 III 108). What is transferable above all is the line on the duty of care: employers who protect quickly in response to a bullying allegation, offer meetings and document this are in a much stronger position in a dispute. The case also shows how quickly a conflict with one person can spread to the whole team."
+    }
+   ],
+   "_src": "99c5d3b14833"
+  },
+  "insolvenzentschaedigung-freistellung-nachlassstundung-kger-vd-casso-2026-1035": {
+   "title": "Insolvency compensation: no money for garden-leave pay after a debt-restructuring moratorium begins (Vaud Cantonal Court CASSO 2026/1035)",
+   "seo_title": "Insolvency compensation, garden leave and moratorium",
+   "teaser": "An employee on garden leave received his pay for the last three and a half weeks of his notice period neither from his employer nor from the unemployment fund. The Vaud social insurance court confirms: insolvency compensation only covers pay up to the day before the provisional debt-restructuring moratorium. The single judge's ruling can still be appealed to the Federal Supreme Court.",
+   "summary": "In ruling CASSO 2026/1035 of 30 November 2026, the social insurance chamber of the Vaud Cantonal Court dismissed an employee's appeal. He had been placed on garden leave during his notice period; from 7 January 2025 his employer was in a provisional debt-restructuring moratorium. The unemployment fund paid insolvency compensation up to 6 January, but not for the rest of the month. The court agreed: in principle, only pay claims for the period before the triggering event are covered, and the exception for employees acting in good faith after bankruptcy has been declared does not apply to a moratorium. The decision is cantonal; an appeal to the Federal Supreme Court was possible within 30 days, and it is not known whether one was filed.",
+   "takeaways": [
+    "What this means for HR: if a debt-restructuring moratorium is imminent, tell employees on garden leave in writing to register with the RAV; according to this ruling, insolvency compensation does not cover the period after the moratorium begins.",
+    "Cut off payroll, holiday and time balances at the day before the provisional moratorium; the fund separates the claims at exactly this date.",
+    "Word garden-leave arrangements clearly (from when, with or without a right of recall, permission to take a new job); this determines how the unemployment fund assesses the period.",
+    "If bankruptcy follows the moratorium after all, a new 60-day deadline starts from publication; point this out to employees."
+   ],
+   "sections": [
+    {
+     "h": "The case: garden leave, then a moratorium",
+     "p": "The employer, a Vaud public limited company, gave the buyer notice at the end of November 2024 to the end of January 2025 and placed him on garden leave during the notice period, subject to possible recall. On 7 January 2025, the district court granted the company a provisional debt-restructuring moratorium, which later became definitive and was extended until May 2026. His pay for December and January remained unpaid. The unemployment fund paid insolvency compensation of CHF 12,832.45 gross: his December pay, his pay from 1 to 6 January, and holiday and time balances. It refused payment for 7 to 31 January. The administrator, for his part, did not treat this claim as a debt of the estate but as an ordinary claim in the composition proceedings."
+    },
+    {
+     "h": "What the court decided",
+     "p": "Insolvency compensation covers pay claims for the last four months of an employment relationship (Art. 52 para. 1 AVIG) and applies by analogy to a debt-restructuring moratorium (Art. 58 AVIG). According to the court, in principle only claims for the period before the triggering event are covered, here the provisional moratorium; the transition to the definitive moratorium and its extension do not give rise to a new entitlement. The employee relied on Art. 52 para. 1bis AVIG, under which pay after bankruptcy is declared is exceptionally also covered if the person was unaware of it in good faith. The court does not apply this exception to a moratorium, because the moratorium aims to keep the company going rather than to liquidate it. However, it notes that a later bankruptcy would be a separate triggering event, for which an application would be possible within 60 days of publication in the Swiss Official Gazette of Commerce (Art. 53 para. 1 AVIG)."
+    },
+    {
+     "h": "Garden leave and unemployment insurance",
+     "p": "The court refers to Federal Supreme Court case law (BGE 132 V 82, BGE 137 V 96): insolvency compensation secures pay for work performed or for the time during which someone must remain available to the employer. Anyone on garden leave during the notice period is in principle considered available for placement and can make themselves available to the employment service; for this period they are generally referred to unemployment benefit. It may be different if the employer refuses the work offered and strings the person along with promises (default of acceptance under Art. 324 CO). The pay claim against the employer remains in any case, but here only as a claim in the composition proceedings."
+    },
+    {
+     "h": "What it means for HR",
+     "p": "The ruling reveals a gap that surprises many employees: under employment law, pay is owed until the end of the notice period, but the unemployment fund only steps in for part of it. Especially at companies in difficulty, employees are often sent home, as most recently in the Leclanché case reported by HR Radar. For those affected, it is crucial to register with the RAV early so that unemployment benefit may be paid for the garden-leave period. This is a cantonal decision by a single judge; the Federal Supreme Court has therefore not ruled on the question of Art. 52 para. 1bis AVIG in a moratorium."
+    }
+   ],
+   "_src": "cdb98e29da9f"
+  },
+  "lohnausweis-ausfuellen-haeufige-fehler-2027": {
+   "title": "Completing the salary certificate: the most common mistakes in January – and what changes from 2027",
+   "seo_title": "Salary certificate: the most common mistakes 2026/2027",
+   "teaser": "In January, employers send out the salary certificates for 2026. Recording company cars, expenses, daily allowances and gifts correctly saves queries from tax offices, corrections and, at worst, fines. A walk through the form, box by box.",
+   "summary": "For 2026 salary certificates, the guidance valid from 1 January 2026 still applies; the new 2027 guidance with the more lenient gift rule only concerns tax year 2027. Most mistakes occur in box F and with company cars, daily allowances, expenses and gifts in kind above CHF 600. Employers are legally required to certify pay: negligent errors can be fixed with a corrected salary certificate, whereas deliberately false information can lead to fines, joint liability for evaded tax and criminal proceedings.",
+   "takeaways": [
+    "Prepare 2026 salary certificates under the guidance valid from 1 January 2026; only apply the 2027 guidance to benefits from January 2027.",
+    "Add up gifts in kind and vouchers per person: if they exceed CHF 600 in 2026, the whole amount goes in box 2.3; cash gifts always go in box 1.",
+    "Reconcile daily allowance cases with HR administration: allowances paid via the employer in box 1 or 7, loss-of-earnings compensation paid directly as a number of days in box 15.",
+    "For company cars, enter 0.9 percent of the purchase price per month (at least CHF 150) in box 2.2 and tick box F; add travelcards that are not necessary in box 2.3.",
+    "Always state the amount of flat-rate expenses and note an approved expenses policy in box 15; never declare pay as expenses, not even at an employee's request.",
+    "Correct errors after sending with a new salary certificate that expressly replaces the old one, and also serve the cantons that require direct submission."
+   ],
+   "sections": [
+    {
+     "h": "Starting point: the 2026 guidance still applies in January",
+     "p": "Between the holidays and the end of January, most businesses issue salary certificates for the past year. The relevant rules are the guidance of the Federal Tax Administration and the Swiss Tax Conference applicable to the tax year in question. For 2026 salary certificates, that is the version valid from 1 January 2026. The 2027 guidance published on 14 December 2026 only applies to benefits from 1 January 2027, i.e. the salary certificates sent out in early 2028. As HR Radar reported on 15 December, it mainly changes the rule for gifts in kind above CHF 600. Anyone who switches their payroll software to the new version now risks incorrect salary certificates for 2026. There is no federal deadline for delivery; sending by the end of January is customary, and cantons may set their own requirements. According to the 2026 guidance, Basel-Stadt, Bern, Fribourg, Jura, Neuchâtel, Solothurn, Vaud and Valais also require a copy to be sent directly to the cantonal tax administration."
+    },
+    {
+     "h": "Legal position: the duty to certify and what errors can cost",
+     "p": "Under Art. 127 para. 1 let. a DBG, the employer must certify in writing to employees the benefits it has provided to them. The guidance requires all benefits and monetary advantages from the employment relationship to be shown, including for employees who leave during the year. Anyone who fails to fulfil this duty despite a reminder can be fined up to CHF 1,000 under Art. 174 DBG, and up to CHF 10,000 in serious or repeat cases. It gets much more expensive in cases of intent: anyone who deliberately aids tax evasion is fined up to CHF 10,000 (up to CHF 50,000 in serious cases) under Art. 177 DBG and is also jointly liable for the evaded tax. Art. 186 DBG expressly mentions salary certificates: anyone who uses salary certificates with false content to deceive for the purpose of tax evasion risks a custodial sentence of up to three years or a monetary penalty. Whether a false salary certificate also counts as forgery of a document under Art. 251 SCC depends on the context; outside tax proceedings, the Federal Supreme Court has denied that it has increased credibility (ruling 6B_624/2007). In practice this means: an oversight is no disaster as long as it is corrected. No employer should go along with favours such as declaring pay as expenses, even if employees ask for it."
+    },
+    {
+     "h": "Pay, daily allowances and bonuses: boxes 1, 3, 7 and box E",
+     "p": "Box E must always contain the start and end dates, even for employment throughout the year. Box 1 contains the ordinary salary with all allowances, including family allowances, and with daily allowances from insurance paid via the employer. Daily allowances from sickness, accident and disability insurance or for maternity that are not included in box 1 go in box 7. If loss-of-earnings compensation is not paid via the employer, the number of days must always be stated in box 15. Many queries arise here because payroll and HR administration do not reconcile the daily allowance cases. Bonuses, signing and severance payments and loyalty and long-service awards generally go in box 3; for employment throughout the year this can be dispensed with and everything listed in box 1. For people joining or leaving during the year, however, separate reporting is important, because irregular payments are treated differently when converted into annual income. For part-time work, a corresponding note goes in box 15."
+    },
+    {
+     "h": "Company car, travelcard, box F and box G",
+     "p": "Private use of a company car is recorded as a flat rate of 0.9 percent of the purchase price per month in box 2.2, calculated excluding VAT and including optional extras, with a minimum of CHF 150 per month. For a purchase price of CHF 43,000, this gives CHF 4,644 a year. According to the FAQ, this flat rate covers commuting, so box F is ticked. If a logbook is kept instead, private kilometres including commuting are added at 75 centimes per kilometre. A common mistake concerns the GA travelcard: if it is necessary for business because single tickets would cost at least as much, ticking box F is enough. If it is not necessary, its value goes in box 2.3. Box G is ticked for Lunch-Checks, subsidised canteen meals and meal allowances for employees who work away from the office 40 to 60 percent of the time. Lunch-Checks above CHF 180 a month are additional pay in box 1. Anyone working away more than 60 percent of the time gets, instead of the tick, a note in box 15 that lunch is paid by the employer."
+    },
+    {
+     "h": "Expenses and training: keeping box 13 in order",
+     "p": "Actual expenses do not have to be stated as amounts if the requirements of the guidance are met; ticking box 13.1.1 is then sufficient. Flat-rate expenses, by contrast, must always be stated with the amount in box 13.2, even with an approved expenses policy, whose approval is noted in box 15. If the employer reimburses costs for an external workplace against receipts, for example for home office, the amount is shown under other actual expenses with the note «Expenses for external workplace»; a flat-rate contribution belongs with the other flat-rate expenses. From the employer's perspective, an approved expenses policy pays off: it creates legal certainty with the tax office and saves discussion in individual cases. Flat rates should nevertheless roughly correspond to actual costs, otherwise they may be added back as pay. For training and further education (box 13.3), nothing needs to be stated if the employer pays the school directly. Invoices in the employee's name, however, must always be certified."
+    },
+    {
+     "h": "Gifts, discounts and employee participation",
+     "p": "For the 2026 salary certificate, the old, stricter gift rule still applies: customary gifts in kind for Christmas, birthdays or similar occasions are not mentioned up to CHF 600 per calendar year. If this limit is exceeded, the whole amount goes in box 2.3, not just the excess. Only from tax year 2027 is the part above CHF 600 sufficient. Vouchers count as gifts in kind, whereas cash is always pay. For tickets to cultural and sporting events, the CHF 600 limit applies in total per year. For AHV purposes, the whole value remains subject to contributions if the limit is exceeded, also in 2027. According to the guidance, customary industry discounts on the company's own products for personal use are permitted up to CHF 2,500 a year without a note in box 14, provided they at least cover cost. For employee shares, the difference between market value and purchase price goes in box 5, with an annex that can be clearly matched to the salary certificate. For contingent rights, such as certain options or phantom shares, no amount is shown, but a note is made in box 15."
+    },
+    {
+     "h": "Other pitfalls and how to correct errors",
+     "p": "Box 9 only contains the employee's share of AHV, IV, EO, unemployment insurance and NBU; sickness benefit and supplementary UVG premiums are not included. Box 10 only shows BVG contributions and buy-ins actually deducted from pay; private buy-ins are certified by the pension fund itself. The withholding tax deduction is shown gross in box 12. If the employer pays the withholding tax, this must be stated as a benefit in box 7. Anyone issuing several salary certificates for the same person, for example after a move within the group, notes this in box 15. A useful plausibility check is to compare gross pay in box 8 with the AHV salary report, which under Art. 36 AHVV is also due within 30 days of the year end; differences should be explainable by gifts, expenses or daily allowances. If an error is discovered after sending, the employer issues a new salary certificate noting that it replaces the certificate of the original date and, in cantons with direct submission, also sends the correction to the tax administration."
+    },
+    {
+     "h": "Five steps to follow",
+     "p": "First, keep the software for tax year 2026 on the 2026 guidance and plan the switch to the 2027 version only for the January 2027 payroll run. Second, filter out special cases before printing: joiners and leavers, daily allowance cases, company cars, travelcards, employee participation, people subject to withholding tax and people with flat-rate expenses. Third, add up gifts and vouchers per person, even if different departments or sites give them. Fourth, reconcile box 8 with the AHV payroll total and check box 15 for the necessary notes. Fifth, document delivery, enclose copies for the cantons with direct submission and set a procedure for corrections. Those who set clear written rules on expenses, cars and gifts during the year have the least work in January."
+    }
+   ],
+   "_src": "dde84bca61e2"
+  },
+  "abgangsentschaedigung-arbeitslosengeld-148200-versger-sg-avi-2025-35": {
+   "title": "Severance pay: above CHF 148,200 it delays unemployment benefit (St. Gallen Insurance Court AVI 2025/35)",
+   "seo_title": "Severance pay delays unemployment benefit: St. Gallen ruling",
+   "teaser": "A manager received severance payments of over CHF 630,000 when he left and registered as unemployed. The St. Gallen Insurance Court does the maths: daily allowances only start around 22 months after the job ended. What HR should know about termination agreements.",
+   "summary": "In decision AVI 2025/35 of 11 November 2026, the St. Gallen Insurance Court confirmed that severance payments on leaving postpone the start of unemployment benefit to the extent that they exceed the allowance of CHF 148,200. What matters is how many months' pay the remaining amount covers; in this case it was 22.48 months. Neither the label in the termination agreement nor the reference to foreign dismissal protection law changed anything. For HR, this means breaking severance payments down properly and telling those affected early about the consequences.",
+   "takeaways": [
+    "In the termination agreement, record separately the date of notice, the end of the ordinary notice period and the individual payments: pay until the end of the notice period, statutory compensation and voluntary severance.",
+    "For severance above CHF 148,200, tell employees that unemployment benefit may be postponed and refer them to the unemployment fund for calculations.",
+    "If part of the severance is to go into the pension fund, provide for this in the agreement and implement it quickly; at most the upper BVG limit can be deducted (2027: CHF 92,160).",
+    "Complete employer certificates in full, including bonuses and severance: the fund and the court base their calculation on them."
+   ],
+   "sections": [
+    {
+     "h": "The case: three jobs, two severance payments",
+     "p": "Until the end of February 2024, the insured person had three parallel employment relationships with companies of the same group in Switzerland and Germany. All three ended with termination agreements as of 29 February 2024, but these were only signed in November 2024. He received severance payments from two employers: around CHF 77,000 (plus CHF 1,527 for pension contributions) and EUR 590,000, equivalent to around CHF 554,000. Until December 2024 he was in any case excluded from unemployment benefit because of his board seats in the group, as the Federal Supreme Court confirmed in April 2026 (8C_303/2025). For the period after that, the unemployment fund added the severance payments together and postponed the start of the framework period to April 2025; the insured person wanted daily allowances from October 2024."
+    },
+    {
+     "h": "The rule: CHF 148,200 allowance, the rest counts in months' pay",
+     "p": "As long as there are claims to pay or compensation up to the end of the ordinary notice period, there is no eligible loss of work (Art. 11 para. 3 AVIG, Art. 10h AVIV). Anything the employer pays beyond that counts as a voluntary benefit and postpones the entitlement to the extent that it exceeds the maximum insured earnings of CHF 148,200 (Art. 11a AVIG, Art. 10a AVIV). Amounts used for occupational pensions can be deducted up to the upper BVG limit (Art. 10b AVIV). This is a postponement of the entitlement (Art. 11a AVIG), not a suspension of benefit for self-inflicted unemployment (Art. 30 AVIG). The length of the postponement is calculated by dividing the remaining amount by the monthly pay of the job that triggered the payment (Art. 10c para. 2 AVIV). Actual pay including bonuses is decisive, even if it exceeds the maximum insured salary; the period runs from the day after the employment ends, regardless of when the person registers."
+    },
+    {
+     "h": "What the court decided and why it got worse",
+     "p": "The insured person wanted to split the large severance payment: seven months' pay for the notice period under German law and twelve months' pay as «involuntary» severance that should not count. The court did not agree; such severance would also have to be taken into account, and the split mainly matters for the deductions, which were granted in full here anyway. Nor could he exclude the part that was arithmetically attributable to his years in Germany: the entitlement only arose in 2024, when he had long been insured in Switzerland. Pension fund buy-ins of CHF 50,000 were disregarded because he only made them after the objection decision. Finally, the court recalculated the monthly pay from the payslips of the two paying employers and arrived at CHF 21,485 instead of around CHF 36,000; the eligible amount of CHF 482,991 thus covers 22.48 months, and daily allowances are payable from 15 January 2026 at the earliest. The publication does not state whether the decision was appealed to the Federal Supreme Court."
+    },
+    {
+     "h": "What it means for employers",
+     "p": "For most severance payments, the CHF 148,200 allowance is not reached and nothing changes. For management departures, generous social plans or long-serving employees, however, severance can postpone unemployment benefit by months, which often surprises those affected and strains negotiations. The case also shows how tricky termination agreements are when signed only months after leaving: the court could no longer establish when notice had been given and what claims existed. Clear agreements and correct employer certificates are therefore in the interest of both sides. The calculation in each individual case is made by the unemployment fund, not the employer."
+    }
+   ],
+   "_src": "8fa1aae07ac3"
+  },
+  "bvger-c-5250-2024-bvg-zwangsanschluss-auffangeinrichtung": {
+   "title": "Compulsory BVG affiliation: pension fund gone, retroactively assigned to the substitute institution (FAC C-5250/2024)",
+   "seo_title": "Compulsory BVG affiliation: lessons from FAC C-5250/2024",
+   "teaser": "A pension fund terminated a hospitality business's affiliation contract over unpaid contributions. Because the company did not produce a new contract, it was retroactively affiliated to the substitute pension institution, and the Federal Administrative Court confirms this. A lesson for every pension fund switch on 1 January.",
+   "summary": "In ruling C-5250/2024 of 3 December 2026, the Federal Administrative Court confirmed the compulsory affiliation of a limited company to the BVG Substitute Pension Institution (Stiftung Auffangeinrichtung BVG), retroactive to 1 July 2023. The previous pension fund had terminated the contract because of contribution arrears, and the company could not prove a new affiliation. A single person subject to BVG is enough for the affiliation obligation; whether the old fund's termination was lawful is not examined by the court in these proceedings. The company bears the costs of the affiliation and the proceedings.",
+   "takeaways": [
+    "When switching pension fund on 1 January 2027, sign the new affiliation contract before the old one expires and keep a copy to hand.",
+    "Reply on time to letters from the substitute institution or the compensation fund about affiliation checks: with the affiliation agreement or with confirmation that no staff subject to BVG are employed.",
+    "Pay pension contributions on time; arrears can lead to termination of the affiliation contract, and a dispute about it does not protect against compulsory affiliation.",
+    "For temporary staff and employment starting or ending during the year, annualise pay and compare it with the 2027 entry threshold of CHF 23,040."
+   ],
+   "sections": [
+    {
+     "h": "The case: contract terminated, no proof",
+     "p": "A limited company ran a restaurant and a hotel. Its pension fund terminated both affiliation contracts as of 30 June 2023, according to the file because of contribution arrears of CHF 7,500 and CHF 19,000, and informed the substitute institution that no new pension fund was known. In July 2023 and again in May 2024, the substitute institution asked the company to produce a new affiliation contract or confirmation from the compensation fund that it no longer employed staff subject to BVG. It pointed out costs of at least CHF 1,075. As nothing arrived, in July 2024 it ordered compulsory affiliation retroactive to 1 July 2023. The company objected, arguing that the old fund's termination had been unlawful and that it had challenged it."
+    },
+    {
+     "h": "What the Federal Administrative Court decided",
+     "p": "The court dismissed the appeal. According to the salary declaration to the compensation fund, after 30 June 2023 the company employed several people whose annualised pay was above the then entry threshold of CHF 22,050 (Art. 2 para. 2 BVG). A single person subject to compulsory insurance is enough for the affiliation obligation under Art. 11 BVG, so no further investigation of short-term employment was necessary. The company could not prove a contract with another pension fund, even though it is obliged to cooperate. Whether the old pension fund had rightly terminated the contract is not the subject of these proceedings; that dispute must be pursued separately."
+    },
+    {
+     "h": "Departed employees make the affiliation final",
+     "p": "Because several employment relationships ended before the end of the year, a benefit case had already occurred, such as vested benefits for leavers. In that case, the employer is affiliated to the substitute institution by law (Art. 60 para. 2 let. d BVG and Art. 12 BVG), retroactive to the date from which it should have been insured. A later voluntary affiliation with another fund is then no longer possible. The company must bear the substitute institution's costs under its cost regulations and court costs of CHF 800. The ruling can be appealed to the Federal Supreme Court within 30 days of notification."
+    },
+    {
+     "h": "What it means at the turn of the year",
+     "p": "Many SMEs switch pension fund on 1 January. The previous fund reports the termination of an affiliation contract to the substitute institution, which then uses its re-affiliation check to verify whether a new contract exists. If there is no proof, compulsory affiliation with additional costs may follow, even if the switch has actually been organised and only the paperwork is missing. Checks are also carried out via the AHV compensation fund, which verifies whether the employers it has registered are affiliated to a registered pension fund (Art. 11 para. 4 to 6 BVG). From 2027, the entry threshold is CHF 23,040; for employment during part of the year, annualised pay applies."
+    }
+   ],
+   "_src": "42f42a0b6724"
+  },
+  "2c-33-2026-streikrecht-notdienst-gesetzliche-grundlage": {
+   "title": "FSC 2C_33/2026: a minimum service during strikes needs a law, a directive is not enough",
+   "seo_title": "FSC 2C_33/2026: minimum service during strikes only by law",
+   "teaser": "The City of Geneva wanted to order a minimum service in 19 of 45 departments by directive in the event of a strike by its staff. The Federal Supreme Court confirms: anyone restricting employees' right to strike needs a formal legal basis.",
+   "summary": "In ruling 2C_33/2026 of 17 November 2026, the Federal Supreme Court dismissed an appeal by the City of Geneva. A minimum service during strikes that bars certain employees from taking part restricts the fundamental right under Art. 28 Cst. and therefore requires a basis in a law in the formal sense. An executive directive relying on an open delegation clause in the staff regulations is not enough. The ruling directly affects public employers; for private employers it shows how narrow the room for manoeuvre is during strikes.",
+   "takeaways": [
+    "What this means for HR in the public sector: check whether any planned minimum service during strikes is anchored in a formal law (for example the personnel act or an enactment of the municipal parliament subject to referendum); according to this ruling, an executive directive or ordinance is not enough.",
+    "Do not treat lists of departments and staffing levels for a strike as mere internal documents: they may count as a general ruling that can be challenged.",
+    "Discuss minimum services with staff associations and give specific reasons for the indispensable tasks; the employer must be able to demonstrate the public interest and proportionality.",
+    "Private employers: regulate minimum services and the consequences of strikes (pay, peace obligation) in the CLA or an agreement with the social partners, rather than imposing them unilaterally during a dispute."
+   ],
+   "sections": [
+    {
+     "h": "The case: minimum service by directive",
+     "p": "In 2021, Geneva's executive council (Conseil administratif) issued a directive governing pay deductions and a minimum service during strikes. In an annex, it set out which departments must keep working in the event of a strike, which tasks are indispensable and how many employees are needed for them. After talks with the SIT and SSP unions, the city reduced the scope in March 2025 to 19 of 45 departments and around 306 to 333 of just under 4,000 employees, but kept the principle. The unions went to court. The Geneva Cour de justice struck down the minimum service: although it was in the public interest and proportionate in this form, there was no legal basis."
+    },
+    {
+     "h": "What the Federal Supreme Court decided",
+     "p": "The Federal Supreme Court dismissed the city's appeal. Under Art. 28 para. 4 Cst., only «the law» may prohibit certain categories of people from striking. This means a law in the formal sense, i.e. an enactment passed by parliament and subject to referendum, or an equivalent act. Any restriction must also meet the requirements of Art. 36 Cst.: public interest, proportionality and a legal basis. The general provision in the Geneva staff regulations allowing the executive to issue implementing provisions is not sufficient. If the city wants a minimum service, the municipal parliament must regulate it."
+    },
+    {
+     "h": "An internal directive can also be challenged",
+     "p": "The city had argued that its directive was merely an internal working document for heads of department and therefore could not be challenged at all. The Federal Supreme Court disagreed. The Geneva lower court could assume without arbitrariness that the directive, together with the letter to the unions, was a general ruling: it binds an identifiable group of employees in a specific situation and restricts a fundamental right. The court also held that disputes about the right to strike are part of collective labour law. The exception for non-pecuniary disputes arising from public employment relationships (Art. 83 let. g BGG) therefore does not apply, and the route to the Federal Supreme Court is open."
+    },
+    {
+     "h": "What it means for public and private employers",
+     "p": "For cantons, municipalities and public enterprises with staff under public law, the message is clear: minimum services that bar employees from striking belong in the personnel act or an equivalent enactment, not in regulations or a directive. Existing strike rules should be checked for their legal basis. The ruling concerns the public-law staff of the City of Geneva; the requirement for a formal legal basis cannot simply be transferred to private employers. Private employers are not bound by Art. 28 para. 4 Cst.; for them, the rules on lawful strikes and the peace obligation under the CLA apply. However, the ruling fits a trend that HR Radar recently described in the CLA dispute at Swiss: industrial disputes are being conducted with greater legal precision, and anyone planning minimum services should do so early and together with the social partners."
+    }
+   ],
+   "_src": "a2a8b0bb9139"
+  },
+  "verpflegungsabzug-mittagessen-zuhause-vgr-zh-sb-2025-00106": {
+   "title": "Meal deduction: when lunch at home is reasonable (Zurich Administrative Court SB.2025.00106)",
+   "seo_title": "Meal deduction: when going home for lunch is reasonable",
+   "teaser": "A journalist lives 350 metres from the newsroom and still wanted to deduct the CHF 3,200 flat rate for meals away from home. The Zurich Administrative Court says no, because he had enough time to eat at home. The ruling is not yet final. For HR, the case becomes relevant for employer confirmations and the salary certificate.",
+   "summary": "In ruling SB.2025.00106 of 14 October 2026, the Zurich Administrative Court decided that the flat-rate meal deduction is only available if eating at home is impossible or unreasonable. If 50 minutes of lunch break remain after deducting the commute, eating at home is reasonable. An appeal against the ruling is pending before the Federal Supreme Court. For employers, what matters most is correct information on breaks, assignments away from the office and Lunch-Checks.",
+   "takeaways": [
+    "What this means for HR: issue confirmations for tax authorities on break rules, place of work and assignments away from the office factually and completely; they can decide whether a deduction is granted.",
+    "Fill in box G of the salary certificate correctly: tick it for canteen meals or Lunch-Checks up to CHF 180 a month, do not tick it for lunch allowances paid in cash.",
+    "For employees with many assignments away over lunchtime, record the days on which they were out; without evidence, they bear the risk of proof.",
+    "Do not advise individual employees on their tax returns, but refer them to the tax office; await the Federal Supreme Court ruling on the case."
+   ],
+   "sections": [
+    {
+     "h": "The case: a five-minute walk to work",
+     "p": "A single journalist working full time lives around 350 metres from his workplace. In his 2022 tax return, he claimed the CHF 3,200 flat-rate deduction for the extra cost of eating away from home. The tax office disallowed the deduction because the man had stated a usual lunch break of one hour. In the proceedings, he argued that the break varied, that his employer required at least 30 minutes and that he often had appointments outside the office. The tax appeals court and the administrative court rejected his appeals. The court ruled as a three-judge bench because the question affects many taxpayers."
+    },
+    {
+     "h": "What the court decided",
+     "p": "Under Art. 26 para. 1 let. b DBG and the Zurich Tax Act, only the necessary additional costs of meals away from home are deductible. The federal ordinance on professional expenses grants the flat rate if a main meal cannot be eaten at home because of great distance or a short meal break. What matters is how much time remains for eating after deducting the journey there and back; Zurich practice requires at least 40 minutes. The journalist had 50 minutes, which according to the court is enough for a hot meal. His outside appointments did not help, because he did not prove how often they fell over lunchtime. The court rejected an unconstitutional unequal treatment: flat rates are permissible in tax law as a tool of mass administration."
+    },
+    {
+     "h": "Where employers come in",
+     "p": "In this case, the tax office asked the employee for evidence of his lunch breaks, any employer rules and meal allowances; the employer issued corresponding confirmations. HR receives such requests regularly. The salary certificate also directly affects the deduction: if someone can eat in an employer's canteen or staff restaurant or receives Lunch-Checks, only half the deduction is allowed (Art. 6 para. 2 of the ordinance on professional expenses). For Lunch-Checks up to CHF 180 a month, box G of the salary certificate must be ticked. Lunch allowances paid out, on the other hand, are part of pay in box 1, and box G remains empty. If canteen prices are below the rates set by the tax authorities, the deduction is lost entirely."
+    },
+    {
+     "h": "What remains open",
+     "p": "The ruling is not final; a public-law appeal is pending before the Federal Supreme Court. The taxpayer had asked for the 40-minute practice to be abandoned because eating habits have changed. The administrative court saw no room for this, because the requirement of necessity is in the wording of the law. If the Federal Supreme Court decides otherwise, this could affect practice in many cantons. Until then: distance alone is not decisive, but whether enough time remains for a meal at home after deducting the commute; the lunch break and the circumstances of the individual case are what count."
+    }
+   ],
+   "_src": "5ca991cff863"
+  },
+  "bvger-a-5964-2024-kuendigung-sicherheitspruefung-strafregister": {
+   "title": "Dismissal after a negative security check: when no warning is needed (FAC A-5964/2024)",
+   "seo_title": "Security check: when dismissal without warning is possible",
+   "teaser": "After a personnel security check, an IT specialist in the armed forces only received a security clearance with reservations and was dismissed, just over three months after a pay rise. The Federal Administrative Court upholds the dismissal. What employers with security-sensitive roles can learn from it.",
+   "summary": "On 25 November 2026, the Federal Administrative Court upheld the dismissal of an ICT systems engineer at the Cyber Command. Her employment contract made a security clearance without reservations a condition; after five criminal record entries, she only received a clearance with reservations. In principle, federal staff law requires a warning before ordinary dismissal. Here the employer could dispense with it and with continued employment subject to conditions, because the nature and number of offences in a security-sensitive role had irreparably destroyed trust. A pay rise granted shortly before did not make the dismissal inconsistent.",
+   "takeaways": [
+    "For security-sensitive roles, state in the employment contract that a positive security check is a prerequisite, how often it is repeated and what consequences a negative result can have.",
+    "For each check, define in advance which entries are critical, take decisions on the four-eyes principle and record the reasons in writing.",
+    "Give objective reasons for and document personnel decisions taken while a check is under way (pay, change of role), so that they do not later appear inconsistent.",
+    "Only keep check documents for as long as they are needed for the assessment, then delete them."
+   ],
+   "sections": [
+    {
+     "h": "The case: criminal proceedings reported, check triggered",
+     "p": "The woman had completed her IT apprenticeship with the armed forces and then worked for around eight years at the Cyber Command, most recently as an ICT systems engineer. Her employment contract stated that the role required a security clearance with no security risk and that a different result could be grounds for dismissal. After she informed her superior about criminal proceedings for threats and insults, the employer had an extraordinary personnel security check carried out in April 2023. It revealed five entries in the criminal record between 2017 and 2023: besides threats and insults, two offences under the Narcotics Act and two rear-end collisions. In May 2024, the specialist unit issued a security clearance with reservations and proposed conditions, such as reporting any new contact with the police and an annual criminal record extract. The employer placed the woman on garden leave in July 2024 and in August gave notice to the end of November 2024; she demanded compensation of at least ten months' pay."
+    },
+    {
+     "h": "The ruling: grounds for dismissal given, warning unnecessary",
+     "p": "Under federal staff law, ordinary dismissal requires objectively sufficient grounds, such as a contractual condition of employment no longer being met (Art. 10 para. 3 let. f FPersA). As the contract only referred to possible grounds for dismissal, the employer had to exercise its discretion proportionately, and in the court's view it did so. The woman had committed five offences in six years, most recently of increasing seriousness, and worked in a role subject to an extended security check. She could not prove that the employer had known the details of the offences earlier. Under federal staff law, ordinary dismissal must generally be preceded by a warning; the employer may only dispense with it if a warning would be futile from the outset or if the relationship of trust has already been irreparably destroyed (consid. 4.2). The court found this to be the case here: milder measures such as the proposed conditions or a warning could not have remedied the loss of trust. A reservation in a security clearance therefore does not automatically lead to dismissal without warning; the specific circumstances were decisive. Her long period of employment did not change this."
+    },
+    {
+     "h": "Pay rise and job offer: no inconsistent conduct",
+     "p": "The woman argued that the dismissal was unfair because she had shortly before received a pay rise and the offer of another role, and that the real reason was a conflict with her superior. The court saw it differently. The pay rise and job offer came before the check result; her pay was adjusted after she completed further training, and the change of role was being considered because of her development in the team. An employer does not have to put everything on hold during an ongoing check, especially as the result could also have been positive. The court explained the two months between the check report and the intention to dismiss by the wait for an appeal and internal clarifications. The woman could not prove that the alleged conflict was the real reason; according to the ruling, the dismissed person bears this burden of proof."
+    },
+    {
+     "h": "What it means for private employers",
+     "p": "The ruling concerns federal staff, but the reasoning can be transferred. Our assessment: under private law, ordinary dismissal does not require a reason, but it must not be unfair, for example where a pretext is used (Art. 336 CO). A clear contractual clause, documented reasons and a comprehensible timeline help in both cases. The Federal Office for Cybersecurity recommends that companies with compliance obligations, for example in electricity and gas supply, carry out security checks with consent during the application process, repeat them every two to five years depending on criticality and define in advance which entries are critical. Employers may only process data about employees to the extent that it concerns their suitability for the job or is necessary for the contract (Art. 328b CO). Consent therefore does not justify every check: a criminal record extract may only be requested if the job objectively requires it, for example with access to critical systems, assets or vulnerable people, and only to the extent necessary for this assessment (purpose limitation and proportionality under the Data Protection Act). Personnel security checks under the Information Security Act are only open to private employers in cases provided for by law, for example for federal contracts. It is not known whether the ruling was appealed to the Federal Supreme Court."
+    }
+   ],
+   "_src": "bf72ae8d196a"
+  },
+  "bonus-zurueckfordern-fifa-urteil-arbeitsgericht-zuerich-ag210003": {
+   "title": "Clawing back bonuses: what the FIFA ruling on CHF 23 million shows employers",
+   "seo_title": "Clawing back bonuses: lessons from the FIFA ruling",
+   "teaser": "FIFA demanded CHF 23 million in World Cup bonuses back from two former top officials and lost before the Zurich Labour Court. The ruling shows when a bonus agreed in a questionable way still stands and how an employer can forfeit its repayment claim.",
+   "summary": "The Zurich Labour Court dismissed in full FIFA's claim for repayment of CHF 23 million in special bonuses (AG210003-L of 10 July 2025). One bonus was tainted by a conflict of interest, but FIFA had later tacitly approved the payments by concluding new bonus agreements in full knowledge of the amounts. FIFA has appealed to the High Court, so the ruling is not final. Nevertheless, the detailed reasoning offers clear lessons for HR and remuneration committees.",
+   "takeaways": [
+    "Never let senior executives set each other's pay: anyone who receives variable pay themselves should not decide on the pay of a person who in turn decides on theirs. Record decisions and recusals in writing.",
+    "Remuneration committees should actively review special payments before approving new bonus plans. Doing nothing while knowing the amounts and contracts, and then concluding new contracts, risks tacitly approving old payments.",
+    "If questionable payments are suspected, expressly reserve claims at the latest on departure or dismissal, otherwise there is a risk of tacit waiver. Mention ongoing internal investigations in the dismissal letter or statement of reasons.",
+    "Keep the expenses policy clear: the costs of negotiating your own employment contract are not expenses. Have expenses in which the approver has a personal interest approved one level higher."
+   ],
+   "sections": [
+    {
+     "h": "The case: special bonuses months after the 2010 World Cup",
+     "p": "On 1 December 2010, months after the World Cup final in South Africa, three top FIFA officials were awarded special bonuses totalling CHF 23 million: CHF 11 million to the then president, CHF 9 million to the secretary general and CHF 3 million to the finance director. They were paid in instalments from 2010 to 2013. FIFA, an association entered in the commercial register, demanded the money back from the former president and the former finance director; the secretary general was not sued. Its allegation: the bonuses had been approved by bodies with conflicts of interest. It also sought repayment from the finance director of almost CHF 10,000 in legal fees he had claimed as expenses."
+    },
+    {
+     "h": "Conflict of interest: mutual bonuses are like your own bonus",
+     "p": "The court first notes that Swiss private law sets no cap on executive pay and that recommendations such as the Swiss Code of Best Practice go beyond mandatory law. High bonuses are therefore not invalid merely because of their size. The procedure is a different matter: the president's bonus had been awarded by the vice-president, who in turn had received a bonus of one million dollars from the president. According to the court, those who decide on each other's pay are in the same conflict as if they were setting their own salary. Such a transaction does not initially bind the employer. In the case of the finance director's bonus, however, the court saw no relevant conflict: it had been decided by his superiors, who were not dependent on him."
+    },
+    {
+     "h": "Tacitly approved: what FIFA knew or could have known",
+     "p": "A transaction tainted by a conflict of interest can be approved after the fact by a body that is itself free of conflicts, including tacitly. According to the court, that is exactly what happened here. FIFA had set up a remuneration committee with independent members who knew the disputed amounts by person and franc, approved the bonuses for 2013 and concluded new bonus agreements in 2013 and 2014 that expressly referred to the 2010 agreements. FIFA had also had executive pay reviewed externally and publicly described it as in line with the market. The employer is attributed not only what individual bodies actually knew, but everything that was accessible to conflict-free persons in the organisation, for example in properly filed contracts and bank records. Anyone who fails to ask questions in these circumstances signals that the payments are in order. With the approval, both the unjust enrichment claim and the damages claim fell away. This does not establish a general rule that inaction always counts as approval: what mattered were the circumstances of the case, namely that competent, conflict-free bodies knew or could have known the specific amounts and contractual basis and nevertheless went on to conclude new bonus agreements."
+    },
+    {
+     "h": "What FIFA got right and what the legal fees show",
+     "p": "Employment law has a peculiarity: according to case law, an employer that remains silent about known claims when the employment ends generally waives them tacitly (BGE 110 II 344). The court did not accept this objection, because FIFA was already conducting an internal investigation and had expressly reserved damages in its statement of reasons for the dismissal. On the legal fees, the court made clear that the costs of negotiating one's own employment contract are not expenses within the meaning of Art. 327a CO. In addition, the cost coverage had been approved by a superior who benefited from the same contract. Nevertheless, the finance director did not have to repay anything: an unjust enrichment claim was time-barred, and there was no breach of contract because he had only submitted the claim and not approved it himself. FIFA appealed the ruling to the High Court of the Canton of Zurich in autumn 2025; no decision has yet been published."
+    }
+   ],
+   "_src": "1f3ca765cacc"
+  },
+  "8c-509-2025-wartetage-arbeitslosenversicherung-arbeitsunfaehigkeit": {
+   "title": "FSC 8C_509/2025: waiting days for unemployment benefit are based on full pay, even during illness",
+   "seo_title": "FSC 8C_509/2025: waiting days based on full pay",
+   "teaser": "An accountant was on 50 percent sick leave when his unemployment began. His daily allowance was halved, but the 15-day waiting period stayed. The Federal Supreme Court confirms this after public deliberation.",
+   "summary": "How many waiting days an unemployed person without maintenance obligations towards children must serve depends on insured earnings. According to ruling 8C_509/2025 of 27 October 2026, full insured earnings are decisive, even if the daily allowance is halved because of a partial incapacity for work certified by a doctor. An adjustment only applies if disability insurance or another social insurance has established a lasting reduction in earning capacity.",
+   "takeaways": [
+    "Mention the waiting period in the exit interview: without maintenance obligations towards children under 25, it is 10, 15 or 20 days without unemployment benefit, depending on insured earnings.",
+    "If someone is on sick leave when they leave, check whether the sickness benefit insurance continues to pay after departure or whether a transfer to individual insurance is possible, and point out this deadline to the person.",
+    "If a longer or lasting limitation is likely, consider IV early detection: an adjustment of insured earnings under Art. 40b AVIV requires an incapacity to earn within the meaning of disability insurance law established by the IV or another social insurance; a medical certificate alone is not enough.",
+    "Complete the employer certificate for the unemployment fund in full, with all regular pay components, because the fund uses it to calculate the daily allowance and waiting days."
+   ],
+   "sections": [
+    {
+     "h": "The case: half the daily allowance, but 15 waiting days",
+     "p": "At the end of February 2023, after his employment ended, an accountant registered as seeking full-time work. A few days later, he submitted a medical certificate stating that he was 50 percent unfit for work for the whole of March. The RAV then reduced his availability for placement to 50 percent. The unemployment fund calculated the CHF 140 daily allowance on halved insured earnings of CHF 4,116 a month, but used the full insured earnings of CHF 8,232 for the waiting period. This resulted in 15 waiting days instead of the 5 he had asked for. The Vaud Cantonal Court and now the Federal Supreme Court dismissed the appeal."
+    },
+    {
+     "h": "How waiting days work",
+     "p": "Unemployment benefit is only paid after a waiting period of, in principle, five days of supervised unemployment (Art. 18 para. 1 AVIG). Those without maintenance obligations towards children under 25 wait longer: 10 days for insured annual earnings of CHF 60,001 to 90,000, 15 days up to CHF 125,000 and 20 days above that. The legislator assumes that people with higher incomes can bridge the first loss of pay themselves. The waiting period only has to be served once per framework period. Insured earnings are based on average pay over the last six contribution months or, if higher, the last twelve (Art. 37 AVIV)."
+    },
+    {
+     "h": "Why the medical certificate is not enough",
+     "p": "The insured person relied on Art. 40b AVIV, under which, for people with health impairments, the earnings they could achieve with their actual earning capacity are decisive. This provision is intended to prevent overcompensation and to distinguish unemployment insurance from disability insurance. According to the Federal Supreme Court, it requires an incapacity to earn established by the IV or another social insurance. Medical certificates of incapacity for work alone are not sufficient, and the insured person had not registered with the IV. Unemployment insurance generally covers loss of pay due to job loss, not illness. The court expressly left open whether halving the daily allowance was correct; it would have had no effect on the waiting days anyway. As exceptions, the ruling cites advance payments by unemployment insurance where someone has registered with another social insurance (Art. 15 para. 2 AVIG), and temporary incapacity for work under Art. 28 AVIG, for which a full daily allowance is provided under certain conditions."
+    },
+    {
+     "h": "Why the ruling matters for employers",
+     "p": "The Federal Supreme Court deliberated the case in a public session with five judges, which points to a clarification of principle. For HR, the ruling matters above all in the exit process: anyone asked, on dismissal, a termination agreement or the end of a fixed-term contract, what lies ahead for the person concerned should not underestimate the waiting period. For employees on medium and higher salaries without child maintenance obligations, it takes up to 20 days before the first daily allowance is paid, even with a partial incapacity for work. The case also shows that, if someone is ill at the start of unemployment, the unemployment fund can reduce the daily allowance while the waiting period remains unchanged. The Federal Supreme Court did not decide whether this reduction was correct in this case; for temporary illness, Art. 28 AVIG may provide for a full daily allowance. For longer illnesses, timely clarification with sickness benefit and disability insurance is crucial."
+    }
+   ],
+   "_src": "8121350871ed"
+  },
+  "8c-264-2026-kurzarbeit-zeiterfassung-unauffindbar-rueckforderung": {
+   "title": "FSC 8C_264/2026: short-time work compensation repaid because time records could not be found",
+   "seo_title": "FSC 8C_264/2026: repaying short-time work without time records",
+   "teaser": "A business must repay CHF 53,006 in short-time work compensation. The time records were held by an employee who died suddenly and were not available at the SECO audit three years later. The Federal Supreme Court does not accept this as an excuse.",
+   "summary": "Anyone who receives short-time work compensation must keep the company's working-time records for five years and be able to produce them during an audit. A sole proprietorship could not do this because the documents were in the home of the responsible employee, who had died. On 2 December 2026, the Federal Supreme Court confirmed the repayment of CHF 53,006.45: the loss of a key person is an organisational risk borne by the employer.",
+   "takeaways": [
+    "Store time records from short-time work centrally and with access controls, not with individual people, on private devices or in private premises. The retention period is five years (Art. 46b para. 2 AVIV).",
+    "Storage alone is not enough: only time records kept daily, continuously and contemporaneously have evidential value. Lists or estimates drawn up afterwards do not replace them.",
+    "Arrange cover: at least two people should know where the documents are and be able to access them. If a key person leaves or is absent, secure the documents immediately.",
+    "Expect audits years later: repayment can be demanded up to five years after payment (Art. 25 para. 2 ATSG). Check older short-time work files for completeness now.",
+    "When claiming, calculate target hours correctly, taking public holidays into account; auditors recalculate them."
+   ],
+   "sections": [
+    {
+     "h": "The case: an audit three years after the last claim",
+     "p": "From March 2020 to March 2022, a sole proprietorship received a total of CHF 220,767.90 in short-time work compensation for its employees. In May 2025, an external auditor acting on behalf of SECO checked the claims on site. The owner was unable to produce company working-time records for the whole claim period. SECO then demanded repayment of CHF 53,006.45: CHF 51,341.30 because of the missing time records and CHF 1,665.15 because individual public holidays had not been taken into account when calculating target hours in three months. The Federal Administrative Court (B-7870/2025) and now the Federal Supreme Court confirmed the repayment."
+    },
+    {
+     "h": "Why the death of the person responsible changed nothing",
+     "p": "The owner argued that the documents had been in the home of the employee who kept the time records and who died suddenly in June 2022. After that, they were no longer accessible. The Federal Supreme Court adopts the lower court's reasoning: this concerns the company's internal organisation, and the employer bears the consequences of organisational shortcomings or the loss of a key person. It would have been reasonable to secure or recover the documents afterwards. Moreover, time records only count as evidence if they were kept daily, continuously and contemporaneously. Since they were not available at all, it could not even be checked whether an adequate system had existed."
+    },
+    {
+     "h": "What SECO let stand",
+     "p": "SECO did not proceed without any differentiation. For employees and months in which all work had demonstrably been lost, it waived repayment despite the missing time records. Where work is lost completely, there are no hours worked to check. Repayment was demanded for the months with partial loss of work, where without records it is impossible to establish how much work was actually done. The additional reduction for public holidays shows that auditors also recalculate target hours."
+    },
+    {
+     "h": "Waiver is a separate procedure",
+     "p": "The owner also argued that it was shocking to impose such a sum on him in this particular situation. The Federal Supreme Court did not consider this: whether repayment is waived because of good faith and serious hardship (Art. 25 para. 1 second sentence ATSG) is a separate question that had not been decided in the contested decision. Anyone seeking a waiver must apply for it separately. Ruling 8C_305/2026 shows how strict the courts are here: the lack of reliable time records generally rules out good faith. Ruling 8C_264/2026 was issued in the simplified procedure with summary reasons."
+    }
+   ],
+   "_src": "4afd5f4855e9"
   }
  },
  "termine": {

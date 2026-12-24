@@ -92,6 +92,397 @@
     }
    ],
    "_src": "a6487402204f"
+  },
+  "4a-4-2026-datenschutz-auskunftsrecht-firmen-einpersonen-gmbh": {
+   "title": "TF 4A_4/2026: nessun diritto d'accesso LPD per le aziende – nemmeno tramite il titolare di una Sagl unipersonale",
+   "seo_title": "TF 4A_4/2026: nessun diritto d'accesso LPD per le aziende",
+   "teaser": "Con la nuova legge sulla protezione dei dati la LPD protegge ormai solo le persone fisiche. In una sentenza destinata alla pubblicazione il Tribunale federale ne trae conseguenze chiare: una Sagl non può chiedere informazioni sui propri dati, e il suo gerente non può aggirare il problema con il proprio diritto d'accesso.",
+   "summary": "Con la sentenza 4A_4/2026 del 17 novembre 2026, destinata alla pubblicazione nella raccolta ufficiale, il Tribunale federale ha respinto l'azione d'informazione di una Sagl ginevrina e del suo gerente contro una commissione paritetica. Secondo la LPD in vigore dal 1° settembre 2023 le persone giuridiche non hanno più alcun diritto d'accesso; il nuovo diritto vale anche per le procedure in cui all'entrata in vigore non c'era ancora una decisione di prima istanza (art. 70 LPD). Il gerente e unico titolare riceve solo i propri dati personali, non quelli dell'azienda, nemmeno in una Sagl unipersonale.",
+   "takeaways": [
+    "Rispondere alle richieste d'accesso secondo l'art. 25 LPD solo se provengono da persone fisiche; per richieste di un'azienda verificare se esiste un'altra base, per esempio un contratto o una procedura in corso.",
+    "Se una persona presenta la richiesta come organo o titolare, consegnare solo i suoi dati personali, non quelli sull'azienda o su terzi, per esempio collaboratori.",
+    "Documentare internamente la delimitazione nella procedura d'accesso: quali dati riguardano la persona e quali no; ciò facilita la motivazione in caso di azione.",
+    "L'azienda che vuole sapere che cosa ha registrato un'autorità dovrebbe valutare l'esame degli atti o la legge sulla trasparenza; la LPD non aiuta più le persone giuridiche."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: controllo in cantiere e una denuncia",
+     "p": "Durante un controllo in un cantiere a Ginevra nel settembre 2021, i controllori della commissione paritetica del ramo della finitura edile hanno dubitato che tre operai fossero davvero indipendenti. La commissione ha dapprima inflitto una pena convenzionale di CHF 3'000, ma l'ha annullata dopo aver constatato che l'azienda non apparteneva affatto al ramo della finitura. Ciononostante ha denunciato l'azienda all'autorità cantonale contro il lavoro nero, che ha poi abbandonato la procedura. La Sagl e il suo gerente, che la detiene da solo tramite una holding, hanno quindi chiesto informazioni su tutti i dati che la commissione aveva trattato su di loro. L'azione è stata introdotta nel dicembre 2022, la sentenza di prima istanza è stata pronunciata nel dicembre 2024."
+    },
+    {
+     "h": "La nuova LPD vale anche per le azioni pendenti",
+     "p": "La vecchia legge sulla protezione dei dati proteggeva anche le persone giuridiche, la nuova LPD solo le persone fisiche (art. 5 lett. b LPD). L'azienda sosteneva che per la sua azione, introdotta prima dell'entrata in vigore, valesse ancora il vecchio diritto. Il Tribunale federale lo ha negato: l'art. 70 LPD riserva il vecchio diritto solo per i ricorsi contro decisioni di prima istanza pronunciate prima del 1° settembre 2023, e questa regola vale anche per le procedure civili. Se l'azione era allora ancora pendente in prima istanza, vale il nuovo diritto. Con un testo così chiaro non restava spazio per ricorrere a principi generali del diritto transitorio. Alla Sagl mancava quindi la legittimazione attiva."
+    },
+    {
+     "h": "I dati dell'azienda non sono i dati del titolare",
+     "p": "Il gerente sosteneva che in una Sagl unipersonale i dati dell'azienda fossero al contempo i suoi. Il Tribunale federale ha sì confermato che la nozione di dati personali va interpretata in senso ampio e comprende anche indicazioni professionali. I suoi dati personali si limitavano però qui alla doppia menzione come gerente. Le altre indicazioni, per esempio sugli operai controllati e sul rispetto del contratto collettivo di lavoro, riguardavano l'azienda o i lavoratori. Per via dell'autonomia giuridica delle persone giuridiche (art. 52 CC) i loro dati vanno separati da quelli della persona che sta dietro. Un accesso tramite il titolare è possibile solo se i dati si riferiscono in realtà a lui personalmente; altrimenti si tratterebbe di una richiesta d'accesso inammissibile su dati di terzi."
+    },
+    {
+     "h": "Valutazione per le imprese",
+     "p": "La sentenza chiarisce una questione aperta dalla revisione della LPD e dovrebbe essere pubblicata come decisione di principio. Per le imprese ha due facce. Chi tratta dati non deve rispondere secondo la LPD alle richieste d'accesso di aziende, per esempio di concorrenti, fornitori o controparti in una lite. Allo stesso tempo un'impresa non può più usare la LPD per sapere che cosa hanno registrato su di lei autorità, associazioni od organi di controllo; restano altre vie, per esempio l'esame degli atti nella procedura amministrativa, la legge sulla trasparenza presso le autorità o la protezione civile della personalità e contro la concorrenza sleale. Organi e collaboratori mantengono il loro diritto d'accesso, ma solo per i dati che li riguardano personalmente. Nel rapporto di lavoro il diritto d'accesso dei collaboratori al loro dossier del personale resta invariato."
+    }
+   ],
+   "_src": "d327f5cd37ea"
+  },
+  "1c-168-2026-kuendigung-probezeit-konflikt-fuersorgepflicht": {
+   "title": "TF 1C_168/2026: disdetta nel periodo di prova dopo un conflitto con i superiori – quando era ammissibile",
+   "seo_title": "TF 1C_168/2026: disdetta nel periodo di prova dopo un conflitto",
+   "teaser": "Una cancelliera del Tribunale amministrativo federale ha accusato una giudice di mobbing e ha perso il posto ancora nel periodo di prova. Il Tribunale federale conferma la disdetta: il datore di lavoro aveva reagito e la fiducia era venuta meno in modo dimostrabile. Il caso riguarda il diritto del personale federale, ma mostra che cosa conta nei conflitti durante il periodo di prova.",
+   "summary": "Con la sentenza 1C_168/2026 del 24 novembre 2026 il Tribunale federale ha confermato la disdetta di una cancelliera durante il periodo di prova e respinto un'indennità di circa CHF 120'000 per disdetta abusiva. Secondo l'istanza precedente bastava la prognosi, fondata su fatti concreti, che non sarebbe nato un rapporto di lavoro costruttivo. Il tribunale ha negato una violazione del dovere di assistenza, perché il datore di lavoro, su sua richiesta, aveva subito esonerato la collaboratrice dal lavoro per la giudice in questione e organizzato più colloqui chiarificatori. Si tratta di un rapporto di lavoro di diritto pubblico secondo la legge sul personale federale; per i datori di lavoro privati valgono in parte criteri diversi.",
+   "takeaways": [
+    "Cosa significa per l'HR: prendere subito sul serio un'accusa di mobbing o di vessazione anche nel periodo di prova e adottare una misura di protezione, per esempio sospendere provvisoriamente la collaborazione con la persona accusata.",
+    "Documentare per iscritto colloqui chiarificatori, colloqui sul conflitto e liberazioni dal lavoro con data, partecipanti ed esito; in caso di lite contano gli atti.",
+    "Nel servizio pubblico poter dimostrare concretamente i motivi di una disdetta nel periodo di prova; nel rapporto di lavoro privato non serve alcun motivo, ma una disdetta abusiva resta possibile anche nel periodo di prova.",
+    "Non collegare certificato di lavoro e accordo di risoluzione: la collaboratrice può chiedere un certificato indipendentemente da un accordo (art. 330a CO)."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: desiderio di telelavoro, accusa di mobbing, liberazione dal lavoro",
+     "p": "Dal giugno 2024 la donna lavorava all'80 per cento come cancelliera, per metà per un giudice e per metà per una giudice. Durante i sei mesi di periodo di prova una direttiva interna non prevedeva il telelavoro. Al colloquio intermedio di fine agosto prestazioni e comportamento sono stati valutati come buoni; la giudice non voleva però garantirle di poter lavorare da casa due giorni alla settimana dopo il periodo di prova. Poco dopo la collaboratrice ha accusato la giudice di vessazioni. Dal giorno seguente non ha più dovuto lavorare per lei; sono seguiti un colloquio moderato presso il servizio di fiducia e un colloquio formale sul conflitto. Poiché il conflitto si è esteso al suo superiore diretto, all'inizio di novembre è stata liberata dal lavoro e a fine novembre 2024 è stata licenziata con un termine di sette giorni."
+    },
+    {
+     "h": "Che cosa ha esaminato il Tribunale federale",
+     "p": "L'istanza precedente, il Tribunale penale federale, ha rilevato che nel diritto del personale federale una disdetta nel periodo di prova deve sì essere motivata, ma può fondarsi anche su motivi personali oggettivati, per esempio se una collaborazione senza attriti non appare possibile. La collaboratrice partiva lei stessa da questi principi; il Tribunale federale non li ha quindi ridefiniti. Ha esaminato soprattutto se gli accertamenti dei fatti fossero arbitrari e lo ha negato: dagli atti risultava che anche il superiore diretto aveva perso la fiducia a causa del tono percepito come inappropriato e per questo rinunciava al suo lavoro. Lei non si era opposta alla liberazione dal lavoro. Se la giudice avesse avuto conflitti anche con altri collaboratori non aveva rilevanza per questa prognosi."
+    },
+    {
+     "h": "Nessuna violazione del dovere di assistenza",
+     "p": "Una disdetta può essere abusiva se in un conflitto il datore di lavoro non adotta tutte le misure ragionevolmente esigibili per disinnescarlo (DTF 132 III 115). L'istanza precedente ha rilevato che nel periodo di prova valgono criteri diversi: il datore di lavoro deve adoperarsi per una conciliazione, ma non vincolarsi a lungo termine se presto emergono problemi nella collaborazione. Il Tribunale federale ha confermato che il datore di lavoro aveva fatto abbastanza, poiché aveva accolto dal giorno seguente il desiderio di non lavorare più per la giudice. Il superiore non doveva sostenere al colloquio intermedio il desiderio di telelavoro dopo il periodo di prova, perché il proseguimento del rapporto era allora ancora aperto. Anche altre accuse, per esempio un certificato benevolo prospettato solo in caso di firma di un accordo di risoluzione, non hanno reso la disdetta abusiva nel caso concreto: la decisione formale non conteneva un simile nesso, e la donna non ha sostenuto di non aver ricevuto alcun certificato."
+    },
+    {
+     "h": "Che cosa ne vale per i datori di lavoro privati",
+     "p": "La sentenza riguarda un rapporto di lavoro di diritto pubblico secondo la legge sul personale federale (LPers), in cui il Codice delle obbligazioni si applica solo per analogia. Nel diritto del lavoro privato una disdetta nel periodo di prova non richiede un motivo particolare; il termine è di sette giorni (art. 335b CO). Anche una disdetta nel periodo di prova può però essere abusiva, tenendo conto dello scopo del periodo di prova (DTF 134 III 108). Trasferibile è soprattutto la linea sul dovere di assistenza: chi protegge rapidamente in caso di accusa di mobbing, offre colloqui e lo documenta è in una posizione nettamente migliore in caso di lite. Il caso mostra inoltre quanto rapidamente un conflitto con una persona possa estendersi all'intero team."
+    }
+   ],
+   "_src": "99c5d3b14833"
+  },
+  "insolvenzentschaedigung-freistellung-nachlassstundung-kger-vd-casso-2026-1035": {
+   "title": "Indennità per insolvenza: niente soldi per il salario di liberazione dopo l'inizio della moratoria concordataria (TC VD CASSO 2026/1035)",
+   "seo_title": "Indennità per insolvenza con liberazione e moratoria",
+   "teaser": "Un collaboratore liberato dal lavoro non ha ricevuto il salario per le ultime tre settimane e mezza del termine di disdetta né dal datore di lavoro né dalla cassa disoccupazione. Il tribunale vodese delle assicurazioni sociali conferma: l'indennità per insolvenza copre solo il salario fino al giorno prima della moratoria concordataria provvisoria. La sentenza di un giudice unico può ancora essere impugnata al Tribunale federale.",
+   "summary": "Con la sentenza CASSO 2026/1035 del 30 novembre 2026 la Corte delle assicurazioni sociali del Tribunale cantonale vodese ha respinto il ricorso di un lavoratore. Era liberato dal lavoro durante il termine di disdetta; dal 7 gennaio 2025 il suo datore di lavoro era in moratoria concordataria provvisoria. La cassa disoccupazione ha versato l'indennità per insolvenza fino al 6 gennaio, ma non per il resto del mese. Il tribunale le ha dato ragione: sono coperti in linea di principio solo i crediti salariali per il periodo precedente l'evento determinante, e l'eccezione per i lavoratori in buona fede dopo una dichiarazione di fallimento non vale per una moratoria concordataria. La decisione è cantonale; un ricorso al Tribunale federale era possibile entro 30 giorni, non è noto se sia stato interposto.",
+   "takeaways": [
+    "Cosa significa per l'HR: in caso di moratoria concordataria imminente, indicare per iscritto ai collaboratori liberati dal lavoro di annunciarsi all'URC; secondo questa sentenza l'indennità per insolvenza non copre il periodo dopo l'inizio della moratoria.",
+    "Delimitare conteggi salariali, saldi di vacanze e di tempo al giorno precedente la moratoria concordataria provvisoria; la cassa separa i crediti esattamente a questa data.",
+    "Formulare chiaramente le liberazioni dal lavoro (da quando, con o senza riserva di richiamo, autorizzazione per un nuovo posto); da ciò dipende come la cassa disoccupazione valuta il periodo.",
+    "Se dopo la moratoria si arriva comunque al fallimento, inizia un nuovo termine di 60 giorni dalla pubblicazione; informarne i collaboratori."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: liberato dal lavoro, poi moratoria concordataria",
+     "p": "Il datore di lavoro, una società anonima vodese, ha licenziato il buyer a fine novembre 2024 per fine gennaio 2025 e lo ha liberato dal lavoro durante il termine di disdetta, con riserva di un eventuale richiamo. Il 7 gennaio 2025 il tribunale distrettuale ha concesso all'azienda una moratoria concordataria provvisoria, poi diventata definitiva e prorogata fino a maggio 2026. Il salario di dicembre e gennaio è rimasto non pagato. La cassa disoccupazione ha versato un'indennità per insolvenza di CHF 12'832.45 lordi: il salario di dicembre, il salario dal 1° al 6 gennaio nonché i saldi di vacanze e di tempo. Per il periodo dal 7 al 31 gennaio ha rifiutato. Il commissario, dal canto suo, non ha trattato questo credito come debito della massa, ma come normale credito concordatario."
+    },
+    {
+     "h": "Che cosa ha deciso il tribunale",
+     "p": "L'indennità per insolvenza copre i crediti salariali degli ultimi quattro mesi di un rapporto di lavoro (art. 52 cpv. 1 LADI) e vale per analogia anche in caso di moratoria concordataria (art. 58 LADI). Secondo il tribunale sono coperti in linea di principio solo i crediti per il periodo precedente l'evento determinante, qui la moratoria provvisoria; il passaggio alla moratoria definitiva e la sua proroga non fanno nascere un nuovo diritto. Il lavoratore si è richiamato all'art. 52 cpv. 1bis LADI, secondo cui eccezionalmente è coperto anche il salario dopo la dichiarazione di fallimento se qualcuno in buona fede non ne sapeva nulla. Il tribunale non applica questa eccezione alla moratoria concordataria, perché la moratoria mira alla continuazione dell'azienda e non alla sua liquidazione. Rileva però che un fallimento successivo sarebbe un evento determinante a sé, per il quale una domanda sarebbe possibile entro 60 giorni dalla pubblicazione nel Foglio ufficiale svizzero di commercio (art. 53 cpv. 1 LADI)."
+    },
+    {
+     "h": "Liberazione dal lavoro e assicurazione contro la disoccupazione",
+     "p": "Il tribunale ricorda la giurisprudenza del Tribunale federale (DTF 132 V 82, DTF 137 V 96): l'indennità per insolvenza garantisce il salario per il lavoro svolto o per il periodo in cui qualcuno deve restare a disposizione del datore di lavoro. Chi è liberato dal lavoro durante il termine di disdetta è considerato in linea di principio idoneo al collocamento e può mettersi a disposizione del collocamento; per questo periodo è di regola rinviato all'indennità di disoccupazione. Diverso può essere il caso se il datore di lavoro non accetta il lavoro offerto e tiene la persona sulla corda con promesse (mora del datore di lavoro secondo l'art. 324 CO). Il diritto al salario nei confronti del datore di lavoro resta in ogni caso, nel caso concreto però solo come credito nella procedura concordataria."
+    },
+    {
+     "h": "Valutazione per l'HR",
+     "p": "La sentenza mostra una lacuna che sorprende molti collaboratori: secondo il diritto del lavoro il salario è dovuto fino alla fine del termine di disdetta, ma la cassa disoccupazione interviene solo per una parte. Proprio nelle aziende in difficoltà i collaboratori vengono spesso mandati a casa, come da ultimo nel caso Leclanché, di cui HR Radar ha riferito. Per le persone interessate è decisivo annunciarsi presto all'URC, affinché per il periodo di liberazione venga eventualmente versata l'indennità di disoccupazione. Si tratta di una decisione cantonale di un giudice unico; il Tribunale federale non ha quindi deciso la questione dell'art. 52 cpv. 1bis LADI in caso di moratoria concordataria."
+    }
+   ],
+   "_src": "cdb98e29da9f"
+  },
+  "lohnausweis-ausfuellen-haeufige-fehler-2027": {
+   "title": "Compilare il certificato di salario: gli errori più frequenti di gennaio – e cosa cambia dal 2027",
+   "seo_title": "Certificato di salario: gli errori più frequenti 2026/2027",
+   "teaser": "A gennaio i datori di lavoro inviano i certificati di salario per il 2026. Chi registra correttamente auto aziendale, spese, indennità giornaliere e regali si risparmia domande degli uffici fiscali, correzioni e nel peggiore dei casi multe. Un percorso attraverso il modulo, cifra per cifra.",
+   "summary": "Per i certificati di salario dell'anno 2026 valgono ancora le istruzioni valide dal 1° gennaio 2026; le nuove istruzioni 2027 con la regola più mite sui regali riguardano solo l'anno fiscale 2027. La maggior parte degli errori avviene nella casella F e con l'auto aziendale, con le indennità giornaliere, con le spese e con i regali in natura oltre CHF 600. Il datore di lavoro è tenuto per legge ad attestare: errori per negligenza si possono sanare con un certificato di salario corretto, mentre indicazioni intenzionalmente false possono comportare multe, una responsabilità solidale per le imposte sottratte e procedimenti penali.",
+   "takeaways": [
+    "Allestire i certificati di salario 2026 secondo le istruzioni valide dal 1° gennaio 2026; applicare le istruzioni 2027 solo alle prestazioni da gennaio 2027.",
+    "Sommare regali in natura e buoni per persona: se nel 2026 superano CHF 600, l'intero importo va nella cifra 2.3, i regali in denaro sempre nella cifra 1.",
+    "Confrontare i casi di indennità giornaliera con l'amministrazione del personale: le indennità versate tramite il datore di lavoro nella cifra 1 o 7, le indennità per perdita di guadagno versate direttamente come numero di giorni nella cifra 15.",
+    "Per le auto aziendali indicare lo 0,9 per cento del prezzo d'acquisto al mese (almeno CHF 150) nella cifra 2.2 e crociare la casella F; aggiungere nella cifra 2.3 gli abbonamenti generali non necessari.",
+    "Indicare sempre l'importo delle spese forfettarie e annotare nella cifra 15 un regolamento spese approvato; non dichiarare mai salario come spese, nemmeno su richiesta dei collaboratori.",
+    "Correggere errori dopo l'invio con un nuovo certificato di salario che sostituisce espressamente quello vecchio, servendo anche i cantoni con invio diretto."
+   ],
+   "sections": [
+    {
+     "h": "Situazione di partenza: a gennaio valgono ancora le istruzioni 2026",
+     "p": "Tra le feste e fine gennaio la maggior parte delle aziende allestisce i certificati di salario per l'anno trascorso. Fanno stato le istruzioni dell'Amministrazione federale delle contribuzioni e della Conferenza svizzera delle imposte valide per l'anno fiscale in questione. Per i certificati di salario 2026 è la versione valida dal 1° gennaio 2026. Le istruzioni 2027 pubblicate il 14 dicembre 2026 riguardano solo le prestazioni dal 1° gennaio 2027, ossia i certificati di salario che saranno inviati all'inizio del 2028. Come HR Radar ha riferito il 15 dicembre, modificano soprattutto la regola sui regali in natura oltre CHF 600. Chi converte già ora il software salari alla nuova versione rischia certificati di salario errati per il 2026. Non esiste un termine federale per la consegna; è usuale l'invio entro fine gennaio, e i cantoni possono avere prescrizioni proprie. Secondo le istruzioni 2026, Basilea Città, Berna, Friburgo, Giura, Neuchâtel, Soletta, Vaud e Vallese esigono inoltre un esemplare direttamente per l'amministrazione cantonale delle contribuzioni."
+    },
+    {
+     "h": "Situazione giuridica: obbligo di attestazione e cosa si rischia in caso di errori",
+     "p": "Secondo l'art. 127 cpv. 1 lett. a LIFD il datore di lavoro deve attestare per iscritto ai collaboratori le prestazioni che ha fornito loro. Le istruzioni esigono che figurino tutte le prestazioni e i vantaggi valutabili in denaro derivanti dal rapporto di lavoro, anche in caso di uscita nel corso dell'anno. Chi non adempie questo obbligo nonostante diffida può essere punito secondo l'art. 174 LIFD con una multa fino a CHF 1'000, nei casi gravi o di recidiva fino a CHF 10'000. Molto più caro diventa in caso di intenzionalità: chi presta intenzionalmente aiuto a una sottrazione d'imposta è punito secondo l'art. 177 LIFD con una multa fino a CHF 10'000 (nei casi gravi fino a CHF 50'000) e risponde inoltre solidalmente per l'imposta sottratta. L'art. 186 LIFD cita espressamente i certificati di salario: chi, per commettere una sottrazione d'imposta, fa uso di certificati di salario falsi nel contenuto allo scopo d'ingannare rischia una pena detentiva fino a tre anni o una pena pecuniaria. Se un certificato di salario falso valga inoltre come falsità in documenti secondo l'art. 251 CP dipende dal contesto; al di fuori della procedura fiscale il Tribunale federale ha negato un'accresciuta credibilità (sentenza 6B_624/2007). Per la pratica significa: una svista non è un dramma, purché venga corretta. Favori come salario dichiarato come spese non dovrebbero essere accettati da nessun datore di lavoro, anche se i collaboratori lo chiedono."
+    },
+    {
+     "h": "Salario, indennità giornaliere e bonus: cifre 1, 3, 7 e casella E",
+     "p": "Nella casella E vanno sempre la data d'entrata e d'uscita, anche in caso di impiego per tutto l'anno. Nella cifra 1 figura il salario ordinario con tutte le indennità, compresi gli assegni familiari, e con le indennità giornaliere delle assicurazioni versate tramite il datore di lavoro. Le indennità giornaliere dell'assicurazione malattia, infortuni e invalidità o di maternità non comprese nella cifra 1 vanno nella cifra 7. Se le indennità per perdita di guadagno non passano attraverso il datore di lavoro, nella cifra 15 va sempre indicato il numero di giorni. Qui nascono molte domande, perché contabilità salariale e amministrazione del personale non confrontano i casi di indennità giornaliera. Bonus, indennità d'entrata e d'uscita nonché premi di fedeltà e d'anzianità vanno in linea di principio nella cifra 3; in caso di rapporto di lavoro per tutto l'anno si può rinunciarvi e indicare tutto nella cifra 1. In caso di entrate o uscite in corso d'anno l'indicazione separata è invece importante, perché le prestazioni irregolari sono trattate diversamente nella conversione in un reddito annuo. In caso di tempo parziale nella cifra 15 va un'annotazione corrispondente."
+    },
+    {
+     "h": "Auto aziendale, abbonamento generale, casella F e casella G",
+     "p": "L'uso privato dell'auto aziendale è registrato forfettariamente con lo 0,9 per cento del prezzo d'acquisto al mese nella cifra 2.2, calcolato senza IVA e con gli accessori speciali, almeno CHF 150 al mese. Con un prezzo d'acquisto di CHF 43'000 risultano CHF 4'644 all'anno. Secondo le FAQ, con questo forfait è compensato il tragitto per recarsi al lavoro, perciò va crociata la casella F. Se invece si tiene un registro di bordo, i chilometri privati, compreso il tragitto al lavoro, vengono aggiunti a 75 centesimi al chilometro. Un errore frequente riguarda l'abbonamento generale: se è necessario per motivi professionali, perché i singoli biglietti costerebbero almeno altrettanto, basta la croce nella casella F. Se non è necessario, il suo valore va nella cifra 2.3. La casella G va crociata in caso di Lunch-Check, di pasti a prezzo ridotto nella mensa e di contributi per i pasti per collaboratori che lavorano fuori sede dal 40 al 60 per cento. I Lunch-Check oltre CHF 180 al mese sono inoltre salario nella cifra 1. Chi lavora fuori sede per più del 60 per cento riceve, invece della croce, l'annotazione nella cifra 15 che il pranzo è pagato dal datore di lavoro."
+    },
+    {
+     "h": "Spese e formazione continua: tenere correttamente la cifra 13",
+     "p": "Le spese effettive non devono essere indicate in cifre se sono rispettate le prescrizioni delle istruzioni; basta allora la croce nella cifra 13.1.1. Le spese forfettarie vanno invece sempre indicate con l'importo nella cifra 13.2, anche con un regolamento spese approvato, la cui approvazione va annotata nella cifra 15. Se il datore di lavoro rimborsa su giustificativo i costi di una postazione di lavoro esterna, per esempio in telelavoro, l'importo figura tra le altre spese effettive con l'annotazione «Spese per postazione di lavoro esterna»; una partecipazione forfettaria rientra nelle altre spese forfettarie. Dal punto di vista del datore di lavoro conviene un regolamento spese approvato: crea certezza del diritto nei confronti dell'ufficio fiscale e risparmia discussioni nel singolo caso. I forfait dovrebbero comunque corrispondere grosso modo ai costi effettivi, altrimenti rischiano di essere ripresi come salario. Per la formazione e il perfezionamento (cifra 13.3) l'indicazione decade se il datore di lavoro paga direttamente la scuola. Le fatture intestate alla collaboratrice o al collaboratore vanno invece sempre attestate."
+    },
+    {
+     "h": "Regali, sconti e partecipazioni dei collaboratori",
+     "p": "Per il certificato di salario 2026 vale ancora la vecchia regola, più severa, sui regali: i regali in natura usuali per Natale, compleanno o occasioni simili restano non menzionati fino a CHF 600 per anno civile. Se il limite è superato, l'intero importo va nella cifra 2.3, non solo l'eccedenza. Solo dall'anno fiscale 2027 basta la parte oltre CHF 600. I buoni valgono come regali in natura, il denaro è invece sempre salario. Per i biglietti d'ingresso a manifestazioni culturali e sportive vale il limite di CHF 600 complessivi all'anno. Per l'AVS, in caso di superamento del limite, resta soggetto a contribuzione l'intero valore, anche nel 2027. Gli sconti usuali nel settore sui propri prodotti per uso personale sono ammessi secondo le istruzioni fino a CHF 2'500 all'anno senza indicazione nella cifra 14, purché coprano almeno il prezzo di costo. Per le azioni dei collaboratori, la differenza tra valore venale e prezzo d'acquisto figura nella cifra 5, con un allegato che possa essere chiaramente attribuito al certificato di salario. Per i diritti in aspettativa, per esempio determinate opzioni o azioni fantasma, non figura alcun importo, ma un'indicazione nella cifra 15."
+    },
+    {
+     "h": "Altri ostacoli e come correggere gli errori",
+     "p": "Nella cifra 9 figura solo la quota del lavoratore ad AVS, AI, IPG, AD e INP; i premi dell'indennità giornaliera di malattia e quelli complementari LAINF non ne fanno parte. Nella cifra 10 figurano solo i contributi LPP e i riscatti effettivamente dedotti dal salario; i riscatti privati li attesta la cassa pensioni stessa. La deduzione dell'imposta alla fonte figura al lordo nella cifra 12. Se il datore di lavoro si assume l'imposta alla fonte, va indicato come prestazione nella cifra 7. Chi allestisce più certificati di salario per la stessa persona, per esempio dopo un cambiamento all'interno del gruppo, lo annota nella cifra 15. Un utile test di plausibilità è il confronto del salario lordo nella cifra 8 con la notifica dei salari AVS, anch'essa dovuta secondo l'art. 36 OAVS entro 30 giorni dalla fine dell'anno; le differenze dovrebbero potersi spiegare con regali, spese o indennità giornaliere. Se un errore viene scoperto dopo l'invio, il datore di lavoro allestisce un nuovo certificato di salario con l'annotazione che sostituisce quello della data originale e, nei cantoni con invio diretto, trasmette la correzione anche all'amministrazione delle contribuzioni."
+    },
+    {
+     "h": "Come procedere in cinque passi",
+     "p": "Primo, lasciare il software per l'anno fiscale 2026 sulle istruzioni 2026 e pianificare la conversione alla versione 2027 solo per l'elaborazione dei salari di gennaio 2027. Secondo, filtrare i casi particolari prima della stampa: entrate e uscite, casi di indennità giornaliera, auto aziendali, abbonamenti generali, partecipazioni dei collaboratori, persone soggette all'imposta alla fonte e persone con spese forfettarie. Terzo, sommare regali e buoni per persona, anche se fanno regali reparti o sedi diversi. Quarto, confrontare la cifra 8 con la massa salariale AVS e verificare nella cifra 15 le annotazioni necessarie. Quinto, documentare la consegna, allegare le copie per i cantoni con invio diretto e definire una procedura per le correzioni. Chi nel corso dell'anno disciplina chiaramente per iscritto le regole su spese, auto e regali ha il minor lavoro a gennaio."
+    }
+   ],
+   "_src": "dde84bca61e2"
+  },
+  "abgangsentschaedigung-arbeitslosengeld-148200-versger-sg-avi-2025-35": {
+   "title": "Indennità di partenza: oltre CHF 148'200 ritarda l'indennità di disoccupazione (TAs SG AVI 2025/35)",
+   "seo_title": "Indennità di partenza ritarda la disoccupazione: sentenza SG",
+   "teaser": "Un manager ha ricevuto all'uscita indennità per oltre CHF 630'000 e si è annunciato disoccupato. Il Tribunale delle assicurazioni di San Gallo fa i conti: le indennità giornaliere arrivano solo circa 22 mesi dopo la fine del posto. Cosa dovrebbe sapere l'HR sull'accordo di risoluzione.",
+   "summary": "Con la decisione AVI 2025/35 dell'11 novembre 2026 il Tribunale delle assicurazioni di San Gallo ha confermato che le indennità all'uscita differiscono l'inizio dell'indennità di disoccupazione nella misura in cui superano la franchigia di CHF 148'200. Fa stato quanti salari mensili copre l'importo residuo; nel caso erano 22,48 mesi. Né la denominazione nell'accordo di risoluzione né il richiamo al diritto estero di protezione dalla disdetta hanno cambiato qualcosa. Per l'HR significa: suddividere correttamente le indennità di partenza e informare presto le persone interessate sulle conseguenze.",
+   "takeaways": [
+    "Nell'accordo di risoluzione indicare separatamente la data della disdetta, la fine del termine di disdetta ordinario e i singoli pagamenti: salario fino alla fine del termine, indennità legali e indennità volontaria.",
+    "In caso di indennità oltre CHF 148'200 informare i collaboratori che l'indennità di disoccupazione può essere posticipata e rinviarli alla cassa disoccupazione per i calcoli.",
+    "Se una parte dell'indennità deve confluire nella cassa pensioni, disciplinarlo nell'accordo e attuarlo rapidamente; è deducibile al massimo l'importo limite superiore LPP (2027: CHF 92'160).",
+    "Compilare in modo completo gli attestati del datore di lavoro, compresi bonus e indennità: cassa e tribunale vi basano il calcolo."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: tre posti, due indennità",
+     "p": "Fino a fine febbraio 2024 l'assicurato aveva in parallelo tre rapporti di lavoro con società dello stesso gruppo in Svizzera e in Germania. Tutti e tre sono terminati con accordi di risoluzione per il 29 febbraio 2024, firmati però solo nel novembre 2024. Da due datori di lavoro ha ricevuto indennità: circa CHF 77'000 (più CHF 1'527 per contributi previdenziali) ed EUR 590'000, pari a circa CHF 554'000. Fino a dicembre 2024 era comunque escluso dall'indennità di disoccupazione per i suoi mandati di consiglio d'amministrazione nel gruppo, come ha confermato il Tribunale federale nell'aprile 2026 (8C_303/2025). Per il periodo successivo la cassa disoccupazione ha sommato le indennità e differito l'inizio del termine quadro ad aprile 2025; l'assicurato chiedeva le indennità giornaliere già da ottobre 2024."
+    },
+    {
+     "h": "La regola: franchigia di CHF 148'200, il resto conta in salari mensili",
+     "p": "Finché sussistono pretese di salario o d'indennizzo fino alla fine del termine di disdetta ordinario, non vi è perdita di lavoro computabile (art. 11 cpv. 3 LADI, art. 10h OADI). Ciò che il datore di lavoro paga in più vale come prestazione volontaria e differisce il diritto nella misura in cui supera l'importo massimo del guadagno assicurato di CHF 148'200 (art. 11a LADI, art. 10a OADI). Gli importi utilizzati per la previdenza professionale si possono dedurre fino all'importo limite superiore LPP (art. 10b OADI). Si tratta di un differimento del diritto (art. 11a LADI), non di una sospensione del diritto all'indennità per colpa propria (art. 30 LADI). Per quanto tempo il diritto è differito risulta dividendo l'importo residuo per il salario mensile del posto che ha generato la prestazione (art. 10c cpv. 2 OADI). Fa stato il salario effettivo, bonus compresi, anche se supera il salario massimo assicurato; il termine decorre dal giorno successivo alla fine del rapporto di lavoro, indipendentemente da quando ci si annuncia."
+    },
+    {
+     "h": "Che cosa ha deciso il tribunale e perché è andata peggio",
+     "p": "L'assicurato voleva suddividere la grande indennità: sette salari mensili per il termine di disdetta secondo il diritto tedesco e dodici salari mensili come indennità «involontaria», che non avrebbe dovuto contare. Il tribunale non lo ha seguito; anche una simile indennità andrebbe considerata, e la suddivisione conta soprattutto per le deduzioni, che qui erano comunque state concesse integralmente. Nemmeno poteva escludere la parte che aritmeticamente spettava ai suoi anni in Germania: il diritto è nato solo nel 2024, quando era da tempo assicurato in Svizzera. I riscatti nella cassa pensioni di CHF 50'000 non sono stati considerati, perché li aveva effettuati solo dopo la decisione su opposizione. Infine il tribunale ha ricalcolato il salario mensile sulla base dei conteggi salariali dei due datori di lavoro paganti, arrivando a CHF 21'485 invece di circa CHF 36'000; con ciò l'importo computabile di CHF 482'991 copre 22,48 mesi, e le indennità giornaliere spettano al più presto dal 15 gennaio 2026. Dalla pubblicazione non risulta se la decisione sia stata impugnata al Tribunale federale."
+    },
+    {
+     "h": "Valutazione per i datori di lavoro",
+     "p": "Per la maggior parte delle indennità di partenza la franchigia di CHF 148'200 non viene raggiunta e non cambia nulla. In caso di uscite di quadri, piani sociali generosi o collaboratori di lunga data un'indennità può però posticipare di mesi la riscossione dell'indennità di disoccupazione, cosa che spesso sorprende le persone interessate e appesantisce le trattative. Il caso mostra anche quanto siano delicati gli accordi di risoluzione firmati solo mesi dopo l'uscita: il tribunale non ha più potuto accertare quando era stata data la disdetta e quali pretese sussistevano. Contratti chiari e attestati del datore di lavoro corretti sono quindi nell'interesse di entrambe le parti. Il calcolo nel singolo caso lo fa la cassa disoccupazione, non il datore di lavoro."
+    }
+   ],
+   "_src": "8fa1aae07ac3"
+  },
+  "bvger-c-5250-2024-bvg-zwangsanschluss-auffangeinrichtung": {
+   "title": "Affiliazione d'ufficio LPP: cassa pensioni persa, retroattivamente all'istituto collettore (TAF C-5250/2024)",
+   "seo_title": "Affiliazione d'ufficio LPP: lezioni dal TAF C-5250/2024",
+   "teaser": "Una cassa pensioni ha disdetto il contratto d'affiliazione a un'azienda della ristorazione per contributi arretrati. Poiché l'azienda non ha presentato un nuovo contratto, è stata affiliata retroattivamente all'istituto collettore, e il Tribunale amministrativo federale lo conferma. Una lezione per ogni cambio di cassa pensioni al 1° gennaio.",
+   "summary": "Con la sentenza C-5250/2024 del 3 dicembre 2026 il Tribunale amministrativo federale ha confermato l'affiliazione d'ufficio di una Sagl alla Fondazione istituto collettore LPP con effetto retroattivo al 1° luglio 2023. La precedente cassa pensioni aveva sciolto il contratto per contributi arretrati, e l'azienda non ha potuto provare una nuova affiliazione. Per l'obbligo d'affiliazione basta una sola persona soggetta alla LPP; se la disdetta della vecchia cassa fosse legittima, il tribunale non lo esamina in questa procedura. L'azienda sopporta i costi dell'affiliazione e della procedura.",
+   "takeaways": [
+    "In caso di cambio di cassa pensioni al 1° gennaio 2027 firmare il nuovo contratto d'affiliazione prima della scadenza di quello vecchio e tenerne una copia a portata di mano.",
+    "Rispondere entro i termini alle lettere dell'istituto collettore o della cassa di compensazione sul controllo dell'affiliazione: con la convenzione d'affiliazione o con la conferma che non si occupa personale soggetto alla LPP.",
+    "Versare puntualmente i contributi alla CP; gli arretrati possono portare alla disdetta del contratto d'affiliazione, e una lite al riguardo non protegge dall'affiliazione d'ufficio.",
+    "Per ausiliari e impieghi in corso d'anno convertire il salario su un anno e confrontarlo con la soglia d'entrata 2027 di CHF 23'040."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: contratto disdetto, nessuna prova",
+     "p": "Una Sagl gestiva un ristorante e un albergo. La sua cassa pensioni ha sciolto entrambi i contratti d'affiliazione al 30 giugno 2023, secondo gli atti per contributi arretrati di CHF 7'500 e CHF 19'000, e ha comunicato all'istituto collettore che non era noto un nuovo istituto di previdenza. L'istituto collettore ha invitato l'azienda nel luglio 2023 e di nuovo nel maggio 2024 a presentare un nuovo contratto d'affiliazione o una conferma della cassa di compensazione che non era più occupato personale soggetto alla LPP. Ha indicato costi di almeno CHF 1'075. Poiché non è arrivato nulla, nel luglio 2024 ha decretato l'affiliazione d'ufficio con effetto retroattivo al 1° luglio 2023. L'azienda si è difesa sostenendo che la disdetta della vecchia cassa era illegittima e che vi aveva fatto opposizione."
+    },
+    {
+     "h": "Che cosa ha deciso il Tribunale amministrativo federale",
+     "p": "Il tribunale ha respinto il ricorso. Secondo la dichiarazione dei salari alla cassa di compensazione, dopo il 30 giugno 2023 l'azienda occupava più collaboratori il cui salario, convertito su un anno, superava l'allora soglia d'entrata di CHF 22'050 (art. 2 cpv. 2 LPP). Per l'obbligo d'affiliazione secondo l'art. 11 LPP basta già una sola persona da assicurare obbligatoriamente, perciò non erano necessari ulteriori accertamenti sugli impieghi di breve durata. L'azienda non ha potuto provare un contratto con un altro istituto di previdenza, sebbene sia tenuta a collaborare. Se la vecchia cassa pensioni avesse disdetto a ragione il contratto non è oggetto di questa procedura; questa lite deve essere condotta separatamente."
+    },
+    {
+     "h": "I collaboratori usciti rendono definitiva l'affiliazione",
+     "p": "Poiché più rapporti di lavoro erano terminati ancora prima della fine dell'anno, si era già verificato un caso di prestazione, per esempio prestazioni di libero passaggio per le persone uscite. In questo caso il datore di lavoro è affiliato per legge all'istituto collettore (art. 60 cpv. 2 lett. d LPP e art. 12 LPP), e ciò retroattivamente dal momento a partire dal quale avrebbe dovuto essere assicurato. Un'affiliazione volontaria successiva presso un'altra cassa non è allora più possibile. L'azienda deve sopportare i costi dell'istituto collettore secondo il suo regolamento sui costi e spese giudiziarie di CHF 800. La sentenza può essere impugnata al Tribunale federale entro 30 giorni dalla notifica."
+    },
+    {
+     "h": "Valutazione per il cambio d'anno",
+     "p": "Molte PMI cambiano cassa pensioni al 1° gennaio. La cassa precedente comunica lo scioglimento di un contratto d'affiliazione all'istituto collettore, che con il cosiddetto controllo della riaffiliazione verifica se esiste un nuovo contratto. Se manca la prova, rischia un'affiliazione d'ufficio con costi supplementari, anche se il cambio è in realtà organizzato e mancano solo i documenti. Il controllo avviene inoltre tramite la cassa di compensazione AVS, che verifica se i datori di lavoro da essa registrati sono affiliati a un istituto di previdenza registrato (art. 11 cpv. 4 a 6 LPP). Dal 2027 la soglia d'entrata è di CHF 23'040; per gli impieghi in corso d'anno vale il salario convertito su un anno."
+    }
+   ],
+   "_src": "42f42a0b6724"
+  },
+  "2c-33-2026-streikrecht-notdienst-gesetzliche-grundlage": {
+   "title": "TF 2C_33/2026: il servizio minimo in caso di sciopero richiede una legge, una direttiva non basta",
+   "seo_title": "TF 2C_33/2026: servizio minimo in caso di sciopero solo per legge",
+   "teaser": "In caso di sciopero del suo personale, la Città di Ginevra voleva ordinare per direttiva un servizio minimo in 19 dei 45 servizi. Il Tribunale federale conferma: chi limita il diritto di sciopero dei dipendenti ha bisogno di una base legale formale.",
+   "summary": "Con la sentenza 2C_33/2026 del 17 novembre 2026 il Tribunale federale ha respinto un ricorso della Città di Ginevra. Un servizio minimo in caso di sciopero che vieta la partecipazione a determinati dipendenti limita il diritto fondamentale dell'art. 28 Cost. e richiede quindi una base in una legge in senso formale. Una direttiva dell'esecutivo che si fonda su una norma di delega aperta nello statuto del personale non basta. La sentenza riguarda direttamente i datori di lavoro pubblici; ai datori di lavoro privati mostra quanto siano stretti i margini in caso di sciopero.",
+   "takeaways": [
+    "Cosa significa per l'HR nel servizio pubblico: verificare se un servizio minimo previsto in caso di sciopero è ancorato in una legge formale (per esempio nella legge sul personale o in un atto del parlamento comunale sottoposto a referendum); secondo questa sentenza non basta una direttiva o un'ordinanza dell'esecutivo.",
+    "Non trattare come semplice documento interno gli elenchi di servizi e di effettivi per il caso di sciopero: possono valere come decisione generale impugnabile.",
+    "Discutere i servizi minimi con le associazioni del personale e motivare concretamente i compiti indispensabili; il datore di lavoro deve poter dimostrare l'interesse pubblico e la proporzionalità.",
+    "Datori di lavoro privati: disciplinare i servizi minimi e le conseguenze dello sciopero (salario, pace del lavoro) nel CCL o in un accordo con le parti sociali, invece di ordinarli unilateralmente durante il conflitto."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: servizio minimo per direttiva",
+     "p": "Nel 2021 il Consiglio amministrativo di Ginevra aveva emanato una direttiva che disciplina le trattenute salariali e un servizio minimo in caso di sciopero. In un allegato ha stabilito quali servizi devono continuare a lavorare in caso di sciopero, quali compiti sono indispensabili e quanti collaboratori servono. Dopo colloqui con i sindacati SIT e SSP, nel marzo 2025 la Città ha ridotto la cerchia a 19 dei 45 servizi e a circa 306-333 dei quasi 4000 collaboratori, mantenendo però il principio. I sindacati si sono rivolti al tribunale. La Cour de justice ginevrina ha annullato il servizio minimo: era sì nell'interesse pubblico e in questa forma proporzionato, ma mancava la base legale."
+    },
+    {
+     "h": "Che cosa ha deciso il Tribunale federale",
+     "p": "Il Tribunale federale ha respinto il ricorso della Città. Secondo l'art. 28 cpv. 4 Cost. solo «la legge» può vietare lo sciopero a determinate categorie di persone. Si intende una legge in senso formale, ossia un atto adottato dal parlamento e sottoposto a referendum, o un atto equivalente. Ogni restrizione deve inoltre soddisfare i requisiti dell'art. 36 Cost.: interesse pubblico, proporzionalità e base legale. La disposizione generale dello statuto del personale ginevrino secondo cui l'esecutivo può emanare disposizioni d'esecuzione non basta. Se la Città vuole un servizio minimo, deve disciplinarlo il parlamento comunale."
+    },
+    {
+     "h": "Anche una direttiva interna è impugnabile",
+     "p": "La Città aveva sostenuto che la sua direttiva fosse solo un documento di lavoro interno per i capiservizio e quindi non impugnabile. Il Tribunale federale non l'ha seguita. L'istanza precedente ginevrina poteva ritenere senza arbitrio che la direttiva, insieme alla lettera ai sindacati, fosse una decisione generale: obbliga una cerchia determinabile di dipendenti in una situazione concreta e limita un diritto fondamentale. Il tribunale ha inoltre rilevato che le controversie sul diritto di sciopero fanno parte del diritto collettivo del lavoro. L'eccezione per le controversie non pecuniarie derivanti da rapporti di lavoro pubblici (art. 83 lett. g LTF) non si applica quindi, e la via al Tribunale federale è aperta."
+    },
+    {
+     "h": "Valutazione per datori di lavoro pubblici e privati",
+     "p": "Per cantoni, comuni e imprese pubbliche con personale di diritto pubblico il messaggio è chiaro: i servizi minimi che vietano lo sciopero ai dipendenti vanno nella legge sul personale o in un atto equivalente, non in un regolamento o in una direttiva. Le regolamentazioni esistenti sullo sciopero dovrebbero essere verificate quanto alla loro base. La sentenza riguarda il personale di diritto pubblico della Città di Ginevra; i requisiti relativi alla base legale formale non si possono trasferire senz'altro ai datori di lavoro privati. I datori di lavoro privati non sono vincolati all'art. 28 cpv. 4 Cost.; per loro valgono le regole sullo sciopero lecito e l'obbligo di pace del lavoro derivante dal CCL. La sentenza si inserisce però in un'evoluzione che HR Radar ha descritto da ultimo con il conflitto sul CCL alla Swiss: i conflitti di lavoro vengono condotti in modo giuridicamente più preciso, e chi pianifica servizi minimi dovrebbe farlo per tempo e con le parti sociali."
+    }
+   ],
+   "_src": "a2a8b0bb9139"
+  },
+  "verpflegungsabzug-mittagessen-zuhause-vgr-zh-sb-2025-00106": {
+   "title": "Deduzione per i pasti: quando il pranzo a casa è ragionevolmente esigibile (TA ZH SB.2025.00106)",
+   "seo_title": "Deduzione per i pasti: quando il rientro a casa è esigibile",
+   "teaser": "Un giornalista abita a 350 metri dalla redazione e voleva comunque dedurre il forfait di CHF 3'200 per i pasti fuori casa. Il Tribunale amministrativo zurighese dice di no, perché gli restava abbastanza tempo per mangiare a casa. La sentenza non è ancora definitiva. Per l'HR il caso diventa pratico per le conferme del datore di lavoro e il certificato di salario.",
+   "summary": "Con la sentenza SB.2025.00106 del 14 ottobre 2026 il Tribunale amministrativo di Zurigo ha deciso che la deduzione forfettaria per i pasti spetta solo se il pasto a casa non è possibile o non è ragionevolmente esigibile. Se, dedotto il tragitto al lavoro, restano 50 minuti di pausa pranzo, il pasto a casa è esigibile. Contro la sentenza è pendente un ricorso al Tribunale federale. Per i datori di lavoro contano soprattutto indicazioni corrette su pause, impieghi fuori sede e Lunch-Check.",
+   "takeaways": [
+    "Cosa significa per l'HR: rilasciare in modo oggettivo e completo le conferme per le autorità fiscali su regolamentazione delle pause, luogo di lavoro e impieghi fuori sede; possono decidere su una deduzione.",
+    "Compilare correttamente la casella G nel certificato di salario: crociarla in caso di pasti in mensa o Lunch-Check fino a CHF 180 al mese, non crociarla in caso di indennità per il pranzo versate in contanti.",
+    "Per collaboratori con molti impieghi fuori sede a mezzogiorno documentare in quali giorni erano in trasferta; senza giustificativi sopportano il rischio della prova.",
+    "Non fornire consulenza sulla dichiarazione d'imposta dei singoli collaboratori, ma rinviarli all'ufficio fiscale; attendere la sentenza del Tribunale federale sul caso."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: cinque minuti a piedi dal lavoro",
+     "p": "Un giornalista celibe con un grado d'occupazione del 100 per cento abita a circa 350 metri dal suo posto di lavoro. Nella dichiarazione d'imposta 2022 ha fatto valere la deduzione forfettaria di CHF 3'200 per le spese supplementari dei pasti fuori casa. L'ufficio fiscale ha stralciato la deduzione perché l'uomo aveva indicato una pausa pranzo usuale di un'ora. Nella procedura ha sostenuto che la pausa variava, che il datore di lavoro esigeva almeno 30 minuti e che aveva spesso appuntamenti fuori sede. Il tribunale fiscale di ricorso e il tribunale amministrativo hanno respinto i suoi ricorsi. Il tribunale ha deciso nella composizione di tre giudici, perché la questione riguarda molti contribuenti."
+    },
+    {
+     "h": "Che cosa ha deciso il tribunale",
+     "p": "Secondo l'art. 26 cpv. 1 lett. b LIFD e la legge tributaria zurighese sono deducibili solo le spese supplementari necessarie per i pasti fuori dal domicilio. L'ordinanza federale sulle spese professionali concede il forfait se un pasto principale non può essere consumato a casa a causa della grande distanza o di una breve pausa per il pasto. Determinante è quanto tempo resta per mangiare dopo aver dedotto l'andata e il ritorno; la prassi zurighese esige almeno 40 minuti. Al giornalista restavano 50 minuti, il che secondo il tribunale basta per un pasto caldo. Gli appuntamenti fuori sede non lo hanno aiutato, perché non ha documentato quante volte cadevano nell'ora di pranzo. Il tribunale ha negato una disparità di trattamento contraria alla Costituzione: i forfait sono ammessi nel diritto fiscale come amministrazione di massa."
+    },
+    {
+     "h": "Dove entrano in gioco i datori di lavoro",
+     "p": "Nel caso l'ufficio fiscale ha chiesto al lavoratore giustificativi sulle pause pranzo, su eventuali prescrizioni del datore di lavoro e su indennità per i pasti; il datore di lavoro ha rilasciato le relative conferme. Simili richieste giungono regolarmente all'HR. Inoltre il certificato di salario influenza direttamente la deduzione: se qualcuno può mangiare in una mensa o in un ristorante del personale del datore di lavoro o riceve Lunch-Check, è ammessa solo la metà della deduzione (art. 6 cpv. 2 ordinanza sulle spese professionali). In caso di Lunch-Check fino a CHF 180 al mese va crociata la casella G nel certificato di salario. Le indennità per il pranzo versate rientrano invece nel salario alla cifra 1, la casella G resta vuota. Se i prezzi della mensa sono inferiori alle aliquote delle autorità fiscali, la deduzione decade del tutto."
+    },
+    {
+     "h": "Che cosa è ancora aperto",
+     "p": "La sentenza non è definitiva; un ricorso in materia di diritto pubblico è pendente al Tribunale federale. Il contribuente aveva chiesto di abbandonare la prassi dei 40 minuti a causa delle mutate abitudini alimentari. Il tribunale amministrativo non ha visto margine in tal senso, perché il requisito della necessità figura nel testo di legge. Se il Tribunale federale decide diversamente, ciò potrebbe toccare la prassi in molti cantoni. Fino ad allora vale: non decide la sola distanza, ma se dopo aver dedotto il tragitto al lavoro resta abbastanza tempo per un pasto a casa; fanno stato la pausa pranzo e le circostanze del singolo caso."
+    }
+   ],
+   "_src": "5ca991cff863"
+  },
+  "bvger-a-5964-2024-kuendigung-sicherheitspruefung-strafregister": {
+   "title": "Disdetta dopo un controllo di sicurezza negativo: quando non serve un ammonimento (TAF A-5964/2024)",
+   "seo_title": "Controllo di sicurezza: quando la disdetta va senza ammonimento",
+   "teaser": "Una specialista informatica dell'esercito ha ricevuto, dopo un controllo di sicurezza relativo alle persone, solo una dichiarazione di sicurezza con riserva ed è stata licenziata, poco più di tre mesi dopo un aumento salariale. Il Tribunale amministrativo federale sostiene la disdetta. Cosa possono imparare i datori di lavoro con funzioni sensibili sotto il profilo della sicurezza.",
+   "summary": "Il 25 novembre 2026 il Tribunale amministrativo federale ha confermato la disdetta di un'ingegnera di sistemi TIC presso il Comando Ciber. Il suo contratto di lavoro poneva come condizione una dichiarazione di sicurezza senza riserve; dopo cinque iscrizioni nel casellario giudiziale c'era solo più una dichiarazione con riserva. In linea di principio il diritto del personale federale esige un ammonimento prima di una disdetta ordinaria. Qui il datore di lavoro poteva rinunciarvi, come pure a un proseguimento dell'impiego con condizioni, perché la fiducia era distrutta irrimediabilmente a causa del tipo e del numero dei reati in una funzione sensibile sotto il profilo della sicurezza. Un aumento salariale concesso poco prima non rendeva contraddittoria la disdetta.",
+   "takeaways": [
+    "Per funzioni sensibili sotto il profilo della sicurezza stabilire nel contratto di lavoro che un controllo di sicurezza positivo è un presupposto, con quale frequenza viene ripetuto e quali conseguenze può avere un esito negativo.",
+    "Per ogni controllo stabilire in anticipo quali iscrizioni sono critiche, prendere le decisioni secondo il principio dei quattro occhi e documentare per iscritto i motivi.",
+    "Motivare e documentare in modo oggettivo le decisioni sul personale durante un controllo in corso (salario, cambio di posto), affinché in seguito non appaiano contraddittorie.",
+    "Conservare i documenti del controllo solo per il tempo necessario alla valutazione e poi cancellarli."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: procedimento penale annunciato, controllo avviato",
+     "p": "La donna aveva svolto il tirocinio di informatica presso l'esercito e aveva poi lavorato per circa otto anni presso il Comando Ciber, da ultimo come ingegnera di sistemi TIC. Il suo contratto di lavoro stabiliva che la funzione presupponeva una dichiarazione di sicurezza senza rischio per la sicurezza e che un esito diverso poteva essere un motivo di disdetta. Dopo che aveva informato il suo superiore di un procedimento penale per minaccia e ingiuria, nell'aprile 2023 il datore di lavoro ha fatto eseguire un controllo di sicurezza relativo alle persone straordinario. Ne sono risultate cinque iscrizioni nel casellario giudiziale tra il 2017 e il 2023: oltre a minaccia e ingiuria, due reati secondo la legge sugli stupefacenti e due tamponamenti. Nel maggio 2024 il servizio specializzato ha rilasciato una dichiarazione di sicurezza con riserva e proposto condizioni, per esempio la notifica di nuovi contatti con la polizia e un estratto annuale del casellario giudiziale. Il datore di lavoro ha liberato la donna dal lavoro nel luglio 2024 e in agosto le ha dato la disdetta per fine novembre 2024; lei chiedeva un'indennità di almeno dieci salari mensili."
+    },
+    {
+     "h": "La sentenza: motivo di disdetta dato, ammonimento non necessario",
+     "p": "Nel diritto del personale federale una disdetta ordinaria richiede un motivo oggettivamente sufficiente, per esempio il venir meno di una condizione contrattuale d'assunzione (art. 10 cpv. 3 lett. f LPers). Poiché il contratto parlava solo di un possibile motivo di disdetta, il datore di lavoro doveva esercitare il suo potere d'apprezzamento in modo proporzionato, e secondo il tribunale lo ha fatto. La donna aveva commesso cinque reati in sei anni, da ultimo di gravità crescente, e lavorava in una funzione con controllo di sicurezza esteso. Non ha potuto provare che il datore di lavoro conoscesse già prima i dettagli dei reati. Nel diritto del personale federale una disdetta ordinaria deve di regola essere preceduta da un ammonimento; il datore di lavoro può rinunciarvi solo se è a priori vano o se il rapporto di fiducia è già distrutto irrimediabilmente (consid. 4.2). Il tribunale lo ha ammesso qui: misure più miti, come le condizioni proposte o un ammonimento, non avrebbero potuto rimediare alla perdita di fiducia. Una riserva nella dichiarazione di sicurezza non porta quindi automaticamente alla disdetta senza ammonimento; decisive sono state le circostanze concrete. Nemmeno la lunga durata dell'impiego ha cambiato qualcosa."
+    },
+    {
+     "h": "Aumento salariale e offerta di posto: nessun comportamento contraddittorio",
+     "p": "La donna ha sostenuto che la disdetta era abusiva, perché poco prima aveva ottenuto più salario e l'offerta di un altro posto e il vero motivo era un conflitto con il suo superiore. Il tribunale l'ha vista diversamente. Aumento salariale e offerta di posto sono arrivati prima dell'esito del controllo; il salario è stato adeguato dopo una formazione continua conclusa, il cambio di posto era previsto per via della sua evoluzione nel team. Durante un controllo in corso un datore di lavoro non deve fermare tutto, tanto più che l'esito avrebbe potuto essere anche positivo. I due mesi tra il rapporto di controllo e l'intenzione di disdetta il tribunale li ha spiegati con l'attesa di un rimedio giuridico e con accertamenti interni. La donna non ha potuto provare che il presunto conflitto fosse il vero motivo; secondo la sentenza questo onere della prova spetta alla persona licenziata."
+    },
+    {
+     "h": "Cosa significa per i datori di lavoro privati",
+     "p": "La sentenza riguarda il personale federale, ma le considerazioni si possono trasferire. La nostra valutazione: nel diritto privato una disdetta ordinaria non richiede un motivo, ma non deve essere abusiva, per esempio se viene addotto un pretesto (art. 336 CO). Una clausola contrattuale chiara, motivi documentati e una cronologia comprensibile aiutano in entrambi i casi. L'Ufficio federale della cibersicurezza raccomanda alle imprese con obblighi di compliance, per esempio nell'approvvigionamento di elettricità e gas, controlli di sicurezza con consenso già nella procedura di candidatura, ripetizioni a seconda della criticità ogni due-cinque anni e criteri stabiliti in anticipo su quali iscrizioni siano critiche. I datori di lavoro possono trattare dati sui collaboratori solo nella misura in cui concernono l'idoneità per il posto o sono necessari per il contratto (art. 328b CO). Un consenso non giustifica quindi qualsiasi controllo: un estratto del casellario giudiziale può essere chiesto solo se il posto lo richiede oggettivamente, per esempio in caso di accesso a sistemi critici, a valori patrimoniali o a persone bisognose di protezione, e solo nella misura necessaria per questa valutazione (vincolo dello scopo e proporzionalità secondo la legge sulla protezione dei dati). Il controllo di sicurezza relativo alle persone secondo la legge sulla sicurezza delle informazioni è aperto ai datori di lavoro privati solo nei casi previsti dalla legge, per esempio per mandati della Confederazione. Non è noto se la sentenza sia stata impugnata al Tribunale federale."
+    }
+   ],
+   "_src": "bf72ae8d196a"
+  },
+  "bonus-zurueckfordern-fifa-urteil-arbeitsgericht-zuerich-ag210003": {
+   "title": "Chiedere la restituzione di un bonus: cosa mostra ai datori di lavoro la sentenza FIFA su CHF 23 milioni",
+   "seo_title": "Restituzione del bonus: lezioni dalla sentenza FIFA",
+   "teaser": "La FIFA ha chiesto a due ex alti dirigenti la restituzione di CHF 23 milioni di bonus per i Mondiali e ha perso davanti al tribunale del lavoro di Zurigo. La sentenza mostra quando un bonus nato in modo discutibile vale comunque e come un datore di lavoro si gioca la propria pretesa di restituzione.",
+   "summary": "Il tribunale del lavoro di Zurigo ha respinto integralmente l'azione della FIFA per la restituzione di CHF 23 milioni di bonus speciali (AG210003-L del 10 luglio 2025). Un bonus era sì viziato da un conflitto d'interessi, ma la FIFA aveva in seguito approvato tacitamente i pagamenti concludendo nuovi contratti di bonus con conoscenza degli importi. La FIFA ha impugnato la sentenza al Tribunale d'appello; non è definitiva. Per l'HR e i comitati di remunerazione la motivazione dettagliata offre comunque lezioni chiare.",
+   "takeaways": [
+    "Non far mai stabilire in modo incrociato le remunerazioni dei quadri superiori: chi riceve egli stesso una remunerazione variabile non dovrebbe decidere sulla remunerazione di una persona che a sua volta decide sulla sua. Documentare per iscritto decisioni e ricuse.",
+    "I comitati di remunerazione dovrebbero esaminare attivamente i pagamenti speciali prima di decidere nuovi piani di bonus. Chi non fa nulla pur conoscendo importi e contratti e conclude nuovi contratti rischia di approvare tacitamente vecchi pagamenti.",
+    "In caso di sospetto di pagamenti discutibili riservare espressamente le pretese al più tardi all'uscita o alla disdetta, altrimenti si rischia una rinuncia tacita. Menzionare le indagini interne in corso nella lettera di disdetta o di motivazione.",
+    "Mantenere chiaro il regolamento spese: i costi per la negoziazione del proprio contratto di lavoro non sono spese. Far approvare a un livello superiore le spese in cui la persona che approva ha essa stessa un interesse."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: bonus speciali mesi dopo i Mondiali 2010",
+     "p": "Il 1° dicembre 2010, mesi dopo la finale dei Mondiali di calcio in Sudafrica, a tre alti dirigenti della FIFA sono stati attribuiti bonus speciali per complessivi CHF 23 milioni: all'allora presidente CHF 11 milioni, al segretario generale CHF 9 milioni e al direttore finanziario CHF 3 milioni. Il versamento è avvenuto a rate dal 2010 al 2013. La FIFA, un'associazione iscritta nel registro di commercio, ha chiesto la restituzione del denaro all'ex presidente e all'ex direttore finanziario; il segretario generale non è stato convenuto. Il suo rimprovero: i bonus sarebbero stati decisi da organi che si trovavano in conflitto d'interessi. Inoltre ha chiesto al direttore finanziario la restituzione di quasi CHF 10'000 di spese legali che aveva conteggiato come spese."
+    },
+    {
+     "h": "Conflitto d'interessi: bonus reciproci sono come bonus propri",
+     "p": "Il tribunale rileva anzitutto che il diritto privato svizzero non conosce un tetto per i salari dei quadri e che raccomandazioni come lo Swiss Code of Best Practice vanno oltre il diritto imperativo. Bonus elevati non sono quindi nulli per il solo fatto del loro importo. Diverso è per la procedura: il bonus del presidente era stato attribuito dal vicepresidente, che a sua volta aveva ricevuto dal presidente un bonus di un milione di dollari. Secondo il tribunale, chi decide sulla remunerazione dell'altro e viceversa si trova nello stesso conflitto di chi fissasse il proprio salario. Un simile negozio non vincola dapprima il datore di lavoro. Per il bonus del direttore finanziario il tribunale non ha invece visto un conflitto rilevante: lo avevano deciso i suoi superiori, che non dipendevano da lui."
+    },
+    {
+     "h": "Approvato tacitamente: cosa sapeva o avrebbe potuto sapere la FIFA",
+     "p": "Un negozio con conflitto d'interessi può essere approvato a posteriori da un organo esso stesso libero da conflitti, anche tacitamente. Secondo il tribunale è proprio ciò che è avvenuto qui. La FIFA aveva creato un comitato di remunerazione con membri indipendenti, che conosceva gli importi controversi per persona e in franchi, ha approvato i bonus per il 2013 e nel 2013 e 2014 ha concluso nuovi contratti di bonus che rinviavano espressamente ai contratti del 2010. Inoltre la FIFA aveva fatto verificare esternamente i salari dei quadri e li aveva definiti pubblicamente conformi al mercato. Al datore di lavoro non è imputato solo ciò che singoli organi sapevano effettivamente, ma tutto ciò che era accessibile a persone libere da conflitti nell'organizzazione, per esempio in contratti e documenti bancari regolarmente archiviati. Chi in queste circostanze non chiede segnala che i pagamenti sono in ordine. Con l'approvazione sono venute meno sia la pretesa di arricchimento sia quella di risarcimento. Non ne risulta una regola generale secondo cui l'inattività vale sempre come approvazione: decisive erano le circostanze del caso, ossia che organi competenti e liberi da conflitti conoscevano o potevano conoscere gli importi concreti e le basi contrattuali e ciononostante hanno poi concluso nuovi contratti di bonus."
+    },
+    {
+     "h": "Cosa ha fatto bene la FIFA e cosa mostrano le spese legali",
+     "p": "Nel diritto del lavoro vale una particolarità: il datore di lavoro che alla fine del rapporto di lavoro tace su pretese note vi rinuncia di regola tacitamente secondo la giurisprudenza (DTF 110 II 344). Il tribunale non ha accolto questa obiezione, perché la FIFA conduceva già un'indagine interna e nella lettera di motivazione del licenziamento si era espressamente riservata il risarcimento. Quanto alle spese legali, il tribunale ha chiarito che i costi per la negoziazione del proprio contratto di lavoro non sono spese ai sensi dell'art. 327a CO. L'assunzione dei costi era inoltre stata approvata da un superiore che beneficiava dello stesso contratto. Il direttore finanziario non ha comunque dovuto restituire nulla: una pretesa di arricchimento era prescritta e non vi era una violazione contrattuale, perché aveva solo chiesto il conteggio e non lo aveva approvato lui stesso. La FIFA ha impugnato la sentenza nell'autunno 2025 al Tribunale d'appello del Cantone di Zurigo; finora non è stata pubblicata una decisione."
+    }
+   ],
+   "_src": "1f3ca765cacc"
+  },
+  "8c-509-2025-wartetage-arbeitslosenversicherung-arbeitsunfaehigkeit": {
+   "title": "TF 8C_509/2025: i giorni d'attesa per l'indennità di disoccupazione si basano sul salario pieno, anche in caso di malattia",
+   "seo_title": "TF 8C_509/2025: giorni d'attesa AD secondo il salario pieno",
+   "teaser": "All'inizio della disoccupazione un contabile era in malattia al 50 per cento. La sua indennità giornaliera è stata dimezzata, il periodo d'attesa di 15 giorni è però rimasto. Il Tribunale federale lo conferma dopo una deliberazione pubblica.",
+   "summary": "Quanti giorni d'attesa deve osservare una persona disoccupata senza obblighi di mantenimento verso figli dipende dal guadagno assicurato. Secondo la sentenza 8C_509/2025 del 27 ottobre 2026 fa stato il guadagno assicurato pieno, anche se l'indennità giornaliera è dimezzata a causa di un'incapacità lavorativa parziale attestata dal medico. Un adeguamento c'è solo se l'assicurazione invalidità o un'altra assicurazione sociale ha accertato una limitazione durevole della capacità di guadagno.",
+   "takeaways": [
+    "Nel colloquio d'uscita segnalare il periodo d'attesa: senza obbligo di mantenimento verso figli sotto i 25 anni sono, a seconda del guadagno assicurato, 10, 15 o 20 giorni senza indennità di disoccupazione.",
+    "Se qualcuno è in malattia al momento dell'uscita, verificare se l'assicurazione d'indennità giornaliera di malattia continua a pagare dopo l'uscita o se è possibile il passaggio nell'assicurazione individuale, e segnalare alla persona questo termine.",
+    "In caso di limitazione presumibilmente lunga o durevole valutare il rilevamento tempestivo AI: un adeguamento del guadagno assicurato secondo l'art. 40b OADI presuppone un'incapacità al guadagno ai sensi del diritto AI accertata dall'AI o da un'altra assicurazione sociale; un certificato medico da solo non basta.",
+    "Compilare in modo completo, con tutte le componenti salariali regolari, l'attestato del datore di lavoro per la cassa disoccupazione, perché la cassa vi calcola indennità giornaliera e giorni d'attesa."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: mezza indennità giornaliera, ma 15 giorni d'attesa",
+     "p": "A fine febbraio 2023, dopo la fine del suo rapporto di lavoro, un contabile si è annunciato come persona in cerca d'impiego a tempo pieno. Pochi giorni dopo ha presentato un certificato medico che gli attestava un'incapacità lavorativa del 50 per cento per tutto marzo. L'URC ha quindi ridotto la sua idoneità al collocamento al 50 per cento. La cassa disoccupazione ha calcolato l'indennità giornaliera di CHF 140 su un guadagno assicurato dimezzato di CHF 4'116 al mese, ma per il periodo d'attesa si è basata sul guadagno assicurato pieno di CHF 8'232. Ne sono risultati 15 giorni d'attesa invece dei 5 chiesti. Il Tribunale cantonale vodese e ora il Tribunale federale hanno respinto il ricorso."
+    },
+    {
+     "h": "Come funzionano i giorni d'attesa",
+     "p": "L'indennità di disoccupazione spetta solo dopo un periodo d'attesa di principio di cinque giorni di disoccupazione controllata (art. 18 cpv. 1 LADI). Chi non ha obblighi di mantenimento verso figli sotto i 25 anni attende più a lungo: 10 giorni con un guadagno annuo assicurato da CHF 60'001 a 90'000, 15 giorni fino a CHF 125'000 e 20 giorni oltre. Il legislatore parte dal presupposto che le persone con reddito più alto possano colmare da sé la prima perdita di salario. Il periodo d'attesa va osservato una sola volta per termine quadro. Il guadagno assicurato risulta dal salario medio degli ultimi sei mesi di contribuzione o, se più alto, degli ultimi dodici (art. 37 OADI)."
+    },
+    {
+     "h": "Perché il certificato medico non basta",
+     "p": "L'assicurato si è fondato sull'art. 40b OADI, secondo cui per le persone con problemi di salute fa stato il guadagno che potrebbero conseguire con la loro effettiva capacità di guadagno. Questa disposizione mira a evitare una sovraindennizzazione e a delimitare l'assicurazione contro la disoccupazione dall'assicurazione invalidità. Secondo il Tribunale federale presuppone un'incapacità al guadagno accertata dall'AI o da un'altra assicurazione sociale. I certificati medici su un'incapacità lavorativa da soli non bastano, e l'assicurato non si era annunciato all'AI. L'assicurazione contro la disoccupazione copre in linea di principio la perdita di salario dovuta alla perdita del posto, non alla malattia. Se il dimezzamento dell'indennità giornaliera fosse corretto, il tribunale l'ha lasciato espressamente aperto; sui giorni d'attesa non avrebbe comunque influito. Come eccezioni la sentenza cita la prestazione anticipata dell'assicurazione contro la disoccupazione se qualcuno è annunciato presso un'altra assicurazione sociale (art. 15 cpv. 2 LADI) e l'incapacità lavorativa temporanea secondo l'art. 28 LADI, per la quale a determinate condizioni è prevista un'indennità giornaliera piena."
+    },
+    {
+     "h": "Perché la sentenza conta per i datori di lavoro",
+     "p": "Il Tribunale federale ha deliberato il caso in seduta pubblica con cinque giudici, il che indica un chiarimento di principio. Per l'HR la sentenza è importante soprattutto nel processo d'uscita: chi, in caso di disdetta, accordo di risoluzione o fine di un impiego a tempo determinato, viene interpellato su ciò che attende la persona interessata non dovrebbe sottovalutare il periodo d'attesa. Per collaboratori con salari medi e alti senza obbligo di mantenimento verso figli passano fino a 20 giorni prima che arrivi la prima indennità giornaliera, anche in caso di incapacità lavorativa parziale. Il caso mostra inoltre che la cassa disoccupazione, in caso di malattia all'inizio della disoccupazione, può ridurre l'indennità giornaliera mentre il periodo d'attesa resta invariato. Se questa riduzione fosse corretta nel caso concreto, il Tribunale federale non l'ha deciso; in caso di malattia temporanea l'art. 28 LADI può prevedere un'indennità giornaliera piena. Per malattie più lunghe è decisivo il chiarimento tempestivo con l'assicurazione d'indennità giornaliera di malattia e con l'AI."
+    }
+   ],
+   "_src": "8121350871ed"
+  },
+  "8c-264-2026-kurzarbeit-zeiterfassung-unauffindbar-rueckforderung": {
+   "title": "TF 8C_264/2026: restituire il lavoro ridotto perché la registrazione del tempo non era più reperibile",
+   "seo_title": "TF 8C_264/2026: restituire il lavoro ridotto senza registrazione",
+   "teaser": "Un'azienda deve restituire CHF 53'006 di indennità per lavoro ridotto. La registrazione del tempo era presso un collaboratore morto improvvisamente e non era disponibile al controllo SECO tre anni dopo. Il Tribunale federale non lo accetta come giustificazione.",
+   "summary": "Chi riscuote l'indennità per lavoro ridotto deve conservare per cinque anni il controllo aziendale del tempo di lavoro e poterlo presentare in caso di controllo. Una ditta individuale non ha potuto farlo, perché i documenti si trovavano nell'abitazione del collaboratore responsabile, deceduto. Il 2 dicembre 2026 il Tribunale federale ha confermato la restituzione di CHF 53'006.45: la perdita di una persona chiave è un rischio organizzativo del datore di lavoro.",
+   "takeaways": [
+    "Archiviare la registrazione del tempo del lavoro ridotto in modo centralizzato e protetto dagli accessi, non presso singole persone, su apparecchi privati o in locali privati. L'obbligo di conservazione è di cinque anni (art. 46b cpv. 2 OADI).",
+    "Conservare da solo non basta: ha forza probatoria solo una registrazione del tempo tenuta ogni giorno, in modo continuo e contemporaneo. Elenchi o stime allestiti a posteriori non la sostituiscono.",
+    "Disciplinare la supplenza: almeno due persone dovrebbero sapere dove si trovano i documenti e potervi accedere. In caso di uscita o assenza di una persona chiave mettere subito al sicuro i documenti.",
+    "Mettere in conto controlli anche anni dopo: le restituzioni sono possibili fino a cinque anni dopo il versamento (art. 25 cpv. 2 LPGA). Verificare ora la completezza dei vecchi dossier di lavoro ridotto.",
+    "Nel conteggio calcolare correttamente le ore di lavoro normali tenendo conto dei giorni festivi; gli uffici di controllo le ricalcolano."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: controllo tre anni dopo l'ultima riscossione",
+     "p": "Da marzo 2020 a marzo 2022 una ditta individuale ha riscosso per i suoi collaboratori complessivamente CHF 220'767.90 di indennità per lavoro ridotto. Nel maggio 2025 un ufficio di controllo esterno ha verificato in loco i conteggi su mandato della SECO. Il titolare non ha potuto presentare un controllo aziendale del tempo di lavoro per l'intera durata della riscossione. La SECO ha quindi chiesto la restituzione di CHF 53'006.45: CHF 51'341.30 per la mancata registrazione del tempo e CHF 1'665.15 perché nel calcolo delle ore normali in tre mesi non erano stati considerati singoli giorni festivi. Il Tribunale amministrativo federale (B-7870/2025) e ora il Tribunale federale hanno confermato la restituzione."
+    },
+    {
+     "h": "Perché la morte del responsabile non ha cambiato nulla",
+     "p": "Il titolare ha sostenuto che i documenti si trovavano nell'abitazione del collaboratore che teneva la registrazione del tempo e che era morto improvvisamente nel giugno 2022. In seguito non erano più accessibili. Il Tribunale federale riprende la motivazione dell'istanza precedente: ciò riguarda l'organizzazione interna dell'azienda, e le conseguenze di carenze organizzative o della perdita di una persona chiave le sopporta il datore di lavoro. Sarebbe stato ragionevolmente esigibile mettere al sicuro o recuperare i documenti a posteriori. Inoltre una registrazione del tempo vale come prova solo se è stata tenuta ogni giorno in modo continuo e contemporaneo. Poiché non era affatto disponibile, non si poteva nemmeno verificare se ci fosse stato un sistema sufficiente."
+    },
+    {
+     "h": "Cosa ha comunque lasciato in piedi la SECO",
+     "p": "La SECO non ha proceduto senza alcuna differenziazione. Per i collaboratori e i mesi in cui era provato che tutto il lavoro era venuto meno, ha rinunciato alla restituzione nonostante la mancanza della registrazione del tempo. In caso di perdita completa non ci sono ore prestate da controllare. È stata chiesta la restituzione dell'indennità per i mesi con perdita parziale, in cui senza registrazioni non si può accertare quanto si è effettivamente lavorato. La riduzione supplementare per i giorni festivi mostra che gli uffici di controllo ricalcolano anche le ore normali."
+    },
+    {
+     "h": "Il condono è una procedura a sé",
+     "p": "Il titolare ha anche sostenuto che fosse scioccante imporgli una simile somma in questa situazione particolare. Il Tribunale federale non è entrato nel merito: se una restituzione venga condonata per buona fede e grave rigore (art. 25 cpv. 1 secondo periodo LPGA) è una questione a sé, su cui la decisione impugnata non si era pronunciata. Chi vuole un condono deve chiederlo separatamente. Quanto severi siano i tribunali al riguardo lo mostra la sentenza 8C_305/2026: la mancanza di un controllo del tempo affidabile esclude di regola la buona fede. La sentenza 8C_264/2026 è stata pronunciata nella procedura semplificata con motivazione sommaria."
+    }
+   ],
+   "_src": "4afd5f4855e9"
   }
  },
  "termine": {
