@@ -84,6 +84,24 @@ URL:https://hr-radar.ch/artikel/krypto-informationsaustausch-2027-estv-wegl
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-gav-zustellung-2027-allgemeinverbindlich-kuriere-lieferdienste@hr-rad
+ ar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Delivery CLA 2027: minimum wages\, time recording and two-hour shif
+ ts apply across the whole sector
+DESCRIPTION:The Federal Council has declared the collective labour agreemen
+ t for the delivery sector generally binding. From 1 January 2027\, binding
+  minimum standards apply to around 30\,000 workers\, including in companie
+ s that did not take part in the negotiations. What employers with courier\
+ , parcel and delivery staff need to check now.\n\nhttps://hr-radar.ch/arti
+ kel/gav-zustellung-2027-allgemeinverbindlich-kuriere-lieferdienste.html
+URL:https://hr-radar.ch/artikel/gav-zustellung-2027-allgemeinverbindlich-ku
+ riere-lieferdienste.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-e0511c36d4cb89dc@hr-radar.ch
 DTSTAMP:20261224T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -153,6 +171,23 @@ SUMMARY:New list of occupations subject to the job vacancy reporting obliga
  tion applies\, including retail sales staff
 DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-lohnausweis-2027-wegleitung-naturalgeschenke@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Salary certificate 2027: for gifts above CHF 600\, only the excess 
+ now counts
+DESCRIPTION:On 14 December\, the tax administration published the guidance 
+ on the salary certificate for 2027. A trap for gifts in kind disappears\, 
+ but only from tax year 2027. The stricter rule still applies to the salary
+  certificates you send out in January\, and AHV calculates differently.\n\
+ nhttps://hr-radar.ch/artikel/lohnausweis-2027-wegleitung-naturalgeschenke.
+ html
+URL:https://hr-radar.ch/artikel/lohnausweis-2027-wegleitung-naturalgeschenk
+ e.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
