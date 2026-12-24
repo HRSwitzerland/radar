@@ -4969,6 +4969,180 @@
     }
    ],
    "_src": "1a4fe4d38ab1"
+  },
+  "ausbildung-hr": {
+   "title": "HR training and degrees in Switzerland: apprenticeship, bachelor's and master's",
+   "short": "HR training and degrees",
+   "seo_title": "HR training and HR degrees in Switzerland: apprenticeship, bachelor's, master's",
+   "kicker": "Training and degrees",
+   "description": "Routes into HR: commercial apprenticeship, bachelor's in business administration with an HR specialisation, psychology with a focus on work and organisational psychology, master's with an HR focus, and law. With universities and admission requirements.",
+   "intro": "There are many routes into HR: a commercial apprenticeship followed by higher vocational education, a degree at a university of applied sciences or a university, or a career change with further training later. This overview shows degree programmes with an HR connection in Switzerland, how long they take and who is admitted. As at December 2026, no guarantee of accuracy; the information published by the universities is authoritative.",
+   "sections": [
+    {
+     "h": "Into HR without a degree: apprenticeship and career change",
+     "p": "A common route into personnel work is the commercial basic training (commercial employee with a Federal VET Diploma, EFZ), ideally with placements in the HR department. People gaining their first experience in personnel administration usually start with the HRSE HR Assistant certificate and then build up to the federal professional certificate and the federal diploma. Career changers from other commercial occupations or recruitment often choose this route too, because it can be done alongside work and the Confederation co-funds the courses.",
+     "items": [
+      {
+       "t": "HR further training: all federal qualifications",
+       "d": "from HR assistant to head of HR, with costs and federal subsidies",
+       "u": "../weiterbildung.html"
+      },
+      {
+       "t": "Commercial employee EFZ on berufsberatung.ch",
+       "d": "job profile, apprenticeship places and further training",
+       "u": "https://www.berufsberatung.ch"
+      }
+     ]
+    },
+    {
+     "h": "Bachelor's at a university of applied sciences: business administration with an HR specialisation",
+     "p": "At several universities of applied sciences, the business administration degree can be completed with a specialisation in Human Resource Management. The bachelor's comprises 180 ECTS; many schools offer part-time or work-compatible options as well as full-time study. Admission generally requires a vocational baccalaureate or an academic baccalaureate plus one year of work experience.",
+     "items": [
+      {
+       "t": "FHNW School of Business: bachelor's in business administration, HRM & Change specialisation",
+       "d": "one of 15 specialisations; full-time or part-time/alongside work; career fields such as HR specialist, change consulting and people development",
+       "u": "https://www.fhnw.ch/de/wirtschaft/studium/angebot/studiengaenge/hrm-change"
+      },
+      {
+       "t": "Lucerne University of Applied Sciences (HSLU): bachelor's in Business Administration, major in Human Resource Management",
+       "d": "recruiting, developing and retaining staff along the employee lifecycle; full-time, part-time or alongside work",
+       "u": "https://www.hslu.ch/en/lucerne-school-of-business/degree-programmes/bachelor/business-administration/human-resource-management"
+      },
+      {
+       "t": "Bern University of Applied Sciences (BFH): bachelor's in business administration, Human Resource Management specialisation",
+       "d": "taught in German, full-time or part-time in Bern",
+       "u": "https://www.bfh.ch/hafl/de/studium/bachelor/betriebsoekonomie/"
+      },
+      {
+       "t": "ZHAW School of Management and Law: bachelor's in business administration, Human Centered Organization specialisation",
+       "d": "interdisciplinary specialisation that puts people at the centre of the organisation; part-time study",
+       "u": "https://www.zhaw.ch/de/sml/studium/bachelor/betriebsoekonomie-human-centered-organization"
+      }
+     ]
+    },
+    {
+     "h": "Psychology: work, organisational and personnel psychology",
+     "p": "Anyone interested in recruitment, people development, teams and change will find the scientific approach in work and organisational psychology (W&O). Universities of applied sciences offer application-oriented bachelor's and master's programmes, and universities offer a master's in psychology with a W&O focus. A master's in psychology entitles the holder to use the professional title «psychologist»; the master's generally requires a bachelor's in psychology.",
+     "items": [
+      {
+       "t": "FHNW School of Applied Psychology: bachelor's in work, organisational and personnel psychology",
+       "d": "also a bachelor's in business psychology and a Master of Science in Applied Psychology with a focus on work, organisational and business psychology",
+       "u": "https://www.fhnw.ch/de/studium/psychologie/master-angewandte-psychologie/media/broschuere-msc-angewandte-psychologie-fhnw.pdf"
+      },
+      {
+       "t": "Lucerne University of Applied Sciences: bachelor's in Business Psychology, major in Work and Organisational Psychology",
+       "d": "work, people and organisation from a psychological perspective; also a Master of Science in Business Psychology",
+       "u": "https://www.hslu.ch/en/lucerne-school-of-business/about-us/institutes/institute-for-business-and-regional-economics-ibr/our-topics/corporatedevelopment-leadership-personnel/education"
+      },
+      {
+       "t": "ZHAW: Master of Science in Applied Psychology",
+       "d": "120 ECTS, full-time over 4 semesters or part-time; work and organisational psychology as one of the fields of activity; admission with a bachelor's in psychology",
+       "u": "https://www.zhaw.ch/de/psychologie/studium/master"
+      },
+      {
+       "t": "University of Bern: Master of Science in Psychology",
+       "d": "120 ECTS, work and organisational psychology can be chosen as a focus",
+       "u": "https://www.philhum.unibe.ch/studies/study_programs/master_s_in_psychology/index_eng.html"
+      },
+      {
+       "t": "University of Fribourg: Master of Science in Psychology, specialisation in work and organisational psychology",
+       "d": "specialisation programme with 30 ECTS",
+       "u": "https://www.unifr.ch/psycho/de/studium/master/spezialisierungsprogramm/arbeits-und-organisationspsychologie.html"
+      }
+     ]
+    },
+    {
+     "h": "Master's with an HR focus",
+     "p": "After a bachelor's in business or psychology, a master's leads to specialist and leadership roles. In Switzerland, consecutive master's programmes with an HR focus are less common than continuing-education master's (MAS); people already working often choose an MAS.",
+     "items": [
+      {
+       "t": "Lucerne University of Applied Sciences: Master of Science in Business Administration, major in People Management and Organisation",
+       "d": "interdisciplinary and practice-oriented, taught in English",
+       "u": "https://www.hslu.ch/en/lucerne-school-of-business/degree-programmes/master/business-administration/people-management-and-organisation/"
+      },
+      {
+       "t": "MAS in Human Resource Management",
+       "d": "part-time master's programmes at ZHAW, FHNW, HWZ, Kalaidos and other schools",
+       "u": "../weiterbildung.html"
+      }
+     ]
+    },
+    {
+     "h": "Studying law: the route into HR legal",
+     "p": "For roles at the interface of HR and law, for example in groups, associations or law firms, the route is a law degree at a university (Bachelor and Master of Law), with employment law and social insurance law as electives. Universities of applied sciences also offer degree programmes in business law. For HR professionals without a law degree, universities offer CAS programmes in employment law.",
+     "items": [
+      {
+       "t": "CAS in employment law",
+       "d": "for HR professionals without a law degree, e.g. at ZHAW and FHNW",
+       "u": "../weiterbildung.html"
+      },
+      {
+       "t": "Choosing a degree on berufsberatung.ch",
+       "d": "all degree programmes at Swiss universities, by subject and location",
+       "u": "https://www.berufsberatung.ch"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "h": "Which route fits?",
+    "cols": [
+     "Duration",
+     "Admission (simplified)",
+     "Typical next step"
+    ],
+    "rows": [
+     [
+      "Commercial apprenticeship (EFZ)",
+      "3 years",
+      "after compulsory schooling",
+      "administrative roles, HR assistant, then HRSE certificate and federal professional certificate"
+     ],
+     [
+      "UAS bachelor's with HR specialisation",
+      "180 ECTS, 3 years full-time, longer alongside work",
+      "vocational baccalaureate or academic baccalaureate with work experience",
+      "HR specialist roles, HR Business Partner, later head of HR"
+     ],
+     [
+      "Bachelor's/master's in psychology with W&O",
+      "bachelor's 180 + master's 120 ECTS",
+      "baccalaureate; master's requires a bachelor's in psychology",
+      "people development, assessment, organisational development, consulting"
+     ],
+     [
+      "Master's with an HR focus",
+      "90–120 ECTS",
+      "bachelor's degree",
+      "specialist and leadership roles in HR"
+     ],
+     [
+      "MAS/CAS (continuing education)",
+      "approx. 1 semester to 3 years",
+      "university degree or «sur dossier» (on the basis of a portfolio)",
+      "specialisation or move into HR from another field"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Do you need a degree for a career in HR?",
+     "a": "No. Many HR professionals and heads of HR come through a commercial apprenticeship and higher vocational education (HRSE certificate, federal professional certificate, federal diploma). A degree makes it easier to move into specialist and consulting roles, but it is not a requirement."
+    },
+    {
+     "q": "University of applied sciences or university?",
+     "a": "Universities of applied sciences are practice-oriented and offer business administration with an HR specialisation and applied psychology. Universities are more academically oriented, for example with a master's in psychology focusing on work and organisational psychology, or with law."
+    },
+    {
+     "q": "Can you study alongside work?",
+     "a": "Yes. FHNW, HSLU and BFH also offer the bachelor's in business administration or Business Administration part-time or alongside work; the length of study increases accordingly."
+    },
+    {
+     "q": "What is the difference between a master's (MSc) and an MAS?",
+     "a": "A Master of Science is a consecutive degree following a bachelor's. An MAS (Master of Advanced Studies) is part-time continuing education of at least 60 ECTS for working professionals; it is not a consecutive master's."
+    }
+   ],
+   "_src": "796c05bf2fac"
   }
  }
 }

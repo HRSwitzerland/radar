@@ -4969,6 +4969,180 @@
     }
    ],
    "_src": "1a4fe4d38ab1"
+  },
+  "ausbildung-hr": {
+   "title": "Formazione e studi in HR in Svizzera: apprendistato, bachelor e master",
+   "short": "Formazione e studi in HR",
+   "seo_title": "Formazione HR e studi HR in Svizzera: apprendistato, bachelor, master",
+   "kicker": "Formazione e studi",
+   "description": "Vie d'accesso all'HR: apprendistato commerciale, bachelor in economia aziendale con approfondimento HR, psicologia con indirizzo psicologia del lavoro e delle organizzazioni, master con focus HR e diritto. Con scuole universitarie e ammissione.",
+   "intro": "All'HR portano molte strade: un apprendistato commerciale e la formazione professionale superiore, uno studio presso una scuola universitaria professionale o un'università, oppure un cambio di carriera con una successiva formazione continua. Questa panoramica mostra i corsi di studio con riferimento all'HR in Svizzera, quanto durano e chi è ammesso. Stato dicembre 2026, informazioni senza garanzia; fanno stato le indicazioni delle scuole universitarie.",
+   "sections": [
+    {
+     "h": "Entrare nell'HR senza studi: apprendistato e cambio di carriera",
+     "p": "Un accesso frequente al settore del personale è la formazione commerciale di base (impiegata/impiegato di commercio AFC), idealmente con periodi di pratica nell'ufficio del personale. Chi raccoglie le prime esperienze nell'amministrazione del personale inizia di solito con il certificato HRSE assistente HR e prosegue poi con l'attestato professionale federale e il diploma. Anche chi cambia carriera da altre professioni commerciali o dal collocamento di personale sceglie spesso questa via, perché si svolge parallelamente al lavoro e la Confederazione cofinanzia i corsi.",
+     "items": [
+      {
+       "t": "Formazione continua HR: tutti i titoli federali",
+       "d": "dall'assistente HR alla direzione HR, con costi e contributi federali",
+       "u": "../weiterbildung.html"
+      },
+      {
+       "t": "Impiegata/impiegato di commercio AFC su orientamento.ch",
+       "d": "profilo professionale, posti di tirocinio e formazioni continue",
+       "u": "https://www.berufsberatung.ch"
+      }
+     ]
+    },
+    {
+     "h": "Bachelor presso una scuola universitaria professionale: economia aziendale con approfondimento HR",
+     "p": "In diverse scuole universitarie professionali lo studio di economia aziendale può essere concluso con un approfondimento in Human Resource Management. Il bachelor comprende 180 ECTS; molte scuole offrono, oltre allo studio a tempo pieno, anche varianti a tempo parziale o parallele all'attività professionale. Di regola è ammesso chi ha una maturità professionale o una maturità liceale con un anno di esperienza nel mondo del lavoro.",
+     "items": [
+      {
+       "t": "FHNW Hochschule für Wirtschaft: bachelor in economia aziendale, approfondimento HRM & Change",
+       "d": "uno di 15 approfondimenti; tempo pieno o tempo parziale/parallelo al lavoro; campi professionali come specialista HR, consulenza al cambiamento e sviluppo del personale",
+       "u": "https://www.fhnw.ch/de/wirtschaft/studium/angebot/studiengaenge/hrm-change"
+      },
+      {
+       "t": "Hochschule Luzern (HSLU): bachelor Business Administration, major Human Resource Management",
+       "d": "reclutamento, sviluppo e fidelizzazione del personale lungo l'employee lifecycle; tempo pieno, tempo parziale o parallelo al lavoro",
+       "u": "https://www.hslu.ch/en/lucerne-school-of-business/degree-programmes/bachelor/business-administration/human-resource-management"
+      },
+      {
+       "t": "Scuola universitaria professionale di Berna (BFH): bachelor in economia aziendale, approfondimento Human Resource Management",
+       "d": "insegnamento in tedesco, tempo pieno o tempo parziale a Berna",
+       "u": "https://www.bfh.ch/hafl/de/studium/bachelor/betriebsoekonomie/"
+      },
+      {
+       "t": "ZHAW School of Management and Law: bachelor in economia aziendale, approfondimento Human Centered Organization",
+       "d": "approfondimento interdisciplinare con la persona al centro dell'organizzazione; studio a tempo parziale",
+       "u": "https://www.zhaw.ch/de/sml/studium/bachelor/betriebsoekonomie-human-centered-organization"
+      }
+     ]
+    },
+    {
+     "h": "Psicologia: psicologia del lavoro, delle organizzazioni e del personale",
+     "p": "Chi si interessa di selezione del personale, sviluppo del personale, team e cambiamento trova nella psicologia del lavoro e delle organizzazioni (L&O) l'accesso scientifico. Le scuole universitarie professionali offrono corsi di bachelor e master orientati all'applicazione, le università un master in psicologia con indirizzo L&O. Un master in psicologia dà diritto al titolo professionale di «psicologa/psicologo»; il master presuppone di regola un bachelor in psicologia.",
+     "items": [
+      {
+       "t": "FHNW Hochschule für Angewandte Psychologie: bachelor in psicologia del lavoro, delle organizzazioni e del personale",
+       "d": "inoltre bachelor in psicologia economica e Master of Science in psicologia applicata con indirizzo psicologia del lavoro, delle organizzazioni ed economica",
+       "u": "https://www.fhnw.ch/de/studium/psychologie/master-angewandte-psychologie/media/broschuere-msc-angewandte-psychologie-fhnw.pdf"
+      },
+      {
+       "t": "Hochschule Luzern: bachelor Business Psychology, major Work and Organisational Psychology",
+       "d": "lavoro, personale e organizzazione dal punto di vista psicologico; inoltre Master of Science in Business Psychology",
+       "u": "https://www.hslu.ch/en/lucerne-school-of-business/about-us/institutes/institute-for-business-and-regional-economics-ibr/our-topics/corporatedevelopment-leadership-personnel/education"
+      },
+      {
+       "t": "ZHAW: Master of Science in psicologia applicata",
+       "d": "120 ECTS, tempo pieno 4 semestri o tempo parziale; psicologia del lavoro e delle organizzazioni come uno dei campi d'attività; ammissione con bachelor in psicologia",
+       "u": "https://www.zhaw.ch/de/psychologie/studium/master"
+      },
+      {
+       "t": "Università di Berna: Master of Science in Psychology",
+       "d": "120 ECTS, indirizzo psicologia del lavoro e delle organizzazioni selezionabile",
+       "u": "https://www.philhum.unibe.ch/studies/study_programs/master_s_in_psychology/index_eng.html"
+      },
+      {
+       "t": "Università di Friburgo: Master of Science in psicologia, specializzazione psicologia del lavoro e delle organizzazioni",
+       "d": "programma di specializzazione con 30 ECTS",
+       "u": "https://www.unifr.ch/psycho/de/studium/master/spezialisierungsprogramm/arbeits-und-organisationspsychologie.html"
+      }
+     ]
+    },
+    {
+     "h": "Master con indirizzo HR",
+     "p": "Dopo un bachelor in economia o psicologia, un master porta a ruoli specialistici e dirigenziali. In Svizzera i master consecutivi con focus HR sono più rari dei master di formazione continua (MAS); chi è già nella professione sceglie spesso un MAS.",
+     "items": [
+      {
+       "t": "Hochschule Luzern: Master of Science in Business Administration, major People Management and Organisation",
+       "d": "interdisciplinare e orientato alla pratica, insegnamento in inglese",
+       "u": "https://www.hslu.ch/en/lucerne-school-of-business/degree-programmes/master/business-administration/people-management-and-organisation/"
+      },
+      {
+       "t": "MAS in Human Resource Management",
+       "d": "formazioni continue master parallele al lavoro presso ZHAW, FHNW, HWZ, Kalaidos e altre scuole",
+       "u": "../weiterbildung.html"
+      }
+     ]
+    },
+    {
+     "h": "Studiare diritto: la via verso l'HR-Legal",
+     "p": "Per funzioni all'interfaccia tra HR e diritto, per esempio in gruppi, associazioni o studi legali, la via passa da uno studio di giurisprudenza presso un'università (Bachelor e Master of Law), con diritto del lavoro e diritto delle assicurazioni sociali come materie opzionali. Le scuole universitarie professionali offrono inoltre corsi di studio in diritto economico. Per i professionisti HR senza studi giuridici le scuole universitarie offrono CAS in diritto del lavoro.",
+     "items": [
+      {
+       "t": "CAS in diritto del lavoro",
+       "d": "per professionisti HR senza studi giuridici, p. es. presso ZHAW e FHNW",
+       "u": "../weiterbildung.html"
+      },
+      {
+       "t": "Scelta degli studi su orientamento.ch",
+       "d": "tutti i corsi di studio delle scuole universitarie svizzere, per materia e luogo",
+       "u": "https://www.berufsberatung.ch"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "h": "Quale via è adatta?",
+    "cols": [
+     "Durata",
+     "Accesso (semplificato)",
+     "Sbocco tipico"
+    ],
+    "rows": [
+     [
+      "Apprendistato commerciale (AFC)",
+      "3 anni",
+      "dopo la scuola dell'obbligo",
+      "impiegato/a, assistente HR, poi certificato HRSE e attestato professionale"
+     ],
+     [
+      "Bachelor SUP con approfondimento HR",
+      "180 ECTS, 3 anni a tempo pieno, più a lungo se parallelo al lavoro",
+      "maturità professionale o maturità liceale con esperienza nel mondo del lavoro",
+      "funzioni specialistiche HR, HR Business Partner, in seguito direzione HR"
+     ],
+     [
+      "Bachelor/master in psicologia con L&O",
+      "bachelor 180 + master 120 ECTS",
+      "maturità; il master presuppone un bachelor in psicologia",
+      "sviluppo del personale, diagnostica, sviluppo organizzativo, consulenza"
+     ],
+     [
+      "Master con indirizzo HR",
+      "90–120 ECTS",
+      "titolo di bachelor",
+      "ruoli specialistici e dirigenziali nell'HR"
+     ],
+     [
+      "MAS/CAS (formazione continua)",
+      "ca. 1 semestre fino a 3 anni",
+      "titolo universitario o «sur dossier»",
+      "specializzazione o passaggio all'HR da un'altra disciplina"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Per una carriera nell'HR serve uno studio?",
+     "a": "No. Molti professionisti e responsabili HR arrivano tramite un apprendistato commerciale e la formazione professionale superiore (certificato HRSE, attestato professionale federale, diploma federale). Uno studio facilita l'accesso a ruoli specialistici e di consulenza, ma non è un requisito."
+    },
+    {
+     "q": "Scuola universitaria professionale o università?",
+     "a": "Le scuole universitarie professionali sono orientate alla pratica e offrono economia aziendale con approfondimento HR e psicologia applicata. Le università hanno un orientamento più scientifico, per esempio con un master in psicologia con indirizzo psicologia del lavoro e delle organizzazioni o con la giurisprudenza."
+    },
+    {
+     "q": "Si può studiare parallelamente al lavoro?",
+     "a": "Sì. FHNW, HSLU e BFH offrono il bachelor in economia aziendale o Business Administration anche a tempo parziale o parallelo all'attività professionale; la durata degli studi si allunga di conseguenza."
+    },
+    {
+     "q": "Qual è la differenza tra un master (MSc) e un MAS?",
+     "a": "Un Master of Science è un titolo di studio consecutivo dopo il bachelor. Un MAS (Master of Advanced Studies) è una formazione continua parallela al lavoro di almeno 60 ECTS per persone attive professionalmente; non è un master consecutivo."
+    }
+   ],
+   "_src": "796c05bf2fac"
   }
  }
 }
