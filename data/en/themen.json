@@ -4577,6 +4577,138 @@
     }
    ],
    "_src": "9ff835431a80"
+  },
+  "kuendigung-aeltere-mitarbeitende": {
+   "title": "Dismissing older employees: increased duty of care and Federal Supreme Court case law",
+   "short": "Dismissing older employees",
+   "seo_title": "Dismissing older employees: what employers need to consider",
+   "description": "When the dismissal of older, long-serving employees is unfair, what the increased duty of care requires and how HR can prepare it properly.",
+   "intro": "In principle, the employer may give ordinary notice even to employees shortly before retirement. For older employees with many years of service, however, the Federal Supreme Court requires particularly considerate preparation. Anyone who gives notice unexpectedly, without a meeting and without considering alternatives, risks having to pay compensation for unfair dismissal. This page summarises the legal position and the most important judgments from the employer's perspective.",
+   "sections": [
+    {
+     "h": "Principle: freedom of dismissal, with limits",
+     "p": "Either party may terminate a permanent employment relationship with due notice and without any particular reason. However, a dismissal is unfair if it is made for one of the reasons listed in Art. 336 CO, for example because of a characteristic inherent in the person's personality, which includes age (Art. 336 para. 1 let. a CO). The list is not exhaustive: the way in which notice is given can also make it unfair if the employer breaches its duty of care (Art. 328 CO) or the principle of exercising rights considerately (Art. 2 CC). This is precisely where the case law on older employees comes in."
+    },
+    {
+     "h": "When does someone count as «older»?",
+     "p": "There is no statutory age limit. The Federal Supreme Court stresses that age must never be considered in isolation; all the circumstances of the individual case count: age, number of years of service, proximity to retirement, role and salary, prospects on the labour market and the reason for dismissal. In legal writing and practice, thresholds from around the mid-50s are mentioned, combined with long service. The older the person, the longer they have been with the company and the closer they are to retirement, the higher the requirements."
+    },
+    {
+     "h": "What the increased duty of care means in practice",
+     "p": "Four elements can be derived from case law that should be checked before dismissing older, long-serving employees: inform the person in good time of the intended dismissal, hear them and give them the opportunity to respond, look for ways to continue their employment (other tasks, another role, workload, department) and, in the case of performance or conduct problems, give them a last chance with clear objectives and a deadline. Since judgment 4A_44/2021, these are no longer rigid requirements; the Federal Supreme Court has held that the Code of Obligations does not contain a general duty to hold a hearing or issue a warning before dismissal and that the scope of the duty of care must be determined case by case. In practice, however, the four elements remain the best safeguard."
+    },
+    {
+     "h": "Important Federal Supreme Court judgments",
+     "items": [
+      {
+       "t": "BGE 132 III 115 (2005)",
+       "d": "Dismissal of a 63-year-old heating fitter after 44 years of service, shortly before retirement, because of a conflict with a manager and without any attempt at a socially acceptable solution: unfair, compensation of six months' salary."
+      },
+      {
+       "t": "FSC 4A_384/2014 (2014)",
+       "d": "Dismissal of a key account manager aged almost 60 for poor performance, without a clear warning and a last chance: unfair, compensation of two months' salary. The judgment first formulated the duty to inform older, long-serving employees in good time, hear them and look for alternatives."
+      },
+      {
+       "t": "FSC 4A_44/2021 (2021)",
+       "d": "Dismissal of a managing director aged around 60 after around 37 years of service without a prior hearing: not unfair. Because of his management role, responsibility and level of pay, continued employment in another form was hardly conceivable; age and years of service alone are not enough."
+      },
+      {
+       "t": "FSC 4A_390/2021 (2022)",
+       "d": "Dismissal of a 63-year-old employee after the protection period had expired during continuing incapacity for work, around ten months before retirement: not unfair. The employer does not have to keep a position open just to avoid pension fund losses."
+      },
+      {
+       "t": "FSC 4A_617/2023 (2024)",
+       "d": "Dismissal of a 62-year-old baker after almost 19 years of service, on the day he returned from short-time work, without any discussion of the restructuring and without considering possible alternatives: unfair."
+      }
+     ]
+    },
+    {
+     "h": "Consequences of an unfair dismissal",
+     "p": "An unfair dismissal remains valid, so the employment relationship still ends. However, the court can award the dismissed person compensation of up to six months' salary (Art. 336a CO); damages on other grounds remain possible. This requires the person to lodge a written objection by the end of the notice period and bring an action within 180 days of the end of the employment relationship (Art. 336b CO). In assessing the amount, the courts take into account, among other things, age, years of service and the economic consequences of the dismissal."
+    },
+    {
+     "h": "Consider pensions and social insurance too",
+     "p": "If the employer terminates employment after the employee's 58th birthday, the person can continue their insurance with the previous pension fund under Art. 47a BVG if they request this; they pay the contributions themselves. People whose unemployment benefits run out after their 60th birthday may, subject to further conditions, receive bridging benefits until retirement, including at least 20 years of AHV insurance and assets of less than CHF 50,000 (married couples CHF 100,000). Whether a dismissal after the earliest possible retirement age leads to early retirement is governed by the relevant pension fund regulations. HR should clarify these questions with the pension fund before the dismissal meeting so that the person concerned is correctly informed."
+    },
+    {
+     "h": "Collective labour agreements and internal rules",
+     "p": "Some collective labour agreements, such as that of the MEM industry, expressly provide for an increased duty of care before dismissing older employees. Staff regulations or social plans may also provide for more extensive obligations. Before any dismissal, it is therefore worth checking the applicable rules."
+    }
+   ],
+   "checklist": [
+    {
+     "h": "Before dismissing older employees",
+     "items": [
+      {
+       "t": "Review the overall situation",
+       "d": "Record age, years of service, proximity to retirement, role and the reason for dismissal."
+      },
+      {
+       "t": "Raise problems early",
+       "d": "Clearly identify performance or conduct shortcomings, agree objectives and a deadline and document them in writing."
+      },
+      {
+       "t": "Consider alternatives",
+       "d": "Seriously consider other tasks, role, workload or department and record the result."
+      },
+      {
+       "t": "Inform and hear in good time",
+       "d": "Announce the intended dismissal in advance in a meeting and give the person an opportunity to respond.",
+       "th": "kuendigungsgespraech"
+      },
+      {
+       "t": "Check protection periods",
+       "d": "Check for ongoing illness, accident or service obligations.",
+       "th": "sperrfristen"
+      },
+      {
+       "t": "Clarify pension arrangements",
+       "d": "Clarify early retirement, vested benefits and continued insurance under Art. 47a BVG with the pension fund."
+      },
+      {
+       "t": "Observe CLAs and regulations",
+       "d": "Take into account additional requirements for older employees or social plans."
+      },
+      {
+       "t": "Consider an agreed solution",
+       "d": "A termination agreement with transitional arrangements can make sense for both sides.",
+       "th": "aufhebungsvertrag"
+      },
+      {
+       "t": "State the true reason",
+       "d": "On request, give accurate written reasons for the dismissal; pretextual reasons increase the risk.",
+       "th": "missbraeuchliche-kuendigung"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can you dismiss an employee shortly before retirement?",
+     "a": "Yes, in principle. Age alone does not make a dismissal unfair. For older employees with many years of service, however, the Federal Supreme Court requires a considerate approach: inform them in good time, hear them and consider alternatives. If this is missing, the dismissal may be unfair."
+    },
+    {
+     "q": "From what age does the increased duty of care apply?",
+     "a": "There is no fixed limit. What matters is an overall assessment of age, years of service, proximity to retirement, role and the reason for dismissal. In practice, thresholds from around the mid-50s are mentioned, usually combined with long service."
+    },
+    {
+     "q": "Do I have to warn older employees before dismissing them?",
+     "a": "There is no general statutory duty to issue a warning (FSC 4A_44/2021). For performance or conduct problems of older, long-serving employees, however, a clear warning with a deadline and objectives is strongly recommended; in judgment 4A_384/2014, the absence of one led to compensation."
+    },
+    {
+     "q": "How much is the compensation for an unfair age-related dismissal?",
+     "a": "At most six months' salary (Art. 336a CO). The court sets the amount according to the circumstances, for example age, years of service, the seriousness of the employer's misconduct and the economic consequences for the dismissed person."
+    },
+    {
+     "q": "May I dismiss an older employee who is ill after the protection period has expired?",
+     "a": "Yes. In judgment 4A_390/2021, the Federal Supreme Court held that a dismissal after the protection period had expired, during continuing incapacity for work around ten months before retirement, was not unfair. However, the circumstances of the individual case remain decisive."
+    },
+    {
+     "q": "What happens with the pension fund if I dismiss someone over 58?",
+     "a": "The person can ask for their pension provision to continue with the previous pension fund under Art. 47a BVG; they pay the contributions themselves. Depending on the regulations, a dismissal after the earliest retirement age may also trigger early retirement. Clarify this with the pension fund in advance."
+    }
+   ],
+   "_src": "956b9f9bf911"
   }
  }
 }
