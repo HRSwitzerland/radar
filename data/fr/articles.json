@@ -4821,6 +4821,68 @@
     }
    ],
    "_src": "b6bb000b1317"
+  },
+  "4a-456-2026-krankentaggeld-gutachten-versicherer-arztzeugnis": {
+   "title": "TF 4A_456/2026 : indemnités journalières maladie – quand l'expertise de l'assureur pèse plus que le certificat médical",
+   "seo_title": "TF 4A_456/2026 : IJM, l'expertise prime le certificat",
+   "teaser": "Un employé de banque réclamait plus de CHF 165'000 après l'arrêt de ses indemnités journalières maladie. Le Tribunal fédéral a confirmé l'instance genevoise : une expertise soignée mandatée par l'assureur pouvait l'emporter sur des certificats médicaux succincts.",
+   "summary": "Par arrêt 4A_456/2026 du 17 novembre 2026, le Tribunal fédéral a rejeté le recours d'un employé contre l'assureur d'indemnités journalières maladie de son employeur. L'instance genevoise pouvait sans arbitraire se fonder sur une expertise psychiatrique privée détaillée de l'assureur et écarter les certificats brefs et non motivés des médecins traitants. Une expertise judiciaire et l'audition des médecins n'étaient pas nécessaires. L'arrêt concerne une assurance complémentaire régie par la LCA et une appréciation dans un cas particulier.",
+   "takeaways": [
+    "Si l'assureur d'indemnités journalières maladie cesse ses prestations sur la base d'une expertise, clarifie avec la personne concernée la suite ; elle ne peut contester la décision de l'assureur qu'auprès de lui ou devant le tribunal. Les données de santé restent chez l'assureur, les RH n'ont besoin que de l'indication sur la capacité de travail (art. 328b CO).",
+    "Si la personne continue de présenter des certificats attestant une incapacité totale, ne suspends pas trop vite le salaire : savoir si tu dois encore payer selon le contrat de travail et l'art. 324a CO est une question distincte, que l'arrêt a laissée ouverte.",
+    "En cas de doute sur un certificat médical, tu peux exiger un examen par un médecin-conseil si le contrat ou le règlement le prévoit ; l'arrêt confirme qu'une expertise motivée peut avoir plus de poids qu'un certificat succinct.",
+    "En cas de licenciement pendant une incapacité de travail en cours, vérifie les périodes de protection selon l'art. 336c CO et règle clairement une libération de l'obligation de travailler et ses conséquences sur le salaire."
+   ],
+   "sections": [
+    {
+     "h": "Le cas : indemnités arrêtées, puis le licenciement",
+     "p": "L'homme travaillait depuis février 2018 pour une banque à Genève et était couvert par l'assurance collective d'indemnités journalières maladie de l'employeuse : 90 pour cent du salaire pendant 730 jours, après un délai d'attente de 30 jours. Dès la mi-avril 2024, il était totalement ou partiellement incapable de travailler selon les certificats de son médecin de famille, puis d'un psychiatre ; le diagnostic était un trouble de l'adaptation. L'assureur a payé jusqu'à fin septembre 2024, puis a cessé ses prestations en se fondant sur un psychiatre qu'il avait mandaté et qui retenait une pleine capacité de travail dès le 23 septembre. En octobre 2024, l'employeuse a licencié l'homme pour fin janvier 2025, l'a libéré de l'obligation de travailler et lui a déclaré ne plus devoir de salaire dès le 1er octobre. Une deuxième expertise mandatée par l'assureur n'a plus retenu en décembre 2024 aucun diagnostic psychiatrique."
+    },
+    {
+     "h": "Pourquoi l'expertise a été déterminante",
+     "p": "L'employé a réclamé des indemnités journalières d'un total de CHF 165'327.32 jusqu'à fin 2025. La Cour de justice genevoise a rejeté la demande : les certificats étaient de simples attestations sans motivation, le médecin de famille n'était pas psychiatre, et le nouveau psychiatre ne suivait l'homme que depuis octobre 2024 et n'exposait guère d'anamnèse. L'expertise, en revanche, reposait sur l'ensemble du dossier, sur un examen propre et sur une motivation compréhensible des raisons pour lesquelles elle s'écartait des autres médecins. L'absence de prise en charge intensive, la journée-type décrite et le fait que l'homme ne s'était pas annoncé à l'AI parlaient en outre contre une incapacité totale. Le Tribunal fédéral n'y a vu aucun arbitraire. Que l'expert ait été rémunéré par l'assureur est inhérent à une expertise privée de partie ; ici, ses motifs étaient convaincants."
+    },
+    {
+     "h": "Pas besoin d'expertise judiciaire",
+     "p": "L'employé reprochait au tribunal de ne pas avoir entendu les quatre médecins ni ordonné d'expertise judiciaire. Le Tribunal fédéral a nié une violation du droit à la preuve : l'instance précédente pouvait y renoncer par appréciation anticipée des preuves, car les rapports des médecins figuraient déjà au dossier et il n'alléguait aucun fait allant au-delà. Comme le Tribunal fédéral n'examine l'appréciation des preuves que sous l'angle de l'arbitraire, l'arrêt n'établit pas de règle générale selon laquelle l'expertise de l'assureur l'emporterait toujours. Selon la jurisprudence, c'est le contenu d'un rapport qui est déterminant, et non la personne qui l'a commandé. La question de savoir si l'employeuse ne devait effectivement plus de salaire dès octobre 2024 n'était pas l'objet de la procédure."
+    },
+    {
+     "h": "Mise en perspective pour les employeurs",
+     "p": "Dans l'assurance collective, c'est l'assureur qui décide des indemnités journalières, et non l'employeur ; le litige se règle selon la LCA devant le juge civil. Pour les RH, la question qui suit est importante : si l'assureur cesse de payer alors que des certificats médicaux continuent d'attester une incapacité totale, la situation est floue pour le maintien du salaire. L'arrêt montre qu'un certificat succinct peut avoir peu de poids face à une expertise fondée. Savoir si et combien de temps l'employeur doit lui-même encore le salaire dépend toutefois du contrat de travail, de la solution choisie selon l'art. 324a CO et du cas particulier, et devrait être examiné séparément, en particulier en cas de libération de l'obligation de travailler."
+    }
+   ],
+   "_src": "7d2ce2339a40"
+  },
+  "4a-369-2026-krankentaggeld-ende-arbeitsfaehigkeit-schadenminderung": {
+   "title": "TF 4A_369/2026 : les indemnités journalières maladie cessent avec la capacité de travail dans la profession habituelle – sans délai d'adaptation",
+   "seo_title": "TF 4A_369/2026 : IJM, fin sans délai d'adaptation",
+   "teaser": "Une opératrice de production voulait encore 18 mois de prestations après la fin de ses indemnités journalières maladie. Le Tribunal fédéral a rejeté son recours : qui a recouvré une pleine capacité de travail dans sa profession habituelle n'a plus de dommage à réduire, et donc pas droit à un délai d'adaptation.",
+   "summary": "Par arrêt 4A_369/2026 du 18 novembre 2026, le Tribunal fédéral a rejeté le recours d'une assurée contre l'assureur d'indemnités journalières maladie de son ancien employeur. Selon l'expertise, elle avait recouvré dès le 1er avril 2024 une pleine capacité de travail dans son activité habituelle. La question de savoir si, et avec quel délai de transition, elle aurait dû se reconvertir dans une autre activité (obligation de réduire le dommage selon l'art. 38a LCA) ne se posait donc pas. Le Tribunal fédéral a laissé ouverte la durée qu'un tel délai d'adaptation doit avoir.",
+   "takeaways": [
+    "En cas d'absence prolongée, clarifie tôt ce que les conditions d'assurance examinent et à partir de quand : l'incapacité de travail dans la profession habituelle ou l'incapacité de gain dans une activité adaptée (ici dès le septième mois).",
+    "Si la personne reçoit de l'assureur une lettre l'invitant à se tourner vers une autre activité, les RH peuvent, sur demande, expliquer qui est compétent ; c'est l'assureur, et non l'employeur, qui décide des indemnités et des délais.",
+    "La durée qu'un délai d'adaptation doit avoir en cas de véritable renvoi à une autre activité est restée ouverte avec cet arrêt ; l'instance précédente a jugé quatre mois adéquats dans le cas particulier.",
+    "Pour les contrats de durée déterminée, pense qu'un cas de maladie en cours peut déclencher des prestations de l'assurance collective au-delà de la fin du contrat ; à la sortie, informe sur la couverture d'assurance, y compris sur un droit de passage dans l'assurance individuelle si la police en prévoit un."
+   ],
+   "sections": [
+    {
+     "h": "Le cas : poste à durée déterminée, longue maladie",
+     "p": "La femme a travaillé de mai à décembre 2023, sous contrat de durée déterminée, comme opératrice de production à Neuchâtel, principalement en position assise. Dès fin octobre 2023, elle a été incapable de travailler après une opération et en raison de douleurs au coccyx ; après un délai d'attente de 60 jours, elle a reçu des indemnités journalières de l'assurance collective de l'employeuse, y compris au-delà de la fin du contrat. Selon les conditions d'assurance, ce n'était plus l'incapacité de travail dans la profession habituelle qui comptait dès le septième mois, mais l'incapacité de gain dans une activité adaptée. En avril 2024, l'assureur a annoncé qu'il cesserait les indemnités début mai ; un expert avait jugé exigible la reprise de la profession habituelle à 50 pour cent dès la mi-mars et à 100 pour cent dès le 1er avril 2024. La femme réclamait des indemnités jusqu'en octobre 2025."
+    },
+    {
+     "h": "Les instances cantonales : d'abord rien, puis quatre mois de plus",
+     "p": "Le tribunal de première instance a rejeté la demande. Le Tribunal cantonal neuchâtelois lui a en revanche alloué CHF 11'113.05 : l'assureur pouvait certes la renvoyer à une activité adaptée, mais ne lui avait laissé, avec un mois, pas assez de temps pour se reconvertir ; quatre mois dès sa lettre étaient adéquats, soit des indemnités jusqu'au début août 2024. La femme a recouru, l'assureur non."
+    },
+    {
+     "h": "Tribunal fédéral : pas de dommage, pas de réduction du dommage",
+     "p": "Le Tribunal fédéral a relevé que la femme n'avait pas contesté comme arbitraire la constatation d'une pleine capacité de travail dans sa profession habituelle dès le 1er avril 2024. Or l'obligation de réduire le dommage suppose une perte de gain existante. Si elle pouvait de nouveau être pleinement employée dans sa profession d'origine, il n'y avait plus de perte qu'elle aurait dû réduire par un changement de profession, et donc pas de délai d'adaptation. L'assureur, en payant jusqu'au début mai, avait déjà fourni plus que ce qui était dû, et le Tribunal cantonal, avec les quatre mois, encore davantage. Comme l'assureur n'a pas recouru, ce résultat a été maintenu. Le tribunal a en outre relevé qu'un assureur représenté par son service juridique est considéré comme rompu aux questions juridiques dans le procès ; le tribunal n'a alors pas à retenir d'office des clauses contractuelles que personne n'a invoquées."
+    },
+    {
+     "h": "Mise en perspective pour les employeurs",
+     "p": "Pour les RH, l'arrêt aide surtout à expliquer aux collaborateurs et aux anciens collaborateurs la logique de l'assurance d'indemnités journalières. Un délai de transition ou d'adaptation est un sujet lorsque l'assureur renvoie à une autre activité une personne qui reste limitée dans sa profession habituelle. Si la personne a recouvré sa capacité de travail dans sa profession habituelle, les prestations prennent en principe fin. Le Tribunal fédéral n'a pas tranché quel délai est adéquat en cas de véritable renvoi ; cela dépend des conditions d'assurance et des circonstances. Les prestations des assurances collectives se poursuivent en outre souvent au-delà de la fin des rapports de travail, comme ici pour le poste à durée déterminée."
+    }
+   ],
+   "_src": "4957597e6554"
   }
  },
  "termine": {
