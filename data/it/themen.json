@@ -2100,6 +2100,162 @@
     }
    ],
    "_src": "2d0be37c27f0"
+  },
+  "scheinselbstaendigkeit": {
+   "title": "Falsa indipendenza: freelance o lavoratore dipendente?",
+   "seo_title": "Falsa indipendenza Svizzera: criteri e conseguenze",
+   "description": "Quando i freelance sono considerati dipendenti secondo il diritto delle assicurazioni sociali, in base a quali criteri decide l'AVS e quali pagamenti retroattivi rischiano le aziende.",
+   "intro": "Freelance, consulenti e lavoro mediante piattaforme sono diffusi. Se qualcuno sia davvero indipendente non lo decidono però il titolo del contratto o una propria ditta, ma le circostanze effettive. Se una collaborazione è classificata in modo errato, l'azienda deve i contributi alle assicurazioni sociali retroattivamente.",
+   "sections": [
+    {
+     "h": "I criteri",
+     "p": "L'AVS valuta il quadro complessivo. Per un'attività dipendente depongono la subordinazione alle istruzioni, l'integrazione nell'organizzazione, orari di lavoro fissi, il lavoro per un solo committente e l'assenza di rischio imprenditoriale. Per l'indipendenza depongono investimenti e infrastruttura propri, più committenti, personale proprio, la presenza sul mercato e il fatto di sopportare rischi di perdita. L'iscrizione alla cassa di compensazione come indipendente è un indizio, ma non vincola per ogni singolo mandato."
+    },
+    {
+     "h": "Diritto delle assicurazioni sociali e diritto del lavoro",
+     "p": "La classificazione avviene per AVS, AI, IPG e AD nonché per l'assicurazione contro gli infortuni e la previdenza professionale, e può risultare diversa per ogni singola attività. Sul piano del diritto del lavoro una collaborazione può inoltre essere considerata un contratto di lavoro, con diritti a vacanze, continuazione del pagamento del salario e protezione dal licenziamento. I tribunali hanno per esempio classificato come lavoratori i conducenti di piattaforme di trasporto."
+    },
+    {
+     "h": "Che cosa si rischia in caso di classificazione errata",
+     "p": "Se la cassa di compensazione, tipicamente in occasione di un controllo del datore di lavoro, constata un'attività dipendente, chiede il pagamento dei contributi del datore di lavoro e del lavoratore. I contributi possono essere chiesti fino a cinque anni retroattivamente (art. 16 LAVS). A ciò si aggiungono interessi di mora e possibili richieste supplementari nella previdenza professionale e nell'assicurazione contro gli infortuni. La quota del lavoratore il datore di lavoro spesso non riesce più a recuperarla in seguito."
+    },
+    {
+     "h": "Come le aziende riducono il rischio",
+     "p": "Aiutano rapporti chiari di contratto d'appalto o di mandato con un risultato definito, nessuna integrazione in team e linee gerarchiche, fatturazione invece di conteggio salariale e una conferma della cassa di compensazione sull'indipendenza. In caso di incertezza si può chiedere preventivamente una valutazione alla cassa di compensazione."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Basta che il freelance sia iscritto all'AVS come indipendente?",
+     "a": "No. L'iscrizione è un indizio, ma determinanti sono le circostanze effettive di ogni singolo incarico."
+    },
+    {
+     "q": "Fino a quanto tempo indietro possono essere chiesti i contributi?",
+     "a": "Fino a cinque anni dalla fine dell'anno civile per il quale erano dovuti (art. 16 LAVS), più gli interessi di mora."
+    },
+    {
+     "q": "Un freelance con una propria Sagl è automaticamente indipendente?",
+     "a": "Con una propria società di regola la controparte contrattuale è la società. La società conteggia allora i salari. Se la costruzione è usata solo per eludere, può però essere irrilevante."
+    }
+   ],
+   "_src": "c06025dd8091"
+  },
+  "quellensteuer": {
+   "title": "Imposta alla fonte: obblighi del datore di lavoro",
+   "seo_title": "Imposta alla fonte Svizzera: obblighi per i datori di lavoro",
+   "description": "Chi è soggetto all'imposta alla fonte, che cosa il datore di lavoro deve trattenere e conteggiare e quando è necessaria una tassazione ordinaria ulteriore.",
+   "intro": "Per molti collaboratori stranieri e per i frontalieri il datore di lavoro trattiene l'imposta direttamente dal salario. Diventa così esattore d'imposta e risponde della corretta trattenuta. Gli errori emergono spesso solo durante le revisioni.",
+   "sections": [
+    {
+     "h": "Chi è soggetto all'imposta alla fonte?",
+     "p": "Sono soggetti all'imposta alla fonte i lavoratori stranieri domiciliati in Svizzera che non hanno il permesso di domicilio C e non sono sposati con una persona con cittadinanza svizzera o permesso C. A ciò si aggiungono le persone senza domicilio in Svizzera che lavorano qui, in particolare i frontalieri. Per i frontalieri valgono regole particolari a seconda della convenzione di doppia imposizione, per la Germania per esempio un'aliquota limitata."
+    },
+    {
+     "h": "Obblighi del datore di lavoro",
+     "p": "Il datore di lavoro deve riconoscere le persone soggette all'imposta alla fonte, determinare la tariffa corretta (tra l'altro secondo stato civile, figli e reddito del partner), trattenere l'imposta dal salario lordo e conteggiarla periodicamente con l'amministrazione fiscale cantonale competente. Per questo riceve una provvigione di riscossione. Risponde delle imposte trattenute in misura insufficiente (art. 88 LIFD). Modifiche come matrimonio, nascita di un figlio o cambio di permesso devono essere registrate costantemente."
+    },
+    {
+     "h": "Tassazione ordinaria ulteriore",
+     "p": "Se il reddito lordo da attività lucrativa di una persona soggetta all'imposta alla fonte residente in Svizzera supera CHF 120 000 all'anno, è obbligatoriamente sottoposta a tassazione ordinaria ulteriore e deve chiedere la dichiarazione d'imposta entro il 31 marzo dell'anno successivo. Gli altri possono chiedere volontariamente una tassazione entro il 31 marzo, per esempio per dedurre versamenti nel pilastro 3a o spese di custodia dei figli. Questo termine non è prorogabile, e chi è stato tassato una volta in via ordinaria lo resta fino alla fine dell'assoggettamento all'imposta alla fonte."
+    },
+    {
+     "h": "Consigli pratici per l'HR",
+     "p": "Si sono dimostrati utili una checklist all'entrata (permesso, stato civile, figli, reddito del partner), una conferma annuale dei dati da parte dei collaboratori e un processo chiaro per le mutazioni. Per i frontalieri e il telelavoro all'estero la questione fiscale dovrebbe essere chiarita prima dell'inizio del contratto."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Il datore di lavoro risponde dell'imposta alla fonte trattenuta in modo errato?",
+     "a": "Sì. Il datore di lavoro risponde della corretta riscossione (art. 88 LIFD) e deve eventualmente pagare egli stesso gli importi trattenuti in misura insufficiente."
+    },
+    {
+     "q": "Entro quando si può chiedere una tassazione ordinaria ulteriore?",
+     "a": "Entro il 31 marzo dell'anno successivo. Il termine non può essere prorogato."
+    },
+    {
+     "q": "Da quale reddito la tassazione ordinaria è obbligatoria?",
+     "a": "Per le persone soggette all'imposta alla fonte residenti in Svizzera da un reddito lordo da attività lucrativa di CHF 120 000 all'anno."
+    }
+   ],
+   "_src": "d4115f308b14"
+  },
+  "spesen": {
+   "title": "Spese: che cosa deve pagare il datore di lavoro",
+   "seo_title": "Spese Svizzera: obbligo, forfait, regolamento",
+   "description": "Quali spese il datore di lavoro deve rimborsare, quando le spese forfettarie sono ammesse, che cosa porta un regolamento spese approvato e che cosa vale per i veicoli di lavoro.",
+   "intro": "Il datore di lavoro deve rimborsare tutte le spese che nascono necessariamente nel lavoro. Ciò vale in modo imperativo. Come vengono conteggiate le spese, in modo effettivo o forfettario, è invece in gran parte modulabile e ha conseguenze fiscali e di diritto delle assicurazioni sociali.",
+   "sections": [
+    {
+     "h": "Il principio",
+     "p": "Secondo l'art. 327a CO il datore di lavoro rimborsa tutte le spese necessariamente causate dall'esecuzione del lavoro, in caso di lavoro fuori sede anche le spese di sostentamento. Un accordo secondo cui i lavoratori sopportano in tutto o in parte spese necessarie è nullo (art. 327a cpv. 3 CO). Le spese vanno conteggiate insieme al salario, salvo diverso accordo."
+    },
+    {
+     "h": "Effettive o forfettarie",
+     "p": "Le spese possono essere rimborsate su giustificativo o in modo forfettario. I forfait sono ammessi se sono convenuti per iscritto e coprono le spese effettive (art. 327a cpv. 2 CO). I forfait che superano i costi effettivi sono salario mascherato e soggiacciono ad AVS e imposte. Forfait troppo bassi violano il diritto imperativo al rimborso delle spese."
+    },
+    {
+     "h": "Il regolamento spese",
+     "p": "Un regolamento spese disciplina che cosa viene rimborsato, a quanto ammontano i forfait e come si conteggia. Se il datore di lavoro lo fa approvare dall'amministrazione fiscale cantonale, le spese forfettarie sono riconosciute fiscalmente, il che semplifica il certificato di salario e riduce il rischio nelle revisioni. I forfait per quadri e servizio esterno dovrebbero essere verificati regolarmente."
+    },
+    {
+     "h": "Veicoli, telelavoro e telefono cellulare",
+     "p": "Se qualcuno usa con il consenso del datore di lavoro un proprio veicolo per il lavoro, le spese d'esercizio e di manutenzione vanno rimborsate in proporzione all'uso (art. 327b CO). In telelavoro un obbligo di rimborso delle spese sussiste di regola solo se il datore di lavoro non mette a disposizione un posto di lavoro. Per telefoni cellulari o laptop privati necessari per il lavoro si raccomanda un forfait chiaro."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Si può convenire che le spese siano incluse nel salario?",
+     "a": "Solo se la quota è indicata chiaramente e copre le spese effettive. Un accordo forfettario secondo cui i lavoratori sopportano essi stessi le spese necessarie è nullo."
+    },
+    {
+     "q": "Le spese forfettarie sono soggette all'AVS?",
+     "a": "No, nella misura in cui coprono le spese effettive. La parte che va oltre è considerata salario."
+    },
+    {
+     "q": "Il datore di lavoro deve pagare i costi del telelavoro?",
+     "a": "Di regola solo se in azienda non è disponibile un posto di lavoro e il telelavoro è quindi necessario. Maggiori informazioni nella pagina tematica Telelavoro."
+    }
+   ],
+   "_src": "12d2a0efaa66"
+  },
+  "stellenmeldepflicht": {
+   "title": "Obbligo di annunciare i posti vacanti: quali posti vanno all'URC",
+   "seo_title": "Obbligo di annunciare i posti vacanti Svizzera: regole, eccezioni, multe",
+   "description": "Quali posti vanno annunciati all'URC, quanto dura il vantaggio informativo, quali eccezioni valgono e quali multe si rischiano in caso di violazioni.",
+   "intro": "I posti vacanti nei generi di professioni con elevata disoccupazione devono essere annunciati prima al Centro regionale di collocamento (URC). Solo dopo un periodo di restrizione possono essere pubblicati. Poiché la disoccupazione è aumentata, nel 2026 e nel 2027 sono interessate nettamente più professioni rispetto agli anni precedenti.",
+   "sections": [
+    {
+     "h": "Quali professioni sono interessate",
+     "p": "Sono soggetti all'obbligo di annuncio i generi di professioni con un tasso di disoccupazione medio di almeno il 5 per cento. Il DEFR stabilisce l'elenco ogni volta nel quarto trimestre; vale dal 1° gennaio al 31 dicembre dell'anno successivo. Nel 2026 circa il 10,8 per cento degli occupati lavora in professioni soggette all'obbligo di annuncio. Nel 2027 sono circa il 14,7 per cento secondo l'elenco definitivo pubblicato il 2 dicembre 2026; si aggiungono cinque generi di professioni, tra cui il personale di vendita nei negozi, il personale di sicurezza nonché barman e bariste. Se un posto è interessato lo si può verificare con lo strumento Check-Up su lavoro.swiss."
+    },
+    {
+     "h": "Svolgimento",
+     "p": "Il posto viene annunciato tramite il portale Job-Room. Poi vale un vantaggio informativo di cinque giorni lavorativi: in questo periodo solo le persone in cerca d'impiego iscritte all'URC vedono il posto, e il datore di lavoro non può pubblicarlo altrove. L'URC trasmette entro tre giorni lavorativi dossier idonei. Il datore di lavoro invita le persone idonee e comunica all'URC chi ha assunto o se il posto è ancora vacante."
+    },
+    {
+     "h": "Eccezioni",
+     "p": "Non c'è obbligo di annuncio tra l'altro se il posto è occupato internamente con persone che lavorano nell'azienda da almeno sei mesi, se il rapporto di lavoro dura al massimo 14 giorni civili, se vengono assunti stretti congiunti delle persone con diritto di firma o se viene assunta una persona in cerca d'impiego iscritta all'URC (art. 53b OADI)."
+    },
+    {
+     "h": "Sanzioni",
+     "p": "Chi intenzionalmente non annuncia un posto soggetto all'obbligo di annuncio o lo pubblica prima della scadenza del periodo di restrizione può essere punito con una multa fino a CHF 40 000, in caso di negligenza fino a CHF 20 000 (art. 117a LStrI). I Cantoni controllano attivamente, anche sulla base degli annunci di lavoro."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Per quanto tempo un posto annunciato non può essere pubblicato?",
+     "a": "Cinque giorni lavorativi dalla pubblicazione nel Job-Room. In seguito la pubblicazione è permessa su tutti i canali."
+    },
+    {
+     "q": "L'obbligo di annuncio vale anche per i posti temporanei?",
+     "a": "Sì, anche i prestatori di personale devono annunciare i posti soggetti all'obbligo di annuncio. Sono esclusi solo gli impieghi fino a 14 giorni civili."
+    },
+    {
+     "q": "Dove trovo l'elenco delle professioni soggette all'obbligo di annuncio?",
+     "a": "Su lavoro.swiss. L'elenco per l'anno successivo è stabilito definitivamente dal DEFR ogni volta a fine novembre o inizio dicembre."
+    }
+   ],
+   "_src": "6ed05a0664ae"
   }
  }
 }

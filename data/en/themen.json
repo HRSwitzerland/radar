@@ -2100,6 +2100,162 @@
     }
    ],
    "_src": "2d0be37c27f0"
+  },
+  "scheinselbstaendigkeit": {
+   "title": "Bogus self-employment: freelancer or employee?",
+   "seo_title": "Bogus self-employment in Switzerland: criteria and consequences",
+   "description": "When freelancers count as employees for social insurance purposes, what criteria the AHV uses to decide and what back payments companies face.",
+   "intro": "Freelancers, consultants and platform work are widespread. Whether someone is genuinely self-employed, however, is not decided by the title of the contract or having their own company, but by the actual circumstances. If a working relationship is classified wrongly, the company owes social insurance contributions retrospectively.",
+   "sections": [
+    {
+     "h": "The criteria",
+     "p": "The AHV looks at the overall picture. Being bound by instructions, integration into the organisation, fixed working hours, working for only one client and the absence of entrepreneurial risk point to employment. Own investments and infrastructure, several clients, own staff, presence on the market and bearing the risk of losses point to self-employment. Registration with the compensation fund as self-employed is an indication, but it is not binding for each individual engagement."
+    },
+    {
+     "h": "Social insurance law and employment law",
+     "p": "The classification applies to AHV, IV, EO and unemployment insurance as well as accident insurance and occupational pensions, and it may differ for each activity. Under employment law, a working relationship may also be treated as an employment contract, with entitlements to holidays, continued pay and protection against dismissal. The courts have, for example, classified drivers working for ride-hailing platforms as employees."
+    },
+    {
+     "h": "What a wrong classification can cost",
+     "p": "If the compensation fund finds, typically during an employer audit, that the activity is employment, it claims both employer and employee contributions. Contributions can be claimed up to five years retrospectively (Art. 16 AHVG). On top of this come default interest and possible additional claims for occupational pensions and accident insurance. The employer can often hardly recover the employee's share afterwards."
+    },
+    {
+     "h": "How companies reduce the risk",
+     "p": "Clear contracts for work or mandates with a defined result, no integration into teams and reporting lines, invoicing instead of payroll and a confirmation of self-employment from the compensation fund all help. If in doubt, the compensation fund can be asked for an assessment in advance."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is it enough for the freelancer to be registered with the AHV as self-employed?",
+     "a": "No. Registration is an indication, but the actual circumstances of each individual engagement are decisive."
+    },
+    {
+     "q": "How far back can contributions be claimed?",
+     "a": "Up to five years after the end of the calendar year for which they were due (Art. 16 AHVG), plus default interest."
+    },
+    {
+     "q": "Is a freelancer with their own limited company automatically self-employed?",
+     "a": "With their own company, the company is usually the contractual partner and processes the salaries. However, if the structure is only used to circumvent the rules, it may be disregarded."
+    }
+   ],
+   "_src": "c06025dd8091"
+  },
+  "quellensteuer": {
+   "title": "Withholding tax: the employer's obligations",
+   "seo_title": "Withholding tax in Switzerland: employer obligations",
+   "description": "Who is subject to withholding tax, what the employer must deduct and settle, and when a subsequent ordinary assessment is required.",
+   "intro": "For many foreign employees and cross-border commuters, the employer deducts tax directly from salary. The employer thus becomes a tax collector and is liable for correct deduction. Mistakes often only come to light during audits.",
+   "sections": [
+    {
+     "h": "Who is subject to withholding tax?",
+     "p": "Withholding tax applies to foreign employees resident in Switzerland who do not have a C settlement permit and are not married to a Swiss citizen or a person with a C permit. It also applies to people not resident in Switzerland who work here, in particular cross-border commuters. Special rules apply to cross-border commuters depending on the double taxation agreement, for example a capped rate for Germany."
+    },
+    {
+     "h": "The employer's obligations",
+     "p": "The employer must identify people subject to withholding tax, determine the correct rate (based on factors such as marital status, children and partner's income), deduct the tax from gross salary and settle it periodically with the competent cantonal tax administration. It receives a collection commission for this. It is liable for tax not deducted (Art. 88 DBG). Changes such as marriage, the birth of a child or a change of permit must be recorded on an ongoing basis."
+    },
+    {
+     "h": "Subsequent ordinary assessment",
+     "p": "If the gross earned income of a person subject to withholding tax who is resident in Switzerland exceeds CHF 120,000 a year, they are subject to a mandatory subsequent ordinary assessment and must request a tax return by 31 March of the following year. Others can voluntarily apply for an assessment by 31 March, for example to deduct pillar 3a contributions or childcare costs. This deadline cannot be extended, and anyone who has once been assessed in the ordinary way remains so until their withholding tax liability ends."
+    },
+    {
+     "h": "Practical tips for HR",
+     "p": "Proven approaches include a checklist on joining (permit, marital status, children, partner's income), an annual confirmation of the information by employees and a clear process for changes. For cross-border commuters and home office abroad, the tax question should be clarified before the contract starts."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is the employer liable for incorrectly deducted withholding tax?",
+     "a": "Yes. The employer is liable for correct collection (Art. 88 DBG) and may have to pay any amounts not deducted itself."
+    },
+    {
+     "q": "By when can a subsequent ordinary assessment be requested?",
+     "a": "By 31 March of the following year. The deadline cannot be extended."
+    },
+    {
+     "q": "From what income is an ordinary assessment mandatory?",
+     "a": "For people subject to withholding tax who are resident in Switzerland, from gross earned income of CHF 120,000 a year."
+    }
+   ],
+   "_src": "d4115f308b14"
+  },
+  "spesen": {
+   "title": "Expenses: what the employer must pay",
+   "seo_title": "Expenses in Switzerland: obligation, flat rates, regulations",
+   "description": "Which expenses the employer must reimburse, when flat-rate expenses are permitted, what approved expenses regulations offer and what applies to vehicles used for work.",
+   "intro": "The employer must reimburse all expenses that necessarily arise in the course of work. This is mandatory. How expenses are settled, on an actual or flat-rate basis, can largely be decided by the parties and has tax and social insurance consequences.",
+   "sections": [
+    {
+     "h": "The principle",
+     "p": "Under Art. 327a CO, the employer reimburses all expenses necessarily incurred in performing the work and, for work away from base, subsistence costs. An agreement that employees bear necessary expenses in whole or in part themselves is void (Art. 327a para. 3 CO). Expenses must be settled together with salary unless otherwise agreed."
+    },
+    {
+     "h": "Actual or flat-rate",
+     "p": "Expenses can be reimbursed against receipts or as a flat rate. Flat rates are permissible if they are agreed in writing and cover the actual expenses (Art. 327a para. 2 CO). Flat rates exceeding actual costs are disguised salary and are subject to AHV and tax. Flat rates that are too low breach the mandatory right to reimbursement of expenses."
+    },
+    {
+     "h": "Expenses regulations",
+     "p": "Expenses regulations set out what is reimbursed, how high flat rates are and how they are settled. If the employer has them approved by the cantonal tax administration, the flat-rate expenses are recognised for tax purposes, which simplifies the salary certificate and reduces the risk in audits. Flat rates for managers and field staff should be reviewed regularly."
+    },
+    {
+     "h": "Vehicles, home office and mobile phones",
+     "p": "If someone uses their own vehicle for work with the employer's consent, operating and maintenance costs must be reimbursed in proportion to use (Art. 327b CO). For home office, there is generally only an obligation to reimburse expenses if the employer does not provide a workplace. For private mobile phones or laptops needed for work, a clear flat rate is recommended."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can it be agreed that expenses are included in the salary?",
+     "a": "Only if the share is clearly shown and covers the actual expenses. A blanket agreement that employees bear necessary expenses themselves is void."
+    },
+    {
+     "q": "Are flat-rate expenses subject to AHV contributions?",
+     "a": "No, to the extent that they cover the actual expenses. Any part exceeding them counts as salary."
+    },
+    {
+     "q": "Does the employer have to pay home-office costs?",
+     "a": "Generally only if no workplace is available at the business and home office is therefore necessary. More on the Home office topic page."
+    }
+   ],
+   "_src": "12d2a0efaa66"
+  },
+  "stellenmeldepflicht": {
+   "title": "Job registration requirement: which vacancies must go to the RAV",
+   "seo_title": "Job registration requirement in Switzerland: rules, exceptions, fines",
+   "description": "Which vacancies must be reported to the RAV, how long the information head start lasts, which exceptions apply and what fines are imposed for breaches.",
+   "intro": "Vacancies in occupations with high unemployment must first be reported to the regional employment centre (RAV). Only after an embargo period may they be advertised publicly. Because unemployment has risen, significantly more occupations are affected in 2026 and 2027 than in previous years.",
+   "sections": [
+    {
+     "h": "Which occupations are affected",
+     "p": "Occupations with an average unemployment rate of at least 5 percent are subject to the requirement. The EAER sets the list in the fourth quarter each year; it applies from 1 January to 31 December of the following year. In 2026, around 10.8 percent of people in employment work in occupations subject to the requirement. In 2027, according to the final list published on 2 December 2026, it is around 14.7 percent; five occupations are added, including retail sales staff, security staff and bartenders. You can check whether a vacancy is affected using the Check-Up tool on arbeit.swiss."
+    },
+    {
+     "h": "The process",
+     "p": "The vacancy is reported via the Job-Room portal. An information head start of five working days then applies: during this time, only jobseekers registered with the RAV can see the vacancy, and the employer may not advertise it elsewhere. Within three working days, the RAV sends suitable candidate files. The employer invites suitable people and informs the RAV whom it has hired or whether the vacancy is still open."
+    },
+    {
+     "h": "Exceptions",
+     "p": "There is no reporting requirement, among other things, if the vacancy is filled internally by people who have worked in the company for at least six months, if the employment lasts no more than 14 calendar days, if close relatives of authorised signatories are hired, or if a jobseeker registered with the RAV is hired (Art. 53b AVV)."
+    },
+    {
+     "h": "Sanctions",
+     "p": "Anyone who intentionally fails to report a vacancy subject to the requirement or advertises it before the embargo period has expired can be fined up to CHF 40,000, or up to CHF 20,000 in cases of negligence (Art. 117a FNIA). The cantons carry out active checks, including on the basis of job advertisements."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long may a reported vacancy not be advertised?",
+     "a": "Five working days from publication in the Job-Room. After that, advertising is permitted on all channels."
+    },
+    {
+     "q": "Does the requirement also apply to temporary positions?",
+     "a": "Yes, staffing agencies must also report vacancies subject to the requirement. Only assignments of up to 14 calendar days are exempt."
+    },
+    {
+     "q": "Where can I find the list of occupations subject to the requirement?",
+     "a": "On arbeit.swiss. The EAER finalises the list for the coming year at the end of November or beginning of December."
+    }
+   ],
+   "_src": "6ed05a0664ae"
   }
  }
 }
