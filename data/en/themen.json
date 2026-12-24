@@ -1780,6 +1780,162 @@
     }
    ],
    "_src": "4f005628a711"
+  },
+  "missbraeuchliche-kuendigung": {
+   "title": "Unfair dismissal: grounds, objection, compensation",
+   "seo_title": "Unfair dismissal in Switzerland (Art. 336 CO)",
+   "description": "When a dismissal is unfair, why it nevertheless remains valid, which deadlines apply for objection and legal action, and how high the compensation can be (Arts. 336–336b CO).",
+   "intro": "Switzerland has freedom of dismissal: an employment relationship can in principle be ended without any particular reason. However, a dismissal is unfair if it is made for a motive disapproved of by law or if the manner of the dismissal breaches good faith.",
+   "sections": [
+    {
+     "h": "Unfair grounds",
+     "p": "The law lists, among others, dismissals because of a personal characteristic such as origin or religion, because of the exercise of constitutional rights, to frustrate claims arising from the employment relationship, because claims are asserted in good faith (retaliatory dismissal) or because of military and civilian service (Art. 336 para. 1 CO). On the employer's side, dismissals because of trade union membership, because of activity as an employee representative or in mass redundancies without consultation are added (para. 2). The list is not exhaustive."
+    },
+    {
+     "h": "Valid, but expensive",
+     "p": "An unfair dismissal nevertheless ends the employment relationship; reinstatement cannot be demanded (unlike dismissals under the Gender Equality Act in certain cases). The dismissed party is, however, entitled to compensation of up to six months' salary, which the court sets taking all circumstances into account (Art. 336a CO). For an unfair mass redundancy without consultation, it is at most two months' salary."
+    },
+    {
+     "h": "Deadlines: objection and legal action",
+     "p": "Anyone wishing to claim compensation must lodge a written objection with the party giving notice by the end of the notice period (Art. 336b para. 1 CO). If no agreement is reached, an action must be brought within 180 days of the end of the employment relationship, otherwise the claim is forfeited (para. 2). Without a timely objection, the claim is lost."
+    },
+    {
+     "h": "What HR should look out for",
+     "p": "An objective, documented reason for dismissal is the best protection. Particularly sensitive are dismissals shortly after complaints, after pay claims have been asserted, or of long-serving older employees, towards whom the Federal Supreme Court assumes an increased duty of care. On written request, reasons for the dismissal must also be given (Art. 335 para. 2 CO)."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is an unfair dismissal invalid?",
+     "a": "No, it nevertheless ends the employment relationship. However, the dismissed person can claim compensation."
+    },
+    {
+     "q": "How much is the compensation for unfair dismissal?",
+     "a": "The court sets it according to the circumstances, at most six months' salary."
+    },
+    {
+     "q": "By when must I object to an unfair dismissal?",
+     "a": "In writing by the end of the notice period. The action must then follow within 180 days of the end of the employment relationship."
+    }
+   ],
+   "_src": "0649a695dec3"
+  },
+  "freistellung": {
+   "title": "Garden leave: pay, holidays and duty of loyalty",
+   "seo_title": "Garden leave in Switzerland: pay, holidays, new job",
+   "description": "What applies during garden leave in the notice period: entitlement to pay, taking holiday and overtime, offsetting earnings from a new job and the continuing duty of loyalty.",
+   "intro": "Garden leave (Freistellung) is common after dismissals but is not expressly regulated by law. The courts have clarified the main questions. For HR, a written garden leave agreement covering holidays, overtime and new employment is worthwhile.",
+   "sections": [
+    {
+     "h": "Pay continues",
+     "p": "With garden leave, the employer waives the work but the employment relationship continues until the end of the notice period. Salary, including regular allowances, continues to be owed. As a rule, there is no right to be given work, except in professions where a lack of practice is harmful; garden leave is therefore possible at any time in principle."
+    },
+    {
+     "h": "Holidays and overtime",
+     "p": "Whether holidays and overtime balances count as taken during garden leave depends on the circumstances. According to case law, taking holiday is reasonable if the garden leave is significantly longer than the holiday balance and enough time remains for the job search. An express statement in the garden leave notice that holidays and overtime are compensated by the garden leave is clearer."
+    },
+    {
+     "h": "New job during garden leave",
+     "p": "If the person on garden leave takes up a new job, the salary earned there must usually be offset, unless the employer has waived this; the courts base this on Art. 324 para. 2 CO. If offsetting is expressly waived, it does not apply. Taking up a competing activity remains prohibited until the end of the employment relationship."
+    },
+    {
+     "h": "Duty of loyalty and illness",
+     "p": "The duty of loyalty and confidentiality continue to apply until the end of the employment relationship (Art. 321a CO). Even during garden leave, illness or accident can extend the notice period under the protection period rules (Art. 336c para. 2 CO); whether and for how long depends on the individual case. Company property such as laptops or badges should be returned when garden leave begins."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does pay have to continue during garden leave?",
+     "a": "Yes, until the end of the notice period, including regular allowances."
+    },
+    {
+     "q": "Is holiday taken during garden leave?",
+     "a": "Often yes, if the garden leave is significantly longer than the holiday balance. An express provision in the garden leave notice is clearer."
+    },
+    {
+     "q": "May I start a new job during garden leave?",
+     "a": "Yes, but not a competing activity. The new salary is usually offset against the previous one, unless the employer waives this."
+    }
+   ],
+   "_src": "c65864dea847"
+  },
+  "homeoffice": {
+   "title": "Home office: law, expenses and cross-border commuters",
+   "seo_title": "Home office in Switzerland: law, expenses, cross-border",
+   "description": "Is there a right to home office? Who pays for rent and equipment, what applies to working time and data protection, and what matters for cross-border commuters' social insurance?",
+   "intro": "Home office is part of everyday life in many businesses, but there is no specific statutory regulation in Switzerland. The general rules of the Code of Obligations and the Employment Act apply. Home-office regulations create clarity, especially on costs and cross-border commuters.",
+   "sections": [
+    {
+     "h": "No right and no obligation",
+     "p": "Neither employees nor employers can impose home office unilaterally; an agreement or a provision in the regulations is needed. Employers that offer home office can attach conditions to it and change it again with reasonable notice, provided it is not a fixed part of the contract. Clear criteria help ensure equal treatment within the team."
+    },
+    {
+     "h": "Who pays for equipment and rent?",
+     "p": "The employer must provide equipment and materials or pay appropriate compensation (Art. 327 CO) and reimburse necessary expenses (Art. 327a CO). According to a Federal Supreme Court decision (4A_533/2018), a share of the rent may be owed if the employer does not provide a workplace and employees therefore have to work at home. If they work at home voluntarily even though an office desk is available, there is generally no entitlement. A flat-rate allowance is permissible if it covers the costs."
+    },
+    {
+     "h": "Working time, health and data protection",
+     "p": "The Employment Act also applies in home office: maximum working hours, rest periods and the obligation to record working time remain in place. The employer must ensure appropriate health protection, for example with guidance on ergonomics. For data protection, instructions on devices, networks, printouts and confidential conversations are important; constant monitoring of employees' behaviour is not permitted (Art. 26 ArGV 3). Parliament wants to relax the rules (parliamentary initiative 16.484): both chambers support a 17-hour rather than 14-hour daily window and 9 rather than 11 hours' rest for employees with a high degree of autonomy over their working time. Differences remain, among other things on Sunday work; nothing is in force yet (as at 15 December 2026)."
+    },
+    {
+     "h": "Cross-border commuters: social insurance and tax",
+     "p": "Since 1 July 2023, cross-border commuters from states that have signed the multilateral framework agreement remain covered by Swiss social insurance when teleworking in their state of residence for up to just under 50 percent of their working time, provided an application is made. Without this agreement, the limit is 25 percent. Separate rules apply for tax depending on the double taxation agreement; with some neighbouring countries there are specific home-office tolerances. Employers should therefore record the home-office days of cross-border commuters precisely."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is there a right to home office in Switzerland?",
+     "a": "No. Home office requires an agreement between employer and employees or a provision in the regulations."
+    },
+    {
+     "q": "Does the employer have to pay part of the rent for home office?",
+     "a": "Only if it does not provide a workplace and working at home is therefore necessary. Generally not for voluntary home office."
+    },
+    {
+     "q": "How much home office can cross-border commuters do?",
+     "a": "For social insurance, up to just under 50 percent if the framework agreement applies and an application is made. For tax, separate rules apply depending on the country."
+    }
+   ],
+   "_src": "d1cfcca9dad4"
+  },
+  "arbeitsvertrag": {
+   "title": "Employment contract: form, content and duty to inform",
+   "seo_title": "Employment contract in Switzerland: form, content, duties",
+   "description": "Does an employment contract have to be in writing? Which points the law requires, when written form is necessary and what belongs in a good employment contract.",
+   "intro": "In Switzerland, an employment contract can in principle be concluded without any formalities, even orally or simply by working for pay. Nevertheless, a properly written contract is worthwhile: many deviations from the law only apply if agreed in writing, and the employer has a statutory duty to inform.",
+   "sections": [
+    {
+     "h": "No formal requirements, but not anything goes",
+     "p": "Under Art. 320 CO, the individual employment contract does not require any particular form. It is also deemed to have been concluded if someone performs work that, in the circumstances, can only be expected in return for pay. For certain agreements, however, the law requires written form, for example for a non-competition clause (Art. 340 CO), a probation period that departs from the standard rule (Art. 335b CO), different notice periods (Art. 335c CO) or the exclusion of overtime compensation (Art. 321c CO). If the form is missing, the statutory rule applies."
+    },
+    {
+     "h": "The duty to inform under Art. 330b CO",
+     "p": "If the employment relationship is permanent or entered into for more than one month, the employer must provide written information no later than one month after it starts on: the names of the parties, the start date, the role, the salary and any pay supplements, and the weekly working hours. Later changes must also be communicated in writing. A written employment contract usually fulfils this obligation at the same time."
+    },
+    {
+     "h": "What belongs in a good contract",
+     "p": "In addition to the mandatory information, contracts typically include in practice: workload and place of work, probation and notice periods, salary components such as a 13th month's salary, bonus or discretionary bonus, holiday entitlement, rules on overtime, expenses and home office, references to regulations and the staff handbook and, where applicable, a non-competition clause. Regulations only apply if they have become part of the contract; the contract should therefore refer to them clearly."
+    },
+    {
+     "h": "Fixed-term or permanent",
+     "p": "A fixed-term contract ends without notice when the agreed term expires (Art. 334 CO). During its term, it can only be terminated with ordinary notice if this has been agreed. If fixed-term contracts are repeatedly strung together without an objective reason, this may be regarded as circumventing protection against dismissal; the relationship is then treated as permanent."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is an oral employment contract valid?",
+     "a": "Yes. The employment contract does not in principle require any particular form. However, the employer must communicate the main points in writing within one month (Art. 330b CO), and certain agreements are only valid in writing."
+    },
+    {
+     "q": "What applies if the contract says nothing about probation?",
+     "a": "Then the first month counts as probation (Art. 335b CO). A longer probation period of up to three months must be agreed in writing."
+    },
+    {
+     "q": "Do staff regulations apply automatically?",
+     "a": "No. Regulations only become binding if they have become part of the contract, for example through a clear reference in the employment contract and the opportunity to read them."
+    }
+   ],
+   "_src": "fc0d30a047c4"
   }
  }
 }

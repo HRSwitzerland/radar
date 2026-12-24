@@ -1780,6 +1780,162 @@
     }
    ],
    "_src": "4f005628a711"
+  },
+  "missbraeuchliche-kuendigung": {
+   "title": "Licenziamento abusivo: motivi, opposizione, indennità",
+   "seo_title": "Licenziamento abusivo Svizzera (art. 336 CO)",
+   "description": "Quando un licenziamento è abusivo, perché resta comunque valido, quali termini valgono per opposizione e azione e a quanto può ammontare l'indennità (art. 336–336b CO).",
+   "intro": "In Svizzera vige la libertà di licenziamento: un rapporto di lavoro può di principio essere concluso senza un motivo particolare. Un licenziamento è però abusivo se avviene per un motivo riprovato dalla legge o se il modo del licenziamento viola la buona fede.",
+   "sections": [
+    {
+     "h": "Motivi abusivi",
+     "p": "La legge cita tra l'altro i licenziamenti a causa di una caratteristica personale come l'origine o la religione, a causa dell'esercizio di diritti costituzionali, per impedire il sorgere di pretese derivanti dal rapporto di lavoro, perché sono fatte valere in buona fede pretese (licenziamento per vendetta) o a causa del servizio militare e civile (art. 336 cpv. 1 CO). Da parte del datore di lavoro si aggiungono i licenziamenti per l'appartenenza a un sindacato, per l'attività come rappresentanza dei lavoratori o nei licenziamenti collettivi senza consultazione (cpv. 2). L'elenco non è esaustivo."
+    },
+    {
+     "h": "Valido, ma costoso",
+     "p": "Un licenziamento abusivo pone comunque fine al rapporto di lavoro; non si può chiedere la reintegrazione (diversamente nei licenziamenti secondo la legge sulla parità dei sessi in determinati casi). La parte licenziata ha però diritto a un'indennità fino a sei salari mensili, che il tribunale fissa tenendo conto di tutte le circostanze (art. 336a CO). In caso di licenziamento collettivo abusivo senza consultazione ammonta al massimo a due salari mensili."
+    },
+    {
+     "h": "Termini: opposizione e azione",
+     "p": "Chi vuole chiedere un'indennità deve fare opposizione per iscritto presso la parte che licenzia entro la fine del termine di disdetta (art. 336b cpv. 1 CO). Se non si raggiunge un accordo, l'azione va promossa entro 180 giorni dalla fine del rapporto di lavoro, altrimenti il diritto è perento (cpv. 2). Senza un'opposizione tempestiva il diritto va perso."
+    },
+    {
+     "h": "A che cosa dovrebbe prestare attenzione l'HR",
+     "p": "Un motivo di licenziamento oggettivo e documentato è la migliore protezione. Particolarmente delicati sono i licenziamenti poco dopo reclami, dopo aver fatto valere pretese salariali o nei confronti di collaboratori anziani di lunga data, per i quali il Tribunale federale ammette un dovere di assistenza accresciuto. Su richiesta scritta il licenziamento deve inoltre essere motivato (art. 335 cpv. 2 CO)."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Un licenziamento abusivo è invalido?",
+     "a": "No, pone comunque fine al rapporto di lavoro. La persona licenziata può però chiedere un'indennità."
+    },
+    {
+     "q": "A quanto ammonta l'indennità in caso di licenziamento abusivo?",
+     "a": "Il tribunale la fissa secondo le circostanze, al massimo sei salari mensili."
+    },
+    {
+     "q": "Entro quando devo fare opposizione a un licenziamento abusivo?",
+     "a": "Per iscritto entro la fine del termine di disdetta. L'azione deve poi seguire entro 180 giorni dalla fine del rapporto di lavoro."
+    }
+   ],
+   "_src": "0649a695dec3"
+  },
+  "freistellung": {
+   "title": "Esonero dal lavoro: salario, vacanze e dovere di fedeltà",
+   "seo_title": "Esonero dal lavoro Svizzera: salario, vacanze, nuovo impiego",
+   "description": "Che cosa vale in caso di esonero durante il termine di disdetta: diritto al salario, godimento di vacanze e ore supplementari, imputazione di un nuovo impiego e dovere di fedeltà che continua.",
+   "intro": "Gli esoneri dal lavoro sono frequenti dopo i licenziamenti, ma non sono regolati espressamente dalla legge. I tribunali hanno chiarito le questioni principali. Per l'HR conviene un accordo di esonero scritto che regoli vacanze, ore supplementari e un nuovo impiego.",
+   "sections": [
+    {
+     "h": "Il salario continua a essere dovuto",
+     "p": "Con l'esonero il datore di lavoro rinuncia alla prestazione lavorativa, ma il rapporto di lavoro continua fino alla fine del termine di disdetta. Il salario, comprese le indennità regolari, continua a essere dovuto. Di regola non esiste un diritto all'occupazione, salvo nelle professioni in cui la mancanza di pratica nuoce; l'esonero è quindi di principio possibile in ogni momento."
+    },
+    {
+     "h": "Vacanze e ore supplementari",
+     "p": "Se vacanze e saldi di ore supplementari siano considerati goduti durante l'esonero dipende dalle circostanze. Secondo la giurisprudenza il godimento delle vacanze è ragionevolmente esigibile se la durata dell'esonero è nettamente più lunga del credito di vacanze e resta tempo sufficiente per la ricerca di un impiego. Più chiara è una disposizione esplicita nella dichiarazione di esonero, secondo cui vacanze e ore supplementari sono compensate con l'esonero."
+    },
+    {
+     "h": "Nuovo impiego durante l'esonero",
+     "p": "Se la persona esonerata assume un nuovo impiego, di regola deve lasciarsi imputare il salario lì conseguito, salvo che il datore di lavoro vi abbia rinunciato; i tribunali si fondano a tal fine sull'art. 324 cpv. 2 CO. Se si rinuncia espressamente all'imputazione, questa viene meno. Assumere un'attività concorrenziale resta inammissibile fino alla fine del rapporto di lavoro."
+    },
+    {
+     "h": "Dovere di fedeltà e malattia",
+     "p": "Fino alla fine del rapporto di lavoro continuano a valere il dovere di fedeltà e il segreto (art. 321a CO). Anche durante un esonero malattia o infortunio possono prolungare il termine di disdetta secondo le regole dei periodi di protezione (art. 336c cpv. 2 CO); se e per quanto tempo dipende dal singolo caso. I beni aziendali come laptop o badge dovrebbero essere restituiti al momento dell'esonero."
+    }
+   ],
+   "faq": [
+    {
+     "q": "In caso di esonero il salario deve continuare a essere pagato?",
+     "a": "Sì, fino alla fine del termine di disdetta, comprese le indennità regolari."
+    },
+    {
+     "q": "Le vacanze vengono godute durante l'esonero?",
+     "a": "Spesso sì, se l'esonero è nettamente più lungo del credito di vacanze. Più chiara è una regolamentazione esplicita nella dichiarazione di esonero."
+    },
+    {
+     "q": "Durante l'esonero posso iniziare un nuovo impiego?",
+     "a": "Sì, ma non un'attività concorrenziale. Il nuovo salario è di regola imputato a quello precedente, salvo che il datore di lavoro vi rinunci."
+    }
+   ],
+   "_src": "c65864dea847"
+  },
+  "homeoffice": {
+   "title": "Telelavoro: diritto, spese e frontalieri",
+   "seo_title": "Telelavoro Svizzera: diritto, spese, frontalieri",
+   "description": "Esiste un diritto al telelavoro? Chi paga affitto e infrastruttura, che cosa vale per durata del lavoro e protezione dei dati, e che cosa è importante per i frontalieri riguardo alle assicurazioni sociali?",
+   "intro": "Il telelavoro è quotidianità in molte aziende, ma in Svizzera non esiste una regolamentazione legale specifica. Valgono le regole generali del Codice delle obbligazioni e della legge sul lavoro. Un regolamento sul telelavoro crea chiarezza, in particolare per costi e frontalieri.",
+   "sections": [
+    {
+     "h": "Nessun diritto e nessun obbligo",
+     "p": "Né i collaboratori né i datori di lavoro possono imporre unilateralmente il telelavoro; occorre un accordo o una regolamentazione nel regolamento. Chi offre il telelavoro può subordinarlo a condizioni e modificarlo di nuovo con un adeguato preavviso, se non è parte integrante fissa del contratto. Per la parità di trattamento nel team sono utili criteri chiari."
+    },
+    {
+     "h": "Chi paga infrastruttura e affitto?",
+     "p": "Il datore di lavoro deve mettere a disposizione apparecchi e materiale o indennizzarli adeguatamente (art. 327 CO) e rimborsare le spese necessarie (art. 327a CO). Secondo una decisione del Tribunale federale (4A_533/2018) può essere dovuta una quota dell'affitto, se il datore di lavoro non mette a disposizione un posto di lavoro e i collaboratori devono quindi lavorare a casa. Se lavorano volontariamente a casa benché sia disponibile un posto in ufficio, di regola non sussiste alcun diritto. Un forfait è ammesso se copre i costi."
+    },
+    {
+     "h": "Durata del lavoro, salute e protezione dei dati",
+     "p": "La legge sul lavoro vale anche in telelavoro: durate massime del lavoro, tempi di riposo e obbligo di registrazione della durata del lavoro restano in vigore. Il datore di lavoro deve garantire un'adeguata protezione della salute, per esempio con indicazioni sull'ergonomia. Per la protezione dei dati sono importanti istruzioni su apparecchi, rete, stampe e conversazioni confidenziali; una sorveglianza permanente del comportamento dei collaboratori è inammissibile (art. 26 OLL 3). Il Parlamento vuole allentare le regole (iv. pa. 16.484): entrambe le Camere sono favorevoli, per i collaboratori con grande autonomia sull'orario, a un arco giornaliero di 17 anziché 14 ore e a 9 anziché 11 ore di riposo. Restano aperte divergenze, tra l'altro sul lavoro domenicale; nulla è in vigore (stato al 15 dicembre 2026)."
+    },
+    {
+     "h": "Frontalieri: assicurazioni sociali e imposte",
+     "p": "Dal 1° luglio 2023 i frontalieri provenienti da Stati che hanno firmato l'accordo quadro multilaterale restano assicurati socialmente in Svizzera in caso di telelavoro nello Stato di residenza fino a meno del 50 per cento del tempo di lavoro, se viene presentata una relativa domanda. Senza questo accordo il limite è del 25 per cento. Per le imposte valgono regole separate a seconda della convenzione di doppia imposizione; con singoli Paesi vicini esistono tolleranze proprie per il telelavoro. I datori di lavoro dovrebbero quindi registrare con precisione i giorni di telelavoro dei frontalieri."
+    }
+   ],
+   "faq": [
+    {
+     "q": "In Svizzera esiste un diritto al telelavoro?",
+     "a": "No. Il telelavoro richiede un accordo tra datore di lavoro e collaboratori o una regolamentazione nel regolamento."
+    },
+    {
+     "q": "Il datore di lavoro deve pagare una parte dell'affitto in telelavoro?",
+     "a": "Solo se non mette a disposizione un posto di lavoro e il lavoro a casa è quindi necessario. In caso di telelavoro volontario di regola no."
+    },
+    {
+     "q": "Quanto telelavoro possono fare i frontalieri?",
+     "a": "Per le assicurazioni sociali fino a meno del 50 per cento, se vale l'accordo quadro e viene presentata una domanda. Per le imposte valgono regole proprie a seconda del Paese."
+    }
+   ],
+   "_src": "d1cfcca9dad4"
+  },
+  "arbeitsvertrag": {
+   "title": "Contratto di lavoro: forma, contenuto e obbligo d'informazione",
+   "seo_title": "Contratto di lavoro Svizzera: forma, contenuto, obblighi",
+   "description": "Un contratto di lavoro deve essere scritto? Quali punti prescrive la legge, quando è necessaria la forma scritta e che cosa contiene un buon contratto di lavoro.",
+   "intro": "In Svizzera un contratto di lavoro nasce di principio senza forma particolare, persino oralmente o semplicemente lavorando contro salario. Conviene comunque un contratto scritto ben redatto: molte deroghe alla legge valgono solo se convenute per iscritto, e il datore di lavoro ha un obbligo d'informazione legale.",
+   "sections": [
+    {
+     "h": "Senza forma, ma non a piacimento",
+     "p": "Secondo l'art. 320 CO il contratto individuale di lavoro non richiede una forma particolare. È considerato concluso anche se qualcuno presta un lavoro che secondo le circostanze può essere atteso solo contro salario. Per determinati accordi la legge esige però la forma scritta, per esempio per un divieto di concorrenza (art. 340 CO), un periodo di prova diverso dalla regola (art. 335b CO), termini di disdetta divergenti (art. 335c CO) o l'esclusione dell'indennità per ore supplementari (art. 321c CO). Se manca la forma, vale la regola legale."
+    },
+    {
+     "h": "L'obbligo d'informazione secondo l'art. 330b CO",
+     "p": "Se il rapporto di lavoro è di durata indeterminata o concluso per più di un mese, il datore di lavoro deve informare per iscritto al più tardi un mese dopo l'inizio su: i nomi delle parti, l'inizio del rapporto di lavoro, la funzione, il salario ed eventuali supplementi salariali nonché la durata settimanale del lavoro. Anche le modifiche successive vanno comunicate per iscritto. Un contratto di lavoro scritto adempie di regola contemporaneamente questo obbligo."
+    },
+    {
+     "h": "Che cosa contiene un buon contratto",
+     "p": "Oltre alle indicazioni obbligatorie, nella pratica contengono tipicamente: grado d'occupazione e luogo di lavoro, periodo di prova e termini di disdetta, componenti salariali come 13a mensilità, bonus o gratifica, diritto alle vacanze, regolamentazione di ore supplementari, spese e telelavoro, rinvio a regolamenti e manuale del personale ed eventualmente un divieto di concorrenza. I regolamenti valgono solo se sono diventati parte integrante del contratto; nel contratto si dovrebbe quindi rinviare chiaramente ad essi."
+    },
+    {
+     "h": "Di durata determinata o indeterminata",
+     "p": "Un contratto di durata determinata termina senza disdetta alla scadenza della durata convenuta (art. 334 CO). Durante la durata può essere disdetto in via ordinaria solo se ciò è convenuto. Se contratti di durata determinata vengono concatenati ripetutamente senza un motivo oggettivo, ciò può essere considerato un'elusione della protezione dal licenziamento; allora il rapporto è trattato come di durata indeterminata."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Un contratto di lavoro orale è valido?",
+     "a": "Sì. Il contratto di lavoro è di principio senza forma particolare. Il datore di lavoro deve però comunicare per iscritto i punti principali entro un mese (art. 330b CO), e certi accordi valgono solo per iscritto."
+    },
+    {
+     "q": "Che cosa vale se nel contratto non c'è nulla sul periodo di prova?",
+     "a": "Allora il primo mese è considerato periodo di prova (art. 335b CO). Un periodo di prova più lungo, fino a tre mesi, deve essere convenuto per iscritto."
+    },
+    {
+     "q": "Il regolamento del personale vale automaticamente?",
+     "a": "No. Un regolamento diventa vincolante solo se è diventato parte integrante del contratto, per esempio tramite un chiaro rinvio nel contratto di lavoro e la possibilità di prenderne conoscenza."
+    }
+   ],
+   "_src": "fc0d30a047c4"
   }
  }
 }
