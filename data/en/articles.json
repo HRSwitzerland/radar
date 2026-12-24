@@ -883,6 +883,296 @@
     }
    ],
    "_src": "c1a7b7915355"
+  },
+  "rechtsaenderungen-2027-unternehmen-1-januar-ueberblick": {
+   "title": "Legal changes 2027: what applies to companies and SMEs from 1 January – an overview",
+   "seo_title": "Legal changes 2027: what applies to companies from 1 January",
+   "teaser": "Transparency register, patent law, radio and TV levy, crypto assets and packaging: several changes for companies enter into force at the turn of the year. The key deadlines and obligations at a glance, with a checklist for Legal.",
+   "summary": "On 1 January 2027, the first reporting deadline for the transparency register expires and several new rules enter into force: the revised patent law, a higher turnover threshold for the corporate radio and TV levy, the automatic exchange of information on crypto assets, the statutory exchange of pay data for cross-border commuters and the new Packaging Ordinance. The EU Machinery Regulation follows on 20 January. Other projects, such as the revised Cartel Act or the e-ID, are coming in 2027 but do not yet have a fixed date.",
+   "takeaways": [
+    "For each group company, check the legal form, type of audit and transparency register deadline; public limited companies with an ordinary audit that have not yet reported should do so before 1 January 2027.",
+    "Clarify with finance whether the company still owes the radio and TV levy under the new turnover threshold, and check crypto assets on platforms for the new self-certifications.",
+    "Budget for patent applications from January with the new mandatory search and the changed fees; check pending applications for transitional periods.",
+    "Appoint people responsible for the Cartel Act, e-ID and EU package and follow the Federal Council's decisions on entry into force."
+   ],
+   "sections": [
+    {
+     "h": "Transparency register: the first deadline expires on 1 January",
+     "p": "Since 1 October 2026, public limited companies, limited liability companies and cooperatives have had to report their beneficial owners via EasyGov to the federal government's non-public transparency register. For existing companies, the transitional deadlines are staggered: public limited companies with an ordinary audit must have reported by 1 January 2027, other companies with an ordinary audit by 1 February, public limited companies without an ordinary audit by 1 March and all others by 1 April 2027. If all beneficial owners are already entered in the commercial register as members or officers, there is time until 1 October 2028, unless a change to the commercial register entry is due before then. Wilful breaches can be fined up to CHF 500,000; the supreme management body is responsible."
+    },
+    {
+     "h": "Taxes and levies: radio and TV, crypto assets and cross-border commuters",
+     "p": "For the corporate radio and TV levy, the turnover threshold rises on 1 January 2027 from CHF 500,000 to CHF 1.2 million; the two lowest tariff bands are abolished and, according to the FTA, more than 60,000 companies will no longer receive a bill. Also from 1 January, Switzerland is implementing the automatic exchange of information on crypto assets: anyone who exchanges crypto assets for customers on a commercial basis needs a self-certification in advance from new customers, the deadline for existing customers runs until the end of 2027, and the first exchange with partner states is planned from 2028. For employers with cross-border commuters from France and Italy, the exchange of pay data gets its own basis in federal law from 2027; for people resident in France, the 2026 teleworking rate and gross pay must be reported to the cantonal tax administration."
+    },
+    {
+     "h": "Patents, packaging and machinery",
+     "p": "The revised Patents Act and the totally revised Patents Ordinance apply from 1 January 2027. A prior art search is now mandatory for every patent application (CHF 500); applicants can still choose a partially examined patent or now request a full examination of novelty and inventive step. The filing fee remains CHF 200 but now covers 15 instead of 10 claims. From the start of 2027, the new Packaging Ordinance also applies, replacing the Beverage Packaging Ordinance; according to industry associations, the core obligations will be phased in until 2032. Machinery exporters should keep 20 January 2027 in mind: from then, the EU Machinery Regulation and the revised Swiss Machinery Ordinance apply; thanks to the update of the agreement on technical barriers to trade (MRA) agreed on 18 December 2026, Swiss conformity assessments will continue to be recognised in the EU, for the time being until the end of 2028."
+    },
+    {
+     "h": "What is coming in 2027, but without a date yet",
+     "p": "Parliament passed the partial revision of the Cartel Act, with stricter merger control modelled on the EU, in December 2025; the Federal Council is expected to bring it into force in 2027, but no date has been set yet. The trust infrastructure for the e-ID is due to launch in the first half of 2027; the Federal Office of Justice will announce the date for the e-ID itself later. The National Council said yes to the package of agreements with the EU on 16 December 2026, but a popular vote is not expected until 2028. For planning purposes, this means it is worth preparing for these projects, but not switching over to a presumed date."
+    }
+   ],
+   "_src": "70fc80b67147"
+  },
+  "nachlassstundung-loehne-mitarbeitende-leclanche": {
+   "title": "Debt-restructuring moratorium and unpaid wages: what applies for HR, illustrated by the Leclanché case",
+   "seo_title": "Moratorium: what applies to pay and employees",
+   "teaser": "Battery maker Leclanché has applied for a debt-restructuring moratorium and asked its 161 employees in Switzerland to stop coming to work. November's wages are unpaid. What applies legally in such a situation and which deadlines HR needs to know.",
+   "summary": "A debt-restructuring moratorium does not end an employment relationship: contracts continue and wages remain due. If it is granted, employees can apply for insolvency compensation for unpaid wages, for a maximum of four months and only within 60 days. Anyone sent home should also register with the RAV quickly, because insolvency compensation in principle only covers work performed. In the Leclanché case, only the application is known so far, not the court's decision.",
+   "takeaways": [
+    "Communicate the key date immediately: as soon as a moratorium is published, the 60 days for insolvency compensation start running. The date, competent unemployment fund and form belong in a short letter to all employees.",
+    "Record garden leave in writing (start, reason, permission to take up a new job) and point out the need to register with the RAV quickly.",
+    "Close payroll, holiday and hours balances and the share of 13th-month pay per person as at a key date. Employees, the administrator and the unemployment fund need the same figures.",
+    "Before cutting jobs during the moratorium, check the mass redundancy thresholds and consult the workforce before deciding.",
+    "If liquidity is tight, keep an eye on AHV contributions: the responsible officers can be personally liable for contributions not paid over (Art. 52 AHVG)."
+   ],
+   "sections": [
+    {
+     "h": "What happened at Leclanché",
+     "p": "On Wednesday 16 December, Leclanché SA in Yverdon and its subsidiary Leclanché E-Mobility applied to the Vaud courts for a provisional debt-restructuring moratorium because short-term financing had fallen through. A day later, management asked the 161 employees in Switzerland to stop coming to work, according to the AWP news agency in order to best protect their rights. Wages for the end of November have not been paid, and according to RTS there is no guarantee for December. The company points to an order book of around CHF 500 million. Whether the court would grant the moratorium was not known by late Thursday afternoon."
+    },
+    {
+     "h": "Contracts continue, wages remain due",
+     "p": "The moratorium protects the company from debt enforcement and gives it time to restructure: provisionally for a maximum of four months, extendable once by up to four months (Art. 293a DEBA). In the definitive moratorium, the company can terminate other long-term contracts early with the administrator's consent, but the special rules for employment contracts are reserved (Art. 297a DEBA). The normal notice periods therefore apply. If the employer does not accept the work offered, it still owes the wages (Art. 324 CO). Liabilities entered into by the company during the moratorium with the administrator's consent must be paid first (Art. 310 para. 2 DEBA). The mass redundancy rules also remain applicable: the statutory exception covers bankruptcy and composition agreements with assignment of assets, not the moratorium itself (Art. 335e para. 2 CO)."
+    },
+    {
+     "h": "Insolvency compensation: 60 days, four months and a trap",
+     "p": "Unemployment insurance's insolvency compensation is not only available in bankruptcy but also, by analogy, when a moratorium is granted (Art. 58 AVIG). It covers a maximum of four months' pay, up to the maximum insured amount of currently CHF 12,350 per month. The application must reach the public unemployment fund within 60 days of the moratorium being published (for a silent moratorium: from when the employee learns of it), otherwise the entitlement lapses. The trap: anyone who misses this deadline and hopes for later bankruptcy ends up with nothing. According to a ruling by the Zurich Social Insurance Court, a forfeited entitlement does not revive if bankruptcy is later declared (AL.2021.00366). If bankruptcy follows the moratorium, the total also remains at four months. People with significant influence over the company's decisions, such as members of the board of directors, and their spouses working in the business are excluded."
+    },
+    {
+     "h": "Sent home: why the RAV matters now",
+     "p": "Insolvency compensation in principle only covers pay for work performed. According to the Federal Supreme Court, anyone on garden leave who could take up another job is referred to unemployment benefit (C 167/99). The fund can pay this even if it is unclear whether the employer will still pay; the pay claim then passes to the fund to that extent (Art. 29 AVIG). However, the person must register with the RAV and be available for placement. How the fund assesses garden leave without notice depends on the individual case, so it is worth clarifying this in the first few days. If wages are overdue, employees may also stop working after a reminder without losing their right to pay (BGE 120 II 209). If the employer is insolvent, they can demand security for future wages and terminate with immediate effect if it is not provided within a reasonable period (Art. 337a CO)."
+    }
+   ],
+   "_src": "644c0e21eb2e"
+  },
+  "stellenmarkt-2027-bueroberufe-indeed-seco-prognose": {
+   "title": "Job market 2027: the bottom is in sight, but office jobs remain under pressure",
+   "seo_title": "Swiss job market 2027: bottom in sight, office jobs under pressure",
+   "teaser": "For the first time in almost four years, the number of job ads on Indeed has stopped falling, and the federal government is slightly raising its growth forecast for 2027. Why this is not yet a turnaround and why the job indices differ so much.",
+   "summary": "Indeed's job index rose by 1.3 percent in the third quarter but is 6.4 percent below the previous year. In office and administration, the decline is just over 12 percent. In its forecast of 17 December, the federal expert group expects 2027 growth of 1.7 percent and unemployment unchanged at 3.0 percent. For HR, this means the job market in 2027 is likely to feel very different depending on the occupation.",
+   "takeaways": [
+    "Plan the recruitment budget by occupational group rather than across the board: for office and accounting jobs, a shorter ad often suffices, while skilled trades, engineering and care still require active searching.",
+    "Expect more applications per vacancy. In the third quarter, JobCloud counted around 70 percent more applications sent per ad than a year earlier. Clear must-have criteria and fixed response times take the pressure off the team.",
+    "Decide deliberately on administrative vacancies: if you do not replace someone, decide which tasks will be dropped, automated or redistributed. Otherwise the workload of the remaining staff simply increases.",
+    "Stick to one index in reporting and state how it is measured. Do not compare figures from different sources directly."
+   ],
+   "sections": [
+    {
+     "h": "The decline has stopped for now",
+     "p": "According to an analysis distributed today by Keystone-SDA, the job index of the Indeed job platform stood at 87.0 points at the end of September, 1.3 percent higher than in the summer. It had previously fallen continuously since the beginning of 2023. A value of 100 corresponds to the level on 1 February 2020, i.e. before the pandemic; at the peak in summer 2022 it was 142 points. Indeed itself does not speak of a confirmed turnaround: in October, the number of ads fell slightly again, and the platform's economist expects sideways movement for the time being. January is likely to be telling."
+    },
+    {
+     "h": "Office, accounting and IT lose the most",
+     "p": "There are big differences behind the average. Compared with the previous year, there were 12.1 percent fewer ads in office and administration and 11.7 percent fewer in accounting. In data analysis and IT applications, the decline was 7.1 percent each, and 6.4 percent across all occupations. Indeed cites two reasons: companies are saving money and often do not refill administrative vacancies, and AI is accelerating change in tasks that are easy to digitise. The picture is different in the skilled trades: according to Adecco data, the number of ads for craft and technical occupations has risen by 131 percent since 2015/16, compared with 30 percent across all occupations."
+    },
+    {
+     "h": "Why the indices diverge",
+     "p": "Anyone compiling market figures for management will find apparent contradictions for the same third quarter. Adecco's Swiss Job Market Index is 0.8 percent above the previous year, Indeed reports minus 6.4 percent, and JobCloud around 20 percent fewer active ads on its own platforms. At the RAVs, by contrast, 18.3 percent more vacancies were reported in September than a year earlier. The sources do not measure the same thing: JobCloud only counts ads on its own portals, Indeed also those on company websites, and the RAV figures are influenced by the job vacancy reporting obligation. What is meaningful is therefore above all the trend within the same source."
+    },
+    {
+     "h": "What the federal government expects for 2027",
+     "p": "The federal expert group slightly raised its forecast today. It expects economic growth of 1.7 percent in 2027 (previously 1.6, adjusted for sporting events) and the same figure for 2028. The unemployment rate is forecast at 3.0 percent in 2027, falling to 2.9 percent in 2028; these figures match those of the KOF the day before. Inflation for 2027 is estimated at 0.8 percent, up from 0.6 percent. The brighter outlook therefore hardly brings a rapid fall in unemployment. The experts cite the Middle East and US tariff policy as risks."
+    }
+   ],
+   "_src": "b6e319860351"
+  },
+  "nbu-praemie-arbeitgeber-beteiligung-streichen": {
+   "title": "Non-occupational accident premium: who pays it and how employers may withdraw their share",
+   "seo_title": "NBU premium: who pays and withdrawing the employer share",
+   "teaser": "From 2028, the City of St. Gallen will no longer pay its staff a share of the non-occupational accident premium. Companies too review such extra benefits in lean years. What the law requires and why a new payslip alone is not enough.",
+   "summary": "By law, the premium for non-occupational accident insurance (NBU) is borne by employees; the employer may voluntarily cover all or part of it. St. Gallen's city parliament has withdrawn the previous employer share for municipal staff with effect from 1 January 2028. Private employers can do the same, but depending on the contract they need consent, an amendment to regulations or a termination with altered terms. A forgotten deduction can only be recovered from one pay period.",
+   "takeaways": [
+    "Before the January payroll, check that the NBU deduction matches the 2027 premium rate and that no deduction is made for workloads under eight hours a week.",
+    "Clarify the basis of your own contribution: employment contract, regulations, CLA or mere practice. This determines how it can be changed.",
+    "Announce any withdrawal in writing with net pay examples, obtain consent and set the date so that notice periods are observed.",
+    "If many terminations with altered terms are issued at once, check whether the mass redundancy rules apply.",
+    "If you cover the premium, treat everyone equally and make the benefit visible on the payslip or in job ads."
+   ],
+   "sections": [
+    {
+     "h": "The trigger: St. Gallen withdraws the employer share",
+     "p": "In November 2026, as part of the «Alliance» savings programme, St. Gallen's city parliament decided to abolish the city's contribution to the NBU premium, by 33 votes to 24 with 2 abstentions. Until now, the city paid one third. At the same time, full continued pay in the event of illness or accident is being cut from twelve to six months, after which 80 percent is paid. Both changes apply from 1 January 2028 and, according to the city, will ease the budget by around CHF 700,000 a year. The city justifies the package with the pressure to save. In an interview on 17 December, staff associations criticised the way many small cuts add up."
+    },
+    {
+     "h": "What the law says",
+     "p": "The premium for occupational accidents and occupational diseases is always borne by the employer (Art. 91 para. 1 UVG). The NBU premium is borne by employees, but more favourable arrangements are permitted (para. 2). Towards the insurer, however, the employer owes the full amount and deducts the employee's share from pay. If it forgets the deduction, it may only recover it in the immediately following pay period; any less favourable arrangement is void (para. 3). Anyone working fewer than eight hours a week for the same employer is not insured against non-occupational accidents. No deduction may be made for them either. Pay up to CHF 148,200 a year is subject to premiums, also in 2027."
+    },
+    {
+     "h": "How the share can be withdrawn",
+     "p": "What matters is where the contribution is regulated. If it is in the employment contract, employees' consent is required or, as a last resort, a termination with altered terms observing the full notice period. If it is in regulations with a reservation of amendment, the employer can usually adjust them with reasonable advance notice. If a CLA requires the contribution, it remains due for as long as the CLA applies. If nothing is regulated but the company has been paying for years, in our view a tacitly agreed entitlement may still exist. It is unwise to rely on silence: courts only accept tacit consent to lower pay in certain circumstances, and without a clearly recognisable proposal from the employer it is ruled out."
+    },
+    {
+     "h": "What withdrawal costs in net terms",
+     "p": "A worked example with an assumed premium rate of 1.2 percent: on annual pay of CHF 80,000, the NBU premium is CHF 960. If the company withdraws a one-third share, the person loses CHF 320 a year, i.e. 0.4 percent of gross pay. With pay rises of 1 percent, this is noticeable. Conversely, covering the premium is an efficient benefit for employers: contributions to compulsory accident insurance do not have to be declared on the salary certificate. Nor are they part of AHV-liable pay if the company pays the premium directly to the insurer and treats all employees equally (Art. 8 let. b AHVV). An equivalent pay rise would be subject to tax and contributions. The insurer's premium invoice shows your own rate."
+    }
+   ],
+   "_src": "509f630c2dfb"
+  },
+  "krypto-informationsaustausch-2027-estv-wegleitung-firmen": {
+   "title": "Crypto information exchange 2027: what providers and companies holding crypto assets must do now",
+   "seo_title": "Crypto information exchange 2027: obligations for companies",
+   "teaser": "From 1 January 2027, Swiss crypto service providers must record their customers for tax purposes. The FTA published its guidance on 16 December. Companies that hold crypto assets themselves should also expect questions from their platform.",
+   "summary": "Switzerland is implementing the automatic exchange of information on crypto assets from 1 January 2027. Anyone who exchanges crypto assets for customers on a commercial basis needs a self-certification from new customers in advance; for existing customers, the deadline is 31 December 2027. The first data exchange with partner states is planned from 2028. Companies with crypto assets on a platform must disclose their tax residence and, in some cases, the people who control them.",
+   "takeaways": [
+    "Check whether your own offering (exchange, brokerage, custody with power of disposal) meets one of the four commerciality criteria, and record the result in writing.",
+    "Providers: by 1 January 2027, change onboarding of new customers so that no account is opened without a valid self-certification.",
+    "Companies with crypto holdings: list platforms and wallets, clarify residence and classification, and decide who signs the self-certification.",
+    "Reconcile information on controlling persons with the reports to the transparency register. The definitions do not always coincide, and differences should be explainable."
+   ],
+   "sections": [
+    {
+     "h": "What now applies",
+     "p": "On 16 December 2026, two weeks before the start, the Federal Tax Administration (FTA) published its guidance on the Crypto-Asset Reporting Framework (CARF). The principle is familiar from bank accounts: providers record their customers and report transactions by people and companies that are tax resident in a partner state. The FTA passes the data on. On 25 November, the Federal Council approved 57 partner states, including all EU states and the United Kingdom. The legal basis has been in the AEOI Act (AIAG) since the beginning of 2026 and will be applied from 2027."
+    },
+    {
+     "h": "Who counts as a provider",
+     "p": "It is not only exchanges and banks that are subject to reporting. Anyone who exchanges crypto assets for or on behalf of customers on a commercial basis, as counterparty, intermediary or operator of a trading platform, is covered. According to the guidance, an activity is already commercial if it meets one of four criteria: more than CHF 50,000 gross revenue a year, more than 20 customers a year with more than one-off transactions, power of disposal over customer assets worth more than CHF 5 million, or a volume of more than CHF 2 million a year. Not covered are, for example, pure providers of wallet software or asset managers acting in the customer's name. In borderline cases, a documented assessment is worthwhile."
+    },
+    {
+     "h": "The deadlines for providers",
+     "p": "For business relationships from 1 January 2027, the self-certification must in principle be available before onboarding. For older relationships, the deadline is 31 December 2027. If the information is missing, the provider may block transactions or end the relationship. It must register with the FTA unprompted, at the latest by the end of the calendar year in which it meets the requirements. Reporting takes place within six months of the year end, i.e. by the end of June 2028 for 2027. Even those with nothing to report must say so. Affected customers must be informed by 31 January of the year in which data first go abroad. Records must be kept for ten years."
+    },
+    {
+     "h": "What it means for companies that hold crypto assets themselves",
+     "p": "A company with crypto assets at a provider must give its name, address, tax residence and, depending on the case, its tax identification number. It must also be classified as an active or passive entity, mainly on the basis of income and assets. For passive companies, typically pure asset-holding or investment companies, the controlling persons are also identified. If the classification cannot be clarified, the company is treated as passive. If a business accepts crypto assets as payment, its payment service provider may need additional information about the customer for amounts above USD 50,000. According to an overview by the law firm MME, false self-certifications can be fined up to CHF 10,000, and providers' wilful breaches of their obligations up to CHF 250,000."
+    }
+   ],
+   "_src": "9abee1d1fcf4"
+  },
+  "pikettdienst-feiertage-it-patch-24-stunden-bacs": {
+   "title": "On-call duty over the holidays: what applies when IT has to patch within 24 hours",
+   "seo_title": "On-call duty over the holidays: rules for employers",
+   "teaser": "The Federal Office for Cybersecurity is urging companies to close critical vulnerabilities within 24 hours at the latest and to shut systems down if necessary. Between Christmas and New Year, this becomes a staffing question: who is on call, how often, on what terms, and what happens to pay if systems are down?",
+   "summary": "On 16 December 2026, the NCSC reported 101 reportable cyber incidents in the first two weeks of December, after 82 in the whole of November and around 40 a month before that. It recommends closing critical security vulnerabilities immediately, within 24 hours at the latest. Anyone who needs on-call staff over the holidays for this must observe the Labour Act: as a rule, a maximum of seven on-call days in four weeks, a permit for Sundays and public holidays, and compensatory rest after call-outs. If the company shuts systems down as a precaution, pay generally remains due.",
+   "takeaways": [
+    "Clarify with IT this week: who can be reached on which days from 19 December to 3 January, who is the deputy, and who may decide to shut down a system?",
+    "Check the on-call rota against the seven-day rule and ask the cantonal labour inspectorate whether a permit is needed for Sundays and public holidays or an exemption under ArGV 2 applies.",
+    "Set a realistic response time. The NCSC talks about 24 hours, not minutes. A very short intervention time quickly turns on-call duty into paid working time.",
+    "If an external IT provider is responsible, have its availability over the holidays confirmed in writing. According to the NCSC, specialist providers are reaching their capacity limits.",
+    "Have a list of work that can be done without IT ready, and tell managers how to record lost hours."
+   ],
+   "sections": [
+    {
+     "h": "The situation: 101 reports in two weeks",
+     "p": "The NCSC published a new situation assessment on 16 December. Operators of critical infrastructure reported 101 incidents in the first two weeks of December; in the whole of November there were 82, and before that an average of around 40 a month. According to the SDA and Reuters news agencies, 29 attacks using AI agents have been confirmed since November, most frequently in the IT sector and financial services. The attackers use familiar methods, but much faster. The NCSC therefore advises the principle «patch first, fix later»: close the vulnerability first and fix any resulting errors afterwards. If that is not possible quickly enough, the system should be disconnected from the internet. According to the NCSC, the attacks so far have not caused outages; interruptions only occurred where systems were shut down as a precaution."
+    },
+    {
+     "h": "Planning on-call duty: 16 days usually need three people",
+     "p": "A 24-hour target can only be met over the holidays if someone is reachable. Under Art. 14 ArGV 1, a person may be on call on a maximum of seven days within four weeks, followed by two weeks without on-call duty. From Saturday 19 December to Sunday 3 January, there are 16 days. That requires at least three people. If the business has too few suitable staff, up to 14 days are exceptionally possible, provided the person averages no more than five call-outs a month over the year. Working hours must generally be announced two weeks in advance (Art. 69 ArGV 1). Anyone drawing up the rota only now should therefore rely on volunteers and record their consent in writing. Employees with family responsibilities may only be scheduled at short notice with their consent and only if no other solution is reasonable. Pregnant and breastfeeding women may not be on call."
+    },
+    {
+     "h": "Sundays and public holidays: permit, supplement, rest time",
+     "p": "For on-call duty at night, on Sundays and on public holidays treated as Sundays, SECO requires a permit unless the business is exempt under ArGV 2. The canton is responsible for temporary Sunday work. It requires an urgent need and the person's consent, and the pay supplement is 50 percent (Art. 19 ArG). The cantons decide which public holidays are treated as Sundays; there are differences regarding St Stephen's Day. Anyone on call at home only works during call-outs and the necessary travel time. If, however, the business requires a response within a few minutes, the entire on-call time may count as working time. If call-outs leave less than four consecutive hours of rest, a full eleven hours of rest must follow the last call-out. Mere availability must also be compensated. The rate may be lower than normal pay and belongs in the contract or regulations."
+    },
+    {
+     "h": "Emergency or plannable maintenance?",
+     "p": "In genuine emergencies, Art. 26 ArGV 1 permits extra hours even at night and on Sundays, for example for on-call interventions that prevent or repair damage. SECO interprets this provision narrowly: plannable work is not included. Our assessment: a critical vulnerability that becomes known on 25 December and is already being exploited points to an emergency. The monthly update or a server migration deliberately scheduled for the quiet days points the other way. For each call-out, therefore, briefly record which vulnerability became known when and why the work could not wait. Extra hours in such special cases must partly be compensated with time off within six weeks."
+    },
+    {
+     "h": "Systems shut down: who bears the loss of work?",
+     "p": "If the company takes systems offline as a precaution and employees therefore cannot work, it generally bears the risk. Anyone who offers to work receives their pay and does not have to make up the hours (Art. 324 CO). The employer still has room for manoeuvre: it can assign other reasonable tasks that can be done without the system, such as filing, inventory, training or phone duty. If company holidays have been ordered in good time, the question does not arise during that period. Overtime can also be reduced if employees agree or the contract or regulations provide for it."
+    }
+   ],
+   "_src": "32e6f6052012"
+  },
+  "bvger-b-3301-2026-kurzarbeit-stundenwerte-rueckforderung": {
+   "title": "Short-time work with fees and flat rates: hours must not be converted (FAC B-3301/2026)",
+   "seo_title": "Short-time work with fees and flat rates (FAC B-3301/2026)",
+   "teaser": "A cultural business paid its performers fees according to the programme and adjusted the hours on the short-time work form accordingly. It now has to pay CHF 184,030. What companies with fees, flat rates or per-assignment pay should clarify before giving advance notice.",
+   "summary": "Anyone who does not pay employees by the hour must still state the loss of working time in hours for short-time work. On 9 November 2026, the Federal Administrative Court ruled that a cultural company was not allowed to adapt the figures to its fee model. It must repay CHF 184,030.50. Repeated contact with the authorities did not protect the company either, because nobody had expressly confirmed its calculation.",
+   "takeaways": [
+    "Draw up a list of employees without a fixed hourly wage or fixed workload and define target hours for each person in writing before short-time work becomes necessary.",
+    "Report the hours from time records on the form, even if the resulting amount does not exactly match the actual loss of pay.",
+    "If the form does not fit your pay model, submit your own calculation with a numerical example to the unemployment fund and only apply it after express written confirmation."
+   ],
+   "sections": [
+    {
+     "h": "The case: fees according to the programme instead of fixed hours",
+     "p": "From March 2020 to February 2022, a public limited company in the cultural sector received around CHF 2.54 million in short-time work compensation. In October 2025, more than three years after the last claim period, an external auditor checked the documents on behalf of SECO. It found errors in the lost hours for March to June 2021. SECO demanded repayment of CHF 184,030.50 and rejected the objection in March 2026. In court, the company challenged the corrections for March to May 2021, totalling CHF 98,087.23. Its argument: the official form does not properly reflect a model based on fees and a performance schedule."
+    },
+    {
+     "h": "The ruling: the pay model does not change the hours",
+     "p": "The court sided with SECO. During the pandemic, a simplified summary procedure applied that calculated compensation for the business as a whole rather than for each individual. Certain distortions are part of this system and must be accepted. A special pay model does not change the fact that the loss of work must be determinable in hours. For March and April 2021, SECO was therefore entitled to replace the reported figures with the hours from the working-time records. For May 2021, the company had not stated any target hours at all. SECO filled them in, and the company could not show that these figures were wrong."
+    },
+    {
+     "h": "Contact with the authority does not protect",
+     "p": "The company also pointed to repeated contact with the authorities. That was not enough, because there was no express confirmation that this particular calculation method was permissible. For HR, this is the most important practical point: a phone call or a payment made without objection is not a commitment. Anyone who wants to deviate from the form should submit their own calculation in writing with a numerical example and ask for a clear written answer. If none comes, it is better to claim according to the standard."
+    },
+    {
+     "h": "Which pay models may be affected",
+     "p": "The ruling concerns special pandemic rules that no longer apply in this form. However, the underlying principle also applies to ordinary short-time work: the loss of work must be determinable and working time sufficiently verifiable (Art. 31 para. 3 let. a AVIG). Our assessment: this is tricky wherever pay and hours diverge, for example with fees, daily and per-assignment flat rates, piece rates or high commissions. Our article of 15 December on ruling 8C_305/2026 shows what time records that stand up to an audit must look like. The new ruling could be appealed to the Federal Supreme Court within 30 days. We do not know whether this happened."
+    }
+   ],
+   "_src": "dc58fe318956"
+  },
+  "8c-100-2026-einsprache-suva-begruendung-frist": {
+   "title": "FSC 8C_100/2026: an objection to Suva without reasons fails, despite an extension being granted",
+   "seo_title": "FSC 8C_100/2026: objections to Suva need reasons",
+   "teaser": "A lawyer lodged a precautionary objection, Suva gave him two more months in writing to provide reasons and then refused to consider it after all. Rightly so, says the Federal Supreme Court. What this means for companies receiving letters from Suva, the compensation fund or the unemployment fund, and why the deadline is suspended from 18 December.",
+   "summary": "In social insurance law, an objection must not only be lodged but also reasoned within 30 days. In its ruling of 12 November 2026, the Federal Supreme Court decided that a lawyer may not rely on an extension granted by Suva, because the statutory deadline cannot be extended at all. A second ruling of 30 October shows that holidays and illness rarely excuse a missed deadline either. From 18 December to 2 January inclusive, deadlines are suspended, after which they continue to run.",
+   "takeaways": [
+    "Note the date of receipt of every decision immediately and calculate the deadline. Keep envelopes and tracking numbers.",
+    "Never send an objection without reasons. Even three or four specific sentences stating the request and the grounds are better than a placeholder.",
+    "Do not rely on an extension, even if it has been granted in writing. The 30 days for an objection are statutory.",
+    "For company holidays, decide who collects and opens registered mail from Suva, the compensation fund and the unemployment fund.",
+    "Remind injured employees with ongoing Suva proceedings to have their post checked even while on holiday."
+   ],
+   "sections": [
+    {
+     "h": "The case: a precautionary objection on day one",
+     "p": "An employee was injured in a motorcycle accident in July 2022. On 29 April 2025, Suva awarded him a disability pension but refused compensation for impairment of integrity, i.e. the one-off payment for permanent damage to health. His lawyer lodged a «precautionary» objection on 1 May, announcing that he would provide reasons or withdraw it after medical assessments. Suva asked for the objection to be completed within the statutory deadline. On 22 May, the lawyer sent a similar letter, again without reasons, and asked for an extension. Suva granted it on 27 May until the end of July 2025. Just over two weeks later, it nevertheless refused to consider the objection because the reasons were missing. The Bern Administrative Court found in favour of the injured man; the Federal Supreme Court overturned that ruling."
+    },
+    {
+     "h": "Why Suva's written assurance did not help",
+     "p": "An objection requires a request and reasons (Art. 10 para. 1 ATSV). The requirements are low, but «we disagree and are still investigating» is not enough. If the reasons are missing, the insurer does set a grace period. However, this is intended to protect laypeople. For a legally qualified representative, it is only available exceptionally, for example if they were instructed shortly before the deadline and do not know the file. Here, the lawyer had almost the entire period and had had the file since early May. The court considered his approach an abusive attempt to extend the deadline. He could not rely on Suva's assurance, because as a professional he had to know that a statutory deadline cannot be extended (Art. 40 para. 1 ATSG)."
+    },
+    {
+     "h": "The second ruling: ill during the Christmas holidays",
+     "p": "Ruling 8C_641/2025 of 30 October 2026 concerned a master painter who travelled to Germany over the 2024 holidays. On 19 December 2024, Suva decided that he would not receive a pension. Because he fell ill, he only returned on 19 February 2025, and the deadline for objection had expired on 3 February. Suva did not restore the deadline. The Federal Supreme Court only had to examine whether the appeal against this was so hopeless that no lawyer would be paid at public expense, and found that it was. Anyone involved in ongoing proceedings must expect post and make sure someone opens it. Illness is only an excuse if one could neither act oneself nor instruct someone else."
+    },
+    {
+     "h": "How to calculate the deadline over the turn of the year",
+     "p": "In social insurance law, deadlines set in days or months are suspended from 18 December to 2 January inclusive (Art. 38 para. 4 ATSG). Two examples: if a decision arrives on 21 December 2026, 3 January 2027 is the first day and the deadline ends on Monday 1 February 2027. If the decision arrived on 7 December, ten days have been used up by 17 December. The remaining 20 days run from 3 January, with Friday 22 January 2027 the last day. This suspension applies to proceedings under the ATSG. Do not transfer it without checking to other areas such as tax, contracts or debt enforcement, where their own rules apply."
+    },
+    {
+     "h": "What this means for employers",
+     "p": "Companies themselves receive decisions that can be challenged by objection, for example on AHV contributions after an employer audit or on the repayment of short-time work compensation. The same 30 days and the same duty to give reasons apply there. Brief, factual reasons are enough to start with: what is wrong, why, and what evidence is there? Further documents can be announced, but they do not replace the reasons. In disability insurance the procedure is different: instead of an objection, there is a pre-decision procedure."
+    }
+   ],
+   "_src": "ab382e4b6f35"
+  },
+  "ki-arbeitslosigkeit-schweiz-studie-kof-prognose-2027": {
+   "title": "AI and unemployment: study attributes just over half of the rise to generative AI",
+   "seo_title": "AI and unemployment in Switzerland: what the study shows HR",
+   "teaser": "A study by the University of Zurich and KOF attributes a large part of the rise in private-sector unemployment to generative AI. On 16 December, KOF also presented its forecast for 2027. What the figures say, where their limits lie and what HR can take from them.",
+   "summary": "Researchers at the University of Zurich and KOF estimate that just over half of the rise in the private-sector unemployment rate since autumn 2022 is due to generative AI. Occupations requiring a university degree are hit hardest, mainly because more jobs are being lost. This is a discussion paper with estimates, not a measurement. In its forecast of 16 December, KOF nevertheless expects a slightly falling unemployment rate: 3.0 percent for 2027 and 2.9 percent for 2028.",
+   "takeaways": [
+    "Plan the workforce by tasks rather than jobs: which activities in IT, marketing, engineering, communications and administration will change with AI in the next 12 to 24 months, and which new ones will be added?",
+    "Before cutting jobs, consider internal moves and retraining. The offer should be open to all age groups, because according to the study 35- to 49-year-olds are affected similarly to younger people.",
+    "Anyone cutting jobs because of AI must follow the same rules as for any downsizing. From the thresholds in Art. 335d CO (e.g. 10 dismissals within 30 days in businesses with 21 to 99 employees), a consultation procedure is required before a decision is made.",
+    "Seize the recruitment opportunity: the supply of software, marketing and engineering professionals is larger than four years ago. Review job profiles and pay bands accordingly."
+   ],
+   "sections": [
+    {
+     "h": "What the study shows",
+     "p": "The paper «Generative AI and Unemployment» compares occupations with different levels of exposure to generative AI before and after the launch of ChatGPT in November 2022. It is based on unemployment insurance data from November 2017 to October 2026. In occupations highly exposed to AI, unemployment rose 44 percent more than in barely exposed ones. In the eleven sectors examined, the rate climbed from 3.7 to 5.2 percent; the researchers attribute 0.8 percentage points of this to AI. These rates are higher than SECO's official figures because the study defines unemployment more broadly and only covers some sectors. The effect was barely visible at first, increased from 2024 and has not weakened so far."
+    },
+    {
+     "h": "Who is affected: the highly qualified, not just the young",
+     "p": "The number of unemployed people with a university degree has more than doubled since 2022 (plus 129 percent), compared with plus 65 percent for those with higher vocational education and less than 40 percent for those with lower qualifications. These figures also include the effect of the economic cycle. Among software developers, the number of unemployed has almost quadrupled, and among marketing professionals and mechanical engineers it has more than doubled. The age breakdown is surprising: the effect is similar for 18- to 34-year-olds and 35- to 49-year-olds, and about half as large for the over-50s. Around two thirds of the additional increase arises because more people lose their jobs. The rest is mainly explained by those affected finding it harder to get back into work."
+    },
+    {
+     "h": "Where the evidence ends",
+     "p": "The paper is a preliminary version and has not yet been independently peer-reviewed. The figure of 0.8 percentage points is based on the assumption that AI has no effect in sectors that do not use it. According to the authors, some estimates are imprecise. Nor does the paper show which company cut jobs because of AI; it shows a statistical pattern across occupations. KOF itself is also more cautious in its new forecast: generative AI is likely to explain part of the increase in recent years. What is well documented, on the other hand, is how quickly the technology is spreading: according to the KOF surveys used in the study, around a tenth of companies used AI in 2023, rising to around a third in 2025."
+    },
+    {
+     "h": "KOF forecast 2027: more jobs, slow easing",
+     "p": "KOF's winter forecast, published today, paints a more positive overall picture. The economy is expected to grow by 1.9 percent in 2027 (excluding major sporting events), and employment in full-time equivalents by 1.0 percent. According to this forecast, the unemployment rate will fall from 3.1 percent in 2026 to 3.0 percent, and to 2.9 percent in 2028. Job creation is unevenly distributed, however: in information and communication, employment was recently 2.5 percent lower than a year earlier, while it grew in health and social work. For pay, KOF expects a nominal increase of 1.2 percent in 2027. After deducting inflation of 0.9 percent, that would leave a small real-wage gain of 0.3 percent, after minus 0.2 percent in 2026. KOF itself warns, however, that its pay forecast may be too optimistic."
+    }
+   ],
+   "_src": "1d8f22040f6b"
   }
  },
  "termine": {
