@@ -3804,6 +3804,326 @@
     }
    ],
    "_src": "ce1b810ea457"
+  },
+  "unterschied-krankheit-unfall": {
+   "title": "Illness or accident: differences in pay and insurance",
+   "short": "Illness vs. accident",
+   "seo_title": "Illness vs. accident: continued pay compared",
+   "description": "Illness and accident in employment: who pays salary, which insurance applies, from when daily allowance is paid and what applies to the protection period.",
+   "intro": "For employees, being unable to work is being unable to work. For HR, however, it makes a big difference whether it is due to illness or accident: different insurance, waiting periods and benefits apply.",
+   "sections": [
+    {
+     "h": "Why the distinction matters",
+     "p": "An accident is a sudden, unintended harmful effect of an unusual external factor. If one of these elements is missing, for example in the case of wear and tear or lumbago without an external cause, the event counts as illness. Exceptions are injuries similar to accidents that the UVG expressly treats as accidents, such as certain ligament or meniscus injuries."
+    },
+    {
+     "h": "What HR should do",
+     "p": "Report accidents to the accident insurer immediately and, depending on the policy, report illness cases to the daily sickness allowance insurer after a certain period. For longer absences, involve the insurer's case management at an early stage."
+    },
+    {
+     "h": "Further reading",
+     "items": [
+      {
+       "t": "Topic page: accident and UVG",
+       "u": "unfall-uvg.html"
+      },
+      {
+       "t": "All differences at a glance",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Illness",
+     "Accident"
+    ],
+    "rows": [
+     [
+      "Insurance",
+      "Daily sickness allowance insurance (voluntary but widespread)",
+      "Mandatory accident insurance (UVG)"
+     ],
+     [
+      "Continued pay without insurance",
+      "Under Art. 324a CO for a limited time (Basel, Bern or Zurich scale)",
+      "Day of accident and following two days: 80 percent paid by the employer (Art. 324b CO)"
+     ],
+     [
+      "Daily allowance",
+      "Depends on the policy, often 80 percent for 720 out of 900 days after a waiting period",
+      "80 percent of insured earnings from the 3rd day after the day of the accident"
+     ],
+     [
+      "Premiums",
+      "As per contract, often split equally",
+      "Occupational accidents: employer; non-occupational accidents: may be deducted from employees"
+     ],
+     [
+      "Medical costs",
+      "Health insurance (KVG) with deductible and co-payment",
+      "Accident insurance with no deductible"
+     ],
+     [
+      "Protection period on dismissal",
+      "30, 90 or 180 days depending on year of service",
+      "Same as for illness (Art. 336c CO)"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Are illness and accident added together for the protection period?",
+     "a": "According to case law, each new, independent incapacity for work triggers a new protection period; relapses with the same cause, by contrast, are generally not regarded as a new incapacity."
+    },
+    {
+     "q": "Who pays for the first two days after an accident?",
+     "a": "The employer, at 80 percent of salary. From the third day after the day of the accident, accident insurance pays the daily allowance."
+    },
+    {
+     "q": "Is daily sickness allowance insurance mandatory?",
+     "a": "No, it is voluntary by law. However, many CLAs require it, and if its benefits are equivalent it replaces continued pay under the scale."
+    }
+   ],
+   "_src": "ff148a320aa3"
+  },
+  "unterschied-befristet-unbefristet": {
+   "title": "Fixed-term or permanent employment contract: the difference",
+   "short": "Fixed-term vs. permanent",
+   "seo_title": "Fixed-term vs. permanent: employment contracts compared",
+   "description": "Fixed-term and permanent employment contracts compared: end, notice, probation, chain contracts and protection periods under Swiss employment law.",
+   "intro": "A fixed-term contract ends automatically, a permanent one only through notice or agreement. This results in differences in the options for giving notice and in protection against dismissal.",
+   "sections": [
+    {
+     "h": "When a fixed term makes sense",
+     "p": "For projects, cover (such as maternity cover), seasonal work or clearly limited tasks. If you want to remain flexible, you should expressly agree an option for ordinary notice in the fixed-term contract."
+    },
+    {
+     "h": "Beware of chain contracts",
+     "p": "If fixed-term contracts are repeatedly strung together without an objective reason, this may be regarded as circumventing protection against dismissal. The relationship is then treated as permanent."
+    },
+    {
+     "h": "Further reading",
+     "items": [
+      {
+       "t": "All differences at a glance",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Fixed-term contract",
+     "Permanent contract"
+    ],
+    "rows": [
+     [
+      "End",
+      "Automatically when the agreed term expires (Art. 334 CO)",
+      "By notice or termination agreement"
+     ],
+     [
+      "Ordinary notice",
+      "Only possible if agreed in the contract",
+      "At any time with due notice"
+     ],
+     [
+      "Probation",
+      "Possible if agreed",
+      "The first month automatically counts as probation"
+     ],
+     [
+      "Protection periods",
+      "Do not extend the end of the contract",
+      "Postpone the end of a notice period"
+     ],
+     [
+      "Very long term",
+      "Can be terminated after 10 years with 6 months' notice (Art. 334 para. 3 CO)",
+      "Not an issue"
+     ],
+     [
+      "Risk",
+      "Chain contracts without an objective reason count as permanent",
+      "Protection against unfair dismissal and protection periods"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Can a fixed-term contract be terminated early?",
+     "a": "Only if an option to give notice has been agreed, or summarily for good cause."
+    },
+    {
+     "q": "What happens if the employee simply carries on working after the end date?",
+     "a": "Then the employment relationship is deemed to continue on a permanent basis (Art. 334 para. 2 CO)."
+    },
+    {
+     "q": "Does the protection period apply to fixed-term contracts?",
+     "a": "It only protects against dismissals. The agreed end of a fixed-term contract does not move because of illness."
+    }
+   ],
+   "_src": "44bafd76841d"
+  },
+  "unterschied-arbeitsvertrag-auftrag": {
+   "title": "Employment contract or mandate: employed or self-employed?",
+   "short": "Employed vs. self-employed",
+   "seo_title": "Employment contract vs. mandate: employed or self-employed",
+   "description": "Employment contract, mandate and contract for work compared: subordination, termination, social insurance and the risks of bogus self-employment for companies.",
+   "intro": "Whether someone is employed or works as a freelancer under a mandate is decided not by the title of the contract, but by how the collaboration actually works in practice. The differences concern termination, continued pay and social insurance.",
+   "sections": [
+    {
+     "h": "What the authorities look at",
+     "p": "The actual circumstances are decisive: being bound by instructions, fixed working hours, working for a single client and the absence of entrepreneurial risk point to employment. Own infrastructure, several clients and own staff point to self-employment. More on the Bogus self-employment topic page."
+    },
+    {
+     "h": "Further reading",
+     "items": [
+      {
+       "t": "Topic page: bogus self-employment",
+       "u": "scheinselbstaendigkeit.html"
+      },
+      {
+       "t": "All differences at a glance",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Employment contract",
+     "Mandate / contract for work"
+    ],
+    "rows": [
+     [
+      "Legal basis",
+      "Arts. 319 ff. CO",
+      "Mandate Arts. 394 ff. CO, contract for work Arts. 363 ff. CO"
+     ],
+     [
+      "Key feature",
+      "Subordination, instructions, integration into the business",
+      "Independent performance, own entrepreneurial risk"
+     ],
+     [
+      "Termination",
+      "Notice with notice periods and protection against dismissal",
+      "Mandate can be revoked at any time (Art. 404 CO), with damages if at an inopportune time"
+     ],
+     [
+      "Social insurance",
+      "Employer settles AHV, unemployment insurance, BVG and UVG",
+      "Self-employed people settle their own AHV"
+     ],
+     [
+      "Holidays and continued pay",
+      "Yes, mandatory entitlements",
+      "No"
+     ],
+     [
+      "Payment",
+      "Salary",
+      "Fee or contract price against invoice"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Is it enough to write «mandate» in the contract?",
+     "a": "No. Courts and compensation funds look at the actual collaboration, not the label."
+    },
+    {
+     "q": "What are the consequences of a wrong classification?",
+     "a": "Back payment of social insurance contributions for up to five years plus default interest, and employment law claims such as holidays and continued pay."
+    },
+    {
+     "q": "What is the difference between a mandate and a contract for work?",
+     "a": "A mandate requires careful performance of an activity, while a contract for work requires a specific result, such as finished software or an expert report."
+    }
+   ],
+   "_src": "7f2561bf5376"
+  },
+  "unterschied-sperrfrist-kuendigungsfrist": {
+   "title": "Protection period or notice period: the difference",
+   "short": "Protection period vs. notice period",
+   "seo_title": "Protection period vs. notice period: the difference explained",
+   "description": "Protection period and notice period compared: what they regulate, how they interact and how the end of employment moves in the event of illness.",
+   "intro": "The terms are often confused. The notice period determines when a dismissal takes effect. The protection period is a period of protection during which the employer may not give notice at all, or during which a running notice period is suspended.",
+   "sections": [
+    {
+     "h": "How they interact",
+     "p": "If a person falls ill after receiving notice, the notice period is suspended during the protection period and then continues. If employment ends on an end date such as the end of the month, the end moves to the next such date (Art. 336c para. 3 CO). The protection period calculator shows the specific date."
+    },
+    {
+     "h": "Further reading",
+     "items": [
+      {
+       "t": "Topic page: protection periods",
+       "u": "sperrfristen.html"
+      },
+      {
+       "t": "All differences at a glance",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Notice period",
+     "Protection period"
+    ],
+    "rows": [
+     [
+      "Purpose",
+      "Time until the end of employment after notice is given",
+      "Protection against dismissal in particular life situations"
+     ],
+     [
+      "Legal basis",
+      "Arts. 335a to 335c CO",
+      "Art. 336c CO"
+     ],
+     [
+      "Applies to",
+      "Employers and employees",
+      "Only dismissals by the employer, after probation"
+     ],
+     [
+      "Trigger",
+      "Every ordinary dismissal",
+      "Including illness, accident, pregnancy and 16 weeks after the birth, military and civilian service"
+     ],
+     [
+      "Duration",
+      "1, 2 or 3 months depending on year of service (can be agreed otherwise)",
+      "Illness/accident: 30, 90 or 180 days depending on year of service"
+     ],
+     [
+      "Notice during the period",
+      "Normal case",
+      "Void, must be repeated after it expires"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Does the protection period also apply if the employee resigns herself?",
+     "a": "No. Protection periods only protect against dismissals by the employer."
+    },
+    {
+     "q": "Does the protection period apply during probation?",
+     "a": "No, only after probation has ended."
+    },
+    {
+     "q": "What happens to notice given during a protection period?",
+     "a": "It is void and has no effect. The employer must give notice again after the protection period has expired."
+    }
+   ],
+   "_src": "fe9804bfef7e"
   }
  }
 }

@@ -3804,6 +3804,326 @@
     }
    ],
    "_src": "ce1b810ea457"
+  },
+  "unterschied-krankheit-unfall": {
+   "title": "Malattia o infortunio: differenze per salario e assicurazione",
+   "short": "Malattia vs. infortunio",
+   "seo_title": "Malattia vs. infortunio: continuazione del salario a confronto",
+   "description": "Malattia e infortunio nel rapporto di lavoro: chi paga il salario, quale assicurazione interviene, da quando viene versata l'indennità giornaliera e che cosa vale per il periodo di protezione.",
+   "intro": "Per i collaboratori un'incapacità al lavoro è un'incapacità al lavoro. Per l'HR fa una grande differenza se è dovuta a malattia o infortunio: valgono assicurazioni, termini d'attesa e prestazioni diversi.",
+   "sections": [
+    {
+     "h": "Perché la delimitazione è importante",
+     "p": "Un infortunio è un influsso dannoso improvviso e non intenzionale di un fattore esterno straordinario. Se manca uno di questi elementi, per esempio in caso di usura o di un colpo della strega senza causa esterna, l'evento è considerato malattia. Fanno eccezione le lesioni corporali parificabili ai postumi d'infortunio, che la LAINF tratta espressamente come infortuni, per esempio determinate lesioni dei legamenti o del menisco."
+    },
+    {
+     "h": "Che cosa dovrebbe fare l'HR",
+     "p": "Notificare immediatamente gli infortuni all'assicuratore contro gli infortuni, i casi di malattia, a seconda della polizza, all'assicuratore d'indennità giornaliera di malattia dopo una determinata durata. In caso di assenze prolungate coinvolgere per tempo il case management dell'assicuratore."
+    },
+    {
+     "h": "Per approfondire",
+     "items": [
+      {
+       "t": "Pagina tematica infortunio e LAINF",
+       "u": "unfall-uvg.html"
+      },
+      {
+       "t": "Tutte le differenze in sintesi",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Malattia",
+     "Infortunio"
+    ],
+    "rows": [
+     [
+      "Assicurazione",
+      "Assicurazione d'indennità giornaliera di malattia (facoltativa, ma molto diffusa)",
+      "Assicurazione obbligatoria contro gli infortuni (LAINF)"
+     ],
+     [
+      "Continuazione del salario senza assicurazione",
+      "Secondo l'art. 324a CO per un tempo limitato (scala basilese, bernese o zurighese)",
+      "Giorno dell'infortunio e due giorni successivi: 80 per cento a carico del datore di lavoro (art. 324b CO)"
+     ],
+     [
+      "Indennità giornaliera",
+      "A seconda della polizza, spesso 80 per cento per 720 giorni su 900 dopo un termine d'attesa",
+      "80 per cento del guadagno assicurato dal 3° giorno dopo quello dell'infortunio"
+     ],
+     [
+      "Premi",
+      "Secondo contratto, spesso ripartiti a metà",
+      "Infortunio professionale: datore di lavoro; infortunio non professionale: può essere dedotto ai collaboratori"
+     ],
+     [
+      "Spese di cura",
+      "Cassa malati (LAMal) con franchigia e aliquota percentuale",
+      "Assicurazione contro gli infortuni senza franchigia"
+     ],
+     [
+      "Periodo di protezione in caso di licenziamento",
+      "30, 90 o 180 giorni a seconda dell'anno di servizio",
+      "Come per la malattia (art. 336c CO)"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Malattia e infortunio si sommano per il periodo di protezione?",
+     "a": "Secondo la giurisprudenza ogni nuova incapacità al lavoro indipendente fa scattare un nuovo periodo di protezione; le ricadute della stessa causa non sono invece di regola considerate un nuovo impedimento."
+    },
+    {
+     "q": "Chi paga i primi due giorni dopo un infortunio?",
+     "a": "Il datore di lavoro con l'80 per cento del salario. Dal terzo giorno dopo quello dell'infortunio l'assicurazione contro gli infortuni paga l'indennità giornaliera."
+    },
+    {
+     "q": "Un'assicurazione d'indennità giornaliera di malattia è obbligatoria?",
+     "a": "No, per legge è facoltativa. Molti CCL però la prescrivono, e con prestazioni equivalenti sostituisce la continuazione del pagamento del salario secondo la scala."
+    }
+   ],
+   "_src": "ff148a320aa3"
+  },
+  "unterschied-befristet-unbefristet": {
+   "title": "Contratto di lavoro di durata determinata o indeterminata: la differenza",
+   "short": "Durata determinata vs. indeterminata",
+   "seo_title": "Durata determinata vs. indeterminata: contratti a confronto",
+   "description": "Contratti di lavoro di durata determinata e indeterminata a confronto: fine, disdetta, periodo di prova, contratti a catena e periodi di protezione secondo il diritto del lavoro svizzero.",
+   "intro": "Un contratto di durata determinata termina automaticamente, uno di durata indeterminata solo con disdetta o accordo. Ne derivano differenze nelle possibilità di disdetta e nella protezione dal licenziamento.",
+   "sections": [
+    {
+     "h": "Quando ha senso una durata determinata",
+     "p": "Per progetti, supplenze (per esempio sostituzioni per maternità), lavoro stagionale o compiti chiaramente delimitati. Chi vuole restare flessibile dovrebbe convenire espressamente nel contratto di durata determinata una possibilità di disdetta ordinaria."
+    },
+    {
+     "h": "Attenzione ai contratti a catena",
+     "p": "Se contratti di durata determinata vengono concatenati ripetutamente senza un motivo oggettivo, ciò può essere considerato un'elusione della protezione dal licenziamento. Il rapporto è allora trattato come di durata indeterminata."
+    },
+    {
+     "h": "Per approfondire",
+     "items": [
+      {
+       "t": "Tutte le differenze in sintesi",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Contratto di durata determinata",
+     "Contratto di durata indeterminata"
+    ],
+    "rows": [
+     [
+      "Fine",
+      "Automaticamente alla scadenza della durata convenuta (art. 334 CO)",
+      "Con disdetta o accordo di risoluzione"
+     ],
+     [
+      "Disdetta ordinaria",
+      "Possibile solo se convenuta per contratto",
+      "In ogni momento rispettando il termine"
+     ],
+     [
+      "Periodo di prova",
+      "Possibile se convenuto",
+      "Il primo mese è automaticamente periodo di prova"
+     ],
+     [
+      "Periodi di protezione",
+      "Non prolungano la fine del contratto",
+      "Spostano la fine di una disdetta"
+     ],
+     [
+      "Durata molto lunga",
+      "Dopo 10 anni disdicibile con termine di 6 mesi (art. 334 cpv. 3 CO)",
+      "Non è un tema"
+     ],
+     [
+      "Rischio",
+      "I contratti a catena senza motivo oggettivo sono considerati di durata indeterminata",
+      "Protezione dal licenziamento in caso di abuso e periodi di protezione"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Un contratto di durata determinata può essere disdetto anticipatamente?",
+     "a": "Solo se è stata convenuta una possibilità di disdetta o con effetto immediato per un motivo grave."
+    },
+    {
+     "q": "Che cosa succede se dopo la scadenza si continua semplicemente a lavorare?",
+     "a": "Allora il rapporto di lavoro è considerato proseguito per una durata indeterminata (art. 334 cpv. 2 CO)."
+    },
+    {
+     "q": "Il periodo di protezione vale per i contratti di durata determinata?",
+     "a": "Protegge solo dai licenziamenti. La fine convenuta di un contratto di durata determinata non si sposta a causa di una malattia."
+    }
+   ],
+   "_src": "44bafd76841d"
+  },
+  "unterschied-arbeitsvertrag-auftrag": {
+   "title": "Contratto di lavoro o mandato: dipendente o indipendente?",
+   "short": "Dipendente vs. indipendente",
+   "seo_title": "Contratto di lavoro vs. mandato: dipendente o indipendente",
+   "description": "Contratto di lavoro, mandato e contratto d'appalto a confronto: subordinazione, disdetta, assicurazioni sociali e rischi della falsa indipendenza per le aziende.",
+   "intro": "Se qualcuno è assunto o lavora come freelance su mandato non lo decide il titolo del contratto, ma come la collaborazione viene effettivamente vissuta. Le differenze riguardano disdetta, continuazione del pagamento del salario e assicurazioni sociali.",
+   "sections": [
+    {
+     "h": "A che cosa guardano le autorità",
+     "p": "Determinanti sono le circostanze effettive: subordinazione alle istruzioni, orari di lavoro fissi, lavoro per un solo committente e assenza di rischio imprenditoriale depongono per un rapporto di lavoro. Infrastruttura propria, più clienti e personale proprio depongono per l'indipendenza. Maggiori informazioni nella pagina tematica Falsa indipendenza."
+    },
+    {
+     "h": "Per approfondire",
+     "items": [
+      {
+       "t": "Pagina tematica falsa indipendenza",
+       "u": "scheinselbstaendigkeit.html"
+      },
+      {
+       "t": "Tutte le differenze in sintesi",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Contratto di lavoro",
+     "Mandato / contratto d'appalto"
+    ],
+    "rows": [
+     [
+      "Base legale",
+      "Art. 319 segg. CO",
+      "Mandato art. 394 segg. CO, contratto d'appalto art. 363 segg. CO"
+     ],
+     [
+      "Caratteristica principale",
+      "Subordinazione, istruzioni, integrazione nell'azienda",
+      "Esecuzione autonoma, proprio rischio imprenditoriale"
+     ],
+     [
+      "Fine",
+      "Disdetta con termini e protezione dal licenziamento",
+      "Mandato revocabile in ogni momento (art. 404 CO), in tempo inopportuno con risarcimento"
+     ],
+     [
+      "Assicurazioni sociali",
+      "Il datore di lavoro conteggia AVS, AD, LPP e LAINF",
+      "Gli indipendenti conteggiano da sé la propria AVS"
+     ],
+     [
+      "Vacanze e continuazione del salario",
+      "Sì, diritti imperativi",
+      "No"
+     ],
+     [
+      "Pagamento",
+      "Salario",
+      "Onorario o mercede contro fattura"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Basta scrivere «mandato» nel contratto?",
+     "a": "No. Tribunali e casse di compensazione guardano alla collaborazione effettiva, non alla denominazione."
+    },
+    {
+     "q": "Che cosa si rischia in caso di classificazione errata?",
+     "a": "Il pagamento retroattivo dei contributi alle assicurazioni sociali fino a cinque anni più interessi di mora nonché pretese di diritto del lavoro come vacanze e continuazione del pagamento del salario."
+    },
+    {
+     "q": "Qual è la differenza tra mandato e contratto d'appalto?",
+     "a": "Nel mandato è dovuta un'attività diligente, nel contratto d'appalto un risultato determinato, per esempio un software finito o una perizia."
+    }
+   ],
+   "_src": "7f2561bf5376"
+  },
+  "unterschied-sperrfrist-kuendigungsfrist": {
+   "title": "Periodo di protezione o termine di disdetta: la differenza",
+   "short": "Periodo di protezione vs. termine di disdetta",
+   "seo_title": "Periodo di protezione vs. termine di disdetta: la differenza",
+   "description": "Periodo di protezione e termine di disdetta a confronto: che cosa regolano, come interagiscono e come si sposta la fine del rapporto di lavoro in caso di malattia.",
+   "intro": "I termini vengono spesso confusi. Il termine di disdetta stabilisce quando un licenziamento produce effetti. Il periodo di protezione è un tempo di tutela in cui il datore di lavoro non può affatto licenziare o in cui un termine in corso è sospeso.",
+   "sections": [
+    {
+     "h": "Come interagiscono",
+     "p": "Se una persona si ammala dopo aver ricevuto la disdetta, il termine di disdetta è sospeso durante il periodo di protezione e continua a decorrere in seguito. Se il rapporto di lavoro termina a una scadenza come la fine del mese, la fine si sposta alla scadenza successiva (art. 336c cpv. 3 CO). Il calcolatore dei periodi di protezione mostra la data concreta."
+    },
+    {
+     "h": "Per approfondire",
+     "items": [
+      {
+       "t": "Pagina tematica periodi di protezione",
+       "u": "sperrfristen.html"
+      },
+      {
+       "t": "Tutte le differenze in sintesi",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Termine di disdetta",
+     "Periodo di protezione"
+    ],
+    "rows": [
+     [
+      "Scopo",
+      "Tempo fino alla fine del rapporto di lavoro dopo una disdetta",
+      "Protezione dal licenziamento in situazioni di vita particolari"
+     ],
+     [
+      "Base legale",
+      "Art. 335a-335c CO",
+      "Art. 336c CO"
+     ],
+     [
+      "Vale per",
+      "Datori di lavoro e lavoratori",
+      "Solo licenziamenti da parte del datore di lavoro, dopo il periodo di prova"
+     ],
+     [
+      "Elemento scatenante",
+      "Ogni disdetta ordinaria",
+      "Tra l'altro malattia, infortunio, gravidanza e 16 settimane dopo il parto, servizio militare e civile"
+     ],
+     [
+      "Durata",
+      "1, 2 o 3 mesi a seconda dell'anno di servizio (derogabile per accordo)",
+      "Malattia/infortunio: 30, 90 o 180 giorni a seconda dell'anno di servizio"
+     ],
+     [
+      "Licenziamento durante il periodo",
+      "Caso normale",
+      "Nullo, deve essere ripetuto dopo la scadenza"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Il periodo di protezione vale anche se è la collaboratrice stessa a dare le dimissioni?",
+     "a": "No. I periodi di protezione proteggono solo dai licenziamenti da parte del datore di lavoro."
+    },
+    {
+     "q": "Il periodo di protezione vale nel periodo di prova?",
+     "a": "No, solo dopo la scadenza del periodo di prova."
+    },
+    {
+     "q": "Che cosa succede con un licenziamento durante un periodo di protezione?",
+     "a": "È nullo e non produce effetti. Il datore di lavoro deve licenziare di nuovo dopo la scadenza del periodo di protezione."
+    }
+   ],
+   "_src": "fe9804bfef7e"
   }
  }
 }
