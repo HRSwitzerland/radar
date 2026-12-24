@@ -1470,6 +1470,197 @@
     }
    ],
    "_src": "71d3e143c0e7"
+  },
+  "8c-305-2026-kurzarbeit-arbeitszeiterfassung-rueckforderung": {
+   "title": "Registrazione del tempo di lavoro: cosa basta davvero e dove un'azienda ha fallito (TF 8C_305/2026)",
+   "seo_title": "Registrazione del tempo: cosa basta, cosa no (8C_305/2026)",
+   "teaser": "Il problema non era Excel, ma il contenuto: solo totali giornalieri, nessun orario d'inizio e fine, 50 per cento di perdita forfettario per tutti. A un'azienda in lavoro ridotto costa CHF 215'712. La sentenza mostra da che cosa l'HR riconosce una buona registrazione del tempo.",
+   "summary": "Una buona registrazione del tempo mostra per persona e giorno quando e quanto si è effettivamente lavorato, e nasce in modo continuo invece che a posteriori. È proprio ciò che mancava a un'impresa friburghese in lavoro ridotto: le sue tabelle Excel contenevano solo totali giornalieri e una perdita schematica del 50 per cento per tutti. Il 5 novembre 2026 il Tribunale federale ha confermato che la restituzione di CHF 215'712.55 non viene condonata. La forma è libera, sono possibili anche carta o Excel; decisiva è la verificabilità.",
+   "takeaways": [
+    "Fare un controllo a campione: scegliere un giorno qualsiasi e una persona dell'ultimo mese. Si possono documentare senza chiedere inizio, fine, pause, ore in più e assenze, e corrisponde al conteggio salariale?",
+    "Separare pianificazione e registrazione: piani d'impiego e orari normali non sostituiscono una registrazione delle ore prestate.",
+    "Disciplinare le correzioni: chi può modificare le registrazioni, fino a quando, e come vengono annotati data e motivo? Proteggere i file Excel e archiviarli ogni mese in forma non modificabile, p. es. come PDF vistato.",
+    "Prima di ogni lavoro ridotto portare la registrazione del tempo all'intero volume per tutte le persone interessate, anche per i quadri o con orario di fiducia. Registrare ogni giorno le ore perse, mai in modo forfettario.",
+    "Nel dubbio descrivere per iscritto il proprio sistema all'ufficio cantonale o alla cassa disoccupazione ed esigere una risposta scritta. Il silenzio non è un'approvazione."
+   ],
+   "sections": [
+    {
+     "h": "Il problema principale: le ore non si potevano verificare",
+     "p": "Durante il lavoro ridotto l'azienda teneva certo delle tabelle. Vi figurava però per ogni giornata lavorativa e per tutti i collaboratori una riduzione schematica del 50 per cento, e le ore perse erano stimate. Per persona e giorno c'era solo un valore complessivo, senza inizio e fine del lavoro. Ore supplementari, perdite di lavoro dovute a motivi economici e altre assenze non erano chiaramente separate. Estratti dal software di pianificazione, con cui si sarebbero potuti verificare ore pianificate, correzioni e relativa motivazione, l'azienda non ha potuto presentarli. Inoltre singoli conteggi salariali divergevano dalle tabelle. Non era quindi accertabile chi avesse lavorato quale giorno e per quanto tempo."
+    },
+    {
+     "h": "Cinque caratteristiche di una buona registrazione del tempo",
+     "p": "Dalla sentenza e dalle prescrizioni della SECO si possono dedurre cinque caratteristiche. Primo, individuale: ogni persona ha le proprie registrazioni, nessun valore di team o forfettario. Secondo, effettiva: si registra il tempo prestato, non quello pianificato o stimato. Terzo, continua: la registrazione nasce ogni giorno al momento del lavoro, perché elenchi allestiti o firmati a posteriori non sono considerati equivalenti. Quarto, completa: sono visibili inizio, fine, pause da mezz'ora e ore in più, le assenze separate per motivo. Quinto, comprensibile: le correzioni sono motivate e le cifre corrispondono al conteggio salariale. Il Tribunale federale fa il paragone con la contabilità: anche la registrazione del tempo deve essere verificabile in ogni momento."
+    },
+    {
+     "h": "Un esempio: registrazione insufficiente e buona",
+     "p": "Insufficiente sarebbe: «martedì, normale 8 ore, 50 per cento di lavoro ridotto, 4 ore perse», identico per tutto il team. Nessuno può verificare in seguito se è vero. Buona sarebbe: «martedì, dalle 8.00 alle 12.00 e dalle 13.00 alle 14.30, prestate 5,5 ore, perdita di lavoro per motivi economici 2,5 ore, nessun'altra assenza», inserita lo stesso giorno dalla persona interessata. Se la registrazione viene modificata in seguito, figurano data, motivo e nome. Si può fare con un'app, con un rapporto delle ore su carta o con Excel. Con Excel serve più disciplina, perché senza protezione le modifiche non lasciano tracce."
+    },
+    {
+     "h": "Esercizio normale e lavoro ridotto: dove l'asticella è più alta",
+     "p": "Anche senza lavoro ridotto i datori di lavoro devono documentare la durata del lavoro giornaliera e settimanale con inizio, fine e pause più lunghe e conservare i documenti per cinque anni (art. 46 LL, art. 73 OLL 1). Per determinati collaboratori la legge sul lavoro ammette una registrazione semplificata o una rinuncia. Con il lavoro ridotto si tratta inoltre di soldi dell'assicurazione contro la disoccupazione: se il tempo di lavoro non è sufficientemente controllabile, non sussiste alcun diritto (art. 31 cpv. 3 lett. a LADI, art. 46b OADI). La perdita deve allora essere dimostrabile per ogni persona all'ora esatta. Chi altrimenti tiene solo totali giornalieri o rinuncia alla registrazione dovrebbe quindi passare a una registrazione completa prima del lavoro ridotto."
+    },
+    {
+     "h": "Cosa costano le lacune: CHF 215'712 e nessun condono",
+     "p": "Da marzo 2020 a dicembre 2021 l'azienda ha riscosso l'indennità per lavoro ridotto; la SECO ha effettuato il controllo nel marzo 2022 e ha chiesto la restituzione di CHF 215'712.55. Un condono c'è solo in caso di buona fede (art. 25 LPGA), e la mancanza di un controllo del tempo affidabile la esclude di regola. La mancanza di esperienza con il lavoro ridotto non ha aiutato, perché gli obblighi figuravano in modo comprensibile nei moduli firmati. Nemmeno il fatto che la cassa non avesse contestato nulla durante il versamento ha contato, perché in quel momento non deve esaminare a fondo il sistema. L'eccezione di prescrizione è arrivata troppo tardi: avrebbe dovuto essere sollevata già contro la restituzione stessa."
+    }
+   ],
+   "_src": "cd2556d9fba3"
+  },
+  "ferien-lernende-sechs-wochen-staenderat-nein": {
+   "title": "Vacanze per gli apprendisti: il Consiglio degli Stati respinge la sesta settimana con un voto di scarto",
+   "seo_title": "Vacanze per gli apprendisti: il Consiglio degli Stati dice no a sei settimane",
+   "teaser": "Restano cinque settimane di vacanza per gli apprendisti fino a 20 anni. Il Consiglio degli Stati ha respinto una sesta settimana con 21 voti contro 20, ma al Consiglio nazionale sono pendenti quattro interventi identici. Cosa devono oggi le aziende di tirocinio e cosa costa una settimana in più.",
+   "summary": "Il 15 dicembre 2026 il Consiglio degli Stati ha respinto con 21 voti contro 20 e un'astensione una mozione per almeno sei settimane di vacanza durante il tirocinio. Questo intervento è quindi liquidato; continuano a valere le cinque settimane legali fino ai 20 anni compiuti. Il tema resta però aperto: al Consiglio nazionale ci sono quattro mozioni identiche, e anche una proroga a due settimane del congedo giovanile non pagato è davanti al Parlamento. Le aziende di tirocinio possono concedere volontariamente più vacanze, alcune grandi lo fanno già.",
+   "takeaways": [
+    "Per i contratti di tirocinio in corso non c'è necessità d'intervento: cinque settimane fino a 20 anni restano il minimo legale, una sesta settimana è facoltativa.",
+    "Verificare che cosa prevedono contratti di tirocinio e regolamento delle vacanze per gli apprendisti dai 20 anni e applicare la regola in modo uniforme. Se nel contratto è garantito di più per l'intero tirocinio, ciò vale anche dopo il compleanno.",
+    "Chi vuole fare punti nel marketing dei posti di tirocinio può valutare un modello scaglionato, p. es. più vacanze nel primo anno di tirocinio. Prima pianificare le assenze insieme a scuola professionale, corsi interaziendali e congedo giovanile.",
+    "Tenere d'occhio il congedo giovanile: per chi ha meno di 30 anni e svolge attività giovanili volontarie il congedo non pagato dovrebbe passare da una a due settimane all'anno. Il messaggio è davanti al Parlamento da giugno 2026; la modifica non è in vigore."
+   ],
+   "sections": [
+    {
+     "h": "Decisione di misura, ma nessun punto finale",
+     "p": "La mozione 25.4163 chiedeva di aumentare il diritto minimo legale degli apprendisti da cinque a sei settimane. Il Consiglio federale e la commissione dell'educazione del Consiglio degli Stati avevano raccomandato un no, la commissione in novembre con 7 voti contro 4 e un'astensione. Nel plenum un solo voto ha fatto la differenza. Per questa mozione la procedura è conclusa. Al Consiglio nazionale sono però pendenti quattro interventi con lo stesso testo, presentati da membri di tre gruppi. Anche se il Consiglio nazionale li accogliesse, dovrebbe approvarli ancora il Consiglio degli Stati prima che il Consiglio federale debba anche solo elaborare una modifica di legge."
+    },
+    {
+     "h": "Gli argomenti delle due parti",
+     "p": "I fautori vedono la formazione professionale sotto pressione: meno giovani la scelgono, e chi frequenta un liceo o una scuola specializzata ha circa 13 settimane di vacanze scolastiche. Rinviano inoltre a un appello dell'estate 2025 con oltre 176'000 firme, che chiedeva persino otto settimane, e al carico psichico degli apprendisti. Gli oppositori rilevano che aziende e settori possono già oggi concedere più vacanze e che un obbligo legale metterebbe sotto pressione le aziende più piccole. I problemi nel tirocinio vanno risolti nelle 47 settimane lavorative. L'Unione svizzera degli imprenditori dubita che una settimana in più da sola renda il tirocinio più attrattivo o migliori la salute psichica. Il Consiglio federale teme che la disponibilità delle aziende a formare possa diminuire."
+    },
+    {
+     "h": "Cosa vale oggi: conta l'età, non solo il contratto di tirocinio",
+     "p": "Gli apprendisti hanno diritto, fino ai 20 anni compiuti, ad almeno cinque settimane di vacanza per anno di tirocinio (art. 345a cpv. 3 CO). In seguito vale per legge il diritto minimo generale di quattro settimane (art. 329a CO), anche se il tirocinio è ancora in corso; contratto di tirocinio, regolamento o CCL possono prevedere di più. Nell'anno del ventesimo compleanno si calcola pro rata. Un esempio: se un'apprendista compie 20 anni esattamente a metà dell'anno di servizio, risultano 2,5 più 2, quindi almeno 4,5 settimane. Le aziende possono anche rinunciare a questo scaglionamento e concedere le cinque settimane fino alla fine del tirocinio. È più semplice da gestire e previene discussioni nell'ultimo anno di tirocinio."
+    },
+    {
+     "h": "Cosa costa una sesta settimana e chi la concede già",
+     "p": "Un punto di riferimento lo fornisce la Scuola universitaria federale per la formazione professionale, che ha interpellato 5000 aziende di tirocinio: in media alle aziende resta per ogni rapporto di tirocinio un beneficio netto di circa CHF 10'000. Tre settimane di vacanza supplementari all'anno, quindi nove settimane su un tirocinio triennale, lo consumerebbero all'incirca. Se ne può dedurre approssimativamente che una sola settimana in più all'anno costerebbe circa un terzo di tale importo. Si tratta di un nostro calcolo sommario; a seconda della professione e dell'azienda il risultato è nettamente diverso. Come modelli volontari il «Blick» ha citato nell'agosto 2025 tra l'altro la Posta con sette settimane, FFS e Swisscom con 30 giorni di vacanza fino a 20 anni nonché Planzer con otto settimane nel primo, sette nel secondo e sei nel terzo anno di tirocinio. Secondo il Consiglio federale un simile modello decrescente viene discusso anche alla Tavola rotonda sulla formazione professionale."
+    }
+   ],
+   "_src": "78882bcbe38b"
+  },
+  "homeoffice-regeln-arbeitsgesetz-staenderat-17-stunden-ruhezeit": {
+   "title": "Regole per il telelavoro: il Consiglio degli Stati dice sì a un arco giornaliero di 17 ore e a nove ore di riposo",
+   "seo_title": "Regole per il telelavoro in Svizzera: sì del Consiglio degli Stati",
+   "teaser": "Chi organizza in gran parte da sé il proprio tempo di lavoro dovrebbe poter lavorare in telelavoro più tardi la sera e ricominciare prima. Il Consiglio degli Stati ha approvato il 15 dicembre, ma ha stralciato il lavoro domenicale. Cosa cambierebbe e cosa vale fino ad allora.",
+   "summary": "Il 15 dicembre il Consiglio degli Stati ha approvato con 29 voti contro 11 l'allentamento della legge sul lavoro per il telelavoro. Entrambe le Camere vogliono così estendere l'arco giornaliero del lavoro da 14 a 17 ore e ridurre il riposo minimo da 11 a 9 ore. Il Consiglio degli Stati ha stralciato il lavoro domenicale senza autorizzazione e il diritto esplicito alla non reperibilità; il progetto torna quindi al Consiglio nazionale. Non è in vigore nulla, valgono ancora gli attuali tempi di riposo.",
+   "takeaways": [
+    "Non adeguare ancora i regolamenti: fino a un'entrata in vigore valgono anche in telelavoro l'arco di 14 ore e 11 ore di riposo. Questo può scendere per gli adulti una volta alla settimana a 8 ore, se la media su due settimane è di 11 ore.",
+    "Chiarire già ora chi rientrerebbe nella nuova regola: servono un accordo sul telelavoro e una vera autonomia nel tempo. I collaboratori con orari fissi di presenza o di servizio presumibilmente non ne faranno parte.",
+    "Disciplinare la reperibilità nel regolamento sul telelavoro, indipendentemente dall'esito a Berna: finestre temporali per le risposte, procedura in caso di urgenze e compensazione se qualcuno interviene durante il riposo.",
+    "La registrazione del tempo di lavoro resta obbligatoria. Chi vuole gestire i tempi di riposo in modo più flessibile deve poterli dimostrare anche in futuro."
+   ],
+   "sections": [
+    {
+     "h": "Che cosa ha deciso il Consiglio degli Stati",
+     "p": "La base è l'iniziativa parlamentare 16.484 del 2016, approvata dal Consiglio nazionale nel settembre 2025. Su due punti centrali le Camere sono ora d'accordo: il lavoro giornaliero può collocarsi in un arco di 17 invece di 14 ore, e tra due giornate di lavoro devono esserci almeno 9 invece di 11 ore di riposo. Secondo Keystone-ATS, in casi urgenti il riposo dovrebbe poter essere anche interrotto contro compensazione. Ciò varrebbe per gli adulti che hanno convenuto il telelavoro con il datore di lavoro e stabiliscono da sé una parte considerevole del loro tempo di lavoro. La quantità di lavoro ammessa resta la stessa, per il personale d'ufficio quindi al massimo 45 ore alla settimana."
+    },
+    {
+     "h": "Dove le Camere sono ancora in disaccordo",
+     "p": "Il Consiglio nazionale voleva consentire senza autorizzazione fino a nove domeniche all'anno con al massimo cinque ore di lavoro ciascuna. Il Consiglio degli Stati l'ha stralciato, come compromesso tra flessibilità e protezione dei lavoratori; il promotore ha rinviato anche al referendum che incombe. Stralciato anche il diritto esplicito alla non reperibilità, perché secondo la maggioranza vale già oggi. È stata invece accolta una proposta individuale secondo cui il Codice delle obbligazioni dovrebbe ammettere eccezioni, per esempio per mantenere l'esercizio, per la sicurezza o in caso di eventi aziendali urgenti. Su queste divergenze deve ora decidere il Consiglio nazionale."
+    },
+    {
+     "h": "Cosa significherebbe nella quotidianità lavorativa",
+     "p": "Un esempio: una collaboratrice inizia alle 7, va a prendere i figli nel pomeriggio e continua a lavorare la sera. Oggi deve smettere al più tardi alle 21, perché l'arco di 14 ore include pause e lavoro straordinario. Con 17 ore sarebbe possibile di più, ma il lavoro dalle 23 è considerato secondo il diritto attuale di regola lavoro notturno soggetto ad autorizzazione. Se termina il lavoro alle 22.30, con 11 ore di riposo può ricominciare solo alle 9.30, con 9 ore già alle 7.30. Chi sfrutta l'intero arco dalle 6 alle 23 potrebbe iniziare il giorno dopo al più presto alle 8: archi di 17 ore giorno dopo giorno non saranno quindi possibili nemmeno in futuro."
+    },
+    {
+     "h": "Gli argomenti e il calendario",
+     "p": "I fautori, tra cui i partiti borghesi e l'Unione svizzera degli imprenditori, vedono un adeguamento alla prassi vissuta e una migliore conciliabilità tra lavoro e famiglia; la legge sul lavoro del 1964 sarebbe tagliata sulle aziende industriali. I partiti di sinistra e i sindacati mettono in guardia da più stress, una protezione della salute più debole e la pressione alla reperibilità permanente. L'Unione sindacale svizzera ha annunciato un referendum in caso di giornate lavorative eccessivamente lunghe e di un'ampia estensione del lavoro domenicale. Una data di entrata in vigore non c'è. Un oggetto a sé era la mozione 24.3779, che voleva esentare ampiamente dalle regole su durata del lavoro e del riposo i dipendenti con un salario annuo da CHF 120'000; il Consiglio degli Stati l'ha respinta lo stesso giorno, ed è quindi liquidata."
+    }
+   ],
+   "_src": "f097f8818428"
+  },
+  "sonntagsverkaeufe-staenderat-nein-zwoelf-sonntage-detailhandel": {
+   "title": "Aperture domenicali: il Consiglio degli Stati respinge dodici domeniche, restano quattro all'anno",
+   "seo_title": "Aperture domenicali in Svizzera: restano quattro all'anno",
+   "teaser": "Il progetto per fino a dodici domeniche di apertura dei negozi è tolto dal tavolo. Per i dettaglianti significa: orientare i piani d'impiego 2027 a quattro domeniche. Cosa vale per l'impiego del personale riguardo a consenso, supplemento e riposo compensativo.",
+   "summary": "Il 15 dicembre il Consiglio degli Stati, con 25 voti contro 19, non è entrato in materia per la seconda volta sul progetto per più aperture domenicali. È quindi definitivamente liquidato, e i cantoni possono continuare a designare al massimo quattro domeniche di vendita senza autorizzazione all'anno. Chi vi impiega personale ha bisogno del suo consenso e, in caso di lavoro domenicale temporaneo, deve un supplemento salariale del 50 per cento e un riposo compensativo.",
+   "takeaways": [
+    "Orientare i piani d'impiego e delle vacanze 2027 ad al massimo quattro domeniche di vendita senza autorizzazione e verificare le date presso il cantone o il comune.",
+    "Ottenere il consenso per ogni impiego domenicale preferibilmente per iscritto e archiviarlo.",
+    "Prima delle domeniche d'Avvento controllare che supplemento, giorno di riposo compensativo e limite dei sei giorni siano registrati correttamente nello strumento di pianificazione.",
+    "Contare gli impieghi per persona: dalla settima domenica dell'anno il lavoro non è più considerato temporaneo e valgono altre regole. CCL e contratto di lavoro possono andare oltre la legge."
+   ],
+   "sections": [
+    {
+     "h": "Il secondo no pone fine al progetto",
+     "p": "All'origine c'era l'iniziativa cantonale 23.325 del Cantone di Zurigo. Il progetto avrebbe lasciato ai cantoni la libertà di aprire senza autorizzazione alla vendita fino a dodici invece di quattro domeniche all'anno. In giugno il Consiglio degli Stati non era entrato in materia con 22 voti contro 21 e un'astensione, il 2 ottobre il Consiglio nazionale l'aveva mantenuto con 97 voti contro 95 e quattro astensioni. Con 25 voti contro 19 il Consiglio degli Stati ha ora detto di nuovo no, contro la maggioranza della sua commissione e contro il Consiglio federale, che aveva sostenuto l'istanza."
+    },
+    {
+     "h": "Gli argomenti delle due parti",
+     "p": "A favore dell'estensione parlavano secondo i fautori le mutate abitudini d'acquisto, il turismo degli acquisti all'estero e l'utilità per i centri turistici. Inoltre nessun cantone avrebbe dovuto partecipare. Gli oppositori hanno messo in primo piano la domenica come giorno di riposo comune. Temevano pressioni sulle regioni vicine e sui piccoli negozi, svantaggi per il personale di vendita e quasi nessuna cifra d'affari supplementare, perché gli acquisti si sarebbero solo distribuiti su più giorni. I sindacati avevano annunciato il referendum in caso di sì."
+    },
+    {
+     "h": "Cosa vale per l'impiego del personale nella domenica di vendita",
+     "p": "L'autorizzazione delle autorità non sostituisce il consenso dei collaboratori: senza consenso nessuno può essere impiegato la domenica (art. 19 cpv. 5 LL). In caso di lavoro domenicale temporaneo, quindi al massimo sei domeniche per anno civile, è obbligatorio un supplemento salariale del 50 per cento, anche con il salario mensile. Se l'impiego dura fino a cinque ore, va compensato entro quattro settimane con altrettanto tempo libero. Con più di cinque ore serve un giorno di riposo compensativo nella settimana precedente o successiva. Entro due settimane deve essere libera un'intera domenica, e chi lavora la domenica non può essere occupato per più di sei giorni consecutivi."
+    },
+    {
+     "h": "Un esempio e lo sguardo al 2027",
+     "p": "Una venditrice con un salario orario di CHF 28 lavora sette ore nella domenica d'Avvento. Al salario di base di CHF 196 si aggiungono CHF 98 di supplemento, e poiché l'impiego dura più di cinque ore riceve inoltre un giorno di riposo compensativo. Quali domeniche siano aperte lo stabiliscono i cantoni o i comuni, non il singolo negozio. Nella città di Zurigo il 20 dicembre è l'ultima domenica di vendita di quest'anno; per il 2027 sono indicati il 30 maggio, il 28 novembre nonché il 5 e il 19 dicembre. L'autorizzazione vale solo per il personale di vendita. Le regole speciali, per esempio per stazioni, aeroporti, shop delle stazioni di servizio o regioni turistiche, restano invariate."
+    }
+   ],
+   "_src": "2e06336b6153"
+  },
+  "lohnausweis-2027-wegleitung-naturalgeschenke": {
+   "title": "Certificato di salario 2027: per regali oltre CHF 600 conta ora solo l'eccedenza",
+   "seo_title": "Certificato di salario 2027: nuova regola per regali oltre CHF 600",
+   "teaser": "Il 14 dicembre l'Amministrazione delle contribuzioni ha pubblicato le istruzioni sul certificato di salario per il 2027. Per i regali in natura cade una trappola, ma solo per l'anno fiscale 2027. Per i certificati di salario che invii a gennaio vale ancora la regola più severa, e l'AVS calcola diversamente.",
+   "summary": "Il 14 dicembre 2026 l'Amministrazione federale delle contribuzioni ha pubblicato le istruzioni sul certificato di salario e le relative FAQ valide dal 1° gennaio 2027. Se i regali in natura usuali superano CHF 600 all'anno, va ora dichiarata nella cifra 2.3 solo la parte eccedente; finora era l'intero importo. I certificati di salario per il 2026 seguono ancora la vecchia regola. Le direttive AVS in caso di superamento considerano anche nel 2027 l'intero valore, sicché imposte e AVS divergono per i regali.",
+   "takeaways": [
+    "Per i certificati di salario 2026 inviati a gennaio applicare ancora le istruzioni 2026: se i regali in natura superano CHF 600, l'intero importo va nella cifra 2.3.",
+    "Adeguare da gennaio 2027 la componente salariale per i regali in natura e chiarire con il fornitore del software se le basi fiscale e AVS possono essere gestite separatamente.",
+    "La cosa più semplice resta stare sotto CHF 600 per persona e anno. A tal fine sommare compleanno, Natale e altre occasioni, anche se fanno regali reparti diversi.",
+    "Verificare il regolamento su regali o benefit: il denaro contante è sempre salario, i buoni sono considerati fiscalmente regali in natura."
+   ],
+   "sections": [
+    {
+     "h": "Cosa cambia nelle istruzioni",
+     "p": "Le istruzioni per la compilazione del certificato di salario escono ogni anno di nuovo in dicembre. Confrontando le versioni 2026 e 2027 salta all'occhio una modifica che può riguardare quasi ogni azienda: i regali in natura usuali per Natale, compleanno e occasioni simili restano come finora senza dichiarazione fino a CHF 600 per anno civile. Se il limite è superato, la versione 2026 esigeva l'intero importo nella cifra 2.3 (n. marg. 72). Dal 2027 va indicata solo la parte oltre CHF 600. Le FAQ lo confermano e chiariscono che più regali di un anno vengono sommati. I regali in denaro restano salario dal primo franco."
+    },
+    {
+     "h": "Un esempio: CHF 700 all'anno",
+     "p": "Una collaboratrice riceve per il compleanno un orologio da CHF 200 e a Natale un cesto regalo da CHF 500, insieme CHF 700. Nel certificato di salario 2026 figurano per questo CHF 700 nella cifra 2.3, nel certificato di salario 2027 sarebbero ancora CHF 100. Anche i buoni sono considerati regali in natura secondo le FAQ. La stessa logica valeva già finora per i biglietti d'ingresso a manifestazioni culturali e sportive e per agevolazioni su prodotti di terzi, per esempio assegni Reka: anche lì conta solo ciò che supera CHF 600 all'anno o, per le agevolazioni, il 20 per cento per prestazione. Per i biglietti d'ingresso la nuova versione precisa che i CHF 600 si intendono complessivamente all'anno."
+    },
+    {
+     "h": "Attenzione all'AVS: lì conta l'intero valore",
+     "p": "Per le assicurazioni sociali non vale il certificato di salario, ma le direttive sul salario determinante (DSD). Anche queste lasciano esenti da contributi i regali in natura fino a CHF 600 all'anno, fondandosi sull'art. 8 lett. c OAVS. Se però le liberalità per un'occasione particolare superano la misura stabilita, è soggetto a contribuzione l'intero valore. Così figura anche nella versione aggiornata al 1° gennaio 2027. Lì è stata armonizzata solo la regola sulle agevolazioni su prestazioni di terzi (n. marg. 2071), per eliminare un'interpretazione divergente tra AVS e imposte. Nell'esempio sopra nel 2027 andrebbero quindi registrati fiscalmente CHF 100, per l'AVS invece CHF 700; l'AVS si basa sui costi del datore di lavoro. Chi ha simili casi ne chiarisce al meglio il trattamento con la cassa di compensazione."
+    },
+    {
+     "h": "Cosa resta uguale",
+     "p": "Le altre aliquote molto utilizzate sono invariate nella versione 2027. La quota privata per l'auto aziendale è dello 0,9 per cento del prezzo d'acquisto al mese, almeno CHF 150, e l'aliquota chilometrica di 75 centesimi. I Lunch-Check vengono dichiarati fino a CHF 180 al mese con la casella G, e per i pasti principali valgono ancora al massimo CHF 35 su giustificativo o CHF 30 forfettari. Il regolamento spese tipo della Conferenza svizzera delle imposte reca ora la dicitura «aggiornato al 1° gennaio 2027», ma si basa ancora sul modello del 1° febbraio 2024. Istruzioni e FAQ sono disponibili sulla pagina dell'Amministrazione delle contribuzioni; i numeri marginali modificati sono contrassegnati nelle istruzioni con una barra nera a margine."
+    }
+   ],
+   "_src": "9ead5cc58e57"
+  },
+  "zuwanderungsabgabe-arbeitgeber-nationalrat-schutzklausel-eu-paket": {
+   "title": "Tassa sull'immigrazione per i datori di lavoro: il Consiglio nazionale respinge CHF 4'000 per lavoratore UE",
+   "seo_title": "Tassa sull'immigrazione per i datori di lavoro: no del Nazionale",
+   "teaser": "Il Consiglio degli Stati vuole imporre alle aziende, in caso di forte immigrazione, una tassa sui lavoratori stranieri; il Consiglio nazionale l'ha stralciata nella notte sul 15 dicembre. Cosa era previsto, chi toccherebbe e perché il tema non è tolto dal tavolo per la pianificazione del personale.",
+   "summary": "Nella notte su martedì il Consiglio nazionale ha approvato le nuove regole sulla libera circolazione delle persone nel pacchetto Svizzera-UE, respingendo la tassa sull'immigrazione decisa dal Consiglio degli Stati. Questa sarebbe costata ai datori di lavoro almeno CHF 4'000 all'anno per lavoratore straniero, ma solo se il Consiglio federale invoca la clausola di salvaguardia. Anche sul soggiorno permanente e sull'estratto del casellario giudiziale il Consiglio nazionale ha deciso in modo meno severo. Il progetto torna al Consiglio degli Stati; non è in vigore nulla.",
+   "takeaways": [
+    "Al momento non c'è necessità d'intervento: il reclutamento da UE e AELS prosegue secondo le regole vigenti, una tassa non c'è.",
+    "Le aziende con un'elevata quota di personale UE o frontalieri possono quantificare grosso modo il rischio di costi: con 50 dipendenti interessati sarebbero secondo il modello del Consiglio degli Stati almeno CHF 200'000 all'anno. Chi sarebbe esattamente toccato è ancora aperto.",
+    "Seguire la decisione del Consiglio degli Stati nell'appianamento delle divergenze e far valere le istanze tramite l'associazione di categoria o dei datori di lavoro.",
+    "Indipendentemente dall'esito conviene sfruttare sistematicamente il potenziale indigeno, per esempio con gradi d'occupazione più alti, collaboratori anziani e formazione propria."
+   ],
+   "sections": [
+    {
+     "h": "Che cosa ha deciso il Consiglio nazionale",
+     "p": "Dopo un lungo dibattito, nella notte sul 15 dicembre il Consiglio nazionale ha approvato nettamente le regole sulla libera circolazione delle persone nel pacchetto Svizzera-UE, ma su diversi punti in modo diverso dal Consiglio degli Stati. Ha respinto la tassa sull'immigrazione. Sulla clausola di salvaguardia, con cui la Svizzera potrebbe adottare misure proprie in caso di gravi problemi economici o sociali dovuti a una forte immigrazione dall'UE, vuole lasciare più margine al Consiglio federale: questo dovrebbe invocarla solo «di regola» e potervi rinunciare con motivazione. Il Consiglio degli Stati aveva deciso un obbligo più severo."
+    },
+    {
+     "h": "Come funzionerebbe la tassa",
+     "p": "Secondo la decisione del Consiglio degli Stati del 29 settembre la tassa entrerebbe in gioco solo se viene invocata la clausola di salvaguardia. Per i dipendenti verrebbe riscossa presso il datore di lavoro, almeno CHF 4'000 all'anno per persona. Per i familiari adulti ricongiunti sarebbero almeno CHF 2'000 all'anno. Dopo un'attivazione sarebbero toccati anche i lavoratori di Stati terzi, e il gettito tornerebbe alla popolazione. A far scattare l'esame della clausola di salvaguardia sono quattro grandezze: l'immigrazione netta dall'UE, i nuovi frontalieri, l'aumento della disoccupazione e la quota di aiuto sociale."
+    },
+    {
+     "h": "Gli argomenti delle due parti",
+     "p": "I fautori al Consiglio degli Stati vedono nella tassa un incentivo a sfruttare prima il potenziale di forza lavoro indigeno e si attendono che immigrino soprattutto persone ad alto valore aggiunto. Al Consiglio nazionale l'ha sostenuta tra gli altri un rappresentante del Centro. Gli oppositori, per esempio del PS, la ritengono antisociale e costosa. Il Consiglio federale ha messo in guardia da ostacoli giuridici e burocratici e dal fatto che l'importo giusto sarebbe difficile da stabilire; si esprime, semmai, per una tassa unica invece che ricorrente. L'UDC ha criticato le decisioni sull'immigrazione nel complesso come troppo poco severe."
+    },
+    {
+     "h": "Soggiorno permanente, casellario giudiziale e il calendario",
+     "p": "Il Consiglio degli Stati vuole escludere disoccupati e beneficiari dell'aiuto sociale dalla domanda del nuovo diritto di soggiorno permanente, il Consiglio nazionale vuole far esaminare ogni domanda singolarmente. Secondo la volontà del Consiglio nazionale le cittadine e i cittadini UE dovrebbero presentare un estratto del casellario giudiziale solo se ci sono indizi di una minaccia; il Consiglio degli Stati lo esige in generale. Segue ora l'appianamento delle divergenze al Consiglio degli Stati. Secondo la SRF il pacchetto non sarà più adottato in questa sessione invernale, e una votazione popolare è da attendersi al più presto nel 2028."
+    }
+   ],
+   "_src": "3cd58aadcf11"
   }
  },
  "termine": {
