@@ -10,6 +10,36 @@ X-WR-CALDESC:Inkrafttreten\, Fristen und Termine für HR in der Schweiz. Oh
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:a-abstimmung-ahv-mwst-29-november@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:13th AHV pension: on Sunday voters decide on the financing
+DESCRIPTION:On 29 November\, voters will decide on 0.4 percentage points mo
+ re VAT for the AHV (old-age and survivors' insurance). The polls show a cl
+ ose race. What the proposal means for employers and payroll\, and what it 
+ does not.\n\nhttps://hr-radar.ch/artikel/abstimmung-ahv-mwst-29-november.h
+ tml
+URL:https://hr-radar.ch/artikel/abstimmung-ahv-mwst-29-november.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-argv2-32c@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Start-ups: new exemptions from working and rest time rules from 1 D
+ ecember 2026
+DESCRIPTION:With a revision of Ordinance 2 to the Employment Act (ArGV 2)\,
+  the Federal Council has implemented parliamentary initiative 16.442. Exem
+ ptions from the general rules on working and rest time only apply if all t
+ he following are met: specific skills\, a high degree of autonomy\, an equ
+ ity stake through an employee participation plan and work on specific\, ti
+ me-limited projects.\n\nhttps://hr-radar.ch/artikel/argv2-32c.html
+URL:https://hr-radar.ch/artikel/argv2-32c.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-eu-plattformrichtlinie-2-dezember-2026@hr-radar.ch
 DTSTAMP:20261224T060000Z
 DTSTART;VALUE=DATE:20261202
@@ -77,6 +107,35 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-ahv-renten-2027@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:AHV/IV pensions rise by around 1.59%\, contribution rate stays at 1
+ 0.6%
+DESCRIPTION:The Federal Council is increasing pensions from 1 January 2027:
+  the minimum pension rises to CHF 1\,280 and the maximum pension to CHF 2\
+ ,560 a month. The AHV/IV/EO contribution rate remains at 10.6% (5.3% each 
+ for employers and employees). The 13th AHV pension will be paid for the fi
+ rst time in December 2026.\n\nhttps://hr-radar.ch/artikel/ahv-renten-2027.
+ html
+URL:https://hr-radar.ch/artikel/ahv-renten-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-bvg-mindestzins@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:BVG minimum interest rate rises to 2%
+DESCRIPTION:The Federal Council is raising the minimum interest rate in man
+ datory occupational pensions (BVG) from 1.25% to 2% from January 2027. It 
+ is thus going beyond the BVG Commission's recommendation of 1.75%.\n\nhttp
+ s://hr-radar.ch/artikel/bvg-mindestzins.html
+URL:https://hr-radar.ch/artikel/bvg-mindestzins.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-unternehmensabgabe-radio-tv-2027-schwelle@hr-radar.ch
 DTSTAMP:20261224T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -90,6 +149,22 @@ DESCRIPTION:From 1 January 2027\, companies with less than 1.2 million fran
  7-schwelle.html
 URL:https://hr-radar.ch/artikel/unternehmensabgabe-radio-tv-2027-schwelle.h
  tml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-mindestloehne-2027@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Cantonal minimum wages 2027
+DESCRIPTION:Geneva: CHF 24.73 per hour. Basel-Stadt: CHF 22.50 (previously 
+ 22.20)\; the minimum wage must be reached every month\, and a 13th month's
+  salary does not compensate. Neuchâtel: CHF 21.52 (previously 21.35). Jur
+ a: CHF 21.40 (unchanged). Ticino: CHF 20.50 to 21.00 depending on the sect
+ or. City of Lucerne: CHF 23.00 (previously 22.75). In Valais\, the minimum
+  wage initiative was rejected on 29 November 2026.\n\nhttps://hr-radar.ch/
+ artikel/mindestloehne-2027.html
+URL:https://hr-radar.ch/artikel/mindestloehne-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -112,6 +187,23 @@ SUMMARY:Corporate radio/TV levy: turnover threshold rises to CHF 1.2 millio
  n
 DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-grenzgaenger-frankreich@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Cross-border commuters from France: home-office days and pay data b
+ ecome reportable
+DESCRIPTION:From 2027\, employers will report home-office days and pay data
+  for employees resident in France to the cantonal tax authorities\; the au
+ tomatic exchange of pay data with France starts on 1 January 2027. The key
+  thresholds are 40% of working time for tax and 49.9% for social security.
+  The first transmission for 2026 takes place at the beginning of 2027\, an
+ d by 28 February 2027 in the canton of Vaud.\n\nhttps://hr-radar.ch/artike
+ l/grenzgaenger-frankreich.html
+URL:https://hr-radar.ch/artikel/grenzgaenger-frankreich.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -179,6 +271,21 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-stellenmeldepflicht-2027@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Job registration requirement 2027: now including retail
+DESCRIPTION:According to the provisional list\, around 14.7% of people in e
+ mployment will work in occupations subject to the job registration require
+ ment in 2027 (2026: 10.8%). New additions include retail\, security staff\
+ , bartenders\, strategic planning specialists and directing and production
+ . On 2 December 2026\, the EAER confirmed the list unchanged (see follow-u
+ p article).\n\nhttps://hr-radar.ch/artikel/stellenmeldepflicht-2027.html
+URL:https://hr-radar.ch/artikel/stellenmeldepflicht-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-rechtsaenderungen-2027-unternehmen-1-januar-ueberblick@hr-radar.ch
 DTSTAMP:20261224T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -235,6 +342,21 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-bvg-grenzbetraege@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New BVG threshold amounts and pillar 3a maximums from 2027
+DESCRIPTION:With the pension increase\, the BVG values rise: entry threshol
+ d CHF 23\,040\, coordination deduction CHF 26\,880\, upper threshold CHF 9
+ 2\,160\, maximum coordinated salary CHF 65\,280\, minimum coordinated sala
+ ry CHF 3\,840. The maximum pillar 3a deduction is CHF 7\,373 with a pensio
+ n fund and CHF 36\,864 without.\n\nhttps://hr-radar.ch/artikel/bvg-grenzbe
+ traege.html
+URL:https://hr-radar.ch/artikel/bvg-grenzbetraege.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-0f35015ed096e83e@hr-radar.ch
 DTSTAMP:20261224T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -283,6 +405,19 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-patentrecht-2027@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New patent law from 1 January 2027: every application gets a search
+DESCRIPTION:From January\, the IPI will examine the state of the art for ev
+ ery patent application\, and on request carry out a full examination to in
+ ternational standards. What SMEs and inventors should know before the cut-
+ off date.\n\nhttps://hr-radar.ch/artikel/patentrecht-2027.html
+URL:https://hr-radar.ch/artikel/patentrecht-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a-lohnausweis-2027-wegleitung-naturalgeschenke@hr-radar.ch
 DTSTAMP:20261224T060000Z
 DTSTART;VALUE=DATE:20270101
@@ -297,6 +432,24 @@ DESCRIPTION:On 14 December\, the tax administration published the guidance
  html
 URL:https://hr-radar.ch/artikel/lohnausweis-2027-wegleitung-naturalgeschenk
  e.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-kurzarbeit-2027@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Short-time work: flexitime tolerance ends\, extended benefit period
+  expires
+DESCRIPTION:From 2027\, the tolerance of 20 hours of positive flexitime bal
+ ance no longer applies\; positive balances must be reduced before benefits
+  are drawn. The maximum benefit period extended to 24 months applies until
+  31 January 2027\; from 1 February to 31 July 2027\, a maximum of 18 month
+ s applies under the Federal Council's decision of 18 December 2026. From 2
+ 028\, a higher employer share of the waiting period (3 days instead of 1) 
+ is planned\; the consultation will follow in spring 2027.\n\nhttps://hr-ra
+ dar.ch/artikel/kurzarbeit-2027.html
+URL:https://hr-radar.ch/artikel/kurzarbeit-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -373,6 +526,21 @@ DESCRIPTION:On 1 January 2027 the first reporting deadline expires for comp
   agreements or foreign parent companies\, the pitfalls lie in the detail.\
  n\nhttps://hr-radar.ch/artikel/transparenzregister-konzernstrukturen.html
 URL:https://hr-radar.ch/artikel/transparenzregister-konzernstrukturen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-transparenzregister-fristen-2027@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Transparency register: for many companies limited by shares\, the r
+ eporting deadline expires on 1 January 2027
+DESCRIPTION:The new Transparency Act has applied since 1 October 2026. Exis
+ ting companies must report their beneficial owners in stages until April 2
+ 027\, and a company limited by shares subject to an ordinary audit in just
+  five weeks.\n\nhttps://hr-radar.ch/artikel/transparenzregister-fristen-20
+ 27.html
+URL:https://hr-radar.ch/artikel/transparenzregister-fristen-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -473,6 +641,21 @@ DESCRIPTION:A month before the deadline\, the hurdle for machinery exporter
  maschinenverordnung-2027-mra-einigung-schweizer-zertifikate.html
 URL:https://hr-radar.ch/artikel/maschinenverordnung-2027-mra-einigung-schwe
  izer-zertifikate.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-maschinenverordnung-mra-2027@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:New EU Machinery Regulation from 20 January 2027: Swiss certificate
+ s may no longer be enough
+DESCRIPTION:In eight weeks\, the new Machinery Regulation will apply in the
+  EU. Because Brussels is not updating the Mutual Recognition Agreement\, S
+ wiss exporters face additional certification and the need for a representa
+ tive in the EU.\n\nhttps://hr-radar.ch/artikel/maschinenverordnung-mra-202
+ 7.html
+URL:https://hr-radar.ch/artikel/maschinenverordnung-mra-2027.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -595,6 +778,21 @@ URL:https://hr-radar.ch/aenderungen.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-bvv-anpassungen@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Pillar 3a: more flexibility on beneficiaries from 1 June 2027
+DESCRIPTION:The Federal Council has amended the BVV 3 ordinance and several
+  occupational pension (BVG) ordinances. From June 2027\, insured persons c
+ an designate the beneficiaries of their pillar 3a benefits more flexibly. 
+ The BVV 2 ordinance is being coordinated with the 13th AHV retirement pens
+ ion\, and pension funds will gain access to short-term liquidity for excha
+ nge rate risks.\n\nhttps://hr-radar.ch/artikel/bvv-anpassungen.html
+URL:https://hr-radar.ch/artikel/bvv-anpassungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-cfa9ab4dd2ee16f0@hr-radar.ch
 DTSTAMP:20261224T060000Z
 DTSTART;VALUE=DATE:20270701
@@ -602,6 +800,23 @@ DTEND;VALUE=DATE:20270702
 SUMMARY:Harmonisation of EO benefits for parents
 DESCRIPTION:https://hr-radar.ch/aenderungen.html
 URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-eo-angleichung@hr-radar.ch
+DTSTAMP:20261224T060000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Loss of earnings (EO) benefits for parents to be aligned from 1 Jul
+ y 2027
+DESCRIPTION:Parliament has adopted a revision of the Loss of Earnings Compe
+ nsation Act that harmonises benefits for the various groups of beneficiari
+ es. Mothers\, fathers\, the mother's wife\, adoptive parents and parents o
+ f children with serious health impairments will now also receive ancillary
+  EO benefits such as child and business allowances\, which until now were 
+ only paid to people doing military or civilian service.\n\nhttps://hr-rada
+ r.ch/artikel/eo-angleichung.html
+URL:https://hr-radar.ch/artikel/eo-angleichung.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
