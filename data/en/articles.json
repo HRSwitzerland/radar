@@ -4861,6 +4861,68 @@
     "Submit planned recruitment from third countries for early 2027 to the cantonal migration office in good time."
    ],
    "_src": "fd4b56b4ae04"
+  },
+  "4a-506-2026-mittagszulage-spesen-lmv-substanziierung": {
+   "title": "FSC 4A_506/2026: Lunch allowance on building sites – anyone claiming back expenses must prove each day",
+   "seo_title": "FSC 4A_506/2026: Lunch allowance, prove expenses per day",
+   "teaser": "After leaving his job, a construction worker claimed almost CHF 6,000 in unpaid lunch allowances. He failed because he did not set out, for each working day, why the allowance was due. The Federal Supreme Court let the Zurich ruling stand.",
+   "summary": "In judgment 4A_506/2026 of 2 November 2026, the Federal Supreme Court declined to hear a construction worker's civil appeal and dismissed his constitutional complaint. The Zurich courts were entitled to require him to assert the conditions for the lunch allowance under the National Framework Agreement for the construction industry (LMV) for each individual day, or at least for clearly defined series of days. Flat monthly amounts with a reference to payslips and work reports were not enough. The Federal Supreme Court saw no legal question of fundamental importance.",
+   "sections": [
+    {
+     "h": "The case: lunch allowances over six years",
+     "p": "The man worked full-time from February 2018 to March 2024 as a construction worker for a building company whose employment relationships were subject to the National Framework Agreement for the main construction industry (LMV). Under his contract he was entitled to a lunch allowance of CHF 16 per full working day, until the end of 2020 alternatively CHF 0.80 per working hour, provided the building site qualified. Under Art. 60 para. 2 LMV and two decisions of the joint enforcement commission, the allowance is only owed if the company offers no meals or employees cannot return home or to their place of employment at lunchtime. The latter applies if the journey there and back takes more than half an hour with a one-hour lunch break. In February 2025 the man sued at the Andelfingen employment court for CHF 9,296 in allowances allegedly underpaid in the years 2019 to 2024."
+    },
+    {
+     "h": "Why the claim failed",
+     "p": "The employment court dismissed the claim because it was not sufficiently substantiated, even though it had given the man a deadline to improve it. Before the Zurich High Court (Obergericht) he claimed only CHF 5,968 because part of the claim was time-barred, but without success. The High Court held that the conditions must be met for each day individually: no meals offered, length of the lunch break, travel time from the building site. Because the man had worked on different sites with different travel times, he should at least have stated which facts applied to which series of days. Amounts calculated per month and a general reference to attachments were not sufficient."
+    },
+    {
+     "h": "What the Federal Supreme Court says",
+     "p": "As the amount in dispute was below CHF 15,000, a civil appeal was only possible if a legal question of fundamental importance arose. According to the Federal Supreme Court, the question of how precisely a large number of similar claims must be broken down only concerns the application of known principles to an individual case. It declined to hear the constitutional complaint in part for lack of reasoning and dismissed the rest. Requiring a day-by-day or series-by-series presentation was neither arbitrary nor excessively formalistic; it is precisely what makes the examination possible. The requirements follow from the conditions of the provision and from what the other party disputes. The court costs of CHF 1,000 are borne by the employee."
+    },
+    {
+     "h": "What this means for employers",
+     "p": "The judgment is no licence to withhold allowances: anyone who sets out the conditions properly can claim them even years later, provided they are not time-barred. It does, however, show how much expense and allowance claims depend on documentation. Employees must substantiate their claim; employers who record the place of work, meal options and break arrangements each day can check a claim quickly and dispute it in a targeted way. If this information is missing on both sides, the burden of proof often decides. For businesses with changing places of work, for example in construction, installation or field service, a clear rule on which assignments trigger an allowance and how this is recorded is therefore worthwhile."
+    }
+   ],
+   "takeaways": [
+    "For allowances that depend on the place of work or travel time, record each day where the work was done and whether meals were available; this makes later claims verifiable.",
+    "Show lunch allowances and other expenses separately and clearly on the payslip (Art. 327a CO; if a CLA applies, its rules).",
+    "If a claim is only stated as a lump sum, dispute specifically in court which days or sites are contested; this determines how precisely the other side must substantiate.",
+    "Claims arising from the employment relationship become time-barred after five years (Art. 128 no. 3 CO); keep records for at least that long."
+   ],
+   "_src": "2763f384bc71"
+  },
+  "9c-403-2025-verrechnungssteuer-verzugszins-meldeverfahren-konzern": {
+   "title": "FSC 9C_403/2025: Withholding tax – full default interest if the parent holds its stake only indirectly",
+   "seo_title": "FSC 9C_403/2025: Default interest on withholding tax in groups",
+   "teaser": "A group company in the canton of Vaud must pay over CHF 17 million in default interest on withholding tax, even though its US parent can reclaim 20 percentage points of the tax. The notification procedure would have required a direct shareholding.",
+   "summary": "In judgment 9C_403/2025 of 1 December 2026, the Federal Supreme Court dismissed the appeal of a Swiss group company. On hidden profit distributions from the years 2012 to 2019, it owes default interest on the full withholding tax of 35 per cent, not just on the residual 15 per cent that is retained permanently under the treaty with the United States. It would only have been exempt from interest if the conditions for the notification procedure had been met; however, the ordinance requires a direct shareholding by the foreign parent, and according to the Federal Supreme Court this rule complies with the law.",
+   "sections": [
+    {
+     "h": "The case: interest on group loans treated as a profit distribution",
+     "p": "The company, based in the canton of Vaud, belongs to a group whose listed parent company is based in the United States and indirectly holds 100 per cent of it. In two restructurings it received group loans totalling around CHF 733 million. The Vaud tax administration recognised the interest paid on these loans only in part and treated the rest as a hidden profit distribution. The 35 per cent withholding tax on these non-cash benefits for the years 2012 to 2019, totalling CHF 71,541,763.80, was undisputed and was paid in October 2021. The Federal Tax Administration (ESTV) then invoiced default interest totalling CHF 17,398,175.85."
+    },
+    {
+     "h": "The dispute: interest on 35 or on 15 per cent?",
+     "p": "Under the Switzerland–United States double taxation agreement, the US parent can reclaim 20 of the 35 percentage points. The company therefore wanted to pay interest only on the residual 15 per cent, around CHF 7.46 million. It relied on Art. 16 para. 2bis of the Withholding Tax Act (VStG), in force since February 2017: no default interest is owed if the substantive conditions for the notification procedure are met. Under the notification procedure, the tax is not paid and refunded; instead, the payment is merely reported. However, the ordinance on the treaty with the United States only allows it if the foreign company directly holds at least 10 per cent of the voting rights. The company argued that Art. 20 para. 2 VStG directly requires the notification procedure within groups and takes precedence over the narrower ordinance."
+    },
+    {
+     "h": "What the Federal Supreme Court decided",
+     "p": "The Federal Supreme Court did not agree. The second sentence of Art. 20 para. 2 VStG does oblige the Federal Council to allow the notification procedure in domestic and cross-border group relationships, but it does not define what a group relationship is. The Federal Council therefore has considerable discretion regarding the shareholding threshold and whether the holding must be direct or indirect. It lowered the threshold to 10 per cent for new applications from 2023 but kept the requirement of a direct holding; in doing so it did not exceed its remit. As the substantive conditions were not met, the question of whether Art. 16 para. 2bis VStG can still be invoked after the tax has been paid was left open; the Federal Supreme Court did, however, express doubts about this. The court costs amount to CHF 35,000."
+    },
+    {
+     "h": "What this means for companies",
+     "p": "The judgment is not only relevant to large groups. Hidden profit distributions also occur in SMEs, for example with excessive interest on shareholder loans, too little interest on loans to shareholders or excessive payments to related parties. If such items are reassessed years later in a tax audit, default interest runs from 30 days after the payment fell due, without a reminder, on the full tax. The notification procedure only protects against this if its conditions are met, and the ordinance on the treaty with the United States requires a direct holding. For group structures with intermediate companies, it is therefore worth clarifying relief in advance."
+    }
+   ],
+   "takeaways": [
+    "Regularly check that intra-group interest rates and payments to shareholders and related parties are at arm's length; a later reassessment as a hidden profit distribution triggers withholding tax and default interest (Art. 16 para. 2 VStG).",
+    "For foreign parent companies, check whether the holding is direct or only via intermediate companies; access to the notification procedure may depend on it.",
+    "Where possible, obtain a ruling from the ESTV or approval of the notification procedure before the distribution; anyone who pays afterwards and reclaims bears the interest risk.",
+    "If tax corrections are pending, clarify early with the ESTV how the tax will be settled: interest continues to run until payment."
+   ],
+   "_src": "4732edf8fdc5"
   }
  },
  "termine": {

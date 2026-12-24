@@ -4883,6 +4883,68 @@
     }
    ],
    "_src": "4957597e6554"
+  },
+  "4a-506-2026-mittagszulage-spesen-lmv-substanziierung": {
+   "title": "TF 4A_506/2026 : indemnité de repas sur les chantiers – qui réclame des frais doit les prouver jour par jour",
+   "seo_title": "TF 4A_506/2026 : indemnité de repas, frais à prouver par jour",
+   "teaser": "Un ouvrier du bâtiment réclamait après son départ près de CHF 6'000 d'indemnités de repas impayées. Il a échoué faute d'avoir exposé, pour chaque jour de travail, pourquoi l'indemnité lui était due. Le Tribunal fédéral a laissé intact le jugement zurichois.",
+   "summary": "Par arrêt 4A_506/2026 du 2 novembre 2026, le Tribunal fédéral n'est pas entré en matière sur le recours en matière civile d'un ouvrier du bâtiment et a rejeté son recours constitutionnel. Les tribunaux zurichois pouvaient exiger qu'il allègue les conditions de l'indemnité de repas prévue par la Convention nationale (CN) pour chaque jour, ou au moins pour des séries de jours clairement délimitées. Des montants mensuels forfaitaires avec un renvoi aux décomptes de salaire et aux rapports de travail ne suffisaient pas. Le Tribunal fédéral n'a vu aucune question juridique de principe.",
+   "sections": [
+    {
+     "h": "Les faits : des indemnités de repas sur six ans",
+     "p": "L'homme a travaillé à plein temps de février 2018 à mars 2024 comme ouvrier du bâtiment dans une entreprise de construction dont les rapports de travail étaient soumis à la Convention nationale du secteur principal de la construction (CN). Selon son contrat, il avait droit à une indemnité de repas de CHF 16 par journée complète de travail, jusqu'à fin 2020 alternativement de CHF 0.80 par heure de travail, pour autant que le chantier y donne droit. Selon l'art. 60 al. 2 CN et deux décisions de la commission paritaire d'application, l'indemnité n'est due que si l'entreprise n'offre pas de possibilité de repas ou si les travailleurs ne peuvent pas rentrer à midi chez eux ou au lieu d'engagement. C'est le cas lorsque l'aller et le retour durent plus d'une demi-heure pour une pause de midi d'une heure. En février 2025, l'homme a ouvert action devant le tribunal du travail d'Andelfingen pour CHF 9'296 d'indemnités prétendument trop peu payées pour les années 2019 à 2024."
+    },
+    {
+     "h": "Pourquoi l'action a échoué",
+     "p": "Le tribunal du travail a rejeté l'action parce que la prétention n'était pas suffisamment motivée, bien qu'il ait donné à l'homme un délai pour compléter. Devant le Tribunal cantonal (Obergericht) de Zurich, il ne réclamait plus que CHF 5'968 en raison de la prescription d'une partie, mais sans succès. L'Obergericht a retenu que les conditions doivent être réunies pour chaque jour séparément : pas d'offre de repas, durée de la pause de midi, temps de trajet depuis le chantier. Comme l'homme avait travaillé sur différents chantiers avec des temps de trajet différents, il aurait dû au moins indiquer pour quelles séries de jours quels faits s'appliquaient. Des montants chiffrés par mois et un renvoi général aux annexes ne suffisaient pas."
+    },
+    {
+     "h": "Ce que dit le Tribunal fédéral",
+     "p": "Comme la valeur litigieuse était inférieure à CHF 15'000, le recours en matière civile n'était possible qu'en présence d'une question juridique de principe. Selon le Tribunal fédéral, la question de savoir avec quelle précision une multitude de prétentions semblables doit être détaillée ne concerne que l'application de principes connus à un cas d'espèce. Il n'est entré que partiellement en matière sur le recours constitutionnel, faute de motivation, et l'a rejeté pour le reste. Exiger une présentation jour par jour ou par séries n'est ni arbitraire ni d'un formalisme excessif ; c'est précisément elle qui rend l'examen possible. Les exigences découlent des conditions de la norme et de ce que la partie adverse conteste. Les frais judiciaires de CHF 1'000 sont à la charge du travailleur."
+    },
+    {
+     "h": "Mise en perspective pour les employeurs",
+     "p": "L'arrêt n'autorise pas à ne pas payer les indemnités : qui expose correctement les conditions peut les réclamer même des années plus tard, pour autant qu'elles ne soient pas prescrites. Il montre toutefois à quel point les prétentions en matière de frais et d'indemnités dépendent de la documentation. Les travailleurs doivent motiver leur prétention ; les employeurs qui enregistrent par jour le lieu d'intervention, l'offre de repas et la réglementation des pauses peuvent examiner une prétention rapidement et la contester de manière ciblée. Si ces informations manquent des deux côtés, c'est souvent le fardeau de la preuve qui décide. Pour les entreprises avec des lieux d'intervention changeants, par exemple dans la construction, le montage ou le service après-vente, une règle claire sur les interventions qui donnent droit à une indemnité et sur la manière de les consigner en vaut donc la peine."
+    }
+   ],
+   "takeaways": [
+    "Pour les indemnités qui dépendent du lieu d'intervention ou du temps de trajet, consigne par jour où le travail a été effectué et s'il existait une possibilité de repas ; cela permet de vérifier les prétentions ultérieures.",
+    "Sur le décompte de salaire, indique les indemnités de repas et les autres frais séparément et de manière compréhensible (art. 327a CO, en cas d'assujettissement à une CCT les règles de la CCT).",
+    "Si une prétention n'est chiffrée que de manière forfaitaire, conteste concrètement dans le procès quels jours ou chantiers sont litigieux ; cela détermine avec quelle précision la partie adverse doit motiver.",
+    "Les créances découlant des rapports de travail se prescrivent par cinq ans (art. 128 ch. 3 CO) ; conserve les justificatifs au moins aussi longtemps."
+   ],
+   "_src": "2763f384bc71"
+  },
+  "9c-403-2025-verrechnungssteuer-verzugszins-meldeverfahren-konzern": {
+   "title": "TF 9C_403/2025 : impôt anticipé – intérêts moratoires complets si la mère n'est détenue qu'indirectement",
+   "seo_title": "TF 9C_403/2025 : intérêt moratoire, impôt anticipé en groupe",
+   "teaser": "Une société de groupe vaudoise doit payer plus de CHF 17 millions d'intérêts moratoires sur l'impôt anticipé, bien que sa mère américaine puisse récupérer 20 points de pourcentage de l'impôt. La procédure de déclaration aurait supposé une participation directe.",
+   "summary": "Par arrêt 9C_403/2025 du 1er décembre 2026, le Tribunal fédéral a rejeté le recours d'une société suisse d'un groupe. Sur des distributions dissimulées de bénéfice des années 2012 à 2019, elle doit un intérêt moratoire sur la totalité de l'impôt anticipé de 35 %, et pas seulement sur l'impôt résiduel de 15 % qui reste définitivement acquis selon la convention avec les États-Unis. Elle n'aurait été exonérée d'intérêts que si les conditions de la procédure de déclaration avaient été remplies ; or l'ordonnance exige une participation directe de la mère étrangère, et cette règle est conforme à la loi selon le Tribunal fédéral.",
+   "sections": [
+    {
+     "h": "Les faits : des intérêts sur prêts de groupe requalifiés en distribution de bénéfice",
+     "p": "La société, dont le siège est dans le canton de Vaud, fait partie d'un groupe dont la société faîtière cotée en bourse a son siège aux États-Unis et la détient indirectement à 100 %. Lors de deux restructurations, elle a reçu des prêts de groupe d'un total d'environ CHF 733 millions. L'administration fiscale vaudoise n'a admis qu'en partie les intérêts passifs payés sur ces prêts et a repris le reste comme distribution dissimulée de bénéfice. L'impôt anticipé de 35 % sur ces prestations appréciables en argent des années 2012 à 2019, au total CHF 71'541'763.80, n'était pas contesté et a été payé en octobre 2021. L'Administration fédérale des contributions (AFC) a ensuite facturé des intérêts moratoires de CHF 17'398'175.85 au total."
+    },
+    {
+     "h": "Le litige : intérêt sur 35 % ou sur 15 % ?",
+     "p": "Selon la convention de double imposition Suisse–États-Unis, la société faîtière américaine peut récupérer 20 des 35 points de pourcentage. La société entendait donc ne payer l'intérêt que sur l'impôt résiduel de 15 %, soit environ CHF 7,46 millions. Elle se fondait sur l'art. 16 al. 2bis LIA, en vigueur depuis février 2017 : aucun intérêt moratoire n'est dû lorsque les conditions matérielles de la procédure de déclaration sont remplies. Dans la procédure de déclaration, l'impôt n'est pas payé puis remboursé, la prestation est seulement déclarée. L'ordonnance relative à la convention avec les États-Unis ne l'admet toutefois que si la société étrangère détient directement au moins 10 % des droits de vote. La société faisait valoir que l'art. 20 al. 2 LIA impose directement la procédure de déclaration dans les groupes et prime l'ordonnance plus restrictive."
+    },
+    {
+     "h": "Ce que le Tribunal fédéral a décidé",
+     "p": "Le Tribunal fédéral ne l'a pas suivie. L'art. 20 al. 2, 2e phrase, LIA oblige certes le Conseil fédéral à admettre la procédure de déclaration dans les rapports de groupe nationaux et transfrontaliers, mais ne définit pas ce qu'est un rapport de groupe. Le Conseil fédéral dispose donc d'une marge de manœuvre considérable quant au taux de participation et à la question de savoir si la participation doit être directe ou indirecte. Il a abaissé le taux à 10 % pour les nouvelles demandes dès 2023, mais a maintenu l'exigence de la participation directe ; il n'a ainsi pas dépassé son cadre. Comme les conditions matérielles faisaient défaut, la question de savoir si l'on peut encore invoquer l'art. 16 al. 2bis LIA après avoir payé l'impôt est restée ouverte ; le Tribunal fédéral a toutefois exprimé des doutes à ce sujet. Les frais judiciaires s'élèvent à CHF 35'000."
+    },
+    {
+     "h": "Mise en perspective pour les entreprises",
+     "p": "L'arrêt ne concerne pas que les grands groupes. Des distributions dissimulées de bénéfice surviennent aussi dans les PME, par exemple en cas d'intérêts trop élevés sur des prêts d'actionnaires, d'intérêts trop bas sur des prêts aux actionnaires ou de prestations excessives à des proches. Si de tels éléments sont repris des années plus tard lors d'un contrôle fiscal, les intérêts moratoires courent dès 30 jours après l'échéance de la prestation, sans sommation, sur la totalité de l'impôt. La procédure de déclaration ne protège de ce risque que si ses conditions sont remplies, et l'ordonnance relative à la convention avec les États-Unis exige une participation directe. Dans les structures de groupe avec des sociétés intermédiaires, il vaut donc la peine de clarifier le dégrèvement à l'avance."
+    }
+   ],
+   "takeaways": [
+    "Vérifie régulièrement que les taux d'intérêt intragroupe et les prestations aux actionnaires et aux proches sont conformes au marché ; une reprise ultérieure comme distribution dissimulée de bénéfice entraîne l'impôt anticipé et l'intérêt moratoire (art. 16 al. 2 LIA).",
+    "Pour les sociétés mères étrangères, vérifie si la participation est détenue directement ou seulement par des sociétés intermédiaires ; l'accès à la procédure de déclaration peut en dépendre.",
+    "Obtiens si possible un ruling de l'AFC ou une autorisation de la procédure de déclaration avant la distribution ; qui paie après coup puis demande le remboursement supporte le risque d'intérêts.",
+    "En cas de corrections fiscales pendantes, clarifie tôt avec l'AFC la manière de décompter : l'intérêt court jusqu'au paiement."
+   ],
+   "_src": "4732edf8fdc5"
   }
  },
  "termine": {

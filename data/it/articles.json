@@ -4861,6 +4861,68 @@
     "Presentare per tempo all'ufficio cantonale della migrazione i reclutamenti previsti da Stati terzi per inizio 2027."
    ],
    "_src": "fd4b56b4ae04"
+  },
+  "4a-506-2026-mittagszulage-spesen-lmv-substanziierung": {
+   "title": "TF 4A_506/2026: indennità per il pranzo nei cantieri – chi chiede spese arretrate deve provarle giorno per giorno",
+   "seo_title": "TF 4A_506/2026: indennità pranzo, spese da provare per giorno",
+   "teaser": "Un operaio edile chiedeva dopo la sua partenza quasi CHF 6'000 di indennità per il pranzo arretrate. Non ha avuto successo perché non ha spiegato, per ogni giorno di lavoro, perché gli spettasse l'indennità. Il Tribunale federale ha lasciato intatta la sentenza zurighese.",
+   "summary": "Con la sentenza 4A_506/2026 del 2 novembre 2026, il Tribunale federale non è entrato nel merito del ricorso in materia civile di un operaio edile e ha respinto il suo ricorso in materia costituzionale. I tribunali zurighesi potevano esigere che egli allegasse i presupposti dell'indennità per il pranzo prevista dal Contratto nazionale mantello (CNM) per ogni singolo giorno, o almeno per serie di giorni chiaramente delimitate. Importi mensili forfettari con un rinvio ai conteggi salariali e ai rapporti di lavoro non bastavano. Il Tribunale federale non ha ravvisato alcuna questione giuridica di importanza fondamentale.",
+   "sections": [
+    {
+     "h": "Il caso: indennità per il pranzo su sei anni",
+     "p": "L'uomo ha lavorato a tempo pieno da febbraio 2018 a marzo 2024 come operaio edile presso un'impresa di costruzioni i cui rapporti di lavoro erano sottoposti al Contratto nazionale mantello per l'edilizia principale (CNM). Secondo il contratto aveva diritto a un'indennità per il pranzo di CHF 16 per giornata lavorativa intera, fino a fine 2020 in alternativa di CHF 0.80 per ora di lavoro, a condizione che il cantiere vi desse diritto. Secondo l'art. 60 cpv. 2 CNM e due decisioni della commissione paritetica d'applicazione, l'indennità è dovuta solo se l'azienda non offre una possibilità di pasto o se i lavoratori non possono rientrare a mezzogiorno a casa o al luogo d'assunzione. Questo è il caso quando andata e ritorno durano più di mezz'ora con una pausa pranzo di un'ora. Nel febbraio 2025 l'uomo ha promosso azione davanti al tribunale del lavoro di Andelfingen per CHF 9'296 di indennità asseritamente pagate in misura insufficiente negli anni dal 2019 al 2024."
+    },
+    {
+     "h": "Perché l'azione è fallita",
+     "p": "Il tribunale del lavoro ha respinto l'azione perché la pretesa non era sufficientemente sostanziata, benché avesse concesso all'uomo un termine per completarla. Davanti al Tribunale superiore (Obergericht) di Zurigo chiedeva ormai solo CHF 5'968 a causa della prescrizione di una parte, ma senza successo. L'Obergericht ha ritenuto che i presupposti debbano essere adempiuti per ogni singolo giorno: nessuna offerta di pasto, durata della pausa pranzo, tempo di tragitto dal cantiere. Poiché l'uomo aveva lavorato su diversi cantieri con tempi di tragitto diversi, avrebbe dovuto almeno indicare per quali serie di giorni valevano quali fatti. Importi quantificati per mese e un rinvio generico agli allegati non bastavano."
+    },
+    {
+     "h": "Cosa dice il Tribunale federale",
+     "p": "Poiché il valore litigioso era inferiore a CHF 15'000, il ricorso in materia civile era possibile solo in presenza di una questione giuridica di importanza fondamentale. Secondo il Tribunale federale, la questione di quanto dettagliatamente vada esposta una moltitudine di pretese analoghe riguarda solo l'applicazione di principi noti a un caso singolo. Sul ricorso in materia costituzionale è entrato nel merito solo in parte, per mancanza di motivazione, e per il resto l'ha respinto. Esigere un'esposizione giorno per giorno o per serie non è né arbitrario né eccessivamente formalistico; è proprio essa a rendere possibile l'esame. I requisiti derivano dai presupposti della norma e da ciò che la controparte contesta. Le spese giudiziarie di CHF 1'000 sono a carico del lavoratore."
+    },
+    {
+     "h": "Inquadramento per i datori di lavoro",
+     "p": "La sentenza non è un lasciapassare per non pagare le indennità: chi espone correttamente i presupposti può farle valere anche anni dopo, nella misura in cui non siano prescritte. Mostra però quanto le pretese per spese e indennità dipendano dalla documentazione. I lavoratori devono motivare la loro pretesa; i datori di lavoro che registrano per ogni giorno il luogo d'impiego, l'offerta di pasto e la regolamentazione delle pause possono esaminare rapidamente una pretesa e contestarla in modo mirato. Se queste informazioni mancano da entrambe le parti, spesso decide l'onere della prova. Per le aziende con luoghi d'impiego variabili, per esempio nell'edilizia, nel montaggio o nel servizio tecnico, conviene quindi una regola chiara su quali impieghi danno diritto a un'indennità e su come vengono registrati."
+    }
+   ],
+   "takeaways": [
+    "Per le indennità che dipendono dal luogo d'impiego o dal tempo di tragitto, registra per ogni giorno dove si è lavorato e se esisteva una possibilità di pasto; così si possono verificare le pretese successive.",
+    "Sul conteggio salariale indica le indennità per il pranzo e le altre spese separatamente e in modo comprensibile (art. 327a CO, in caso di assoggettamento a un CCL le regole del CCL).",
+    "Se una pretesa è quantificata solo in modo forfettario, contesta concretamente nel processo quali giorni o cantieri sono litigiosi; ciò determina con quale precisione la controparte deve sostanziare.",
+    "I crediti derivanti dal rapporto di lavoro si prescrivono in cinque anni (art. 128 n. 3 CO); conserva i giustificativi almeno altrettanto a lungo."
+   ],
+   "_src": "2763f384bc71"
+  },
+  "9c-403-2025-verrechnungssteuer-verzugszins-meldeverfahren-konzern": {
+   "title": "TF 9C_403/2025: imposta preventiva – interessi di mora pieni se la madre partecipa solo indirettamente",
+   "seo_title": "TF 9C_403/2025: interessi di mora sull'imposta preventiva",
+   "teaser": "Una società di gruppo vodese deve pagare oltre CHF 17 milioni di interessi di mora sull'imposta preventiva, benché la sua madre statunitense possa recuperare 20 punti percentuali dell'imposta. La procedura di notifica avrebbe presupposto una partecipazione diretta.",
+   "summary": "Con la sentenza 9C_403/2025 del 1° dicembre 2026, il Tribunale federale ha respinto il ricorso di una società svizzera di un gruppo. Su distribuzioni dissimulate di utili degli anni dal 2012 al 2019 deve interessi di mora sull'intera imposta preventiva del 35 per cento, e non solo sull'imposta residua del 15 per cento che resta definitivamente acquisita secondo la convenzione con gli Stati Uniti. Sarebbe stata esente da interessi solo se fossero stati adempiuti i presupposti della procedura di notifica; l'ordinanza esige però una partecipazione diretta della madre estera, e secondo il Tribunale federale questa regola è conforme alla legge.",
+   "sections": [
+    {
+     "h": "Il caso: interessi su prestiti di gruppo come distribuzione di utili",
+     "p": "La società, con sede nel Canton Vaud, fa parte di un gruppo la cui società capogruppo quotata in borsa ha sede negli Stati Uniti e la detiene indirettamente al 100 per cento. Nell'ambito di due ristrutturazioni ha ricevuto prestiti di gruppo per un totale di circa CHF 733 milioni. L'amministrazione fiscale vodese ha riconosciuto solo in parte gli interessi passivi pagati su questi prestiti e ha ripreso il resto come distribuzione dissimulata di utili. L'imposta preventiva del 35 per cento su queste prestazioni valutabili in denaro degli anni dal 2012 al 2019, in totale CHF 71'541'763.80, non era contestata ed è stata pagata nell'ottobre 2021. In seguito l'Amministrazione federale delle contribuzioni (AFC) ha fatturato interessi di mora per complessivi CHF 17'398'175.85."
+    },
+    {
+     "h": "La controversia: interessi sul 35 o sul 15 per cento?",
+     "p": "Secondo la convenzione per evitare le doppie imposizioni Svizzera–Stati Uniti, la capogruppo statunitense può recuperare 20 dei 35 punti percentuali. La società voleva quindi pagare interessi solo sull'imposta residua del 15 per cento, circa CHF 7,46 milioni. Si fondava sull'art. 16 cpv. 2bis LIP, in vigore da febbraio 2017: non è dovuto alcun interesse di mora se sono adempiuti i presupposti materiali per la procedura di notifica. Nella procedura di notifica l'imposta non viene pagata e poi rimborsata, ma la prestazione viene solo notificata. L'ordinanza relativa alla convenzione con gli Stati Uniti la ammette però solo se la società estera detiene direttamente almeno il 10 per cento dei diritti di voto. La società sosteneva che l'art. 20 cpv. 2 LIP imponga direttamente la procedura di notifica nei gruppi e prevalga sull'ordinanza più restrittiva."
+    },
+    {
+     "h": "Cosa ha deciso il Tribunale federale",
+     "p": "Il Tribunale federale non l'ha seguita. L'art. 20 cpv. 2 secondo periodo LIP obbliga sì il Consiglio federale ad ammettere la procedura di notifica nei rapporti di gruppo nazionali e transfrontalieri, ma non definisce che cosa sia un rapporto di gruppo. Il Consiglio federale dispone quindi di un notevole margine di manovra riguardo alla quota di partecipazione e alla questione se la partecipazione debba essere diretta o indiretta. Ha abbassato la quota al 10 per cento per le nuove domande dal 2023, ma ha mantenuto il requisito della partecipazione diretta; non ha così oltrepassato il suo quadro. Poiché mancavano i presupposti materiali, è rimasta aperta la questione se dopo il pagamento dell'imposta ci si possa ancora richiamare all'art. 16 cpv. 2bis LIP; il Tribunale federale ha però espresso dubbi in merito. Le spese giudiziarie ammontano a CHF 35'000."
+    },
+    {
+     "h": "Inquadramento per le imprese",
+     "p": "La sentenza non riguarda solo i grandi gruppi. Distribuzioni dissimulate di utili si verificano anche nelle PMI, per esempio con interessi troppo alti su prestiti degli azionisti, interessi troppo bassi su prestiti agli azionisti o prestazioni eccessive a persone vicine. Se simili elementi vengono ripresi anni dopo in un controllo fiscale, gli interessi di mora decorrono da 30 giorni dopo la scadenza della prestazione, senza diffida, sull'intera imposta. La procedura di notifica protegge da questo rischio solo se ne sono adempiuti i presupposti, e l'ordinanza relativa alla convenzione con gli Stati Uniti richiede una partecipazione diretta. Nelle strutture di gruppo con società intermedie conviene quindi chiarire lo sgravio in anticipo."
+    }
+   ],
+   "takeaways": [
+    "Verifica regolarmente che i tassi d'interesse infragruppo e le prestazioni ad azionisti e persone vicine siano conformi al mercato; una ripresa successiva come distribuzione dissimulata di utili comporta imposta preventiva e interessi di mora (art. 16 cpv. 2 LIP).",
+    "Per le società madri estere verifica se la partecipazione è detenuta direttamente o solo tramite società intermedie; da ciò può dipendere l'accesso alla procedura di notifica.",
+    "Ottieni se possibile un ruling dell'AFC o un'autorizzazione della procedura di notifica prima della distribuzione; chi paga a posteriori e chiede il rimborso sopporta il rischio degli interessi.",
+    "In caso di correzioni fiscali pendenti chiarisci presto con l'AFC come conteggiare: gli interessi decorrono fino al pagamento."
+   ],
+   "_src": "4732edf8fdc5"
   }
  },
  "termine": {

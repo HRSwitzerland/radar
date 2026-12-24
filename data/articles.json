@@ -21,6 +21,133 @@
   "updated": "2026-12-24",
   "articles": [
     {
+      "id": "4a-506-2026-mittagszulage-spesen-lmv-substanziierung",
+      "published": "2026-12-24",
+      "date": "2026-11-02",
+      "category": "lohn",
+      "tags": [
+        "Bundesgericht",
+        "Spesen",
+        "GAV",
+        "Lohnforderung"
+      ],
+      "themen": [
+        "spesen"
+      ],
+      "title": "BGer 4A_506/2026: Mittagszulage im Bau – wer Spesen nachfordert, muss jeden Tag belegen",
+      "seo_title": "BGer 4A_506/2026: Mittagszulage, Spesen pro Tag belegen",
+      "teaser": "Ein Bauarbeiter forderte nach seinem Austritt fast CHF 6'000 an Mittagszulagen nach. Er scheiterte, weil er nicht für jeden Arbeitstag darlegte, warum ihm die Entschädigung zustand. Das Bundesgericht liess das Zürcher Urteil stehen.",
+      "summary": "Mit Urteil 4A_506/2026 vom 2. November 2026 ist das Bundesgericht auf die Beschwerde in Zivilsachen eines Bauarbeiters nicht eingetreten und hat seine Verfassungsbeschwerde abgewiesen. Die Zürcher Gerichte durften verlangen, dass er die Voraussetzungen der Mittagsentschädigung nach dem Landesmantelvertrag für jeden einzelnen Tag oder zumindest für klar abgegrenzte Serien von Tagen behauptet. Pauschale Monatsbeträge mit Verweis auf Lohnabrechnungen und Rapporte genügten nicht. Eine grundsätzliche Rechtsfrage sah das Bundesgericht nicht.",
+      "sections": [
+        {
+          "h": "Der Fall: Mittagszulagen über sechs Jahre",
+          "p": "Der Mann arbeitete von Februar 2018 bis März 2024 Vollzeit als Bauarbeiter bei einer Bauunternehmung, deren Arbeitsverhältnisse dem Landesmantelvertrag für das Bauhauptgewerbe (LMV) unterstanden. Vertraglich hatte er Anspruch auf eine Mittagsentschädigung von CHF 16 pro vollem Arbeitstag, bis Ende 2020 alternativ CHF 0.80 pro Arbeitsstunde, sofern die Baustelle dazu berechtigte. Nach Art. 60 Abs. 2 LMV und zwei Entscheiden der paritätischen Vollzugskommission ist die Entschädigung nur geschuldet, wenn der Betrieb keine Verpflegung anbietet oder die Arbeitnehmenden über Mittag nicht nach Hause bzw. an den Anstellungsort zurückkehren können. Letzteres gilt, wenn Hin- und Rückfahrt bei einer Stunde Mittagspause mehr als eine halbe Stunde dauern. Im Februar 2025 klagte der Mann beim Arbeitsgericht Andelfingen auf CHF 9'296 für angeblich zu wenig bezahlte Zulagen der Jahre 2019 bis 2024."
+        },
+        {
+          "h": "Warum die Klage scheiterte",
+          "p": "Das Arbeitsgericht wies die Klage ab, weil der Anspruch nicht genügend substanziiert war, obwohl es dem Mann Frist zur Nachbesserung gegeben hatte. Vor dem Obergericht Zürich verlangte er wegen der Verjährung eines Teils nur noch CHF 5'968, blieb aber erfolglos. Das Obergericht hielt fest, dass die Voraussetzungen für jeden Tag einzeln vorliegen müssen: kein Verpflegungsangebot, Dauer der Mittagspause, Fahrzeit von der Baustelle. Weil der Mann auf verschiedenen Baustellen mit unterschiedlichen Fahrzeiten gearbeitet hatte, hätte er mindestens angeben müssen, für welche Serien von Tagen welche Tatsachen gelten. Monatsweise bezifferte Beträge und ein allgemeiner Verweis auf Beilagen reichten dafür nicht."
+        },
+        {
+          "h": "Was das Bundesgericht dazu sagt",
+          "p": "Weil der Streitwert unter CHF 15'000 lag, war die Beschwerde in Zivilsachen nur bei einer Rechtsfrage von grundsätzlicher Bedeutung möglich. Die Frage, wie genau eine Vielzahl gleichartiger Ansprüche aufzuschlüsseln ist, betrifft laut Bundesgericht nur die Anwendung bekannter Grundsätze auf einen Einzelfall. Auf die Verfassungsbeschwerde trat es teilweise mangels Begründung nicht ein und wies sie im Übrigen ab. Es sei weder willkürlich noch überspitzt formalistisch, eine tageweise oder serienweise Darstellung zu verlangen; gerade sie mache die Prüfung erst möglich. Die Anforderungen ergeben sich aus den Voraussetzungen der Norm und aus dem, was die Gegenpartei bestreitet. Die Gerichtskosten von CHF 1'000 trägt der Arbeitnehmer."
+        },
+        {
+          "h": "Einordnung für Arbeitgeber",
+          "p": "Das Urteil ist kein Freipass, Zulagen nicht zu zahlen: Wer die Voraussetzungen sauber darlegt, kann sie auch Jahre später einfordern, soweit sie nicht verjährt sind. Es zeigt aber, wie viel bei Spesen- und Zulagenforderungen an der Dokumentation hängt. Arbeitnehmende müssen ihren Anspruch begründen; Arbeitgeber, die pro Tag Einsatzort, Verpflegungsangebot und Pausenregelung erfassen, können eine Forderung rasch prüfen und gezielt bestreiten. Fehlen solche Angaben auf beiden Seiten, entscheidet oft die Beweislast. Für Betriebe mit wechselnden Einsatzorten, etwa im Bau, in der Montage oder im Service, lohnt sich deshalb eine klare Regel, welche Einsätze eine Zulage auslösen und wie das festgehalten wird."
+        }
+      ],
+      "takeaways": [
+        "Bei Zulagen, die von Einsatzort oder Fahrzeit abhängen, pro Tag festhalten, wo gearbeitet wurde und ob eine Verpflegungsmöglichkeit bestand; so lassen sich Nachforderungen prüfen.",
+        "Auf der Lohnabrechnung Mittagsentschädigungen und andere Spesen getrennt und nachvollziehbar ausweisen (Art. 327a OR, bei GAV-Unterstellung die GAV-Regeln).",
+        "Wird eine Nachforderung nur pauschal beziffert, im Prozess konkret bestreiten, welche Tage oder Baustellen strittig sind; das bestimmt, wie genau die Gegenseite substanziieren muss.",
+        "Forderungen aus dem Arbeitsverhältnis verjähren nach fünf Jahren (Art. 128 Ziff. 3 OR); Belege mindestens so lange aufbewahren."
+      ],
+      "refs": [
+        "BGer 4A_506/2026 vom 02.11.2026",
+        "Art. 327a OR",
+        "Art. 128 Ziff. 3 OR",
+        "Art. 60 Abs. 2 LMV",
+        "Art. 74 Abs. 2 lit. a BGG",
+        "BGE 144 III 519"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 4A_506/2026 vom 2. November 2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F02-11-2026-4A_506-2026"
+        },
+        {
+          "label": "opencaselaw: BGer 4A_506/2026 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bger_4A_506_2026"
+        },
+        {
+          "label": "Fedlex: Obligationenrecht, Art. 327a",
+          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_327_a"
+        }
+      ]
+    },
+    {
+      "id": "9c-403-2025-verrechnungssteuer-verzugszins-meldeverfahren-konzern",
+      "published": "2026-12-24",
+      "date": "2026-12-01",
+      "category": "legal",
+      "tags": [
+        "Bundesgericht",
+        "Verrechnungssteuer",
+        "Steuern",
+        "Konzern"
+      ],
+      "title": "BGer 9C_403/2025: Verrechnungssteuer – volle Verzugszinsen, wenn die Mutter nur indirekt beteiligt ist",
+      "seo_title": "BGer 9C_403/2025: Verzugszins Verrechnungssteuer im Konzern",
+      "teaser": "Eine Waadtländer Konzerngesellschaft muss über CHF 17 Millionen Verzugszins auf Verrechnungssteuern zahlen, obwohl ihre US-Mutter 20 Prozentpunkte der Steuer zurückfordern kann. Das Meldeverfahren hätte eine direkte Beteiligung vorausgesetzt.",
+      "summary": "Mit Urteil 9C_403/2025 vom 1. Dezember 2026 hat das Bundesgericht die Beschwerde einer Schweizer Konzerngesellschaft abgewiesen. Auf verdeckten Gewinnausschüttungen aus den Jahren 2012 bis 2019 schuldet sie Verzugszins auf der vollen Verrechnungssteuer von 35 Prozent, nicht nur auf dem Sockel von 15 Prozent, der nach dem Abkommen mit den USA definitiv bleibt. Zinsfrei wäre sie nur gewesen, wenn die Voraussetzungen des Meldeverfahrens erfüllt gewesen wären; die Verordnung verlangt aber eine direkte Beteiligung der ausländischen Mutter, und diese Regel ist laut Bundesgericht gesetzeskonform.",
+      "sections": [
+        {
+          "h": "Der Fall: Zinsen auf Konzerndarlehen als Gewinnausschüttung",
+          "p": "Die Gesellschaft mit Sitz im Kanton Waadt gehört zu einem Konzern, dessen börsenkotierte Obergesellschaft in den USA sitzt und indirekt 100 Prozent hält. Bei zwei Umstrukturierungen erhielt sie Konzerndarlehen von insgesamt rund CHF 733 Millionen. Die Waadtländer Steuerverwaltung anerkannte die darauf bezahlten Schuldzinsen nur teilweise und rechnete den Rest als verdeckte Gewinnausschüttung auf. Die Verrechnungssteuer von 35 Prozent auf diesen geldwerten Leistungen der Jahre 2012 bis 2019, insgesamt CHF 71'541'763.80, war unbestritten und wurde im Oktober 2021 bezahlt. Danach stellte die Eidgenössische Steuerverwaltung (ESTV) Verzugszinsen von zusammen CHF 17'398'175.85 in Rechnung."
+        },
+        {
+          "h": "Der Streit: Zins auf 35 oder auf 15 Prozent?",
+          "p": "Die US-Obergesellschaft kann nach dem Doppelbesteuerungsabkommen Schweiz–USA 20 der 35 Prozentpunkte zurückfordern. Die Gesellschaft wollte deshalb nur Zins auf dem Sockel von 15 Prozent zahlen, rund CHF 7,46 Millionen. Sie stützte sich auf Art. 16 Abs. 2bis VStG, seit Februar 2017 in Kraft: Kein Verzugszins ist geschuldet, wenn die materiellen Voraussetzungen für das Meldeverfahren erfüllt sind. Beim Meldeverfahren wird die Steuer nicht bezahlt und zurückgefordert, sondern die Leistung nur gemeldet. Die Verordnung zum Abkommen mit den USA lässt es aber nur zu, wenn die ausländische Gesellschaft unmittelbar mindestens 10 Prozent der Stimmrechte hält. Die Gesellschaft machte geltend, Art. 20 Abs. 2 VStG verlange das Meldeverfahren im Konzern direkt und gehe der engeren Verordnung vor."
+        },
+        {
+          "h": "Was das Bundesgericht entschied",
+          "p": "Das Bundesgericht folgte dem nicht. Art. 20 Abs. 2 Satz 2 VStG verpflichte den Bundesrat zwar, das Meldeverfahren im inländischen und grenzüberschreitenden Konzern zuzulassen, definiere aber nicht, was ein Konzernverhältnis ist. Der Bundesrat habe deshalb einen erheblichen Spielraum bei der Beteiligungsquote und bei der Frage, ob die Beteiligung direkt oder indirekt sein muss. Er habe die Quote für Neugesuche ab 2023 auf 10 Prozent gesenkt, am Erfordernis der direkten Beteiligung aber festgehalten; damit habe er seinen Rahmen nicht überschritten. Weil die materiellen Voraussetzungen fehlten, blieb offen, ob man sich nach bezahlter Steuer überhaupt noch auf Art. 16 Abs. 2bis VStG berufen kann; das Bundesgericht äusserte dazu aber Zweifel. Die Gerichtskosten betragen CHF 35'000."
+        },
+        {
+          "h": "Einordnung für Unternehmen",
+          "p": "Das Urteil betrifft nicht nur Grosskonzerne. Verdeckte Gewinnausschüttungen entstehen auch in KMU, etwa bei zu hohen Zinsen auf Aktionärsdarlehen, zu tiefen Zinsen für Darlehen an Aktionäre oder überhöhten Leistungen an nahestehende Personen. Wird so etwas Jahre später bei einer Steuerprüfung aufgerechnet, laufen die Verzugszinsen ab 30 Tagen nach Fälligkeit der Leistung, ohne Mahnung, auf der vollen Steuer. Das Meldeverfahren schützt davor nur, wenn seine Voraussetzungen erfüllt sind, und dazu gehört bei der Verordnung zum Abkommen mit den USA eine direkte Beteiligung. Bei Konzernstrukturen mit Zwischengesellschaften lohnt es sich deshalb, die Entlastung vorab zu klären."
+        }
+      ],
+      "takeaways": [
+        "Konzerninterne Zinssätze und Leistungen an Aktionäre und Nahestehende regelmässig auf ihre Marktüblichkeit prüfen; eine spätere Aufrechnung als verdeckte Gewinnausschüttung löst Verrechnungssteuer und Verzugszins aus (Art. 16 Abs. 2 VStG).",
+        "Bei ausländischen Muttergesellschaften prüfen, ob die Beteiligung direkt oder nur über Zwischengesellschaften gehalten wird; davon kann abhängen, ob das Meldeverfahren offensteht.",
+        "Ein Ruling mit der ESTV oder eine Bewilligung des Meldeverfahrens möglichst vor der Ausschüttung einholen; wer erst nachträglich zahlt und zurückfordert, trägt das Zinsrisiko.",
+        "Bei hängigen Steuerkorrekturen früh mit der ESTV klären, wie abgerechnet wird: Der Zins läuft bis zur Zahlung weiter."
+      ],
+      "refs": [
+        "BGer 9C_403/2025 vom 01.12.2026",
+        "Art. 16 Abs. 2 und 2bis VStG",
+        "Art. 20 Abs. 2 VStG",
+        "Art. 70c VStG",
+        "Art. 10 Abs. 2 DBA CH-US",
+        "Art. 4 Abs. 2 lit. a VO DBA CH-US"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 9C_403/2025 vom 1. Dezember 2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F01-12-2026-9C_403-2025"
+        },
+        {
+          "label": "opencaselaw: BGer 9C_403/2025 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bger_9C_403_2025"
+        },
+        {
+          "label": "Parlament: Schlussabstimmungstext zur Pa.Iv. 13.479 (Änderung VStG, Meldeverfahren)",
+          "url": "https://www.parlament.ch/centers/eparl/curia/2013/20130479/Schlussabstimmungstext%201%20NS%20D.pdf"
+        }
+      ]
+    },
+    {
       "id": "4a-456-2026-krankentaggeld-gutachten-versicherer-arztzeugnis",
       "published": "2026-12-24",
       "date": "2026-11-17",
