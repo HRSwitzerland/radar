@@ -3244,6 +3244,117 @@
     }
    ],
    "_src": "f5e2484c838a"
+  },
+  "datenschutzverletzung-melden-dsg-cyber-meldepflicht": {
+   "title": "Reporting a data breach: what companies must do under the FADP and the cyber reporting obligation",
+   "seo_title": "Reporting a data breach: obligations under the FADP",
+   "teaser": "Ransomware, a hacked mailbox or a payroll list sent to the wrong distribution list: in Switzerland, two reporting obligations run side by side when there is a data incident. Anyone who confuses them or waits too long loses time and risks orders and fines.",
+   "summary": "Under Art. 24 FADP, every company must report a data security breach to the FDPIC as soon as possible if it is likely to result in a high risk to the persons concerned; every incident must be documented. Operators of critical infrastructure must also report cyberattacks to the Federal Office for Cybersecurity (NCSC) within 24 hours; since 1 October 2025, failure to comply with NCSC orders can be punished with a fine of up to CHF 100,000. The two obligations have different triggers, deadlines and recipients. Those who are prepared decide in hours rather than days when it matters.",
+   "takeaways": [
+    "Clarify now, bindingly and in writing, whether the company or a group company is subject to the cyber reporting obligation under Art. 74b ISA; if in doubt, ask the NCSC.",
+    "The NCSC's 24-hour deadline also runs over Christmas and New Year – arrange on-call cover and deputies for the crisis team before the holidays.",
+    "For FADP reporting, it is better to report early and incompletely than late and perfectly; details can be added later.",
+    "Document every incident, including those not subject to reporting, and keep the documentation for at least two years.",
+    "Check contracts with payroll bureaus, HR software and cloud providers for clear reporting deadlines and cooperation obligations.",
+    "Require employees by instruction to report incidents immediately, and foster a culture in which errors are reported early rather than covered up."
+   ],
+   "sections": [
+    {
+     "h": "Starting point: two reporting obligations, two authorities",
+     "p": "In the first half of 2026, the NCSC received around 27,000 voluntary reports and 200 mandatory reports from operators of critical infrastructure, plus 79 reported ransomware cases. The figures show that a data incident is no longer an exceptional scenario for Swiss companies. Legally, two regimes meet when it happens. Since September 2023, the revised Federal Act on Data Protection (FADP) has required all private controllers to report certain data security breaches to the Federal Data Protection and Information Commissioner (FDPIC). Since 1 April 2025, the Information Security Act (ISA) has required operators of critical infrastructure to report cyberattacks to the NCSC. Both obligations can be triggered by the same incident, but they serve different purposes: the FDPIC protects the persons concerned, while the NCSC wants to identify attack patterns early and warn others."
+    },
+    {
+     "h": "FADP: when a breach must be reported to the FDPIC",
+     "p": "A data security breach occurs when personal data is accidentally or unlawfully lost, deleted, destroyed or altered, or disclosed to unauthorised persons (Art. 5 let. h FADP). This covers a hacker attack just as much as a lost laptop or an email to the wrong recipient. However, the controller only has to report if the breach is likely to result in a high risk to the personality or fundamental rights of the persons concerned (Art. 24 para. 1 FADP). In its guidance, the FDPIC assesses this in two steps: how serious would the consequences be (type and sensitivity of the data, volume, group of perpetrators, vulnerable groups of people), and how likely are they to occur? Immediate measures taking effect before the report may be taken into account. In the case of ransomware, the FDPIC often assumes a high risk in an initial analysis, as it does when data appears on the dark web. If the data was effectively encrypted and the key is not affected, there is generally no obligation to report. The FADP does not have a fixed deadline in hours like the 72 hours of the EU General Data Protection Regulation; it requires reporting «as soon as possible». According to the FDPIC, anyone in doubt should not wait. Reports are made via the FDPIC's reporting portal. Under Art. 15 DPO (Data Protection Ordinance), the report includes, among other things, the nature, time and scope of the breach, categories and approximate number of persons concerned, consequences, measures and a contact person; missing details are submitted later. A processor, such as an external payroll or cloud provider, must inform the controller of every breach, without carrying out its own risk assessment (Art. 24 para. 3 FADP)."
+    },
+    {
+     "h": "Informing the persons concerned and documenting every incident",
+     "p": "Regardless of the report to the FDPIC, the persons concerned must be informed if this is necessary for their protection or if the FDPIC requires it (Art. 24 para. 4 FADP). This is typically the case when those affected can do something themselves: change passwords, block credit cards, be wary of suspicious calls. The information is given in simple, understandable language and, in principle, individually; a public announcement is only permissible in exceptional cases, for example if informing people individually would involve disproportionate effort (Art. 24 para. 5 FADP). The documentation obligation is often overlooked: under Art. 15 para. 4 DPO, the controller must record every breach with the facts, effects and measures, even if it was not subject to reporting, and keep this documentation for at least two years from the report. A lean internal incident register is sufficient if it makes the company's own risk assessment traceable."
+    },
+    {
+     "h": "Cyber reporting obligation: who must report to the NCSC within 24 hours",
+     "p": "The reporting obligation under Art. 74a et seq. ISA does not apply to every company, but to the authorities and organisations listed in Art. 74b ISA. These include energy companies, water suppliers, hospitals and medical laboratories, banks, insurers and financial market infrastructures, social insurance organisations, rail, postal and aviation companies, telecoms and registrar services, pharmaceutical manufacturers, suppliers of essential goods, cloud and data centre providers based in Switzerland, and manufacturers of hardware or software with remote maintenance access to critical systems. In the Cybersecurity Ordinance, the Federal Council has provided for exemptions for organisations of minor importance (Art. 74c ISA). Anyone who is unsure can ask the NCSC, which provides information and can order the reporting obligation. An attack must be reported if it endangers the functioning of the infrastructure, has led to manipulation or leakage of information, remained undetected for a long time or involves extortion, threats or coercion (Art. 74d ISA). The report must be made within 24 hours of discovery; missing details are submitted later, according to the NCSC fact sheet within 14 days (Art. 74e ISA). The law makes no exception for weekends or public holidays. No one has to incriminate themselves by reporting."
+    },
+    {
+     "h": "Sanctions: where it can get expensive",
+     "p": "Failing to report to the FDPIC under the FADP is not in itself a criminal offence; the FDPIC can, however, open an investigation and order the report or the information of those affected. Under Art. 61 let. c FADP, intentional failure to comply with the minimum data security requirements is punishable by a fine of up to CHF 250,000 upon complaint. However, legal writers disagree on how far the Data Protection Ordinance actually specifies such minimum requirements; case law on this is still scarce. Mandatory reports to the FDPIC may only be used in criminal proceedings with the consent of the person required to report (Art. 24 para. 6 FADP). Under the ISA, the sanction has two stages: if the NCSC finds signs of a missed report, it first sets a deadline and then issues an order threatening a penalty (Art. 74g ISA). Only those who intentionally fail to comply with this final order risk a fine of up to CHF 100,000 (Art. 74h ISA, applicable since 1 October 2025). In practice, other consequences often matter more than fines: liability towards customers and employees, contractual penalties under customer contracts, requirements imposed by cyber insurers and reputational damage if an incident is communicated late or inconsistently."
+    },
+    {
+     "h": "Typical cases in HR and personnel management",
+     "p": "Personnel data is among the most sensitive data a company holds: salary, health information, medical certificates, social security numbers, criminal record extracts, application documents. Typical incidents are a payroll list sent to the wrong email distribution list, a personnel file on a freely accessible drive, an HR mailbox taken over through phishing, or an attack on the external payroll accountant or the HR information system. Whether there is a high risk depends on the individual case: one person's payslip sent to a trustworthy internal recipient who deletes it immediately must be assessed differently from a data leak involving health data of the entire workforce. Under employment law, the employer is in any case obliged under Art. 328b CO to process personnel data only to the extent necessary and to protect it appropriately. HR also plays a dual role: it is often itself affected and at the same time needed when the workforce has to be informed or employees have to be addressed under employment law after an error. Through instructions (Art. 321d CO), the employer can require employees to report incidents internally immediately; anyone who stays silent for fear of consequences delays the deadline, which starts running on discovery."
+    },
+    {
+     "h": "Typical mistakes",
+     "p": "First: the risk assessment is refined until «as soon as possible» becomes a week. It is better to report early with a note that details will follow. Second: people assume that reporting to one authority takes care of everything. The FDPIC, the NCSC and, for supervised institutions, FINMA each have their own obligations; the NCSC's reporting system does allow forwarding to other authorities, but does not automatically replace their reporting obligations. Third: contracts with payroll bureaus and cloud and IT service providers do not specify how quickly they must report incidents. Fourth: incidents not subject to reporting are not documented. Fifth: Swiss companies that offer goods or services in the EU or monitor people there forget that the GDPR, with its 72-hour deadline, may also apply to them."
+    },
+    {
+     "h": "How to proceed in six steps",
+     "p": "1. Clarify responsibilities: a small crisis team from IT security, Legal, data protection, communications and HR, with deputies, reachable over the holidays as well. 2. Determine reporting obligations in advance: check and record whether the company falls under Art. 74b ISA, whether the GDPR applies and whether there are FINMA obligations; set up access to the FDPIC reporting portal and the NCSC's Cyber Security Hub. 3. Draw up a decision grid for high risk, based on the criteria in the FDPIC guidance, with examples from your own business. 4. Review contracts: require processors to report incidents without delay and to cooperate in the investigation. 5. Prepare templates: initial report to authorities, information for those affected, internal communication to the workforce. 6. Practise and document: one exercise a year, an incident register for all breaches and a debrief after every real case."
+    }
+   ],
+   "_src": "47f3ed8ad8e1"
+  },
+  "1c-505-2025-pikettdienst-personalwohnung": {
+   "title": "FSC 1C_505/2025: on-call duty in staff accommodation is working time if the response time is short",
+   "seo_title": "FSC 1C_505/2025: on-call duty in staff accommodation",
+   "teaser": "A paramedic was on call in staff accommodation outside the hospital, with a response time of a few minutes. The Federal Supreme Court confirms: the entire on-call time is working time. The employer must pay around CHF 79,000 in arrears.",
+   "summary": "In judgment 1C_505/2025 of 24 August 2026, the Federal Supreme Court dismissed an appeal by a hospital in Graubünden. A paramedic had been on call in shared staff accommodation provided by the employer and had to be ready to respond in uniform within 2 to 10 minutes. What matters is not whether the accommodation is outside the business, but how freely the employee could use her time. Because she hardly could, the entire on-call time counts as working time, with consequences for overtime and rest periods.",
+   "takeaways": [
+    "Review on-call arrangements with response times of less than 30 minutes. The shorter the response time, the more likely it is that the entire on-call time counts as working time, even if the person is outside the business.",
+    "Staff accommodation, an on-call room or a prescribed radius is not a substitute for one's own home. What matters is actual freedom of movement, privacy, dress requirements and opportunities for rest.",
+    "Record on-call and call-out times separately and completely, and check them against maximum working hours, overtime and the 11-hour daily rest period. Otherwise, claims for arrears over several years can quickly run into five figures.",
+    "Set out on-call pay clearly in the contract or regulations. A flat-rate or lower on-call allowance does not exempt the employer from the statutory overtime rules."
+   ],
+   "sections": [
+    {
+     "h": "The case: on call with a two-minute response time",
+     "p": "The employee had worked since June 2018 as a qualified paramedic at 80 percent for a hospital in the canton of Graubünden. For on-call duty, the employer provided staff accommodation outside the hospital grounds, which she shared with other employees. She had to wear uniform and be able to respond within 5 minutes during the day and 10 minutes at night; after the ambulance service was certified in September 2021, the times were 2 and 5 minutes respectively. Retroactively, she claimed around 2,000 on-call hours from 2018 to 2021 as working time, partly as overtime with a supplement. The Graubünden High Court ruled in her favour and awarded CHF 79,285.60 net plus 5 percent default interest."
+    },
+    {
+     "h": "The rule: on call at the workplace or elsewhere",
+     "p": "The Employment Act distinguishes two forms. If on-call duty is performed at the workplace, all the time made available counts as working time (Art. 15 para. 1 ArGV 1). Outside the workplace, in principle only actual call-outs and travel time count (Art. 15 para. 2 ArGV 1). For hospitals and clinics, Art. 8a ArGV 2 also applies: the response time should in principle be at least 30 minutes; if it is shorter for compelling reasons, there is a time credit of 10 percent of inactive on-call time. If the short response time effectively forces the person to stay at the workplace, the entire time is working time (Art. 8a para. 3 ArGV 2)."
+    },
+    {
+     "h": "Why staff accommodation does not count as home",
+     "p": "The hospital argued that in the accommodation the employee could watch series, use social media or spend time with colleagues. The Federal Supreme Court did not accept this: what matters are the objective opportunities for rest and leisure, not the activities the employer considers reasonable. Shared staff accommodation does not offer the privacy of one's own home, contact with work colleagues does not replace family and friends, and digital contact does not replace meeting in person. Because of the very short response times, the accommodation was therefore equivalent to being at the workplace. The 10 percent credit was not enough, because it presupposes genuine on-call duty outside the workplace."
+    },
+    {
+     "h": "Context: what the judgment means for other businesses",
+     "p": "The judgment concerns a public-law employment relationship, but the interpretation of Art. 15 ArGV 1 and Art. 8a ArGV 2 also applies to private employers covered by the Employment Act, such as private hospitals, care homes, ambulance services or technical standby services. Public administrations are generally exempt from the Employment Act's working and rest time rules, unless their staff regulations refer to them or the institution is organised under private law. The question of pay must also be distinguished: the fact that on-call time counts as working time does not automatically require the full hourly rate; a lower on-call rate can be agreed. But if maximum working hours are exceeded, the rules on overtime and supplements apply, and inactive on-call hours cannot at the same time count as the statutory rest period. On-call duty is also on the political agenda: in the winter session, Parliament is debating statutory rules for nursing."
+    }
+   ],
+   "_src": "1efeac1112d5"
+  },
+  "designwerk-stellenabbau-massenentlassung-winterthur": {
+   "title": "Job cuts at Designwerk: Volvo subsidiary cuts 127 of 180 jobs, what applies in a mass redundancy",
+   "seo_title": "Designwerk cuts 127 jobs: what applies in a mass redundancy",
+   "teaser": "The electric truck maker from Winterthur and Seuzach is cutting more than two thirds of its workforce. The case shows what steps the Code of Obligations requires in a mass redundancy and where the threshold for a mandatory social plan lies.",
+   "summary": "Designwerk Technologies, a subsidiary of the Volvo Group, is cutting 127 of 180 jobs at its Winterthur and Seuzach sites after completing a consultation procedure. The reason is Volvo's decision to concentrate electric truck development on a single platform. The remaining 50 or so employees are to be integrated into the Volvo Trucks organisation. For HR, the case is a lesson in consultation, notification of the cantonal employment office and the question of when a social plan is mandatory.",
+   "takeaways": [
+    "When group decisions are foreseeable, check early whether the thresholds of Art. 335d CO will be reached, and plan the timetable for consultation and notification of the employment office before the first announcement.",
+    "The consultation must be genuinely open: communicate the reasons, number of people affected, period and criteria in writing, and respond to employees' proposals in a documented way.",
+    "Do not give notice before the consultation has been completed, and include the 30-day period from notification of the employment office in the leaving dates.",
+    "Even without a mandatory social plan, reduce uncertainty: a clear timetable, deadlines communicated early, internal job offers and support with job hunting."
+   ],
+   "sections": [
+    {
+     "h": "What Designwerk has announced",
+     "p": "As 20 Minuten, Blick and the specialist portal electrive reported on 1 December, 127 of 180 jobs are going at the Swiss electric truck manufacturer, with both Zurich sites affected. The head of HR confirmed the figure to the media. The background is a change of strategy by the parent company: Volvo wants to develop future electric trucks on its own group platform, so Designwerk's independent vehicle platform will not be continued. Volvo took a 60 percent stake in 2021 and acquired the remaining shares in 2024. According to the company, no further job cuts are currently planned."
+    },
+    {
+     "h": "Process: consultation, notification, dismissals",
+     "p": "According to Blick, employees were informed on 11 November that the consultation procedure was being opened; the procedure was completed on 24 November, and the Zurich cantonal Office for Employment was notified of the mass redundancy on 25 November. This follows the statutory sequence: first the employees or their representatives must be consulted (Art. 335f CO), then the intended mass redundancy must be notified in writing to the cantonal employment office together with the outcome of the consultation (Art. 335g CO). The company has not said when the individual notices will be given; those affected are to be informed directly about their individual deadlines. According to the media, there is accordingly great uncertainty among staff."
+    },
+    {
+     "h": "Social plan: mandatory only from 250 employees",
+     "p": "A social plan is not mentioned in the reports; bluewin writes of financial support packages that go beyond the legal requirements and of jobs offered within the Volvo group. Under Art. 335i CO, there is only a statutory obligation to negotiate a social plan if an employer usually employs at least 250 people and intends to give at least 30 notices within 30 days. For a business with 180 employees, this obligation does not apply on the figures given, but there is clearly a mass redundancy within the meaning of Art. 335d CO. Voluntary benefits such as severance payments, outplacement or internal placement remain possible and shape how a reduction is perceived internally and externally."
+    },
+    {
+     "h": "What the case shows for other companies",
+     "p": "Group decisions taken abroad often trigger short-notice reduction projects in Swiss subsidiaries; however, the obligations under the Code of Obligations fall on the Swiss employer. Anyone who omits the consultation or carries it out only for form's sake risks the dismissals being considered unfair, with compensation of up to two months' pay per person (Art. 336 para. 2 let. c and Art. 336a para. 3 CO). In addition, employment terminated as part of a mass redundancy ends no earlier than 30 days after notification of the employment office (Art. 335g para. 4 CO). Our guide «Mass redundancy step by step» of 29 November describes the procedure in detail."
+    }
+   ],
+   "_src": "18a7e9a3d5a1"
   }
  },
  "termine": {
