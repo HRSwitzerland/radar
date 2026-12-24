@@ -40,14 +40,16 @@ _TH_PATH = os.path.join(ROOT, "data", "themen.json")
 THEMEN = json.load(open(_TH_PATH, encoding="utf-8")).get("themen", []) if os.path.exists(_TH_PATH) else []
 import i18n
 FR = i18n.FR
+TR = i18n.TR  # übersetzter Lauf (fr, it, en)
+LANG = i18n.LANG
 BASE_URL = SITE_URL  # Wurzel der Website (gemeinsame Dateien in assets/)
-if FR:
+if TR:
     _FA = i18n._load("articles.json", {})
     DATA["articles"] = i18n.overlay(DATA["articles"], _FA.get("articles", {}), "id")
     DATA["weeks"] = i18n.overlay(DATA.get("weeks", []), _FA.get("weeks", {}), "id")
     _FN = _FA.get("newsletters", {})
     DATA["newsletters"] = [dict(i, **_FN[i["id"]]) for i in DATA.get("newsletters", []) if i["id"] in _FN]
-    NL_ACTION = SITE.get("newsletter_form_action_fr", "")  # eigene Brevo-Liste und eigenes Formular für die französische Ausgabe
+    NL_ACTION = SITE.get(f"newsletter_form_action_{LANG}", "")  # eigene Brevo-Liste und eigenes Formular je Sprache
     _TT = _FA.get("termine", {})
     DATA["termine"] = [dict(t, label=_TT.get(t["label"], t["label"])) for t in DATA.get("termine", [])]
     if _FA.get("kennzahlen"):
@@ -108,12 +110,23 @@ SHORT_MONTHS = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", 
 WEEKDAYS = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 WAVE = '<svg class="wave" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46 V20 C 150 0 300 40 450 22 S 750 0 900 20 S 1100 40 1200 18 V46 Z" fill="currentColor"/></svg>'
 WAVE_FLIP = WAVE.replace('class="wave"', 'class="wave flip"')
-if FR:
-    CATS = i18n.CATS_FR
-    MONTHS, SHORT_MONTHS, WEEKDAYS = i18n.MONTHS_FR, i18n.SHORT_MONTHS_FR, i18n.WEEKDAYS_FR
+if TR:
+    CATS = i18n.CATS_TR[LANG]
+    MONTHS, SHORT_MONTHS, WEEKDAYS = i18n.MONTHS_TR[LANG], i18n.SHORT_MONTHS_TR[LANG], i18n.WEEKDAYS_TR[LANG]
 
 
-NL_JS_TXT = json.dumps(["Les # rubriques", "Aucune rubrique choisie", "# rubriques sur $", ", avec flashs info", ", sans flashs info"] if i18n.FR else ["Alle # Rubriken", "Keine Rubrik gewählt", "# von $ Rubriken", ", mit Eilmeldungen", ", ohne Eilmeldungen"], ensure_ascii=False)
+NL_JS_TXT = json.dumps({
+    "de": ["Alle # Rubriken", "Keine Rubrik gewählt", "# von $ Rubriken", ", mit Eilmeldungen", ", ohne Eilmeldungen"],
+    "fr": ["Les # rubriques", "Aucune rubrique choisie", "# rubriques sur $", ", avec flashs info", ", sans flashs info"],
+    "it": ["Tutte le # rubriche", "Nessuna rubrica scelta", "# rubriche su $", ", con notizie flash", ", senza notizie flash"],
+    "en": ["All # sections", "No section selected", "# of $ sections", ", with breaking news", ", without breaking news"],
+}[LANG], ensure_ascii=False)
+
+# Sprachmenü (ohne JavaScript): die Links füllt i18n.link_languages() mit der Gegenseite jeder Sprache
+LANG_MENU = ('<!--notr--><details class="lang-menu"><summary class="lang-switch" aria-label="Sprache · Langue · Lingua · Language" title="Sprache · Langue · Lingua · Language">'
+             + LANG.upper() + '</summary><ul class="lang-list">'
+             + "".join(f'<li><a href="{{{{LANG_{l}}}}}" hreflang="{i18n.HREFLANG[l]}" lang="{l}"{" aria-current=\"true\"" if l == LANG else ""}><b>{l.upper()}</b> {i18n.LANG_NAMES[l]}</a></li>' for l in i18n.LANGS)
+             + '</ul></details><!--/notr-->')
 
 def d_short(iso):
     y, m, d = iso.split("-")
@@ -124,12 +137,16 @@ def d_long(iso):
     y, m, d = (int(x) for x in iso.split("-"))
     if FR:
         return f"{'1er' if d == 1 else d} {MONTHS[m - 1]} {y}"
+    if i18n.IT:
+        return f"{'1°' if d == 1 else d} {MONTHS[m - 1]} {y}"
+    if i18n.EN:
+        return f"{d} {MONTHS[m - 1]} {y}"
     return f"{d}. {MONTHS[m - 1]} {y}"
 
 
 def d_day(iso):
     dt = datetime.strptime(iso, "%Y-%m-%d")
-    if FR:
+    if FR or i18n.IT:
         return f"{WEEKDAYS[dt.weekday()].capitalize()} {d_long(iso)}"
     return f"{WEEKDAYS[dt.weekday()]}, {d_long(iso)}"
 
@@ -285,7 +302,7 @@ def write(path, content):
         content = content.replace("<!--SEO:CANON-->", f'<link rel="canonical" href="{e(url)}">\n<meta property="og:url" content="{e(url)}">')
         if 'name="robots" content="noindex' not in content and path != "404.html":
             SITEMAP[url] = LASTMOD.get(path, DATA.get("updated", date.today().isoformat()))
-    if FR and path.endswith(".html"):
+    if TR and path.endswith(".html"):
         content = i18n.fix_paths(i18n.translate_html(content), BASE_URL)
     full = os.path.join(ROOT, i18n.PREFIX + path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -375,7 +392,7 @@ def tag(k, up):
     return f'<a class="tag" href="{up}rubrik/{k}.html" style="{cat_style(k)}">{e(CATS[k][1])}</a>'
 
 
-OG_ART_DIR = "assets/og/fr/artikel" if FR else "assets/og/artikel"
+OG_ART_DIR = f"assets/og/{LANG}/artikel" if TR else "assets/og/artikel"
 OG_VERSION = "2"  # erhöhen, wenn sich die Gestaltung in og.py ändert: dann werden alle Bilder neu erzeugt
 _OG_MAN = os.path.join(ROOT, OG_ART_DIR, "manifest.json")
 OG_MANIFEST = json.load(open(_OG_MAN, encoding="utf-8")) if os.path.exists(_OG_MAN) else {}
@@ -395,11 +412,11 @@ def article_og(a):
             fg, bg = PALETTE[k]
             pills = []
             if a.get("alert"):
-                pills.append(("Flash info" if FR else "Eilmeldung", "#2b2540", "#ff6f59"))
+                pills.append(({"de": "Eilmeldung", "fr": "Flash info", "it": "Notizia flash", "en": "Breaking"}[LANG], "#2b2540", "#ff6f59"))
             if a.get("type") == "hintergrund":
-                pills.append(("Analyse" if FR else "Hintergrund", "#ffd76e", "#2b2540"))
+                pills.append(({"de": "Hintergrund", "fr": "Analyse", "it": "Approfondimento", "en": "In depth"}[LANG], "#ffd76e", "#2b2540"))
             if a.get("effective"):
-                pills.append(((f"dès le {d_short(a['effective'])}" if FR else f"gilt ab {d_short(a['effective'])}"), "#c0392b", "#ffe8e2"))
+                pills.append(({"de": "gilt ab ", "fr": "dès le ", "it": "dal ", "en": "from "}[LANG] + d_short(a['effective']), "#c0392b", "#ffe8e2"))
             og.render(full, a["title"], CATS[k][0], d_short(a["published"]), light_variant(fg, bg), bg, pills)
             OG_MANIFEST[a["id"]] = key
         except Exception as ex:
@@ -460,7 +477,7 @@ FOOT_LINKS = [("thema/arbeitsrecht-schweiz.html", "Arbeitsrecht Schweiz"), ("new
               ("karriere.html", "Karriere im HR")] + ([("stellen.html", "HR-Jobs")] if JOBS_ON else []) + [("weiterbildung.html", "HR-Weiterbildung"), ("ausbildung.html", "HR-Studium")] + \
              [("suche.html", "Suche"), ("feed.xml", "RSS-Feed"), ("ueber.html", "Über"), ("redaktion.html", "Redaktion")] + ([("unterstuetzen.html", "Unterstützen")] if SUPPORT_URL else []) + \
              ([("impressum.html", "Impressum"), ("datenschutz.html", "Datenschutz")] if HAS_PUBLISHER else [])
-if FR:  # Vorlagen gibt es nur auf Deutsch
+if TR:  # Vorlagen gibt es nur auf Deutsch
     FOOT_LINKS = [x for x in FOOT_LINKS if not x[0].startswith("vorlagen/")]
 
 
@@ -534,7 +551,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
       {nav("newsletter.html", "Newsletter", "newsletter", "cta")}
       <button type="button" class="icon-link theme-toggle" id="theme-toggle" aria-label="Dunkel- oder Hellmodus umschalten" title="Hell/Dunkel umschalten"><span class="t-moon">{MOON}</span><span class="t-sun">{SUN}</span></button>
       <a href="{up}suche.html" class="icon-link{' is-active' if active == 'suche' else ''}" aria-label="Suche">{SEARCH}</a>
-      <a href="{{{{LANGALT}}}}" class="lang-switch" hreflang="{'de' if FR else 'fr'}" lang="{'de' if FR else 'fr'}" title="{'Deutsch' if FR else 'Français'}">{'DE' if FR else 'FR'}</a>
+      {LANG_MENU}
     </nav>
   </div>
 </header>
@@ -844,9 +861,11 @@ def _hexmix(h, o, t):
 
 
 def binder_stack_svg():
-    """Titelbild der Startseite: Stapel Bundesordner, beschriftet nach Themen, in den Rubrikfarben (DE/FR)."""
-    labels = (["Droit du travail", "Salaire & AVS", "Licenciement", "Protection des données", "Assurances sociales"] if i18n.FR
-              else ["Arbeitsrecht", "Lohn & AHV", "Kündigung", "Datenschutz", "Sozialversicherungen"])
+    """Titelbild der Startseite: Stapel Bundesordner, beschriftet nach Themen, in den Rubrikfarben (alle Sprachen)."""
+    labels = {"de": ["Arbeitsrecht", "Lohn & AHV", "Kündigung", "Datenschutz", "Sozialversicherungen"],
+              "fr": ["Droit du travail", "Salaire & AVS", "Licenciement", "Protection des données", "Assurances sociales"],
+              "it": ["Diritto del lavoro", "Salario & AVS", "Disdetta", "Protezione dei dati", "Assicurazioni sociali"],
+              "en": ["Employment law", "Pay & pensions", "Dismissal", "Data protection", "Social insurance"]}[LANG]
     colors = ["#5a46d6", "#217b5d", "#ff6f59", "#3d5a80", "#2b6eaa"]
     tilt = [(-1.6, 40), (1.1, -10), (-0.8, 60), (1.4, 10), (-1.0, 45)]
     W, H = 820, 118
@@ -975,7 +994,7 @@ def nl_inline(up="", heading="Das Wichtigste der Woche im Postfach",
     <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required><span>Ich bin einverstanden, dass meine E-Mail-Adresse für den Newsletter gespeichert und vom Versanddienst Brevo verarbeitet wird. Abmelden ist jederzeit möglich.{dse}</span></label>
     {topics}<input type="hidden" name="{nl.ALERT_ATTR}" value="1">
     <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-    <input type="hidden" name="locale" value="{'fr' if FR else 'de'}"><input type="hidden" name="html_type" value="simple">
+    <input type="hidden" name="locale" value="{LANG}"><input type="hidden" name="html_type" value="simple">
     <p class="nl-small">Du erhältst alle Rubriken und seltene Eilmeldungen. <a href="{up}newsletter.html#anmelden">Themen selbst wählen</a></p>
   </form>
 </div>"""
@@ -1583,7 +1602,7 @@ def search_pages():
         add(theme_href(t), t.get("seo_title") or t["title"], t.get("description"), t.get("category", "praxis"), "Thema", t.get("match", [])[:8] if isinstance(t.get("match"), list) else [])
     for k, t, d, c in tools.RECHNER:
         add(f"rechner/{k}.html", t, d, c, "Rechner", ["Rechner"])
-    for v in ([] if i18n.FR else json.load(open(i18n.data_path("vorlagen.json"), encoding="utf-8"))["vorlagen"]):
+    for v in ([] if i18n.TR else json.load(open(i18n.data_path("vorlagen.json"), encoding="utf-8"))["vorlagen"]):
         add(f"vorlagen/{v['slug']}.html", v["title"], v.get("description"), "praxis", "Vorlage", ["Vorlage", "Muster"])
     for u in urteile.all_items(me):
         if u.get("auto"):
@@ -1614,9 +1633,9 @@ def build_search():
     index = [{"id": a["id"], "t": a["title"], "x": a["teaser"], "c": a["category"], "cn": CATS[a["category"]][1],
               "g": a.get("tags", []), "r": a.get("refs", []), "d": a["published"]} for a in articles()]
     index = search_pages() + index
-    if i18n.FR:
+    if i18n.TR:
         def _fr(v):
-            return i18n.legal_fr(i18n._tr_text(v)) if isinstance(v, str) and v else v
+            return i18n.legal_tr(i18n._tr_text(v)) if isinstance(v, str) and v else v
         for ent in index:
             for k in ("t", "x", "cn"):
                 ent[k] = _fr(ent.get(k))
@@ -1839,8 +1858,10 @@ def build_newsletter():
     else:
         action = 'action="#" onsubmit="return false"'
         notice = '<p class="notice">Der Newsletter startet in Kürze. Bis dahin findest du alle Beiträge hier auf der Seite und im <a href="feed.xml">RSS-Feed</a>.</p>'
-        if FR:
-            notice = '<p class="notice">La newsletter en français démarre prochainement. D\'ici là, tu trouves tous les articles ici sur le site et dans le <a href="feed.xml">flux RSS</a>.</p>'
+        if TR:
+            notice = {"fr": '<p class="notice">La newsletter en français démarre prochainement. D\'ici là, tu trouves tous les articles ici sur le site et dans le <a href="feed.xml">flux RSS</a>.</p>',
+                      "it": '<p class="notice">La newsletter in italiano parte a breve. Nel frattempo trovi tutti gli articoli qui sul sito e nel <a href="feed.xml">feed RSS</a>.</p>',
+                      "en": '<p class="notice">The English newsletter starts soon. Until then you will find all articles here on the site and in the <a href="feed.xml">RSS feed</a>.</p>'}[LANG]
         disabled = " disabled"
     form_html = f"""<form class="nl" id="anmelden" {action}>
   <div class="field"><label for="nl-email">E-Mail-Adresse</label><input type="email" id="nl-email" name="EMAIL" required autocomplete="email" placeholder="vorname.name@firma.ch"></div>
@@ -1851,7 +1872,7 @@ def build_newsletter():
   </details>
   <label class="consent"><input type="checkbox" id="nl-consent" name="OPT_IN" value="1" required><span>Ich möchte den Newsletter erhalten und bin einverstanden, dass meine E-Mail-Adresse, mein Vorname und meine Themenwahl dafür gespeichert und vom Versanddienst Brevo verarbeitet werden. Abmelden ist jederzeit über den Link in jeder E-Mail möglich.{" Mehr dazu in der <a href='datenschutz.html'>Datenschutzerklärung</a>." if HAS_PUBLISHER else ""}</span></label>
   <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-  <input type="hidden" name="locale" value="{'fr' if FR else 'de'}"><input type="hidden" name="html_type" value="simple">
+  <input type="hidden" name="locale" value="{LANG}"><input type="hidden" name="html_type" value="simple">
   <div><button class="btn red" type="submit"{disabled}>Newsletter abonnieren</button></div>
   <p class="nl-hint">Nach dem Absenden erhältst du eine E-Mail mit einem Bestätigungslink. Erst nach dem Klick darauf ist die Anmeldung aktiv.</p>
 </form>"""
@@ -2007,11 +2028,11 @@ def rss(path, title, items):
         link = f"{SITE_URL}{i18n.PREFIX}artikel/{a['id']}.html"
         desc = f"<p>{e(a['teaser'])}</p>"
         entries += f"""<item><title>{e(a['title'])}</title><link>{link}</link><guid isPermaLink="true">{link}</guid>
-<pubDate>{rfc(a['published'])}</pubDate><category>{e(i18n._tr_text(CATS[a['category']][0]) if FR else CATS[a['category']][0])}</category><description>{e(desc)}</description></item>
+<pubDate>{rfc(a['published'])}</pubDate><category>{e(CATS[a['category']][0])}</category><description>{e(desc)}</description></item>
 """
     write(path, f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>{e(title)}</title><link>{SITE_URL}{i18n.PREFIX}</link>
-<description>{"L'essentiel du jour pour les professionnels RH en Suisse" if FR else "Täglich das Wichtigste für HR-Profis in der Schweiz"}</description><language>{"fr-ch" if FR else "de-ch"}</language>
+<rss version="2.0"><channel><title>{e(i18n._tr_text(title) if TR else title)}</title><link>{SITE_URL}{i18n.PREFIX}</link>
+<description>{ {"de": "Täglich das Wichtigste für HR-Profis in der Schweiz", "fr": "L'essentiel du jour pour les professionnels RH en Suisse", "it": "Ogni giorno l'essenziale per i professionisti HR in Svizzera", "en": "Daily essentials for HR professionals in Switzerland"}[LANG] }</description><language>{ {"de": "de-ch", "fr": "fr-ch", "it": "it-ch", "en": "en"}[LANG] }</language>
 <lastBuildDate>{rfc(DATA['updated'])}</lastBuildDate>
 {entries}</channel></rss>
 """)
@@ -2366,7 +2387,7 @@ def build_sitemap():
     cutoff = (datetime.strptime(DATA.get("updated", date.today().isoformat()), "%Y-%m-%d") - timedelta(days=2)).strftime("%Y-%m-%d")
     news = "".join(
         f'<url><loc>{e(SITE_URL + i18n.PREFIX)}artikel/{e(a["id"])}.html</loc><news:news><news:publication><news:name>{e(SITE_NAME)}</news:name>'
-        f'<news:language>{"fr" if FR else "de"}</news:language></news:publication><news:publication_date>{a["published"]}</news:publication_date>'
+        f'<news:language>{LANG}</news:language></news:publication><news:publication_date>{a["published"]}</news:publication_date>'
         f'<news:title>{e(a["title"])}</news:title></news:news></url>'
         for a in DATA["articles"] if a["published"] >= cutoff)
     write("news-sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
@@ -2388,7 +2409,7 @@ def build_sitemap():
     _llms += ["", "## Neueste Beiträge"]
     _llms += [f"- [{a['title']}]({SITE_URL}artikel/{a['id']}.html) ({a['published']}): {a.get('teaser', '')}" for a in articles()[:40]]
     write("llms.txt", "\n".join(_llms) + "\n")
-    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: {base}vorschau/\nDisallow: {base}assets/downloads/\nDisallow: {base}newsletter/vorlagen/\n\nSitemap: {SITE_URL}sitemap.xml\nSitemap: {SITE_URL}news-sitemap.xml\nSitemap: {SITE_URL}fr/sitemap.xml\nSitemap: {SITE_URL}fr/news-sitemap.xml\n")
+    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: {base}vorschau/\nDisallow: {base}assets/downloads/\nDisallow: {base}newsletter/vorlagen/\n\nSitemap: {SITE_URL}sitemap.xml\nSitemap: {SITE_URL}news-sitemap.xml" + "".join(f"\nSitemap: {SITE_URL}{l}/sitemap.xml\nSitemap: {SITE_URL}{l}/news-sitemap.xml" for l in i18n.LANGS if l != "de") + "\n")
 
 
 def check():
@@ -2423,12 +2444,13 @@ def main():
     build_background_page()
     drafts = build_drafts()
     build_newsletter()
-    if not FR:
+    if not TR:
         nl.write_outbox(ROOT, DATA, articles(), CATS, PALETTE, ORDER, SITE_NAME, SITE_URL, upcoming_list())
     elif NL_ACTION:
-        # Französische Ausgabe: gleiche Aufträge, übersetzt, für die französische Liste (send_newsletter.py: BREVO_LIST_ID_FR)
+        # Ausgabe in der Sprache des Laufs: gleiche Aufträge, übersetzt, für die Liste dieser Sprache
+        # (send_newsletter.py: BREVO_LIST_ID_<SPRACHE> bzw. site.brevo_list_id_<sprache>)
         nl.write_outbox(ROOT, DATA, articles(), CATS, PALETTE, ORDER, SITE_NAME, SITE_URL, upcoming_list(),
-                        lang="fr", transform=lambda h: i18n.fix_paths(i18n.translate_html(h), BASE_URL))
+                        lang=LANG, transform=lambda h: i18n.fix_paths(i18n.translate_html(h), BASE_URL))
     build_about()
     build_redaktion()
     build_legal()
@@ -2447,19 +2469,24 @@ def main():
     build_tools_hub()
     build_404()
     build_sitemap()
-    if FR:
-        print(f"FR: {len(DATA['articles'])} articles, {len(THEMEN)} pages thématiques, {len(i18n.MISSING)} textes d'interface sans traduction")
-        with open(os.path.join(ROOT, "data", "fr", "_kontrolle_unuebersetzt.json"), "w", encoding="utf-8") as f2:
+    if TR:
+        print(f"{LANG.upper()}: {len(DATA['articles'])} Artikel, {len(THEMEN)} Themenseiten, {len(i18n.MISSING)} Oberflächentexte ohne Übersetzung")
+        os.makedirs(os.path.join(ROOT, "data", LANG), exist_ok=True)
+        with open(os.path.join(ROOT, "data", LANG, "_kontrolle_unuebersetzt.json"), "w", encoding="utf-8") as f2:
             json.dump(sorted(i18n.ALL_KEPT, key=lambda k: -i18n.ALL_KEPT[k]), f2, ensure_ascii=False, indent=0)
-        with open(os.path.join(ROOT, "fr", "_missing_ui.json"), "w", encoding="utf-8") as f:
+        with open(os.path.join(ROOT, LANG, "_missing_ui.json"), "w", encoding="utf-8") as f:
             json.dump(sorted(i18n.MISSING), f, ensure_ascii=False, indent=0)
         return
     import subprocess
-    r = subprocess.run([sys.executable, os.path.abspath(__file__)], env=dict(os.environ, HR_LANG="fr"), capture_output=True, text=True)
-    if r.returncode != 0:
-        print(r.stdout[-2000:], r.stderr[-4000:])
-        raise SystemExit("FEHLER im französischen Build")
-    print((r.stdout.strip().splitlines() or [""])[-1])
+    # übersetzte Fassungen parallel bauen (jede schreibt in ihren eigenen Ordner)
+    procs = {l: subprocess.Popen([sys.executable, os.path.abspath(__file__)], env=dict(os.environ, HR_LANG=l), stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+             for l in i18n.LANGS if l != "de"}
+    for l, pr in procs.items():
+        out, err = pr.communicate()
+        if pr.returncode != 0:
+            print(out[-2000:], err[-4000:])
+            raise SystemExit(f"FEHLER im Build {l.upper()}")
+        print((out.strip().splitlines() or [""])[-1])
     n = i18n.link_languages(ROOT, BASE_URL)
     print(f"Sprachverknüpfung: {n} Seiten")
     print(f"OK: {len(DATA['articles'])} Artikel in {len(CATS)} Rubriken, {drafts} Entwürfe")

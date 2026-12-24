@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Gibt die nächsten noch nicht übersetzten Einträge als JSON-Vorlage aus (zum Übersetzen ins Französische).
 
-Aufruf: python3 scripts/fr_todo.py <articles|themen|urteile|praxisfragen> [anzahl] > /tmp/todo.json
+Aufruf: python3 scripts/fr_todo.py <articles|themen|urteile|praxisfragen|weeks|newsletters> [anzahl] [--lang fr|it|en] > /tmp/todo.json
+(ohne --lang: fr; für Italienisch --lang it, für Englisch --lang en)
 Danach alle Texte in der Datei übersetzen (Schlüssel, Links und Feldnamen unverändert lassen)
 und mit  python3 scripts/fr_merge.py <art> /tmp/todo.json  übernehmen.
 Ohne Anzahl: zeigt nur, wie viele noch fehlen.
@@ -13,6 +14,14 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Zielsprache: --lang fr|it|en (Standard fr)
+LANG = "fr"
+if "--lang" in sys.argv:
+    _i = sys.argv.index("--lang")
+    LANG = sys.argv[_i + 1]
+    del sys.argv[_i:_i + 2]
+assert LANG in ("fr", "it", "en"), "--lang muss fr, it oder en sein"
+
 SPEC = {
     # art: (quelldatei, liste, schlüssel, felder zum übersetzen, sortierung neueste zuerst)
     "articles": ("articles.json", "articles", "id", ["title", "seo_title", "teaser", "summary", "takeaways", "sections"], "published"),
@@ -61,7 +70,7 @@ def main():
     if isinstance(items, dict):
         items = [dict(v, **{key: k}) for k, v in items.items()]
     tf, tk = TARGET[kind]
-    done = (load(os.path.join(ROOT, "data", "fr", tf), {}) or {}).get(tk, {})
+    done = (load(os.path.join(ROOT, "data", LANG, tf), {}) or {}).get(tk, {})
     # offen: noch nie übersetzt, oder das deutsche Original hat sich seither geändert (neu: zuerst)
     todo = [x for x in items if x.get(key) not in done or done[x[key]].get("_src") not in (None, src_hash(kind, x))]
     if ids is not None:
@@ -69,7 +78,7 @@ def main():
     if sort:
         todo.sort(key=lambda x: x.get(sort, ""), reverse=True)
     if not n:
-        print(f"{kind}: {len(todo)} von {len(items)} noch nicht übersetzt", file=sys.stderr)
+        print(f"{kind} [{LANG}]: {len(todo)} von {len(items)} noch nicht übersetzt", file=sys.stderr)
         return
     out = {}
     for x in todo[:n]:

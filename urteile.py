@@ -65,7 +65,7 @@ def bger_url(az):
 def all_items(B):
     path = os.path.join(B.ROOT, "data", "urteile.json")
     cur = json.load(open(path, encoding="utf-8")).get("items", []) if os.path.exists(path) else []
-    cur = B.i18n.overlay(cur, B.i18n._load("urteile.json", {}).get("items", {}), "az") if B.FR else cur
+    cur = B.i18n.overlay(cur, B.i18n._load("urteile.json", {}).get("items", {}), "az") if B.TR else cur
     out = []
     for it in cur:
         d = dict(it)
@@ -96,13 +96,13 @@ def all_items(B):
 
 
 def az_key(s):
-    """Vergleichsschlüssel für Urteilsnummern (DE/FR): «BGE 132 III 115», «ATF 132 III 115», «BGer 4A_44/2021», «TF 4A_44/2021»."""
-    s = re.sub(r"^(BGer|TF|Urteil|arrêt)\s+", "", (s or "").strip())
-    s = re.sub(r"^ATF\b", "BGE", s)
+    """Vergleichsschlüssel für Urteilsnummern (alle Sprachen): «BGE/ATF/DTF 132 III 115», «BGer/TF/FSC 4A_44/2021»."""
+    s = re.sub(r"^(BGer|TF|FSC|Urteil|arrêt|sentenza)\s+", "", (s or "").strip())
+    s = re.sub(r"^(ATF|DTF)\b", "BGE", s)
     return re.sub(r"\s+", " ", s).upper()
 
 
-_AZ_IN_TEXT = re.compile(r"\b(?:BGE|ATF) \d{3} (?:I{1,3}|IV|V) \d+|\b\d[A-Z]_\d+/\d{4}\b")
+_AZ_IN_TEXT = re.compile(r"\b(?:BGE|ATF|DTF) \d{3} (?:I{1,3}|IV|V) \d+|\b\d[A-Z]_\d+/\d{4}\b")
 
 
 def article_mentions(a):

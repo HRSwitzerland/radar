@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Übernimmt französische Übersetzungen aus einer Stapeldatei in die passende Datei in data/fr/.
+"""Übernimmt Übersetzungen aus einer Stapeldatei in die passende Datei in data/<sprache>/ (fr, it, en).
 
-Aufruf: python3 scripts/fr_merge.py <art> <stapeldatei.json>
+Aufruf: python3 scripts/fr_merge.py <art> <stapeldatei.json> [--lang fr|it|en]   (ohne --lang: fr)
   art = articles | weeks | termine | themen | praxisfragen | urteile | software | ui
 Die Stapeldatei enthält ein Objekt {schlüssel: {feld: übersetzung}} (bei ui: {"exact": {...}, "sub": {...}}).
 """
@@ -10,7 +10,15 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FR = os.path.join(ROOT, "data", "fr")
+# Zielsprache: --lang fr|it|en (Standard fr)
+LANG = "fr"
+if "--lang" in sys.argv:
+    _i = sys.argv.index("--lang")
+    LANG = sys.argv[_i + 1]
+    del sys.argv[_i:_i + 2]
+assert LANG in ("fr", "it", "en"), "--lang muss fr, it oder en sein"
+FR = os.path.join(ROOT, "data", LANG)
+os.makedirs(FR, exist_ok=True)
 TARGET = {
     "articles": ("articles.json", "articles"),
     "weeks": ("articles.json", "weeks"),

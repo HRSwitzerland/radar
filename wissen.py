@@ -232,7 +232,7 @@ def build_urteile():
 def build_all(b):
     global B
     B = b
-    if not B.FR:
+    if not B.TR:
         build_vorlagen()  # Vorlagen (Word/PDF) gibt es vorerst nur auf Deutsch
     build_feiertage()
     build_zulagen()

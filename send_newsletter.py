@@ -57,13 +57,15 @@ def main():
             continue
         path = os.path.join(OUTBOX, name)
         job = json.load(open(path, encoding="utf-8"))
-        if job.get("lang") == "fr":
-            # Französische Ausgabe: eigene Liste und eigenes Eilmeldungs-Segment
+        lang = job.get("lang", "de")
+        if lang != "de":
+            # Ausgabe in einer anderen Sprache (fr, it, en): eigene Liste und eigenes Eilmeldungs-Segment
             # Repo-Variablen haben Vorrang, sonst die (nicht geheimen) IDs aus data/articles.json -> site
-            lid = os.environ.get("BREVO_LIST_ID_FR", "").strip() or str(SITE.get("brevo_list_id_fr", "")).strip()
-            seg = os.environ.get("BREVO_ALERT_SEGMENT_ID_FR", "").strip() or str(SITE.get("brevo_alert_segment_id_fr", "")).strip()
+            L = lang.upper()
+            lid = os.environ.get(f"BREVO_LIST_ID_{L}", "").strip() or str(SITE.get(f"brevo_list_id_{lang}", "")).strip()
+            seg = os.environ.get(f"BREVO_ALERT_SEGMENT_ID_{L}", "").strip() or str(SITE.get(f"brevo_alert_segment_id_{lang}", "")).strip()
             if not lid:
-                print(f"{name}: keine französische Liste (BREVO_LIST_ID_FR) konfiguriert, übersprungen.")
+                print(f"{name}: keine Liste für {L} (BREVO_LIST_ID_{L}) konfiguriert, übersprungen.")
                 continue
         else:
             lid, seg = list_id, alert_seg

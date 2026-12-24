@@ -53,7 +53,7 @@ SIZE = {"k": "Kleinbetriebe", "m": "KMU", "g": "Grossunternehmen"}
 
 def load(B):
     d = json.load(open(os.path.join(B.ROOT, "data", "software.json"), encoding="utf-8"))
-    if B.FR:
+    if B.TR:
         tr = B.i18n._load("software.json", {}).get("tools", {})
         d["tools"] = [dict(t, **tr.get(t["n"], {})) for t in d["tools"]]
     return d
