@@ -739,6 +739,319 @@
     }
    ],
    "_src": "b90f96b9d948"
+  },
+  "kuendigung": {
+   "title": "Il licenziamento nel diritto del lavoro: termini, forma e protezione",
+   "seo_title": "Termine di disdetta Svizzera: termini, forma, abuso",
+   "description": "Termini di disdetta secondo il CO, licenziamento nel periodo di prova, motivazione, licenziamento abusivo e opposizione: la panoramica per l'HR, con calcolatore e sentenze attuali.",
+   "intro": "Nel diritto del lavoro svizzero il licenziamento ordinario è di principio libero: datori di lavoro e lavoratori possono porre fine a un rapporto di lavoro di durata indeterminata senza un motivo particolare. Pongono limiti i termini di disdetta, i periodi di protezione e il divieto di licenziamento abusivo. Qui trovi le regole di base, gli errori tipici e tutti gli articoli sul tema.",
+   "sections": [
+    {
+     "h": "I termini di disdetta legali",
+     "p": "Durante il periodo di prova il rapporto di lavoro può essere disdetto in ogni momento con un termine di sette giorni (art. 335b CO). In seguito valgono secondo l'art. 335c CO nel primo anno di servizio un mese, dal secondo al nono anno di servizio compreso due mesi e dal decimo anno di servizio tre mesi, ciascuno per la fine di un mese; per contratto può essere convenuto anche un altro termine finale. Deroghe sono possibili per accordo scritto, contratto normale di lavoro o contratto collettivo di lavoro; sotto un mese il termine può essere ridotto solo tramite CCL e solo per il primo anno di servizio. Se il datore di lavoro licenzia e sussiste ancora il diritto al congedo dell'altro genitore, il termine di disdetta si prolunga dei giorni di congedo non goduti (art. 335c cpv. 3 CO)."
+    },
+    {
+     "h": "Forma e motivazione",
+     "p": "La legge non prescrive alcuna forma per il licenziamento, un licenziamento orale è valido; contratto di lavoro, CCL o CNL possono però esigere la forma scritta. Per motivi di prova si raccomanda comunque la forma scritta con ricezione provabile, per esempio per raccomandata o consegna personale contro firma. Determinante è il momento in cui il licenziamento giunge alla destinataria o al destinatario, non la data del timbro postale; la ricezione deve provarla la parte che licenzia. Su richiesta la parte che licenzia deve motivare per iscritto il licenziamento (art. 335 cpv. 2 CO). La motivazione dovrebbe essere veritiera e completa, perché in una successiva controversia diventa spesso il mezzo di prova centrale."
+    },
+    {
+     "h": "Licenziamento abusivo",
+     "p": "È abusivo un licenziamento per esempio a causa di una caratteristica personale, a causa dell'esercizio di diritti costituzionali, come licenziamento per vendetta dopo aver fatto valere pretese derivanti dal rapporto di lavoro o in caso di licenziamento collettivo senza consultazione (art. 336 CO). Il licenziamento resta valido, ma la persona interessata può chiedere un'indennità fino a sei salari mensili, in caso di mancata consultazione nel licenziamento collettivo al massimo due salari mensili (art. 336a CO). Presupposti sono un'opposizione scritta entro la fine del termine di disdetta e un'azione entro 180 giorni dalla fine del rapporto di lavoro (art. 336b CO). L'abuso deve di principio provarlo la persona licenziata. Anche un licenziamento a causa di un conflitto sul posto di lavoro è ammesso se il datore di lavoro ha prima intrapreso e documentato passi ragionevoli per distendere la situazione; non ogni licenziamento dopo una critica è un licenziamento per vendetta (TF 4A_31/2026). Nel pacchetto Svizzera-UE entrambe le Camere hanno approvato una protezione dal licenziamento rafforzata per le rappresentanze elette dei lavoratori; nulla di ciò è in vigore, votazione finale e votazione popolare sono ancora in sospeso."
+    },
+    {
+     "h": "Errori tipici nella pratica",
+     "p": "Spesso si trascurano i periodi di protezione, per esempio quando un licenziamento è pronunciato poco dopo una notifica di malattia, oppure si calcola in modo errato il termine finale. Un licenziamento da parte del datore di lavoro durante un periodo di protezione è nullo (art. 336c CO). Una nuova malattia sufficientemente indipendente dal primo evento può far scattare un nuovo periodo di protezione, anche se il primo è già scaduto; l'indipendenza deve provarla la persona lavoratrice (TF 4A_236/2026). Problematici sono anche i licenziamenti la cui cronologia dà l'impressione di una reazione a un reclamo o a un certificato medico. Una documentazione accurata dei problemi di prestazione o di comportamento e un processo ordinato con colloquio, ammonimento e decisione proteggono da tali accuse."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quanto dura il termine di disdetta nel periodo di prova?",
+     "a": "Sette giorni, salvo diverso accordo scritto nel contratto di lavoro, nel CNL o nel CCL. Il licenziamento è possibile in ogni momento, non solo per la fine di un mese (art. 335b CO)."
+    },
+    {
+     "q": "Un licenziamento deve essere motivato?",
+     "a": "Solo su richiesta della parte licenziata, ma allora per iscritto (art. 335 cpv. 2 CO). Una motivazione mancante non rende invalido il licenziamento."
+    },
+    {
+     "q": "Che cosa si rischia in caso di licenziamento abusivo?",
+     "a": "Il licenziamento resta efficace. Il tribunale può però riconoscere un'indennità fino a sei salari mensili (in caso di mancata consultazione nel licenziamento collettivo al massimo due), se la persona interessata ha fatto tempestivamente opposizione per iscritto e ha agito in giudizio entro 180 giorni dalla fine del rapporto di lavoro."
+    },
+    {
+     "q": "Posso licenziare durante una malattia?",
+     "a": "Dopo il periodo di prova non durante il periodo di protezione: in caso di incapacità al lavoro non colpevole dura 30 giorni nel primo, 90 giorni dal secondo al quinto e 180 giorni dal sesto anno di servizio. Un licenziamento in questo periodo è nullo. Un licenziamento pronunciato prima resta valido, ma il termine di disdetta è interrotto (art. 336c CO)."
+    }
+   ],
+   "_src": "d18df2ba9f9e"
+  },
+  "kuendigungsgespraech": {
+   "title": "Colloquio di licenziamento: checklist e guida al colloquio",
+   "short": "Colloquio di licenziamento",
+   "seo_title": "Condurre un colloquio di licenziamento: checklist e guida per l'HR",
+   "description": "Preparare e condurre correttamente un colloquio di licenziamento: che cosa l'HR deve verificare prima, come si svolge il colloquio, che cosa fare dopo. Con checklist e guida in Word e PDF.",
+   "intro": "Giuridicamente un licenziamento si pronuncia in fretta, umanamente è però uno dei colloqui più difficili nella quotidianità di un quadro. Con questa checklist verifichi prima le insidie giuridiche, conduci il colloquio in modo chiaro e rispettoso e dopo non dimentichi nulla.",
+   "sections": [
+    {
+     "h": "Che cosa conta",
+     "p": "Un buon colloquio di licenziamento è breve, chiaro e rispettoso. La decisione è presa e non viene negoziata. La persona interessata deve sapere nei primi minuti di che cosa si tratta, e alla fine sapere come si prosegue. Gli errori avvengono per lo più prima: un periodo di protezione trascurato, una documentazione mancante o un momento percepito come offensivo. Conta anche il modo: una grave lesione della personalità nel contesto del licenziamento, per esempio un annuncio umiliante, può rendere abusivo un licenziamento di per sé ammissibile; un comportamento semplicemente maldestro o scortese non basta però (DTF 132 III 115)."
+    },
+    {
+     "h": "Che cosa dici nel colloquio e che cosa è meglio evitare",
+     "items": [
+      {
+       "t": "Bene",
+       "d": "«Oggi ho una notizia difficile per Lei: abbiamo deciso di disdire il rapporto di lavoro con Lei.»"
+      },
+      {
+       "t": "Bene",
+       "d": "«Il motivo è la soppressione del Suo posto nell'ambito della riorganizzazione. Non ha nulla a che vedere con la Sua persona.» (solo se è vero)"
+      },
+      {
+       "t": "Bene",
+       "d": "«Capisco che sia uno shock. Si prenda il tempo di cui ha bisogno.»"
+      },
+      {
+       "t": "Evitare",
+       "d": "Lunghe introduzioni e chiacchiere prima che arrivi la notizia."
+      },
+      {
+       "t": "Evitare",
+       "d": "«La capisco bene, io avrei deciso diversamente.» Prendere le distanze dalla decisione indebolisce la conduzione e invita a negoziare."
+      },
+      {
+       "t": "Evitare",
+       "d": "Nuove accuse, discussione di singoli episodi o affermazioni su età, salute, famiglia o origine. Tali osservazioni possono servire in seguito come indizio di un motivo abusivo."
+      },
+      {
+       "t": "Evitare",
+       "d": "Promesse che non puoi mantenere, per esempio sul contenuto del certificato di lavoro o su un'indennità di partenza."
+      }
+     ]
+    },
+    {
+     "h": "Svolgimento in 15-20 minuti",
+     "items": [
+      {
+       "t": "1. Saluto, breve",
+       "d": "Niente frasi di circostanza, direttamente al motivo."
+      },
+      {
+       "t": "2. Comunicare la decisione",
+       "d": "Nei primi due minuti, con parole semplici."
+      },
+      {
+       "t": "3. Indicare brevemente il motivo",
+       "d": "In modo oggettivo, in una o due frasi, senza discussione."
+      },
+      {
+       "t": "4. Lasciare spazio alla reazione",
+       "d": "Fare una pausa, ascoltare, non giustificarsi."
+      },
+      {
+       "t": "5. Spiegare i fatti",
+       "d": "Data di fine, esonero, vacanze, salario, certificato, restituzioni."
+      },
+      {
+       "t": "6. Consegnare la lettera",
+       "d": "Far confermare la ricezione; la firma non significa consenso."
+      },
+      {
+       "t": "7. Prossimi passi",
+       "d": "Chi è la persona di contatto, quando segue un secondo colloquio, come viene informato il team."
+      }
+     ]
+    }
+   ],
+   "checklist": [
+    {
+     "h": "Prima del colloquio: verifica giuridica",
+     "items": [
+      {
+       "t": "Verificare i periodi di protezione",
+       "d": "Malattia o infortunio (anche in caso di incapacità al lavoro parziale), gravidanza e 16 settimane dopo il parto, servizio militare, civile o di protezione civile, congedo di assistenza, congedo del genitore superstite, servizio d'aiuto all'estero ordinato dall'autorità: dopo il periodo di prova un licenziamento durante un periodo di protezione è nullo (art. 336c CO). Verificare se intorno al giorno della consegna è in corso un'incapacità al lavoro; in caso di dubbio rinviare il colloquio.",
+       "th": "sperrfristen"
+      },
+      {
+       "t": "Chiarire il periodo di prova",
+       "d": "Se il periodo di prova è ancora in corso, vale un termine di disdetta di sette giorni, salvo diverso accordo (art. 335b CO), e non ci sono periodi di protezione.",
+       "th": "probezeit"
+      },
+      {
+       "t": "Calcolare termine di disdetta e data di fine",
+       "d": "Secondo contratto, CCL o legge (art. 335c CO), di regola per la fine di un mese. Il licenziamento deve giungere alla persona prima dell'inizio del termine.",
+       "th": "kuendigung"
+      },
+      {
+       "t": "Verificare il rischio di abuso",
+       "d": "La persona ha fatto valere di recente delle pretese, segnalato irregolarità o è una rappresentante dei lavoratori? I licenziamenti come reazione possono essere abusivi (art. 336 CO). Una protezione dal licenziamento rafforzata per le rappresentanze elette dei lavoratori (colloquio prima del licenziamento) è stata approvata da entrambe le Camere nel pacchetto Svizzera-UE; non è in vigore, votazione finale e votazione popolare sono ancora in sospeso.",
+       "th": "missbraeuchliche-kuendigung"
+      },
+      {
+       "t": "Collaboratori anziani e di lunga data",
+       "d": "Dovere di assistenza accresciuto: informare prima, sentire ed esaminare alternative è la migliore tutela (DTF 132 III 115). Obblighi rigidi non lo sono più dalla sentenza TF 4A_44/2021: l'età da sola non basta, determinanti sono tutte le circostanze come anni di servizio, funzione, salario e motivo del licenziamento. Documentare il modo di procedere.",
+       "th": "kuendigung-aeltere-mitarbeitende"
+      },
+      {
+       "t": "Documentazione completa",
+       "d": "Colloqui con i collaboratori, accordi sugli obiettivi, ammonimenti, valutazioni delle prestazioni. In caso di conflitti: quali misure sono state adottate per distendere la situazione?"
+      },
+      {
+       "t": "Licenziamento collettivo o CCL",
+       "d": "Se entro 30 giorni vengono pronunciati più licenziamenti per motivi economici, verificare le soglie e la procedura di consultazione. Verificare il CCL riguardo a obblighi di consultazione o di audizione.",
+       "th": "massenentlassung"
+      },
+      {
+       "t": "Riepilogare i diritti",
+       "d": "Saldo vacanze e ore supplementari, 13a mensilità e bonus pro rata, accordi di rimborso, spese, divieto di concorrenza, partecipazioni dei collaboratori."
+      }
+     ]
+    },
+    {
+     "h": "Prima del colloquio: organizzare",
+     "items": [
+      {
+       "t": "Chi conduce il colloquio?",
+       "d": "Conduce il superiore diretto, l'HR è presente. Non più di due persone da parte del datore di lavoro."
+      },
+      {
+       "t": "Lettera di licenziamento pronta",
+       "d": "Firmata, con conferma di ricezione. Portare un secondo esemplare. Modello: licenziamento da parte del datore di lavoro."
+      },
+      {
+       "t": "Decidere sull'esonero",
+       "d": "La persona resta in azienda fino alla fine o viene esonerata? Regolare espressamente vacanze e ore supplementari.",
+       "th": "freistellung"
+      },
+      {
+       "t": "Luogo e momento",
+       "d": "Una stanza tranquilla e chiusa. Un momento dopo il quale la persona possa andare a casa senza dover passare davanti a colleghe e colleghi."
+      },
+      {
+       "t": "Preparare la comunicazione",
+       "d": "Che cosa viene detto al team, ai clienti e ai fornitori e quando? Chiedere prima alla persona interessata come desidera procedere."
+      },
+      {
+       "t": "IT e accessi",
+       "d": "In caso di esonero: quando vengono bloccati gli accessi? Ci sono dati privati sui dispositivi che la persona può ancora salvare?"
+      }
+     ]
+    },
+    {
+     "h": "Sensibilità nella scelta del momento",
+     "items": [
+      {
+       "t": "Non il giorno del compleanno o di un anniversario di servizio",
+       "d": "Giuridicamente irrilevante, umanamente offensivo e resta impresso, nella persona e nel team."
+      },
+      {
+       "t": "Non poco prima di vacanze o giorni festivi",
+       "d": "Se possibile non l'ultimo giorno prima delle vacanze o immediatamente prima di Natale. Giuridicamente ammesso, ma le vacanze non sono un periodo di protezione."
+      },
+      {
+       "t": "Considerare la situazione personale",
+       "d": "Lutto in famiglia, nascita di un figlio, appena rientrati da un'assenza prolungata: qui ponderare con particolare cura."
+      },
+      {
+       "t": "Non per e-mail, telefono o davanti al team",
+       "d": "Ogni volta che è possibile di persona e a quattr'occhi (o a sei). In caso di telelavoro: video solo come eccezione, notificare comunque la lettera in modo provabile."
+      },
+      {
+       "t": "Scegliere consapevolmente il giorno della settimana",
+       "d": "Molti esperti sconsigliano il venerdì pomeriggio, perché domande e sostegno devono allora attendere fino a lunedì. All'inizio della settimana resta tempo per un colloquio successivo."
+      }
+     ]
+    },
+    {
+     "h": "Durante il colloquio",
+     "items": [
+      {
+       "t": "Decisione nei primi due minuti",
+       "d": "In modo chiaro e senza giri di parole. La decisione è definitiva e non viene negoziata."
+      },
+      {
+       "t": "Motivo breve e oggettivo",
+       "d": "Un motivo non deve essere indicato, ma una breve frase onesta è corretta. Se la persona chiede una motivazione, questa deve avvenire per iscritto (art. 335 cpv. 2 CO)."
+      },
+      {
+       "t": "Lasciare spazio alle emozioni",
+       "d": "Ascoltare, non minimizzare e non giustificarsi. Tenere a disposizione fazzoletti e acqua."
+      },
+      {
+       "t": "Consegnare la lettera, confermare la ricezione",
+       "d": "Se la persona rifiuta di confermare la ricezione, verbalizzare il colloquio con data e testimoni."
+      },
+      {
+       "t": "Informazioni importanti anche per iscritto",
+       "d": "Sotto shock si memorizza poco. Consegnare un promemoria con data di fine, esonero, vacanze, persona di contatto e assicurazioni sociali."
+      },
+      {
+       "t": "Fissare il prossimo colloquio",
+       "d": "Un colloquio successivo nei prossimi giorni per domande aperte, certificato e passaggio di consegne."
+      }
+     ]
+    },
+    {
+     "h": "Dopo il colloquio",
+     "items": [
+      {
+       "t": "Redigere una nota sul colloquio",
+       "d": "Data, partecipanti, svolgimento, reazione, consegna della lettera. Nel dossier del personale."
+      },
+      {
+       "t": "Informare il team",
+       "d": "Tempestivamente, in modo breve e rispettoso, senza dettagli sui motivi. Concordare prima con la persona interessata."
+      },
+      {
+       "t": "Salario, assicurazioni sociali e cassa pensioni",
+       "d": "Registrare l'uscita nel sistema salariale, notificarla alla cassa pensioni e all'assicurazione d'indennità giornaliera di malattia. Segnalare la copertura postuma di 31 giorni dell'assicurazione contro gli infortuni e l'assicurazione su accordo. In caso di assicurazione d'indennità giornaliera di malattia secondo la LCA informare sul diritto di passaggio all'assicurazione individuale; è compito del datore di lavoro, il termine figura nelle condizioni d'assicurazione.",
+       "th": "sozialversicherungen-lohn"
+      },
+      {
+       "t": "Indicazione sull'URC",
+       "d": "La persona dovrebbe annunciarsi il prima possibile all'URC e dimostrare ricerche di lavoro già durante il termine di disdetta."
+      },
+      {
+       "t": "Tempo per la ricerca di un impiego",
+       "d": "La persona ha diritto al tempo libero necessario per la ricerca di un impiego (art. 329 cpv. 3 CO)."
+      },
+      {
+       "t": "Certificato di lavoro",
+       "d": "La persona può chiedere in ogni momento un certificato (art. 330a CO). È usuale dopo il licenziamento un certificato intermedio e all'uscita il certificato finale.",
+       "th": "arbeitszeugnis"
+      },
+      {
+       "t": "Restituzione e conteggio",
+       "d": "Restituzione di laptop, cellulare, chiavi, badge e documenti (art. 339a CO). Conteggiare vacanze, ore supplementari e spese."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Si può licenziare qualcuno il giorno del suo compleanno?",
+     "a": "Giuridicamente sì. Il compleanno non è un periodo di protezione e non rende abusivo un licenziamento. Per rispetto e in considerazione dell'effetto sul team si dovrebbe però evitare questo giorno."
+    },
+    {
+     "q": "La persona deve firmare il licenziamento?",
+     "a": "No. Il licenziamento produce effetti con la ricezione, una firma non è necessaria. La conferma di ricezione serve solo come prova che e quando il licenziamento è stato ricevuto. Non significa consenso."
+    },
+    {
+     "q": "Devo motivare il licenziamento?",
+     "a": "Solo su richiesta. Allora la motivazione deve avvenire per iscritto (art. 335 cpv. 2 CO). Dovrebbe essere veritiera e oggettiva, perché ha un ruolo in una procedura per licenziamento abusivo."
+    },
+    {
+     "q": "Che cosa vale se la persona si ammala dopo il colloquio?",
+     "a": "Se il licenziamento è stato notificato prima della malattia, è valido. Se dopo il periodo di prova l'incapacità al lavoro cade nel termine di disdetta, questo è sospeso finché dura l'incapacità al lavoro, al massimo però 30, 90 o 180 giorni a seconda dell'anno di servizio. In seguito continua a decorrere e si prolunga fino al termine successivo, per lo più la fine di un mese (art. 336c cpv. 2 e 3 CO). Una nuova malattia indipendente dalla prima può far scattare un nuovo periodo di protezione, una ricaduta della stessa malattia no (TF 4A_236/2026)."
+    },
+    {
+     "q": "Chi dovrebbe condurre il colloquio di licenziamento?",
+     "a": "Di regola il superiore diretto, accompagnato dall'HR. Il quadro sostiene la decisione, l'HR risponde alle domande su salario, vacanze, assicurazioni sociali e certificato."
+    },
+    {
+     "q": "Si può licenziare per e-mail?",
+     "a": "Se contratto o CCL non esigono la forma scritta, un licenziamento è valido senza forma particolare. Il datore di lavoro deve però provare la ricezione, e un licenziamento per e-mail appare irrispettoso. Meglio consegnarlo personalmente o inviarlo per raccomandata."
+    }
+   ],
+   "_src": "1f1b1033cc38"
   }
  }
 }
