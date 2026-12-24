@@ -44,7 +44,7 @@ jobs:
           for f in files:
               if not f.endswith(".html") or f.startswith(skip):
                   continue
-              path = "" if f == "index.html" else f
+              path = f[: -len("index.html")] if f == "index.html" or f.endswith("/index.html") else f
               urls.append(f"https://{HOST}/{path}")
           urls = sorted(set(urls))[:10000]
           print(len(urls), "URLs")
