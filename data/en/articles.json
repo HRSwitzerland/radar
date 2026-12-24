@@ -2456,6 +2456,99 @@
     }
    ],
    "_src": "f90722604305"
+  },
+  "sanktionen-russland-1569-neue-listungen-dezember-2026": {
+   "title": "Russia sanctions: Switzerland freezes 826 companies and 743 individuals, what businesses must check now",
+   "seo_title": "Russia sanctions: 1,569 new listings from 8.12.",
+   "teaser": "The EAER is adopting the EU's largest sanctions round yet against Russia's arms industry. Since 8 December, 11 pm, an asset freeze and a ban on making funds available apply to 1,569 new entries, including for Swiss SMEs.",
+   "summary": "On 7 December 2026, the EAER expanded Annex 8 of the Ukraine Ordinance by 743 natural persons and 826 organisations and amended 223 existing entries; the changes apply from 8 December 2026, 11 pm. Switzerland is thus following the listings adopted by the EU on 12 October 2026 against the Russian military-industrial complex. An asset freeze and a ban on making funds available apply to all newly listed individuals and companies, including businesses they own or control by 50 percent or more. Not only banks are affected, but any company with customers, suppliers or holdings with links to Russia.",
+   "takeaways": [
+    "Screen customers, suppliers and holdings against Annex 8 immediately after entry into force on 8 December 2026, 11 pm, and document it.",
+    "Check ownership and control as well: companies that are 50 percent or more owned or controlled by listed persons are also covered by the freeze.",
+    "If there is a match, make no further payments or deliveries, freeze the assets and inform SECO; releases only in consultation with SECO.",
+    "In groups with EU companies, align the checks, as the same listings have applied in the EU since 12 October 2026."
+   ],
+   "sections": [
+    {
+     "h": "What the EAER has decided",
+     "p": "On 7 December, the Federal Department of Economic Affairs, Education and Research amended Annexes 2 and 8 of the Ordinance on Measures in connection with the Situation in Ukraine (SR 946.231.176.72). 743 natural persons and 826 organisations have been added, and the details of 223 already listed persons and organisations have been changed. The changes enter into force on 8 December 2026 at 11 pm. The listings correspond to the package adopted by the Council of the EU on 12 October 2026 as its largest single round so far: 826 companies and 743 executives from the Russian arms industry, according to expert commentary more than half of them from the ballistic missile production chain. Only at the beginning of November had the Federal Council adopted the EU's 21st sanctions package."
+    },
+    {
+     "h": "What listing means legally",
+     "p": "The funds and economic resources of listed persons are frozen, and it is prohibited to make funds or economic resources available to them, directly or indirectly (Art. 15 of the Ukraine Ordinance). This covers not only payments but also deliveries of goods, services or leases. According to SECO's interpretation guidance, the measures also apply to companies in which listed persons hold 50 percent or more directly or indirectly, with the shares of several listed persons added together; control via the board of directors or voting rights is presumed. Anyone holding or managing frozen assets must report them to SECO. Breaches of the Embargo Act are criminal offences; intentional breaches can be punished with a custodial sentence of up to one year, serious cases up to five years, and negligent breaches with a fine of up to CHF 100,000."
+    },
+    {
+     "h": "Why SMEs are affected too",
+     "p": "The newly listed companies come mainly from electronics, mechanical engineering, aerospace and industrial technology. Swiss suppliers, traders and service providers whose products are civilian, such as components, software or maintenance services, may therefore also be affected. Because business with Russia often runs through intermediaries in third countries, screening only direct contractual partners is often not enough. There is also the time lag: in the EU the listings have been in effect for two months. Swiss groups with EU companies already had to observe them there, while in Switzerland they apply only now, so checks should be coordinated across all group companies."
+    },
+    {
+     "h": "What to do now",
+     "p": "First, screen the customer, supplier and holdings master data against the updated lists; SECO provides the consolidated annexes as PDF and XML and offers a search for sanctions targets. If there are matches, stop payments, deliveries and services immediately, freeze the assets and inform SECO at sanctions@seco.admin.ch. Check ongoing contracts, open receivables and orders for indirect links, especially where ownership is unclear. Because sanctions lists have been expanded regularly and sometimes at short notice since 2022, automated screening with a documented review process is worthwhile, also as evidence for banks and authorities."
+    }
+   ],
+   "_src": "5a46c5754014"
+  },
+  "wiedereingliederung-krankheit-rework-profil-arbeitgeber": {
+   "title": "Return to work after illness: what the free reWork Profil tool offers employers",
+   "seo_title": "Return to work: free reWork Profil tool for HR",
+   "teaser": "The federal government and the Swiss Employers' Association take stock: more than 6,000 people have used the dialogue tool for returning to work, most of them employers. How it works and where HR can use it.",
+   "summary": "The Federal Department of Home Affairs (FSIO) and the Swiss Employers' Association report positively on the digital dialogue tool «reWork Profil». Since May 2025 more than 6,000 people have used it, 61 percent of them employers. The free tool describes the requirements of a job in such a way that doctors can assess partial fitness for work more precisely. The four-year framework agreement expires at the end of 2026, and further roll-out is being negotiated.",
+   "takeaways": [
+    "In the case of long or recurring absences, seek a conversation early and, with the employee's consent, prepare a job profile for the treating doctor.",
+    "Ask the doctor for an assessment of fitness for work for specific tasks, not a diagnosis; keep health data separate from the personnel file and confidential.",
+    "If a longer limitation is foreseeable, consider early notification to the IV (invalidity insurance) and inform the person concerned beforehand.",
+    "Clarify with the daily sickness allowance insurer whether it offers case management and how it handles graduated returns to work."
+   ],
+   "sections": [
+    {
+     "h": "What the government and employers report",
+     "p": "In 2022, the FDHA, represented by the Federal Social Insurance Office, and the Swiss Employers' Association agreed to work together to strengthen the integration of people with health limitations into the primary labour market. At its core is «reWork Profil», implemented by the Compasso association. The tool contains 65 occupational profiles developed with 16 industry associations. According to a statement of 8 December, more than 6,000 people have used it since its launch in May 2025: 61 percent employers, 13 percent insurers, 12 percent doctors and 8 percent employees. The framework agreement ends in December 2026; the FSIO and the Employers' Association are discussing a Switzerland-wide roll-out."
+    },
+    {
+     "h": "How the dialogue with the doctor works",
+     "p": "The problem is well known: medical certificates often state 0 or 100 percent incapacity for work because the doctor does not know the job. reWork addresses exactly this. Employer and employee jointly describe the tasks and demands of the job in structured modules, starting from an occupational profile. On this basis, the doctor assesses which tasks are possible and to what extent, and the result is brought together in a fitness-for-work certificate. The documents are treated as confidential personal data and can be sent encrypted via HIN; use is free of charge, as a guest or registered user. There is also a savings calculator and case studies for SMEs."
+    },
+    {
+     "h": "Legal framework for HR",
+     "p": "There is no obligation to use the tool, and employees do not have to disclose a diagnosis to their employer. A fitness-for-work certificate should therefore describe only capacity, not the illness. The duty of care under Art. 328 CO requires employers to take health into account; this includes enabling a gradual return where reasonable. If it becomes apparent that earning capacity may be limited for longer, employers too may notify the IV of a person for early detection; the person concerned must be informed beforehand. The IV can then consider early intervention measures such as adapting the workplace, but there is no legal entitlement to them."
+    },
+    {
+     "h": "Context",
+     "p": "Partial fitness for work matters to employers in two ways: it shortens absences and maintains contact with the business, which is crucial for a return. How legally demanding reintegration can be is shown by a recently published Federal Supreme Court judgment on dismissal after prolonged illness in the public sector. At the same time, Parliament wants to clarify through a motion how far medical confidentiality towards employers should be relaxed. Structured tools such as reWork offer a middle way: more information about fitness for work, without medical details."
+    }
+   ],
+   "_src": "32a6d7c4428d"
+  },
+  "weihnachtsessen-firmenanlass-arbeitszeit-unfall-belaestigung": {
+   "title": "Christmas dinner and company events: what HR needs to know about working time, accidents and harassment",
+   "seo_title": "Christmas party at work: working time, accidents, harassment",
+   "teaser": "In December one staff event follows another. Whether attendance is compulsory, whether the evening counts as working time, who pays in the event of an accident and what the employer is liable for depend on a few points that HR should clarify in advance.",
+   "summary": "If attending the Christmas dinner is voluntary, the event is free time, even if it starts during normal working hours; it only becomes working time if the employer orders attendance or effectively requires it, and after working hours as overtime. If the employer closes the business for the party, pay remains owed and no minus hours arise. Accidents at an event organised or co-funded by the business that is more or less compulsory are generally occupational accidents; voluntary leisure events are covered by non-occupational accident insurance. The duty of care and the duty to prevent sexual harassment also apply at company events. A short invitation with clear information and a code of conduct significantly reduce the risks.",
+   "takeaways": [
+    "State clearly in the invitation whether attendance is voluntary and therefore counts as free time, whether the business is closing and whether time will be credited; expressly describe any credit as a voluntary, one-off benefit. This clarifies overtime, rest periods and classification in the event of an accident.",
+    "If you order or effectively expect attendance, for example from organisers, managers with a role or employees looking after guests or customers, record this time as working time and, after working hours, as overtime.",
+    "Before the event, briefly remind staff of the code of conduct and the contact points for harassment, offer enough non-alcoholic drinks and make getting home easier, for example with public transport information or taxi vouchers.",
+    "Coordinate gifts and vouchers with payroll: gifts in kind of up to CHF 600 a year are not mentioned on the salary statement, cash is always salary."
+   ],
+   "sections": [
+    {
+     "h": "Compulsory or optional: attendance and working time",
+     "p": "Working time is the time during which employees must be at the employer's disposal (Art. 13 ArGV 1, Ordinance 1 to the Employment Act). If attending the Christmas dinner is voluntary, the event is therefore free time, regardless of whether it takes place after work or starts during normal working hours. Only time actually worked counts; anyone who goes to the party instead of working makes up the hours themselves, for example through flexitime or overtime. The event only becomes working time if the employer orders attendance on the basis of its right to issue instructions (Art. 321d CO) or effectively requires it, for example because absence has to be justified, or someone is organising the event, looking after guests or customers are invited. Even then, anyone who cannot attend for important personal or health reasons should not be put under pressure. If ordered attendance falls after working hours, it counts as overtime: this must be paid with a 25 percent supplement or, with the consent of the person concerned, offset by time off of equal length, unless the contract provides otherwise (Art. 321c CO). If the evening counts as working time, the daily rest period of eleven hours under the Employment Act must also be observed for the next morning (Art. 15a ArG). If the employer closes the business for the party, it is in default of acceptance: pay is owed and the lost hours may not be booked as minus hours (Art. 324 CO). If a business grants time anyway when attendance is voluntary, this is a voluntary benefit. The details on minus hours, working in advance and time credits are explained in the article «Is the Christmas party working time? Free time, minus hours and finishing early»."
+    },
+    {
+     "h": "Accidents on the way home or on the dance floor",
+     "p": "Whether an accident counts as occupational or non-occupational determines the premium category and, for part-time employees, whether they are insured at all. The Accident Insurance Act (UVG) treats accidents during work carried out on the employer's instructions as occupational accidents (Art. 7 UVG), and the Accident Insurance Ordinance expressly mentions company outings (Art. 12 para. 1 let. b UVV). According to the recommendations of the UVG ad hoc claims committee, there is generally an occupational accident if the event takes place on a paid working day, is more or less compulsory and is organised or partly paid for by the business. Voluntary events in free time, such as ski days or football tournaments, are generally covered by non-occupational accident insurance instead. Important for part-timers: according to Suva, anyone who works fewer than eight hours a week for the same employer is not compulsorily insured against non-occupational accidents; an accident at a voluntary evening event is then covered by their own health insurance."
+    },
+    {
+     "h": "Duty of care, alcohol and harassment",
+     "p": "The employer must protect employees' personality and health (Art. 328 CO), and this duty does not end when the official part is over. In its 2026 brochure for employers, the Federal Office for Gender Equality expressly points out that sexual harassment also occurs outside regular working hours, for example at company events. If an employer cannot prove that it took the necessary and reasonable measures to prevent it, the court can award the harassed person compensation of up to six average Swiss monthly salaries (Art. 5 para. 3 GEA), and damages and compensation for distress are also possible. Conversely, employees' duty of loyalty also applies at the party (Art. 321a CO): anyone who behaves badly, pesters colleagues or publicly belittles managers must expect consequences. As with any other incident, a fair and prompt investigation is then what counts."
+    },
+    {
+     "h": "Gifts and tax",
+     "p": "Customary Christmas gifts in kind do not have to be declared on the salary statement up to CHF 600 per calendar year. If the value is higher, for 2026 the full amount goes in box 2.3 (marginal no. 72 of the guidance on the salary statement). From tax year 2027, only the portion above CHF 600 has to be stated. Cash gifts, on the other hand, are always salary and go in box 1, with the corresponding social insurance contributions. This also applies to vouchers that can effectively be used like cash; if in doubt, ask the cantonal tax administration. Anyone handing out gifts or vouchers at the Christmas dinner should therefore coordinate the amounts with payroll before the salary statements are prepared in January."
+    }
+   ],
+   "_src": "3af9ef15d1a4"
   }
  },
  "termine": {
