@@ -1052,6 +1052,158 @@
     }
    ],
    "_src": "1f1b1033cc38"
+  },
+  "sperrfristen": {
+   "title": "Protection periods: dismissal during illness, accident and pregnancy",
+   "seo_title": "Protection period for illness and accident (Art. 336c CO)",
+   "description": "When a dismissal at an improper time is void, how long the protection period lasts during illness and how the notice period is extended: an overview with calculator.",
+   "intro": "After probation, the employer may not give notice during certain periods. The protection periods under Art. 336c CO protect employees who are ill, injured, pregnant or doing military service. Mistakes are particularly costly here, because notice given during the protection period is void.",
+   "sections": [
+    {
+     "h": "The main protection periods",
+     "p": "Where an employee is unable to work through no fault of their own because of illness or accident, a protection period of 30 days applies in the first year of service, 90 days from the second up to and including the fifth year of service and 180 days from the sixth year of service. During pregnancy and in the 16 weeks after childbirth, dismissal by the employer is excluded. People doing compulsory military, civil protection or civilian service are also protected: during the service and, if it lasts more than eleven days, for an additional four weeks before and after."
+    },
+    {
+     "h": "Notice during or before the protection period",
+     "p": "Notice given by the employer during a protection period is void and must be repeated after it has expired. If notice was given beforehand and the protection period begins during the notice period, the notice period is interrupted and only continues after the end of the protection period. If a particular end date applies, such as the end of a month, the end moves to the next such date."
+    },
+    {
+     "h": "What HR should look out for",
+     "p": "Before any dismissal, it is worth checking current absences, medical certificates and known pregnancies. Several illnesses with different causes can each trigger their own protection period. Protection periods do not apply to resignations by employees or to summary dismissals for good cause, although strict requirements of their own apply there."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long is the protection period for illness?",
+     "a": "30 days in the first year of service, 90 days from the second to the fifth year of service, 180 days from the sixth year of service (Art. 336c para. 1 let. b CO)."
+    },
+    {
+     "q": "Does the protection period also apply during probation?",
+     "a": "No. The protection periods under Art. 336c CO only apply after probation has ended."
+    },
+    {
+     "q": "What happens to notice given during the protection period?",
+     "a": "It is void, i.e. has no effect. The employer must give notice again after the protection period has ended."
+    }
+   ],
+   "_src": "94c2bd593653"
+  },
+  "fristlose-kuendigung": {
+   "title": "Summary dismissal: good cause, reaction time and consequences",
+   "seo_title": "Summary dismissal in Switzerland: Art. 337 CO explained",
+   "description": "When summary dismissal is justified, how quickly the employer must react and what the consequences of an unjustified summary dismissal are.",
+   "intro": "Summary dismissal is the most drastic measure in employment law. It is only permitted if, in good faith, the other party can no longer reasonably be expected to continue the employment relationship. The courts examine it strictly, and mistakes are expensive.",
+   "sections": [
+    {
+     "h": "Good cause",
+     "p": "Under Art. 337 CO, good cause is required, meaning circumstances that destroy the relationship of trust or shake it so deeply that continuing until the end of the ordinary notice period is unreasonable. In the case of particularly serious misconduct, such as criminal offences against the employer, a single incident may be enough. For less serious breaches of duty, case law generally requires a prior warning."
+    },
+    {
+     "h": "Act quickly",
+     "p": "Anyone wishing to dismiss summarily must react quickly. According to Federal Supreme Court case law, there is only a short period for reflection, usually a few working days, to establish the facts and decide. If the employer waits too long, this is taken as a sign that continuing the relationship is in fact reasonable."
+    },
+    {
+     "h": "Consequences of an unjustified summary dismissal",
+     "p": "Even an unjustified summary dismissal ends the employment relationship immediately. However, the employer owes the salary that the person would have earned until the end of the ordinary notice period, less what they earn elsewhere or save. In addition, the court can award compensation of up to six months' salary (Art. 337c CO)."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is a warning required before a summary dismissal?",
+     "a": "Not in the case of serious misconduct. For less serious breaches of duty, case law generally requires a prior warning stating that summary dismissal will follow."
+    },
+    {
+     "q": "How quickly must the employer dismiss summarily?",
+     "a": "Very soon after learning of the reason. The courts usually allow only a few working days for reflection; a little more time may be permitted for investigations."
+    },
+    {
+     "q": "What does an unjustified summary dismissal cost?",
+     "a": "Pay in lieu until the end of the ordinary notice period, plus compensation of up to six months' salary (Art. 337c CO)."
+    }
+   ],
+   "_src": "b0508719bd9e"
+  },
+  "massenentlassung": {
+   "title": "Mass redundancies: thresholds, consultation and social plan",
+   "seo_title": "Mass redundancies in Switzerland: consultation and social plan",
+   "description": "When a mass redundancy exists, how the consultation procedure works, when notification to the employment office is required and when a social plan is mandatory.",
+   "intro": "Special rules apply to larger job cuts. Anyone reaching the thresholds must consult the workforce, inform the cantonal employment office and, above a certain size, negotiate a social plan. Procedural mistakes can make dismissals unfair.",
+   "sections": [
+    {
+     "h": "When is it a mass redundancy?",
+     "p": "Under Art. 335d CO, a mass redundancy exists where, within 30 days, notice is given for reasons not related to the employees personally: at least 10 people in businesses with more than 20 and fewer than 100 employees, at least 10 percent in businesses with 100 to 299 employees, and at least 30 people in businesses with 300 or more employees. Dismissals with an offer of new terms may also count."
+    },
+    {
+     "h": "Consultation and notification",
+     "p": "The employer must consult the employee representatives or, where there are none, the employees, and give them the opportunity to make proposals on avoiding or reducing the dismissals and mitigating their consequences (Art. 335f CO). To do so, it provides written information on the reasons, the number of employees affected and employed, and the period, and sends a copy to the cantonal employment office. After the consultation, it notifies the mass redundancy to the employment office in writing; employment relationships end no earlier than 30 days after this notification (Art. 335g CO)."
+    },
+    {
+     "h": "Social plan",
+     "p": "If an employer normally employs at least 250 people and intends to dismiss at least 30 of them for operational reasons within 30 days, it must negotiate a social plan with the employee representatives (Arts. 335h ff. CO). If no agreement is reached, an arbitral tribunal decides."
+    },
+    {
+     "h": "Consequences of procedural errors",
+     "p": "If the consultation is not carried out, or not carried out seriously, the dismissals are deemed unfair (Art. 336 para. 2 let. c CO). Compensation is then up to two months' salary per person affected (Art. 336a para. 3 CO). It is important that the decision has not yet been finalised when the consultation begins."
+    }
+   ],
+   "faq": [
+    {
+     "q": "From how many dismissals is it a mass redundancy?",
+     "a": "It depends on the size of the business: 10 dismissals with 21 to 99 employees, 10 percent with 100 to 299, and 30 dismissals from 300 employees, in each case within 30 days (Art. 335d CO)."
+    },
+    {
+     "q": "How long must the consultation procedure last?",
+     "a": "The law does not set a fixed duration. However, the deadline for proposals must be long enough for the workforce to develop genuine proposals; in practice, around two weeks is common."
+    },
+    {
+     "q": "When is a social plan mandatory?",
+     "a": "If the employer normally employs at least 250 people and intends to make at least 30 dismissals for operational reasons within 30 days (Art. 335i CO)."
+    }
+   ],
+   "_src": "bbb92cac91cc"
+  },
+  "lohnfortzahlung-krankheit": {
+   "title": "Continued pay during illness and accident",
+   "seo_title": "Continued pay during illness and accident: scales, allowance",
+   "description": "How long the employer must pay salary during illness, what the Bern, Zurich and Basel scales mean and when daily sickness allowance insurance is equivalent.",
+   "intro": "If an employee falls ill or has an accident through no fault of their own, the employer must continue to pay salary for a limited time. How long depends on years of service, region and any insurance solutions.",
+   "sections": [
+    {
+     "h": "The basic statutory rule",
+     "p": "Under Art. 324a CO, the obligation to continue paying salary exists if the employment relationship has lasted more than three months or was entered into for more than three months. In the first year of service, salary must be paid for three weeks, and thereafter for an appropriately longer period. What is appropriate is determined by the courts using scales: the Bern, Zurich and Basel scales are common and are applied depending on the canton."
+    },
+    {
+     "h": "Daily sickness allowance insurance as an alternative",
+     "p": "Many employers take out daily sickness allowance insurance. It only replaces statutory continued pay if it is at least equivalent and has been agreed in writing (Art. 324a para. 4 CO). According to common practice, a solution is regarded as equivalent if it covers 80 percent of salary for 720 days within 900 days and the employer pays at least half the premium; a short waiting period is possible."
+    },
+    {
+     "h": "Accident",
+     "p": "For occupational and non-occupational accidents, mandatory accident insurance pays a daily allowance of 80 percent of insured earnings from the third day after the accident. The employer usually pays salary for the day of the accident and the following two days, and is released from continued pay to the extent that the insurance covers at least 80 percent (Art. 324b CO)."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does the employer pay during illness in the first year of service?",
+     "a": "Three weeks, provided the employment relationship has lasted, or was entered into for, more than three months and there is no equivalent insurance solution."
+    },
+    {
+     "q": "Which scale applies in my canton?",
+     "a": "That depends on cantonal court practice. The Bern, Zurich and Basel scales are common. The calculator on this page shows the values under the usual scales."
+    },
+    {
+     "q": "Does daily sickness allowance insurance replace continued pay?",
+     "a": "Yes, if it is at least equivalent and has been agreed in writing, for example in the employment contract or staff regulations."
+    },
+    {
+     "q": "How much pay do employees receive after an accident?",
+     "a": "After an accident, accident insurance pays a daily allowance of 80 percent of insured earnings from the third day after the day of the accident, up to the UVG maximum insured salary (Arts. 16 and 17 UVG). For the day of the accident and the following two days, the employer must pay 80 percent of salary (Art. 324b para. 3 CO). Many employers top up the daily allowance to 100 percent by contract."
+    },
+    {
+     "q": "Is an accident on the way to work an occupational accident?",
+     "a": "Usually not. For employees working at least eight hours a week, an accident on the way to work is a non-occupational accident and is covered by non-occupational accident insurance. Those working fewer than eight hours a week are only insured against occupational accidents; for them, the commute counts as an occupational accident (Art. 7 para. 2 UVG)."
+    }
+   ],
+   "_src": "e55a58438311"
   }
  }
 }
