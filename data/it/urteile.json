@@ -293,6 +293,171 @@
    "kern": "Durante il termine di disdetta le ore supplementari possono di principio essere compensate con tempo libero solo con il consenso della lavoratrice. Durante un esonero le vacanze possono essere considerate godute solo in parte, perché l'esonero serve anche alla ricerca di un impiego.",
    "praxis": "In caso di esonero stabilire espressamente se e in quale misura vacanze e ore supplementari sono considerate compensate, e ottenere il consenso per le ore supplementari.",
    "_src": "3efaa449e6c2"
+  },
+  "BGE 129 III 493": {
+   "thema": "Durata del lavoro, vacanze ed esonero",
+   "titel": "«Salario per le vacanze incluso» solo eccezionalmente",
+   "kern": "Durante il rapporto di lavoro le vacanze non possono essere compensate con denaro. Eccezionalmente il salario per le vacanze può essere pagato con il salario corrente, se l'attività è irregolare e la quota per le vacanze è indicata nel contratto e in ogni conteggio salariale come importo o percentuale. Chi alla fine chiede il salario per le vacanze non agisce in modo abusivo.",
+   "praxis": "Con il salario orario indicare separatamente il supplemento per vacanze nel contratto e in ogni conteggio. Con il lavoro regolare concedere effettivamente le vacanze invece di pagarle.",
+   "_src": "8f19846302d5"
+  },
+  "BGer 4A_533/2018": {
+   "thema": "Salario, bonus e spese",
+   "titel": "Telelavoro: indennità per la stanza di lavoro privata",
+   "kern": "Se il datore di lavoro non mette a disposizione un posto di lavoro adeguato, deve versare un'indennità per l'uso di una stanza privata come locale di lavoro. Ciò vale anche se la stanza non è stata presa in affitto appositamente. Nel caso sono stati riconosciuti 150 franchi al mese.",
+   "praxis": "In caso di telelavoro ordinato regolare un forfait. In caso di telelavoro volontario stabilire che in ufficio è disponibile un posto di lavoro.",
+   "seo": "Telelavoro: indennità per la stanza di lavoro",
+   "_src": "64cfc377a37c"
+  },
+  "BGE 130 III 353": {
+   "thema": "Divieto di concorrenza e dovere di fedeltà",
+   "titel": "Divieto di sviamento della clientela e decadenza del divieto di concorrenza",
+   "kern": "Un divieto di sviare clienti soggiace alle stesse regole di un divieto di concorrenza. Il divieto di concorrenza decade se il datore di lavoro licenzia senza motivo giustificato. Un motivo giustificato non deve essere una violazione del contratto; determinante è il motivo effettivo della fine del rapporto di lavoro.",
+   "praxis": "Prima di un licenziamento da parte del datore di lavoro verificare se esiste un divieto di concorrenza e se decade con il licenziamento. Documentare i motivi del licenziamento.",
+   "_src": "eaea98910c89"
+  },
+  "BGE 101 II 69": {
+   "thema": "Certificato di lavoro",
+   "titel": "Affermazioni negative nel certificato e responsabilità",
+   "kern": "Le affermazioni negative nel certificato di lavoro sono ammesse se sono vere ed essenziali per il rapporto di lavoro. Chi rilascia un certificato abbellito può essere responsabile verso il nuovo datore di lavoro: nel caso di un'appropriazione indebita taciuta ha risposto, oltre alla datrice di lavoro, anche il presidente del consiglio d'amministrazione che aveva firmato il certificato.",
+   "praxis": "Formulare i certificati in modo veritiero. Non tacere mancanze gravi essenziali per la valutazione complessiva.",
+   "_src": "5218a019f1fe"
+  },
+  "BGE 137 III 162": {
+   "thema": "Licenziamento collettivo",
+   "titel": "Licenziamento collettivo: che cosa richiede la consultazione",
+   "kern": "Nella consultazione prima di un licenziamento collettivo il datore di lavoro deve fornire le informazioni utili. I lavoratori possono formulare proposte, il datore di lavoro deve esaminarle seriamente, ma non è obbligato ad attuarle.",
+   "praxis": "Nella procedura di consultazione fornire per iscritto tutte le informazioni necessarie e rispondere in modo motivato a ogni proposta del personale.",
+   "_src": "65e2f8f888dd"
+  },
+  "BGE 149 III 98": {
+   "thema": "Licenziamento collettivo",
+   "titel": "Licenziamento collettivo: che cosa conta come azienda",
+   "kern": "Il Tribunale federale ha chiarito che cosa sia un'azienda ai sensi dell'art. 335d CO. Da ciò dipende se le soglie per un licenziamento collettivo sono raggiunte, perché sono calcolate per azienda e non per l'intera impresa.",
+   "praxis": "In caso di riduzione di posti in più sedi verificare per ogni azienda singolarmente se le soglie sono raggiunte.",
+   "_src": "de5408cf1517"
+  },
+  "OGer ZH LA200039": {
+   "gericht": "Tribunale superiore di Zurigo",
+   "thema": "Licenziamento e protezione dal licenziamento",
+   "titel": "Opposizione al licenziamento abusivo solo per iscritto",
+   "kern": "Chi vuole un'indennità per licenziamento abusivo deve fare opposizione per iscritto al più tardi entro la fine del termine di disdetta. Una semplice dichiarazione orale di non essere d'accordo con il licenziamento non basta. Nel caso il diritto era quindi perento, senza che il tribunale dovesse esaminare se il licenziamento fosse abusivo.",
+   "praxis": "Non trattare le obiezioni orali a un licenziamento come opposizione, ma documentarle. Nei licenziamenti durante il periodo di prova considerare che il termine di opposizione è corrispondentemente breve.",
+   "seo": "Opposizione al licenziamento solo per iscritto",
+   "_src": "bdacea7e1c33"
+  },
+  "OGer AG ZOR.2024.18": {
+   "gericht": "Tribunale superiore di Argovia",
+   "thema": "Licenziamento immediato",
+   "titel": "Licenziamento immediato in un rapporto di lavoro già disdetto",
+   "kern": "Il Tribunale superiore ha giudicato un licenziamento immediato pronunciato dopo una disdetta ordinaria. Senza una mancanza particolarmente grave e senza un precedente ammonimento concreto o altre misure non vi era un motivo grave.",
+   "praxis": "Non usare un licenziamento immediato per abbreviare un rapporto di lavoro che termina comunque. In caso di mancanze meno gravi ammonire prima per iscritto.",
+   "seo": "Licenziamento immediato durante il termine di disdetta",
+   "_src": "082b5041eb15"
+  },
+  "OGer AR ERV 22 38": {
+   "gericht": "Tribunale superiore di Appenzello Esterno",
+   "thema": "Periodi di protezione, malattia e gravidanza",
+   "titel": "Incapacità lavorativa riferita al posto di lavoro e indennità giornaliera di malattia",
+   "kern": "Il Tribunale superiore ha stabilito che il diritto al salario secondo l'art. 324a CO sussiste anche in caso di incapacità lavorativa riferita solo al posto di lavoro, e l'ha trattata come rischio assicurato dell'assicurazione d'indennità giornaliera di malattia. A differenza del periodo di protezione non conta quindi se la persona potrebbe lavorare altrove. Anche il Tribunale superiore di Berna è giunto nel 2021 a un risultato simile, se il motivo è una limitazione di salute.",
+   "praxis": "In caso di incapacità lavorativa riferita al posto di lavoro continuare a pagare il salario e notificare il caso all'assicurazione d'indennità giornaliera di malattia. Per il licenziamento non vale invece alcun periodo di protezione.",
+   "seo": "Incapacità lavorativa riferita al posto di lavoro",
+   "_src": "d6621f6ed44c"
+  },
+  "KGer BL 810 20 27": {
+   "gericht": "Tribunale cantonale di Basilea Campagna",
+   "thema": "Certificato di lavoro",
+   "titel": "Il certificato intermedio non vincola alla lettera, nessuna codifica nascosta",
+   "kern": "Dalle formulazioni dei certificati intermedi non si può dedurre un diritto alle stesse formulazioni nel certificato finale. Nella parte di frase contestata il tribunale non ha visto alcuna codifica inammissibile né alcun silenzio qualificato.",
+   "praxis": "Mantenere coerenti nei contenuti certificato intermedio e finale, saper motivare le divergenze e rinunciare a formulazioni ambigue.",
+   "seo": "Il certificato intermedio non vincola alla lettera",
+   "_src": "0904c197ceba"
+  },
+  "KGer NE CDP.2024.36": {
+   "gericht": "Tribunale cantonale di Neuchâtel",
+   "thema": "Durata del lavoro, vacanze ed esonero",
+   "titel": "Timbrare l'uscita per andare in bagno",
+   "kern": "Il Tribunale cantonale di Neuchâtel ha dato ragione a un'azienda orologiera che faceva timbrare l'uscita ai suoi dipendenti per le pause in bagno. La nozione di pausa non sarebbe chiaramente definita nella legge, e la legge non vieta espressamente una tale regolamentazione. Il tribunale ha però segnalato possibili problemi con il divieto di discriminazione di genere. La decisione è controversa e discussa politicamente.",
+   "praxis": "Meglio rinunciare a una tale regolamentazione: è controversa, pesa sul clima aziendale e può avere effetti discriminatori. Regolare chiaramente nel regolamento pause e registrazione del tempo.",
+   "_src": "db76fe1b5d0b"
+  },
+  "AGer ZH AN230056": {
+   "gericht": "Tribunale del lavoro di Zurigo",
+   "thema": "Durata del lavoro, vacanze ed esonero",
+   "titel": "I saldi Excel inviati all'HR valgono come lavoro supplementare approvato",
+   "kern": "Un responsabile IT che dirigeva direttamente cinque dei 500 collaboratori non è stato considerato con funzione dirigenziale elevata. Poiché inviava ogni anno all'amministrazione HR una panoramica dei suoi saldi orari da una tabella Excel tenuta con il consenso della datrice di lavoro, quest'ultima era a conoscenza del lavoro supplementare. Le ore erano quindi considerate approvate.",
+   "praxis": "Non archiviare semplicemente i saldi orari notificati: chi li riceve e non contesta rischia di approvare il lavoro supplementare. Autorizzare o respingere attivamente le ore supplementari.",
+   "seo": "Saldi Excel valgono come lavoro supplementare approvato",
+   "_src": "5510b2c7c91a"
+  },
+  "OGer SO ZKBER.2016.71": {
+   "gericht": "Tribunale superiore di Soletta",
+   "thema": "Licenziamento immediato",
+   "titel": "Registrazione audio segreta di un colloquio con un collaboratore",
+   "kern": "Un lavoratore aveva registrato segretamente un colloquio, cosa che il datore di lavoro ha scoperto solo più tardi. Il Tribunale superiore ha negato, viste le circostanze del caso, che la registrazione audio non autorizzata costituisse un motivo grave per un licenziamento immediato.",
+   "praxis": "Non considerare automaticamente le registrazioni segrete un motivo di licenziamento immediato. Esaminare il singolo caso e in caso di dubbio licenziare in via ordinaria o ammonire.",
+   "seo": "Registrazione audio segreta di un colloquio",
+   "_src": "0e9526aca33e"
+  },
+  "OGer ZH LA180031": {
+   "gericht": "Tribunale superiore di Zurigo",
+   "thema": "Licenziamento immediato",
+   "titel": "Licenziamento immediato basato su screenshot ottenuti segretamente",
+   "kern": "La datrice di lavoro ha fondato un licenziamento immediato su screenshot ottenuti illegalmente. I tribunali zurighesi hanno negato che ciò giustificasse il licenziamento immediato.",
+   "praxis": "Raccogliere prove di comportamenti scorretti solo per vie lecite. I dati ottenuti illecitamente possono essere privi di valore in tribunale e far cadere il licenziamento.",
+   "seo": "Licenziamento per screenshot segreti",
+   "_src": "7f4784663d29"
+  },
+  "AppGer BS ZB.2025.41": {
+   "gericht": "Tribunale d'appello di Basilea Città",
+   "thema": "Licenziamento e protezione dal licenziamento",
+   "titel": "Opposizione al licenziamento: allegata troppo tardi",
+   "kern": "Un lavoratore chiedeva un'indennità per licenziamento abusivo. Solo in appello ha sostenuto di aver fatto opposizione oralmente all'udienza di conciliazione. Il Tribunale d'appello ha respinto l'appello: l'allegazione era tardiva.",
+   "praxis": "Archiviare con cura le opposizioni ai licenziamenti. Chi invoca la mancanza di un'opposizione deve farlo valere e provarlo chiaramente nella prima procedura.",
+   "seo": "Opposizione al licenziamento tardiva",
+   "_src": "97018d634a4e"
+  },
+  "OGer BE ZK 18 152": {
+   "gericht": "Tribunale superiore di Berna",
+   "thema": "Protezione della personalità e sorveglianza",
+   "titel": "Licenziamento per vendetta dopo un reclamo per discriminazione",
+   "kern": "Secondo la legge sulla parità dei sessi un licenziamento è contestabile se segue senza motivo giustificato un reclamo interno per discriminazione (art. 10 LPar). È presupposto un nesso causale. Il datore di lavoro può confutare la presunzione solo con un motivo giustificato. Il Tribunale superiore ha ammesso nel caso di un ospedale un licenziamento per vendetta.",
+   "praxis": "Dopo un reclamo per discriminazione essere particolarmente prudenti con i licenziamenti e provare per iscritto e in modo indipendente ogni motivo di licenziamento.",
+   "seo": "Licenziamento per vendetta dopo reclamo per discriminazione",
+   "_src": "cdf3892481f2"
+  },
+  "KGer SG BZ.2006.90": {
+   "gericht": "Tribunale cantonale di San Gallo",
+   "thema": "Durata del lavoro, vacanze ed esonero",
+   "titel": "Godimento delle vacanze durante l'esonero",
+   "kern": "A chi è esonerato dal lavoro e non cerca un nuovo impiego si può ragionevolmente chiedere di godere le vacanze ancora aperte durante l'esonero. La sentenza si esprime inoltre sulla delimitazione tra bonus e salario.",
+   "praxis": "In caso di esonero chiarire e stabilire se la persona cerca un nuovo impiego, e ordinare espressamente l'imputazione delle vacanze.",
+   "_src": "88de916b239c"
+  },
+  "KGer SG BZ.2005.99": {
+   "gericht": "Tribunale cantonale di San Gallo",
+   "thema": "Durata del lavoro, vacanze ed esonero",
+   "titel": "Le ore supplementari note vanno indennizzate",
+   "kern": "Le ore supplementari note al datore di lavoro o che gli dovrebbero essere note vanno indennizzate, anche se non sono state ordinate espressamente. Il Tribunale federale ha confermato la sentenza (4C.20/2007).",
+   "praxis": "Non lasciar correre tacitamente le ore supplementari: chi le conosce e non interviene deve pagarle. Gestire attivamente il lavoro supplementare.",
+   "_src": "f9519e417aad"
+  },
+  "KGer SG BO.2014.32": {
+   "gericht": "Tribunale cantonale di San Gallo",
+   "thema": "Divieto di concorrenza e dovere di fedeltà",
+   "titel": "Il divieto di concorrenza decade con il licenziamento da parte del datore di lavoro",
+   "kern": "Il Tribunale cantonale ha ammesso la decadenza di un divieto di concorrenza postcontrattuale secondo l'art. 340c CO. Un motivo giustificato non deve essere una violazione del contratto, determinante è il motivo effettivo della fine del rapporto di lavoro.",
+   "praxis": "Prima di un licenziamento da parte del datore di lavoro verificare se esiste un divieto di concorrenza, e documentare il motivo del licenziamento se il divieto deve continuare a valere.",
+   "seo": "Divieto di concorrenza dopo licenziamento del datore di lavoro",
+   "_src": "e74a19149c18"
+  },
+  "KGer LU 1B 24 50": {
+   "gericht": "Tribunale cantonale di Lucerna",
+   "thema": "Periodi di protezione, malattia e gravidanza",
+   "titel": "Continuazione del pagamento del salario in caso di dipendenza dall'alcol",
+   "kern": "Un collaboratore alcolista è stato ricoverato per il trattamento stazionario della sua dipendenza e non poteva quindi lavorare. Il Tribunale cantonale ha ammesso il diritto alla continuazione del pagamento del salario, perché l'impedimento al lavoro era dovuto a malattia. Il Tribunale federale ha confermato la decisione (4A_221/2025).",
+   "praxis": "Trattare le dipendenze come altre malattie: verificare la continuazione del pagamento del salario, informare l'assicurazione d'indennità giornaliera di malattia e offrire sostegno.",
+   "_src": "d12c04072855"
   }
  }
 }

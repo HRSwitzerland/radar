@@ -293,6 +293,171 @@
    "kern": "During the notice period, overtime can in principle only be compensated with time off with the employee's consent. During garden leave, holiday may only partly be treated as taken, because garden leave also serves the job search.",
    "praxis": "For garden leave, state expressly whether and to what extent holiday and overtime are deemed compensated, and obtain consent for the overtime.",
    "_src": "3efaa449e6c2"
+  },
+  "BGE 129 III 493": {
+   "thema": "Working time, holidays and garden leave",
+   "titel": "«Holiday pay included» only in exceptional cases",
+   "kern": "Holiday may not be replaced by money during the employment relationship. Exceptionally, holiday pay may be paid with the current salary if the work is irregular and the holiday pay component is shown as an amount or percentage in the contract and on every payslip. An employee who claims holiday pay at the end is not abusing their rights.",
+   "praxis": "For hourly pay, show the holiday supplement separately in the contract and on every payslip. For regular work, actually grant holiday rather than paying it out.",
+   "_src": "8f19846302d5"
+  },
+  "BGer 4A_533/2018": {
+   "thema": "Pay, bonuses and expenses",
+   "titel": "Home office: compensation for a private study",
+   "kern": "If the employer does not provide a suitable workplace, it must pay compensation for the use of a private room as a study. This also applies if the room was not rented specifically for this purpose. In this case, CHF 150 a month was awarded.",
+   "praxis": "If home office is ordered, agree a flat-rate allowance. If home office is voluntary, state that a workplace is available in the office.",
+   "seo": "Home office: compensation for a study",
+   "_src": "64cfc377a37c"
+  },
+  "BGE 130 III 353": {
+   "thema": "Non-competition clauses and duty of loyalty",
+   "titel": "Non-solicitation clause and lapse of the non-competition clause",
+   "kern": "A ban on soliciting customers is subject to the same rules as a non-competition clause. The non-competition clause lapses if the employer gives notice without justified cause. Justified cause does not have to be a breach of contract; what matters is the actual reason for the end of the employment relationship.",
+   "praxis": "Before the employer gives notice, check whether there is a non-competition clause and whether it would lapse as a result. Document the reasons for dismissal.",
+   "_src": "eaea98910c89"
+  },
+  "BGE 101 II 69": {
+   "thema": "Employment reference",
+   "titel": "Negative statements in references and liability",
+   "kern": "Negative statements in an employment reference are permissible if they are true and material to the employment relationship. Anyone who issues a whitewashed reference may be liable to the new employer: in a case of concealed embezzlement, the chairman of the board who had signed the reference was liable as well as the employer.",
+   "praxis": "Word references truthfully. Do not conceal serious misconduct that is material to the overall assessment.",
+   "_src": "5218a019f1fe"
+  },
+  "BGE 137 III 162": {
+   "thema": "Mass redundancies",
+   "titel": "Mass redundancies: what consultation requires",
+   "kern": "During the consultation before a mass redundancy, the employer must provide the relevant information. Employees can make proposals, which the employer must examine seriously but is not obliged to implement.",
+   "praxis": "In the consultation procedure, provide all necessary information in writing and give a reasoned answer to every proposal from the workforce.",
+   "_src": "65e2f8f888dd"
+  },
+  "BGE 149 III 98": {
+   "thema": "Mass redundancies",
+   "titel": "Mass redundancies: what counts as a business",
+   "kern": "The Federal Supreme Court has clarified what counts as a business (Betrieb) within the meaning of Art. 335d CO. This determines whether the thresholds for a mass redundancy are reached, because they are calculated per business and not for the company as a whole.",
+   "praxis": "When cutting jobs at several sites, check separately for each business whether the thresholds are reached.",
+   "_src": "de5408cf1517"
+  },
+  "OGer ZH LA200039": {
+   "gericht": "Zurich High Court",
+   "thema": "Dismissal and protection against dismissal",
+   "titel": "Objection to unfair dismissal only in writing",
+   "kern": "Anyone seeking compensation for unfair dismissal must lodge a written objection by the end of the notice period at the latest. A purely oral statement disagreeing with the dismissal is not sufficient. In this case the claim was therefore forfeited, without the court having to examine whether the dismissal was unfair.",
+   "praxis": "Do not treat oral objections to a dismissal as a formal objection, but document them. For dismissals during probation, note that the objection period is correspondingly short.",
+   "seo": "Objection to dismissal only in writing",
+   "_src": "bdacea7e1c33"
+  },
+  "OGer AG ZOR.2024.18": {
+   "gericht": "Aargau High Court",
+   "thema": "Summary dismissal",
+   "titel": "Summary dismissal in an employment relationship already terminated",
+   "kern": "The High Court assessed a summary dismissal given after ordinary notice. Without particularly serious misconduct and without a prior specific warning or other measures, there was no good cause.",
+   "praxis": "Do not use summary dismissal to shorten an employment relationship that is ending anyway. For less serious misconduct, issue a written warning first.",
+   "seo": "Summary dismissal during the notice period",
+   "_src": "082b5041eb15"
+  },
+  "OGer AR ERV 22 38": {
+   "gericht": "Appenzell Ausserrhoden High Court",
+   "thema": "Protection periods, illness and pregnancy",
+   "titel": "Workplace-specific incapacity and daily sickness allowance",
+   "kern": "The High Court held that the right to pay under Art. 324a CO also exists in the case of incapacity that is only workplace-specific, and treated it as an insured risk under daily sickness allowance insurance. Unlike for the protection period, it does not matter whether the person could work elsewhere. The Bern High Court reached a similar conclusion in 2021 where a health impairment is the reason.",
+   "praxis": "In cases of workplace-specific incapacity, continue paying salary and report the case to the daily sickness allowance insurer. For dismissal, by contrast, no protection period applies.",
+   "seo": "Workplace-specific incapacity for work",
+   "_src": "d6621f6ed44c"
+  },
+  "KGer BL 810 20 27": {
+   "gericht": "Basel-Landschaft Cantonal Court",
+   "thema": "Employment reference",
+   "titel": "An interim reference is not binding word for word, and there is no hidden code",
+   "kern": "No entitlement to the same wording in the final reference can be derived from the wording of interim references. The court saw no impermissible code and no qualified silence in the disputed part of the sentence.",
+   "praxis": "Keep the content of interim and final references consistent, be able to explain differences and avoid ambiguous wording.",
+   "seo": "Interim reference not binding word for word",
+   "_src": "0904c197ceba"
+  },
+  "KGer NE CDP.2024.36": {
+   "gericht": "Neuchâtel Cantonal Court",
+   "thema": "Working time, holidays and garden leave",
+   "titel": "Clocking out to go to the toilet",
+   "kern": "The Neuchâtel Cantonal Court ruled in favour of a watch company that required its employees to clock out for toilet breaks. It said the concept of a break is not clearly defined in law and the law does not expressly prohibit such a rule. However, the court pointed to possible problems with the prohibition of gender discrimination. The decision is controversial and has been debated politically.",
+   "praxis": "Better to avoid such a rule: it is controversial, damages the working atmosphere and may have a discriminatory effect. Regulate breaks and time recording clearly in the regulations.",
+   "_src": "db76fe1b5d0b"
+  },
+  "AGer ZH AN230056": {
+   "gericht": "Zurich Labour Court",
+   "thema": "Working time, holidays and garden leave",
+   "titel": "Excel balances sent to HR count as approved additional work",
+   "kern": "An IT manager who directly managed five of 500 employees was not regarded as a senior executive. Because he sent HR administration an annual overview of his time balances from an Excel spreadsheet kept with the employer's consent, the employer was aware of the additional work. The hours were therefore deemed approved.",
+   "praxis": "Do not simply file reported time balances: if you receive them and do not object, you risk approving the additional work. Actively approve or reject overtime.",
+   "seo": "Excel balances count as approved additional work",
+   "_src": "5510b2c7c91a"
+  },
+  "OGer SO ZKBER.2016.71": {
+   "gericht": "Solothurn High Court",
+   "thema": "Summary dismissal",
+   "titel": "Secret audio recording of an appraisal meeting",
+   "kern": "An employee had secretly recorded a meeting, which the employer only discovered later. In the circumstances of the case, the High Court held that the unauthorised recording did not constitute good cause for summary dismissal.",
+   "praxis": "Do not automatically regard secret recordings as grounds for summary dismissal. Examine the individual case and, if in doubt, give ordinary notice or a warning.",
+   "seo": "Secret audio recording of a meeting",
+   "_src": "0e9526aca33e"
+  },
+  "OGer ZH LA180031": {
+   "gericht": "Zurich High Court",
+   "thema": "Summary dismissal",
+   "titel": "Summary dismissal based on secretly obtained screenshots",
+   "kern": "The employer based a summary dismissal on screenshots that had been obtained illegally. The Zurich courts held that this did not justify the summary dismissal.",
+   "praxis": "Only gather evidence of misconduct by lawful means. Unlawfully obtained data may be worthless in court and bring down the dismissal.",
+   "seo": "Dismissal based on secret screenshots",
+   "_src": "7f4784663d29"
+  },
+  "AppGer BS ZB.2025.41": {
+   "gericht": "Basel-Stadt Court of Appeal",
+   "thema": "Dismissal and protection against dismissal",
+   "titel": "Objection to dismissal: asserted too late",
+   "kern": "An employee claimed compensation for unfair dismissal. Only on appeal did he claim that he had objected orally at the conciliation hearing. The Court of Appeal dismissed the appeal: the assertion came too late.",
+   "praxis": "File objections to dismissals carefully. Anyone relying on the absence of an objection must raise and prove this clearly in the first proceedings.",
+   "seo": "Objection to dismissal too late",
+   "_src": "97018d634a4e"
+  },
+  "OGer BE ZK 18 152": {
+   "gericht": "Bern High Court",
+   "thema": "Personality protection and monitoring",
+   "titel": "Retaliatory dismissal after a discrimination complaint",
+   "kern": "Under the Gender Equality Act, a dismissal can be challenged if it follows an internal complaint about discrimination without justified cause (Art. 10 GEA). A causal link is required. The employer can only rebut the presumption with justified cause. The High Court found a retaliatory dismissal in the case of a hospital.",
+   "praxis": "After a discrimination complaint, be particularly cautious about dismissals and document every reason for dismissal independently and in writing.",
+   "seo": "Retaliatory dismissal after discrimination complaint",
+   "_src": "cdf3892481f2"
+  },
+  "KGer SG BZ.2006.90": {
+   "gericht": "St. Gallen Cantonal Court",
+   "thema": "Working time, holidays and garden leave",
+   "titel": "Taking holiday during garden leave",
+   "kern": "Someone on garden leave who is not looking for a new job can reasonably be expected to take their outstanding holiday during the garden leave. The judgment also addresses the distinction between bonus and salary.",
+   "praxis": "For garden leave, clarify and record whether the person is looking for a new job, and expressly order that holiday is to be counted against it.",
+   "_src": "88de916b239c"
+  },
+  "KGer SG BZ.2005.99": {
+   "gericht": "St. Gallen Cantonal Court",
+   "thema": "Working time, holidays and garden leave",
+   "titel": "Known overtime must be paid",
+   "kern": "Overtime that the employer knows or ought to know about must be paid, even if it was not expressly ordered. The Federal Supreme Court upheld the judgment (4C.20/2007).",
+   "praxis": "Do not let overtime run silently: if you know about it and do not intervene, you have to pay for it. Manage additional work actively.",
+   "_src": "f9519e417aad"
+  },
+  "KGer SG BO.2014.32": {
+   "gericht": "St. Gallen Cantonal Court",
+   "thema": "Non-competition clauses and duty of loyalty",
+   "titel": "Non-competition clause lapses on dismissal by the employer",
+   "kern": "The Cantonal Court held that a post-contractual non-competition clause had lapsed under Art. 340c CO. Justified cause does not have to be a breach of contract; what matters is the actual reason for the end of the employment relationship.",
+   "praxis": "Before the employer gives notice, check whether a non-competition clause exists, and document the reason for dismissal if the clause is to remain in force.",
+   "seo": "Non-competition clause after employer dismissal",
+   "_src": "e74a19149c18"
+  },
+  "KGer LU 1B 24 50": {
+   "gericht": "Lucerne Cantonal Court",
+   "thema": "Protection periods, illness and pregnancy",
+   "titel": "Continued pay for alcohol dependency",
+   "kern": "An employee with alcoholism was admitted for inpatient treatment of his addiction and was therefore unable to work. The Cantonal Court upheld his right to continued pay, because he was prevented from working by illness. The Federal Supreme Court confirmed the decision (4A_221/2025).",
+   "praxis": "Treat addiction like other illnesses: check continued pay, inform the daily sickness allowance insurer and offer support.",
+   "_src": "d12c04072855"
   }
  }
 }
