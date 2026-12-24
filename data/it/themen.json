@@ -1936,6 +1936,170 @@
     }
    ],
    "_src": "fc0d30a047c4"
+  },
+  "arztzeugnis": {
+   "title": "Certificato medico: da quando, valore probatorio e medico di fiducia",
+   "seo_title": "Certificato medico Svizzera: da quale giorno, dubbi, costi",
+   "description": "Da quale giorno si può chiedere un certificato medico, che cosa deve contenere, quando il suo valore probatorio è scosso e come il datore di lavoro ricorre a un medico di fiducia.",
+   "intro": "Il certificato medico è nella quotidianità lavorativa il mezzo di prova più importante per un'incapacità al lavoro dovuta a malattia o infortunio. Non è però una prova assoluta. L'HR dovrebbe sapere che cosa deve contenere, quando i dubbi sono giustificati e quali passi sono allora ammessi.",
+   "sections": [
+    {
+     "h": "Da quale giorno?",
+     "p": "La legge non fissa alcun giorno. Chi chiede la continuazione del pagamento del salario deve provare l'impedimento al lavoro (art. 324a CO). Nella pratica il contratto di lavoro o il regolamento del personale stabiliscono da quale giorno è necessario un certificato, spesso dal terzo o quarto giorno. Il datore di lavoro può però chiedere un certificato anche dal primo giorno, se ciò è convenuto o disposto nel singolo caso."
+    },
+    {
+     "h": "Che cosa contiene e che cosa no",
+     "p": "Un certificato medico indica inizio, durata presumibile e grado dell'incapacità al lavoro nonché di regola se si tratta di malattia o infortunio. Una diagnosi non vi figura a causa del segreto medico. Utile è un certificato che indichi anche se la persona è incapace al lavoro solo nel posto di lavoro attuale o in generale, e quali attività sono eventualmente ancora possibili."
+    },
+    {
+     "h": "Quando i dubbi sono giustificati",
+     "p": "I tribunali riconoscono al certificato medico un valore probatorio elevato, ma non assoluto. Può essere scosso se il certificato è rilasciato con forte effetto retroattivo, si basa solo sulle indicazioni della paziente o del paziente, è in contraddizione con il comportamento (per esempio sport o attività accessoria durante la malattia) o coincide in modo vistoso con un licenziamento o con vacanze rifiutate. Allora il datore di lavoro può chiedere una visita dal medico di fiducia a proprie spese. Se la persona rifiuta di collaborare senza motivo, il diritto al salario può venire meno."
+    },
+    {
+     "h": "Incapacità lavorativa riferita al posto di lavoro e falsificazioni",
+     "p": "Se qualcuno è incapace al lavoro solo nel posto di lavoro concreto, per esempio a causa di un conflitto, ma altrimenti è abile al lavoro, ciò può avere secondo la giurisprudenza conseguenze per la continuazione del pagamento del salario e per il periodo di protezione. Nel singolo caso è delicato e dovrebbe essere chiarito. Un certificato falsificato o alterato è invece chiaro: può essere punibile e giustifica di regola un licenziamento immediato."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Il datore di lavoro può chiedere un certificato medico dal primo giorno di malattia?",
+     "a": "Sì, se ciò è regolato nel contratto o nel regolamento o disposto nel singolo caso. La legge non prevede un periodo di carenza fisso."
+    },
+    {
+     "q": "Che cosa significa «certificato medico dal 3° giorno»?",
+     "a": "Molti contratti di lavoro e regolamenti del personale chiedono un certificato medico solo dal terzo giorno di assenza; i primi due giorni di malattia valgono allora senza certificato. La legge non prescrive alcun giorno. Il datore di lavoro può quindi, nel singolo caso o per istruzione, chiedere un certificato anche dal primo giorno, sempre che il contratto non stabilisca altrimenti."
+    },
+    {
+     "q": "La diagnosi deve figurare sul certificato medico?",
+     "a": "No. Il certificato indica durata e grado dell'incapacità al lavoro, ma nessuna diagnosi. Il datore di lavoro non vi ha diritto."
+    },
+    {
+     "q": "Chi paga il medico di fiducia?",
+     "a": "Se il datore di lavoro chiede una visita dal medico di fiducia, ne sopporta i costi. Il medico di fiducia gli comunica solo il risultato sull'abilità al lavoro, non la diagnosi."
+    },
+    {
+     "q": "Il datore di lavoro può informarsi presso il medico?",
+     "a": "Oggi solo con il consenso della persona interessata, perché il segreto medico vale anche nei confronti del datore di lavoro. Sono possibili un certificato riferito al posto di lavoro con allegata la descrizione del posto o una visita dal medico di fiducia. Nel dicembre 2026 il Parlamento ha accolto una mozione che intende allentare in modo limitato il segreto medico nei confronti dei datori di lavoro; fino all'attuazione vale il diritto attuale."
+    }
+   ],
+   "_src": "e91f862c8c38"
+  },
+  "aenderungskuendigung": {
+   "title": "Disdetta con riserva di modifica: modificare il contratto quando non si trova un accordo",
+   "seo_title": "Disdetta con riserva di modifica Svizzera: procedura, termini, rischi",
+   "description": "Come funziona una disdetta con riserva di modifica, quali termini valgono, quando è abusiva e perché può contare nel licenziamento collettivo.",
+   "intro": "Se il datore di lavoro vuole modificare salario, grado d'occupazione, luogo di lavoro o funzione e la persona interessata non è d'accordo, spesso resta solo la disdetta con riserva di modifica. Giuridicamente è un licenziamento ordinario, legato all'offerta di continuare a lavorare a nuove condizioni.",
+   "sections": [
+    {
+     "h": "Come funziona",
+     "p": "Il datore di lavoro disdice il contratto esistente rispettando il termine di disdetta e offre contemporaneamente un nuovo contratto. Se la persona accetta, le nuove condizioni valgono dopo la scadenza del termine di disdetta. Se rifiuta, il rapporto di lavoro termina. Il peggioramento non può diventare efficace prima della scadenza del termine; una riduzione unilaterale immediata del salario è inammissibile."
+    },
+    {
+     "h": "Valgono tutte le regole del licenziamento",
+     "p": "Poiché si tratta di un vero licenziamento, valgono termini di disdetta e periodi di protezione (art. 336c CO). Una disdetta con riserva di modifica durante un periodo di protezione è nulla. Può inoltre essere abusiva se con essa si vuole imporre senza motivi aziendali un peggioramento iniquo che la persona non può che rifiutare. Un motivo oggettivo come una riorganizzazione o un cambio di sede dovrebbe essere documentato."
+    },
+    {
+     "h": "Considerare il licenziamento collettivo",
+     "p": "Se vengono pronunciate contemporaneamente molte disdette con riserva di modifica, per esempio in caso di cambio di sede, possono contare nel calcolo delle soglie per un licenziamento collettivo. Allora sono necessarie prima dei licenziamenti la procedura di consultazione con i lavoratori e la notifica all'ufficio cantonale del lavoro (art. 335d segg. CO)."
+    },
+    {
+     "h": "Tentare prima l'accordo",
+     "p": "Una modifica contrattuale consensuale è possibile in ogni momento ed è per lo più la via migliore. Dovrebbe essere stabilita per iscritto. Attenzione al consenso tacito: se qualcuno continua semplicemente a lavorare, in caso di peggioramento ciò non significa senz'altro un consenso."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Da quando valgono le nuove condizioni?",
+     "a": "Solo dopo la scadenza del termine di disdetta ordinario. Fino ad allora vale invariato il contratto precedente."
+    },
+    {
+     "q": "Che cosa succede se la persona rifiuta la nuova offerta?",
+     "a": "Allora il rapporto di lavoro termina alla scadenza del termine di disdetta. Il solo rifiuto non la obbliga a un risarcimento."
+    },
+    {
+     "q": "Il periodo di protezione vale anche per una disdetta con riserva di modifica?",
+     "a": "Sì. La disdetta con riserva di modifica è un licenziamento; pronunciata durante un periodo di protezione è nulla."
+    }
+   ],
+   "_src": "160ba674293c"
+  },
+  "aufhebungsvertrag": {
+   "title": "Accordo di risoluzione: porre fine consensualmente al rapporto di lavoro",
+   "seo_title": "Accordo di risoluzione Svizzera: regole, rischi, AD",
+   "description": "Quando un accordo di risoluzione è valido, perché occorrono concessioni reciproche, che cosa succede con i periodi di protezione e quali conseguenze si rischiano presso la cassa di disoccupazione.",
+   "intro": "Con un accordo di risoluzione datore di lavoro e lavoratori pongono fine consensualmente al rapporto di lavoro, senza licenziamento. È flessibile e spesso nell'interesse di entrambe le parti. Poiché vengono meno norme di protezione, i tribunali esaminano però con attenzione tali accordi.",
+   "sections": [
+    {
+     "h": "Possibile in ogni momento, meglio per iscritto",
+     "p": "Le parti possono sciogliere un rapporto di lavoro in ogni momento di comune accordo (art. 115 CO). Non è prescritta una forma particolare. Per motivi di prova l'accordo dovrebbe però essere scritto e regolare chiaramente la data di fine, il salario fino ad allora, vacanze e ore supplementari, un eventuale esonero, il certificato di lavoro e un'indennità di partenza."
+    },
+    {
+     "h": "Nessuna elusione della protezione dal licenziamento",
+     "p": "I lavoratori non possono rinunciare a diritti imperativi durante il rapporto di lavoro e nel mese successivo (art. 341 CO). Un accordo di risoluzione è quindi valido solo se entrambe le parti danno qualcosa, cioè se c'è una vera transazione. Se la persona rinuncia unilateralmente per esempio alla protezione di un periodo di protezione in corso, senza ricevere un'adeguata controprestazione, l'accordo può essere inefficace."
+    },
+    {
+     "h": "Condizioni eque alla conclusione",
+     "p": "La persona dovrebbe ricevere un tempo di riflessione sufficiente e comprendere la portata dell'accordo. Un accordo firmato sotto pressione in un unico colloquio è contestabile. Nella pratica si rivela utile consegnare la bozza e concedere alcuni giorni per esaminarla."
+    },
+    {
+     "h": "Conseguenze presso l'assicurazione contro la disoccupazione",
+     "p": "Chi acconsente a uno scioglimento senza che vi sia un motivo può rischiare giorni di sospensione presso la cassa di disoccupazione, perché la disoccupazione può essere considerata colpevole (art. 30 LADI). Inoltre il termine di disdetta non può essere abbreviato senza che ciò sia considerato nell'indennità di disoccupazione. Un'indicazione nel colloquio e una formulazione chiara su chi ha preso l'iniziativa aiutano i lavoratori."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Il periodo di protezione vale in caso di accordo di risoluzione?",
+     "a": "No, i periodi di protezione proteggono solo dai licenziamenti. Un accordo di risoluzione non può però scardinare unilateralmente la protezione; occorrono controprestazioni adeguate."
+    },
+    {
+     "q": "Occorre un'indennità di partenza?",
+     "a": "Non necessariamente. Occorrono però concessioni reciproche, per esempio un'indennità, un esonero, una data di fine più lontana o un sostegno nella ricerca di un impiego."
+    },
+    {
+     "q": "Dopo un accordo di risoluzione si ricevono indennità di disoccupazione?",
+     "a": "Di principio sì, ma la cassa può disporre giorni di sospensione se la persona ha acconsentito senza un motivo valido."
+    }
+   ],
+   "_src": "c87b5171f94b"
+  },
+  "kurzarbeit": {
+   "title": "Lavoro ridotto: presupposti, preannuncio e durata di riscossione",
+   "seo_title": "Lavoro ridotto Svizzera: presupposti e preannuncio",
+   "description": "Quando le aziende ricevono l'indennità per lavoro ridotto, come funziona il preannuncio, a che cosa devono acconsentire i collaboratori e per quanto tempo si può attualmente riscuotere l'ILR.",
+   "intro": "Con l'indennità per lavoro ridotto (ILR) l'assicurazione contro la disoccupazione assume, in caso di perdite di lavoro temporanee, gran parte dei costi salariali per le ore perse. L'obiettivo è evitare licenziamenti. Le regole sono formalmente severe, e la durata massima di riscossione è adeguata costantemente dal Consiglio federale.",
+   "sections": [
+    {
+     "h": "Presupposti",
+     "p": "La perdita di lavoro deve essere dovuta a motivi economici, temporanea e inevitabile e ammontare ad almeno il 10 per cento delle ore di lavoro dell'azienda o di un reparto aziendale. Il diritto sussiste solo per i lavoratori con rapporto di lavoro non disdetto. Ogni persona interessata deve acconsentire al lavoro ridotto; chi rifiuta mantiene il pieno diritto al salario, ma può essere licenziato."
+    },
+    {
+     "h": "Preannuncio e conteggio",
+     "p": "Il lavoro ridotto va di regola preannunciato al servizio cantonale almeno dieci giorni prima dell'inizio, in casi eccezionali con un termine più breve. L'autorizzazione vale ogni volta per al massimo sei mesi. Il datore di lavoro versa con il salario l'80 per cento della perdita di guadagno e conteggia mensilmente con la cassa di disoccupazione. I contributi alle assicurazioni sociali restano dovuti sull'intero salario. Domande e conteggi avvengono online tramite lavoro.swiss."
+    },
+    {
+     "h": "Durata di riscossione e termine d'attesa (stato dicembre 2026)",
+     "p": "Per legge vale una durata massima di riscossione di 12 mesi nell'arco di due anni. A causa della situazione economica il Consiglio federale l'ha aumentata temporaneamente a 24 mesi; questa regola vale fino al 31 gennaio 2027. Il 18 dicembre 2026 ha deciso che dal 1° febbraio al 31 luglio 2027 vale una durata massima di riscossione di 18 mesi. Nella primavera 2027 deciderà se in seguito torneranno a valere 12 mesi o se si prolungherà di nuovo. Anche il termine d'attesa è attualmente ridotto a un giorno. Dal 2027 viene inoltre meno la tolleranza per i saldi positivi dell'orario flessibile: i crediti devono essere ridotti prima della riscossione."
+    },
+    {
+     "h": "Errori tipici",
+     "p": "Problemi frequenti sono preannunci mancanti o tardivi, un controllo insufficiente della durata del lavoro delle ore perse, lavoro ridotto per persone licenziate o per quadri con un'influenza determinante e ore supplementari non ridotte durante il lavoro ridotto. La cassa di disoccupazione può chiedere la restituzione delle indennità riscosse indebitamente."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quanto paga l'indennità per lavoro ridotto?",
+     "a": "L'80 per cento della perdita di guadagno per le ore perse, fino al guadagno massimo assicurato dell'AD. Il datore di lavoro versa l'importo con il salario."
+    },
+    {
+     "q": "I collaboratori devono acconsentire al lavoro ridotto?",
+     "a": "Sì. Chi non acconsente ha diritto al pieno salario, ma può essere licenziato rispettando il termine di disdetta."
+    },
+    {
+     "q": "Per quanto tempo si può attualmente riscuotere il lavoro ridotto?",
+     "a": "Fino al 31 gennaio 2027 vale una durata massima di riscossione aumentata a 24 mesi, dal 1° febbraio al 31 luglio 2027 sono al massimo 18 mesi (decisione del Consiglio federale del 18 dicembre 2026). Per legge sono previsti 12 mesi nell'arco di due anni."
+    }
+   ],
+   "_src": "2d0be37c27f0"
   }
  }
 }

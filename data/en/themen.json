@@ -1936,6 +1936,170 @@
     }
    ],
    "_src": "fc0d30a047c4"
+  },
+  "arztzeugnis": {
+   "title": "Medical certificate: from when, evidential value and medical examiner",
+   "seo_title": "Medical certificate in Switzerland: from which day, doubts, costs",
+   "description": "From which day a medical certificate may be requested, what it must contain, when its evidential value is undermined and how the employer involves a medical examiner.",
+   "intro": "In everyday working life, the medical certificate is the most important evidence of incapacity for work due to illness or accident. However, it is not absolute proof. HR should know what it must contain, when doubts are justified and what steps are then permitted.",
+   "sections": [
+    {
+     "h": "From which day?",
+     "p": "The law does not set a day. Anyone claiming continued pay must prove that they were prevented from working (Art. 324a CO). In practice, the employment contract or staff regulations specify from which day a certificate is required, often from the third or fourth day. However, the employer may also ask for a certificate from the first day if this has been agreed or is ordered in the individual case."
+    },
+    {
+     "h": "What it contains and what it does not",
+     "p": "A medical certificate states the start, expected duration and degree of incapacity and usually whether it is due to illness or accident. Because of medical confidentiality, it does not include a diagnosis. A certificate that also states whether the person is unable to work only in their current job or in general, and which activities may still be possible, is useful."
+    },
+    {
+     "h": "When doubts are justified",
+     "p": "The courts give medical certificates high, but not absolute, evidential value. It may be undermined if the certificate was issued with a long backdating, is based solely on what the patient said, contradicts the person's behaviour (such as sport or a side job during the illness) or coincides conspicuously with a dismissal or refused holiday. The employer can then require an examination by a medical examiner at its own expense. If the person refuses to cooperate without good reason, the right to pay may lapse."
+    },
+    {
+     "h": "Workplace-specific incapacity and forgeries",
+     "p": "If someone is unable to work only in their specific job, for example because of a conflict, but is otherwise fit to work, case law says this may affect continued pay and the protection period. This is sensitive in individual cases and should be clarified. A forged or falsified certificate, by contrast, is clear-cut: it may be a criminal offence and generally justifies summary dismissal."
+    }
+   ],
+   "faq": [
+    {
+     "q": "May the employer ask for a medical certificate from the first day of illness?",
+     "a": "Yes, if this is provided for in the contract or regulations or ordered in the individual case. The law does not set a fixed waiting period."
+    },
+    {
+     "q": "What does «medical certificate from the 3rd day» mean?",
+     "a": "Many employment contracts and staff regulations only require a medical certificate from the third day of absence; the first two days of illness then apply without a certificate. The law does not prescribe a day. The employer can therefore ask for a certificate from the first day in individual cases or by instruction, unless the contract states otherwise."
+    },
+    {
+     "q": "Must the diagnosis appear on the medical certificate?",
+     "a": "No. The certificate states the duration and degree of incapacity, but not the diagnosis. The employer is not entitled to it."
+    },
+    {
+     "q": "Who pays for the medical examiner?",
+     "a": "If the employer requires an examination by a medical examiner, it bears the costs. The medical examiner only tells the employer the result regarding fitness for work, not the diagnosis."
+    },
+    {
+     "q": "May the employer ask the doctor questions?",
+     "a": "Currently only with the consent of the person concerned, because medical confidentiality also applies towards the employer. Options include a workplace-specific certificate with an attached job description or an examination by a medical examiner. In December 2026, Parliament adopted a motion that aims to relax medical confidentiality towards employers to a limited extent; until it is implemented, current law applies."
+    }
+   ],
+   "_src": "e91f862c8c38"
+  },
+  "aenderungskuendigung": {
+   "title": "Dismissal with an offer of new terms: changing the contract when no agreement is reached",
+   "seo_title": "Dismissal with new terms in Switzerland: process, deadlines, risks",
+   "description": "How a dismissal with an offer of new terms works, which deadlines apply, when it is unfair and why it can count towards a mass redundancy.",
+   "intro": "If the employer wants to change pay, workload, place of work or role and the person concerned does not agree, often the only option is a dismissal with an offer of new terms (Änderungskündigung). Legally, it is an ordinary dismissal combined with an offer to continue working on new terms.",
+   "sections": [
+    {
+     "h": "How it works",
+     "p": "The employer terminates the existing contract with due notice and at the same time offers a new contract. If the person accepts, the new terms apply after the notice period has expired. If they decline, the employment relationship ends. The change for the worse may not take effect before the notice period expires; a unilateral immediate pay cut is not permitted."
+    },
+    {
+     "h": "All dismissal rules apply",
+     "p": "Because it is a genuine dismissal, notice periods and protection periods apply (Art. 336c CO). A dismissal with an offer of new terms given during a protection period is void. It may also be unfair if it is used, without operational reasons, to impose an unreasonable deterioration that the person has no choice but to reject. An objective reason, such as a reorganisation or relocation, should be documented."
+    },
+    {
+     "h": "Watch out for mass redundancy rules",
+     "p": "If many such dismissals are given at the same time, for example when a site moves, they may count towards the thresholds for a mass redundancy. The consultation procedure with employees and notification to the cantonal employment office are then required before notice is given (Arts. 335d ff. CO)."
+    },
+    {
+     "h": "Try to reach agreement first",
+     "p": "An agreed change to the contract is possible at any time and is usually the better route. It should be recorded in writing. Beware of tacit consent: if someone simply continues working, this does not automatically mean they consent to a change for the worse."
+    }
+   ],
+   "faq": [
+    {
+     "q": "From when do the new terms apply?",
+     "a": "Only after the ordinary notice period has expired. Until then, the existing contract continues unchanged."
+    },
+    {
+     "q": "What happens if the person rejects the new offer?",
+     "a": "Then the employment relationship ends when the notice period expires. Rejecting the offer does not by itself make them liable for damages."
+    },
+    {
+     "q": "Does the protection period also apply to a dismissal with an offer of new terms?",
+     "a": "Yes. It is a dismissal; if given during a protection period, it is void."
+    }
+   ],
+   "_src": "160ba674293c"
+  },
+  "aufhebungsvertrag": {
+   "title": "Termination agreement: ending employment by mutual consent",
+   "seo_title": "Termination agreement in Switzerland: rules, risks, unemployment",
+   "description": "When a termination agreement is valid, why mutual concessions are required, what happens to protection periods and what the consequences may be with the unemployment fund.",
+   "intro": "With a termination agreement (Aufhebungsvertrag), employer and employee end the employment relationship by mutual consent, without notice. This is flexible and often in both parties' interest. Because protective provisions fall away, however, the courts examine such agreements closely.",
+   "sections": [
+    {
+     "h": "Possible at any time, better in writing",
+     "p": "The parties can end an employment relationship at any time by mutual agreement (Art. 115 CO). No particular form is prescribed. For reasons of proof, however, the agreement should be in writing and clearly set out the end date, pay until then, holidays and overtime, any garden leave, the employment reference and any severance payment."
+    },
+    {
+     "h": "No circumventing dismissal protection",
+     "p": "Employees cannot waive mandatory entitlements during the employment relationship and for one month afterwards (Art. 341 CO). A termination agreement is therefore only valid if both sides give something, i.e. there is a genuine settlement. If the person unilaterally waives, for example, the protection of a current protection period without receiving appropriate consideration, the agreement may be invalid."
+    },
+    {
+     "h": "Fair conditions when concluding it",
+     "p": "The person should be given enough time to consider it and should understand its implications. An agreement signed under pressure in a single meeting can be challenged. In practice, it works well to hand over the draft and allow a few days to review it."
+    },
+    {
+     "h": "Consequences for unemployment insurance",
+     "p": "Anyone who agrees to termination without good reason may face benefit suspension days at the unemployment fund, because their unemployment may be regarded as self-inflicted (Art. 30 AVIG). In addition, the notice period cannot be shortened without this being taken into account in unemployment benefits. Mentioning this in the meeting and stating clearly who took the initiative helps employees."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does the protection period apply to a termination agreement?",
+     "a": "No, protection periods only protect against dismissals. However, a termination agreement must not unilaterally undermine this protection; appropriate consideration is required."
+    },
+    {
+     "q": "Is a severance payment required?",
+     "a": "Not necessarily. But mutual concessions are required, such as a severance payment, garden leave, a later end date or support with job searching."
+    },
+    {
+     "q": "Can you get unemployment benefit after a termination agreement?",
+     "a": "In principle yes, but the fund may impose suspension days if the person agreed without good reason."
+    }
+   ],
+   "_src": "c87b5171f94b"
+  },
+  "kurzarbeit": {
+   "title": "Short-time work: requirements, advance notice and benefit period",
+   "seo_title": "Short-time work in Switzerland: requirements and notification",
+   "description": "When businesses receive short-time work compensation, how advance notification works, what employees must agree to and how long short-time work compensation can currently be drawn.",
+   "intro": "With short-time work compensation (KAE), unemployment insurance covers a large part of the wage costs for lost hours in the event of temporary loss of work. The aim is to avoid dismissals. The formal rules are strict, and the Federal Council regularly adjusts the maximum benefit period.",
+   "sections": [
+    {
+     "h": "Requirements",
+     "p": "The loss of work must be due to economic reasons, temporary and unavoidable, and amount to at least 10 percent of the working hours of the business or a department. Only employees whose employment has not been terminated are entitled. Each person affected must agree to short-time work; anyone who refuses keeps their full entitlement to pay but can be dismissed."
+    },
+    {
+     "h": "Advance notification and settlement",
+     "p": "Short-time work must generally be notified to the cantonal authority at least ten days before it begins, or at shorter notice in exceptional cases. Approval is valid for a maximum of six months at a time. The employer pays 80 percent of the loss of earnings with the salary and settles accounts with the unemployment fund every month. Social insurance contributions remain payable on the full salary. Applications and settlements are made online via arbeit.swiss."
+    },
+    {
+     "h": "Benefit period and waiting period (as at December 2026)",
+     "p": "By law, the maximum benefit period is 12 months within two years. Because of the economic situation, the Federal Council has temporarily increased it to 24 months; this rule applies until 31 January 2027. On 18 December 2026, it decided that a maximum benefit period of 18 months will apply from 1 February to 31 July 2027. In spring 2027, it will decide whether 12 months will apply again after that or whether there will be another extension. The waiting period is also currently reduced to one day. From 2027, the tolerance for positive flexitime balances no longer applies: credits must be reduced before benefits are drawn."
+    },
+    {
+     "h": "Typical mistakes",
+     "p": "Common problems include missing or late advance notifications, inadequate recording of lost hours, short-time work for people under notice or for managers with decisive influence, and overtime not being reduced during short-time work. The unemployment fund can reclaim compensation paid out wrongly."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How much does short-time work compensation pay?",
+     "a": "80 percent of the loss of earnings for the lost hours, up to the maximum insured salary under unemployment insurance. The employer pays the amount with the salary."
+    },
+    {
+     "q": "Do employees have to agree to short-time work?",
+     "a": "Yes. Anyone who does not agree is entitled to their full salary but can be dismissed with due notice."
+    },
+    {
+     "q": "How long can short-time work currently be drawn?",
+     "a": "Until 31 January 2027, an increased maximum benefit period of 24 months applies; from 1 February to 31 July 2027, it is a maximum of 18 months (Federal Council decision of 18 December 2026). The law provides for 12 months within two years."
+    }
+   ],
+   "_src": "2d0be37c27f0"
   }
  }
 }
