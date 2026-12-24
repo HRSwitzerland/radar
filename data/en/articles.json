@@ -4786,6 +4786,81 @@
     "Payroll: contribution rates stay the same, but the BVG threshold amounts that depend on them and the pillar 3a maximums change (see key figures)."
    ],
    "_src": "500028d50e1f"
+  },
+  "bvg-mindestzins": {
+   "title": "BVG minimum interest rate rises to 2%",
+   "teaser": "The Federal Council is raising the minimum interest rate in mandatory occupational pensions (BVG) from 1.25% to 2% from January 2027. It is thus going beyond the BVG Commission's recommendation of 1.75%.",
+   "summary": "The Federal Council is raising the minimum interest rate in mandatory occupational pensions (BVG) from 1.25% to 2% from January 2027. It is thus going beyond the BVG Commission's recommendation of 1.75%.",
+   "takeaways": [
+    "Clarify with the pension fund how the higher minimum interest rate affects interest credited and financing, and inform employees."
+   ],
+   "_src": "86c0e177b616"
+  },
+  "bvg-grenzbetraege": {
+   "title": "New BVG threshold amounts and pillar 3a maximums from 2027",
+   "teaser": "With the pension increase, the BVG values rise: entry threshold CHF 23,040, coordination deduction CHF 26,880, upper threshold CHF 92,160, maximum coordinated salary CHF 65,280, minimum coordinated salary CHF 3,840. The maximum pillar 3a deduction is CHF 7,373 with a pension fund and CHF 36,864 without.",
+   "summary": "With the pension increase, the BVG values rise: entry threshold CHF 23,040, coordination deduction CHF 26,880, upper threshold CHF 92,160, maximum coordinated salary CHF 65,280, minimum coordinated salary CHF 3,840. The maximum pillar 3a deduction is CHF 7,373 with a pension fund and CHF 36,864 without.",
+   "takeaways": [
+    "Review BVG coverage of part-time employees with salaries close to the entry threshold as at 1 January 2027."
+   ],
+   "_src": "817bd4effff3"
+  },
+  "kurzarbeit-2027": {
+   "title": "Short-time work: flexitime tolerance ends, extended benefit period expires",
+   "seo_title": "Short-time work 2027: flexitime tolerance ends",
+   "teaser": "From 2027, the tolerance of 20 hours of positive flexitime balance no longer applies; positive balances must be reduced before benefits are drawn. The maximum benefit period extended to 24 months applies until 31 January 2027; from 1 February to 31 July 2027, a maximum of 18 months applies under the Federal Council's decision of 18 December 2026. From 2028, a higher employer share of the waiting period (3 days instead of 1) is planned; the consultation will follow in spring 2027.",
+   "summary": "From 2027, the tolerance of 20 hours of positive flexitime balance no longer applies; positive balances must be reduced before benefits are drawn. The maximum benefit period extended to 24 months applies until 31 January 2027; from 1 February to 31 July 2027, a maximum of 18 months applies under the Federal Council's decision of 18 December 2026. From 2028, a higher employer share of the waiting period (3 days instead of 1) is planned; the consultation will follow in spring 2027.",
+   "takeaways": [
+    "Businesses on or about to go on short-time work: have flexitime balances reduced now and re-plan the benefit period from February 2027."
+   ],
+   "_src": "601a237dc220"
+  },
+  "mindestloehne-2027": {
+   "title": "Cantonal minimum wages 2027",
+   "teaser": "Geneva: CHF 24.73 per hour. Basel-Stadt: CHF 22.50 (previously 22.20); the minimum wage must be reached every month, and a 13th month's salary does not compensate. Neuchâtel: CHF 21.52 (previously 21.35). Jura: CHF 21.40 (unchanged). Ticino: CHF 20.50 to 21.00 depending on the sector. City of Lucerne: CHF 23.00 (previously 22.75). In Valais, the minimum wage initiative was rejected on 29 November 2026.",
+   "summary": "Geneva: CHF 24.73 per hour. Basel-Stadt: CHF 22.50 (previously 22.20); the minimum wage must be reached every month, and a 13th month's salary does not compensate. Neuchâtel: CHF 21.52 (previously 21.35). Jura: CHF 21.40 (unchanged). Ticino: CHF 20.50 to 21.00 depending on the sector. City of Lucerne: CHF 23.00 (previously 22.75). In Valais, the minimum wage initiative was rejected on 29 November 2026.",
+   "takeaways": [
+    "Check the hourly wages of employees in these cantons against the new minimum values as at 1 January 2027."
+   ],
+   "_src": "b291d2b5ab78"
+  },
+  "familienzulagen-2027": {
+   "title": "Family allowances: federal minimum amounts remain unchanged",
+   "teaser": "There is no increase at federal level in 2027: child allowance at least CHF 215, training allowance at least CHF 268. A parliamentary initiative for CHF 250 and 300 respectively is pending; cantons can provide for higher amounts.",
+   "summary": "There is no increase at federal level in 2027: child allowance at least CHF 215, training allowance at least CHF 268. A parliamentary initiative for CHF 250 and 300 respectively is pending; cantons can provide for higher amounts.",
+   "takeaways": [
+    "Check your family compensation fund's cantonal rates for 2027."
+   ],
+   "_src": "6531996bae69"
+  },
+  "referenzalter-frauen": {
+   "title": "Reference age for women: those born in 1963 at 64 years and 9 months",
+   "seo_title": "Women's reference age: 1963 cohort at 64 years 9 months",
+   "teaser": "Since 2025, the reference age for women has been rising to 65 in steps of three months per birth year. Born in 1962: 64 years and 6 months; born in 1963: 64 years and 9 months; born in 1964 or later: 65. In 2027, women born in the second half of 1962 and from January to March 1963 reach the reference age.",
+   "summary": "Since 2025, the reference age for women has been rising to 65 in steps of three months per birth year. Born in 1962: 64 years and 6 months; born in 1963: 64 years and 9 months; born in 1964 or later: 65. In 2027, women born in the second half of 1962 and from January to March 1963 reach the reference age.",
+   "takeaways": [
+    "Align retirement planning and automatic contract end dates in regulations with the staggered reference age."
+   ],
+   "_src": "887b26fde304"
+  },
+  "stellenmeldepflicht-2027": {
+   "title": "Job registration requirement 2027: now including retail",
+   "teaser": "According to the provisional list, around 14.7% of people in employment will work in occupations subject to the job registration requirement in 2027 (2026: 10.8%). New additions include retail, security staff, bartenders, strategic planning specialists and directing and production. On 2 December 2026, the EAER confirmed the list unchanged (see follow-up article).",
+   "summary": "According to the provisional list, around 14.7% of people in employment will work in occupations subject to the job registration requirement in 2027 (2026: 10.8%). New additions include retail, security staff, bartenders, strategic planning specialists and directing and production. On 2 December 2026, the EAER confirmed the list unchanged (see follow-up article).",
+   "takeaways": [
+    "From January 2027, check vacancies with the Check-Up on arbeit.swiss; only advertise positions subject to registration publicly after the five-day embargo period."
+   ],
+   "_src": "00f10f75f008"
+  },
+  "kontingente-2027": {
+   "title": "Quotas for third countries 2027: preview (since decided)",
+   "seo_title": "Third-country quotas 2027: November preview",
+   "teaser": "Update: on 25 November 2026, the Federal Council took its decision and left the quotas for 2027 unchanged. The current figures are in the article «Third-country quotas for 2027 unchanged». This preview from 22 November remains online as an archive.",
+   "summary": "Update: on 25 November 2026, the Federal Council took its decision and left the quotas for 2027 unchanged. The current figures are in the article «Third-country quotas for 2027 unchanged». This preview from 22 November remains online as an archive. Position at the time of the preview: in 2026, there were 8,500 permits for third countries, 3,500 for the United Kingdom, and 3,000 L and 500 B permits for EU/EFTA service providers for more than 120 days.",
+   "takeaways": [
+    "Submit planned recruitment from third countries for early 2027 to the cantonal migration office in good time."
+   ],
+   "_src": "fd4b56b4ae04"
   }
  },
  "termine": {
