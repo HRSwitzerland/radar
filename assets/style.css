@@ -1141,3 +1141,8 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 .hf-tile { position: relative; overflow: hidden; padding-left: 46px; }
 .hf-tile::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 22px; background: linear-gradient(90deg, color-mix(in srgb, var(--catc) 75%, #000), var(--catc) 60%); }
 .hf-tile::after { content: ""; position: absolute; left: 3px; bottom: 22px; width: 10px; height: 10px; border-radius: 50%; background: radial-gradient(circle at 45% 35%, #3a3548, #0d0b14 70%); border: 3px solid #cfced6; }
+
+/* News-Seite: Kopf wie Rubrik- und Themenseiten (Ordnerrücken) */
+.np-hero .np-week { margin-left: auto; align-self: center; flex: 0 0 auto; }
+.np-hero + .news-page { padding-top: 32px; }
+@media (max-width: 760px) { .np-hero .np-week { margin-left: 0; width: 100%; padding: 10px 14px; } .np-hero .lead { display: none; } }

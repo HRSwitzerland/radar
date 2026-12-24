@@ -97,6 +97,7 @@ ICONS = {
 }
 BULB = _I + '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg>'
 LINK = _I + '<path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg>'
+NEWSPAPER = _I + '<path d="M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3"/></svg>'
 BOOK = _I + '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7M8 11h7"/></svg>'
 SEARCH = _I + '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>'
 MOON = _I + '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>'
@@ -795,8 +796,12 @@ def build_news():
         if n_days == 2:
             days_html += nl_inline("", "Möchten Sie auf dem Laufenden bleiben?", "Jeden Dienstag die wichtigsten HR-News der Woche, kompakt und mit Quellen im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)
     lt = lead["teaser"]
-    body = f"""<section class="news-page"><div class="wrap">
-  <div class="np-head"><div><span class="hand">Neu auf dem Radar</span><h1>HR-News Schweiz</h1><p class="np-sub">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div>{week_link()}</div>
+    body = f"""<section class="cat-hero np-hero" style="{cat_style("legal")}"><div class="wrap">
+  <span class="cat-big" aria-hidden="true">{NEWSPAPER}</span>
+  <div><span class="hand">Neu auf dem Radar</span><h1>HR-News Schweiz</h1><p class="lead">Jeden Werktag die wichtigsten Neuigkeiten zu Arbeitsrecht, Lohn, Sozialversicherungen und Arbeitsmarkt, kurz eingeordnet und immer mit Quellen.</p><p class="count">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div>
+  {week_link()}
+</div></section>
+<section class="news-page"><div class="wrap">
   <a class="np-top" href="artikel/{lead['id']}.html" style="{cat_style(lead['category'])}">
     <span class="nd-cat"><span class="hn-pill">Top-Thema</span><i aria-hidden="true"></i>{e(CATS[lead['category']][1])} · {d_short(lead['published'])}</span>
     <b>{e(lead['title'])}</b><span class="nd-teaser">{e(lt)}</span><span class="more">Weiterlesen →</span></a>
