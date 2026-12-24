@@ -1,0 +1,310 @@
+{
+ "themen": {
+  "jahreswechsel-checkliste-2027": {
+   "title": "Checklist del cambio d'anno 2027 per HR e legal",
+   "short": "Checklist cambio d'anno 2027",
+   "seo_title": "Cambio d'anno 2027: checklist per HR e salari",
+   "description": "Che cosa devono sbrigare HR, contabilità salariale e legal al cambio d'anno 2026/2027: nuovi valori AVS e LPP, termini per certificato di salario e dichiarazione dei salari, registro per la trasparenza e altre novità 2027.",
+   "intro": "Il cambio d'anno è per HR e salari il periodo più intenso dell'anno: nuovi valori devono essere inseriti nel sistema salariale, le dichiarazioni hanno termini fissi, e il 2027 porta obblighi supplementari per le aziende. Questa checklist riassume che cosa va fatto entro fine gennaio, con link agli articoli su HR Radar.",
+   "checklist": [
+    {
+     "h": "Adeguare il sistema salariale al 2027",
+     "items": [
+      {
+       "t": "Inserire i nuovi importi limite LPP",
+       "d": "Soglia d'entrata CHF 23'040, deduzione di coordinamento CHF 26'880, importo limite superiore CHF 92'160 (salario coordinato al massimo CHF 65'280).",
+       "a": "bvg-grenzbetraege",
+       "th": "sozialversicherungen-lohn"
+      },
+      {
+       "t": "Considerare il tasso d'interesse minimo LPP del 2 %",
+       "d": "Il tasso minimo sugli averi di vecchiaia LPP sale dal 1° gennaio 2027 dall'1,25 al 2 per cento.",
+       "a": "bvg-mindestzins"
+      },
+      {
+       "t": "Verificare i valori AVS",
+       "d": "Le rendite aumentano di circa l'1,59 per cento; l'aliquota di contribuzione AVS/AI/IPG resta al 10,6 per cento.",
+       "a": "ahv-renten-2027",
+       "th": "sozialversicherungen-lohn"
+      },
+      {
+       "t": "Comunicare i massimi del pilastro 3a",
+       "d": "Ora CHF 7'373 con cassa pensioni e CHF 36'864 senza cassa pensioni.",
+       "a": "bvg-grenzbetraege"
+      },
+      {
+       "t": "Confrontare i salari minimi cantonali",
+       "d": "Diversi Cantoni adeguano i loro salari minimi per il 2027, per esempio Basilea Città a CHF 22.50 all'ora.",
+       "a": "mindestloehne-2027",
+       "th": "mindestloehne"
+      },
+      {
+       "t": "Attuare la tornata salariale",
+       "d": "Comunicare per iscritto i nuovi salari, adeguare contratti di lavoro e dati anagrafici salariali, informare la cassa pensioni sui nuovi salari annui."
+      }
+     ]
+    },
+    {
+     "h": "Chiusura annuale dei salari (entro fine gennaio)",
+     "items": [
+      {
+       "t": "Allestire e consegnare i certificati di salario",
+       "d": "Di solito entro fine gennaio; un termine preciso lo fissano i Cantoni. Usare il modulo 11 e le direttive attuali dell'Amministrazione delle contribuzioni.",
+       "th": "lohnausweis"
+      },
+      {
+       "t": "Inoltrare la dichiarazione dei salari AVS",
+       "d": "La dichiarazione annua dei salari (AVS/AI/IPG, AD, assegni familiari) deve pervenire alla cassa di compensazione entro il 30 gennaio; altrimenti si rischiano interessi di mora."
+      },
+      {
+       "t": "Dichiarazione dei salari LAINF e IGM",
+       "d": "Alla Suva entro il 31 gennaio; presso assicuratori privati secondo contratto, spesso anch'essa a fine gennaio."
+      },
+      {
+       "t": "Conteggiare l'imposta alla fonte",
+       "d": "Conteggio annuale ed eventuali correzioni secondo i termini del rispettivo Cantone."
+      },
+      {
+       "t": "Notificare i frontalieri dalla Francia",
+       "d": "D'ora in poi i giorni di telelavoro e i dati salariali vengono notificati alle amministrazioni fiscali cantonali; nel Cantone di Vaud per la prima volta entro il 28 febbraio 2027.",
+       "a": "grenzgaenger-frankreich"
+      }
+     ]
+    },
+    {
+     "h": "Diritto del lavoro e personale",
+     "items": [
+      {
+       "t": "Verificare i saldi di vacanze e ore supplementari",
+       "d": "Ridurre i saldi elevati o adottare una regolamentazione. Il limite massimo del lavoro straordinario (170 o 140 ore) vale per anno civile.",
+       "th": "ueberstunden-ueberzeit"
+      },
+      {
+       "t": "Rispettare l'obbligo di annunciare i posti vacanti 2027",
+       "d": "L'elenco definitivo dei generi di professioni soggetti all'obbligo di annuncio vale dal 1° gennaio 2027, ora tra l'altro con il personale di vendita del commercio al dettaglio e il personale di sicurezza.",
+       "a": "stellenmeldepflicht-2027-definitive-liste"
+      },
+      {
+       "t": "Lavoro ridotto: regole dal 2027",
+       "d": "Viene meno la tolleranza per l'orario flessibile, la durata di riscossione prolungata scade a fine gennaio 2027.",
+       "a": "kurzarbeit-2027"
+      },
+      {
+       "t": "Pianificare l'analisi della parità salariale",
+       "d": "I datori di lavoro con almeno 100 collaboratori devono ripetere l'analisi ogni quattro anni, a meno che la prima analisi non abbia mostrato che la parità salariale è rispettata.",
+       "th": "lohngleichheit"
+      },
+      {
+       "t": "Aggiornare i regolamenti",
+       "d": "Verificare i regolamenti del personale, delle spese, del telelavoro e delle auto aziendali riguardo a nuovi valori e processi.",
+       "th": "homeoffice"
+      }
+     ]
+    },
+    {
+     "h": "Legal e compliance",
+     "items": [
+      {
+       "t": "Registro per la trasparenza: rispettare i termini",
+       "d": "Termini di notifica scaglionati dal 1° gennaio 2027 (SA con revisione ordinaria), poi 1° febbraio, 1° marzo e 1° aprile 2027.",
+       "a": "transparenzregister-fristen-2027",
+       "th": "transparenzregister"
+      },
+      {
+       "t": "Nuovo diritto dei brevetti",
+       "d": "Dal 1° gennaio 2027 ogni domanda di brevetto riceve una ricerca.",
+       "a": "patentrecht-2027"
+      },
+      {
+       "t": "Ordinanza sugli imballaggi",
+       "d": "Nuovi obblighi per produttori e commercianti dal 2027, altri scaglionati fino al 2032.",
+       "a": "verpackungsverordnung-2027"
+      },
+      {
+       "t": "Regolamento UE macchine",
+       "d": "Si applica dal 20 gennaio 2027, contemporaneamente all'ordinanza svizzera sulle macchine riveduta; grazie all'MRA aggiornato i certificati svizzeri continuano a essere riconosciuti nell'UE per ora fino a fine 2028.",
+       "a": "maschinenverordnung-2027-mra-einigung-schweizer-zertifikate"
+      }
+     ]
+    },
+    {
+     "h": "Da tenere d'occhio nel 2027",
+     "items": [
+      {
+       "t": "Pilastro 3a: ordine dei beneficiari più flessibile",
+       "d": "Dal 1° giugno 2027.",
+       "a": "bvv-anpassungen"
+      },
+      {
+       "t": "Le prestazioni IPG per i genitori vengono allineate",
+       "d": "Dal 1° luglio 2027.",
+       "a": "eo-angleichung"
+      },
+      {
+       "t": "Riforma AI per l'integrazione",
+       "d": "Sono proposti 0,2 punti percentuali salariali supplementari; la consultazione dura fino al 4 febbraio 2027.",
+       "a": "iv-integrationsreform-lohnbeitraege"
+      },
+      {
+       "t": "Votazione del 29 novembre 2026",
+       "d": "Tra l'altro sul finanziamento della 13a rendita AVS tramite l'IVA; l'esito può influire sulla pianificazione di salari e prezzi.",
+       "a": "abstimmung-ahv-mwst-29-november"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Entro quando va inoltrata la dichiarazione dei salari AVS?",
+     "a": "Entro il 30 gennaio dell'anno successivo alla cassa di compensazione. In seguito possono essere dovuti interessi di mora."
+    },
+    {
+     "q": "Entro quando vanno consegnati i certificati di salario?",
+     "a": "Di solito entro fine gennaio. Un termine uniforme nel diritto federale non esiste; determinanti sono le prescrizioni cantonali."
+    },
+    {
+     "q": "Quali valori LPP valgono dal 2027?",
+     "a": "Soglia d'entrata CHF 23'040, deduzione di coordinamento CHF 26'880, importo limite superiore CHF 92'160 e tasso d'interesse minimo del 2 per cento."
+    }
+   ],
+   "_src": "85d8a09c2db7"
+  },
+  "mindestloehne": {
+   "title": "Salari minimi 2027: Cantoni, città e che cosa devono considerare i datori di lavoro",
+   "short": "Salari minimi 2027",
+   "seo_title": "Salario minimo 2027 Svizzera: tutti i Cantoni e le città",
+   "kicker": "Tema",
+   "description": "Salari minimi 2027 in Svizzera: Ginevra, Basilea Città, Neuchâtel, Giura, Ticino nonché le città di Zurigo, Winterthur e Lucerna. Importi, regole, priorità dei CCL e votazione del 28 febbraio 2027.",
+   "intro": "In Svizzera non c'è un salario minimo nazionale. In compenso cinque Cantoni e alcune città hanno salari minimi propri, con importi e regole diversi. Determinante è il luogo di lavoro. Questa pagina mostra gli importi per il 2027, che cosa conta per il salario minimo e che cosa dovrebbe verificare ora l'HR.",
+   "sections": [
+    {
+     "h": "Dove ci sono salari minimi",
+     "p": "Salari minimi cantonali valgono a Ginevra, Neuchâtel, Giura, Ticino e Basilea Città. A livello comunale la città di Lucerna ha un salario minimo dal 2026. La città di Zurigo mette in vigore la sua ordinanza il 1° gennaio 2027, dopo che nel giugno 2026 il Tribunale federale ha dichiarato ammissibili i salari minimi comunali a Zurigo e Winterthur. Salari minimi cantonali sono stati respinti da ultimo nel Vallese (29 novembre 2026) e a Friburgo (novembre 2025). Nel Cantone di Vaud il principio figura nella Costituzione da giugno 2026, l'attuazione è ancora aperta."
+    },
+    {
+     "h": "Decide il luogo di lavoro",
+     "p": "Determinante è dove una persona lavora abitualmente, non la sede dell'azienda. Un'azienda bernese che impiega regolarmente collaboratori a Ginevra o a Basilea deve rispettarvi il salario minimo. Chi lavora solo occasionalmente nel Cantone di regola non è contemplato. Per le aziende con più sedi ciò significa che le regole possono differire a seconda del Cantone e del Comune."
+    },
+    {
+     "h": "Che cosa conta per il salario minimo",
+     "p": "Tutti gli importi sono salari orari lordi. Se una 13a mensilità venga computata lo stabilisce ogni Cantone: a Ginevra, Neuchâtel e nel Giura la sua quota conta, a Basilea Città il salario minimo deve essere raggiunto ogni mese. Con il salario orario si aggiungono di regola al salario minimo i supplementi per vacanze e giorni festivi. Per la verifica si converte il salario mensile sulle ore convenute nel contratto.",
+     "p2": "Eccezioni esistono a seconda del Cantone per esempio per apprendisti, determinati stage, membri della famiglia o au pair. A Basilea Città il salario minimo cantonale non vale nei settori con un contratto collettivo di lavoro dichiarato di obbligatorietà generale. A Ginevra per agricoltura e floricoltura vale un'aliquota inferiore. Nella città di Zurigo le disposizioni d'esecuzione seguiranno al più tardi nel 2° trimestre 2027."
+    },
+    {
+     "h": "Votazione del 28 febbraio 2027: salari minimi dei CCL al di sotto dei salari minimi cantonali?",
+     "p": "Il 19 giugno 2026 il Parlamento ha deciso una modifica della legge federale concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro. Secondo questa modifica i salari minimi dei CCL di obbligatorietà generale potrebbero valere anche se sono inferiori a un salario minimo cantonale. Contro la legge è stato lanciato il referendum, la votazione si terrà il 28 febbraio 2027. I favorevoli sottolineano la priorità del partenariato sociale e delle soluzioni specifiche per settore, i contrari temono che i lavoratori dei settori a basso salario perdano la protezione dei salari minimi cantonali. Fino alla votazione vale il diritto attuale."
+    },
+    {
+     "h": "Controlli e sanzioni",
+     "p": "I Cantoni controllano il rispetto, spesso tramite commissioni tripartite. Ginevra pubblica un elenco delle aziende che non rispettano il salario minimo, ogni volta per 24 mesi. In Ticino nel 2025 sono state controllate oltre 4'000 aziende. Chi paga troppo poco deve aspettarsi pagamenti retroattivi e sanzioni amministrative."
+    },
+    {
+     "h": "Che cosa significa per l'HR",
+     "items": [
+      {
+       "t": "Rilevare i luoghi di lavoro",
+       "d": "Identificare tutti i collaboratori con luogo di lavoro abituale in un Cantone o in una città con salario minimo, anche servizio esterno e tempo parziale."
+      },
+      {
+       "t": "Verificare i salari orari",
+       "d": "Convertire i salari mensili sulle ore contrattuali e confrontarli con l'importo dal 1° gennaio 2027."
+      },
+      {
+       "t": "Chiarire 13a mensilità e supplementi",
+       "d": "A seconda del Cantone la 13a mensilità conta o no; con il salario orario pagare in aggiunta i supplementi per vacanze e giorni festivi."
+      },
+      {
+       "t": "Verificare CCL ed eccezioni",
+       "d": "Vale un CCL di obbligatorietà generale? Sono interessati apprendisti, stagiste o au pair?"
+      },
+      {
+       "t": "Prepararsi per la città di Zurigo",
+       "d": "Il termine transitorio dura fino al 31 dicembre 2027; seguire le disposizioni d'esecuzione attese al più tardi nel 2° trimestre 2027."
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "h": "Salari minimi orari (lordi, CHF)",
+    "cols": [
+     "2026",
+     "Dal 1° gennaio 2027",
+     "Nota"
+    ],
+    "rows": [
+     [
+      "Cantone di Ginevra",
+      "24.59",
+      "24.73",
+      "Indicizzato; la 13a mensilità è computata proporzionalmente"
+     ],
+     [
+      "Cantone di Basilea Città",
+      "22.20",
+      "22.50",
+      "Da rispettare ogni mese; non in caso di CCL di obbligatorietà generale"
+     ],
+     [
+      "Cantone di Neuchâtel",
+      "21.35",
+      "21.52",
+      "Indicizzato; 13a mensilità compresa nell'importo; agricoltura 18.30"
+     ],
+     [
+      "Cantone del Giura",
+      "21.40",
+      "21.40 (invariato)",
+      "13a mensilità compresa nell'importo; nessuna indicizzazione automatica"
+     ],
+     [
+      "Cantone Ticino",
+      "20.00 a 20.50",
+      "20.50 a 21.00",
+      "A seconda del settore; sale entro il 2029 a 21.75-22.25"
+     ],
+     [
+      "Città di Zurigo",
+      "–",
+      "23.90 (progetto 2023)",
+      "In vigore dal 1.1.2027; termine transitorio fino a fine 2027"
+     ],
+     [
+      "Città di Winterthur",
+      "–",
+      "23.00 (progetto 2023)",
+      "Confermato dal Tribunale federale; entrata in vigore aperta"
+     ],
+     [
+      "Città di Lucerna",
+      "22.75",
+      "23.00",
+      "Dal 1.1.2026; adeguato ogni anno (rincaro e salari nominali)"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "In Svizzera c'è un salario minimo nazionale?",
+     "a": "No. Salari minimi esistono in cinque Cantoni (Ginevra, Neuchâtel, Giura, Ticino, Basilea Città), in singole città nonché in molti contratti collettivi e contratti normali di lavoro."
+    },
+    {
+     "q": "A quanto ammonta il salario minimo a Ginevra nel 2027?",
+     "a": "Dal 1° gennaio 2027 ammonta a CHF 24.73 lordi all'ora (2026: CHF 24.59). Si aggiungono le quote per vacanze ed eventuali giorni festivi."
+    },
+    {
+     "q": "A quanto ammonta il salario minimo a Basilea Città nel 2027?",
+     "a": "Dal 1° gennaio 2027 CHF 22.50 lordi all'ora (finora CHF 22.20). Deve essere raggiunto ogni mese."
+    },
+    {
+     "q": "Il salario minimo della città di Zurigo vale dal 2027?",
+     "a": "L'ordinanza entra in vigore il 1° gennaio 2027. I datori di lavoro hanno tempo fino al 31 dicembre 2027 per l'attuazione; le aziende in comprovate difficoltà finanziarie possono chiedere un termine transitorio di due anni."
+    },
+    {
+     "q": "Il salario minimo vale anche per aziende con sede in un altro Cantone?",
+     "a": "Sì, se i collaboratori lavorano abitualmente nel Cantone o nella città con salario minimo. Determinante è il luogo di lavoro, non la sede dell'azienda."
+    }
+   ],
+   "_src": "1bea3610b6c1"
+  }
+ }
+}

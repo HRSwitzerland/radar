@@ -1,0 +1,310 @@
+{
+ "themen": {
+  "jahreswechsel-checkliste-2027": {
+   "title": "Year-end checklist 2027 for HR and legal",
+   "short": "Year-end checklist 2027",
+   "seo_title": "Year-end 2027: checklist for HR and payroll",
+   "description": "What HR, payroll and legal need to do at the turn of the year 2026/2027: new AHV and BVG values, deadlines for salary certificates and salary declarations, the transparency register and other changes in 2027.",
+   "intro": "The turn of the year is the busiest time of year for HR and payroll: new values must go into the payroll system, declarations have fixed deadlines, and 2027 brings additional obligations for companies. This checklist summarises what needs to be done by the end of January, with links to the articles on HR Radar.",
+   "checklist": [
+    {
+     "h": "Switch the payroll system to 2027",
+     "items": [
+      {
+       "t": "Enter the new BVG threshold amounts",
+       "d": "Entry threshold CHF 23,040, coordination deduction CHF 26,880, upper threshold CHF 92,160 (coordinated salary at most CHF 65,280).",
+       "a": "bvg-grenzbetraege",
+       "th": "sozialversicherungen-lohn"
+      },
+      {
+       "t": "Take account of the 2% BVG minimum interest rate",
+       "d": "The minimum interest rate on BVG retirement savings rises from 1.25 to 2 percent on 1 January 2027.",
+       "a": "bvg-mindestzins"
+      },
+      {
+       "t": "Check the AHV values",
+       "d": "Pensions rise by around 1.59 percent; the AHV/IV/EO contribution rate remains at 10.6 percent.",
+       "a": "ahv-renten-2027",
+       "th": "sozialversicherungen-lohn"
+      },
+      {
+       "t": "Communicate the pillar 3a maximums",
+       "d": "Now CHF 7,373 with a pension fund and CHF 36,864 without a pension fund.",
+       "a": "bvg-grenzbetraege"
+      },
+      {
+       "t": "Check cantonal minimum wages",
+       "d": "Several cantons are adjusting their minimum wages for 2027, for example Basel-Stadt to CHF 22.50 per hour.",
+       "a": "mindestloehne-2027",
+       "th": "mindestloehne"
+      },
+      {
+       "t": "Implement the pay round",
+       "d": "Communicate new salaries in writing, update employment contracts and payroll master data, and inform the pension fund of the new annual salaries."
+      }
+     ]
+    },
+    {
+     "h": "Payroll year-end (by the end of January)",
+     "items": [
+      {
+       "t": "Prepare and issue salary certificates",
+       "d": "Usually by the end of January; the cantons set the exact deadline. Use Form 11 and the current guidelines of the tax administration.",
+       "th": "lohnausweis"
+      },
+      {
+       "t": "Submit the AHV salary declaration",
+       "d": "The annual salary declaration (AHV/IV/EO, unemployment insurance, family allowances) must reach the compensation fund by 30 January; otherwise default interest may be charged."
+      },
+      {
+       "t": "UVG and daily sickness allowance salary declaration",
+       "d": "To Suva by 31 January; for private insurers as set out in the contract, often also at the end of January."
+      },
+      {
+       "t": "Settle withholding tax",
+       "d": "Annual statement and any corrections in line with the deadlines of the canton concerned."
+      },
+      {
+       "t": "Report cross-border commuters from France",
+       "d": "Home-office days and pay data are now reported to the cantonal tax authorities; in the canton of Vaud for the first time by 28 February 2027.",
+       "a": "grenzgaenger-frankreich"
+      }
+     ]
+    },
+    {
+     "h": "Employment law and staff",
+     "items": [
+      {
+       "t": "Check holiday and overtime balances",
+       "d": "Reduce high balances or put an arrangement in place. The cap on excess hours (170 or 140 hours) applies per calendar year.",
+       "th": "ueberstunden-ueberzeit"
+      },
+      {
+       "t": "Observe the job registration requirement 2027",
+       "d": "The final list of occupations subject to the job registration requirement applies from 1 January 2027, now including retail sales staff and security staff.",
+       "a": "stellenmeldepflicht-2027-definitive-liste"
+      },
+      {
+       "t": "Short-time work: rules from 2027",
+       "d": "The flexitime tolerance no longer applies, and the extended benefit period expires at the end of January 2027.",
+       "a": "kurzarbeit-2027"
+      },
+      {
+       "t": "Plan the equal pay analysis",
+       "d": "Employers with 100 or more employees must repeat the analysis every four years, unless the first analysis showed that pay equality is respected.",
+       "th": "lohngleichheit"
+      },
+      {
+       "t": "Update regulations",
+       "d": "Review staff, expenses, home-office and company car regulations for new values and processes.",
+       "th": "homeoffice"
+      }
+     ]
+    },
+    {
+     "h": "Legal and compliance",
+     "items": [
+      {
+       "t": "Transparency register: meet the deadlines",
+       "d": "Staggered reporting deadlines from 1 January 2027 (companies limited by shares with an ordinary audit), then 1 February, 1 March and 1 April 2027.",
+       "a": "transparenzregister-fristen-2027",
+       "th": "transparenzregister"
+      },
+      {
+       "t": "New patent law",
+       "d": "From 1 January 2027, every patent application gets a search.",
+       "a": "patentrecht-2027"
+      },
+      {
+       "t": "Packaging Ordinance",
+       "d": "New obligations for manufacturers and retailers from 2027, with more phased in until 2032.",
+       "a": "verpackungsverordnung-2027"
+      },
+      {
+       "t": "EU Machinery Regulation",
+       "d": "Applies from 20 January 2027, at the same time as the revised Swiss Machinery Ordinance; thanks to the updated MRA, Swiss certificates will continue to be recognised in the EU, for now until the end of 2028.",
+       "a": "maschinenverordnung-2027-mra-einigung-schweizer-zertifikate"
+      }
+     ]
+    },
+    {
+     "h": "To watch in 2027",
+     "items": [
+      {
+       "t": "Pillar 3a: more flexible beneficiary rules",
+       "d": "From 1 June 2027.",
+       "a": "bvv-anpassungen"
+      },
+      {
+       "t": "EO benefits for parents to be aligned",
+       "d": "From 1 July 2027.",
+       "a": "eo-angleichung"
+      },
+      {
+       "t": "Disability insurance integration reform",
+       "d": "An additional 0.2 percent of salary is proposed; the consultation runs until 4 February 2027.",
+       "a": "iv-integrationsreform-lohnbeitraege"
+      },
+      {
+       "t": "Vote of 29 November 2026",
+       "d": "Including on financing the 13th AHV pension through VAT; the result may affect pay and pricing plans.",
+       "a": "abstimmung-ahv-mwst-29-november"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When must the AHV salary declaration be submitted?",
+     "a": "By 30 January of the following year to the compensation fund. After that, default interest may be charged."
+    },
+    {
+     "q": "When must salary certificates be issued?",
+     "a": "The end of January is customary. There is no uniform deadline in federal law; cantonal requirements apply."
+    },
+    {
+     "q": "Which BVG values apply from 2027?",
+     "a": "Entry threshold CHF 23,040, coordination deduction CHF 26,880, upper threshold CHF 92,160 and minimum interest rate of 2 percent."
+    }
+   ],
+   "_src": "85d8a09c2db7"
+  },
+  "mindestloehne": {
+   "title": "Minimum wages 2027: cantons, cities and what employers need to know",
+   "short": "Minimum wages 2027",
+   "seo_title": "Minimum wage 2027 Switzerland: all cantons and cities",
+   "kicker": "Topic",
+   "description": "Minimum wages 2027 in Switzerland: Geneva, Basel-Stadt, Neuchâtel, Jura, Ticino and the cities of Zurich, Winterthur and Lucerne. Amounts, rules, CLA priority and the vote of 28 February 2027.",
+   "intro": "Switzerland has no national minimum wage. Instead, five cantons and some cities have their own minimum wages, with different amounts and rules. The place of work is decisive. This page shows the amounts for 2027, what counts towards the minimum wage and what HR should check now.",
+   "sections": [
+    {
+     "h": "Where minimum wages apply",
+     "p": "Cantonal minimum wages apply in Geneva, Neuchâtel, Jura, Ticino and Basel-Stadt. At municipal level, the city of Lucerne has had a minimum wage since 2026. The city of Zurich is bringing its ordinance into force on 1 January 2027, after the Federal Supreme Court ruled in June 2026 that municipal minimum wages in Zurich and Winterthur are permissible. Cantonal minimum wages were most recently rejected in Valais (29 November 2026) and Fribourg (November 2025). In Vaud, the principle has been in the constitution since June 2026, but implementation is still open."
+    },
+    {
+     "h": "The place of work decides",
+     "p": "What matters is where someone usually works, not where the company is based. A company from Bern that regularly employs staff in Geneva or Basel must comply with the minimum wage there. People who only occasionally work in the canton are generally not covered. For companies with several sites, this means that the rules may differ from canton to canton and municipality to municipality."
+    },
+    {
+     "h": "What counts towards the minimum wage",
+     "p": "All amounts are gross hourly wages. Each canton decides whether a 13th month's salary is counted: in Geneva, Neuchâtel and Jura its share counts, while in Basel-Stadt the minimum wage must be reached every month. For hourly pay, holiday and public holiday supplements are generally added on top of the minimum wage. To check, convert the monthly salary to the contractually agreed hours.",
+     "p2": "Depending on the canton, there are exceptions for apprentices, certain internships, family members or au pairs, for example. In Basel-Stadt, the cantonal minimum wage does not apply in sectors with a collective labour agreement declared generally binding. In Geneva, a lower rate applies to agriculture and flower growing. In the city of Zurich, the implementing provisions will follow by the second quarter of 2027 at the latest."
+    },
+    {
+     "h": "Vote of 28 February 2027: CLA minimum wages below cantonal minimum wages?",
+     "p": "On 19 June 2026, Parliament adopted an amendment to the Federal Act on Declaring Collective Labour Agreements Generally Binding. Under it, minimum wages in generally binding collective labour agreements (CLAs) could apply even if they are below a cantonal minimum wage. A referendum was launched against the act, and the vote will take place on 28 February 2027. Supporters stress the primacy of social partnership and sector-specific solutions, while opponents fear that employees in low-wage sectors will lose the protection of cantonal minimum wages. Until the vote, current law applies."
+    },
+    {
+     "h": "Checks and sanctions",
+     "p": "The cantons monitor compliance, often through tripartite commissions. Geneva publishes a list of companies that do not comply with the minimum wage, each time for 24 months. In Ticino, more than 4,000 businesses were checked in 2025. Anyone who pays too little must expect back payments and administrative sanctions."
+    },
+    {
+     "h": "What this means for HR",
+     "items": [
+      {
+       "t": "Record places of work",
+       "d": "Identify all employees whose usual place of work is in a canton or city with a minimum wage, including field staff and part-timers."
+      },
+      {
+       "t": "Check hourly wages",
+       "d": "Convert monthly salaries to the contractual hours and compare them with the amount from 1 January 2027."
+      },
+      {
+       "t": "Clarify the 13th month's salary and supplements",
+       "d": "Depending on the canton, the 13th month's salary counts or not; for hourly pay, pay holiday and public holiday supplements on top."
+      },
+      {
+       "t": "Check CLAs and exceptions",
+       "d": "Does a generally binding CLA apply? Are apprentices, interns or au pairs affected?"
+      },
+      {
+       "t": "Prepare for the city of Zurich",
+       "d": "The transitional period runs until 31 December 2027; follow the implementing provisions expected by the second quarter of 2027 at the latest."
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "h": "Minimum wages per hour (gross, CHF)",
+    "cols": [
+     "2026",
+     "From 1 January 2027",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Canton of Geneva",
+      "24.59",
+      "24.73",
+      "Indexed; 13th month's salary counted pro rata"
+     ],
+     [
+      "Canton of Basel-Stadt",
+      "22.20",
+      "22.50",
+      "Must be met every month; not where a generally binding CLA applies"
+     ],
+     [
+      "Canton of Neuchâtel",
+      "21.35",
+      "21.52",
+      "Indexed; 13th month's salary included in the amount; agriculture 18.30"
+     ],
+     [
+      "Canton of Jura",
+      "21.40",
+      "21.40 (unchanged)",
+      "13th month's salary included in the amount; no automatic indexation"
+     ],
+     [
+      "Canton of Ticino",
+      "20.00 to 20.50",
+      "20.50 to 21.00",
+      "Depending on sector; rises to 21.75 to 22.25 by 2029"
+     ],
+     [
+      "City of Zurich",
+      "–",
+      "23.90 (2023 proposal)",
+      "In force from 1 Jan 2027; transitional period until end of 2027"
+     ],
+     [
+      "City of Winterthur",
+      "–",
+      "23.00 (2023 proposal)",
+      "Upheld by the Federal Supreme Court; entry into force open"
+     ],
+     [
+      "City of Lucerne",
+      "22.75",
+      "23.00",
+      "Since 1 Jan 2026; adjusted annually (inflation and nominal wages)"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Does Switzerland have a national minimum wage?",
+     "a": "No. Minimum wages exist in five cantons (Geneva, Neuchâtel, Jura, Ticino, Basel-Stadt), in some cities and in many collective and standard employment contracts."
+    },
+    {
+     "q": "What is the minimum wage in Geneva in 2027?",
+     "a": "From 1 January 2027 it is CHF 24.73 gross per hour (2026: CHF 24.59). Holiday and any public holiday components are added."
+    },
+    {
+     "q": "What is the minimum wage in Basel-Stadt in 2027?",
+     "a": "From 1 January 2027 CHF 22.50 gross per hour (previously CHF 22.20). It must be reached every month."
+    },
+    {
+     "q": "Does the city of Zurich's minimum wage apply from 2027?",
+     "a": "The ordinance enters into force on 1 January 2027. Employers have until 31 December 2027 to implement it; businesses in demonstrable financial difficulty can apply for a two-year transitional period."
+    },
+    {
+     "q": "Does the minimum wage also apply to firms based in another canton?",
+     "a": "Yes, if the employees usually work in the canton or city with a minimum wage. The place of work is decisive, not the company's registered office."
+    }
+   ],
+   "_src": "1bea3610b6c1"
+  }
+ }
+}
