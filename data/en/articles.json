@@ -2051,6 +2051,207 @@
     }
    ],
    "_src": "c3cf00379b05"
+  },
+  "grenzgaenger-homeoffice-lohndatenaustausch-2027": {
+   "title": "Cross-border commuters working from home: what the pay data exchange requires of employers from 2027",
+   "seo_title": "Cross-border commuters in home office 2027: employer duties",
+   "teaser": "On 1 January 2027, the Federal Act on the Automatic Exchange of Pay Data (AIALG) enters into force. For employees resident in France, employers will report the teleworking rate and gross pay for 2026 for the first time, and they must inform those concerned by the end of February. What needs to be done now and how employers can manage home office abroad.",
+   "summary": "With the AIALG, the exchange of pay data with France and Italy gets its own basis in federal law from 1 January 2027. Employers in all cantons must report the 2026 teleworking rate and gross pay of employees resident in France to the cantonal tax administration, in Geneva as early as January and in Vaud by 28 February 2027. Those concerned must be informed about the exchange by 28 February of the year of first transmission at the latest. Employers who clearly limit home office abroad and record it properly keep the tax and social insurance consequences under control.",
+   "takeaways": [
+    "The AIALG applies from 1 January 2027. Employers in all cantons are affected as soon as they employ someone resident in France, even without home office (report 0 percent).",
+    "Send the information to those concerned under Art. 9 AIALG by 28 February 2027 at the latest and build it into the contract or regulations for new joiners.",
+    "Clarify the form and deadline for reporting with your canton; Geneva requires the rate with the annual withholding tax return in January 2027, Vaud by 28 February 2027.",
+    "Home office abroad is not an entitlement. Set upper limits by directive (France 40 percent, Italy 25 percent, social insurance below 25 or up to 49.9 percent with A1), require recording and reserve the right to revoke.",
+    "Record by self-declaration with plausibility checks; no systematic location tracking. Keep records for ten years.",
+    "Breaches of the reporting obligation can be fined, even if negligent. Clearly allocate responsibilities between HR, payroll and line management."
+   ],
+   "sections": [
+    {
+     "h": "Starting point: cross-border home office becomes transparent",
+     "p": "Since the pandemic, many cross-border commuters have worked part of the week at home in France or Italy. Switzerland has agreed permanent tax rules for this with both countries and in return committed to an automatic exchange of pay data. Parliament passed the Federal Act on the International Automatic Exchange of Information on Pay Data (AIALG) on 19 December 2025, and the Federal Council is bringing it into force together with an ordinance on 1 January 2027. The act mainly regulates how data travel from employers via the cantonal tax administrations and the Federal Tax Administration (FTA) abroad. But it also imposes obligations on employers: reporting, informing and keeping records. HR Radar has already covered the reporting obligation for cross-border commuters from France as a news item; this article explains the legal position and shows how employers can manage the issue."
+    },
+    {
+     "h": "France: the 40 percent rule and reporting for 2026",
+     "p": "The additional agreement to the double taxation agreement of 27 June 2023 has applied since 1 January 2026. It allows employees resident in France to work up to 40 percent of their working time per calendar year from home in their country of residence without Switzerland losing the right to tax that part of their pay; in return, Switzerland passes part of the tax on to France. Cross-border commuters under the 1983 agreement who are taxed in France are subject to their own rules but are still covered by the pay data exchange. Up to ten days a year of business travel to France or third countries are treated as teleworking and count towards the rate. For each person, identification details, calendar year, number of teleworking days or teleworking rate and total gross remuneration are reported. Employers in all cantons are affected, not just those in border regions, including for employees with no home office at all: in that case a rate of 0 percent must be reported. The cantons set the form and deadline. Geneva requires the rate on the annual withholding tax return in January 2027, Vaud a certificate by 28 February 2027 with a copy to the employee; other cantons use electronic salary reporting (ELM), portals or an FTA form. The cantons pass the data to the FTA by 30 September, and France receives them by 30 November 2027."
+    },
+    {
+     "h": "Italy and social insurance: different thresholds",
+     "p": "Pay data for cross-border commuters in Graubünden, Ticino and Valais have already been exchanged with Italy since tax year 2024, each time by 20 March of the following year; the AIALG transfers this into federal law. For tax purposes, cross-border commuters from Italy may work up to 25 percent of their working time from home without any change to their taxation or status; the relevant amending protocol entered into force on 9 February 2026 and applies retroactively from 2024. Separately, social insurance has its own rules: under the multilateral framework agreement on telework, a person remains insured in Switzerland with up to 49.9 percent telework in their country of residence, provided the employer applies for an A1 certificate via the compensation fund (ALPS platform). Without this certificate, from 25 percent of activity in the country of residence, that country's social insurance law generally applies, with contribution obligations for the Swiss employer abroad. Anyone who confuses the thresholds therefore risks consequences on two levels."
+    },
+    {
+     "h": "New obligations under the AIALG",
+     "p": "The act requires employers to certify the pay data of the persons concerned to the cantonal tax authorities every year; the cantons can require electronic transmission. New is the duty to inform under Art. 9 AIALG: employers must inform employees at the start of employment, but no later than 28 February of the year of first transmission, about the applicable agreement, the data transmitted, the partner state, the permitted use and their rights under the Data Protection Act and the AIALG. For employees resident in France whose data will be transmitted for the first time in 2027, this deadline therefore expires at the end of February 2027. Records must be kept in a way that allows corrections; the retention rule in Art. 958f CO (ten years) applies by analogy. Employees have no right to object to the transmission, but they do have rights of access and rectification. The penalty provision is modelled on Art. 174 DBG, which provides for fines of up to CHF 1,000 for breaches of procedural obligations and up to CHF 10,000 in serious or repeat cases; negligent failure to transmit is also punishable, and the FTA is responsible."
+    },
+    {
+     "h": "Using the employer's room for manoeuvre",
+     "p": "Swiss law does not recognise a right to home office, let alone abroad. Whether, how often and from where work is done is set by the employer in the employment contract, regulations or instructions (Art. 321d CO). It may therefore limit home office abroad to below the relevant threshold, for example to a maximum of 40 percent for France, 25 percent for Italy or below 25 percent if it does not want to apply for an A1 certificate. It may require employees to record every teleworking and travel day continuously and truthfully, and make any approval subject to revocation. The duty to record correctly follows from the duty of loyalty (Art. 321a CO); false information can be sanctioned under employment law, from a warning to dismissal. The employer also remains in a good position on costs: if someone voluntarily works from home even though a workplace is available on site, the employer generally owes no contribution to rent or infrastructure. The Federal Supreme Court did, however, award compensation where no workplace was available (FSC 4A_533/2018)."
+    },
+    {
+     "h": "Typical mistakes",
+     "p": "Often only payroll records what line managers have approved verbally, and reliable figures are missing at the end of the year. Just as often, business trips to France or third countries are forgotten, even though up to ten days count towards the rate, or nothing at all is reported for employees without home office instead of 0 percent. Another classic is mixing up the thresholds: 40 percent is a tax limit for France, not for social insurance. Data protection calls for a sense of proportion: employers may only process what is necessary to perform the employment relationship and make statutory reports (Art. 328b CO). Self-declaration with plausibility checks is generally sufficient; systematic technical location tracking, on the other hand, is problematic, because monitoring systems used to control behaviour are prohibited (Art. 26 ArGV 3). Finally, when someone leaves before the end of the year, it is often forgotten that employees can request a certificate of their teleworking days to date for their next employer."
+    },
+    {
+     "h": "Six steps to follow",
+     "p": "First, extract all employees resident in France or Italy from the master data, including part-time staff and 2026 leavers. Second, close the teleworking and travel days for 2026 and calculate the rate for each person; where information is missing, have it confirmed in writing now. Third, clarify the form and deadline with your canton and check whether your payroll software provides the fields (Swissdec ELM). Fourth, send the information under Art. 9 AIALG to everyone concerned by 28 February 2027 at the latest and include it in future employment contracts or staff regulations. Fifth, revise the home office policy for abroad with clear upper limits, a recording obligation and a revocation clause, and secure the A1 certificate for people between 25 and 49.9 percent. Sixth, keep data and supporting documents for ten years and designate a responsible office for access requests."
+    }
+   ],
+   "_src": "7175e7fc478b"
+  },
+  "4a-236-2026-sperrfrist-neue-krankheit": {
+   "title": "FSC 4A_236/2026: a new illness unrelated to the accident triggers a new protection period",
+   "seo_title": "FSC 4A_236/2026: new illness, new protection period",
+   "teaser": "An employer dismissed a nurse shortly after the protection period for an occupational accident had expired. Because a new incapacity for work unrelated to the accident began at the same time, the dismissal was void. The Federal Supreme Court shows how courts assess whether two periods of incapacity are independent and what role the medical examiner plays.",
+   "summary": "In ruling 4A_236/2026 of 17 November 2026, the Federal Supreme Court upheld a pay claim from Geneva: the dismissal of a nurse fell within a new protection period under Art. 336c para. 1 let. b CO and was therefore void. A fall down the stairs was followed by a second incapacity for work with different complaints, which the cantonal courts considered independent of the accident. The employee bears the burden of proof, but the standard of proof must not be too absolute. The fact that the employer's own medical examiner spoke of a new pathology weighed heavily.",
+   "takeaways": [
+    "Before giving notice, check whether an incapacity for work, even a partial one, is ongoing or has been announced in the days around receipt; if in doubt, postpone delivery.",
+    "A new diagnosis with different complaints can trigger a new protection period, even if it follows directly on from an earlier incapacity, provided it is based on a separate cause independent of the first.",
+    "Ask the medical examiner specific questions (link with the earlier incapacity, degree and duration) and have any doubts recorded in writing; their assessment also counts against the employer in court.",
+    "If a dismissal may be void, react quickly and give fresh notice as a precaution after the protection period has expired, rather than letting pay risks build up until the case comes to court."
+   ],
+   "sections": [
+    {
+     "h": "The case",
+     "p": "A nurse had been employed by a Geneva employer since March 2021, at 90 percent from January 2022. On 9 January 2022, he fell down a staircase at work; a medical certificate stated that he was fully unfit for work because of the accident until 6 February and 50 percent unfit until 14 February. A second certificate dated 14 February stated that he was fully unfit for work from 14 to 21 February, this time due to illness. In a letter dated 14 February, the employer gave notice to the end of April because of a restructuring; the notice was received on 16 February. The employee argued that it had been given during an incapacity for work and was therefore void. The labour court and the Geneva Cour de justice agreed and awarded him further pay, at first instance CHF 38,659 gross less amounts already paid, plus interest."
+    },
+    {
+     "h": "What the Federal Supreme Court decided",
+     "p": "In the first year of service, Art. 336c para. 1 let. b CO protects employees from dismissal for 30 days if they are fully or partly unfit for work through illness or accident through no fault of their own; dismissal during this period is void (para. 2). According to case law, a new incapacity for work that is independent of the earlier one triggers a new protection period. Whether there is a link is a question of fact that the Federal Supreme Court only reviews for arbitrariness. The employee bears the burden of proving independence; the court must be convinced but may not set the bar so absolutely that every link would have to be ruled out (citing 4A_706/2016). The lower court was entitled to rely on several consistent indications: the second certificate with a new diagnosis, different complaints (mental exhaustion and back pain instead of head, knee and shoulder pain) and, above all, the assessment of the employer's own medical examiner, who spoke of a new pathology and agreed with the GP. The employer's appeal was dismissed insofar as it was admissible."
+    },
+    {
+     "h": "Medical examiner and cooperation",
+     "p": "In the employer's favour was the fact that on 18 February the employee refused a clinical examination by the medical examiner and only submitted the second certificate once he already knew about the dismissal. The courts took this into account, but it was not decisive. The Federal Supreme Court notes that the medical examiner could have expressed doubts or refused to follow the certificate, but did not do so. For employers, the case shows that anyone who calls in a medical examiner must accept that examiner's assessment, even when it goes against them. A blanket confirmation of the GP's certificate can undermine your own position in court."
+    },
+    {
+     "h": "What it means for HR",
+     "p": "The ruling fits into a practice that allows new protection periods for independent illnesses, making dismissals shortly after an incapacity for work risky. Phases in which a partial incapacity is coming to an end, or employees are only partly back after an accident, are particularly sensitive. What counts for the protection period is when the notice is received, not the date on the letter; here there were two days in between. If the dismissal is void, the employment continues and pay remains due until valid notice has been given. How protection periods are graded by length of service and what applies to medical certificates is explained in our article on illness and dismissal."
+    }
+   ],
+   "_src": "2fc345ee171f"
+  },
+  "bvger-a-3790-2024-datenleck-information-betroffene": {
+   "title": "FAC A-3790/2024: after a data leak, those affected must be informed, publicly if necessary",
+   "seo_title": "Data leak: Federal Administrative Court requires informing those affected",
+   "teaser": "An online shop did not want to inform around 19,000 customers after a data leak because it had closed the gap quickly. The Federal Administrative Court sided with the FDPIC. The ruling shows when Art. 24 para. 4 FADP applies and how companies must inform people when they no longer know who was affected.",
+   "summary": "In ruling A-3790/2024 of 8 April 2026, the Federal Administrative Court upheld an order by the FDPIC: an online shop operator must inform the people whose support pages, containing names, addresses and IBANs, could be found via a search engine. The fact that the gap was closed immediately and no damage is known changes nothing, because those affected can still protect themselves against phishing and direct debit fraud. If those affected can no longer be identified, the information must be replaced by a public announcement. The FDPIC published the final ruling in November 2026.",
+   "takeaways": [
+    "Build informing those affected into the incident process as a separate check, distinct from notifying the FDPIC, and document the reasons if you decide not to inform.",
+    "What matters is whether those affected can still protect themselves (passwords, checking accounts, caution with phishing); fixing the gap immediately or a lack of damage reports does not replace informing them.",
+    "Have templates ready for a public announcement (nature of the incident, risks, measures, self-protection, contact point) in case those affected cannot be identified or a very large number of people are affected.",
+    "Technically secure publicly accessible individual URLs containing personal data (support, returns, application or download links) and check whether they are being indexed by search engines."
+   ],
+   "sections": [
+    {
+     "h": "The case: support pages in the search index",
+     "p": "The operator of a Swiss online shop generated individual web pages for returns and support cases, each accessible via its own URL. From around June 2023, these URLs appeared in the index of the Bing search engine and therefore also on Yahoo. Depending on the case, names, email and sometimes postal addresses, the content of support communications, IBANs, product photos and voucher codes were visible, according to the findings in the order for at least 19,000 people. The company found out in February 2024 through an external tip-off, reported the incident to the FDPIC within two days, blocked the pages for search engines, had the URLs deleted and scrambled the IBANs in the records. However, it did not inform the customers affected. In May 2024, the FDPIC ordered it to do so, and the company appealed."
+    },
+    {
+     "h": "What the court decided",
+     "p": "The Federal Administrative Court dismissed the appeal. A breach of data security under Art. 5 let. h FADP already exists if unauthorised persons could theoretically access the data; whether anyone actually did is not decisive. Informing those affected under Art. 24 para. 4 FADP is intended to be preventive: it is required if those affected can still do something to protect themselves, here for example by scrutinising messages or checking account activity. Actual damage need not have occurred, and according to the court the fact that no one has reported any damage so far does not indicate a low risk. Nor does the passage of time help, because data once harvested can be misused later. The court considered the rapid technical measures correct and necessary, but they did not undo the disclosure that had already occurred."
+    },
+    {
+     "h": "When you no longer know who was affected",
+     "p": "The company argued that it could no longer identify those affected, partly because of its own blocking measures. The court accepted that individual notification was impossible here and, with around 19,000 people, would in any case be disproportionate (Art. 24 para. 5 let. b FADP). However, this does not mean an exemption: a public announcement takes its place, which the court found suitable, necessary and reasonable. Customers' interest in protecting themselves outweighs the company's interest in avoiding reputational damage. The form is free, for example a notice on the website, announcements in the media or forums, or a combination with individual letters. In terms of content, it should cover the nature of the breach, possible consequences, measures taken, recommendations for self-protection and a contact point, in plain language. Because the FDPIC had not addressed the company's submission in its order, the court also found a breach of the right to be heard, which it remedied in the proceedings and took into account in the costs."
+    },
+    {
+     "h": "What it means for companies",
+     "p": "The ruling sharpens a duty that in practice often takes a back seat to notifying the FDPIC. It concerns not only online shops but every company that processes data on customers, applicants or employees, including HR systems, applicant portals and pay data held by service providers. It is important to separate two questions: whether there is a breach does not depend on the risk; whether those affected must be informed depends on whether they can still protect themselves. Closing the gap quickly after an incident fulfils only part of the obligations. We have described how notification to the FDPIC and the cyber reporting obligation work in our article on reporting data protection breaches."
+    }
+   ],
+   "_src": "7f8ef8d77cd4"
+  },
+  "fachkraeftemangel-index-2026-zwei-berufsgruppen": {
+   "title": "Skills shortage 2026: only two occupational groups still short, what HR can take from this",
+   "seo_title": "Skills shortage index 2026: only 2 shortage occupations",
+   "teaser": "The skills shortage index from Adecco and the University of Zurich has fallen for the third year in a row and is back at its 2018 level. Shortages remain only in health occupations and among construction managers. Why this is no reason to scale back recruiting, and where Eastern Switzerland bucks the trend.",
+   "summary": "The 2026 Swiss skills shortage index stands at 115 points, around 7 percent lower than a year earlier and well below the peak of 191 points in 2023. The main reason is that the number of jobseekers rose by 8 percent, while vacancies rose by only 1 percent. Of 32 occupational groups, only health occupations and construction managers, foremen and production managers are still in shortage, while 27 have a surplus. Against the trend, the index is rising in Eastern Switzerland.",
+   "takeaways": [
+    "In occupations with a surplus (commercial, sales, marketing, unskilled work), expect many applications and plan capacity for pre-selection and quick feedback.",
+    "In health occupations, construction management and Eastern Switzerland, recruitment remains challenging; developing young talent, internal training and retention measures continue to pay off here.",
+    "Use the favourable market to fill key positions with foresight, but design workforce planning for a possible turnaround when the economy improves.",
+    "Before every job ad from 1 January 2027, check the new list of occupations subject to the vacancy reporting obligation."
+   ],
+   "sections": [
+    {
+     "h": "The key figures",
+     "p": "The index is calculated annually by the Adecco Group Switzerland and the Swiss Job Market Monitor at the University of Zurich and was published on 26 November. It compares vacancies with jobseekers for each occupational group; it is based on the quarterly surveys of the Adecco Group Swiss Job Market Index and data from the public employment service, with 2015 equal to 100 points. The result for 2026 is 115 points, a decrease of around 7 percent after a fall of about 22 percent the previous year. The peak was 191 points in 2023. In 19 of the 32 occupational groups, the index fell by more than 10 percent, and in 31 groups the number of jobseekers rose. The shortage is therefore not easing because there are fewer vacancies, but because more people are looking for work."
+    },
+    {
+     "h": "Where there are still bottlenecks and where not",
+     "p": "Only two occupational groups are still in shortage, compared with four the year before. Health occupations top the list, ranking first in all six major regions: here, vacancies grew by 23 percent, more than the number of jobseekers (plus 10 percent). Among construction managers, foremen and production managers, vacancies fell by 12 percent, but there are still more jobs than jobseekers. Electricians, polymechanics and engineering technicians are now considered to be in balance. According to the study, there is a clear surplus of unskilled workers, office and secretarial staff, sales, marketing and communications staff, and people in personal services."
+    },
+    {
+     "h": "Regional differences",
+     "p": "In German-speaking Switzerland the index fell by 8 percent, and in French- and Italian-speaking Switzerland by 4 percent, where only the health sector is still in shortage. The shortage eased most in the Espace Mittelland, the Zurich region and Northwestern Switzerland, which at 85 points reached its lowest level since 2015. The exception is Eastern Switzerland: there, the index rose to 189 points because vacancies increased more than the number of jobseekers, and eight occupational groups are in shortage. The University of Zurich's Job Market Monitor points out that historically skills shortages worsen in good economic phases and ease in weak ones. KOF also expects only slight job growth in the fourth quarter; its employment indicator fell to 2.0 points."
+    },
+    {
+     "h": "What this means for workforce planning",
+     "p": "For many employers, the candidate market is currently more favourable than it has been for years, especially for commercial and sales profiles. This fits with SECO's November figures showing rising unemployment and with feedback from job platforms about more applications per ad. At the same time, competition remains tough in nursing and health, in construction and regionally in Eastern Switzerland. The index also looks back over four quarters to autumn 2026: if the economy picks up, the picture can quickly reverse, as the jump from 2021 to 2023 showed. Those recruiting now can be more selective but should not neglect processes and employer attractiveness. The 2027 vacancy reporting obligation, whose list covers more occupations in 2027, should also be borne in mind."
+    }
+   ],
+   "_src": "29f4240f92b8"
+  },
+  "quellensteuertarife-2027-lohnlauf-januar": {
+   "title": "Withholding tax rates 2027: Zurich and Thurgau are in, three cantons missing – what HR must do before January payroll",
+   "seo_title": "Withholding tax rates 2027: what HR must do before January payroll",
+   "teaser": "The FTA has published the 2027 withholding tax rates for 23 cantons, including Zurich and Thurgau since 16 December. Basel-Landschaft, St. Gallen and Schwyz are still missing. New are four tariff codes in Ticino. A checklist for the first payroll run of the new year.",
+   "summary": "The Federal Tax Administration (FTA) published the 2027 withholding tax rates for pay in four batches on 3, 10, 14 and 16 December 2026, covering a total of 23 cantons. Basel-Landschaft, St. Gallen and Schwyz had not yet been reported by then. From 1 January 2027, the new tariff codes W, X, Y and Z apply in the Canton of Ticino. Employers should load the rate files before the January payroll run and check the master data of their employees subject to withholding tax. Update 21.12.2026: Basel-Landschaft, Schwyz (17 December) and St. Gallen (18 December) have since been published too; the Canton of Valais has corrected its pay rate file.",
+   "takeaways": [
+    "Before the January payroll run, check for each canton that the 2027 withholding tax rates are active in the payroll system; since 18 December 2026 all 26 cantons are available, and for Valais the corrected file of 17 December applies.",
+    "Update the master data of all employees subject to withholding tax (marital status, children, religion, partner's income, permit, canton of residence) and have changes confirmed in writing.",
+    "For employees resident abroad who work in Ticino, clarify the new tariff codes W, X, Y and Z with your software provider.",
+    "If in doubt about how to apply the rates, contact the cantonal tax administration; the FTA is not liable for the content of the rate files, but the employer is liable for correct deductions."
+   ],
+   "sections": [
+    {
+     "h": "What the FTA has published",
+     "p": "Every year in early December, the FTA publishes the cantons' withholding tax rates as files for import into payroll and ERP systems, separately for pay and other income. On 3 December 2026, it published the 2027 rates for Appenzell Ausserrhoden, Basel-Stadt, Fribourg, Geneva, Glarus, Jura, Nidwalden, Solothurn, Uri and Valais. On 10 December came Appenzell Innerrhoden, Lucerne, Neuchâtel, Obwalden, Schaffhausen and Zug, and on 14 December Aargau, Bern, Graubünden, Ticino and Vaud (Aargau in this release only for pay, not for other income). On 16 December, Thurgau and Zurich were added, along with Aargau's rates for other income. Basel-Landschaft, St. Gallen and Schwyz are still outstanding (as at 17 December 2026). Important: the FTA only checks the files formally, for example for completeness of the tariff codes and number of records. The cantonal tax administrations are responsible for the content, and they, not the FTA, answer technical questions."
+    },
+    {
+     "h": "New from 2027: four additional tariff codes in Ticino",
+     "p": "According to the FTA's technical description of the rate files (valid from 1 January 2027), there are now tariff codes W, X, Y and Z. They only apply in the Canton of Ticino and concern people subject to withholding tax who are resident abroad and not covered by the cross-border commuter agreement between Switzerland and Italy. In substance they correspond to the familiar codes A (single), B (married, single income), C (married, dual income) and H (single with children). Since 2024, Graubünden, Ticino and Valais have already had codes R to V for cross-border commuters from Italy under the new agreement, while L, M, N, P and Q continue to apply to cross-border commuters from Germany. Anyone employing staff in Ticino should check with their software provider that the new codes are set up in the payroll system and assign the people concerned correctly before the January payroll."
+    },
+    {
+     "h": "Why the January payroll run is tricky",
+     "p": "For withholding tax, the employer is the tax collector: it must apply the correct rate, deduct the tax from pay and settle it with the canton, and it is liable for amounts under-deducted (Art. 88 DBG). Since 2021, FTA Circular No. 45 has standardised the calculation across all cantons. If the 2026 rates are still applied in January, the deductions may be wrong and the difference will have to be corrected later, creating extra work for payroll and employees. Errors also often arise in master data: marriage, the birth of a child, a switch to a C settlement permit or a move to another canton change the rate or responsibility. Depending on the canton, new joiners must be reported quickly, in St. Gallen for example within eight days of starting work."
+    },
+    {
+     "h": "Planning considerations",
+     "p": "It is not unusual for the cantons not to publish all at once in December; the FTA generally releases the files in early December as soon as the cantons have supplied them. For employers with staff in several cantons, this means checking the import not just once but several times before the payroll run. Many payroll software providers deliver the rates via updates; nevertheless, it is worth spot-checking that the 2027 rates are active for each canton. Anyone who also employs cross-border commuters from France will also have to observe new reporting obligations on home office days and pay data in 2027."
+    }
+   ],
+   "_src": "41939a209412"
+  },
+  "kuendigungsschutz-personalvertreter-nationalrat-ja-massnahme-14": {
+   "title": "Dismissal protection for employee representatives: National Council narrowly says yes, wage protection settled",
+   "seo_title": "Dismissal protection for representatives: National Council says yes",
+   "teaser": "On 10 December 2026, the National Council approved the controversial dismissal protection for employee representatives by 99 votes to 91. Both chambers are therefore in agreement on wage protection in the Switzerland-EU package. What the new procedure would mean for businesses with 50 or more employees.",
+   "summary": "On 10 December 2026, the National Council followed the Council of States and adopted measure 14, strengthened dismissal protection for elected employee representatives, by 99 votes to 91 with 6 abstentions; its economic affairs committee had proposed deleting it. The wage protection provisions have therefore been settled between the chambers. Businesses with 50 or more employees would have to carry out a consultation procedure before dismissing a protected person, otherwise the dismissal would count as unfair, with compensation of four to ten months' pay. Nothing is in force yet: the final vote, a referendum or popular vote on the package and the decision on entry into force are still pending.",
+   "takeaways": [
+    "Nothing changes today. Until the new rules enter into force, Art. 336 para. 2 let. b CO applies: anyone dismissing a member of the staff committee must be able to show a justified reason.",
+    "Businesses with 50 or more employees should keep an up-to-date list of all elected employee representatives, including employee representatives on the pension fund's board of trustees. This would be the basis for identifying protected people before any dismissal.",
+    "Set up dismissal processes so that the reasons, meetings and alternatives considered are recorded in writing. This already helps today in proving a justified reason and would match the future procedure.",
+    "For restructurings spread over several years, plan for the additional procedure time of up to two months for employee representatives and follow the outcome of the popular vote."
+   ],
+   "sections": [
+    {
+     "h": "What the National Council decided",
+     "p": "After several days of detailed debate on the Switzerland-EU package, on Thursday the National Council decided on wage protection, following the Foreign Affairs Committee and the Council of States. Measure 14 was the most controversial: the National Council's economic affairs committee (WAK-N) had wanted to delete it by 14 votes to 11 as unrelated to the subject, but the plenary kept it by 99 votes to 91 with 6 abstentions. The Council of States had already approved the measure on 30 September 2026. Because both chambers have now decided in the same way, there are no longer any differences on wage protection. The new State Aid Monitoring Act, which creates a Swiss supervisory authority for state aid, has also been settled."
+    },
+    {
+     "h": "How the two sides argue",
+     "p": "For the left and the trade unions, dismissal protection was a red line: without it, they might have reconsidered their support for the entire package, and the SP described it in the debate as an indispensable part of the compromise. Supporters also point out that the compromise between the social partners, cantons and federal government is finely balanced. Opponents from the SVP, small business and parts of industry, on the other hand, consider the measure unrelated to the subject, because it has nothing to do with the agreements with the EU and restricts the flexible labour market; the SVP spoke of kowtowing to the trade unions. The narrow result shows that the question is likely to remain controversial in the further political process."
+    },
+    {
+     "h": "What employers would face",
+     "p": "The procedure (Art. 335l–335p draft CO) would apply to employers with at least 50 employees. Protected would be employee representatives elected under the Participation Act, such as members of a staff committee, representatives elected ad hoc for mass redundancies, employee representatives on joint pension fund bodies and members of national sector boards under a CLA declared generally binding who have informed the employer of this in writing. Before giving notice, the employer must announce it with reasons; the person concerned can request a consultation within five working days, in which both sides examine alternatives in good faith, such as another job or an adjusted workload. The procedure generally lasts no more than two months, the employer does not have to create a new job, and summary dismissal under Art. 337 CO is unaffected.",
+     "p2": "Anyone who does not follow the procedure dismisses unfairly, even if there is an objective reason. The dismissal would remain valid, but compensation for protected persons would now be up to ten instead of six months' pay, and generally at least four in the case of procedural errors. Collective labour agreements could provide for their own procedure if it offers equivalent protection."
+    },
+    {
+     "h": "What happens next",
+     "p": "Today's decision does not complete the Switzerland-EU package: deliberations on other parts of the package are continuing, and the final votes are still pending. After that, a popular vote on the package is to be expected; there is no date for entry into force yet. On the rest of wage protection, Parliament stayed in line with the Federal Council and the social partners; one change concerns the deposit for foreign companies posting workers, which can no longer be required as a precaution but only after a breach of duty. Until any entry into force, current law applies: dismissing an elected employee representative is unfair if the employer cannot prove a justified reason (Art. 336 para. 2 let. b CO), and compensation is capped at six months' pay."
+    }
+   ],
+   "_src": "abafd1aa80e7"
   }
  },
  "termine": {
