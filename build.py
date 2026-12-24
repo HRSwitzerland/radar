@@ -832,6 +832,44 @@ def build_news():
           desc="Alle aktuellen HR-News aus der Schweiz: Arbeitsrecht und Urteile, Gesetze, Lohn und Sozialversicherungen, Arbeitsmarkt, Gesundheit, HR-Tech, Praxis und Legal. Täglich neu, immer mit Quellen."))
 
 
+def _hexmix(h, o, t):
+    a = [int(h[i:i + 2], 16) for i in (1, 3, 5)]
+    b = [int(o[i:i + 2], 16) for i in (1, 3, 5)]
+    return "#%02x%02x%02x" % tuple(round(x + (y - x) * t) for x, y in zip(a, b))
+
+
+def binder_stack_svg():
+    """Titelbild der Startseite: Stapel Bundesordner, beschriftet nach Themen, in den Rubrikfarben (DE/FR)."""
+    labels = (["Droit du travail", "Salaire & AVS", "Licenciement", "Protection des données", "Assurances sociales"] if i18n.FR
+              else ["Arbeitsrecht", "Lohn & AHV", "Kündigung", "Datenschutz", "Sozialversicherungen"])
+    colors = ["#5a46d6", "#217b5d", "#ff6f59", "#3d5a80", "#2b6eaa"]
+    tilt = [(-1.6, 40), (1.1, -10), (-0.8, 60), (1.4, 10), (-1.0, 45)]
+    W, H = 820, 118
+    defs = ['<filter id="b3sh" x="-10%" y="-30%" width="120%" height="180%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000" flood-opacity=".45"/></filter>'
+            '<filter id="b3tex" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.6 .12" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .09 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>'
+            '<linearGradient id="b3ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f7"/><stop offset=".45" stop-color="#b9b8c2"/><stop offset="1" stop-color="#6e6c7a"/></linearGradient>'
+            '<radialGradient id="b3hole" cx=".45" cy=".35" r=".7"><stop offset="0" stop-color="#3a3548"/><stop offset="1" stop-color="#0d0b14"/></radialGradient>'
+            '<linearGradient id="b3label" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f1"/><stop offset="1" stop-color="#e9e4d8"/></linearGradient>']
+    parts = []
+    for i, (lab, c, (rot, dx)) in enumerate(zip(labels, colors, tilt)):
+        defs.append(f'<linearGradient id="b3g{i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{_hexmix(c, "#ffffff", .22)}"/><stop offset=".18" stop-color="{c}"/>'
+                    f'<stop offset=".85" stop-color="{_hexmix(c, "#000000", .22)}"/><stop offset="1" stop-color="{_hexmix(c, "#000000", .45)}"/></linearGradient>')
+        fs = 44
+        lw = 56 + len(lab) * 0.6 * fs
+        if lw > 600:
+            fs = round((600 - 56) / (len(lab) * 0.6), 1)
+            lw = 600
+        top = (f'<path d="M14 0 L{W} 0 L{W + 30} -46 L52 -46 Z" fill="{_hexmix(c, "#000000", .30)}"/><path d="M14 0 L{W} 0 L{W + 6} -9 L20 -9 Z" fill="{_hexmix(c, "#ffffff", .12)}"/>') if i == 0 else ""
+        parts.append(f'<g transform="translate({dx} {118 + i * (H + 4)}) rotate({rot} {W // 2} {H // 2})" filter="url(#b3sh)">{top}'
+                     f'<rect width="{W}" height="{H}" rx="6" fill="url(#b3g{i})"/><rect width="{W}" height="{H}" rx="6" fill="#fff" filter="url(#b3tex)"/>'
+                     f'<rect width="{W}" height="3" fill="#fff" opacity=".18"/>'
+                     f'<rect x="48" y="20" width="{lw:.0f}" height="{H - 40}" rx="6" fill="url(#b3label)" stroke="#000" stroke-opacity=".08"/>'
+                     f'<text x="76" y="{H // 2 + round(fs / 3)}" font-size="{fs}" fill="#2b2540" style="font-family:var(--font-body);font-weight:800;letter-spacing:-.01em">{e(lab)}</text>'
+                     f'<circle cx="{W - 110}" cy="{H // 2}" r="33" fill="url(#b3ring)"/><circle cx="{W - 110}" cy="{H // 2}" r="23" fill="url(#b3hole)"/></g>')
+    return (f'<svg class="hh-binders" viewBox="0 -20 900 720" preserveAspectRatio="xMinYMid slice" aria-hidden="true" focusable="false">'
+            f'<defs>{"".join(defs)}</defs>{"".join(parts)}</svg>')
+
+
 def build_home():
     """Aufgeräumte Startseite: kurzer Einstieg, die neusten Schlagzeilen, Kacheln zu den wichtigsten Funktionen."""
     arts = articles()
@@ -880,12 +918,12 @@ def build_home():
         (tile(f"praxis/{pf[0]['id']}.html", "Frage der Woche", e(pf[0]["title"]), e(pf[0]["kurz"][:120].rsplit(" ", 1)[0]) + " …", "", "gesundheit") if pf else
          tile("thema/index.html", "Nachschlagen", "Themen von A bis Z", "Kündigung, Lohnfortzahlung, Arbeitszeugnis und mehr: das Wichtigste pro Thema.", "", "digital")),
     ])
-    body = f"""<section class="home-hero"><div class="wrap">
+    body = f"""<section class="home-hero hh-v3"><div class="hh-stack">{binder_stack_svg()}</div><div class="wrap hh-inner"><div class="hh-text">
   <span class="hand">Die Plattform für HR in der Schweiz</span>
   <h1>Alles, was HR wissen muss</h1>
   <p class="lead">Jeden Werktag die wichtigsten News zu Arbeitsrecht, Lohn und Sozialversicherungen, dazu Fristenkalender, Rechner, Vorlagen und Karriere-Infos. Für HR- und Legal-Verantwortliche, kurz eingeordnet und immer mit Quellen.</p>
-  <div class="hh-actions"><a class="btn" href="news.html">Zu den News</a><a class="btn btn-ghost" href="newsletter.html">Newsletter abonnieren</a></div>
-</div></section>
+  <div class="hh-actions"><a class="btn hh-primary" href="news.html">Zu den News</a><a class="btn btn-ghost hh-ghost" href="newsletter.html">Newsletter abonnieren</a></div>
+</div></div></section>
 <section class="home-news"><div class="wrap">
   <div class="block-head"><div><span class="hand">Neu auf dem Radar</span><h2>Die neusten News</h2><p class="hn-sub">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div><a class="more-link" href="news.html">Alle News →</a></div>
   <div class="hn-grid">{news_html}</div>

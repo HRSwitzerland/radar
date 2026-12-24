@@ -1101,3 +1101,43 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 .lang-switch:hover { background: var(--sun-soft); text-decoration: none; }
 @media (max-width: 520px) { nav.main .lang-switch { order: 99; height: 30px; min-width: 32px; padding: 0 7px; font-size: 12px; margin-left: 6px; flex: none; } }
 @media (min-width: 521px) and (max-width: 1100px) { nav.main a { padding-left: 10px; padding-right: 10px; } .lang-switch { min-width: 32px; height: 32px; } }
+
+/* ---------- Startseite: Titelbild mit Ordnerstapel (seit 24.12.2026) ---------- */
+.home-hero.hh-v3 { position: relative; overflow: hidden; padding: 0; background: #1f1a2e; color: #fff; }
+.hh-v3::before { content: ""; position: absolute; inset: 0; z-index: 0; background: radial-gradient(60% 80% at 78% 30%, rgba(255,215,110,.16), transparent 60%), radial-gradient(50% 70% at 95% 95%, rgba(255,111,89,.12), transparent 60%); }
+.hh-stack { position: absolute; top: 0; bottom: 0; right: -6%; width: 58%; z-index: 1; }
+.hh-binders { width: 100%; height: 100%; display: block; }
+.hh-stack::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(31,26,46,.7) 0%, rgba(31,26,46,0) 22%, rgba(31,26,46,0) 72%, rgba(31,26,46,.75) 100%), radial-gradient(70% 60% at 45% 45%, rgba(31,26,46,0) 40%, rgba(31,26,46,.45) 100%); }
+.hh-v3::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(90deg, #1f1a2e 0%, #1f1a2e 34%, rgba(31,26,46,.55) 52%, rgba(31,26,46,0) 66%), linear-gradient(0deg, rgba(31,26,46,.55), transparent 30%); }
+.hh-inner { position: relative; z-index: 3; min-height: 520px; display: flex; align-items: center; }
+.hh-text { max-width: 600px; padding: 72px 0; }
+.home-hero.hh-v3 .hand { color: #ffd76e; }
+.home-hero.hh-v3 h1 { color: #fff; font-size: clamp(2.6rem, 5.4vw, 4.4rem); letter-spacing: -.02em; }
+.home-hero.hh-v3 .lead { color: #cfc8e0; }
+.home-hero.hh-v3 .btn.hh-primary { background: #ffd76e; color: #2b2540; }
+.home-hero.hh-v3 .btn.hh-primary:hover { background: #ffe39a; }
+.home-hero.hh-v3 .btn.hh-ghost { color: #fff; box-shadow: inset 0 0 0 2px rgba(255,255,255,.28); }
+.home-hero.hh-v3 .btn.hh-ghost:hover { background: rgba(255,255,255,.08); box-shadow: inset 0 0 0 2px #ffd76e; }
+@media (max-width: 760px) {
+  .hh-inner { min-height: 0; }
+  .hh-text { padding: 30px 0 150px; }
+  .hh-stack { top: auto; height: 200px; width: 150%; right: -62%; bottom: -46px; }
+  .hh-v3::after { background: linear-gradient(180deg, #1f1a2e 0%, #1f1a2e 55%, rgba(31,26,46,0) 80%); }
+}
+
+/* ---------- Ordner-Motiv auf Rubrik- und Themenseiten: Ordnerrücken statt Symbolkachel ---------- */
+.cat-big { width: 86px; height: 136px; border-radius: 8px; transform: rotate(-3deg); display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding-top: 18px; box-sizing: border-box; position: relative;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--catc) 70%, #000) 0%, var(--catc) 16%, var(--catc) 84%, color-mix(in srgb, var(--catc) 75%, #000) 100%);
+  box-shadow: 0 18px 34px -18px rgba(31,26,46,.55), inset 0 2px 0 rgba(255,255,255,.18); }
+.cat-big svg { width: 58px; height: 58px; padding: 14px; box-sizing: border-box; background: linear-gradient(180deg, #fbf8f1, #e9e4d8); border-radius: 5px; color: var(--catc); box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); }
+.cat-big::after { content: ""; position: absolute; left: 50%; bottom: 16px; width: 22px; height: 22px; margin-left: -15px; border-radius: 50%; background: radial-gradient(circle at 45% 35%, #3a3548, #0d0b14 70%); border: 4px solid #cfced6; }
+@media (max-width: 760px) {
+  .cat-big { width: 56px; height: 88px; padding-top: 10px; border-radius: 6px; }
+  .cat-big svg { width: 40px; height: 40px; padding: 9px; }
+  .cat-big::after { width: 14px; height: 14px; border-width: 3px; bottom: 9px; margin-left: -10px; }
+}
+
+/* ---------- Ordner-Motiv auf den Startseiten-Kacheln: farbiger Ordnerrücken links ---------- */
+.hf-tile { position: relative; overflow: hidden; padding-left: 46px; }
+.hf-tile::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 22px; background: linear-gradient(90deg, color-mix(in srgb, var(--catc) 75%, #000), var(--catc) 60%); }
+.hf-tile::after { content: ""; position: absolute; left: 3px; bottom: 22px; width: 10px; height: 10px; border-radius: 50%; background: radial-gradient(circle at 45% 35%, #3a3548, #0d0b14 70%); border: 3px solid #cfced6; }
