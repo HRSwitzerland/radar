@@ -4443,6 +4443,85 @@
     }
    ],
    "_src": "9c301f646590"
+  },
+  "arbeitsmarkt-oktober-2026": {
+   "title": "Labour market at a standstill: unemployment rate at 3 percent for months",
+   "seo_title": "Labour market October 2026: unemployment at 3 percent",
+   "teaser": "Unemployment is barely moving, the skills shortage has eased, but some occupations remain tight. The key figures for your workforce planning.",
+   "summary": "At the end of October 2026, 141,015 people were registered as unemployed and the rate remained at 3.0 percent. According to SECO, there has been a virtual standstill for around six months. The skills shortage has eased significantly according to the Adecco index, but health professions, construction-related management and technical specialists remain bottleneck areas.",
+   "takeaways": [
+    "For positions outside the bottleneck occupations, the candidate market is currently more favourable: a good moment to sharpen job requirements.",
+    "In bottleneck occupations, still plan for the long term: young talent, internal development and retaining key people.",
+    "From 2027, an extended list of occupations subject to the job registration requirement applies: check vacancies before advertising them."
+   ],
+   "sections": [
+    {
+     "h": "The October figures",
+     "p": "In October, the number of unemployed people rose by 535 compared with the previous month to 141,015, and by 4.3 percent compared with the previous year. The rate remained at 3.0 percent. The youth unemployment rate fell to 3.2 percent. In total, 230,001 jobseekers were registered. Seasonally adjusted, the rate was 3.1 percent."
+    },
+    {
+     "h": "Hardly any movement since May",
+     "p": "The increase was unusually weak for an October. Jérôme Cosandey, head of SECO's Labour Directorate, spoke of a virtual standstill for six months, regardless of age, gender or region. The rate nevertheless remains slightly above the level that would be expected on average over an economic cycle."
+    },
+    {
+     "h": "Skills shortage: easing, but not over",
+     "p": "The skills shortage index of Adecco and the University of Zurich has fallen by 22 percent and is approaching pre-pandemic levels. In health professions, construction-related management and among technical experts, however, things remain tight. In the long term, demographics act as a driver, for example in demand for care and infrastructure. The Adecco Swiss Job Market Index also showed 2.4 percent fewer vacancies in the second quarter of 2026 than in the previous quarter."
+    }
+   ],
+   "_src": "f3db25d6f455"
+  },
+  "ki-bewerbungen-recruiting": {
+   "title": "AI job applications: two thirds of jobseekers use AI, but only 13 percent of firms",
+   "seo_title": "AI applications: two thirds of jobseekers use AI",
+   "teaser": "Applicants have long been using AI, while many companies hardly do so yet. A study from eastern Switzerland shows how this is shifting recruitment.",
+   "summary": "According to a study by the labour market observatory for eastern Switzerland, Aargau, Zug and Zurich (AMOSA), around two thirds of jobseekers have already used AI in their job search, and regular users received significantly more invitations to interview. Only 13 percent of companies use AI in recruitment, and just 7 percent have adapted their selection process.",
+   "takeaways": [
+    "The cover letter is losing its value as evidence: give more weight to structured interviews, work samples or aptitude tests.",
+    "If you use AI in recruitment, check data protection (FADP) and possible discrimination, and ensure that a human makes the final decision.",
+    "Tell applicants transparently whether and for what AI is used in the selection process."
+   ],
+   "sections": [
+    {
+     "h": "How jobseekers use AI",
+     "p": "Around 6,000 jobseekers and 700 companies were surveyed. About two thirds of jobseekers have used AI at least once, and 34 percent regularly. It is most often used to create and optimise application documents (61 percent), followed by searching for jobs (35 percent) and preparing for interviews (29 percent). According to the study, regular users received around 48 percent more invitations. According to the data, however, they did not find work again any faster."
+    },
+    {
+     "h": "The companies' view",
+     "p": "Only 13 percent of companies use AI in recruitment, rising to almost a quarter among large firms. It is most often used to write job advertisements; pre-screening of applications is rare (3.6 percent). Firms estimate that around 39 percent of applications received are at least partly created with AI. More than half feel that applications are becoming increasingly uniform and that authenticity is harder to judge."
+    },
+    {
+     "h": "Different figures, a clear trend",
+     "p": "Other surveys arrive at higher figures: according to Manpower, around 66 percent of Swiss companies use AI in some HR process. The difference lies mainly in the definition: the AMOSA study asks specifically about recruitment. The studies agree that aptitude tests, references and personal impressions are gaining in importance because AI influences them less."
+    }
+   ],
+   "_src": "2a7ad1c21492"
+  },
+  "psychische-absenzen-kmu": {
+   "title": "Absences for mental health reasons are increasing, but SMEs are doing less about it",
+   "seo_title": "Mental health absences rising in SMEs",
+   "teaser": "More than a third of SMEs are feeling the effects of absences due to psychological strain. Nevertheless, countermeasures are declining. What the AXA study shows, and where leadership makes the difference.",
+   "summary": "According to AXA's 2026 SME labour market study, 35 percent of SMEs are moderately or severely affected by absences for mental health reasons, compared with 25 percent in 2023. 42 percent report increased costs due to sickness absence. At the same time, only 14 percent offer targeted mental health programmes.",
+   "takeaways": [
+    "Don't just count absences: analyse patterns such as clusters in teams, duration and return-to-work meetings.",
+    "Train managers specifically to recognise signs of strain early and to hold conversations; according to the study, this is the most neglected measure.",
+    "Don't automatically treat low absence rates as a good sign; supplement them with surveys on climate and workload.",
+    "Involve the daily sickness allowance insurer's case management and the IV early detection services at an early stage."
+   ],
+   "sections": [
+    {
+     "h": "The key figures",
+     "p": "More than two in five SMEs (42 percent) say the costs of sickness absence have increased over the past five years. More than a third are moderately or severely affected by absences due to employees' mental state, significantly more than in 2023. As the main cause, 46 percent cite private pressures and 36 percent a high workload. Other reasons include conflicts within the team or with managers, lack of appreciation and job insecurity."
+    },
+    {
+     "h": "Fewer measures rather than more",
+     "p": "Despite this trend, many countermeasures are declining. Promoting a pleasant working atmosphere is still mentioned by 36 percent (2023: 41 percent), and an open feedback culture by 28 percent (35 percent). Manager training is stagnating at 11 percent, and a quarter of SMEs take no measures at all. Only employee surveys have increased."
+    },
+    {
+     "h": "Leadership as a buffer",
+     "p": "The link with leadership style is striking: SMEs that cite freedom and personal responsibility as an important leadership principle report absences for mental health reasons less often. A ZHAW study of Spitex (home care) organisations, however, urges caution in interpreting low absence rates: where managers were rated worse, sick days were lower. The researchers see this as a sign of presenteeism, i.e. working despite being ill."
+    }
+   ],
+   "_src": "c58cc00abdcc"
   }
  },
  "termine": {
