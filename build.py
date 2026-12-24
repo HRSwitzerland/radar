@@ -122,6 +122,10 @@ NL_JS_TXT = json.dumps({
     "en": ["All # sections", "No section selected", "# of $ sections", ", with breaking news", ", without breaking news"],
 }[LANG], ensure_ascii=False)
 
+# Cache-Busting: neue CSS-Version wird sofort geladen
+import hashlib as _hl
+CSS_VER = _hl.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "style.css"), "rb").read()).hexdigest()[:8]
+
 # Sprachleiste (ohne JavaScript): alle vier Sprachen direkt sichtbar, Links füllt i18n.link_languages()
 LANG_MENU = ('<!--notr--><div class="lang-bar"><div class="wrap"><nav class="lang-nav" aria-label="Sprache · Langue · Lingua · Language">'
              + "".join(f'<a href="{{{{LANG_{l}}}}}" hreflang="{i18n.HREFLANG[l]}" lang="{l}" aria-label="{i18n.LANG_NAMES[l]}"{" aria-current=\"true\"" if l == LANG else ""}><span class="ln-full">{i18n.LANG_NAMES[l]}</span><span class="ln-short">{l.upper()}</span></a>' for l in i18n.LANGS)
@@ -531,7 +535,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
 <link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{up}feed.xml">
 <link rel="preload" href="{up}assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{up}assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{up}assets/style.css">
+<link rel="stylesheet" href="{up}assets/style.css?v={CSS_VER}">
 <script>try{{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}}catch(err){{}}</script>
 </head>
 <body>
