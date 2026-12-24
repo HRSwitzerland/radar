@@ -4709,6 +4709,120 @@
     }
    ],
    "_src": "956b9f9bf911"
+  },
+  "krankentaggeldversicherung": {
+   "title": "Daily sickness allowance insurance from the employer's perspective: obligations, equivalence and liability traps",
+   "short": "Daily sickness allowance insurance",
+   "seo_title": "Daily sickness allowance insurance: what employers need to know",
+   "description": "When daily sickness allowance insurance replaces continued pay, where employers are liable and how HR aligns the policy, contract and leaving process.",
+   "intro": "Collective daily sickness allowance insurance is, for many employers, the most important tool against the cost risk of long-term sickness. It is not required by law, but it only relieves the employer if it is set up correctly. Anyone who fails to align the policy, employment contract and staff regulations, or does not inform leavers, ends up liable themselves. This page summarises the legal position and the key points from the employer's perspective.",
+   "sections": [
+    {
+     "h": "Not mandatory, but often the better solution",
+     "p": "The Code of Obligations does not require employers to take out daily sickness allowance insurance. Without insurance, continued pay under Art. 324a CO applies: three weeks in the first year of service and longer thereafter depending on the scale and years of service, in each case at 100 percent of salary. However, many collective labour agreements require a daily allowance solution. Even without a CLA it is usually worthwhile: the employer exchanges continued pay, which is hard to plan, for a predictable premium, and for long illnesses the insurer pays for up to 720 days instead of just a few weeks or months. Collective daily allowance insurance is almost always taken out under the Insurance Contract Act (VVG); voluntary daily allowance insurance under the Health Insurance Act (KVG) plays a minor role in practice because it often provides only low daily allowances."
+    },
+    {
+     "h": "Equivalence: when insurance replaces continued pay",
+     "p": "A daily allowance solution only replaces statutory continued pay if it is at least equivalent for employees and has been agreed in writing, in the employment contract, staff regulations, a standard employment contract or a CLA (Art. 324a para. 4 CO). According to common practice, the following is regarded as equivalent: a daily allowance of 80 percent of salary for 720 days within 900 days, with employees paying at most half the premium, and the employer paying at least 80 percent of salary during the waiting period. If the solution is equivalent, the employer's obligation ends with these benefits, even if a scale would have given more in the short term in an individual case. If it is not, statutory continued pay remains the minimum."
+    },
+    {
+     "h": "Waiting period and premium: where employers have room for manoeuvre",
+     "p": "The waiting period is the biggest lever on the premium. A long waiting period of 30, 60 or 90 days significantly reduces costs; during this time, the employer bears the risk itself and pays salary as per the contract, at least 80 percent for equivalence. For SMEs with few employees, a short waiting period is often safer, while larger employers can bear more risk themselves. Up to half of the premium may be deducted from salary if this has been agreed. However, the employer remains liable to the insurer for the whole premium: if the contract falls into arrears because of unpaid premiums and someone falls ill during the uncovered period, the employer is liable for the lost daily allowance."
+    },
+    {
+     "h": "Contract and policy must match",
+     "p": "One of the most common liability traps: the employment contract or regulations promise more than the policy covers, for example 90 rather than 80 percent, daily allowance from the first day or full cover despite an exclusion. The employer then owes the difference. Contracts and regulations should therefore refer to the policy in force at the time rather than specifying benefits themselves. Exclusions also need care: VVG insurers may exclude pre-existing conditions. If the insurer does not pay because of an exclusion, the solution is not equivalent for that person, and according to the prevailing view the employer must provide at least statutory continued pay under the scale. Important in disputes: insured employees have their own right of claim against the insurer (Art. 87 VVG) and can sue for the daily allowance themselves."
+    },
+    {
+     "h": "Mitigating loss: when the daily allowance ends",
+     "p": "Employees must keep the loss as low as possible. If someone is unable to work only in their current job, for example because of a conflict, but is fit to work in another job or occupation, the insurer may ask them to change job or occupation and then stop paying the daily allowance. However, it must grant an appropriate transitional period; practice suggests three to five months. The Federal Supreme Court held that a clause in insurance conditions excluding any transitional allowance in the case of a mere change of job was impermissible, and upheld a period of two months in the specific case (FSC 4A_193/2025). For the employer, this means it can actively use the insurer's case management and medical examiner assessments to clarify long, unclear absences."
+    },
+    {
+     "h": "Leaving: continued benefits and transfer right",
+     "p": "With VVG insurance, a daily allowance already being paid usually continues after the employee leaves; the scope and duration of continued benefits are governed by the insurance conditions, which may also limit them in time. With KVG daily allowance insurance, by contrast, cover ends when the employee leaves. Depending on the policy, leavers have the right to transfer to individual insurance, often without a new health check and within a period of 30 days to three months. With KVG insurance, the insurer informs the employee; with VVG insurance, the employer must inform the employee itself of the transfer right as part of its duty of care. If it fails to do so, it may be liable for the lost daily allowance (as the Federal Supreme Court held in judgment 4A_348/2007). A standard leaving letter is the simplest safeguard."
+    },
+    {
+     "h": "Dismissal and protection periods remain separate",
+     "p": "Daily allowance insurance does not change protection against dismissal. Someone who is ill is protected against ordinary dismissal during the protection periods under Art. 336c CO, even if the insurer is paying. Conversely, the employer may give notice after the protection period has expired even though the daily allowance continues. Insurance benefits are not salary payments: daily allowances from sickness insurance are not subject to AHV contributions, whereas continued pay from the employer during the waiting period and voluntary top-ups are."
+    }
+   ],
+   "checklist": [
+    {
+     "h": "Setting up daily sickness allowance insurance properly",
+     "items": [
+      {
+       "t": "Check the CLA",
+       "d": "Clarify whether a collective labour agreement requires daily allowance insurance and specific benefits."
+      },
+      {
+       "t": "Ensure equivalence",
+       "d": "80 percent for 720 days within 900 days, premium at most half borne by employees, salary paid during the waiting period.",
+       "th": "lohnfortzahlung-krankheit"
+      },
+      {
+       "t": "Choose the waiting period deliberately",
+       "d": "Weigh premium savings against the risk you bear yourself."
+      },
+      {
+       "t": "Align contract and regulations",
+       "d": "Refer to the policy in force rather than specifying benefits yourself; make sure there is a written agreement."
+      },
+      {
+       "t": "Pay premiums on time",
+       "d": "Late payment can jeopardise cover and make the employer liable."
+      },
+      {
+       "t": "Keep an eye on exclusions",
+       "d": "Where individuals are subject to exclusions, plan for continued pay under the scale."
+      },
+      {
+       "t": "Use case management",
+       "d": "For longer absences, work with the insurer early and initiate medical examiner assessments.",
+       "th": "arztzeugnis"
+      },
+      {
+       "t": "Handle leavers properly",
+       "d": "In the leaving letter, provide information about continued benefits and the transfer right, and state the deadline."
+      },
+      {
+       "t": "Observe protection periods",
+       "d": "Only give notice during an illness after the protection period has expired.",
+       "th": "sperrfristen"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does an employer have to take out daily sickness allowance insurance?",
+     "a": "Not by law. Without insurance, continued pay under Art. 324a CO applies. However, many collective labour agreements require daily allowance insurance, and anyone who promises it in the employment contract must also take it out and maintain it."
+    },
+    {
+     "q": "When does daily sickness allowance insurance replace continued pay?",
+     "a": "If it is at least equivalent and has been agreed in writing (Art. 324a para. 4 CO). According to common practice, this means: 80 percent of salary for 720 days within 900 days, premium at most half borne by employees, and salary of at least 80 percent paid during the waiting period."
+    },
+    {
+     "q": "May I deduct the premium from salary?",
+     "a": "Yes, up to half, if agreed. The employer nevertheless owes the whole premium to the insurer and is liable if cover lapses because of unpaid premiums."
+    },
+    {
+     "q": "What applies if the insurer does not pay because of an exclusion?",
+     "a": "Then the solution is not equivalent for that person. According to the prevailing view, the employer must provide at least statutory continued pay under the applicable scale."
+    },
+    {
+     "q": "Do I have to inform leavers about the transfer right?",
+     "a": "With VVG insurance, yes, as part of the duty of care. If the information is missing and the person loses a daily allowance as a result, the employer may be liable (FSC 4A_348/2007). With KVG insurance, the insurer provides the information."
+    },
+    {
+     "q": "May I give notice while daily allowance is being paid?",
+     "a": "Yes, but only after the protection period under Art. 336c CO has expired. With VVG insurance, a daily allowance already being paid continues after the employee leaves, depending on the insurance conditions."
+    },
+    {
+     "q": "What if no insurer will offer daily sickness allowance insurance?",
+     "a": "From 1 January 2027, the insurers' revised free movement agreement applies. Companies rejected through no fault of their own by at least three participating VVG insurers can apply for allocation from 4 January 2027; companies already uninsured on 1 January 2027 can do so from 1 July 2027. Basic cover with a new insurer includes a 30-day waiting period and 80 percent of the payroll. Until a contract is concluded, continued pay under Art. 324a CO applies."
+    }
+   ],
+   "_src": "7f63fb42da10"
   }
  }
 }
