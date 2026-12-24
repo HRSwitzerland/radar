@@ -1,0 +1,148 @@
+{
+ "fragen": {
+  "ferien-verfallen-ende-jahr-auszahlen": {
+   "title": "Does untaken holiday lapse at the end of the year, and can we pay it out?",
+   "kurz": "No, and in principle no. Holiday does not lapse on 31 December; it only becomes time-barred after five years, and a lapse clause in the regulations is ineffective. You may not pay out holiday during the employment relationship; your most effective tool is to make it binding that remaining holiday must be taken.",
+   "sections": [
+    {
+     "h": "No lapse, but a five-year limitation period",
+     "p": "The law has no deadline after which holiday lapses at the end of the year or on a cut-off date in the following year. The Federal Supreme Court has expressly confirmed this (BGE 130 III 19) and ruled that holiday entitlement becomes time-barred after five years (BGE 136 III 94, Art. 128 no. 3 CO). The period runs separately for each year of service from when the entitlement falls due: from the holiday dates agreed or set by the employer, or otherwise from the last day on which the holiday could still have been taken in full in that year of service. Because limitation periods are mandatory, a clause stating «holiday lapses on 31 March» changes nothing. Regulations may set a cut-off date purely as an incentive to plan holiday in good time, provided they do not attach a lapse to it."
+    },
+    {
+     "h": "Your room for manoeuvre: order holiday to be taken",
+     "p": "The employer determines when holiday is taken (Art. 329c para. 2 CO). It must take employees' wishes into account as far as this is compatible with the interests of the business, but it can also set the dates for remaining holiday against their will. In practice, around three months' notice is expected; short-notice orders are only permitted in exceptional cases. So if you see high balances at the end of the year, set out in writing now when they will be taken in the first half of 2027, or plan a company shutdown. This reduces the balance and prevents entitlements from building up over years. What counts for the limitation period is when the entitlement falls due: once the holiday dates are set in a binding way and communicated to employees, the entitlement falls due and the five-year period runs from that date (BGE 136 III 94 c. 4.1). Purely internal holiday planning is not enough."
+    },
+    {
+     "h": "Paying out: prohibited during the employment relationship",
+     "p": "As long as the employment relationship continues, holiday may not be replaced by money or other benefits (Art. 329d para. 2 CO). This also applies if the employee herself asks for it to be paid out and, according to the prevailing view, also to additional contractual holiday above the statutory minimum. If you pay out anyway, you risk having to compensate the same holiday a second time when the employee leaves; the courts only protect the employer where the employee has committed a serious abuse of rights. There is an exception for very irregular work paid by the hour: here, a holiday pay supplement is permitted if it is shown separately in the contract and on every payslip. A note saying «holiday included» is not enough."
+    },
+    {
+     "h": "On leaving: take it first, then pay it out",
+     "p": "Only at the end of the employment relationship must untaken holiday be compensated in money, to the extent that it could no longer reasonably be taken. Before then, you can order holiday to be taken during the notice period, provided enough time remains for the job search. In the case of garden leave, employees must take their remaining holiday where possible even without an express instruction; what counts is the ratio between the length of garden leave and the number of open holiday days (BGE 128 III 271). Nevertheless, state expressly in the garden leave agreement that holiday and overtime are compensated by the garden leave."
+    },
+    {
+     "h": "Beware of balance confirmations",
+     "p": "If the employer expressly confirms a holiday balance, for example on the payslip or when carrying it forward into the new year, the five-year limitation period may start running again according to some legal writers and courts. Showing balances transparently still makes sense; but relying on the limitation period is unwise. It is more reliable to plan and order holiday consistently."
+    }
+   ],
+   "checklist": [
+    "Analyse holiday balances at year-end for all employees and flag high balances.",
+    "Delete lapse clauses from the staff regulations or reword them as planning deadlines only.",
+    "Order remaining holiday to be taken in writing and with enough notice (around three months), and set a company shutdown if necessary.",
+    "Do not pay out holiday during the employment relationship, not even at the employee's request.",
+    "On dismissal or garden leave, regulate holiday and state in writing that holiday is compensated by the garden leave.",
+    "Only use a holiday pay supplement for irregular work and only if shown separately in the contract and payslip."
+   ],
+   "fehler": [
+    "Letting holiday «lapse» on 31 December or at the end of March and deleting it from the balance.",
+    "Paying out high holiday balances to tidy up the accounts: a second payment may be due when the employee leaves.",
+    "Ordering holiday at short notice without regard to holiday already planned by employees.",
+    "Hiding holiday pay in the hourly wage with «holiday included» instead of showing it separately."
+   ],
+   "seo_title": "Does holiday lapse at year-end? Can we pay it out?",
+   "_src": "67c706ededbe"
+  },
+  "kuendigung-waehrend-krankheit": {
+   "title": "Can I dismiss an employee who is on sick leave?",
+   "kurz": "After probation, only with care. During the protection period, a dismissal by the employer is void, i.e. has no effect. The protection period lasts 30 days in the 1st year of service, 90 days from the 2nd to the 5th year and 180 days from the 6th year. If notice was given before the illness, the notice period is suspended and continues afterwards.",
+   "sections": [
+    {
+     "h": "What the protection period does",
+     "p": "If, after the end of probation, the employee becomes wholly or partly unable to work through no fault of her own, the employer may not give notice during the protection period. A dismissal received during this time is void: it has no effect and must be given again after the protection period has ended. What counts is when the notice reaches the employee, not the date it was sent."
+    },
+    {
+     "h": "If notice was already given",
+     "p": "If the employee only falls ill after receiving notice, the notice is valid. However, the notice period is suspended for the duration of the incapacity, at most until the end of the protection period, and then continues. If an end date such as the end of the month applies, the employment is extended until the next such date. In practice, the leaving date therefore often moves by one or more months."
+    },
+    {
+     "h": "Partial incapacity and new illnesses",
+     "p": "Partial incapacity for work also triggers the protection period. A new illness unrelated to the first, or an accident, can trigger a new protection period. According to case law, dismissal protection may not apply if the incapacity relates only to the specific workplace, for example because of a conflict, and the person is otherwise fully able to work. This must be well documented in each case."
+    },
+    {
+     "h": "What is not blocked",
+     "p": "The protection period only protects against ordinary dismissal by the employer. It does not cover resignation by the employee herself, summary dismissal for good cause, dismissals during probation or the end of a fixed-term contract. A termination agreement is possible, but the courts only recognise it if both sides make concessions and the employee is not simply waiving her protection."
+    }
+   ],
+   "checklist": [
+    "Determine the year of service at the start of the incapacity and calculate the protection period.",
+    "Record the start, duration and degree of incapacity on the basis of the medical certificate.",
+    "Only send notice after the protection period has ended if the employee is already ill.",
+    "If notice was given earlier, calculate the new leaving date and confirm it in writing.",
+    "Check continued pay or daily sickness allowance separately: they follow their own rules."
+   ],
+   "fehler": [
+    "Failing to repeat a void dismissal and assuming it is valid.",
+    "Forgetting the end date (end of month) when extending the notice period.",
+    "Confusing the protection period with continued pay: they do not last the same length of time."
+   ],
+   "_src": "98d0e4ae0d4f"
+  },
+  "ueberstunden-auszahlen-oder-ausschliessen": {
+   "title": "Do we have to pay for overtime, or can we exclude it in the contract?",
+   "kurz": "In principle, overtime must be paid at the normal salary plus a 25% supplement or, if employees agree, compensated with time off of equal length. A written agreement may exclude compensation in whole or in part. This does not apply to excess hours under the Employment Act, where the supplement is mandatory.",
+   "sections": [
+    {
+     "h": "Overtime and excess hours are not the same",
+     "p": "Overtime (Überstunden) means hours worked beyond the contractually agreed working time. Excess hours (Überzeit) are hours beyond the maximum working time under the Employment Act: 45 hours a week for office staff, technical employees, industrial businesses and sales staff in large retail businesses, and 50 hours for all other employees. Someone contracted to work 42 hours who works 47 has 3 hours of overtime and 2 excess hours."
+    },
+    {
+     "h": "Overtime: exclusion only in writing",
+     "p": "Without a special agreement, the employer owes the normal salary plus at least 25% for overtime. Compensation through time off of equal length is only possible with the employee's consent. Compensation can be excluded in the employment contract, in a standard employment contract or in a collective labour agreement, for example with a clause stating that overtime is covered by the salary. This agreement must be in writing. This also applies to managers: without a written arrangement, they too are entitled to compensation."
+    },
+    {
+     "h": "Excess hours: supplement mandatory",
+     "p": "For excess hours, a 25% supplement is mandatory unless, with the employee's consent, the hours are compensated with time off of equal length. For office staff, technical employees and sales staff in large retail businesses, the supplement is only due from the 61st excess hour in the calendar year. The maximum working hours of the Employment Act do not apply to senior executives."
+    },
+    {
+     "h": "When overtime actually exists",
+     "p": "Overtime must be ordered by the employer or be necessary for operational reasons. If the employer cannot recognise it, employees must report it in good time. In the event of a dispute, employees must prove the overtime; proper working time recording helps both sides. Claims for overtime become time-barred after five years."
+    }
+   ],
+   "checklist": [
+    "Check employment contracts and regulations: is compensation excluded in writing?",
+    "Record and settle overtime and excess hours separately.",
+    "Ensure working time recording in line with the Employment Act or document the conditions for waiving it.",
+    "Keep overtime balances consistently low and agree compensation through time off.",
+    "Settle the balance in full when an employee leaves."
+   ],
+   "fehler": [
+    "Assuming managers are never entitled to overtime compensation.",
+    "Only regulating the exclusion orally or in the job advertisement.",
+    "Trying to exclude excess hours in the contract as well: this is not valid."
+   ],
+   "seo_title": "Pay for overtime or exclude it in the contract?",
+   "_src": "dfd27a3b0280"
+  },
+  "arztzeugnis-ab-erstem-tag": {
+   "title": "From which day can we ask for a medical certificate?",
+   "kurz": "The law does not set a specific day. The employer may specify in the contract, staff regulations or by instruction from when a medical certificate must be provided, even from the first day. A rule from the third or fourth day of absence is common.",
+   "sections": [
+    {
+     "h": "Why the employer may regulate this",
+     "p": "Anyone who cannot work because of illness and claims their salary must prove their incapacity. Based on its right to give instructions, the employer can specify how this proof must be provided. An obligation from the first day is permissible, but involves effort and costs. Many businesses therefore choose a general rule from the third or fourth day and reserve the right to ask for a certificate earlier in individual cases, for example where there are frequent short absences."
+    },
+    {
+     "h": "What the medical certificate contains",
+     "p": "The medical certificate states the start, expected duration and degree of incapacity, and whether it is due to illness or accident. The diagnosis does not belong in it. The employer may only process data that it needs for the employment relationship; medical certificates must therefore be kept confidential and separate from the rest of the personnel file."
+    },
+    {
+     "h": "If there are doubts",
+     "p": "A medical certificate is important evidence, but not irrefutable. Doubts may arise, for example, if the certificate is heavily backdated, is based solely on what the patient said, is issued immediately after a dismissal, or if the person's behaviour does not fit the certified incapacity. The employer can then require an examination by a medical examiner at its own expense. If the person refuses without good reason, this may count against them when it comes to continued pay."
+    }
+   ],
+   "checklist": [
+    "Set out the rule in writing in the employment contract or staff regulations.",
+    "Apply the rule equally to everyone and give reasons for exceptions.",
+    "Regulate the duty to report separately: report absence immediately, at the latest at the start of work.",
+    "Include a reservation allowing examinations by a medical examiner.",
+    "Keep medical certificates confidential and separate."
+   ],
+   "fehler": [
+    "Asking for a diagnosis or querying the doctor.",
+    "Asking for a certificate from the first day without this having been regulated or announced.",
+    "Simply ignoring a dubious certificate instead of involving a medical examiner."
+   ],
+   "_src": "8d558775f00a"
+  }
+ }
+}

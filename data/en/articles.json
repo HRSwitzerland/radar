@@ -4896,5 +4896,54 @@
   "Transparenzregister: Frist, wenn alle wirtschaftlich Berechtigten im Handelsregister eingetragen sind": "Transparency register: deadline where all beneficial owners are entered in the commercial register",
   "MRA Schweiz-EU: Befristete Aktualisierung des Kapitels Maschinen läuft aus (Neubeurteilung mit dem Paket Schweiz-EU)": "MRA Switzerland-EU: temporary update of the machinery chapter expires (reassessment with the Switzerland-EU package)",
   "Zustellung am Wochenende: Fristen beginnen im ganzen Bundesrecht erst am nächsten Werktag": "Delivery at weekends: throughout federal law, deadlines only start on the next working day"
+ },
+ "weeks": {
+  "2026-51": {
+   "title": "Employment Act in the Council of States, EU package in the National Council",
+   "intro": "The last week of the winter session set the course for everyday working life: the Council of States approved new home-office rules with a 17-hour daily window, but rejected exempting salaries above CHF 120,000 from working time recording, twelve Sunday shopping days and a sixth week of holiday for apprentices. The National Council deleted the immigration levy for employers and approved the Switzerland-EU package in the overall vote; nothing has been decided yet, and a popular vote is expected in 2028. For the turn of the year, the week brought the new guidelines on the salary certificate, with relief on gifts, and a review of the pay round, which mostly delivered only inflation compensation. The Federal Supreme Court supplied several practical cases, from summary dismissal shortly after a birth to liability for workplace accidents and working time recording during short-time work. In the legal area, the focus was on the exchange of information on crypto assets and the legal changes from 1 January.",
+   "_src": "1632a4a68d8f"
+  },
+  "2026-50": {
+   "title": "Wage protection settled, rest periods under pressure",
+   "intro": "The second week of the winter session brought the most important employment law decision of the year: the National Council approved wage protection in the Switzerland-EU package and narrowly also improved protection against dismissal for employee representatives, which means wage protection is now settled between the two chambers. A SECO survey shows that people in Switzerland work a lot and mostly in good conditions, but one in four falls short of the required rest period; another SECO study explains part of the unexplained pay gap between women and men by work experience. The courts provided material for practice, from a medical certificate amended after the fact and reasons put forward later for a summary dismissal, to a new protection period for an illness unrelated to an accident, a revenge dismissal after a dispute over expenses and a consultant's liability for a compliance penalty. For the turn of the year, the 2027 withholding tax rates and new minimum wages in Neuchâtel and Lucerne come into view, and in the legal area new sanctions against Russia and a judgment on the duty to inform those affected after a data breach.",
+   "_src": "7ce75f84eaaa"
+  },
+  "2026-49": {
+   "title": "Medical certificates, on-call duty and a meagre pay record",
+   "intro": "The first week of the winter session brought several decisions with consequences for HR: Parliament wants to relax medical confidentiality towards employers to tackle certificates issued as favours, and the Council of States approved the ILO Convention against harassment at work at the second attempt. For the turn of the year, the final list of occupations subject to the job registration requirement for 2027 and the unchanged third-country quotas are now fixed, and in the legal area the turnover threshold for the corporate radio and TV levy is rising. The Federal Supreme Court delivered a series of judgments relevant to practice, for example on on-call duty in staff accommodation, dismissal during illness and short-time work in a family business. After the votes of 29 November, payroll contributions, minimum wages and individual taxation come into focus, and at the end of the week the FSO confirmed that nominal wages rose by only 0.4 percent in 2026.",
+   "_src": "4ab7e273a2d4"
+  },
+  "2026-48": {
+   "title": "Corporate responsibility, pensions and a labour market in wait-and-see mode",
+   "intro": "The week before the vote on financing the 13th AHV pension was dominated by pensions: almost half of new retirees now take only a lump sum, and the disability insurance integration reform is set to raise payroll contributions. In the legal area, the Federal Council presented the Sustainable Corporate Governance Act, which limits the reporting obligation to around 110 firms; meanwhile, deadlines such as the transparency register, the new patent law, the EU Machinery Regulation and the Packaging Ordinance are drawing closer. The labour market data paint a mixed picture: more people in work than a year ago, but more firms planning cuts. At the end of the week, the «Good Work Barometer» showed that more than half of employees are worried about their jobs, while home office is becoming rarer in job advertisements even though jobseekers value it highly. And from 2 December, the presumption of employment for platform work applies in the EU.",
+   "_src": "a1e7b4a06854"
+  }
+ },
+ "newsletters": {
+  "2026-52": {
+   "label": "Week 52/2026",
+   "title": "Short-time work 2027, withholding tax rates and the CLA dispute at Swiss",
+   "intro": "Shortly before the turn of the year, the rules for 2027 are fixed: for short-time work, a maximum of 18 instead of 24 months applies from 1 February, and all 26 cantons have published their withholding tax rates. Parliament ended the winter session with the final votes, the National Council approved the Switzerland-EU package, and the Federal Council is putting the care allowance out to consultation. At Swiss, a pilots' strike is possible from January. In two judgments, the Federal Supreme Court confirms strict requirements for time recording during short-time work, and the FIFA judgment on CHF 23 million in bonuses shows what remuneration committees need to watch out for.",
+   "aufhaenger": "Just before Christmas, Parliament had one more tidy-up, the way other people clear their desks: twelve Sunday shopping days rejected, the sixth week of holiday for apprentices sunk by a single vote, and the immigration levy deleted in the middle of the night. Meanwhile, the Swiss pilots are threatening to strike from January, which at least proves that someone in the cockpit has put the end of the no-strike obligation in their diary. And FIFA has learned that CHF 23 million in bonuses is easier to hand out than to claw back. For you, it mainly means: recalculate short-time work, load the new withholding tax rates and then head into the holidays with a clear conscience.",
+   "_src": "6db2985d69f3"
+  },
+  "2026-51": {
+   "label": "Week 51/2026",
+   "title": "Salary certificate 2027, postal delivery CLA, no to the immigration levy",
+   "intro": "Two weeks before the turn of the year, the rules for 2027 are becoming clear: the new guidelines on the salary certificate ease the limit for gifts, and the collective labour agreement for postal delivery applies to the whole sector from January. In Parliament, the National Council rejects an immigration levy for employers, and the Council of States wants a maximum of 45 hours a week in nursing. The Federal Supreme Court rules that a summary dismissal after a mobile phone was thrown was unjustified. Important for legal: after a data breach, those affected must be informed, publicly if necessary.",
+   "_src": "05d3fb855c24"
+  },
+  "2026-50": {
+   "label": "Week 50/2026",
+   "title": "Strike at Just Eat, dismissal protection in the EU package, minimum wage 2027",
+   "intro": "The industrial dispute at Just Eat shows how closely mass redundancies, the obligation to draw up a social plan and the right to strike are linked, and it dominates the week. The National Council has begun debating the Switzerland-EU package; for HR, what matters most is whether the new protection against dismissal for employee representatives (measure 14) survives. New figures are fixed for the turn of the year: higher minimum wages in Neuchâtel and the city of Lucerne, the final list of occupations subject to the job registration requirement for 2027 and a slightly higher unemployment rate of 3.1 percent. Plus two new Federal Supreme Court judgments on summary dismissal and on-call duty and, for legal, the NCSC's new recommendations against cyberattacks using AI agents.",
+   "_src": "f9fbce7ff147"
+  },
+  "2026-49": {
+   "label": "Week 49/2026",
+   "title": "AHV No, minimum wage 2027, transparency register and two FSC judgments",
+   "intro": "The votes of 29 November dominate the week: the rejection of VAT for the 13th AHV pension puts payroll contributions back in focus, individual taxation is coming in 2032, and the minimum wage starts in the city of Zurich in 2027, while Valais narrowly rejected it. For legal, time is running out on the transparency register, where the first reporting deadline for many companies limited by shares ends on 1 January 2027, and the Packaging Ordinance brings new obligations from 2027. Two new Federal Supreme Court judgments show when a dismissal after safety warnings is permissible and how far reintegration must go in the case of long illness. Plus practical guides on mass redundancies, overtime balances at year-end and dubious medical certificates.",
+   "_src": "6250acd3c4a2"
+  }
  }
 }

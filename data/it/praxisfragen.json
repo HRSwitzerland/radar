@@ -1,0 +1,148 @@
+{
+ "fragen": {
+  "ferien-verfallen-ende-jahr-auszahlen": {
+   "title": "Le vacanze non godute decadono a fine anno, e possiamo pagarle?",
+   "kurz": "No, e in linea di principio no. Le vacanze non decadono al 31 dicembre, ma si prescrivono solo dopo cinque anni, e una clausola di decadenza nel regolamento è inefficace. Durante il rapporto di lavoro non puoi pagare le vacanze; il tuo strumento più efficace è ordinare in modo vincolante il godimento delle vacanze residue.",
+   "sections": [
+    {
+     "h": "Nessuna decadenza, ma prescrizione dopo cinque anni",
+     "p": "La legge non prevede alcun termine dopo il quale le vacanze decadano a fine anno o a una data di riferimento nell'anno successivo. Il Tribunale federale l'ha espressamente rilevato (DTF 130 III 19) e ha deciso che il diritto alle vacanze si prescrive in cinque anni (DTF 136 III 94, art. 128 n. 3 CO). Il termine decorre separatamente per ogni anno di servizio a partire dall'esigibilità: dalla data delle vacanze convenuta o fissata dal datore di lavoro, altrimenti dall'ultimo giorno in cui le vacanze avrebbero ancora potuto essere godute interamente nell'anno di servizio. Poiché i termini di prescrizione sono imperativi, una clausola «le vacanze decadono al 31 marzo» non cambia nulla. Come semplice incentivo a pianificare per tempo le vacanze, un regolamento può indicare una data di riferimento, purché non vi colleghi una decadenza."
+    },
+    {
+     "h": "Il tuo margine: ordinare il godimento",
+     "p": "Il datore di lavoro stabilisce il periodo delle vacanze (art. 329c cpv. 2 CO). Deve tenere conto dei desideri dei collaboratori nella misura compatibile con gli interessi dell'azienda, ma può fissare le vacanze residue anche contro la loro volontà. Nella pratica ci si aspetta un preavviso di circa tre mesi; disposizioni a breve termine sono ammesse solo in casi eccezionali. Chi a fine anno vede saldi elevati stabilisce quindi ora per iscritto quando saranno goduti nel primo semestre 2027, oppure pianifica vacanze aziendali. Ciò riduce il credito ed evita che i diritti si accumulino negli anni. Determinante per la prescrizione è l'esigibilità: con la data delle vacanze fissata in modo vincolante e comunicata ai collaboratori il diritto diventa esigibile, e da quella data decorre il termine di cinque anni (DTF 136 III 94 consid. 4.1). Una pianificazione delle vacanze puramente interna non basta."
+    },
+    {
+     "h": "Pagamento: vietato durante il rapporto di lavoro",
+     "p": "Finché dura il rapporto di lavoro, le vacanze non possono essere compensate con denaro o altre prestazioni (art. 329d cpv. 2 CO). Ciò vale anche se la collaboratrice desidera essa stessa il pagamento e, secondo l'opinione diffusa, anche per le vacanze contrattuali supplementari oltre il minimo legale. Chi paga comunque rischia di dover indennizzare una seconda volta le stesse vacanze all'uscita; solo in caso di abuso di diritto qualificato da parte dei collaboratori i tribunali proteggono il datore di lavoro. Un'eccezione vale per il lavoro molto irregolare a salario orario: lì è ammesso un supplemento per vacanze, se è indicato separatamente nel contratto e in ogni conteggio salariale. Una menzione «vacanze incluse» non basta."
+    },
+    {
+     "h": "All'uscita: prima godere, poi pagare",
+     "p": "Solo alla fine del rapporto di lavoro le vacanze non godute vanno indennizzate in denaro, nella misura in cui un godimento non era più possibile o ragionevolmente esigibile. Prima puoi ordinare il godimento durante il termine di disdetta, purché resti tempo sufficiente per la ricerca di un impiego. In caso di esonero dal lavoro, i collaboratori devono godere le vacanze residue per quanto possibile anche senza un'istruzione esplicita; determinante è il rapporto tra durata dell'esonero e giorni di vacanza aperti (DTF 128 III 271). Stabilisci comunque espressamente nell'accordo di esonero che vacanze e ore supplementari sono compensate con l'esonero."
+    },
+    {
+     "h": "Attenzione alle conferme di saldo",
+     "p": "Se il datore di lavoro conferma espressamente un credito di vacanze, per esempio nel conteggio salariale o in un riporto al nuovo anno, secondo parte della dottrina e della giurisprudenza il termine di prescrizione di cinque anni può ricominciare a decorrere. Indicare i saldi in modo trasparente resta sensato; chi vuole affidarsi alla prescrizione è però mal consigliato. Più affidabile è pianificare e ordinare coerentemente il godimento."
+    }
+   ],
+   "checklist": [
+    "Analizzare i saldi di vacanza a fine anno per tutti i collaboratori e contrassegnare i crediti elevati.",
+    "Stralciare le clausole di decadenza nel regolamento del personale o riformularle come semplici termini di pianificazione.",
+    "Ordinare per iscritto e con sufficiente anticipo (circa tre mesi) il godimento delle vacanze residue, se necessario fissare vacanze aziendali.",
+    "Non pagare vacanze durante il rapporto di lavoro, nemmeno su richiesta dei collaboratori.",
+    "In caso di disdetta o esonero regolare il godimento delle vacanze e stabilire per iscritto che le vacanze sono compensate con l'esonero.",
+    "Supplemento per vacanze solo per lavoro irregolare e solo con indicazione separata nel contratto e nel conteggio salariale."
+   ],
+   "fehler": [
+    "Far «decadere» le vacanze al 31 dicembre o a fine marzo e stralciarle dal saldo.",
+    "Pagare saldi di vacanza elevati per ripulire il bilancio: all'uscita si rischia un secondo pagamento.",
+    "Ordinare il godimento delle vacanze solo a breve termine, senza tener conto delle vacanze già pianificate dai collaboratori.",
+    "Nascondere il salario per le vacanze nel salario orario con «vacanze incluse» invece di indicarlo separatamente."
+   ],
+   "seo_title": "Le vacanze decadono a fine anno? E possiamo pagarle?",
+   "_src": "67c706ededbe"
+  },
+  "kuendigung-waehrend-krankheit": {
+   "title": "Posso licenziare una collaboratrice in congedo malattia?",
+   "kurz": "Dopo il periodo di prova solo con cautela. Durante il periodo di protezione un licenziamento da parte del datore di lavoro è nullo, cioè senza effetto. Il periodo di protezione dura 30 giorni nel 1° anno di servizio, 90 giorni dal 2° al 5° anno di servizio e 180 giorni dal 6° anno di servizio. Se la disdetta era già stata data prima della malattia, il termine di disdetta è sospeso e continua a decorrere dopo.",
+   "sections": [
+    {
+     "h": "Che cosa produce il periodo di protezione",
+     "p": "Se dopo la scadenza del periodo di prova la collaboratrice diventa, senza propria colpa, totalmente o parzialmente incapace al lavoro, il datore di lavoro non può licenziarla durante il periodo di protezione. Un licenziamento ricevuto in questo periodo è nullo: non produce effetti e deve essere pronunciato di nuovo dopo la scadenza del periodo di protezione. Determinante è il momento in cui il licenziamento giunge alla collaboratrice, non la data di spedizione."
+    },
+    {
+     "h": "Se la disdetta era già stata pronunciata prima",
+     "p": "Se la collaboratrice si ammala solo dopo aver ricevuto la disdetta, la disdetta è valida. Il termine di disdetta è però sospeso per la durata dell'incapacità al lavoro, al massimo fino alla fine del periodo di protezione, e continua a decorrere dopo. Se vale un termine come la fine del mese, il rapporto di lavoro si prolunga fino al termine successivo. Nella pratica la data di uscita si sposta quindi spesso di uno o più mesi."
+    },
+    {
+     "h": "Incapacità parziale e nuove malattie",
+     "p": "Anche un'incapacità al lavoro parziale fa scattare il periodo di protezione. Una nuova malattia indipendente dalla prima o un infortunio può far scattare un nuovo periodo di protezione. Secondo la giurisprudenza la protezione dal licenziamento può venire meno se l'incapacità al lavoro riguarda solo il posto di lavoro concreto, per esempio a causa di un conflitto, e la persona è altrimenti pienamente abile. Ciò deve essere ben documentato nel singolo caso."
+    },
+    {
+     "h": "Che cosa non è bloccato",
+     "p": "Il periodo di protezione protegge solo dal licenziamento ordinario da parte del datore di lavoro. Non sono contemplati la disdetta da parte della collaboratrice stessa, il licenziamento immediato per motivi gravi, le disdette durante il periodo di prova e la fine di un contratto di durata determinata. Un accordo di risoluzione è possibile, ma i tribunali lo riconoscono solo se entrambe le parti fanno concessioni e la collaboratrice non rinuncia semplicemente alla propria protezione."
+    }
+   ],
+   "checklist": [
+    "Determinare l'anno di servizio all'inizio dell'incapacità al lavoro e calcolare il periodo di protezione.",
+    "Registrare inizio, durata e grado dell'incapacità al lavoro con il certificato medico.",
+    "Notificare la disdetta solo dopo la scadenza del periodo di protezione, se la collaboratrice è già malata.",
+    "In caso di disdetta precedente calcolare la nuova data di uscita e comunicarla per iscritto.",
+    "Verificare separatamente la continuazione del pagamento del salario o l'indennità giornaliera di malattia: seguono regole proprie."
+   ],
+   "fehler": [
+    "Non ripetere un licenziamento nullo e ritenerlo valido.",
+    "Nel prolungare il termine di disdetta dimenticare il termine (fine del mese).",
+    "Confondere periodo di protezione e continuazione del pagamento del salario: la durata non è la stessa."
+   ],
+   "_src": "98d0e4ae0d4f"
+  },
+  "ueberstunden-auszahlen-oder-ausschliessen": {
+   "title": "Dobbiamo pagare le ore supplementari o possiamo escluderle nel contratto?",
+   "kurz": "Le ore supplementari vanno di principio pagate con il salario più un supplemento del 25 % o, se i collaboratori sono d'accordo, compensate con tempo libero di uguale durata. Con un accordo scritto l'indennità può essere esclusa in tutto o in parte. Per il lavoro straordinario secondo la legge sul lavoro ciò non vale: lì il supplemento è imperativo.",
+   "sections": [
+    {
+     "h": "Ore supplementari e lavoro straordinario non sono la stessa cosa",
+     "p": "Le ore supplementari sono ore oltre la durata del lavoro convenuta nel contratto. Il lavoro straordinario sono ore oltre la durata massima legale del lavoro secondo la legge sul lavoro: 45 ore settimanali per il personale d'ufficio, gli impiegati tecnici, le aziende industriali e il personale di vendita delle grandi imprese, 50 ore per gli altri lavoratori. Chi per contratto lavora 42 ore e ne presta 47 ha 3 ore supplementari e 2 ore di lavoro straordinario."
+    },
+    {
+     "h": "Ore supplementari: esclusione solo per iscritto",
+     "p": "Senza un accordo particolare il datore di lavoro deve per le ore supplementari il salario normale più almeno il 25 %. La compensazione con tempo libero di uguale durata è possibile solo con il consenso dei collaboratori. L'indennità può essere esclusa nel contratto di lavoro, in un contratto normale di lavoro o in un CCL, per esempio con la formula secondo cui le ore supplementari sono compensate con il salario. Questo accordo deve essere scritto. Ciò vale anche per i quadri: senza una regolamentazione scritta hanno anch'essi diritto a un'indennità."
+    },
+    {
+     "h": "Lavoro straordinario: supplemento imperativo",
+     "p": "Per il lavoro straordinario è dovuto imperativamente un supplemento del 25 %, a meno che non sia compensato, con il consenso dei collaboratori, con tempo libero di uguale durata. Per il personale d'ufficio, gli impiegati tecnici e il personale di vendita delle grandi imprese il supplemento è dovuto solo a partire dalla 61a ora di lavoro straordinario nell'anno civile. Per i lavoratori con funzioni dirigenziali elevate non valgono le durate massime del lavoro della legge sul lavoro."
+    },
+    {
+     "h": "Quando ci sono davvero ore supplementari",
+     "p": "Le ore supplementari devono essere ordinate dal datore di lavoro o necessarie per l'azienda. Se non sono riconoscibili per il datore di lavoro, i collaboratori devono annunciarle tempestivamente. In caso di controversia i collaboratori devono provare le ore supplementari; una corretta registrazione della durata del lavoro aiuta entrambe le parti. I crediti per ore supplementari si prescrivono in cinque anni."
+    }
+   ],
+   "checklist": [
+    "Verificare contratti di lavoro e regolamenti: l'indennità è esclusa per iscritto?",
+    "Registrare e conteggiare separatamente ore supplementari e lavoro straordinario.",
+    "Garantire la registrazione della durata del lavoro secondo la legge sul lavoro o documentare i presupposti per la rinuncia.",
+    "Mantenere costantemente bassi i saldi di ore supplementari e concordare la compensazione con tempo libero.",
+    "All'uscita conteggiare integralmente il saldo."
+   ],
+   "fehler": [
+    "Ritenere che i quadri non abbiano mai diritto all'indennità per ore supplementari.",
+    "Regolare l'esclusione solo oralmente o nell'annuncio di lavoro.",
+    "«Escludere» per contratto anche il lavoro straordinario: non è valido."
+   ],
+   "seo_title": "Pagare le ore supplementari o escluderle nel contratto?",
+   "_src": "dfd27a3b0280"
+  },
+  "arztzeugnis-ab-erstem-tag": {
+   "title": "Da quale giorno possiamo chiedere un certificato medico?",
+   "kurz": "La legge non fissa un giorno preciso. Il datore di lavoro può stabilire nel contratto, nel regolamento del personale o per istruzione da quando va presentato un certificato medico, anche dal primo giorno. È usuale una regola dal terzo o quarto giorno di assenza.",
+   "sections": [
+    {
+     "h": "Perché il datore di lavoro può regolarlo",
+     "p": "Chi non può lavorare per malattia e chiede il salario deve provare l'incapacità al lavoro. In virtù del suo diritto di impartire istruzioni il datore di lavoro può stabilire come fornire questa prova. Un obbligo dal primo giorno è ammesso, ma causa oneri e costi. Molte aziende scelgono quindi una regola generale dal terzo o quarto giorno e si riservano di chiedere un certificato prima nel singolo caso, per esempio in caso di frequenti assenze brevi."
+    },
+    {
+     "h": "Che cosa contiene il certificato medico",
+     "p": "Il certificato medico indica inizio, durata presumibile e grado dell'incapacità al lavoro nonché se si tratta di malattia o infortunio. La diagnosi non ci va. Il datore di lavoro può trattare solo i dati di cui ha bisogno per il rapporto di lavoro; i certificati medici vanno quindi conservati in modo confidenziale e separati dal resto del dossier del personale."
+    },
+    {
+     "h": "Se ci sono dubbi",
+     "p": "Un certificato medico è un mezzo di prova importante, ma non inconfutabile. Dubbi possono sorgere per esempio se il certificato è fortemente retrodatato, si basa solo sulle indicazioni della paziente, è rilasciato subito dopo un licenziamento o se il comportamento della persona non corrisponde all'incapacità al lavoro attestata. Allora il datore di lavoro può chiedere una visita da parte di un medico di fiducia a proprie spese. Se la persona rifiuta senza un valido motivo, ciò può andare a suo sfavore per la continuazione del pagamento del salario."
+    }
+   ],
+   "checklist": [
+    "Stabilire la regola per iscritto nel contratto di lavoro o nel regolamento del personale.",
+    "Applicare la regola allo stesso modo per tutti e motivare le eccezioni.",
+    "Regolare separatamente l'obbligo di notifica: annunciare l'assenza immediatamente, al più tardi all'inizio del lavoro.",
+    "Inserire una riserva per le visite dal medico di fiducia.",
+    "Conservare i certificati medici in modo confidenziale e separato."
+   ],
+   "fehler": [
+    "Chiedere una diagnosi o informarsi presso il medico.",
+    "Chiedere un certificato dal primo giorno senza che ciò sia regolato o annunciato.",
+    "Ignorare semplicemente un certificato dubbio invece di ricorrere a un medico di fiducia."
+   ],
+   "_src": "8d558775f00a"
+  }
+ }
+}
