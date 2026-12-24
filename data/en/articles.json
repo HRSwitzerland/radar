@@ -2650,6 +2650,118 @@
     }
    ],
    "_src": "86283b929c85"
+  },
+  "arbeitslosenquote-november-2026": {
+   "title": "Unemployment rate November 2026: up to 3.1 percent, but the trend is not turning",
+   "seo_title": "Unemployment rate November 2026: 3.1 percent",
+   "teaser": "At the end of November around 144,000 people were registered as unemployed with the RAV (regional employment centres), and the rate rose to 3.1 percent for the first time since June. Why this is mainly seasonal and what HR can take from it for recruitment and workforce planning.",
+   "summary": "The unemployment rate rose from 3.0 to 3.1 percent in November 2026, with 144,040 people registered as unemployed with the RAV. Seasonally adjusted, however, the number fell for the second month in a row, and the gap to the previous year is narrowing. The RAV recorded 39,089 vacancies, almost 63 percent of them in occupations subject to the vacancy reporting obligation. For HR this means: outside shortage occupations the candidate market remains favourable, and with the 2027 list the vacancy reporting obligation becomes even more important.",
+   "takeaways": [
+    "Outside shortage occupations the candidate market is favourable. Expect more applications per ad and plan capacity for pre-selection and quick feedback.",
+    "From 1 January 2027 the new list of occupations subject to the reporting obligation applies, newly including retail sales staff. Check vacancies against the list before advertising and report them to the RAV; allow for the five-working-day information period.",
+    "Fill junior and trainee positions now: the supply of young university graduates is large, and building up young talent pays off in the next upswing.",
+    "Do not overrate the seasonal rise: for workforce planning, seasonally adjusted figures and the year-on-year comparison are a better basis."
+   ],
+   "sections": [
+    {
+     "h": "The November figures",
+     "p": "According to figures published by SECO on Monday, 144,040 people were registered as unemployed with the regional employment centres (RAV) at the end of November, 3,025 more than at the end of October. The rate thus rose to 3.1 percent, after standing at 3.0 percent from July to October. Compared with November 2025, the increase is 5,180 people or 3.7 percent. The number of jobseekers, which also includes people in interim earnings or programmes, rose to 235,963; the jobseeker rate reached 5.0 percent. Among 50- to 64-year-olds, 39,790 people were unemployed (rate 2.7 percent), and among 15- to 24-year-olds 13,618 (rate 3.1 percent, slightly lower than in October)."
+    },
+    {
+     "h": "Mainly a winter effect",
+     "p": "According to media reports on the SECO publication, the rise is primarily seasonal: every year in late autumn jobs disappear, for example in construction and seasonal businesses. The seasonally adjusted figures are more meaningful. They show 144,691 unemployed, 1,215 fewer than in October, with an unchanged rate of 3.1 percent. The adjusted figure has thus fallen for the second month in a row. The gap to the previous year is also shrinking steadily: in September unemployment was still 5.4 percent above the previous year, in October 4.3 percent and now 3.7 percent. Short-time work, which SECO reports with a three-month delay, remained low in August, with 6,956 people affected in 502 business units."
+    },
+    {
+     "h": "Vacancies and the reporting obligation",
+     "p": "In November, 39,089 vacancies were reported to the RAV, 3.4 percent fewer than in October but 6,419 more than a year earlier. Of these, 24,553, or almost 63 percent, were in occupations subject to the vacancy reporting obligation, which applies to occupations with an unemployment rate of at least 5 percent. Part of the year-on-year increase is therefore likely to be due to the reporting obligation rather than just higher demand. Private platforms paint a different picture: JobCloud reported around 20 percent fewer active ads in the third quarter than a year earlier, and at the same time significantly more applications per ad. According to the same analysis, only 4 of 32 occupational groups still have a pronounced skills shortage, mainly in nursing and the trades."
+    },
+    {
+     "h": "More young graduates at the RAV",
+     "p": "A development that particularly concerns HR emerges from a survey by nau.ch of cantonal labour offices: in Zurich, Lucerne, Bern, Solothurn and St. Gallen, more young people with university degrees are registering with the RAV than in previous years; the Zurich Office for Employment speaks of a disproportionate increase over the last two years. The offices cite many companies' cautious hiring and the changes brought about by AI, which particularly affect entry-level jobs. For employers this means: the candidate pool for junior and trainee positions is currently large. Those who build up young talent now can choose from a wide field and secure staff for the next upswing."
+    }
+   ],
+   "_src": "33be4a9da841"
+  },
+  "bonus-gratifikation-lohn-bger-praxis": {
+   "title": "Bonus and gratuity: when a discretionary bonus becomes salary that is owed",
+   "seo_title": "Bonus and gratuity: when the bonus becomes salary",
+   "teaser": "In December bonuses are set, cut or cancelled. Whether that is permitted depends on whether the bonus is legally a gratuity or salary. Federal Supreme Court case law draws the line more tightly than many bonus regulations assume.",
+   "summary": "A bonus is only a discretionary gratuity (Art. 322d CO) if the employer has genuine discretion over whether to pay it or how much, and the bonus remains ancillary to the fixed salary. If it is fixed in advance, paid regularly without reservation or too high in relation to low and medium salaries, it counts wholly or partly as salary. Salary cannot be made conditional on the employment not having been terminated; the Federal Supreme Court confirmed this in 2025 for a firmly promised retention bonus (4A_506/2023). For very high incomes from five times the median wage, on the other hand, a discretionary bonus always remains a gratuity.",
+   "takeaways": [
+    "Check every bonus model by its substance, not its label. A fixed formula with no leeway turns a «discretionary» bonus into salary.",
+    "Cut-off clauses («only if employment has not been terminated») only work for genuine gratuities. For firmly promised amounts, including sign-on and retention bonuses, a pro rata payment obligation may arise (FSC 4A_506/2023).",
+    "Set out the discretion reservation in the contract or regulations and actually apply it in weak years so that it does not become an empty phrase.",
+    "For low and medium salaries, watch the ratio of bonus to fixed salary. From five times the median wage (according to an expert analysis of the 2024 Swiss Earnings Structure Survey, around CHF 403,000 a year), this test no longer applies.",
+    "No bonus cuts for the first eight weeks after giving birth or because of holiday taken; justify and document cuts for other absences objectively.",
+    "Set target agreements in good time and assess them at year end; missing targets can be expensive."
+   ],
+   "sections": [
+    {
+     "h": "Starting point: bonus season with potential for conflict",
+     "p": "At year end, many companies decide on variable pay. According to the Federal Statistical Office's 2024 Swiss Earnings Structure Survey, around a third of employees (32.6 percent) received a bonus, on average just under CHF 12,000 a year. At the same time, the 2027 pay rounds are rather restrained (see our articles on pay trends). If the bonus budget is cut or someone leaves the company before the payment date, the question quickly arises: is the bonus owed or at the employer's discretion? The answer does not depend on the label in the contract but on the legal classification. «Bonus» is not a statutory term; the Code of Obligations only knows salary (Art. 322 CO), a share in business results (Art. 322a CO) and the gratuity (Art. 322d CO)."
+    },
+    {
+     "h": "Legal position: salary or gratuity",
+     "p": "A gratuity is a special payment that the employer makes in addition to salary on certain occasions, such as Christmas or the end of the financial year. There is only an entitlement if it has been agreed; if employment ends before the occasion, a pro rata amount is only due if that too has been agreed (Art. 322d paras. 1 and 2 CO). Discretion is decisive for the distinction: if the amount is fixed in advance or can be calculated according to objective criteria such as revenue, profit or target achievement, leaving the employer no leeway, it is variable salary. If, on the other hand, the employer reserves the right to decide on payment or at least on the amount at its own discretion, it is in principle a gratuity. According to more recent case law, discretion over the amount is enough if it does not depend solely on business results (FSC 4A_364/2024). The 13th month's salary, by contrast, is as a rule salary firmly agreed in the contract and not a bonus."
+    },
+    {
+     "h": "Federal Supreme Court case law: ancillary nature and very high incomes",
+     "p": "According to case law, even a genuine gratuity may only play a subordinate role alongside salary; it must remain ancillary. If a bonus is paid regularly and reaches or exceeds the fixed salary, it becomes at least partly salary (BGE 142 III 381). With low incomes, even a relatively small bonus can be of a salary nature, with medium and higher incomes only exceptionally. The Federal Supreme Court has deliberately not set a fixed percentage limit. It is different for very high incomes: if income from the employment reaches at least five times the median wage in the private sector, the ancillary test no longer applies and a discretionary bonus remains a gratuity (BGE 141 III 407; BGE 142 III 381). What counts is the income actually received, as a rule over a year, not its allocation to a financial year. On the basis of the 2024 Swiss Earnings Structure Survey, according to an expert analysis, this threshold is around CHF 403,000 gross a year (previously, based on the 2022 survey, around CHF 391,000)."
+    },
+    {
+     "h": "Discretion reservation and payment over many years",
+     "p": "If a gratuity is paid without reservation for several years in a row, an entitlement can arise in good faith; according to case law, three payments without reservation may be enough (BGE 129 III 276). An express discretion reservation in the employment contract or regulations generally prevents this, even if it is not repeated with every payment (FSC 4A_280/2020). However, the reservation loses its effect if it becomes an empty phrase because the employer has never invoked it over a very long period even though there would have been reason to, for example in poor financial years. How many years this takes depends on the individual case; the courts have decided differently depending on the circumstances. In addition, a gratuity paid in exactly the same amount for years, for example always one month's salary, comes close to being a fixed salary component."
+    },
+    {
+     "h": "Departure, notice and retention bonuses",
+     "p": "For gratuities, the employer may make payment conditional on the employment still existing or not having been terminated on the cut-off date. For salary this is not permitted: salary for work performed cannot subsequently lapse because someone resigns or is dismissed. Judgment 4A_506/2023 of 19 February 2025 concerned a sign-on bonus of CHF 700,000 in three tranches, firmly promised in the employment contract as to amount and due date. The employer gave notice before the second tranche fell due and relied on the condition of continuing employment. The Federal Supreme Court classified the amount as salary and the condition as void. The employee did not, however, receive the full tranche, but the share for the time worked up to departure. The judgment is controversial in legal writing, but the practical message is clear: anyone who wants to retain staff with a bonus must build in genuine discretion or accept having to pay pro rata."
+    },
+    {
+     "h": "Cuts for absence, maternity and performance",
+     "p": "Longer absences affect performance and may in principle be taken into account for a discretionary gratuity. The Gender Equality Act sets limits. In judgment 4A_597/2023 of 15 May 2024, the Federal Supreme Court considered a bonus cut for the period from the 9th to the 16th week after childbirth to be permissible, because the employee was voluntarily not working during that time. The cut for the first eight weeks, during which there is a statutory ban on employment (Art. 35a para. 3 ArG), had already been found discriminatory by the lower court; that part was no longer in dispute before the Federal Supreme Court. A cut for holiday taken also did not stand. Regardless of this, the employer must exercise its discretion objectively: arbitrary or discriminatory cuts remain open to challenge, even for a gratuity."
+    },
+    {
+     "h": "Typical mistakes in bonus regulations",
+     "p": "Contract, regulations and actual practice often contradict each other. A regulation calls the bonus «discretionary» but calculates it with a fixed formula based on target achievement and fixed salary, with no leeway for management: in that case, despite the label, it is salary. A second mistake is target agreements that are never set or never assessed; depending on the arrangement, the employer risks a court awarding the full target bonus. Third, the ancillary test is overlooked: for mid-range salaries, a bonus of 40 or 50 percent of fixed salary may already count partly as salary. Fourth, cut-off clauses are applied indiscriminately to fixed bonus components. Finally, there is often no documentation of the criteria by which discretion was exercised, which makes allegations of discrimination and unequal treatment hard to refute."
+    },
+    {
+     "h": "How to proceed: review the bonus system in five steps",
+     "p": "First, gather all the documents: employment contracts, bonus regulations, target agreements, communications to employees and the payment history of recent years. Second, record for each bonus component whether it is determined in advance or calculable, or whether there is genuine discretion, both as to whether and how much. Third, check the ratio of bonus to fixed salary at each job level, especially for low and medium salaries, and note who is above five times the median wage. Fourth, use reservations and cut-off clauses only where there is actually a gratuity, and actually apply the reservation in years with weak results. Fifth, document decisions and reasons for cuts transparently and review absences due to maternity separately. Changes to existing entitlements only apply to the future and, depending on the situation, require employees' consent or a notice of termination with an offer of changed terms; in individual cases a legal review is advisable."
+    }
+   ],
+   "_src": "a0364d9a5696"
+  },
+  "kuendigungsschutz-arbeitnehmervertreter-massnahme-14-nationalrat": {
+   "title": "Dismissal protection for employee representatives: National Council decides on measure 14 in the EU package",
+   "seo_title": "Dismissal protection for representatives: National Council decides",
+   "teaser": "On 7 December the National Council voted 120 to 70 to take up the package of agreements with the EU; the detailed debate ran into the following week. Particularly relevant for HR remains the controversial measure 14: a new procedure before any dismissal of employee representatives, with up to ten months' pay in compensation for errors.",
+   "summary": "On 7 December 2026 the National Council decided by 120 votes to 70 with 5 abstentions to take up the Switzerland-EU package; five further session days in the same and the following week are planned for the detailed debate, including the domestic wage protection measures. Measure 14 would require businesses with 50 or more employees to hold a consultation procedure before dismissing an elected employee representative; procedural errors would make the dismissal unfair, with compensation of four to ten months' pay. The Council of States has approved it, the National Council's economic affairs committee wants to delete the measure and its foreign affairs committee wants to keep it. Nothing is in force yet; the matter is likely to keep Parliament busy until 2027.",
+   "takeaways": [
+    "Nothing changes yet. Anyone dismissing a member of a staff committee today must still be able to show a justified reason (Art. 336 para. 2 let. b CO).",
+    "Keep an up-to-date list of all elected employee representatives, including pension fund trustees; if measure 14 were adopted, this would be the basis for identifying protected persons before any dismissal.",
+    "Document reasons for dismissal, meetings held and alternatives considered already now. This helps under current law in proving a justified reason and would be mandatory under the new procedure.",
+    "For restructurings extending beyond 2027, follow the outcome of the debate; the procedure would delay dismissals of employee representatives by up to two months."
+   ],
+   "sections": [
+    {
+     "h": "Where the debate stands",
+     "p": "On 13 March 2026, the Federal Council submitted the package on stabilising and developing Switzerland-EU relations to Parliament. It includes 14 domestic wage protection measures. The first 13 mainly concern posted workers and enforcement, such as notification procedures, deposits, documentation obligations, sanctions and the liability of primary contractors; they are based on an understanding between the social partners and the cantons with the involvement of the federal government. Measure 14, enhanced dismissal protection for employee representatives, was proposed additionally by the Federal Council; there is no consensus on it among the social partners. The National Council began its deliberations on 7 December and, after an entry debate of around six hours, voted to take up the package by 120 votes to 70 with 5 abstentions; the SVP group had moved not to take it up. Five further session days are planned this week and next for the detailed debate. The National Council has therefore not yet decided on measure 14."
+    },
+    {
+     "h": "What measure 14 provides",
+     "p": "Businesses with at least 50 employees would be covered. Protected would be employee representatives elected under the Participation Act, such as staff committees, representatives elected ad hoc for mass redundancies, representatives on joint pension bodies and members of national sector boards under a CLA declared generally binding. If the employer wants to dismiss such a person, it must first announce the dismissal with reasons. The person concerned can request a consultation in which both sides examine alternatives in good faith, such as a comparable other position; there is no obligation actually to avoid the dismissal. Notice may only be given after the procedure has been completed, generally within two months at most.",
+     "p2": "Anyone who breaches the procedure dismisses unfairly, even if the dismissal would be objectively justified. The dismissal would, however, remain valid: the nullity originally discussed was dropped after the consultation. Compensation would be at least four and at most ten months' pay, instead of a maximum of six as today; minor errors could be corrected. Collective labour agreements could deviate if they offer equivalent protection."
+    },
+    {
+     "h": "Council of States in favour, National Council committees divided",
+     "p": "The Council of States approved the measure in the autumn session on 30 September 2026 by 26 votes to 19. Supporters point out that the compromise is finely balanced and that reopening it could jeopardise the whole package; only a small proportion of businesses would be affected. Opponents from small business and industry consider the measure unrelated, because it has nothing to do with the EU agreements and restricts the flexible labour market. The National Council's economic affairs committee (WAK-N) proposes by 14 votes to 11 to delete measure 14 and wants to follow the Council of States on the other points. The foreign affairs committee (APK-N), by contrast, supports the entire compromise including measure 14. If the National Council deviates, the matter goes back to the Council of States; resolution of the differences is not expected until 2027, and a popular vote probably in 2028."
+    },
+    {
+     "h": "What already applies today",
+     "p": "Under current law, the dismissal of an elected employee representative is already unfair if the employer cannot prove a justified reason (Art. 336 para. 2 let. b CO). The burden of proof therefore lies with the employer, although according to the Federal Supreme Court economic reasons may suffice. Compensation is capped at six months' pay, and the dismissal remains valid. Measure 14 would not replace this protection but supplement it with a formalised procedure. In restructurings, the consultation procedure for mass redundancies (Art. 335f CO) would also continue to apply."
+    }
+   ],
+   "_src": "8756492068b0"
   }
  },
  "termine": {
