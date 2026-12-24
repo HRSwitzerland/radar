@@ -4432,6 +4432,151 @@
     }
    ],
    "_src": "6caf608ff58e"
+  },
+  "unfall-uvg": {
+   "title": "Accidents and the UVG: insurance, daily allowance and continued pay",
+   "seo_title": "Workplace accidents in Switzerland: UVG and pay",
+   "description": "Who is insured against accidents, what distinguishes occupational from non-occupational accidents, from when daily allowance is paid and what the employer pays in the first few days.",
+   "intro": "All employees in Switzerland are compulsorily insured against accidents. For HR, the same questions arise with every accident: is it an occupational or non-occupational accident, who pays for the first few days, and what applies after the employee leaves?",
+   "sections": [
+    {
+     "h": "Who is insured",
+     "p": "All employees working in Switzerland are insured against occupational accidents and occupational diseases. They are insured against non-occupational accidents, i.e. accidents in their free time, if they work at least eight hours a week for the same employer. For part-time workloads below that, accidents on the way to work count as occupational accidents. The employer pays the premiums for occupational accidents, and may deduct those for non-occupational accidents from employees."
+    },
+    {
+     "h": "Daily allowance and the first few days",
+     "p": "The accident insurer pays a daily allowance of 80 percent of insured earnings from the third day after the day of the accident, up to the statutory maximum. For the day of the accident and the following two days, the employer must pay 80 percent of salary (Art. 324b CO). If the employment contract provides for higher continued pay, for example 100 percent, the employer pays the difference."
+    },
+    {
+     "h": "Reporting and cooperation",
+     "p": "Accidents must be reported to the accident insurer without delay, usually electronically. The employer records the accident, the incapacity for work and the salary. Late reporting can lead to reduced benefits. For longer absences, early contact with the insurer and, if necessary, with disability insurance for early detection and reintegration is worthwhile."
+    },
+    {
+     "h": "After leaving",
+     "p": "Cover ends 31 days after the day on which entitlement to at least half of the salary ends (Art. 3 UVG). Anyone who does not start a new job after that can extend cover for up to six months with extended cover by agreement (Abredeversicherung). HR should point this out to employees who are leaving, including those taking unpaid leave."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Who pays for the first two days after an accident?",
+     "a": "The employer pays 80 percent of salary for the day of the accident and the following two days. From the third day after the day of the accident, the accident insurer pays the daily allowance."
+    },
+    {
+     "q": "From what workload are you insured in your free time?",
+     "a": "From at least eight hours a week with the same employer. Below that, only occupational accidents and accidents on the way to work are covered."
+    },
+    {
+     "q": "What is extended cover by agreement (Abredeversicherung)?",
+     "a": "A voluntary extension of non-occupational accident insurance for up to six months after cover ends, for example when changing jobs with a break in between or taking unpaid leave."
+    }
+   ],
+   "_src": "509a36c1aeb3"
+  },
+  "unterschied-leiter-hr-mas-hrm": {
+   "title": "Head of HR with advanced federal diploma or MAS in HRM: which suits an HR leadership role?",
+   "short": "Head of HR (federal diploma) vs. MAS HRM",
+   "seo_title": "Head of HR federal diploma or MAS HRM: the comparison",
+   "description": "Higher professional examination Head of Human Resources or MAS in Human Resource Management: admission, duration, costs, federal subsidies, focus and recognition compared.",
+   "intro": "Anyone who wants to lead an HR department often faces the same question: the advanced federal diploma as Head of Human Resources, or a MAS in Human Resource Management at a university of applied sciences? Both qualifications are aimed at HR leadership roles, but they differ in admission, costs, examination and focus. The federal diploma (Fachausweis) and the advanced federal diploma, on the other hand, build on each other and are not alternatives. As at December 2026, information without guarantee.",
+   "sections": [
+    {
+     "h": "Which route suits you?",
+     "p": "The advanced federal diploma is the obvious choice for HR specialists with a federal diploma who want to move into leadership: the qualification is widely known, examined uniformly throughout Switzerland, and the federal government pays half of the course costs. The MAS is particularly suitable for people with a university degree, career changers from other fields and anyone who wants to deepen a particular focus or add an MBA later. Those who already have an advanced federal diploma can take individual CAS programmes for targeted training, for example in employment law or HR analytics."
+    },
+    {
+     "h": "And the federal diploma?",
+     "p": "The professional examination HR Specialist with federal diploma (Professional Bachelor) is not an alternative to the advanced diploma, but the level before it. It qualifies people for operational and specialist HR tasks, for example as an HR generalist or HR business partner, and is usually a prerequisite for the higher professional examination. All levels, schools and costs are on the HR training page."
+    },
+    {
+     "h": "Further reading",
+     "items": [
+      {
+       "t": "HR training: all qualifications, schools and costs",
+       "u": "../weiterbildung.html"
+      },
+      {
+       "t": "HR training and study",
+       "u": "../ausbildung.html"
+      },
+      {
+       "t": "All differences at a glance",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Head of HR with advanced federal diploma",
+     "MAS in Human Resource Management"
+    ],
+    "rows": [
+     [
+      "Type of qualification",
+      "Higher professional examination in higher vocational education; since 1 October 2026 with the title suffix «Professional Master»",
+      "Continuing education at a higher education institution (Master of Advanced Studies), at least 60 ECTS; not a consecutive master's degree"
+     ],
+     [
+      "Examination",
+      "Federal examination by HRSE, the same for all candidates regardless of school",
+      "Assessments and master's thesis set by the respective institution"
+     ],
+     [
+      "Admission",
+      "usually a federal diploma in HR and several years' experience; with a university degree, e.g. at least 6 years' work experience including 4 years of qualified HR practice",
+      "university degree or admission «sur dossier», for example with a federal diploma; usually HR experience (e.g. FHNW: 2–3 years)"
+     ],
+     [
+      "Duration",
+      "preparation over several semesters, part-time",
+      "2–3 years part-time, usually several CAS plus a master's thesis"
+     ],
+     [
+      "Costs",
+      "course depending on the school, e.g. NBW CHF 6,480 per semester, plus examination fee",
+      "around CHF 27,000–34,000 (e.g. ZHAW from CHF 27,280, FHNW CHF 30,500, HWZ CHF 33,550)"
+     ],
+     [
+      "Federal subsidy",
+      "50 percent of course fees, up to CHF 10,500, if the examination is taken",
+      "none"
+     ],
+     [
+      "Focus",
+      "Occupational profile of HR leadership: HR strategy, organisation, leadership, HR policy",
+      "varies by institution, e.g. psychological focus (ZHAW IAP) or leadership (HWZ); academically grounded"
+     ],
+     [
+      "Typical target role",
+      "Head of HR in an SME or HR responsibility for part of a large company",
+      "Head of HR, senior HR business partner, HR consulting, projects and organisational development"
+     ],
+     [
+      "Next steps",
+      "Admission to CAS/MAS «sur dossier» possible; many institutions accept higher vocational qualifications",
+      "e.g. MBA or EMBA; the FHNW MAS HRM gives easier access to its MBA"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Is the advanced federal diploma equivalent to a MAS?",
+     "a": "The qualifications belong to different education systems: the diploma to higher vocational education, the MAS to continuing education at higher education institutions. Both are aimed at HR leadership roles. Since 1 October 2026 the diploma carries the title suffix «Professional Master», but it is not a university master's degree; nor is the MAS a consecutive master's degree."
+    },
+    {
+     "q": "Can you take the Head of HR diploma directly without the federal diploma?",
+     "a": "With a university degree, there is a separate admission route; it then requires, for example, several years of work experience, including several years of qualified HR practice. The HRSE examination regulations are decisive."
+    },
+    {
+     "q": "Can you do a MAS with an advanced federal diploma?",
+     "a": "Often, yes. Many universities of applied sciences admit people with higher vocational qualifications (federal diploma, advanced federal diploma or college of higher education diploma) to CAS and MAS programmes even without a university degree, sometimes after an admission interview."
+    },
+    {
+     "q": "Which option is cheaper?",
+     "a": "Usually the advanced federal diploma: course costs are lower and the federal government pays half, up to CHF 10,500. For a MAS, expect around CHF 27,000 to 34,000 with no federal subsidy; however, many employers contribute to the costs."
+    }
+   ],
+   "_src": "9ff835431a80"
   }
  }
 }

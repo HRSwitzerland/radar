@@ -4432,6 +4432,151 @@
     }
    ],
    "_src": "6caf608ff58e"
+  },
+  "unfall-uvg": {
+   "title": "Infortunio e LAINF: assicurazione, indennità giornaliera e continuazione del salario",
+   "seo_title": "Infortunio sul lavoro Svizzera: LAINF e salario",
+   "description": "Chi è assicurato contro gli infortuni, che cosa distingue l'infortunio professionale da quello non professionale, da quando viene versata l'indennità giornaliera e che cosa paga il datore di lavoro nei primi giorni.",
+   "intro": "Tutti i lavoratori in Svizzera sono assicurati obbligatoriamente contro gli infortuni. Per l'HR a ogni infortunio si pongono le stesse domande: è un infortunio professionale o non professionale, chi paga i primi giorni e che cosa vale dopo l'uscita?",
+   "sections": [
+    {
+     "h": "Chi è assicurato",
+     "p": "Tutti i lavoratori occupati in Svizzera sono assicurati contro gli infortuni professionali e le malattie professionali. Contro gli infortuni non professionali, cioè gli infortuni nel tempo libero, sono assicurati se lavorano presso lo stesso datore di lavoro almeno otto ore alla settimana. Con gradi d'occupazione inferiori, gli infortuni sul tragitto casa-lavoro sono considerati infortuni professionali. I premi per gli infortuni professionali sono a carico del datore di lavoro, quelli per gli infortuni non professionali può dedurli ai lavoratori."
+    },
+    {
+     "h": "Indennità giornaliera e primi giorni",
+     "p": "L'assicuratore contro gli infortuni paga dal terzo giorno dopo quello dell'infortunio un'indennità giornaliera dell'80 per cento del guadagno assicurato, fino all'importo massimo legale. Per il giorno dell'infortunio e i due giorni successivi il datore di lavoro deve pagare l'80 per cento del salario (art. 324b CO). Se il contratto di lavoro prevede una continuazione del pagamento del salario più elevata, per esempio il 100 per cento, il datore di lavoro paga la differenza."
+    },
+    {
+     "h": "Notifica e collaborazione",
+     "p": "Gli infortuni vanno notificati senza indugio all'assicuratore contro gli infortuni, per lo più in forma elettronica. Il datore di lavoro registra l'infortunio, l'incapacità al lavoro e il salario. Notifiche tardive possono portare a riduzioni delle prestazioni. In caso di assenze prolungate conviene un contatto tempestivo con l'assicuratore e, se necessario, con l'AI per il rilevamento tempestivo e la reintegrazione."
+    },
+    {
+     "h": "Dopo l'uscita",
+     "p": "L'assicurazione termina 31 giorni dopo il giorno in cui cessa il diritto ad almeno metà del salario (art. 3 LAINF). Chi in seguito non inizia un nuovo impiego può prolungare la copertura fino a sei mesi con un'assicurazione su accordo. L'HR dovrebbe segnalarlo ai collaboratori in uscita, anche in caso di congedo non pagato."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Chi paga i primi due giorni dopo un infortunio?",
+     "a": "Il datore di lavoro paga per il giorno dell'infortunio e i due giorni successivi l'80 per cento del salario. Dal terzo giorno dopo quello dell'infortunio l'assicuratore contro gli infortuni paga l'indennità giornaliera."
+    },
+    {
+     "q": "Da quale grado d'occupazione si è assicurati nel tempo libero?",
+     "a": "Da almeno otto ore alla settimana presso lo stesso datore di lavoro. Al di sotto sono coperti solo gli infortuni professionali e gli infortuni sul tragitto casa-lavoro."
+    },
+    {
+     "q": "Che cos'è un'assicurazione su accordo?",
+     "a": "Un prolungamento facoltativo dell'assicurazione contro gli infortuni non professionali fino a sei mesi dopo la fine della copertura, per esempio in caso di cambio d'impiego con una pausa o di congedo non pagato."
+    }
+   ],
+   "_src": "509a36c1aeb3"
+  },
+  "unterschied-leiter-hr-mas-hrm": {
+   "title": "Responsabile HR con diploma federale o MAS in HRM: che cosa è adatto per la direzione HR?",
+   "short": "Responsabile HR (diploma federale) vs. MAS HRM",
+   "seo_title": "Responsabile HR diploma federale o MAS HRM: il confronto",
+   "description": "Esame professionale superiore di responsabile delle risorse umane o MAS in Human Resource Management: ammissione, durata, costi, contributi federali, orientamento e riconoscimento a confronto.",
+   "intro": "Chi vuole dirigere un reparto HR si trova spesso di fronte alla stessa domanda: il diploma federale di responsabile delle risorse umane o un MAS in Human Resource Management presso una scuola universitaria professionale? Entrambi i titoli puntano a funzioni dirigenziali nell'HR, ma differiscono per ammissione, costi, esame e orientamento. Attestato professionale e diploma si basano invece l'uno sull'altro e non sono alternative. Stato dicembre 2026, indicazioni senza garanzia.",
+   "sections": [
+    {
+     "h": "Quale via è adatta?",
+     "p": "Il diploma federale è la scelta naturale per gli specialisti HR con attestato professionale che vogliono passare alla direzione: il titolo è ampiamente conosciuto, esaminato in modo uniforme in tutta la Svizzera e la Confederazione sopporta la metà dei costi del corso. Il MAS è adatto in particolare a persone con titolo universitario, a chi proviene da altri ambiti e a tutti coloro che vogliono approfondire un determinato indirizzo o aggiungere in seguito un MBA. Chi ha già un diploma federale può formarsi in modo mirato con singoli CAS, per esempio in diritto del lavoro o in HR analytics."
+    },
+    {
+     "h": "E l'attestato professionale?",
+     "p": "L'esame di professione di specialista HR con attestato professionale federale (Professional Bachelor) non è un'alternativa al diploma, ma il livello precedente. Qualifica per compiti HR operativi e specialistici, per esempio come HR generalist o HR business partner, ed è di regola presupposto per l'esame professionale superiore. Tutti i livelli, le scuole e i costi si trovano nella pagina Formazione continua HR."
+    },
+    {
+     "h": "Per approfondire",
+     "items": [
+      {
+       "t": "Formazione continua HR: tutti i titoli, le scuole e i costi",
+       "u": "../weiterbildung.html"
+      },
+      {
+       "t": "Formazione e studi HR",
+       "u": "../ausbildung.html"
+      },
+      {
+       "t": "Tutte le differenze in sintesi",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Responsabile HR con diploma federale",
+     "MAS in Human Resource Management"
+    ],
+    "rows": [
+     [
+      "Tipo di titolo",
+      "Esame professionale superiore della formazione professionale superiore; dal 1° ottobre 2026 con la denominazione aggiuntiva «Professional Master»",
+      "Formazione continua di una scuola universitaria (Master of Advanced Studies), almeno 60 ECTS; non un master consecutivo"
+     ],
+     [
+      "Esame",
+      "esame federale di HRSE, uguale per tutti i candidati, indipendentemente dalla scuola",
+      "prove di competenza e tesi di master della rispettiva scuola universitaria"
+     ],
+     [
+      "Ammissione",
+      "di regola attestato professionale nell'HR e pratica pluriennale; con titolo universitario p.es. almeno 6 anni di esperienza professionale, di cui 4 anni di pratica HR qualificata",
+      "titolo universitario o ammissione «sur dossier», per esempio con attestato professionale federale; per lo più pratica HR (p.es. FHNW: 2–3 anni)"
+     ],
+     [
+      "Durata",
+      "preparazione di più semestri parallelamente all'attività professionale",
+      "2–3 anni parallelamente all'attività professionale, per lo più da più CAS più tesi di master"
+     ],
+     [
+      "Costi",
+      "corso a seconda della scuola, p.es. NBW CHF 6'480 per semestre, più tassa d'esame",
+      "circa CHF 27'000–34'000 (p.es. ZHAW da CHF 27'280, FHNW CHF 30'500, HWZ CHF 33'550)"
+     ],
+     [
+      "Contributo federale",
+      "50 per cento delle tasse del corso, al massimo CHF 10'500, se l'esame viene sostenuto",
+      "nessuno"
+     ],
+     [
+      "Orientamento",
+      "Profilo professionale della direzione HR: strategia HR, organizzazione, conduzione, politica del personale",
+      "diverso a seconda della scuola, p.es. indirizzo psicologico (ZHAW IAP) o leadership (HWZ); fondato scientificamente"
+     ],
+     [
+      "Funzione obiettivo tipica",
+      "direzione HR in una PMI o responsabilità HR per un settore di una grande azienda",
+      "direzione HR, HR business partner a livello di quadri, consulenza HR, progetti e sviluppo organizzativo"
+     ],
+     [
+      "Prosecuzione",
+      "ammissione a CAS/MAS «sur dossier» possibile; molte scuole universitarie ammettono titoli della formazione professionale superiore",
+      "p.es. MBA o EMBA; con il MAS HRM della FHNW valgono condizioni agevolate per il suo MBA"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Il diploma federale è equivalente a un MAS?",
+     "a": "I titoli appartengono a sistemi formativi diversi: il diploma alla formazione professionale superiore, il MAS alla formazione continua universitaria. Entrambi puntano a funzioni dirigenziali nell'HR. Dal 1° ottobre 2026 il diploma porta la denominazione aggiuntiva «Professional Master», ma non è un master universitario; anche il MAS non è un master consecutivo."
+    },
+    {
+     "q": "Si può fare direttamente il diploma di responsabile HR senza attestato professionale?",
+     "a": "Con un titolo universitario esiste una via d'ammissione propria; si chiede allora per esempio un'esperienza professionale pluriennale, di cui più anni di pratica HR qualificata. Determinante è il regolamento d'esame di HRSE."
+    },
+    {
+     "q": "Con un diploma federale si può fare un MAS?",
+     "a": "Spesso sì. Molte scuole universitarie professionali ammettono a CAS e MAS persone con un titolo della formazione professionale superiore (attestato professionale federale, diploma federale o diploma SSS) anche senza titolo universitario, in parte con un colloquio d'ammissione."
+    },
+    {
+     "q": "Quale variante è più conveniente?",
+     "a": "Di regola il diploma federale: i costi del corso sono più bassi e la Confederazione ne assume la metà, al massimo CHF 10'500. Per un MAS devi calcolare circa da CHF 27'000 a 34'000 senza contributo federale; molti datori di lavoro partecipano però ai costi."
+    }
+   ],
+   "_src": "9ff835431a80"
   }
  }
 }
