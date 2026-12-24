@@ -1624,6 +1624,162 @@
     }
    ],
    "_src": "5052eb3ecb57"
+  },
+  "arbeitszeiterfassung": {
+   "title": "Working time recording: obligation, simplified recording and waiver",
+   "seo_title": "Working time recording in Switzerland: obligation and exceptions",
+   "description": "Which working hours employers must record, when simplified recording is enough and under what conditions recording can be waived entirely (Art. 46 ArG, Arts. 73–73b ArGV 1).",
+   "intro": "In principle, employers must record the working time of all employees covered by the Employment Act. Since 2016 there have been two forms of relief: simplified recording and, under strict conditions, a waiver. The labour inspectorates monitor compliance.",
+   "sections": [
+    {
+     "h": "The normal case",
+     "p": "Employers must keep records showing the information needed to enforce the Employment Act (Art. 46 ArG). This includes in particular the daily and weekly working time actually worked, including compensatory and excess hours, when it was worked and breaks of half an hour or more (Art. 73 ArGV 1). The records must be kept for at least five years. How time is recorded is up to the employer: a time clock, app or spreadsheet is enough, provided the information is complete."
+    },
+    {
+     "h": "Simplified recording",
+     "p": "For employees who can largely set their own working hours, it is enough to record total daily working time; start, end and breaks then do not have to be recorded (Art. 73b ArGV 1). Night and Sunday work, however, must still be recorded with start and end times. This requires an agreement with the employee representatives or, where there are none, with the majority of the employees concerned; in businesses with fewer than 50 employees, an individual agreement is sufficient."
+    },
+    {
+     "h": "Waiver only with a CLA",
+     "p": "Recording can only be waived entirely if a collective labour agreement provides for it and the employees concerned have a high degree of autonomy at work, largely set their own working hours and have a gross annual income including bonuses of more than CHF 120,000 (Art. 73a ArGV 1). Their written consent is also required, which can be withdrawn annually. Without a CLA, a waiver is not permitted, not even for highly paid managers."
+    },
+    {
+     "h": "Who does not need to be recorded",
+     "p": "The Employment Act, and therefore the recording obligation, does not apply to senior executives with far-reaching decision-making powers (Art. 3 let. d ArG). This exception is interpreted narrowly; a title or high salary alone is not enough. Regardless of the Employment Act, the duty of care and health protection must still be observed."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is working time recording mandatory in Switzerland?",
+     "a": "Yes, for all employees covered by the Employment Act. Exceptions include senior executives."
+    },
+    {
+     "q": "When is simplified working time recording sufficient?",
+     "a": "When employees largely decide their own working hours and an agreement to this effect is in place. Total daily working time is then enough."
+    },
+    {
+     "q": "Can time recording be waived entirely?",
+     "a": "Only with a collective labour agreement, a high degree of autonomy over working time, an annual salary above CHF 120,000 and the employees' written consent."
+    }
+   ],
+   "_src": "f3a2b55cd4ce"
+  },
+  "konkurrenzverbot": {
+   "title": "Non-competition clauses in employment contracts: validity and limits",
+   "seo_title": "Non-competition clause in Switzerland: when it applies (Art. 340 CO)",
+   "description": "When a post-contractual non-competition clause is valid, how long and how far it may extend, when it lapses and the consequences of a breach (Arts. 340–340c CO).",
+   "intro": "A non-competition clause is meant to prevent former employees from using their knowledge of customers or business secrets against their former employer. Because it severely restricts economic freedom, the law makes it subject to strict conditions.",
+   "sections": [
+    {
+     "h": "Requirements",
+     "p": "The non-competition clause must be agreed in writing and the employee must have capacity to act (Art. 340 para. 1 CO). It is only valid if the employee's work gave them insight into the customer base or into manufacturing and business secrets, and their use could cause the employer substantial harm (para. 2). Where the customer relationship depends mainly on the employee's personal skills, for example for lawyers, doctors or hairdressers, case law often holds such a clause to be ineffective."
+    },
+    {
+     "h": "Limits as to place, time and subject matter",
+     "p": "The clause must be appropriately limited as to place, time and subject matter so that it does not unreasonably hinder the employee's economic advancement; it may only exceed three years in special circumstances (Art. 340a para. 1 CO). The court can restrict an excessive clause (para. 2). In practice, a clearly defined area, a duration usually of one to two years and a precise description of the prohibited activity make sense."
+    },
+    {
+     "h": "When the clause lapses",
+     "p": "The clause lapses if the employer demonstrably no longer has a substantial interest in it (Art. 340c para. 1 CO). It also lapses if the employer gives notice without the employee having given justified cause, or if the employee gives notice for a justified reason attributable to the employer (para. 2). Particularly in dismissals for economic reasons, the clause therefore often lapses."
+    },
+    {
+     "h": "Consequences of a breach",
+     "p": "Anyone who breaches the clause is liable for damages; if a contractual penalty has been agreed, the person can usually release themselves by paying it (Art. 340b CO). The cessation of the breach, i.e. stopping the competing activity, can only be demanded if this has been expressly agreed in writing and the conduct justifies it (para. 3)."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long may a non-competition clause last?",
+     "a": "At most three years, except in special circumstances. It must also be appropriately limited as to place and subject matter."
+    },
+    {
+     "q": "Does the non-competition clause apply after dismissal by the employer?",
+     "a": "Not if the employer gives notice without justified cause given by the employee. The clause then lapses."
+    },
+    {
+     "q": "Must a non-competition clause be in writing?",
+     "a": "Yes, written form is a condition of validity."
+    }
+   ],
+   "_src": "fdde1ae839a4"
+  },
+  "dreizehnter-monatslohn-bonus": {
+   "title": "13th month's salary, discretionary bonus and bonus",
+   "seo_title": "13th month's salary, discretionary bonus and bonus: entitlement",
+   "description": "When the 13th month's salary is owed, how it is calculated on leaving and how salary, discretionary bonuses (Gratifikation) and bonuses differ legally (Art. 322d CO).",
+   "intro": "A 13th month's salary is common in Switzerland but not required by law. Whether a payment is salary or a voluntary discretionary bonus has major consequences: salary is owed and must be paid pro rata on leaving, while a genuine discretionary bonus is not.",
+   "sections": [
+    {
+     "h": "The 13th month's salary is salary",
+     "p": "There is only an entitlement to a 13th month's salary if it has been agreed in the employment contract or in a collective or standard employment contract. If it has been agreed, it is a fixed component of salary. On joining or leaving during the year, it is owed pro rata, even if the contract says nothing about this. Regular, unconditional payment over several years can also give rise to an entitlement."
+    },
+    {
+     "h": "Discretionary bonus: a special payment at the employer's discretion",
+     "p": "A discretionary bonus (Gratifikation) is a special payment in addition to salary, for example at Christmas or at the end of the financial year (Art. 322d CO). There is only an entitlement if it has been agreed; on leaving, it is only owed pro rata if this has been agreed (para. 2). For a payment to count as a voluntary discretionary bonus, it must be secondary to salary and the employer must be able to decide at least partly freely on whether to pay it or how much. For low and middle incomes, according to the Federal Supreme Court, a relatively high payment may count wholly or partly as salary."
+    },
+    {
+     "h": "Bonus: the contract wording decides",
+     "p": "A bonus calculated according to fixed criteria such as turnover or target achievement is variable salary and is owed as soon as the targets are reached. If, on the other hand, it depends on the employer's discretion, it may be a discretionary bonus. Voluntariness reservations only work if they are meant seriously and the same amount is not paid every year. For very high incomes, the Federal Supreme Court has allowed the employer more freedom."
+    },
+    {
+     "h": "Practical tips",
+     "p": "Clear rules avoid disputes: whether a 13th month's salary is owed, when it is paid and how joining and leaving are calculated. For discretionary bonuses and bonuses, it should be set out in writing whether and to what extent they are discretionary and what applies on termination. The 13th month's salary must be taken into account for continued pay and when calculating social insurance contributions."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is the 13th month's salary mandatory in Switzerland?",
+     "a": "No. It is only owed if it has been agreed, for example in the employment contract or in a CLA."
+    },
+    {
+     "q": "Do I get a pro rata 13th month's salary when I leave?",
+     "a": "Yes, if a 13th month's salary has been agreed, it is owed pro rata for the time worked."
+    },
+    {
+     "q": "What is the difference between a 13th month's salary and a discretionary bonus?",
+     "a": "The 13th month's salary is fixed salary. A discretionary bonus is a special payment that the employer can decide on at least partly freely."
+    }
+   ],
+   "_src": "ada96ae6e296"
+  },
+  "mutterschaft-vaterschaft": {
+   "title": "Maternity and paternity leave",
+   "seo_title": "Maternity and paternity leave in Switzerland",
+   "description": "14 weeks' maternity leave, 2 weeks' leave for the other parent: entitlement, level of compensation (80%, at most CHF 220 a day), protection against dismissal and holidays.",
+   "intro": "Maternity and paternity leave are regulated in the Code of Obligations, while compensation is paid through the loss of earnings compensation scheme (EO). For HR, the issues are deadlines, registration with the compensation fund, protection against dismissal and whether the employer has to pay more than 80 percent.",
+   "sections": [
+    {
+     "h": "Maternity leave",
+     "p": "After giving birth, employees are entitled to maternity leave of at least 14 weeks (Art. 329f CO). Maternity compensation is 80 percent of average earned income before the birth, up to CHF 220 a day, for a maximum of 98 days. Requirements include that the mother was insured under the AHV in the nine months before the birth and was in employment for at least five of those months. If she returns to work earlier, the entitlement ends."
+    },
+    {
+     "h": "Leave for the other parent",
+     "p": "The other parent is entitled to two weeks' leave, which can be taken within six months of the birth in one block or as individual days (Art. 329g CO). Here too, the EO compensates 80 percent of income, up to CHF 220 a day, for a maximum of 14 daily allowances. Employers may not reduce holiday because of this leave."
+    },
+    {
+     "h": "What the employer owes on top",
+     "p": "In principle, EO compensation replaces continued pay under Art. 324a CO (Art. 324b CO). Whether the employer owes the difference up to 80 percent for salaries above the maximum amount is disputed among legal writers. However, many employment contracts, CLAs or staff regulations provide for a higher benefit, such as 100 percent of salary or longer leave; the employer then pays the difference. If a mother is not entitled to EO, continued pay under the Code of Obligations applies."
+    },
+    {
+     "h": "Protection against dismissal and holidays",
+     "p": "During pregnancy and in the 16 weeks after the birth, the employer may not give notice after probation; notice given during this time is void (Art. 336c para. 1 let. c CO). Holiday may not be reduced because of maternity leave (Art. 329b para. 3 CO). Women who have recently given birth may not be employed for eight weeks after the birth (Art. 35a ArG)."
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long is maternity leave in Switzerland?",
+     "a": "At least 14 weeks from the birth. Employment contracts or CLAs may provide for more."
+    },
+    {
+     "q": "How much is maternity compensation?",
+     "a": "80 percent of average earned income before the birth, up to CHF 220 a day."
+    },
+    {
+     "q": "How much paternity leave is there?",
+     "a": "Two weeks, to be taken within six months of the birth, in one block or as individual days."
+    }
+   ],
+   "_src": "4f005628a711"
   }
  }
 }

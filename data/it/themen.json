@@ -1624,6 +1624,162 @@
     }
    ],
    "_src": "5052eb3ecb57"
+  },
+  "arbeitszeiterfassung": {
+   "title": "Registrazione della durata del lavoro: obbligo, registrazione semplificata e rinuncia",
+   "seo_title": "Registrazione della durata del lavoro Svizzera: obbligo ed eccezioni",
+   "description": "Quali tempi di lavoro i datori di lavoro devono registrare, quando basta la registrazione semplificata e a quali condizioni vi si può rinunciare del tutto (art. 46 LL, art. 73–73b OLL 1).",
+   "intro": "Di principio i datori di lavoro devono registrare la durata del lavoro di tutti i collaboratori soggetti alla legge sul lavoro. Dal 2016 ci sono due agevolazioni: la registrazione semplificata e, a condizioni severe, la rinuncia. Gli ispettorati del lavoro ne controllano il rispetto.",
+   "sections": [
+    {
+     "h": "Il caso normale",
+     "p": "I datori di lavoro devono tenere elenchi da cui risultino le indicazioni necessarie per l'esecuzione della legge sul lavoro (art. 46 LL). Ne fanno parte in particolare la durata giornaliera e settimanale del lavoro effettuata, compreso il lavoro compensativo e il lavoro straordinario, la sua collocazione nonché le pause di mezz'ora e più (art. 73 OLL 1). La documentazione va conservata per almeno cinque anni. Il modo di registrare è libero: orologio marcatempo, app o tabella bastano, purché le indicazioni siano complete."
+    },
+    {
+     "h": "Registrazione semplificata",
+     "p": "Per i collaboratori che possono stabilire autonomamente in misura considerevole il proprio orario di lavoro basta registrare la durata giornaliera complessiva del lavoro; inizio, fine e pause non devono allora essere registrati (art. 73b OLL 1). Il lavoro notturno e domenicale va però ancora registrato con inizio e fine. Presupposto è un accordo con la rappresentanza dei lavoratori o, dove non esiste, con la maggioranza dei collaboratori interessati; nelle aziende con meno di 50 collaboratori basta un accordo individuale."
+    },
+    {
+     "h": "Rinuncia solo con CCL",
+     "p": "Si può rinunciare del tutto alla registrazione solo se un contratto collettivo di lavoro lo prevede e i collaboratori interessati dispongono di grande autonomia nel lavoro, stabiliscono in prevalenza autonomamente il proprio orario di lavoro e hanno un reddito annuo lordo, bonus compresi, superiore a CHF 120'000 (art. 73a OLL 1). Occorre inoltre il loro consenso scritto, revocabile ogni anno. Senza CCL una rinuncia non è ammessa, nemmeno per quadri con salario elevato."
+    },
+    {
+     "h": "Chi non deve essere registrato",
+     "p": "La legge sul lavoro e quindi l'obbligo di registrazione non valgono per i lavoratori con funzioni dirigenziali elevate con ampi poteri decisionali (art. 3 lett. d LL). Questa eccezione è interpretata in modo restrittivo; un titolo o un salario elevato da soli non bastano. Indipendentemente dalla legge sul lavoro vanno rispettati anche il dovere di assistenza e la protezione della salute."
+    }
+   ],
+   "faq": [
+    {
+     "q": "La registrazione della durata del lavoro è obbligatoria in Svizzera?",
+     "a": "Sì, per tutti i collaboratori soggetti alla legge sul lavoro. Sono esclusi per esempio i lavoratori con funzioni dirigenziali elevate."
+    },
+    {
+     "q": "Quando basta la registrazione semplificata della durata del lavoro?",
+     "a": "Se i collaboratori stabiliscono autonomamente in misura considerevole il proprio orario di lavoro ed esiste un accordo in tal senso. Allora basta la durata giornaliera complessiva."
+    },
+    {
+     "q": "Si può rinunciare del tutto alla registrazione del tempo?",
+     "a": "Solo con un contratto collettivo di lavoro, in caso di grande autonomia sull'orario, un salario annuo superiore a CHF 120'000 e il consenso scritto dei collaboratori."
+    }
+   ],
+   "_src": "f3a2b55cd4ce"
+  },
+  "konkurrenzverbot": {
+   "title": "Divieto di concorrenza nel contratto di lavoro: validità e limiti",
+   "seo_title": "Divieto di concorrenza Svizzera: quando vale (art. 340 CO)",
+   "description": "Quando un divieto di concorrenza postcontrattuale è valido, quanto a lungo e fin dove può estendersi, quando decade e che cosa si rischia in caso di violazione (art. 340–340c CO).",
+   "intro": "Un divieto di concorrenza deve impedire che ex collaboratori usino le loro conoscenze sui clienti o i segreti d'affari contro il precedente datore di lavoro. Poiché limita fortemente la libertà economica, la legge lo subordina a presupposti severi.",
+   "sections": [
+    {
+     "h": "Presupposti",
+     "p": "Il divieto di concorrenza deve essere convenuto per iscritto e i collaboratori devono avere l'esercizio dei diritti civili (art. 340 cpv. 1 CO). È valido solo se l'attività ha permesso di conoscere la clientela o segreti di fabbricazione e d'affari e se il loro uso potrebbe causare al datore di lavoro un danno considerevole (cpv. 2). Se nel rapporto con i clienti prevalgono le capacità personali dei collaboratori, per esempio per avvocati, medici o parrucchieri, secondo la giurisprudenza un divieto è spesso inefficace."
+    },
+    {
+     "h": "Limiti di luogo, tempo e oggetto",
+     "p": "Il divieto va limitato adeguatamente quanto a luogo, tempo e oggetto, affinché non ostacoli in modo iniquo l'avanzamento economico; può superare tre anni solo in circostanze particolari (art. 340a cpv. 1 CO). Un divieto eccessivo può essere ridotto dal tribunale (cpv. 2). Nella pratica hanno senso un territorio chiaramente delimitato, una durata per lo più da uno a due anni e una descrizione precisa dell'attività vietata."
+    },
+    {
+     "h": "Quando il divieto decade",
+     "p": "Il divieto decade se il datore di lavoro non ha più, in modo provato, un interesse considerevole al suo mantenimento (art. 340c cpv. 1 CO). Decade anche se il datore di lavoro licenzia senza che i collaboratori gliene abbiano dato motivo giustificato, o se i collaboratori disdicono per un motivo giustificato imputabile al datore di lavoro (cpv. 2). Proprio nei licenziamenti per motivi economici il divieto è quindi spesso caduco."
+    },
+    {
+     "h": "Conseguenze di una violazione",
+     "p": "Chi viola il divieto è tenuto al risarcimento del danno; se è convenuta una pena convenzionale, la persona può di regola liberarsi pagandola (art. 340b CO). La cessazione dello stato contrario al contratto, cioè l'astensione dall'attività concorrenziale, può essere chiesta solo se ciò è stato espressamente convenuto per iscritto e il comportamento lo giustifica (cpv. 3)."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quanto può durare un divieto di concorrenza?",
+     "a": "Al massimo tre anni, salvo circostanze particolari. Deve inoltre essere adeguatamente limitato quanto a luogo e oggetto."
+    },
+    {
+     "q": "Il divieto di concorrenza vale dopo un licenziamento da parte del datore di lavoro?",
+     "a": "No, se il datore di lavoro licenzia senza un motivo giustificato dato dai collaboratori. Allora il divieto decade."
+    },
+    {
+     "q": "Un divieto di concorrenza deve essere scritto?",
+     "a": "Sì, la forma scritta è un presupposto di validità."
+    }
+   ],
+   "_src": "fdde1ae839a4"
+  },
+  "dreizehnter-monatslohn-bonus": {
+   "title": "13a mensilità, gratifica e bonus",
+   "seo_title": "13a mensilità, gratifica e bonus: il diritto",
+   "description": "Quando è dovuta la 13a mensilità, come si calcola all'uscita e in che cosa si distinguono giuridicamente salario, gratifica e bonus (art. 322d CO).",
+   "intro": "Una 13a mensilità è diffusa in Svizzera, ma non è prescritta dalla legge. Che un pagamento sia salario o una gratifica volontaria ha grandi conseguenze: il salario è dovuto e va pagato pro rata all'uscita, una vera gratifica no.",
+   "sections": [
+    {
+     "h": "La 13a mensilità è salario",
+     "p": "Un diritto alla 13a mensilità esiste solo se è convenuta nel contratto di lavoro, in un contratto collettivo o normale di lavoro. Se è convenuta, è una componente fissa del salario. In caso di entrata o uscita nel corso dell'anno è dovuta pro rata temporis, anche se il contratto non dice nulla in merito. Anche un pagamento regolare e senza riserve per più anni può far nascere un diritto."
+    },
+    {
+     "h": "Gratifica: retribuzione speciale a discrezione",
+     "p": "Una gratifica è una retribuzione speciale oltre al salario, per esempio a Natale o alla chiusura dell'esercizio (art. 322d CO). Un diritto sussiste solo se è convenuta; all'uscita è dovuta pro rata solo se ciò è convenuto (cpv. 2). Affinché un pagamento sia considerato gratifica volontaria, deve essere accessorio rispetto al salario e il datore di lavoro deve poter decidere almeno in parte liberamente sul versamento o sull'importo. Per i salari bassi e medi un pagamento relativamente elevato può essere considerato secondo il Tribunale federale in tutto o in parte salario."
+    },
+    {
+     "h": "Bonus: decide la formulazione del contratto",
+     "p": "Un bonus calcolato secondo criteri fissi come cifra d'affari o raggiungimento di obiettivi è salario variabile ed è dovuto non appena gli obiettivi sono raggiunti. Se invece dipende dalla discrezione del datore di lavoro, può essere una gratifica. Le riserve di volontarietà sono efficaci solo se sono serie e il pagamento non è identico ogni anno. Per i redditi molto elevati il Tribunale federale ha riconosciuto al datore di lavoro maggiore libertà."
+    },
+    {
+     "h": "Consigli pratici",
+     "p": "Regole chiare evitano controversie: se è dovuta una 13a mensilità, quando viene versata e come si calcolano entrate e uscite. Per gratifiche e bonus si dovrebbe stabilire per iscritto se e fino a che punto sono discrezionali e che cosa vale in caso di disdetta. La 13a mensilità va considerata nella continuazione del pagamento del salario e nel calcolo dei contributi alle assicurazioni sociali."
+    }
+   ],
+   "faq": [
+    {
+     "q": "La 13a mensilità è obbligatoria in Svizzera?",
+     "a": "No. È dovuta solo se è convenuta, per esempio nel contratto di lavoro o in un CCL."
+    },
+    {
+     "q": "All'uscita ricevo una 13a mensilità pro rata?",
+     "a": "Sì, se è convenuta una 13a mensilità, è dovuta pro rata per il tempo prestato."
+    },
+    {
+     "q": "Qual è la differenza tra 13a mensilità e gratifica?",
+     "a": "La 13a mensilità è salario fisso. Una gratifica è una retribuzione speciale su cui il datore di lavoro può decidere almeno in parte liberamente."
+    }
+   ],
+   "_src": "ada96ae6e296"
+  },
+  "mutterschaft-vaterschaft": {
+   "title": "Congedo di maternità e di paternità",
+   "seo_title": "Congedo di maternità e di paternità in Svizzera",
+   "description": "14 settimane di congedo di maternità, 2 settimane di congedo per l'altro genitore: diritto, ammontare dell'indennità (80 %, al massimo CHF 220 al giorno), protezione dal licenziamento e vacanze.",
+   "intro": "Congedo di maternità e di paternità sono regolati nel Codice delle obbligazioni, l'indennità passa per le indennità di perdita di guadagno (IPG). Per l'HR si tratta di termini, della notifica alla cassa di compensazione, della protezione dal licenziamento e della questione se il datore di lavoro debba pagare più dell'80 per cento.",
+   "sections": [
+    {
+     "h": "Congedo di maternità",
+     "p": "Dopo il parto le lavoratrici hanno diritto a un congedo di maternità di almeno 14 settimane (art. 329f CO). L'indennità di maternità ammonta all'80 per cento del reddito medio da attività lucrativa prima del parto, al massimo CHF 220 al giorno, per al massimo 98 giorni. Presupposto è tra l'altro che la madre sia stata assicurata all'AVS nei nove mesi precedenti il parto e abbia esercitato un'attività lucrativa per almeno cinque mesi. Se riprende il lavoro prima, il diritto si estingue."
+    },
+    {
+     "h": "Congedo per l'altro genitore",
+     "p": "L'altro genitore ha diritto a due settimane di congedo, che possono essere godute entro sei mesi dal parto in blocco o a giorni (art. 329g CO). Anche qui l'IPG indennizza l'80 per cento del reddito, al massimo CHF 220 al giorno, per al massimo 14 indennità giornaliere. I datori di lavoro non possono ridurre le vacanze a causa di questo congedo."
+    },
+    {
+     "h": "Che cosa deve in più il datore di lavoro",
+     "p": "L'indennità IPG sostituisce di principio la continuazione del pagamento del salario secondo l'art. 324a CO (art. 324b CO). Se il datore di lavoro debba la differenza fino all'80 per cento per i salari oltre l'importo massimo è controverso in dottrina. Molti contratti di lavoro, CCL o regolamenti del personale prevedono però una prestazione più elevata, per esempio il 100 per cento del salario o un congedo più lungo; allora il datore di lavoro paga la differenza. Se una madre non ha diritto all'IPG, vale la continuazione del pagamento del salario secondo il Codice delle obbligazioni."
+    },
+    {
+     "h": "Protezione dal licenziamento e vacanze",
+     "p": "Durante la gravidanza e nelle 16 settimane dopo il parto il datore di lavoro non può licenziare dopo il periodo di prova; un licenziamento in questo periodo è nullo (art. 336c cpv. 1 lett. c CO). Le vacanze non possono essere ridotte a causa del congedo di maternità (art. 329b cpv. 3 CO). Le puerpere non possono essere occupate durante le otto settimane successive al parto (art. 35a LL)."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quanto dura il congedo di maternità in Svizzera?",
+     "a": "Almeno 14 settimane dal parto. Contratti di lavoro o CCL possono prevedere di più."
+    },
+    {
+     "q": "A quanto ammonta l'indennità di maternità?",
+     "a": "All'80 per cento del reddito medio da attività lucrativa prima del parto, al massimo CHF 220 al giorno."
+    },
+    {
+     "q": "Quanto congedo di paternità c'è?",
+     "a": "Due settimane, da godere entro sei mesi dal parto, in blocco o a giorni."
+    }
+   ],
+   "_src": "4f005628a711"
   }
  }
 }
