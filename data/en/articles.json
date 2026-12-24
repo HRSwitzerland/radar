@@ -2549,6 +2549,107 @@
     }
    ],
    "_src": "3af9ef15d1a4"
+  },
+  "weihnachtsfeier-frueher-schluss-minusstunden-nacharbeiten": {
+   "title": "Is the Christmas party working time? Free time, minus hours and finishing early",
+   "seo_title": "Is the Christmas party working time? Minus hours – Switzerland",
+   "teaser": "If the Christmas party is voluntary, it is free time. Anyone who attends instead of working builds up their own minus hours. There are no minus hours only if the employer orders attendance or closes the business. A time credit is a voluntary benefit from the employer.",
+   "summary": "The Christmas party is only working time if the employer orders attendance or effectively requires it. If it is voluntary, it is free time, even if it starts during normal working hours or takes place partly during the day and partly in the evening. Only time actually worked then counts; anyone who goes to the party instead of working offsets the hours through flexitime, overtime or holiday. The only exception is if the employer closes the business and no longer accepts work: it is then in default of acceptance (Art. 324 CO), pay is owed and no minus hours arise. Working the hours in advance is only permitted if this was regulated and announced beforehand. If a business grants time anyway when attendance is voluntary, this is a voluntary benefit.",
+   "takeaways": [
+    "If attendance is voluntary, the party counts as free time; only time actually worked counts, and anyone who celebrates instead of working offsets the hours themselves.",
+    "State clearly in the invitation whether attendance is voluntary, whether the business is closing and whether time will be credited; expressly describe any credit as a voluntary, one-off benefit.",
+    "If the business closes, do not book the lost hours as minus hours but as paid absence, for example with a «company event» code; if hours are to be worked in advance, regulate and announce this beforehand.",
+    "If you order or effectively expect attendance, for example from organisers or managers, count the time as working time and, after working hours, as overtime."
+   ],
+   "sections": [
+    {
+     "h": "Principle: a voluntary party is free time",
+     "p": "Working time is the time during which employees must be at the employer's disposal (Art. 13 ArGV 1). A Christmas party that people attend voluntarily does not meet this test: it is free time. This applies whenever it takes place, including if it starts during normal working hours or is partly in the afternoon and partly in the evening. If employees can choose whether to work or celebrate, only the time actually worked counts. A time credit for the party is not legally owed. The same applies to part-time employees whose day off coincides with the party. The other questions surrounding the event, namely accidents, harassment and gifts, are covered in the article «Christmas dinner and company events: what HR needs to know about working time, accidents and harassment»."
+    },
+    {
+     "h": "Exception 1: attendance is ordered",
+     "p": "The party only becomes working time if the employer orders attendance on the basis of its right to issue instructions (Art. 321d CO). If the event then takes place wholly or partly after working hours, it is overtime (Art. 321c CO). In practice, this mainly affects organisers, managers with a role at the event or employees looking after customers or guests. The order does not have to be explicit. Attendance is also no longer voluntary if the manager clearly expects it, absence is noted or has to be justified, or there is a threat of disadvantage. Conversely, a friendly invitation saying «we look forward to seeing everyone» does not make the party compulsory."
+    },
+    {
+     "h": "Exception 2: the business closes",
+     "p": "If the employer decides that there will be no more work that afternoon, it is not accepting the work and is in default of acceptance. Under Art. 324 CO, it remains obliged to pay wages without employees having to make up the time. The lost hours may neither be booked as minus hours nor offset against holiday or overtime, not even for those who do not attend the party. This cannot be varied to the detriment of employees (Art. 362 CO); a clause in regulations stating that such hours count as minus hours is ineffective. The distinction is decisive: «The business is closed from 3 pm» is a closure. «Anyone who would like to can come to the party from 3 pm» is a voluntary offer, and anyone who accepts it is taking free time. If a business does not want to give the time away, it must say so clearly and actually enable work to continue."
+    },
+    {
+     "h": "Working in advance only with notice",
+     "p": "If a closure is not to be given away, the business can have the hours worked in advance, as is common for bridging days. This requires a basis in the employment contract or in the flexitime or staff regulations and timely notice stating the number of hours and the period. For lost working time, the Employment Act allows the maximum weekly working time to be exceeded by at most two hours a day, except on days off (Art. 11 ArG); compensation must generally take place within 14 weeks, or by agreement within a maximum of twelve months (Art. 24 ArGV 1). These rules only concern maximum working time; whether time has to be made up depends on the contract. Charging minus hours and requiring time to be made up only after a closure is not permitted without such a basis."
+    },
+    {
+     "h": "Offsetting your own minus hours",
+     "p": "Anyone who goes to the party instead of working while the business is open, or leaves early to change for the event, builds up their own minus hours. On flexitime, employees offset these within the rules, for example with longer working days before or after the event, with existing overtime or with holiday. With fixed working hours, agreement with the manager is needed, and the offset should be settled before the event. Employees may and must therefore «top up» their own minus hours. Only hours lost because the employer closes the business are not minus hours and do not have to be made up."
+    },
+    {
+     "h": "What is usual in practice",
+     "p": "The basic rule is also widespread in practice: if attendance is voluntary, the party counts as free time. Some businesses nevertheless grant some time, such as an hour or the part up to the normal end of the working day, or they close the business and give the afternoon away. This is a voluntary benefit from the employer, not an entitlement. Anyone granting it should expressly describe it in the invitation as voluntary and one-off and apply it equally to everyone, including employees who have to work during the party, and pro rata for part-time employees. Without this reservation, a credit granted in the same way for years can become an established company practice that employees later rely on. Anyone not wanting to grant time should likewise state clearly in the invitation that attendance is voluntary and counts as free time."
+    }
+   ],
+   "_src": "e77b53460c9e"
+  },
+  "sbb-lohnverhandlungen-2027-schiedsgericht": {
+   "title": "SBB pay talks for 2027 fail: what a CLA arbitration tribunal means for employers",
+   "seo_title": "Pay talks 2027: SBB dispute goes to arbitration",
+   "teaser": "SBB and the staff associations have not agreed on pay for 2027, and an arbitration tribunal will now decide by mid-April. What the case shows about pay rounds under a collective labour agreement and what HR should look out for.",
+   "summary": "The 2027 pay talks for more than 30,000 CLA employees of SBB and SBB Cargo Schweiz have failed after two rounds. SBB offered 1.5 percent in total, while the unions most recently demanded 2.1 percent of the payroll. Under the CLA, an arbitration tribunal will now decide, by 15 April 2027 at the latest. The case shows how dispute resolution and the peace obligation work under a CLA and why the 2027 pay rounds are particularly contentious.",
+   "takeaways": [
+    "Where there is a company CLA, check what applies if pay talks fail (arbitration or conciliation, deadlines, retroactive effect) and align the pay round timetable with it.",
+    "While a CLA is in force, the peace obligation applies to the matters it governs (Art. 357a para. 2 CO); industrial action on those matters is excluded.",
+    "Without a CLA there is no statutory entitlement to inflation compensation; anyone awarding individual rather than across-the-board increases should communicate the criteria clearly and check them for equal pay.",
+    "If a pay decision is pending, inform staff early about when it is expected and whether it will apply retroactively, to avoid uncertainty in the team."
+   ],
+   "sections": [
+    {
+     "h": "The positions in the pay dispute",
+     "p": "As SBB announced on Monday, the social partners were unable to agree on pay measures for 2027 in two rounds of negotiations. More than 30,000 employees covered by the collective labour agreement (CLA) of SBB and SBB Cargo Schweiz are affected. SBB offered pay measures totalling 1.5 percent for individual and general increases; according to the company, this would permanently increase the annual payroll by around 45 million francs. SBB describes the offer as in line with the market and responsible given its financial situation. The unions and staff associations, led by SEV, originally demanded 3 percent and most recently 2.1 percent: 1.1 percent for individual pay progression within the pay system and 1.0 percent for full inflation compensation. They consider the offer insufficient to finance both."
+    },
+    {
+     "h": "Arbitration instead of strike",
+     "p": "In the event that negotiations fail, the SBB CLA provides for an arbitration tribunal, which is now being called on and will decide on the pay measures by 15 April 2027 at the latest. Such mechanisms are common in large CLAs: at Swiss Post, after failed negotiations in early 2025, a joint conciliation commission with an independent chair decided, and the measures there applied from 1 April and retroactively in the case of a later decision. Legally, the peace obligation under Art. 357a para. 2 CO is important: the parties to a CLA must refrain from any industrial action on matters governed by the CLA. The Federal Constitution also only permits strikes if there is no obligation to maintain industrial peace or to conduct conciliation negotiations (Art. 28 para. 3 Federal Constitution). A contractual arbitration procedure therefore channels the conflict into an orderly process."
+    },
+    {
+     "h": "The context of the 2027 pay round",
+     "p": "SBB's offer is above what companies are planning on average: the UBS pay survey for 2027 came to around 1.0 percent and the KOF survey to 1.2 percent, while unions are demanding 2 to 2.5 percent, as HR Radar reported in November. The difference arises mainly over whether inflation should be compensated across the board or the money distributed selectively through individual increases. Relations at SBB have also been strained by the fact that, according to the unions, negotiations on allowances had already broken down in November; they accuse SBB of making improvements conditional on far-reaching counter-demands. SBB regrets the failure and points to its financial challenges. How the arbitration tribunal will decide remains open."
+    },
+    {
+     "h": "What employers can take from this",
+     "p": "For companies with their own company CLA, it is worth looking at the provisions on pay negotiations: who decides if there is no agreement, within what deadline, and do the measures apply retroactively? Without clear rules, there is a risk of long periods without a pay decision, which complicates budgeting and communication with staff. In companies without a CLA, the employer alone decides on general pay increases unless otherwise agreed; there is no obligation to compensate for inflation. Especially in a year with low pay budgets, however, it is important to make the distribution criteria transparent and to keep an eye on equal pay as well."
+    }
+   ],
+   "_src": "60f51e9fbb92"
+  },
+  "4a-56-2026-fristlose-kuendigung-nachschieben-gruende": {
+   "title": "FSC 4A_56/2026: summary dismissal, why reasons added later usually do not count",
+   "seo_title": "FSC 4A_56/2026: summary dismissal and reasons added later",
+   "teaser": "An employer summarily dismissed a manager who had already resigned, and must now pay five months' salary in compensation. The judgment shows which reasons still count afterwards and why managers' knowledge is attributed to the company.",
+   "summary": "The Federal Supreme Court has confirmed that a summary dismissal for engaging freelancers was unjustified: a former co-CEO knew about it, and the company must accept that knowledge as its own. Reasons may only be added later if they arose before the dismissal and were neither known nor could have been known at the time. The compensation of five months' salary stood, even though the employment would only have lasted a few more weeks because of the employee's own resignation. The employer's harsh approach was decisive.",
+   "takeaways": [
+    "Before a summary dismissal, clarify internally whether managers or senior management knew about, approved or tolerated the conduct complained of.",
+    "Record and document all known reasons in the termination letter or file from the outset; only reasons that existed beforehand and were unknown can be added later.",
+    "Even where a notice period is already running, summary dismissal is risky; garden leave until departure is often the safer solution.",
+    "Conduct interviews fairly and objectively, with no threats and no contact with the new employer; a harsh approach increases the compensation."
+   ],
+   "sections": [
+    {
+     "h": "The case",
+     "p": "A digital e-commerce manager had been employed by a company in the canton of Zug since March 2021. In mid-November 2022 she gave ordinary notice herself for the end of December 2022. A little over a week later, the employer dismissed her summarily, giving as its main reason in the termination letter that the manager had engaged freelancers. The Zug Cantonal Court found the dismissal unjustified and awarded pay up to the end of December and compensation of five months' salary; the High Court confirmed this. In its judgment of 23 April 2026, the Federal Supreme Court dismissed the employer's appeal."
+    },
+    {
+     "h": "What management knows, the company knows",
+     "p": "The main allegation did not stand because the freelancers had been engaged with the knowledge of a then co-CEO. What responsible managers know and tolerate is attributed to the company; the person's role and responsibilities are decisive. Conduct that senior management has tolerated can hardly later be regarded as such a serious breach of duty that continuing the employment would be unreasonable, as Art. 337 CO requires. For HR this means: before a summary dismissal, establish who knew what internally and whether a course of action may have been approved or tolerated."
+    },
+    {
+     "h": "Adding reasons later is only allowed in narrow cases",
+     "p": "The employer tried to add further allegations during the proceedings. According to case law, this is only possible if the circumstance already existed before the dismissal and was neither known nor could have been known to the party giving notice at the time. Allegations that were already known or were not sufficiently proven were therefore disregarded. An alleged removal of company property was not taken into account because it was said to have happened only after the dismissal and so could not justify it. In addition, the employer failed partly on procedural grounds, because its appeal did not engage sufficiently with the first-instance judgment (Art. 311 para. 1 CPC)."
+    },
+    {
+     "h": "Five months' salary despite the short remaining period",
+     "p": "In the case of an unjustified summary dismissal, the employer owes pay until the end of the ordinary notice period and can additionally be ordered to pay compensation of up to six months' salary (Art. 337c paras. 1 and 3 CO). The Federal Supreme Court did not interfere with the lower courts' assessment. It gave great weight to the employer's conduct: blocking access, an interrogation-style interview, the threat of calling the police and contacting the new employer. The fact that the employee would have left a few weeks later anyway and quickly found a new job did not automatically lead to lower compensation. The judgment shows that the punitive element of the compensation depends heavily on how the employer behaves when parting ways."
+    }
+   ],
+   "_src": "86283b929c85"
   }
  },
  "termine": {
