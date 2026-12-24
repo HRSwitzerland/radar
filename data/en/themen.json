@@ -3462,6 +3462,348 @@
     }
    ],
    "_src": "1b0eac7fb43c"
+  },
+  "unterschiede": {
+   "title": "Differences in employment law and HR explained simply",
+   "short": "Differences explained simply",
+   "seo_title": "Swiss employment law: differences explained simply",
+   "description": "What is the difference between ordinary and summary dismissal, protection period and notice period, CLA and NAV? All the comparisons for HR at a glance.",
+   "intro": "Many terms in employment law and HR sound similar but have very different consequences. Here you will find the most common questions about the differences, each with a comparison table, a short explanation and FAQs.",
+   "sections": [
+    {
+     "h": "Dismissal and termination",
+     "items": [
+      {
+       "t": "Ordinary or summary dismissal",
+       "u": "unterschied-ordentliche-fristlose-kuendigung.html"
+      },
+      {
+       "t": "Dismissal or termination agreement",
+       "u": "unterschied-kuendigung-aufhebungsvertrag.html"
+      },
+      {
+       "t": "Protection period or notice period",
+       "u": "unterschied-sperrfrist-kuendigungsfrist.html"
+      },
+      {
+       "t": "Unfair dismissal or unjustified summary dismissal",
+       "u": "unterschied-missbraeuchliche-ungerechtfertigte-kuendigung.html"
+      }
+     ]
+    },
+    {
+     "h": "Employment contract and hiring",
+     "items": [
+      {
+       "t": "Fixed-term or permanent employment contract",
+       "u": "unterschied-befristet-unbefristet.html"
+      },
+      {
+       "t": "Employment contract or mandate",
+       "u": "unterschied-arbeitsvertrag-auftrag.html"
+      },
+      {
+       "t": "CLA, NAV and individual employment contract",
+       "u": "unterschied-gav-nav-arbeitsvertrag.html"
+      },
+      {
+       "t": "Temporary or permanent job",
+       "u": "unterschied-temporaer-festanstellung.html"
+      },
+      {
+       "t": "Employment reference or confirmation of employment",
+       "u": "unterschied-arbeitszeugnis-arbeitsbestaetigung.html"
+      }
+     ]
+    },
+    {
+     "h": "Illness, holidays and absences",
+     "items": [
+      {
+       "t": "Illness or accident",
+       "u": "unterschied-krankheit-unfall.html"
+      },
+      {
+       "t": "Garden leave or holiday",
+       "u": "unterschied-freistellung-ferien.html"
+      }
+     ]
+    },
+    {
+     "h": "Further training",
+     "items": [
+      {
+       "t": "Head of HR (advanced federal diploma) or MAS HRM",
+       "u": "unterschied-leiter-hr-mas-hrm.html"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do these pages replace legal advice?",
+     "a": "No. They give an easy-to-understand overview of the basic statutory rules. In individual cases, the contract, CLA and specific circumstances are decisive."
+    }
+   ],
+   "_src": "71e70a02fc8f"
+  },
+  "unterschied-ordentliche-fristlose-kuendigung": {
+   "title": "Ordinary or summary dismissal: the difference",
+   "short": "Ordinary vs. summary dismissal",
+   "seo_title": "Ordinary vs. summary dismissal: the difference",
+   "description": "Ordinary and summary dismissal compared: reason, notice periods, protection periods, reasons and consequences under Swiss employment law (Arts. 335 ff. and 337 CO).",
+   "intro": "Both end the employment relationship, but under very different conditions. Ordinary dismissal is the normal case and does not require any particular reason. Summary dismissal is the exception for serious cases and is strictly scrutinised by the courts.",
+   "sections": [
+    {
+     "h": "When is ordinary dismissal enough?",
+     "p": "In the vast majority of cases. In Switzerland, employers and employees may give notice without any particular reason, provided they observe the notice period and there is no unfair motive. Even with performance problems or conflicts, ordinary dismissal, possibly combined with garden leave, is usually the safer route."
+    },
+    {
+     "h": "When is summary dismissal justified?",
+     "p": "Only if trust has been destroyed or so badly shaken that it is unreasonable even to wait for the notice period to expire, for example in cases of theft, fraud, serious assault or persistent refusal to work despite a warning. Anyone wishing to dismiss summarily must act quickly; the courts generally only allow a few working days for reflection."
+    },
+    {
+     "h": "Practical tip",
+     "p": "If it is unclear whether the reason is sufficient for summary dismissal, the employer can give ordinary notice and put the person on garden leave. This costs the salary until the end of the notice period but avoids the risk of additional compensation of up to six months' salary."
+    },
+    {
+     "h": "Further reading",
+     "items": [
+      {
+       "t": "Topic page: summary dismissal",
+       "u": "fristlose-kuendigung.html"
+      },
+      {
+       "t": "All differences at a glance",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Ordinary dismissal",
+     "Summary dismissal"
+    ],
+    "rows": [
+     [
+      "Legal basis",
+      "Arts. 335 ff. CO",
+      "Arts. 337 ff. CO"
+     ],
+     [
+      "Reason required?",
+      "No, freedom of dismissal; but no unfair motive (Art. 336 CO)",
+      "Yes, good cause that makes continuation unreasonable"
+     ],
+     [
+      "End of employment",
+      "After the notice period has expired, usually at the end of a month",
+      "Immediately on receipt of the notice"
+     ],
+     [
+      "Notice periods",
+      "By law 1 month in the 1st year of service, 2 months up to the 9th year of service, then 3 months; 7 days during probation",
+      "None"
+     ],
+     [
+      "Protection periods (illness, accident, pregnancy)",
+      "Apply to dismissals by the employer (Art. 336c CO)",
+      "Do not apply"
+     ],
+     [
+      "Reasons",
+      "In writing on request (Art. 335 para. 2 CO)",
+      "In writing on request (Art. 337 para. 1 CO)"
+     ],
+     [
+      "Consequences of mistakes",
+      "Unfair: valid, but compensation of up to 6 months' salary",
+      "Unjustified: effective, but pay in lieu until the end of the notice period plus compensation of up to 6 months' salary"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Does notice have to be given in writing?",
+     "a": "No, both types of dismissal are in principle valid without any particular form, unless the contract or CLA provides otherwise. For reasons of proof, however, written form is strongly recommended."
+    },
+    {
+     "q": "Does employment also end with an unjustified summary dismissal?",
+     "a": "Yes, it ends immediately. However, the employer owes salary until the end of the ordinary notice period and may be ordered to pay compensation."
+    },
+    {
+     "q": "Does the protection period for illness also apply to summary dismissal?",
+     "a": "No. The protection periods under Art. 336c CO only protect against ordinary dismissals by the employer."
+    }
+   ],
+   "_src": "4096dbdb235f"
+  },
+  "unterschied-kuendigung-aufhebungsvertrag": {
+   "title": "Dismissal or termination agreement: the difference",
+   "short": "Dismissal vs. termination agreement",
+   "seo_title": "Dismissal vs. termination agreement: the difference",
+   "description": "Dismissal and termination agreement compared: unilateral or by mutual consent, deadlines, protection periods, the unemployment fund and typical risks for HR.",
+   "intro": "A dismissal is a unilateral declaration, while a termination agreement is an agreement between both sides. This affects deadlines, protection against dismissal and unemployment insurance.",
+   "sections": [
+    {
+     "h": "When a termination agreement is suitable",
+     "p": "When both sides want a quick or orderly separation, for example when the employee has a new job, after a conflict or in a reorganisation with a severance payment. It creates clarity on all open points and prevents later disputes."
+    },
+    {
+     "h": "The biggest risks",
+     "p": "A termination agreement signed under time pressure or that only disadvantages the employee can be challenged. More on the Termination agreement topic page."
+    },
+    {
+     "h": "Further reading",
+     "items": [
+      {
+       "t": "Topic page: termination agreement",
+       "u": "aufhebungsvertrag.html"
+      },
+      {
+       "t": "All differences at a glance",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Dismissal",
+     "Termination agreement"
+    ],
+    "rows": [
+     [
+      "How it comes about",
+      "Unilaterally, by employer or employee",
+      "By mutual consent; both must agree"
+     ],
+     [
+      "End date",
+      "After the notice period has expired",
+      "Freely agreed, even at short notice"
+     ],
+     [
+      "Protection periods",
+      "Apply to dismissal by the employer",
+      "Do not apply, but the agreement must not undermine protection unilaterally"
+     ],
+     [
+      "Waiving entitlements",
+      "Not required",
+      "Only valid with mutual concessions (Art. 341 CO)"
+     ],
+     [
+      "Unemployment fund",
+      "Usually no suspension days after dismissal by the employer",
+      "Suspension days possible if the employee agreed without good reason"
+     ],
+     [
+      "Typical content",
+      "Notice date, possibly garden leave",
+      "End date, pay, holidays, overtime, reference, severance payment, full and final settlement clause"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Can a termination agreement be concluded during an illness?",
+     "a": "Yes, but only with appropriate consideration, because otherwise the protection period would be circumvented. The courts scrutinise such agreements particularly closely."
+    },
+    {
+     "q": "Does a termination agreement have to be in writing?",
+     "a": "Not by law, but it is essential for reasons of proof."
+    },
+    {
+     "q": "Is a severance payment mandatory in a termination agreement?",
+     "a": "No, but mutual concessions are required. A severance payment is the most common form."
+    }
+   ],
+   "_src": "9997137b3b22"
+  },
+  "unterschied-arbeitszeugnis-arbeitsbestaetigung": {
+   "title": "Employment reference or confirmation of employment: the difference",
+   "short": "Reference vs. confirmation of employment",
+   "seo_title": "Employment reference vs. confirmation of employment",
+   "description": "Full reference, interim reference and confirmation of employment compared: content, entitlement, timing and what HR needs to consider when drafting them (Art. 330a CO).",
+   "intro": "The employer issues both on request, but with very different content. The confirmation of employment only states facts, while the employment reference also assesses performance and conduct.",
+   "sections": [
+    {
+     "h": "What an employment reference must achieve",
+     "p": "It must be true, complete and clear, and at the same time favourably worded so as not to hinder career progress unnecessarily. Negative points only belong in it if they are material to the overall picture. Coded wording that secretly disparages the employee is not permitted."
+    },
+    {
+     "h": "Interim reference",
+     "p": "Employees can ask for an interim reference at any time, for example when their manager changes, during a reorganisation or after notice has been given. It is a full employment reference and largely binds the employer for the later final reference."
+    },
+    {
+     "h": "Further reading",
+     "items": [
+      {
+       "t": "Topic page: employment reference",
+       "u": "arbeitszeugnis.html"
+      },
+      {
+       "t": "All differences at a glance",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Employment reference (full)",
+     "Confirmation of employment"
+    ],
+    "rows": [
+     [
+      "Legal basis",
+      "Art. 330a para. 1 CO",
+      "Art. 330a para. 2 CO"
+     ],
+     [
+      "Content",
+      "Nature and duration of the work plus performance and conduct",
+      "Only nature and duration of the work"
+     ],
+     [
+      "Who decides?",
+      "Standard unless something else is requested",
+      "Only at the employee's express request"
+     ],
+     [
+      "Timing",
+      "At any time, including during employment (interim reference)",
+      "At any time"
+     ],
+     [
+      "When useful?",
+      "Normal case for job searching",
+      "When a reference would rather do harm, for example after a short or conflict-ridden employment"
+     ],
+     [
+      "Limitation period",
+      "10 years after the end of employment",
+      "10 years after the end of employment"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Can I ask for only a confirmation of employment instead of a reference?",
+     "a": "Yes. A confirmation of employment is only issued at the employee's express request; the employer may not choose it of its own accord."
+    },
+    {
+     "q": "Must the reason for dismissal appear in the employment reference?",
+     "a": "Only at the employee's request, or if it is material to the overall assessment, for example in the case of a justified summary dismissal."
+    },
+    {
+     "q": "For how long can a reference be requested?",
+     "a": "The entitlement becomes time-barred after ten years."
+    }
+   ],
+   "_src": "ce1b810ea457"
   }
  }
 }

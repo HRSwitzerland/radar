@@ -3462,6 +3462,348 @@
     }
    ],
    "_src": "1b0eac7fb43c"
+  },
+  "unterschiede": {
+   "title": "Differenze nel diritto del lavoro e nell'HR spiegate in modo semplice",
+   "short": "Differenze spiegate in modo semplice",
+   "seo_title": "Diritto del lavoro Svizzera: differenze spiegate in modo semplice",
+   "description": "Qual è la differenza tra licenziamento ordinario e immediato, periodo di protezione e termine di disdetta, CCL e CNL? Tutti i confronti per l'HR in sintesi.",
+   "intro": "Molti termini del diritto del lavoro e dell'HR suonano simili, ma hanno conseguenze del tutto diverse. Qui trovi le domande più frequenti sulle differenze, ciascuna con tabella comparativa, breve spiegazione e FAQ.",
+   "sections": [
+    {
+     "h": "Licenziamento e fine del rapporto",
+     "items": [
+      {
+       "t": "Licenziamento ordinario o immediato",
+       "u": "unterschied-ordentliche-fristlose-kuendigung.html"
+      },
+      {
+       "t": "Licenziamento o accordo di risoluzione",
+       "u": "unterschied-kuendigung-aufhebungsvertrag.html"
+      },
+      {
+       "t": "Periodo di protezione o termine di disdetta",
+       "u": "unterschied-sperrfrist-kuendigungsfrist.html"
+      },
+      {
+       "t": "Licenziamento abusivo o licenziamento immediato ingiustificato",
+       "u": "unterschied-missbraeuchliche-ungerechtfertigte-kuendigung.html"
+      }
+     ]
+    },
+    {
+     "h": "Contratto di lavoro e assunzione",
+     "items": [
+      {
+       "t": "Contratto di lavoro di durata determinata o indeterminata",
+       "u": "unterschied-befristet-unbefristet.html"
+      },
+      {
+       "t": "Contratto di lavoro o mandato",
+       "u": "unterschied-arbeitsvertrag-auftrag.html"
+      },
+      {
+       "t": "CCL, CNL e contratto individuale di lavoro",
+       "u": "unterschied-gav-nav-arbeitsvertrag.html"
+      },
+      {
+       "t": "Impiego temporaneo o fisso",
+       "u": "unterschied-temporaer-festanstellung.html"
+      },
+      {
+       "t": "Certificato di lavoro o attestazione di lavoro",
+       "u": "unterschied-arbeitszeugnis-arbeitsbestaetigung.html"
+      }
+     ]
+    },
+    {
+     "h": "Malattia, vacanze e assenze",
+     "items": [
+      {
+       "t": "Malattia o infortunio",
+       "u": "unterschied-krankheit-unfall.html"
+      },
+      {
+       "t": "Esonero o vacanze",
+       "u": "unterschied-freistellung-ferien.html"
+      }
+     ]
+    },
+    {
+     "h": "Formazione continua",
+     "items": [
+      {
+       "t": "Responsabile HR (diploma federale) o MAS HRM",
+       "u": "unterschied-leiter-hr-mas-hrm.html"
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Queste pagine sostituiscono una consulenza legale?",
+     "a": "No. Danno una panoramica comprensibile delle regole legali di base. Per il singolo caso sono determinanti contratto, CCL e le circostanze concrete."
+    }
+   ],
+   "_src": "71e70a02fc8f"
+  },
+  "unterschied-ordentliche-fristlose-kuendigung": {
+   "title": "Licenziamento ordinario o immediato: la differenza",
+   "short": "Licenziamento ordinario vs. immediato",
+   "seo_title": "Licenziamento ordinario vs. immediato: la differenza",
+   "description": "Licenziamento ordinario e immediato a confronto: motivo, termini, periodi di protezione, motivazione e conseguenze secondo il diritto del lavoro svizzero (art. 335 segg. e 337 CO).",
+   "intro": "Entrambi pongono fine al rapporto di lavoro, ma a presupposti del tutto diversi. Il licenziamento ordinario è il caso normale e non richiede un motivo particolare. Il licenziamento immediato è l'eccezione per i casi gravi ed è esaminato severamente dai tribunali.",
+   "sections": [
+    {
+     "h": "Quando basta il licenziamento ordinario?",
+     "p": "Nella stragrande maggioranza dei casi. In Svizzera datori di lavoro e lavoratori possono licenziare senza un motivo particolare, purché rispettino il termine e non vi sia un motivo abusivo. Anche in caso di problemi di prestazione o conflitti il licenziamento ordinario, eventualmente combinato con un esonero, è per lo più la via più sicura."
+    },
+    {
+     "h": "Quando è giustificato un licenziamento immediato?",
+     "p": "Solo se la fiducia è distrutta o scossa così profondamente che non è ragionevolmente esigibile nemmeno attendere il termine di disdetta, per esempio in caso di furto, frode, gravi vie di fatto o ostinato rifiuto di lavorare nonostante un ammonimento. Chi vuole licenziare con effetto immediato deve agire rapidamente; i tribunali concedono di regola solo pochi giorni lavorativi di riflessione."
+    },
+    {
+     "h": "Consiglio pratico",
+     "p": "Se non è chiaro se il motivo basti per un licenziamento immediato, il datore di lavoro può licenziare in via ordinaria ed esonerare la persona. Ciò costa il salario fino alla fine del termine, ma evita il rischio di un'indennità supplementare fino a sei salari mensili."
+    },
+    {
+     "h": "Per approfondire",
+     "items": [
+      {
+       "t": "Pagina tematica licenziamento immediato",
+       "u": "fristlose-kuendigung.html"
+      },
+      {
+       "t": "Tutte le differenze in sintesi",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Licenziamento ordinario",
+     "Licenziamento immediato"
+    ],
+    "rows": [
+     [
+      "Base legale",
+      "Art. 335 segg. CO",
+      "Art. 337 segg. CO"
+     ],
+     [
+      "Occorre un motivo?",
+      "No, libertà di licenziamento; ma nessun motivo abusivo (art. 336 CO)",
+      "Sì, un motivo grave che rende la continuazione inesigibile"
+     ],
+     [
+      "Fine del rapporto di lavoro",
+      "Dopo la scadenza del termine di disdetta, di regola per la fine di un mese",
+      "Immediatamente con la ricezione del licenziamento"
+     ],
+     [
+      "Termini di disdetta",
+      "Per legge 1 mese nel 1° anno di servizio, 2 mesi fino al 9° anno di servizio, poi 3 mesi; nel periodo di prova 7 giorni",
+      "Nessuno"
+     ],
+     [
+      "Periodi di protezione (malattia, infortunio, gravidanza)",
+      "Valgono per i licenziamenti da parte del datore di lavoro (art. 336c CO)",
+      "Non valgono"
+     ],
+     [
+      "Motivazione",
+      "Su richiesta per iscritto (art. 335 cpv. 2 CO)",
+      "Su richiesta per iscritto (art. 337 cpv. 1 CO)"
+     ],
+     [
+      "Conseguenze in caso di errori",
+      "Abusivo: valido, ma indennità fino a 6 salari mensili",
+      "Ingiustificato: efficace, ma salario fino alla fine del termine più indennità fino a 6 salari mensili"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Un licenziamento deve essere scritto?",
+     "a": "No, entrambi i tipi di licenziamento sono di principio senza forma particolare, salvo diversa previsione del contratto o del CCL. Per motivi di prova la forma scritta è però vivamente raccomandata."
+    },
+    {
+     "q": "Il rapporto di lavoro termina anche in caso di licenziamento immediato ingiustificato?",
+     "a": "Sì, termina immediatamente. Il datore di lavoro deve però il salario fino alla fine del termine di disdetta ordinario e può essere condannato a un'indennità."
+    },
+    {
+     "q": "Il periodo di protezione in caso di malattia vale anche per il licenziamento immediato?",
+     "a": "No. I periodi di protezione secondo l'art. 336c CO proteggono solo dai licenziamenti ordinari da parte del datore di lavoro."
+    }
+   ],
+   "_src": "4096dbdb235f"
+  },
+  "unterschied-kuendigung-aufhebungsvertrag": {
+   "title": "Licenziamento o accordo di risoluzione: la differenza",
+   "short": "Licenziamento vs. accordo di risoluzione",
+   "seo_title": "Licenziamento vs. accordo di risoluzione: la differenza",
+   "description": "Licenziamento e accordo di risoluzione a confronto: unilaterale o consensuale, termini, periodi di protezione, cassa di disoccupazione e rischi tipici per l'HR.",
+   "intro": "Un licenziamento è una dichiarazione unilaterale, un accordo di risoluzione un'intesa tra entrambe le parti. Ciò si ripercuote sui termini, sulla protezione dal licenziamento e sull'assicurazione contro la disoccupazione.",
+   "sections": [
+    {
+     "h": "Quando è adatto un accordo di risoluzione",
+     "p": "Quando entrambe le parti vogliono una separazione rapida o regolata, per esempio in caso di un nuovo impiego, dopo un conflitto o in una riorganizzazione con indennità di partenza. Crea chiarezza su tutti i punti aperti ed evita controversie successive."
+    },
+    {
+     "h": "I rischi maggiori",
+     "p": "Un accordo di risoluzione firmato sotto pressione di tempo o che porta svantaggi solo alla lavoratrice è contestabile. Maggiori informazioni nella pagina tematica Accordo di risoluzione."
+    },
+    {
+     "h": "Per approfondire",
+     "items": [
+      {
+       "t": "Pagina tematica accordo di risoluzione",
+       "u": "aufhebungsvertrag.html"
+      },
+      {
+       "t": "Tutte le differenze in sintesi",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Licenziamento",
+     "Accordo di risoluzione"
+    ],
+    "rows": [
+     [
+      "Conclusione",
+      "Unilaterale da parte del datore di lavoro o dei lavoratori",
+      "Consensuale, entrambi devono acconsentire"
+     ],
+     [
+      "Data di fine",
+      "Dopo la scadenza del termine di disdetta",
+      "Liberamente convenibile, anche a breve termine"
+     ],
+     [
+      "Periodi di protezione",
+      "Valgono in caso di licenziamento da parte del datore di lavoro",
+      "Non valgono, ma il contratto non può scardinare unilateralmente la protezione"
+     ],
+     [
+      "Rinuncia a diritti",
+      "Non necessaria",
+      "Valida solo con concessioni reciproche (art. 341 CO)"
+     ],
+     [
+      "Cassa di disoccupazione",
+      "In caso di licenziamento da parte del datore di lavoro di regola nessun giorno di sospensione",
+      "Giorni di sospensione possibili se si è acconsentito senza un motivo valido"
+     ],
+     [
+      "Contenuto tipico",
+      "Data di fine, eventualmente esonero",
+      "Data di fine, salario, vacanze, ore supplementari, certificato, indennità di partenza, clausola di saldo"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Si può concludere un accordo di risoluzione durante una malattia?",
+     "a": "Sì, ma solo con controprestazioni adeguate, perché altrimenti si eluderebbe la protezione del periodo di protezione. I tribunali esaminano tali accordi con particolare attenzione."
+    },
+    {
+     "q": "Un accordo di risoluzione deve essere scritto?",
+     "a": "Per legge no, per motivi di prova però assolutamente sì."
+    },
+    {
+     "q": "Un'indennità di partenza è obbligatoria nell'accordo di risoluzione?",
+     "a": "No, ma occorrono concessioni reciproche. Un'indennità di partenza ne è la forma più frequente."
+    }
+   ],
+   "_src": "9997137b3b22"
+  },
+  "unterschied-arbeitszeugnis-arbeitsbestaetigung": {
+   "title": "Certificato di lavoro o attestazione di lavoro: la differenza",
+   "short": "Certificato vs. attestazione di lavoro",
+   "seo_title": "Certificato di lavoro vs. attestazione di lavoro: la differenza",
+   "description": "Certificato completo, certificato intermedio e attestazione di lavoro a confronto: contenuto, diritto, momento e a che cosa deve prestare attenzione l'HR nella formulazione (art. 330a CO).",
+   "intro": "Il datore di lavoro rilascia entrambi su richiesta, ma con contenuti molto diversi. L'attestazione di lavoro indica solo fatti, il certificato di lavoro valuta anche prestazione e comportamento.",
+   "sections": [
+    {
+     "h": "Che cosa deve garantire un certificato di lavoro",
+     "p": "Deve essere veritiero, completo e chiaro e al tempo stesso formulato in modo benevolo, affinché non ostacoli inutilmente l'avanzamento professionale. I punti negativi vi figurano solo se sono essenziali per il quadro complessivo. Le formulazioni in codice che svalutano segretamente sono inammissibili."
+    },
+    {
+     "h": "Certificato intermedio",
+     "p": "I lavoratori possono chiedere in ogni momento un certificato intermedio, per esempio in caso di cambio di superiore, di riorganizzazione o di disdetta. È un certificato di lavoro a pieno titolo e vincola in ampia misura il datore di lavoro per il successivo certificato finale."
+    },
+    {
+     "h": "Per approfondire",
+     "items": [
+      {
+       "t": "Pagina tematica certificato di lavoro",
+       "u": "arbeitszeugnis.html"
+      },
+      {
+       "t": "Tutte le differenze in sintesi",
+       "u": "unterschiede.html"
+      }
+     ]
+    }
+   ],
+   "compare": {
+    "cols": [
+     "Certificato di lavoro (completo)",
+     "Attestazione di lavoro"
+    ],
+    "rows": [
+     [
+      "Base legale",
+      "Art. 330a cpv. 1 CO",
+      "Art. 330a cpv. 2 CO"
+     ],
+     [
+      "Contenuto",
+      "Natura e durata dell'attività nonché prestazione e comportamento",
+      "Solo natura e durata dell'attività"
+     ],
+     [
+      "Chi decide?",
+      "Standard, se non si chiede altrimenti",
+      "Solo su espressa richiesta della lavoratrice o del lavoratore"
+     ],
+     [
+      "Momento",
+      "In ogni momento, anche durante il rapporto di lavoro (certificato intermedio)",
+      "In ogni momento"
+     ],
+     [
+      "Quando ha senso?",
+      "Caso normale per la ricerca di un impiego",
+      "Se un certificato rischia di nuocere, per esempio dopo un impiego breve o conflittuale"
+     ],
+     [
+      "Prescrizione del diritto",
+      "10 anni dalla fine del rapporto di lavoro",
+      "10 anni dalla fine del rapporto di lavoro"
+     ]
+    ]
+   },
+   "faq": [
+    {
+     "q": "Posso chiedere al posto di un certificato solo un'attestazione di lavoro?",
+     "a": "Sì. L'attestazione di lavoro è rilasciata solo su espressa richiesta della lavoratrice o del lavoratore; il datore di lavoro non può sceglierla di propria iniziativa."
+    },
+    {
+     "q": "Il motivo del licenziamento deve figurare nel certificato di lavoro?",
+     "a": "Solo su richiesta della lavoratrice o del lavoratore, o se è essenziale per la valutazione complessiva, per esempio in caso di licenziamento immediato giustificato."
+    },
+    {
+     "q": "Per quanto tempo si può chiedere un certificato?",
+     "a": "Il diritto si prescrive in dieci anni."
+    }
+   ],
+   "_src": "ce1b810ea457"
   }
  }
 }
