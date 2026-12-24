@@ -106,7 +106,7 @@ function chf(n){return 'CHF '+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!
 
 $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var start=parseD($('start').value),notice=parseD($('notice').value);
-  if(!start||!notice){out('res','<p class="warn">Veuillez saisir la date d\'entrée et la date de réception du congé.</p>');return;}
+  if(!start||!notice){out('res','<p class="warn">Saisis la date d\'entrée et la date de réception du congé.</p>');return;}
   if(notice<start){out('res','<p class="warn">Le congé a été reçu avant l\'entrée en fonction. Les cantons divergent sur la question de savoir si le délai court dès la réception ou dès l\'entrée en fonction. Ce cas n\'est pas calculé ici.</p>');return;}
   var probe=+$('probe').value,who=$('who').value,fv=+$('frist').value,me=$('termin').value==='me'||fv===0;
   var steps=[];var probeEnd=probe?addDays(addMonths(start,probe),-1):null;
@@ -125,7 +125,7 @@ $('f').addEventListener('submit',function(ev){ev.preventDefault();
   steps.push('Ordentliches Ende: '+fmt(end)+' (Kündigungsfrist du '+fmt(fStart)+' bis '+fmt(end)+').');
   var au1=parseD($('au1').value),au2=parseD($('au2').value),extra='';
   if(who==='ag'&&au1){
-    if(!au2||au2<au1){out('res','<p class="warn">Veuillez saisir une date de fin valable pour l\'incapacité de travail.</p>');return;}
+    if(!au2||au2<au1){out('res','<p class="warn">Saisis une date de fin valable pour l\'incapacité de travail.</p>');return;}
     var djAu=dienstjahr(start,au1);var dur=djAu===1?30:(djAu<=5?90:180);
     var sEnd=addDays(au1,dur-1);if(au2<sEnd)sEnd=au2;
     var inProbe=probe&&au1<=probeEnd;

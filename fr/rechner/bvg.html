@@ -97,7 +97,7 @@ function chf(n){return 'CHF '+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!
 var V={2026:{e:22680,k:26460,o:90720,m:3780},2027:{e:23040,k:26880,o:92160,m:3840}};
 $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var l=+$('lohn').value,j=$('jahr').value,v=V[j],a=$('alter').value?+$('alter').value:null;
-  if(!(l>=0)){out('res','<p class="warn">Veuillez saisir un salaire annuel valable.</p>');return;}
+  if(!(l>=0)){out('res','<p class="warn">Saisis un salaire annuel valable.</p>');return;}
   var items=['Eintrittsschwelle '+j+': '+chf(v.e)+', Koordinationsabzug: '+chf(v.k)+', oberer Grenzbetrag: '+chf(v.o)+'.'];
   if(l<=v.e){out('res','<p class="big">Non soumis à la LPP</p><p>Le salaire annuel ne dépasse pas le seuil d\'entrée de '+chf(v.e)+'. Il n\'y a pas d\'assurance obligatoire, mais la caisse de pension peut prévoir un seuil inférieur.</p><ul><li>'+items.join('</li><li>')+'</li></ul>');return;}
   var k=Math.min(l,v.o)-v.k;if(k<v.m)k=v.m;

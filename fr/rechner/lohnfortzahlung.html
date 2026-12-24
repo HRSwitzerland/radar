@@ -99,7 +99,7 @@ var BE=[0,'3 semaines','1 mois','2 mois','2 mois','3 mois','3 mois','3 mois','3 
 var BS=[0,'3 semaines','2 mois','2 mois','3 mois','3 mois','3 mois','3 mois','3 mois','4 mois','4 mois','4 mois','4 mois','4 mois','5 mois','5 mois','5 mois','5 mois','5 mois','6 mois','6 mois','6 mois','6 mois','6 mois','6 mois','6 mois'];
 $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var start=parseD($('start').value),au=parseD($('au').value),sk=$('skala').value;
-  if(!start||!au||au<start){out('res','<p class="warn">Veuillez saisir une date d\'entrée valable et un début d\'incapacité de travail postérieur à l\'entrée.</p>');return;}
+  if(!start||!au||au<start){out('res','<p class="warn">Saisis une date d\'entrée valable et un début d\'incapacité de travail postérieur à l\'entrée.</p>');return;}
   var n=dienstjahr(start,au),capped=Math.min(n,25);
   var val=sk==='zuerich'?ZH(capped):(sk==='bern'?BE[capped]:BS[capped]);
   var name={bern:'bernoise',zuerich:'zurichoise',basel:'bâloise'}[sk];
@@ -107,7 +107,7 @@ $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var notes=['La durée s\'applique <b>par année de service</b> : toutes les absences pour maladie, accident, etc. au cours de la même année de service sont additionnées. Avec la nouvelle année de service dès le '+fmt(addDays(djEnd,1))+' le droit renaît.'];
   var threeM=addMonths(start,3);
   if(n===1&&au<threeM)notes.unshift('<b>Attention :</b> l\'incapacité de travail commence pendant les trois premiers mois. Un droit n\'existe que si les rapports de travail ont été conclus pour plus de trois mois (art. 324a al. 1 CO) ; pour les contrats de durée indéterminée, la question est controversée.');
-  if(n>25)notes.push('L\'échelle judiciaire va jusqu\'à la 25e année de service. Pour une durée de service plus longue, veuillez examiner au cas par cas.');
+  if(n>25)notes.push('L\'échelle judiciaire va jusqu\'à la 25e année de service. Pour une durée de service plus longue, examine au cas par cas.');
   notes.push('Besteht eine Krankentaggeldversicherung, die mindestens gleichwertig ist (z.B. 80 % Lohn während 720 Tagen, Prämie mindestens hälftig du Arbeitgeber), ersetzt sie diese Skala, wenn das schriftlich vereinbart ist (Art. 324a Abs. 4 OR).');
   out('res','<p class="big">Droit pendant la '+n+'e année de service : <b>'+val+'</b> de maintien du salaire</p><p>Selon l\'échelle '+name+' . L\'année de service en cours dure jusqu\'au '+fmt(djEnd)+'.</p><ul>'+notes.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ul>');
 });

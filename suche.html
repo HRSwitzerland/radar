@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Suche: HR-News, Urteile und Gesetze finden · HR Radar</title>
 
-<meta name="description" content="Durchsuchen Sie alle Beiträge von HR Radar zu Arbeitsrecht, Lohn, Sozialversicherungen, Gesetzen und Legal &amp; Compliance in der Schweiz.">
+<meta name="description" content="Durchsuche alle Beiträge von HR Radar zu Arbeitsrecht, Lohn, Sozialversicherungen, Gesetzen und Legal &amp; Compliance in der Schweiz.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://hr-radar.ch/suche.html">
 <meta property="og:url" content="https://hr-radar.ch/suche.html">
@@ -13,14 +13,14 @@
 <meta property="og:locale" content="de_CH">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Suche">
-<meta property="og:description" content="Durchsuchen Sie alle Beiträge von HR Radar zu Arbeitsrecht, Lohn, Sozialversicherungen, Gesetzen und Legal &amp; Compliance in der Schweiz.">
+<meta property="og:description" content="Durchsuche alle Beiträge von HR Radar zu Arbeitsrecht, Lohn, Sozialversicherungen, Gesetzen und Legal &amp; Compliance in der Schweiz.">
 <meta property="og:image" content="https://hr-radar.ch/assets/og/default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@hrradar_ch">
 <meta name="twitter:title" content="Suche">
-<meta name="twitter:description" content="Durchsuchen Sie alle Beiträge von HR Radar zu Arbeitsrecht, Lohn, Sozialversicherungen, Gesetzen und Legal &amp; Compliance in der Schweiz.">
+<meta name="twitter:description" content="Durchsuche alle Beiträge von HR Radar zu Arbeitsrecht, Lohn, Sozialversicherungen, Gesetzen und Legal &amp; Compliance in der Schweiz.">
 <meta name="twitter:image" content="https://hr-radar.ch/assets/og/default.png">
 <meta name="theme-color" content="#ffd76e">
 <link rel="icon" href="assets/og/favicon-192.png" sizes="192x192" type="image/png">
@@ -59,7 +59,7 @@
 <main id="inhalt" tabindex="-1">
 <div class="narrow page">
 <span class="eyebrow"><span class="pill">Suche</span></span>
-<h1>Was suchen Sie?</h1>
+<h1>Was suchst du?</h1>
 <div class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><input type="search" id="q" placeholder="z.B. Kündigung, BVG, KI, Art. 336 OR" aria-label="Website durchsuchen" autocomplete="off" autofocus></div>
 <p class="search-status" id="status" aria-live="polite"></p>
 <div class="search-suggest" id="suggest">
@@ -88,7 +88,7 @@
       var s = (words.every(function (w) { return tl.indexOf(w) !== -1; }) ? 4 : 0) + (a.u ? 2 : 0) + (tl.indexOf(q) === 0 ? 2 : 0);
       return { a: a, s: s };
     }).filter(Boolean).sort(function (x, y) { return y.s - x.s; }).slice(0, 60).map(function (h) { return h.a; });
-    status.textContent = hits.length ? hits.length + ' Treffer' : 'Keine Treffer für «' + input.value.trim() + '». Versuchen Sie einen anderen Begriff oder eines dieser Stichworte:';
+    status.textContent = hits.length ? hits.length + ' Treffer' : 'Keine Treffer für «' + input.value.trim() + '». Versuch es mit einem anderen Begriff oder einem dieser Stichworte:';
     suggest.hidden = hits.length > 0;
     hits.forEach(function (a) {
       var link = document.createElement('a');
@@ -107,7 +107,7 @@
     var qp = new URLSearchParams(location.search).get('q');
     if (qp) { input.value = qp; } else if (location.hash) { input.value = decodeURIComponent(location.hash.slice(1)); }
     render();
-  }).catch(function () { status.textContent = 'Die Suche konnte nicht geladen werden. Bitte laden Sie die Seite neu.'; });
+  }).catch(function () { status.textContent = 'Die Suche konnte nicht geladen werden. Bitte lade die Seite neu.'; });
 })();
 </script>
 </main>

@@ -207,7 +207,7 @@ LOHN_FORM = f"""
     <div class="field"><label for="jahr">Jahr</label><select id="jahr"><option value="2027" selected>2027</option><option value="2026">2026</option></select></div>
   </div>
   <details class="calc-opt calc-more"><summary>Sätze anpassen (Unfall, Krankentaggeld, Pensionskasse)</summary>
-    <p class="hint">Die Werte sind Beispielsätze. Für ein genaues Ergebnis die Sätze aus Ihren Policen und dem Pensionskassenreglement eintragen.</p>
+    <p class="hint">Die Werte sind Beispielsätze. Für ein genaues Ergebnis die Sätze aus deinen Policen und dem Pensionskassenreglement eintragen.</p>
     <div class="calc-grid">
       <div class="field"><label for="nbu">NBU in % (Arbeitnehmer)</label><input type="number" id="nbu" min="0" max="5" step="0.01" value="1.00"><small>Nichtberufsunfall, je nach Versicherer und Branche sehr unterschiedlich.</small></div>
       <div class="field"><label for="bu">BU in % (Arbeitgeber)</label><input type="number" id="bu" min="0" max="10" step="0.01" value="0.30"><small>Berufsunfall, je nach Risiko des Betriebs.</small></div>
@@ -245,7 +245,7 @@ $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var k=0,bvan=0,bvag=0,bvinfo='';
   if(G>v.e&&a>=18){k=Math.min(G,v.o)-v.k;if(k<v.m)k=v.m;}
   if(k>0){
-    if($('bvgmode').value==='own'){bvan=k*(+$('bvgan').value)/100;bvag=k*(+$('bvgag').value)/100;bvinfo='gemäss Ihren Sätzen';}
+    if($('bvgmode').value==='own'){bvan=k*(+$('bvgan').value)/100;bvag=k*(+$('bvgag').value)/100;bvinfo='gemäss deinen Sätzen';}
     else if(a>=25&&!rent){var r=a<=34?7:(a<=44?10:(a<=54?15:18));bvan=k*r/200;bvag=k*r/200;bvinfo='Altersgutschrift '+r+' %, hälftig';}
     else{bvinfo=a<25?'nur Risiko (unter 25)':'nach Referenzalter keine Altersgutschrift';}
   }

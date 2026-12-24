@@ -82,8 +82,8 @@ def build_vorlagen():
 {gewaehr("Die Vorlage muss vor der Verwendung an den Einzelfall angepasst werden.")}
 <div class="dl-box"><div><b>Vorlage herunterladen</b><p>Gelb markierte Stellen ergänzen, Optionen streichen, Unpassendes löschen.</p></div>
 <div class="dl-btns"><a class="btn red" href="{dl}.docx" download>Word (.docx)</a><a class="btn ghost" href="{dl}.pdf" download>PDF</a></div></div>
-<h2>Wann Sie diese Vorlage brauchen</h2>{wann}
-<h2>Das müssen Sie beachten</h2><ul class="edu-list">{hinw}</ul>
+<h2>Wann du diese Vorlage brauchst</h2>{wann}
+<h2>Das musst du beachten</h2><ul class="edu-list">{hinw}</ul>
 {tool}
 <h2>Vorschau</h2>
 <div class="vp" aria-label="Vorschau der Vorlage">{preview(v["text"])}</div>
@@ -103,9 +103,9 @@ def build_vorlagen():
              + tc(f"{up}feiertage.html", "praxis", "Feiertage 2027 nach Kanton", "Alle Feiertage und die Arbeitstage 2027 in den 26 Kantonen.", "Öffnen")
              + tc(f"{up}familienzulagen.html", "lohn", "Familienzulagen nach Kanton", "Kinder-, Ausbildungs- und Geburtszulagen und FAK-Beiträge.", "Öffnen")
              + tc(f"{up}rechner/index.html", "lohn", "Rechner", "Kündigungsfrist, Ferien, Lohnfortzahlung und mehr.", "Öffnen"))
-    body = hero("praxis", "Muster", "HR-Vorlagen und Muster", "Kostenlose Mustervorlagen für den HR-Alltag in der Schweiz, als Word-Datei zum Anpassen und als PDF, mit Hinweisen, worauf Sie achten müssen. Dazu wichtige Urteile, Feiertage und Familienzulagen nach Kanton.",
+    body = hero("praxis", "Muster", "HR-Vorlagen und Muster", "Kostenlose Mustervorlagen für den HR-Alltag in der Schweiz, als Word-Datei zum Anpassen und als PDF, mit Hinweisen, worauf du achten musst. Dazu wichtige Urteile, Feiertage und Familienzulagen nach Kanton.",
                 (1, [("Home", "index.html"), ("Tools", "tools.html")]), icon=DOCICON) + f"""
-<section class="block"><div class="wrap">{gewaehr("Mustervorlagen decken nicht jeden Fall ab; prüfen Sie Arbeitsvertrag, Reglemente und GAV.")}<h2>Mustervorlagen als Word und PDF</h2><div class="tool-grid">{cards}</div>
+<section class="block"><div class="wrap">{gewaehr("Mustervorlagen decken nicht jeden Fall ab; prüfe Arbeitsvertrag, Reglemente und GAV.")}<h2>Mustervorlagen als Word und PDF</h2><div class="tool-grid">{cards}</div>
 <h2>Weitere Hilfen</h2><div class="tool-grid">{extra}</div></div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Vorlagen für HR", "url": B.SITE_URL + "vorlagen/", "inLanguage": "de-CH"},
           B.breadcrumb([("Aktuell", B.SITE_URL), ("Vorlagen", B.SITE_URL + "vorlagen/")])]
@@ -220,7 +220,7 @@ def build_urteile():
 {gewaehr("Die Zusammenfassungen sind vereinfacht; massgebend ist der Originalentscheid. Spätere Rechtsprechung kann die Praxis präzisiert haben.")}
 <div class="topics">{toc}</div>
 {secs}
-<p class="theme-note">Stand: {B.e(L["stand"])}. Neue Urteile finden Sie laufend in der <a href="rubrik/arbeitsrecht.html">Rubrik Arbeitsrecht</a>. Weitere Hilfen: <a href="vorlagen/index.html">Vorlagen</a> · <a href="thema/index.html">Themen</a></p>
+<p class="theme-note">Stand: {B.e(L["stand"])}. Neue Urteile findest du laufend in der <a href="rubrik/arbeitsrecht.html">Rubrik Arbeitsrecht</a>. Weitere Hilfen: <a href="vorlagen/index.html">Vorlagen</a> · <a href="thema/index.html">Themen</a></p>
 </div>"""
     url = B.SITE_URL + "leitentscheide.html"
     ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": "Leitentscheide des Bundesgerichts zum Arbeitsrecht", "url": url, "inLanguage": "de-CH", "dateModified": B.DATA["updated"], "publisher": B.PUBLISHER_LD},

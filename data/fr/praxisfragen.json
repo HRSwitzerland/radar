@@ -2,14 +2,14 @@
  "fragen": {
   "ferien-verfallen-ende-jahr-auszahlen": {
    "title": "Les vacances non prises expirent-elles en fin d'année, et pouvons-nous les payer ?",
-   "kurz": "Non, et en principe non. Les vacances n'expirent pas au 31 décembre, elles ne se prescrivent qu'après cinq ans, et une clause de déchéance dans le règlement est sans effet. Vous ne pouvez pas payer les vacances pendant les rapports de travail ; votre moyen le plus efficace est d'ordonner de manière contraignante la prise du solde de vacances.",
+   "kurz": "Non, et en principe non. Les vacances n'expirent pas au 31 décembre, elles ne se prescrivent qu'après cinq ans, et une clause de déchéance dans le règlement est sans effet. Tu ne peux pas payer les vacances pendant les rapports de travail ; ton moyen le plus efficace est d'ordonner de manière contraignante la prise du solde de vacances.",
    "sections": [
     {
      "h": "Pas de déchéance, mais une prescription de cinq ans",
      "p": "La loi ne connaît aucun délai à l'issue duquel les vacances expireraient en fin d'année ou à une date de référence l'année suivante. Le Tribunal fédéral l'a expressément retenu (ATF 130 III 19) et a jugé que le droit aux vacances se prescrit par cinq ans (ATF 136 III 94, art. 128 ch. 3 CO). Le délai court séparément pour chaque année de service dès l'exigibilité : dès la date de vacances convenue ou fixée par l'employeur, sinon dès le dernier jour où les vacances auraient encore pu être prises entièrement pendant l'année de service. Les délais de prescription étant impératifs, une clause « les vacances expirent au 31 mars » n'y change rien. Un règlement peut mentionner une date de référence comme simple incitation à planifier les vacances à temps, tant qu'il n'y attache pas de déchéance."
     },
     {
-     "h": "Votre marge de manœuvre : ordonner la prise",
+     "h": "Ta marge de manœuvre : ordonner la prise",
      "p": "L'employeur fixe la date des vacances (art. 329c al. 2 CO). Il doit certes tenir compte des souhaits des collaborateurs dans la mesure compatible avec les intérêts de l'entreprise, mais peut aussi fixer le solde de vacances contre leur volonté. En pratique, on attend un préavis d'environ trois mois ; les ordres à court terme ne sont admissibles qu'exceptionnellement. Qui constate des soldes élevés en fin d'année fixe donc maintenant par écrit quand ils seront pris au premier semestre 2027, ou planifie des vacances d'entreprise. Cela réduit l'avoir et empêche l'accumulation de droits sur des années. Pour la prescription, c'est l'exigibilité qui compte : le droit devient exigible à la date de vacances fixée de manière contraignante et communiquée aux collaborateurs, et le délai de cinq ans court dès cette date (ATF 136 III 94 consid. 4.1). Une simple planification interne ne suffit pas."
     },
     {
@@ -18,7 +18,7 @@
     },
     {
      "h": "Au départ : d'abord prendre, puis payer",
-     "p": "Ce n'est qu'à la fin des rapports de travail que les vacances non prises doivent être compensées en argent, dans la mesure où leur prise n'était plus possible ou exigible. Auparavant, vous pouvez ordonner leur prise pendant le délai de congé, tant qu'il reste suffisamment de temps pour la recherche d'emploi. En cas de libération de l'obligation de travailler, les collaborateurs doivent si possible prendre leur solde de vacances même sans instruction expresse ; le rapport entre la durée de la libération et les jours de vacances ouverts est déterminant (ATF 128 III 271). Indiquez néanmoins expressément dans la convention de libération que les vacances et les heures supplémentaires sont compensées par la libération."
+     "p": "Ce n'est qu'à la fin des rapports de travail que les vacances non prises doivent être compensées en argent, dans la mesure où leur prise n'était plus possible ou exigible. Auparavant, tu peux ordonner leur prise pendant le délai de congé, tant qu'il reste suffisamment de temps pour la recherche d'emploi. En cas de libération de l'obligation de travailler, les collaborateurs doivent si possible prendre leur solde de vacances même sans instruction expresse ; le rapport entre la durée de la libération et les jours de vacances ouverts est déterminant (ATF 128 III 271). Indique néanmoins expressément dans la convention de libération que les vacances et les heures supplémentaires sont compensées par la libération."
     },
     {
      "h": "Prudence avec les confirmations de solde",
@@ -40,7 +40,7 @@
     "Cacher le salaire afférent aux vacances par la mention « vacances comprises » dans le salaire horaire au lieu de l'indiquer séparément."
    ],
    "seo_title": "Les vacances expirent-elles en fin d'année ? Peut-on les payer ?",
-   "_src": "4f6b55f4d4f2"
+   "_src": "67c706ededbe"
   },
   "kuendigung-waehrend-krankheit": {
    "title": "Puis-je licencier une collaboratrice en arrêt maladie ?",

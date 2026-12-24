@@ -1915,7 +1915,7 @@
         "Für die Anstellung von Personen mit Status S genügt schon heute eine Meldung an die kantonale Behörde, etwa über EasyGov.swiss. Der neue Anspruch auf Kantonswechsel gilt erst nach Ablauf der Referendumsfrist und dem Inkrafttreten.",
         "Wer Absolventinnen und Absolventen höherer Fachschulen oder Postdocs aus Drittstaaten halten will, sollte die Verordnungsanpassungen des Bundesrats zur Umsetzung verfolgen; bis dahin gelten die bisherigen Zulassungsregeln.",
         "Mit der E-Plattform können Mitarbeitende ab frühestens 2028 jederzeit kontrollieren, ob Löhne korrekt mit der Ausgleichskasse abgerechnet wurden. Saubere Lohnmeldungen und eine rasche Korrektur von Fehlern werden damit noch wichtiger.",
-        "Weisen Sie Mitarbeitende, die Beitragslücken vermuten, schon heute auf den bestellbaren Auszug aus dem individuellen Konto hin; Lücken lassen sich nur für die letzten fünf Jahre schliessen."
+        "Weise Mitarbeitende, die Beitragslücken vermuten, schon heute auf den bestellbaren Auszug aus dem individuellen Konto hin; Lücken lassen sich nur für die letzten fünf Jahre schliessen."
       ],
       "refs": [
         "26.045",
@@ -2448,7 +2448,7 @@
         },
         {
           "h": "Notfall oder planbare Wartung?",
-          "p": "In echten Notfällen lässt Art. 26 ArGV 1 Überzeit auch nachts und an Sonntagen zu, etwa für Piketteinsätze, die einen Schaden verhindern oder beheben. Das SECO legt die Bestimmung eng aus: Planbare Arbeiten gehören nicht dazu. Unsere Einordnung: Eine kritische Lücke, die am 25. Dezember bekannt wird und bereits ausgenutzt wird, spricht für einen Notfall. Das monatliche Update oder eine Serverumstellung, die man bewusst in die ruhigen Tage legt, spricht dagegen. Halten Sie deshalb bei jedem Einsatz kurz fest, welche Lücke wann bekannt wurde und warum die Arbeit nicht warten konnte. Überzeit in solchen Sonderfällen ist teilweise innert sechs Wochen mit Freizeit auszugleichen."
+          "p": "In echten Notfällen lässt Art. 26 ArGV 1 Überzeit auch nachts und an Sonntagen zu, etwa für Piketteinsätze, die einen Schaden verhindern oder beheben. Das SECO legt die Bestimmung eng aus: Planbare Arbeiten gehören nicht dazu. Unsere Einordnung: Eine kritische Lücke, die am 25. Dezember bekannt wird und bereits ausgenutzt wird, spricht für einen Notfall. Das monatliche Update oder eine Serverumstellung, die man bewusst in die ruhigen Tage legt, spricht dagegen. Halte deshalb bei jedem Einsatz kurz fest, welche Lücke wann bekannt wurde und warum die Arbeit nicht warten konnte. Überzeit in solchen Sonderfällen ist teilweise innert sechs Wochen mit Freizeit auszugleichen."
         },
         {
           "h": "Systeme abgeschaltet: Wer trägt den Arbeitsausfall?",
@@ -2594,8 +2594,8 @@
           "p": "Im Urteil 8C_641/2025 vom 30. Oktober 2026 ging es um einen Malermeister, der über die Feiertage 2024 nach Deutschland reiste. Am 19. Dezember 2024 verfügte die Suva, dass er keine Rente erhält. Weil er erkrankte, kam er erst am 19. Februar 2025 zurück, die Einsprachefrist war am 3. Februar abgelaufen. Die Suva stellte die Frist nicht wieder her. Das Bundesgericht hatte nur zu prüfen, ob die Beschwerde dagegen so aussichtslos war, dass kein Anwalt auf Staatskosten bezahlt wird, und bejahte das. Wer in einem laufenden Verfahren steckt, muss mit Post rechnen und dafür sorgen, dass sie jemand öffnet. Krankheit entschuldigt nur, wenn man weder selbst handeln noch jemanden beauftragen konnte."
         },
         {
-          "h": "So rechnen Sie die Frist über den Jahreswechsel",
-          "p": "Im Sozialversicherungsrecht stehen Fristen, die nach Tagen oder Monaten bestimmt sind, vom 18. Dezember bis und mit 2. Januar still (Art. 38 Abs. 4 ATSG). Zwei Beispiele: Trifft eine Verfügung am 21. Dezember 2026 ein, ist der 3. Januar 2027 der erste Tag, und die Frist endet am Montag, 1. Februar 2027. Traf die Verfügung schon am 7. Dezember ein, sind bis am 17. Dezember zehn Tage verbraucht. Die restlichen 20 Tage laufen ab dem 3. Januar, letzter Tag ist Freitag, 22. Januar 2027. Dieser Stillstand gilt für Verfahren nach dem ATSG. Übertragen Sie ihn nicht ungeprüft auf andere Bereiche wie Steuern, Verträge oder Betreibungen, dort gelten eigene Regeln."
+          "h": "So rechnest du die Frist über den Jahreswechsel",
+          "p": "Im Sozialversicherungsrecht stehen Fristen, die nach Tagen oder Monaten bestimmt sind, vom 18. Dezember bis und mit 2. Januar still (Art. 38 Abs. 4 ATSG). Zwei Beispiele: Trifft eine Verfügung am 21. Dezember 2026 ein, ist der 3. Januar 2027 der erste Tag, und die Frist endet am Montag, 1. Februar 2027. Traf die Verfügung schon am 7. Dezember ein, sind bis am 17. Dezember zehn Tage verbraucht. Die restlichen 20 Tage laufen ab dem 3. Januar, letzter Tag ist Freitag, 22. Januar 2027. Dieser Stillstand gilt für Verfahren nach dem ATSG. Übertrage ihn nicht ungeprüft auf andere Bereiche wie Steuern, Verträge oder Betreibungen, dort gelten eigene Regeln."
         },
         {
           "h": "Was das für Arbeitgeber bedeutet",
@@ -3600,7 +3600,7 @@
       ],
       "title": "Lohnausweis 2027: Bei Geschenken über CHF 600 zählt neu nur noch der Mehrbetrag",
       "seo_title": "Lohnausweis 2027: Neue Regel für Geschenke über CHF 600",
-      "teaser": "Die Steuerverwaltung hat am 14. Dezember die Wegleitung zum Lohnausweis für 2027 publiziert. Bei Naturalgeschenken fällt eine Falle weg, aber erst für das Steuerjahr 2027. Für die Lohnausweise, die Sie im Januar verschicken, gilt noch die strengere Regel, und die AHV rechnet anders.",
+      "teaser": "Die Steuerverwaltung hat am 14. Dezember die Wegleitung zum Lohnausweis für 2027 publiziert. Bei Naturalgeschenken fällt eine Falle weg, aber erst für das Steuerjahr 2027. Für die Lohnausweise, die du im Januar verschickst, gilt noch die strengere Regel, und die AHV rechnet anders.",
       "summary": "Die Eidgenössische Steuerverwaltung hat am 14. Dezember 2026 die Wegleitung zum Lohnausweis und die dazugehörigen FAQ mit Gültigkeit ab 1. Januar 2027 aufgeschaltet. Übersteigen übliche Naturalgeschenke CHF 600 im Jahr, ist neu nur noch der übersteigende Teil in Ziffer 2.3 zu deklarieren, bisher war es der ganze Betrag. Die Lohnausweise für 2026 folgen noch der alten Regel. Die AHV-Wegleitung erfasst beim Überschreiten auch 2027 den gesamten Wert, sodass Steuer und AHV bei Geschenken auseinanderlaufen.",
       "sections": [
         {
@@ -3841,7 +3841,7 @@
         }
       ],
       "takeaways": [
-        "Prüfen Sie bis Ende Dezember, ob Ihr Betrieb oder ein Betriebsteil Zustelldienste erbringt, auch als Subunternehmer oder mit eigener Paket- und Kurierlogistik.",
+        "Prüfe bis Ende Dezember, ob dein Betrieb oder ein Betriebsteil Zustelldienste erbringt, auch als Subunternehmer oder mit eigener Paket- und Kurierlogistik.",
         "Lohnlisten mit der GAV-Lohntabelle und allfälligen kantonalen Mindestlöhnen abgleichen; bei Stundenlöhnern Ferien- und Feiertagszuschläge sowie den Vollzugskostenabzug im Januar-Lohnlauf korrekt einrichten.",
         "Einsatzplanung auf die Zwei-Stunden-Regel ausrichten und eine Zeiterfassung bereitstellen, die bei Kontrollen der paritätischen Kommission vorgewiesen werden kann.",
         "Wer mit selbständigen Kurieren arbeitet, sollte die Abgrenzung zum Arbeitsverhältnis sorgfältig dokumentieren, denn wird ein Kurier als Arbeitnehmer eingestuft, kann er die GAV-Mindeststandards einfordern."
@@ -3958,7 +3958,7 @@
       ],
       "title": "Lohnrunde 2027: Gewerkschaften melden im Schnitt 0,7 Prozent, meist nur Teuerungsausgleich",
       "seo_title": "Lohnrunde 2027: Im Schnitt 0,7 Prozent mehr Lohn",
-      "teaser": "Travailsuisse hat die Ergebnisse der Lohnverhandlungen für 2027 vorgelegt: Im Durchschnitt steigen die Löhne um 0,7 Prozent. Für viele reicht das knapp für die Teuerung, nicht aber für die höheren Krankenkassenprämien. Was die Bilanz für Ihre Lohnkommunikation im Januar bedeutet.",
+      "teaser": "Travailsuisse hat die Ergebnisse der Lohnverhandlungen für 2027 vorgelegt: Im Durchschnitt steigen die Löhne um 0,7 Prozent. Für viele reicht das knapp für die Teuerung, nicht aber für die höheren Krankenkassenprämien. Was die Bilanz für deine Lohnkommunikation im Januar bedeutet.",
       "summary": "Der Arbeitnehmerdachverband Travailsuisse beziffert die durchschnittliche Lohnerhöhung 2027 aus den von ihm und seinen Verbänden geführten Verhandlungen auf 0,7 Prozent und spricht von einer «durchzogenen» Bilanz. Gefordert hatte er im Sommer mindestens 2 Prozent. In vielen Branchen sei die Teuerung ausgeglichen worden, Reallohnerhöhungen blieben die Ausnahme. Die Zahl liegt unter den rund 1 Prozent, welche die Firmen laut Umfragen budgetiert hatten; die Nationalbank rechnet für 2027 mit 0,9 Prozent Teuerung.",
       "sections": [
         {
@@ -4487,7 +4487,7 @@
         "GAV",
         "Vergütung"
       ],
-      "title": "Lohnabschlüsse 2027: Coop 1,1, Migros 1,6, Aldi 0,5 Prozent, was die ersten Zahlen für Ihre Lohnrunde zeigen",
+      "title": "Lohnabschlüsse 2027: Coop 1,1, Migros 1,6, Aldi 0,5 Prozent, was die ersten Zahlen für deine Lohnrunde zeigen",
       "teaser": "Die ersten grossen Arbeitgeber haben ihre Lohnrunde 2027 kommuniziert. Die Spannweite ist gross, und neben dem Prozentsatz zählen Arbeitszeit, Pensionskasse und Zusatzleistungen. Ein Überblick mit Einordnung für HR.",
       "summary": "Für 2027 erhöht Coop die Lohnsumme um 1,1 Prozent, die Migros-Gruppe investiert zusammen mit den unternehmensspezifischen Massnahmen 1,6 Prozent, und Aldi Suisse hat am 10. Dezember 0,5 Prozent mehr Lohn angekündigt. Bei der Swiss (Bodenpersonal) und den SBB sind die Verhandlungen gescheitert; die Swiss erhöht die Lohnsumme trotzdem um 1,3 Prozent, bei den SBB entscheidet ein Schiedsgericht. Die Abschlüsse bewegen sich damit um die rund 1 Prozent, welche die Unternehmen laut Umfragen budgetiert haben.",
       "sections": [
@@ -4509,10 +4509,10 @@
         }
       ],
       "takeaways": [
-        "Vergleichen Sie Ihre Lohnrunde nicht nur mit dem Prozentsatz anderer Firmen, sondern mit dem Gesamtpaket aus Lohn, Arbeitszeit, Vorsorge und Zusatzleistungen.",
-        "Eine generelle Erhöhung bis zu einer Lohnschwelle und individuelle Anpassungen darüber sind ein bewährtes Modell, wenn das Budget knapp ist; legen Sie die Kriterien schriftlich fest und prüfen Sie die Lohngleichheit.",
+        "Vergleiche deine Lohnrunde nicht nur mit dem Prozentsatz anderer Firmen, sondern mit dem Gesamtpaket aus Lohn, Arbeitszeit, Vorsorge und Zusatzleistungen.",
+        "Eine generelle Erhöhung bis zu einer Lohnschwelle und individuelle Anpassungen darüber sind ein bewährtes Modell, wenn das Budget knapp ist; lege die Kriterien schriftlich fest und prüfe die Lohngleichheit.",
         "Unter einem GAV prüfen, welche Mindestanhebungen, Fristen und Verfahren für den Fall gelten, dass keine Einigung zustande kommt.",
-        "Bereiten Sie für die Kommunikation im Januar eine kurze Erklärung zur Teuerung 2026 und zur Zusammensetzung der Erhöhung vor."
+        "Bereite für die Kommunikation im Januar eine kurze Erklärung zur Teuerung 2026 und zur Zusammensetzung der Erhöhung vor."
       ],
       "refs": [
         "Lohnrunde 2027"
@@ -6005,7 +6005,7 @@
         }
       ],
       "takeaways": [
-        "Ausserhalb der Engpassberufe ist der Bewerbermarkt günstig. Rechnen Sie mit mehr Bewerbungen pro Inserat und planen Sie Kapazität für Vorselektion und rasche Rückmeldungen ein.",
+        "Ausserhalb der Engpassberufe ist der Bewerbermarkt günstig. Rechne mit mehr Bewerbungen pro Inserat und plane Kapazität für Vorselektion und rasche Rückmeldungen ein.",
         "Ab 1. Januar 2027 gilt die neue Liste der meldepflichtigen Berufsarten, neu u.a. mit Verkaufspersonal im Detailhandel. Offene Stellen vor der Ausschreibung gegen die Liste prüfen und dem RAV melden; die Informationsfrist von fünf Arbeitstagen einplanen.",
         "Junior- und Traineestellen jetzt besetzen: Das Angebot an jungen Hochschulabsolventinnen und -absolventen ist gross, und Nachwuchsaufbau zahlt sich im nächsten Aufschwung aus.",
         "Den saisonalen Anstieg nicht überbewerten: Für die Personalplanung sind die saisonbereinigten Zahlen und der Vorjahresvergleich die bessere Grundlage."
@@ -6097,10 +6097,10 @@
         }
       ],
       "takeaways": [
-        "Prüfen Sie jedes Bonusmodell nach Inhalt, nicht nach Bezeichnung. Eine feste Formel ohne Spielraum macht aus dem «freiwilligen» Bonus Lohn.",
+        "Prüfe jedes Bonusmodell nach Inhalt, nicht nach Bezeichnung. Eine feste Formel ohne Spielraum macht aus dem «freiwilligen» Bonus Lohn.",
         "Stichtagsklauseln («nur bei ungekündigtem Arbeitsverhältnis») wirken nur bei echten Gratifikationen. Bei fest zugesagten Beträgen, auch Eintritts- und Retentionsboni, droht eine anteilige Zahlungspflicht (BGer 4A_506/2023).",
-        "Halten Sie den Freiwilligkeitsvorbehalt im Vertrag oder Reglement fest und wenden Sie ihn in schwachen Jahren tatsächlich an, damit er nicht zur leeren Floskel wird.",
-        "Achten Sie bei tiefen und mittleren Löhnen auf das Verhältnis von Bonus zu Fixlohn. Ab dem fünffachen Medianlohn (gemäss Fachauswertung der Lohnstrukturerhebung 2024 rund 403'000 Franken pro Jahr) entfällt diese Prüfung.",
+        "Halte den Freiwilligkeitsvorbehalt im Vertrag oder Reglement fest und wende ihn in schwachen Jahren tatsächlich an, damit er nicht zur leeren Floskel wird.",
+        "Achte bei tiefen und mittleren Löhnen auf das Verhältnis von Bonus zu Fixlohn. Ab dem fünffachen Medianlohn (gemäss Fachauswertung der Lohnstrukturerhebung 2024 rund 403'000 Franken pro Jahr) entfällt diese Prüfung.",
         "Keine Bonuskürzung für die ersten acht Wochen nach der Geburt und nicht wegen bezogener Ferien; Kürzungen für weitere Abwesenheiten sachlich begründen und dokumentieren.",
         "Zielvereinbarungen rechtzeitig festlegen und am Jahresende beurteilen; fehlende Ziele können teuer werden."
       ],
@@ -6497,7 +6497,7 @@
       ],
       "takeaways": [
         "Bis zu einem Inkrafttreten bleibt es bei der Bewilligungspflicht für Asylsuchende mit Ausweis N. Arbeiten erst nach dem positiven Entscheid der kantonalen Behörde beginnen lassen, sonst drohen Sanktionen wegen Beschäftigung ohne Bewilligung.",
-        "Für Personen mit Ausweis B (Flüchtlinge), F und S genügt schon heute eine Meldung vor Arbeitsbeginn über EasyGov.swiss; prüfen Sie, ob Ihre Onboarding-Checklisten die verschiedenen Ausweise korrekt unterscheiden und auch das Austrittsdatum melden.",
+        "Für Personen mit Ausweis B (Flüchtlinge), F und S genügt schon heute eine Meldung vor Arbeitsbeginn über EasyGov.swiss; prüfe, ob deine Onboarding-Checklisten die verschiedenen Ausweise korrekt unterscheiden und auch das Austrittsdatum melden.",
         "Wer regelmässig Geflüchtete rekrutiert, etwa in Gastronomie, Logistik, Reinigung oder Pflege, kann sich über den Arbeitgeberverband oder die Branche an der Vernehmlassung bis im März 2027 beteiligen.",
         "Die neuen Bezeichnungen «individueller» und «kollektiver Schutz» kommen erst mit der Gesetzesänderung; HR-Systeme und Formulare müssen jetzt noch nicht angepasst werden."
       ],
@@ -6702,12 +6702,12 @@
         }
       ],
       "takeaways": [
-        "Legen Sie im Reglement gegen Belästigung und Mobbing fest, wer Meldungen entgegennimmt, wer untersucht und wann eine externe Stelle beigezogen wird. Formulieren Sie Verfahrensrechte so, dass Sie sie im Ernstfall einhalten können.",
-        "Konfrontieren Sie die beschuldigte Person mit konkreten Vorwürfen, legen Sie jedes Protokoll zum Gegenlesen vor und ermöglichen Sie eine schriftliche Stellungnahme. Das ist nach 4A_368/2023 der Kern eines fairen Verfahrens.",
-        "Steht eine fristlose Kündigung im Raum, beginnen Sie die Abklärung sofort, treiben Sie sie ohne Unterbruch voran und dokumentieren Sie jeden Schritt mit Datum. Nach Abschluss bleiben in der Regel nur zwei bis drei Arbeitstage für den Entscheid.",
-        "Schützen Sie die meldende Person vor Nachteilen. Versetzungen oder Kündigungen während und bis sechs Monate nach einem Beschwerdeverfahren brauchen einen klar dokumentierten, sachlichen Grund (Art. 10 GlG).",
-        "Führen Sie Untersuchungsakten getrennt vom Personaldossier, beschränken Sie den Zugriff und prüfen Sie Auskunftsbegehren mit Blick auf den Schutz von Zeugen und meldenden Personen (Art. 25 und 26 DSG).",
-        "Schulen Sie Führungskräfte und Vertrauenspersonen und halten Sie Präventionsmassnahmen schriftlich fest; das ist Ihre Entlastung nach Art. 5 Abs. 3 GlG."
+        "Lege im Reglement gegen Belästigung und Mobbing fest, wer Meldungen entgegennimmt, wer untersucht und wann eine externe Stelle beigezogen wird. Formuliere Verfahrensrechte so, dass du sie im Ernstfall einhalten kannst.",
+        "Konfrontiere die beschuldigte Person mit konkreten Vorwürfen, lege jedes Protokoll zum Gegenlesen vor und ermögliche eine schriftliche Stellungnahme. Das ist nach 4A_368/2023 der Kern eines fairen Verfahrens.",
+        "Steht eine fristlose Kündigung im Raum, beginne die Abklärung sofort, treibe sie ohne Unterbruch voran und dokumentiere jeden Schritt mit Datum. Nach Abschluss bleiben in der Regel nur zwei bis drei Arbeitstage für den Entscheid.",
+        "Schütze die meldende Person vor Nachteilen. Versetzungen oder Kündigungen während und bis sechs Monate nach einem Beschwerdeverfahren brauchen einen klar dokumentierten, sachlichen Grund (Art. 10 GlG).",
+        "Führe Untersuchungsakten getrennt vom Personaldossier, beschränke den Zugriff und prüfe Auskunftsbegehren mit Blick auf den Schutz von Zeugen und meldenden Personen (Art. 25 und 26 DSG).",
+        "Schule Führungskräfte und Vertrauenspersonen und halte Präventionsmassnahmen schriftlich fest; das ist deine Entlastung nach Art. 5 Abs. 3 GlG."
       ],
       "refs": [
         "Art. 328 OR",
@@ -6792,9 +6792,9 @@
         }
       ],
       "takeaways": [
-        "Rechnen Sie bei der Kommunikation der Lohnrunde mit Nachfragen zur Kaufkraft. Erklären Sie, wie sich die Erhöhung zusammensetzt (generell, individuell, Beförderungen) und wie sie im Vergleich zur Teuerung steht.",
-        "Vergleichen Sie Ihre Lohnentwicklung mit der passenden Messgrösse: Budgetumfragen mit Budgetumfragen, den BFS-Lohnindex mit der Entwicklung bei unveränderter Belegschaft.",
-        "Prüfen Sie, ob Sie GAV-Mindestlöhne oder kantonale Mindestlöhne einhalten müssen, die per 1. Januar 2027 angepasst werden; diese gehen jeder freiwilligen Lohnpolitik vor.",
+        "Rechne bei der Kommunikation der Lohnrunde mit Nachfragen zur Kaufkraft. Erkläre, wie sich die Erhöhung zusammensetzt (generell, individuell, Beförderungen) und wie sie im Vergleich zur Teuerung steht.",
+        "Vergleiche deine Lohnentwicklung mit der passenden Messgrösse: Budgetumfragen mit Budgetumfragen, den BFS-Lohnindex mit der Entwicklung bei unveränderter Belegschaft.",
+        "Prüfe, ob du GAV-Mindestlöhne oder kantonale Mindestlöhne einhalten musst, die per 1. Januar 2027 angepasst werden; diese gehen jeder freiwilligen Lohnpolitik vor.",
         "Wenn das Budget knapp ist, können gezielte Erhöhungen bei tiefen Löhnen oder bei grossen Abweichungen in der Lohngleichheitsanalyse besonders wirksam sein."
       ],
       "sources": [
@@ -6859,9 +6859,9 @@
         }
       ],
       "takeaways": [
-        "Rechtlich ändert sich vorerst nichts, aber die Beweislast bei Belästigungsfällen bleibt beim Arbeitgeber. Prüfen Sie, ob Ihr Reglement gegen Mobbing und sexuelle Belästigung aktuell, bekannt und leicht auffindbar ist.",
-        "Benennen Sie eine interne und idealerweise eine externe Vertrauensstelle und halten Sie fest, wie Meldungen vertraulich aufgenommen und untersucht werden.",
-        "Denken Sie die Arbeitswelt so breit wie das Übereinkommen: Kundenkontakt, Geschäftsreisen, Firmenanlässe sowie Chats und Mails gehören in Prävention und Schulungen.",
+        "Rechtlich ändert sich vorerst nichts, aber die Beweislast bei Belästigungsfällen bleibt beim Arbeitgeber. Prüfe, ob dein Reglement gegen Mobbing und sexuelle Belästigung aktuell, bekannt und leicht auffindbar ist.",
+        "Benenne eine interne und idealerweise eine externe Vertrauensstelle und halte fest, wie Meldungen vertraulich aufgenommen und untersucht werden.",
+        "Denk die Arbeitswelt so breit wie das Übereinkommen: Kundenkontakt, Geschäftsreisen, Firmenanlässe sowie Chats und Mails gehören in Prävention und Schulungen.",
         "Führungskräfte regelmässig schulen und Massnahmen dokumentieren; das ist die Grundlage, um sich im Streitfall nach Art. 5 Abs. 3 GlG entlasten zu können."
       ],
       "refs": [
@@ -7599,7 +7599,7 @@
         }
       ],
       "takeaways": [
-        "Für die Anstellung von Personen mit Status S genügt heute eine Meldung bei der kantonalen Behörde oder über EasyGov.swiss; prüfen Sie, ob Ihre Onboarding-Prozesse noch mit der alten Bewilligungspflicht rechnen.",
+        "Für die Anstellung von Personen mit Status S genügt heute eine Meldung bei der kantonalen Behörde oder über EasyGov.swiss; prüfe, ob deine Onboarding-Prozesse noch mit der alten Bewilligungspflicht rechnen.",
         "Der geplante Anspruch auf Kantonswechsel erweitert den Rekrutierungsradius, etwa für Stellen mit Schichtarbeit oder langen Arbeitswegen. Bis zum Inkrafttreten gelten die bisherigen kantonalen Regeln.",
         "Wer Absolventinnen und Absolventen einer höheren Fachschule oder Postdocs aus Drittstaaten beschäftigt, sollte die weitere Beratung verfolgen; die erleichterte Zulassung ist an ein hohes wissenschaftliches oder wirtschaftliches Interesse geknüpft.",
         "Bei Status S gilt wie bei allen Anstellungen die Einhaltung der üblichen Lohn- und Arbeitsbedingungen; im Zweifel beim kantonalen Migrationsamt nachfragen."
@@ -7980,12 +7980,12 @@
         }
       ],
       "takeaways": [
-        "Werten Sie Überzeit pro Kalenderjahr und Person aus; die Grenzen von 170 bzw. 140 Stunden und die 60-Stunden-Schwelle beim Büropersonal beziehen sich auf das Jahr 2026.",
-        "Lassen Sie keine Ferien per Jahresende «verfallen»: Ferienansprüche verjähren erst nach fünf Jahren, Verfallklauseln sind unwirksam.",
-        "Zahlen Sie Feriensaldi während des Arbeitsverhältnisses nicht aus, sondern planen und ordnen Sie den Bezug an, mit frühzeitiger Ankündigung und Rücksicht auf die Wünsche der Mitarbeitenden.",
-        "Verrechnen Sie Minusstunden nicht, wenn sie entstanden sind, weil der Betrieb keine Arbeit hatte; bei Gleitzeit entscheidet das Reglement.",
-        "Prüfen Sie, ob Ihre Arbeitsverträge Überstunden schriftlich regeln und zwischen Überstunden und Überzeit unterscheiden.",
-        "Stellen Sie sicher, dass die Zeiterfassung den Anforderungen von Art. 73 ArGV 1 entspricht oder die Voraussetzungen von Art. 73a oder 73b nachweisbar erfüllt sind."
+        "Werte Überzeit pro Kalenderjahr und Person aus; die Grenzen von 170 bzw. 140 Stunden und die 60-Stunden-Schwelle beim Büropersonal beziehen sich auf das Jahr 2026.",
+        "Lass keine Ferien per Jahresende «verfallen»: Ferienansprüche verjähren erst nach fünf Jahren, Verfallklauseln sind unwirksam.",
+        "Zahle Feriensaldi während des Arbeitsverhältnisses nicht aus, sondern plane den Bezug und ordne ihn an, mit frühzeitiger Ankündigung und Rücksicht auf die Wünsche der Mitarbeitenden.",
+        "Verrechne Minusstunden nicht, wenn sie entstanden sind, weil der Betrieb keine Arbeit hatte; bei Gleitzeit entscheidet das Reglement.",
+        "Prüfe, ob deine Arbeitsverträge Überstunden schriftlich regeln und zwischen Überstunden und Überzeit unterscheiden.",
+        "Stelle sicher, dass die Zeiterfassung den Anforderungen von Art. 73 ArGV 1 entspricht oder die Voraussetzungen von Art. 73a oder 73b nachweisbar erfüllt sind."
       ],
       "refs": [
         "Art. 321c OR",
@@ -8240,12 +8240,12 @@
         }
       ],
       "takeaways": [
-        "Zählen Sie die Schwellenwerte pro Betrieb und über 30 Tage, inklusive Änderungskündigungen und vorzeitig beendeter Befristungen, bevor der Abbau intern kommuniziert wird.",
-        "Halten Sie den Entscheid bis zum Ende der Konsultation offen und dokumentieren Sie das: keine datierten Kündigungsschreiben, keine terminierten Trennungsgespräche, keine feststehenden Zahlen in der Kommunikation.",
-        "Planen Sie eine Konsultationsfrist, die der Komplexität entspricht; als Faustregel nennt die Fachliteratur 10 bis 14 Tage für übliche Fälle, bei komplexen Restrukturierungen mehr.",
-        "Beantworten Sie jeden Vorschlag der Belegschaft schriftlich und begründet; das ist im Streitfall Ihr wichtigster Nachweis.",
-        "Rechnen Sie das Austrittsdatum ab der Anzeige an das Arbeitsamt (frühestens plus 30 Tage) und prüfen Sie für jede Person die Sperrfristen.",
-        "Klären Sie bei 250 und mehr Mitarbeitenden früh, mit wem der Sozialplan zu verhandeln ist, und budgetieren Sie ihn realistisch."
+        "Zähle die Schwellenwerte pro Betrieb und über 30 Tage, inklusive Änderungskündigungen und vorzeitig beendeter Befristungen, bevor der Abbau intern kommuniziert wird.",
+        "Halte den Entscheid bis zum Ende der Konsultation offen und dokumentiere das: keine datierten Kündigungsschreiben, keine terminierten Trennungsgespräche, keine feststehenden Zahlen in der Kommunikation.",
+        "Plane eine Konsultationsfrist, die der Komplexität entspricht; als Faustregel nennt die Fachliteratur 10 bis 14 Tage für übliche Fälle, bei komplexen Restrukturierungen mehr.",
+        "Beantworte jeden Vorschlag der Belegschaft schriftlich und begründet; das ist im Streitfall dein wichtigster Nachweis.",
+        "Rechne das Austrittsdatum ab der Anzeige an das Arbeitsamt (frühestens plus 30 Tage) und prüfe für jede Person die Sperrfristen.",
+        "Kläre bei 250 und mehr Mitarbeitenden früh, mit wem der Sozialplan zu verhandeln ist, und budgetiere ihn realistisch."
       ],
       "refs": [
         "Art. 335d OR",
@@ -9157,7 +9157,7 @@
         }
       ],
       "takeaways": [
-        "Rechnen Sie in der mittelfristigen Personalkostenplanung mit 0,1 Lohnprozent mehr Arbeitgeberbeitrag an die IV, voraussichtlich ab 2030; bei Löhnen über CHF 181'440 kommt befristet ein Zusatzbeitrag auf dem übersteigenden Teil hinzu.",
+        "Rechne in der mittelfristigen Personalkostenplanung mit 0,1 Lohnprozent mehr Arbeitgeberbeitrag an die IV, voraussichtlich ab 2030; bei Löhnen über CHF 181'440 kommt befristet ein Zusatzbeitrag auf dem übersteigenden Teil hinzu.",
         "Arbeitgeberverbände und Branchenverbände sammeln bis zur Vernehmlassungsfrist vom 4. Februar 2027 Stellungnahmen; wer Erfahrungen aus Eingliederungsfällen einbringen will, sollte sich dort melden.",
         "Lohnsoftware und Reglemente müssen vorerst nicht angepasst werden: Es handelt sich um einen Vorentwurf, Sätze und Zeitpunkt können sich im Parlament noch ändern.",
         "Das Case Management bei langen Absenzen bleibt wichtig: Die Reform setzt stärker auf Integration, und frühe Meldung an die IV-Stelle erleichtert den Wiedereinstieg."
@@ -9226,7 +9226,7 @@
       ],
       "takeaways": [
         "Wer über eine eigene App oder Plattform Arbeit in EU-Staaten organisiert, sollte die Vertragsmodelle mit Selbständigen jetzt im Licht der Vermutung prüfen und die Umsetzung im jeweiligen Land verfolgen.",
-        "Dokumentieren Sie, welche automatisierten Systeme Aufträge zuteilen, Leistung bewerten oder Konten sperren, und stellen Sie sicher, dass einschneidende Entscheide von Menschen getroffen und begründet werden.",
+        "Dokumentiere, welche automatisierten Systeme Aufträge zuteilen, Leistung bewerten oder Konten sperren, und stelle sicher, dass einschneidende Entscheide von Menschen getroffen und begründet werden.",
         "Für Einsätze in der Schweiz ändert sich rechtlich nichts: Massgebend bleiben Weisungsgebundenheit, Integration und Unternehmerrisiko im Einzelfall.",
         "Konzerne mit EU-Gesellschaften sollten Plattformarbeit in die bestehende Compliance zur EU-KI-Verordnung und zum Datenschutz einbinden, da sich die Pflichten überschneiden."
       ],
@@ -9409,10 +9409,10 @@
         }
       ],
       "takeaways": [
-        "Prüfen Sie mit Produktion und Vertrieb, welche Maschinen ab dem 20. Januar 2027 in die EU geliefert werden und ob sie unter die Kategorien mit Pflicht zur Drittprüfung fallen.",
+        "Prüfe mit Produktion und Vertrieb, welche Maschinen ab dem 20. Januar 2027 in die EU geliefert werden und ob sie unter die Kategorien mit Pflicht zur Drittprüfung fallen.",
         "Ein Vertreter in der EU ist nach der Einigung vom 18. Dezember 2026 nicht nötig; Verträge mit Händlern, Importeuren und Kunden (Verantwortung, Dokumentation, Haftung) trotzdem auf das neue Recht abstimmen.",
-        "Lassen Sie Konformitätserklärungen, Betriebsanleitungen und Risikobeurteilungen auf das neue Recht umstellen, inklusive Cybersicherheit; Lieferdatum vor oder nach dem Stichtag ist entscheidend.",
-        "Verfolgen Sie die Inkraftsetzung der revidierten Schweizer MaschV und allfällige Übergangsregeln des SECO; diese können sich kurzfristig ergeben."
+        "Lass Konformitätserklärungen, Betriebsanleitungen und Risikobeurteilungen auf das neue Recht umstellen, inklusive Cybersicherheit; Lieferdatum vor oder nach dem Stichtag ist entscheidend.",
+        "Verfolge die Inkraftsetzung der revidierten Schweizer MaschV und allfällige Übergangsregeln des SECO; diese können sich kurzfristig ergeben."
       ],
       "refs": [
         "Verordnung (EU) 2023/1230",
@@ -9483,9 +9483,9 @@
         }
       ],
       "takeaways": [
-        "Erfassen Sie alle Personen, die regelmässig auf Auftragsbasis für Ihr Unternehmen arbeiten, und prüfen Sie Weisungsgebundenheit, Integration in Abläufe und Unternehmerrisiko.",
-        "Verlassen Sie sich nicht auf die Vertragsbezeichnung: Entscheidend ist, wie die Zusammenarbeit tatsächlich gelebt wird (Arbeitszeiten, Preisgestaltung, Kontrolle, Exklusivität).",
-        "Lassen Sie sich bei Zweifeln die Selbständigkeit für das konkrete Auftragsverhältnis von der Ausgleichskasse bestätigen, bevor Nachforderungen für mehrere Jahre drohen.",
+        "Erfasse alle Personen, die regelmässig auf Auftragsbasis für dein Unternehmen arbeiten, und prüfe Weisungsgebundenheit, Integration in Abläufe und Unternehmerrisiko.",
+        "Verlass dich nicht auf die Vertragsbezeichnung: Entscheidend ist, wie die Zusammenarbeit tatsächlich gelebt wird (Arbeitszeiten, Preisgestaltung, Kontrolle, Exklusivität).",
+        "Lass dir bei Zweifeln die Selbständigkeit für das konkrete Auftragsverhältnis von der Ausgleichskasse bestätigen, bevor Nachforderungen für mehrere Jahre drohen.",
         "Wer Angestellte durch Selbständige ersetzen will, muss neben dem Statusrisiko auch die Regeln zur Massenentlassung beachten (Art. 335d ff. OR)."
       ],
       "refs": [
@@ -9553,9 +9553,9 @@
       ],
       "takeaways": [
         "Für die Lohnabrechnung 2027 ändert sich durch diese Abstimmung nichts; die AHV-Beitragssätze bleiben gleich.",
-        "Rechnen Sie mit Fragen von älteren Mitarbeitenden und Pensionierten zur 13. Rente: Sie wird im Dezember 2026 einmal jährlich ausbezahlt, unabhängig vom Abstimmungsergebnis.",
+        "Rechne mit Fragen von älteren Mitarbeitenden und Pensionierten zur 13. Rente: Sie wird im Dezember 2026 einmal jährlich ausbezahlt, unabhängig vom Abstimmungsergebnis.",
         "Bei einem Ja: Finanz und Einkauf frühzeitig auf die Mehrwertsteuer-Umstellung (frühestens 2028) hinweisen.",
-        "Verfolgen Sie die AHV-Finanzierung weiter: Bei einem Nein dürften alternative Finanzierungswege, darunter Lohnbeiträge, erneut diskutiert werden."
+        "Verfolge die AHV-Finanzierung weiter: Bei einem Nein dürften alternative Finanzierungswege, darunter Lohnbeiträge, erneut diskutiert werden."
       ],
       "refs": [
         "Art. 130 BV",
@@ -9615,9 +9615,9 @@
         }
       ],
       "takeaways": [
-        "Prüfen Sie bei jeder Restrukturierung früh, ob die Schwellenwerte nach Art. 335d OR innerhalb von 30 Tagen erreicht werden, inklusive Änderungskündigungen.",
+        "Prüfe bei jeder Restrukturierung früh, ob die Schwellenwerte nach Art. 335d OR innerhalb von 30 Tagen erreicht werden, inklusive Änderungskündigungen.",
         "Keine Kündigungen und keine Entlassungsgespräche vor Abschluss der Konsultation und der Anzeige an das Arbeitsamt.",
-        "Dokumentieren Sie jeden Vorschlag der Belegschaft und Ihre begründete Antwort darauf; das ist Ihr wichtigster Beweis, dass das Verfahren ernst gemeint war.",
+        "Dokumentiere jeden Vorschlag der Belegschaft und deine begründete Antwort darauf; das ist dein wichtigster Beweis, dass das Verfahren ernst gemeint war.",
         "Ab 250 Mitarbeitenden und 30 Kündigungen ist ein Sozialplan Pflicht; darunter kann ein freiwilliger Sozialplan die Akzeptanz verbessern."
       ],
       "refs": [
@@ -9693,10 +9693,10 @@
         }
       ],
       "takeaways": [
-        "Prüfen Sie jetzt für jede Gruppengesellschaft Rechtsform, Revisionsart und Frist; AG mit ordentlicher Revision müssen bis 1. Januar 2027 gemeldet haben.",
-        "Klären Sie bei ausländischen Muttergesellschaften die Beteiligungskette bis zu den natürlichen Personen und dokumentieren Sie die Abklärung.",
-        "Legen Sie AGOV-Logins und EasyGov-Berechtigungen frühzeitig an; Vollmachten für Treuhänder brauchen Zeit.",
-        "Verankern Sie einen Prozess, der Änderungen (Aktienübertragungen, Kapitalerhöhungen, neue Verträge) innert eines Monats meldet; Verantwortung trägt der Verwaltungsrat bzw. die Geschäftsführung."
+        "Prüfe jetzt für jede Gruppengesellschaft Rechtsform, Revisionsart und Frist; AG mit ordentlicher Revision müssen bis 1. Januar 2027 gemeldet haben.",
+        "Kläre bei ausländischen Muttergesellschaften die Beteiligungskette bis zu den natürlichen Personen und dokumentiere die Abklärung.",
+        "Lege AGOV-Logins und EasyGov-Berechtigungen frühzeitig an; Vollmachten für Treuhänder brauchen Zeit.",
+        "Verankere einen Prozess, der Änderungen (Aktienübertragungen, Kapitalerhöhungen, neue Verträge) innert eines Monats meldet; Verantwortung trägt der Verwaltungsrat bzw. die Geschäftsführung."
       ],
       "refs": [
         "Art. 4 TJPG",
@@ -9895,7 +9895,7 @@
       "takeaways": [
         "Projekte, die auf die E-ID setzen (Kunden-Onboarding, Vertragsabschluss, digitale Personalprozesse), auf 2027 umplanen und Übergangslösungen beibehalten.",
         "Datenschutz früh mitdenken: Nur die Angaben abfragen, die für den Zweck nötig sind.",
-        "Die Entwicklerdokumentation zu swiyu beobachten, wenn Sie selbst Nachweise ausstellen oder prüfen wollen."
+        "Die Entwicklerdokumentation zu swiyu beobachten, wenn du selbst Nachweise ausstellen oder prüfen willst."
       ],
       "refs": [
         "BGEID"
@@ -9927,7 +9927,7 @@
         "Sozialpartnerschaft"
       ],
       "title": "Lohnrunde 2027: Firmen planen rund 1 Prozent, Gewerkschaften fordern deutlich mehr",
-      "teaser": "Die grossen Umfragen sind da: Unternehmen budgetieren für 2027 im Schnitt Lohnerhöhungen um 1 Prozent. Die Gewerkschaften verlangen 2 bis 2,5 Prozent. Was das für Ihre Lohnrunde bedeutet.",
+      "teaser": "Die grossen Umfragen sind da: Unternehmen budgetieren für 2027 im Schnitt Lohnerhöhungen um 1 Prozent. Die Gewerkschaften verlangen 2 bis 2,5 Prozent. Was das für deine Lohnrunde bedeutet.",
       "summary": "Laut UBS-Lohnumfrage planen Schweizer Unternehmen für 2027 im Durchschnitt 1,0 Prozent mehr Lohn, nach effektiv 1,1 Prozent im Jahr 2026. Die KOF-Umfrage kommt auf erwartete 1,2 Prozent. Gewerkschaften fordern 2 bis 2,5 Prozent, der Arbeitgeberverband rechnet mit rund 1 Prozent und will vor allem Leistungsträger berücksichtigen.",
       "sections": [
         {
@@ -10009,7 +10009,7 @@
         "Recruiting"
       ],
       "title": "Arbeitsmarkt im Stillstand: Arbeitslosenquote seit Monaten bei 3 Prozent",
-      "teaser": "Die Arbeitslosigkeit bewegt sich kaum noch, der Fachkräftemangel hat sich entspannt, doch in einigen Berufen bleibt es eng. Die wichtigsten Zahlen für Ihre Personalplanung.",
+      "teaser": "Die Arbeitslosigkeit bewegt sich kaum noch, der Fachkräftemangel hat sich entspannt, doch in einigen Berufen bleibt es eng. Die wichtigsten Zahlen für deine Personalplanung.",
       "summary": "Ende Oktober 2026 waren 141'015 Personen arbeitslos gemeldet, die Quote blieb bei 3,0 Prozent. Laut SECO herrscht seit rund sechs Monaten praktisch Stillstand. Der Fachkräftemangel hat sich gemäss Adecco-Index deutlich entspannt, Gesundheitsberufe, baunahe Führung und technische Fachleute bleiben aber Engpassbereiche.",
       "sections": [
         {
@@ -11237,7 +11237,7 @@
       "title": "Kurzarbeit 2027, Quellensteuer-Tarife und der GAV-Streit bei der Swiss",
       "intro": "Kurz vor dem Jahreswechsel stehen die Regeln für 2027 fest: Bei der Kurzarbeit gelten ab 1. Februar höchstens 18 statt 24 Monate, und alle 26 Kantone haben ihre Quellensteuertarife veröffentlicht. Das Parlament hat die Wintersession mit den Schlussabstimmungen abgeschlossen, der Nationalrat sagte Ja zum Paket Schweiz-EU, und der Bundesrat schickt die Betreuungszulage in die Vernehmlassung. Bei der Swiss ist ab Januar ein Pilotenstreik möglich. Das Bundesgericht bestätigt in zwei Urteilen strenge Anforderungen an die Zeiterfassung bei Kurzarbeit, und das FIFA-Urteil zu CHF 23 Millionen Boni zeigt, worauf Vergütungsausschüsse achten müssen.",
       "lead": "kurzarbeit-hoechstbezugsdauer-18-monate-februar-2027",
-      "aufhaenger": "Kurz vor Weihnachten hat das Parlament noch einmal aufgeräumt wie andere ihren Schreibtisch: zwölf Sonntagsverkäufe abgelehnt, die sechste Ferienwoche für Lernende mit einer einzigen Stimme versenkt und die Zuwanderungsabgabe mitten in der Nacht gestrichen. Die Swiss-Piloten drohen derweil mit Streik ab Januar, was immerhin beweist, dass auch im Cockpit jemand das Ende der Friedenspflicht im Kalender eingetragen hat. Und die FIFA hat gelernt, dass sich 23 Millionen Bonus leichter verteilen als zurückholen lassen. Für Sie heisst das vor allem: Kurzarbeit nachrechnen, Quellensteuertarife einspielen und dann mit gutem Gewissen in die Festtage."
+      "aufhaenger": "Kurz vor Weihnachten hat das Parlament noch einmal aufgeräumt wie andere ihren Schreibtisch: zwölf Sonntagsverkäufe abgelehnt, die sechste Ferienwoche für Lernende mit einer einzigen Stimme versenkt und die Zuwanderungsabgabe mitten in der Nacht gestrichen. Die Swiss-Piloten drohen derweil mit Streik ab Januar, was immerhin beweist, dass auch im Cockpit jemand das Ende der Friedenspflicht im Kalender eingetragen hat. Und die FIFA hat gelernt, dass sich 23 Millionen Bonus leichter verteilen als zurückholen lassen. Für dich heisst das vor allem: Kurzarbeit nachrechnen, Quellensteuertarife einspielen und dann mit gutem Gewissen in die Festtage."
     }
   ]
 }

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Recherche : trouver actualités RH, jugements et lois · HR Radar</title>
 
-<meta name="description" content="Recherchez dans tous les articles de HR Radar sur le droit du travail, le salaire, les assurances sociales, les lois et le Legal &amp; Compliance en Suisse.">
+<meta name="description" content="Recherche dans tous les articles de HR Radar sur le droit du travail, le salaire, les assurances sociales, les lois et le Legal &amp; Compliance en Suisse.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://hr-radar.ch/fr/suche.html">
 <meta property="og:url" content="https://hr-radar.ch/fr/suche.html">
@@ -13,14 +13,14 @@
 <meta property="og:locale" content="fr_CH">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Recherche">
-<meta property="og:description" content="Recherchez dans tous les articles de HR Radar sur le droit du travail, le salaire, les assurances sociales, les lois et le Legal &amp; Compliance en Suisse.">
+<meta property="og:description" content="Recherche dans tous les articles de HR Radar sur le droit du travail, le salaire, les assurances sociales, les lois et le Legal &amp; Compliance en Suisse.">
 <meta property="og:image" content="https://hr-radar.ch/assets/og/default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@hrradar_ch">
 <meta name="twitter:title" content="Recherche">
-<meta name="twitter:description" content="Recherchez dans tous les articles de HR Radar sur le droit du travail, le salaire, les assurances sociales, les lois et le Legal &amp; Compliance en Suisse.">
+<meta name="twitter:description" content="Recherche dans tous les articles de HR Radar sur le droit du travail, le salaire, les assurances sociales, les lois et le Legal &amp; Compliance en Suisse.">
 <meta name="twitter:image" content="https://hr-radar.ch/assets/og/default.png">
 <meta name="theme-color" content="#ffd76e">
 <link rel="icon" href="../assets/og/favicon-192.png" sizes="192x192" type="image/png">
@@ -59,7 +59,7 @@
 <main id="inhalt" tabindex="-1">
 <div class="narrow page">
 <span class="eyebrow"><span class="pill">Recherche</span></span>
-<h1>Que cherchez-vous ?</h1>
+<h1>Que cherches-tu ?</h1>
 <div class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><input type="search" id="q" placeholder="p. ex. licenciement, LPP, IA, art. 336 CO" aria-label="Rechercher sur le site" autocomplete="off" autofocus></div>
 <p class="search-status" id="status" aria-live="polite"></p>
 <div class="search-suggest" id="suggest">
@@ -88,7 +88,7 @@
       var s = (words.every(function (w) { return tl.indexOf(w) !== -1; }) ? 4 : 0) + (a.u ? 2 : 0) + (tl.indexOf(q) === 0 ? 2 : 0);
       return { a: a, s: s };
     }).filter(Boolean).sort(function (x, y) { return y.s - x.s; }).slice(0, 60).map(function (h) { return h.a; });
-    status.textContent = hits.length ? hits.length + ' résultats' : 'Aucun résultat pour «' + input.value.trim() + '». Essayez un autre terme ou un de ces mots-clés :';
+    status.textContent = hits.length ? hits.length + ' résultats' : 'Aucun résultat pour «' + input.value.trim() + '». Essaie un autre terme ou un de ces mots-clés :';
     suggest.hidden = hits.length > 0;
     hits.forEach(function (a) {
       var link = document.createElement('a');
@@ -107,7 +107,7 @@
     var qp = new URLSearchParams(location.search).get('q');
     if (qp) { input.value = qp; } else if (location.hash) { input.value = decodeURIComponent(location.hash.slice(1)); }
     render();
-  }).catch(function () { status.textContent = 'La recherche n\'a pas pu être chargée. Veuillez recharger la page.'; });
+  }).catch(function () { status.textContent = 'La recherche n\'a pas pu être chargée. Recharge la page.'; });
 })();
 </script>
 </main>

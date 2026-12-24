@@ -5,29 +5,29 @@ from html import escape as e
 
 CATS = [
     ("ats", "bewerbermanagement", "Bewerbermanagement und Recruiting", "Bewerbermanagement-Software Schweiz",
-     "Systeme, mit denen Sie Stellen ausschreiben, Bewerbungen sammeln, gemeinsam beurteilen und Absagen oder Zusagen verschicken.",
+     "Systeme, mit denen du Stellen ausschreibst, Bewerbungen sammelst, gemeinsam beurteilst und Absagen oder Zusagen verschickst.",
      ["Datenschutz: Wo liegen die Bewerberdaten (Schweiz, EU, USA)? Werden Löschfristen automatisch überwacht?",
       "Multiposting: Lassen sich Inserate direkt auf jobs.ch, LinkedIn, Indeed und die eigene Karriereseite stellen?",
       "Zusammenarbeit: Können Linienvorgesetzte Dossiers einfach ansehen und bewerten, ohne teure Lizenz?",
-      "Preismodell: pro Monat, pro aktiver Stelle, pro Nutzer oder pro Mitarbeitende? Rechnen Sie mit Ihrem Rekrutierungsvolumen.",
+      "Preismodell: pro Monat, pro aktiver Stelle, pro Nutzer oder pro Mitarbeitende? Rechne mit deinem Rekrutierungsvolumen.",
       "Schnittstellen: Übergabe der Daten an Personaladministration und Lohn (z.B. Abacus, bexio, Personio)."]),
     ("suite", "hr-suite", "Personaladministration und HR-Suiten", "HR-Software und Personaladministration Schweiz",
      "Gesamtlösungen für Personaldossier, Abwesenheiten, Mitarbeiterportal, Beurteilungen und Workflows, oft mit Recruiting und Zeiterfassung.",
      ["Lohn: Ist eine Swissdec-zertifizierte Lohnbuchhaltung integriert oder gibt es eine saubere Schnittstelle?",
       "Mitarbeiterportal: Können Mitarbeitende Ferien, Spesen und Adressänderungen selbst erfassen, auch mobil?",
-      "Sprachen: Deutsch, Französisch und Italienisch, wenn Sie in mehreren Landesteilen tätig sind.",
+      "Sprachen: Deutsch, Französisch und Italienisch, wenn du in mehreren Landesteilen tätig bist.",
       "Daten: Hosting in der Schweiz oder der EU, Auftragsbearbeitungsvertrag nach Schweizer Datenschutzgesetz.",
       "Einführung: Aufwand, Datenübernahme, Schulung und laufender Support in der Schweiz."]),
     ("lohn", "lohnsoftware", "Lohnbuchhaltung", "Lohnsoftware Schweiz",
      "Programme für die Lohnabrechnung mit AHV, ALV, BVG, Quellensteuer, Lohnausweis und elektronischer Lohnmeldung (ELM).",
-     ["Swissdec-Zertifizierung: Nur so übermitteln Sie Lohndaten mit einem Klick an AHV, Suva, Versicherer, Steuerämter und BFS.",
+     ["Swissdec-Zertifizierung: Nur so übermittelst du Lohndaten mit einem Klick an AHV, Suva, Versicherer, Steuerämter und BFS.",
       "Quellensteuer: Abrechnung für alle Kantone, auch für Grenzgängerinnen und Grenzgänger.",
       "Familienzulagen und Kantone: automatische Berechnung je Kanton.",
-      "Treuhand: Kann Ihr Treuhänder direkt mitarbeiten oder die Lohnbuchhaltung übernehmen?",
+      "Treuhand: Kann dein Treuhänder direkt mitarbeiten oder die Lohnbuchhaltung übernehmen?",
       "Kosten pro Abrechnung: Bei Kleinbetrieben sind Abopreise pro Mitarbeitende oft günstiger als eine Lizenz."]),
     ("zeit", "zeiterfassung", "Zeiterfassung", "Zeiterfassung Software Schweiz",
      "Arbeitszeit, Pausen, Überstunden, Überzeit und Abwesenheiten erfassen, per App, Web oder Terminal.",
-     ["Schweizer Recht: Bildet das System Arbeitsgesetz, Überzeit, Ruhezeiten, Nacht- und Sonntagsarbeit und allenfalls Ihren GAV ab?",
+     ["Schweizer Recht: Bildet das System Arbeitsgesetz, Überzeit, Ruhezeiten, Nacht- und Sonntagsarbeit und allenfalls deinen GAV ab?",
       "Vereinfachte Erfassung: Lässt sich die vereinfachte Arbeitszeiterfassung nach Art. 73b ArGV 1 abbilden, wo sie zulässig ist?",
       "Erfassungswege: App, Browser, Terminal mit Badge, Tablet im Kiosk-Modus.",
       "Übergabe an den Lohn: Zuschläge und Stunden automatisch in die Lohnbuchhaltung.",
@@ -35,14 +35,14 @@ CATS = [
     ("zeugnis", "zeugnisgenerator", "Arbeitszeugnisse", "Zeugnisgenerator Schweiz",
      "Tools, die Arbeits- und Zwischenzeugnisse aus Textbausteinen erstellen und den Freigabeprozess digitalisieren.",
      ["Schweizer Praxis: Zeugnisse richten sich nach Art. 330a OR; Generatoren aus Deutschland nutzen teils andere Formulierungen und Codes.",
-      "Textbausteine: wohlwollend, aber wahr; prüfen Sie Leistungs- und Verhaltensbeurteilung auf Widersprüche.",
+      "Textbausteine: wohlwollend, aber wahr; prüfe Leistungs- und Verhaltensbeurteilung auf Widersprüche.",
       "Workflow: Anforderung durch HR, Entwurf durch Vorgesetzte, Freigabe und Unterschrift in einem Ablauf.",
       "Sprachen: Zeugnisse auch auf Französisch, Italienisch oder Englisch?",
       "Datenschutz: Zeugnisse enthalten Beurteilungen, also besonders schützenswerte Personendaten."]),
     ("lernen", "lernplattform", "Schulung und E-Learning", "Lernplattform und E-Learning Schweiz",
-     "Lernplattformen (LMS), Lern-Apps und fertige Online-Kurse, mit denen Sie Mitarbeitende schulen: Onboarding, Pflichtschulungen, Arbeitssicherheit und Weiterbildung. Anbieter aus der Schweiz und aus dem nahen Ausland mit eigenem Schweizer Angebot.",
+     "Lernplattformen (LMS), Lern-Apps und fertige Online-Kurse, mit denen du Mitarbeitende schulst: Onboarding, Pflichtschulungen, Arbeitssicherheit und Weiterbildung. Anbieter aus der Schweiz und aus dem nahen Ausland mit eigenem Schweizer Angebot.",
      ["Ziel zuerst: Geht es um Pflichtschulungen mit Nachweis, um Onboarding oder um freiwillige Weiterbildung? Danach richtet sich, ob ein schlankes Tool reicht oder ein ganzes LMS nötig ist.",
-      "Inhalte: Gibt es fertige Kurse für die Schweiz (z.B. Datenschutz nach DSG, Arbeitssicherheit), oder müssen Sie alles selbst erstellen? Ist ein Autorentool dabei?",
+      "Inhalte: Gibt es fertige Kurse für die Schweiz (z.B. Datenschutz nach DSG, Arbeitssicherheit), oder musst du alles selbst erstellen? Ist ein Autorentool dabei?",
       "Nachweis: Lassen sich Teilnahmen, Tests und Zertifikate dokumentieren, etwa für Audits, die Suva oder die Fürsorgepflicht nach Art. 328 OR und Art. 6 ArG?",
       "Zugang ohne Büro-PC: Können Mitarbeitende in Produktion, Verkauf oder Logistik mobil lernen, ohne eigenes Firmenkonto?",
       "Sprachen und Daten: Kurse auf Deutsch und Französisch, Hosting in der Schweiz oder der EU, Anbindung an HR-Software und Single Sign-on."]),
@@ -133,12 +133,12 @@ def build(B):
             + '<p class="sf-count" id="sw-count" aria-live="polite"></p></div>')
     links = " · ".join(f'<a href="{c[1]}.html">{e(c[3])}</a>' for c in CATS)
     body = hero("HR-Software Schweiz: die wichtigsten Tools im Überblick",
-                "Bewerbermanagement, Personaladministration, Lohn, Zeiterfassung, und Zeugnisse: Welche Tools es gibt, für welche Firmengrösse sie passen, was sie ungefähr kosten und worauf Sie in der Schweiz achten sollten.",
+                "Bewerbermanagement, Personaladministration, Lohn, Zeiterfassung, und Zeugnisse: Welche Tools es gibt, für welche Firmengrösse sie passen, was sie ungefähr kosten und worauf du in der Schweiz achten solltest.",
                 "HR-Software") + f"""
 <div class="wrap page sw-page">
   {filt}
   {secs}
-  <p class="theme-note">{e(NOTE)} Stand: {stand}. Fehlt ein Tool oder ist eine Angabe veraltet? Schreiben Sie an <a href="mailto:{B.CONTACT_EMAIL}">{B.CONTACT_EMAIL}</a>.</p>
+  <p class="theme-note">{e(NOTE)} Stand: {stand}. Fehlt ein Tool oder ist eine Angabe veraltet? Schreib an <a href="mailto:{B.CONTACT_EMAIL}">{B.CONTACT_EMAIL}</a>.</p>
   <p class="theme-note">Ratgeber: {links}</p>
   {B.nl_inline(up, "Neues aus HR-Tech und Arbeitsrecht", "Jeden Dienstag die wichtigsten HR-News, kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}
 </div>{JS}"""
@@ -155,11 +155,11 @@ def build(B):
         others = " · ".join(f'<a href="{c[1]}.html">{e(c[2])}</a>' for c in CATS if c[0] != key)
         body = hero(h1, intro, f'<a href="index.html">HR-Software</a> › {e(name)}') + f"""
 <div class="wrap page sw-page">
-  <div class="sw-tips"><h2>Worauf Sie achten sollten</h2><ul class="checklist">{"".join(f"<li>{e(x)}</li>" for x in tips)}</ul></div>
+  <div class="sw-tips"><h2>Worauf du achten solltest</h2><ul class="checklist">{"".join(f"<li>{e(x)}</li>" for x in tips)}</ul></div>
   <section class="sw-sec"><h2>{len(items)} Tools für {e(name)}</h2><div class="sw-grid">{"".join(card(t, up, key) for t in items)}</div></section>
   <p class="theme-note">{e(NOTE)} Stand: {stand}.</p>
   <p class="theme-note"><a href="index.html">Alle HR-Tools mit Filter</a> · Weitere Bereiche: {others}</p>
-  {B.nl_inline(up, "Möchten Sie auf dem Laufenden bleiben?", "Jeden Dienstag die wichtigsten HR-News der Woche, kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}
+  {B.nl_inline(up, "Willst du auf dem Laufenden bleiben?", "Jeden Dienstag die wichtigsten HR-News der Woche, kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}
 </div>"""
         u = f"{B.SITE_URL}software/{slug}.html"
         ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": h1, "url": u,

@@ -161,7 +161,7 @@ def page_url(path):
 # Suchmaschinen-Titel und -Beschreibungen für Seiten, deren Anzeigetitel kurz ist.
 SEO_OVERRIDES = {
     "suche.html": ("Suche: HR-News, Urteile und Gesetze finden · HR Radar",
-                   "Durchsuchen Sie alle Beiträge von HR Radar zu Arbeitsrecht, Lohn, Sozialversicherungen, Gesetzen und Legal & Compliance in der Schweiz."),
+                   "Durchsuche alle Beiträge von HR Radar zu Arbeitsrecht, Lohn, Sozialversicherungen, Gesetzen und Legal & Compliance in der Schweiz."),
     "ueber.html": ("Über HR Radar: News für HR und Legal in der Schweiz",
                    "Was HR Radar ist, wie die Beiträge entstehen und wer dahinter steht: werktäglich eingeordnete News zu Arbeitsrecht, HR und Legal in der Schweiz."),
     "redaktion.html": ("So arbeitet die Redaktion · HR Radar",
@@ -169,11 +169,11 @@ SEO_OVERRIDES = {
     "archiv.html": ("Archiv: alle HR-News und Urteile · HR Radar",
                     "Alle Beiträge von HR Radar nach Datum: Bundesgerichtsurteile, Gesetzesänderungen, Lohn und Sozialversicherungen, Arbeitsmarkt und Legal."),
     "newsletter.html": ("HR-Newsletter Schweiz: jeden Dienstag · HR Radar",
-                        "Kostenloser HR-Newsletter: jeden Dienstag die wichtigsten News zu Arbeitsrecht, HR und Legal in der Schweiz, nur aus Ihren Rubriken."),
+                        "Kostenloser HR-Newsletter: jeden Dienstag die wichtigsten News zu Arbeitsrecht, HR und Legal in der Schweiz, nur aus deinen Rubriken."),
     "hintergrund.html": ("Hintergrund: HR- und Rechtsthemen vertieft · HR Radar",
                          "Ausführliche Hintergrundartikel zu Arbeitsrecht, HR-Praxis und Legal in der Schweiz: Rechtslage, Rechtsprechung, typische Fehler und Checklisten."),
     "unterstuetzen.html": ("HR Radar unterstützen: werbefrei und unabhängig",
-                           "HR Radar ist kostenlos und werbefrei. Mit einem freiwilligen Beitrag unterstützen Sie die Newsplattform für HR und Legal in der Schweiz."),
+                           "HR Radar ist kostenlos und werbefrei. Mit einem freiwilligen Beitrag unterstützt du die Newsplattform für HR und Legal in der Schweiz."),
     "aenderungen.html": ("Das ändert sich 2026/2027: Fristen für HR und KMU",
                          "Zeitleiste aller Inkrafttreten und Fristen für HR, Lohn und Unternehmen in der Schweiz: Gesetze, Sozialversicherungen, Register und Meldepflichten."),
     "rechner/index.html": ("HR-Rechner Schweiz: Lohn, Kündigungsfrist, Lohnfortzahlung",
@@ -794,7 +794,7 @@ def build_news():
         days_html += f'<section class="nd-day{old}"><h2 class="nd-date"><time datetime="{day}">{label}</time></h2><ul class="nd-list">{rows}</ul></section>'
         n_days += 1
         if n_days == 2:
-            days_html += nl_inline("", "Möchten Sie auf dem Laufenden bleiben?", "Jeden Dienstag die wichtigsten HR-News der Woche, kompakt und mit Quellen im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)
+            days_html += nl_inline("", "Willst du auf dem Laufenden bleiben?", "Jeden Dienstag die wichtigsten HR-News der Woche, kompakt und mit Quellen im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)
     lt = lead["teaser"]
     body = f"""<section class="cat-hero np-hero" style="{cat_style("legal")}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{NEWSPAPER}</span>
@@ -936,10 +936,10 @@ def build_home():
 <section class="home-features"><div class="wrap">
   <div class="block-head"><div><span class="hand">Mehr auf HR Radar</span><h2>Alles für den HR-Alltag</h2></div></div>
   <div class="hf-grid">{tiles}</div>
-  <div class="hf-nl"><div><h3>Der Newsletter</h3><p>Jeden Dienstag die wichtigsten HR-News, nur zu den Themen, die Sie wählen. Kostenlos, jederzeit abbestellbar.</p></div><a class="btn" href="newsletter.html">Jetzt abonnieren</a></div>
+  <div class="hf-nl"><div><h3>Der Newsletter</h3><p>Jeden Dienstag die wichtigsten HR-News, nur zu den Themen, die du wählst. Kostenlos, jederzeit abbestellbar.</p></div><a class="btn" href="newsletter.html">Jetzt abonnieren</a></div>
   <div class="home-about"><h2>Über HR Radar</h2>
   <p>{e(SITE_NAME)} ist eine unabhängige Plattform für HR in der Schweiz. Die <a href="news.html">HR-News</a> bündeln täglich die wichtigsten Neuigkeiten für HR-Leitende, HR-Fachleute und Legal-Verantwortliche in der Schweiz: neue <a href="rubrik/arbeitsrecht.html">Urteile zum Arbeitsrecht</a> vom Bundesgericht und von kantonalen Gerichten, <a href="rubrik/gesetze.html">Gesetzesänderungen</a> und Vernehmlassungen, <a href="rubrik/lohn.html">Lohn, AHV und Pensionskasse</a>, den <a href="rubrik/arbeitsmarkt.html">Schweizer Arbeitsmarkt</a>, <a href="rubrik/gesundheit.html">Gesundheit am Arbeitsplatz</a>, <a href="rubrik/digital.html">HR-Tech und KI</a> sowie <a href="rubrik/legal.html">Rechtsänderungen für Unternehmen</a>. Jeder Beitrag fasst öffentliche Quellen wie Medienmitteilungen von Bund und Kantonen, Urteile, Studien und Medienberichte in eigenen Worten zusammen, verlinkt die Quellen und sagt, was die Neuigkeit für die HR-Praxis bedeutet.</p>
-  <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Brutto-Netto-Lohn, Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien, <a href="thema/index.html">Themenseiten von A bis Z</a>, wöchentliche <a href="praxis/index.html">Praxisfragen</a>, eine Sammlung wichtiger <a href="urteile/index.html">Urteile des Bundesgerichts und kantonaler Gerichte</a>, <a href="hintergrund.html">Hintergrundartikel</a>, eine <a href="software/index.html">Übersicht über HR-Software für die Schweiz</a>, Informationen zu <a href="karriere.html">Jobs, Weiterbildung und Studium im HR</a> sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen Ihrer Wahl.</p></div>
+  <p>Dazu kommen die Zeitleiste <a href="aenderungen.html">«Das ändert sich»</a> mit allen Fristen und Inkrafttreten, <a href="rechner/index.html">Rechner</a> für Brutto-Netto-Lohn, Kündigungsfristen, Sperrfristen, Lohnfortzahlung und Ferien, <a href="thema/index.html">Themenseiten von A bis Z</a>, wöchentliche <a href="praxis/index.html">Praxisfragen</a>, eine Sammlung wichtiger <a href="urteile/index.html">Urteile des Bundesgerichts und kantonaler Gerichte</a>, <a href="hintergrund.html">Hintergrundartikel</a>, eine <a href="software/index.html">Übersicht über HR-Software für die Schweiz</a>, Informationen zu <a href="karriere.html">Jobs, Weiterbildung und Studium im HR</a> sowie der kostenlose <a href="newsletter.html">Newsletter</a> mit den Themen deiner Wahl.</p></div>
 </div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE_URL, "inLanguage": "de-CH",
            "description": DEFAULT_DESC, "publisher": PUBLISHER_LD},
@@ -976,7 +976,7 @@ def nl_inline(up="", heading="Das Wichtigste der Woche im Postfach",
     {topics}<input type="hidden" name="{nl.ALERT_ATTR}" value="1">
     <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
     <input type="hidden" name="locale" value="{'fr' if FR else 'de'}"><input type="hidden" name="html_type" value="simple">
-    <p class="nl-small">Sie erhalten alle Rubriken und seltene Eilmeldungen. <a href="{up}newsletter.html#anmelden">Themen selbst wählen</a></p>
+    <p class="nl-small">Du erhältst alle Rubriken und seltene Eilmeldungen. <a href="{up}newsletter.html#anmelden">Themen selbst wählen</a></p>
   </form>
 </div>"""
     return box if narrow else f'<section class="nl-band"><div class="wrap">{box}</div></section>'
@@ -987,15 +987,15 @@ def nl_nudge(up="", href=None, text="Jeden Dienstag die wichtigsten HR-News der 
     if not NL_ACTION:
         return ""
     href = href or f"{up}newsletter.html#anmelden"
-    return (f'<aside class="nl-nudge" aria-label="Newsletter"><div><b>Möchten Sie auf dem Laufenden bleiben?</b> '
+    return (f'<aside class="nl-nudge" aria-label="Newsletter"><div><b>Willst du auf dem Laufenden bleiben?</b> '
             f'<span>{e(text)}</span></div><a class="btn" href="{href}">Newsletter abonnieren</a></aside>')
 
 
-def support_box(up, heading="Hat Ihnen dieser Beitrag geholfen?"):
+def support_box(up, heading="Hat dir dieser Beitrag geholfen?"):
     """Dezenter Unterstuetzen-Kasten. Erscheint erst, wenn site.support_url gesetzt ist."""
     if not SUPPORT_URL:
         return ""
-    return f"""<aside class="support-box" aria-label="HR Radar unterstützen"><span class="icon">{COFFEE}</span><div><h2>{e(heading)}</h2><p>{e(SITE_NAME)} ist kostenlos, werbefrei und unabhängig. Wenn Sie die Arbeit daran unterstützen möchten, freuen wir uns über einen Kaffee.</p></div><a class="btn" href="{e(SUPPORT_URL)}" target="_blank" rel="noopener">Einen Kaffee spendieren</a></aside>"""
+    return f"""<aside class="support-box" aria-label="HR Radar unterstützen"><span class="icon">{COFFEE}</span><div><h2>{e(heading)}</h2><p>{e(SITE_NAME)} ist kostenlos, werbefrei und unabhängig. Wenn du die Arbeit daran unterstützen möchtest, freuen wir uns über einen Kaffee.</p></div><a class="btn" href="{e(SUPPORT_URL)}" target="_blank" rel="noopener">Einen Kaffee spendieren</a></aside>"""
 
 
 def build_support():
@@ -1005,13 +1005,13 @@ def build_support():
 <span class="eyebrow"><span class="pill">Unterstützen</span></span>
 <h1>{e(SITE_NAME)} unterstützen</h1>
 <p class="lead">{e(SITE_NAME)} ist kostenlos, ohne Werbung und ohne Paywall. Jeden Werktag fassen wir zusammen, was HR- und Legal-Verantwortliche in der Schweiz wissen müssen, immer mit Quellen.</p>
-<p>Recherche, Hosting, Newsletter-Versand und die Pflege der Themenseiten und Rechner kosten Zeit und etwas Geld. Wenn Ihnen {e(SITE_NAME)} im Arbeitsalltag hilft, können Sie die Arbeit mit einem freiwilligen Beitrag unterstützen. Jeder Betrag hilft, auch ein einzelner Kaffee.</p>
+<p>Recherche, Hosting, Newsletter-Versand und die Pflege der Themenseiten und Rechner kosten Zeit und etwas Geld. Wenn dir {e(SITE_NAME)} im Arbeitsalltag hilft, kannst du die Arbeit mit einem freiwilligen Beitrag unterstützen. Jeder Betrag hilft, auch ein einzelner Kaffee.</p>
 <p><a class="btn red" href="{e(SUPPORT_URL)}" target="_blank" rel="noopener">Einen Kaffee spendieren</a></p>
 <h2>Gut zu wissen</h2>
 <ul><li>Die Zahlung läuft über Buy Me a Coffee. Wir sehen keine Kartendaten.</li><li>Der Beitrag ist freiwillig und an keine Gegenleistung gebunden. Alle Inhalte bleiben für alle frei zugänglich.</li><li>{e(SITE_NAME)} ist keine gemeinnützige Organisation. Beiträge sind deshalb nicht steuerlich abziehbar.</li></ul>
 <p>Andere Wege, uns zu helfen: <a href="newsletter.html">Newsletter abonnieren</a> und {e(SITE_NAME)} Kolleginnen und Kollegen weiterempfehlen.</p>
 </div>"""
-    write("unterstuetzen.html", layout("Unterstützen", body, 0, show_cats=False, desc=f"{SITE_NAME} ist kostenlos und werbefrei. Mit einem freiwilligen Beitrag unterstützen Sie die Arbeit an der Newsplattform für HR und Legal in der Schweiz."))
+    write("unterstuetzen.html", layout("Unterstützen", body, 0, show_cats=False, desc=f"{SITE_NAME} ist kostenlos und werbefrei. Mit einem freiwilligen Beitrag unterstützt du die Arbeit an der Newsplattform für HR und Legal in der Schweiz."))
 
 
 def build_jobs():
@@ -1037,7 +1037,7 @@ def build_jobs():
 <p class="job-more-row" id="job-more-row" hidden><button type="button" class="btn ghost" id="job-more">Weitere Stellen anzeigen</button></p>
 <div class="job-note"><h2>So funktioniert die Liste</h2>
 <p>Wir zeigen ausschliesslich Stellen, welche die Arbeitgeber selbst auf ihren Karriereseiten veröffentlichen, und verlinken direkt auf das Originalinserat. Die Bewerbung läuft beim Arbeitgeber; {e(SITE_NAME)} erhält keine Bewerbungsdaten. Ein Teil der Stellen stammt aus der Jobsuchmaschine Jooble, der Rest direkt aus den Bewerbungssystemen der Arbeitgeber. Angaben ohne Gewähr, massgebend ist das Inserat des Arbeitgebers.</p>
-<p>Sie möchten, dass Ihre HR-Stellen hier erscheinen? {f'Schreiben Sie uns an {CONTACT_LINK}.' if CONTACT_LINK else '<a href="ueber.html">Melden Sie sich bei uns.</a>'}</p>
+<p>Du möchtest, dass deine HR-Stellen hier erscheinen? {f'Schreib uns an {CONTACT_LINK}.' if CONTACT_LINK else '<a href="ueber.html">Melde dich bei uns.</a>'}</p>
 <p>Passend dazu: <a href="weiterbildung.html">Weiterbildung im HR</a> · <a href="thema/arbeitsvertrag.html">Arbeitsvertrag</a> · <a href="thema/probezeit.html">Probezeit</a> · <a href="thema/kuendigung.html">Kündigungsfristen</a> · <a href="rechner/index.html">Rechner</a></p></div>
 </div>
 <script>
@@ -1113,7 +1113,7 @@ def build_career():
 <h2 id="weg">Der Weg im HR</h2>
 <p>Die eidgenössischen HR-Abschlüsse bauen aufeinander auf. Daneben bieten Fachhochschulen berufsbegleitende CAS und MAS an.</p>
 <div class="career-steps">{steps_html}</div>
-<div class="pdf-cta"><div><b>Der Bund zahlt mit</b><p>Für Kurse, die auf eine eidgenössische Prüfung vorbereiten, übernimmt der Bund 50 Prozent der Kursgebühren, höchstens CHF 9'500 beim Fachausweis und CHF 10'500 beim Diplom. Voraussetzung: Sie legen die Prüfung ab.</p></div><a class="btn red" href="weiterbildung.html">Alle Abschlüsse, Schulen und Kosten</a></div>
+<div class="pdf-cta"><div><b>Der Bund zahlt mit</b><p>Für Kurse, die auf eine eidgenössische Prüfung vorbereiten, übernimmt der Bund 50 Prozent der Kursgebühren, höchstens CHF 9'500 beim Fachausweis und CHF 10'500 beim Diplom. Voraussetzung: Du legst die Prüfung ab.</p></div><a class="btn red" href="weiterbildung.html">Alle Abschlüsse, Schulen und Kosten</a></div>
 <h2 id="stellen">Neue HR-Stellen</h2>
 {jobs_block}
 <h2>Häufige Fragen rund um Stelle und Karriere</h2>
@@ -1204,7 +1204,7 @@ def build_article(a, draft=False):
     if not see:
         see = related_for(a, n=2, min_score=6)
     if see:
-        secs += '<div class="see-also"><span class="hand">Lesen Sie auch</span><ul>' + "".join(
+        secs += '<div class="see-also"><span class="hand">Lies auch</span><ul>' + "".join(
             f'<li><a href="{up}artikel/{x["id"]}.html">{e(x["title"])}</a></li>' for x in see) + "</ul></div>"
     related = [x for x in related_for(a, n=6) if x not in see][:3]
     event = f'<p class="event">Ereignis vom {d_long(a["date"])}</p>' if a.get("date") and a["date"] != a["published"] else ""
@@ -1236,7 +1236,7 @@ def build_article(a, draft=False):
     {support_box(up)}
   </div>
 </article>
-<section class="block band-soft"><div class="wrap"><div class="block-head"><div><span class="hand">Weiterlesen</span><h2>Das könnte Sie auch interessieren</h2></div></div>
+<section class="block band-soft"><div class="wrap"><div class="block-head"><div><span class="hand">Weiterlesen</span><h2>Das könnte dich auch interessieren</h2></div></div>
 <div class="grid three">{"".join(card(x, up) for x in related)}</div></div></section>"""
     if draft:
         write(f"vorschau/{a['id']}.html", layout("Entwurf: " + a["title"], body, 1, desc=a["teaser"][:160], article=True, noindex=True))
@@ -1264,7 +1264,7 @@ def build_category(k):
   <span class="cat-big" aria-hidden="true">{ICONS[k]}</span>
   <div><span class="hand">Rubrik {e(CATS[k][1])}</span><h1>{e(RUBRIK_SEO.get(k, (0, CATS[k][0]))[1])}</h1><p class="lead">{e(CATS[k][2])}</p>{'<p class="lead"><a href="../thema/arbeitsrecht-schweiz.html">Arbeitsrecht Schweiz im Überblick</a>: Rechtsquellen, Arbeitsvertrag, Lohn, Arbeitszeit, Krankheit und Kündigung auf einer Seite.</p>' if k == "arbeitsrecht" else ""}<p class="count">{len(items)} Beiträge</p></div>
 </div></section>
-<section class="block"><div class="wrap"><h2 class="sr-only">Alle Beiträge der Rubrik</h2><div class="grid">{"".join(card(a, up) + (f'<div class="grid-span">{nl_inline(up, "Möchten Sie auf dem Laufenden bleiben?", f"Neues zu {CATS[k][0]} und den anderen HR-Themen jeden Dienstag kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>' if i == 5 and len(items) > 8 else "") for i, a in enumerate(items)) or '<p class="empty">Noch keine Beiträge in dieser Rubrik. Schauen Sie bald wieder vorbei.</p>'}</div></div></section>"""
+<section class="block"><div class="wrap"><h2 class="sr-only">Alle Beiträge der Rubrik</h2><div class="grid">{"".join(card(a, up) + (f'<div class="grid-span">{nl_inline(up, "Willst du auf dem Laufenden bleiben?", f"Neues zu {CATS[k][0]} und den anderen HR-Themen jeden Dienstag kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>' if i == 5 and len(items) > 8 else "") for i, a in enumerate(items)) or '<p class="empty">Noch keine Beiträge in dieser Rubrik. Schau bald wieder vorbei.</p>'}</div></div></section>"""
     url = f"{SITE_URL}rubrik/{k}.html"
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": CATS[k][0], "description": CATS[k][2], "url": url, "inLanguage": "de-CH",
            "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE_URL}artikel/{a['id']}.html"} for i, a in enumerate(items[:20])]}},
@@ -1380,7 +1380,7 @@ def cal_subscribe_box():
     google = "https://calendar.google.com/calendar/r?cid=" + webcal
     return f"""<section class="cal-sub no-print" id="kalender" aria-labelledby="kal-h">
   <h2 id="kal-h">Fristen im eigenen Kalender</h2>
-  <p>Abonnieren Sie alle Inkrafttreten und Termine in Outlook, Apple Kalender oder Google Kalender. Neue Einträge erscheinen automatisch, ohne dass Sie etwas tun müssen.</p>
+  <p>Abonniere alle Inkrafttreten und Termine in Outlook, Apple Kalender oder Google Kalender. Neue Einträge erscheinen automatisch, ohne dass du etwas tun musst.</p>
   <div class="btn-row"><a class="btn" href="{webcal}">Kalender abonnieren</a><a class="btn ghost" href="{e(google)}" target="_blank" rel="noopener">In Google Kalender</a></div>
   <p class="cal-copy"><label for="cal-url">Link für Outlook im Web und andere Programme</label><span class="cal-copy-row"><input id="cal-url" type="text" readonly value="{https_url}"><button class="btn ghost" type="button" data-copy="#cal-url"><span>Link kopieren</span></button></span></p>
   <p class="hint">In Outlook: Kalender hinzufügen, «Aus dem Internet abonnieren» wählen und den Link einfügen.</p>
@@ -1509,7 +1509,7 @@ def build_tools_hub():
 {sec("vorlagen", "Vorlagen", "Muster als Word und PDF, mit Hinweisen zur Verwendung.", vorl, '<a class="more-link" href="vorlagen/index.html">Alle Vorlagen →</a>')}
 {sec("software", "HR-Software", f"{n_sw} Tools für Recruiting, Personaladministration, Lohn, Zeiterfassung, Zeugnisse und Schulung, mit Preisrahmen und Tipps.", sw, '<a class="more-link" href="software/index.html">Alle Tools mit Filter →</a>')}
 {sec("nachschlagen", "Nachschlagen", "Werte und Daten, die im HR immer wieder gebraucht werden.", ref, "")}
-{nl_inline("", "Möchten Sie auf dem Laufenden bleiben?", "Neue Rechner, Vorlagen und die wichtigsten HR-News jeden Dienstag im Postfach. Kostenlos und jederzeit abbestellbar.")}"""
+{nl_inline("", "Willst du auf dem Laufenden bleiben?", "Neue Rechner, Vorlagen und die wichtigsten HR-News jeden Dienstag im Postfach. Kostenlos und jederzeit abbestellbar.")}"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Tools für HR", "url": SITE_URL + "tools.html", "inLanguage": "de-CH", "publisher": PUBLISHER_LD},
           breadcrumb([("Home", SITE_URL), ("Tools", SITE_URL + "tools.html")])]
     write("tools.html", layout("Tools für HR: Rechner, Vorlagen und HR-Software", body, 0, active="tools", ld=ld,
@@ -1557,7 +1557,7 @@ def build_archive():
     body = f"""<div class="narrow page">
 <span class="eyebrow"><span class="pill">Archiv</span>{len(DATA['articles'])} Beiträge</span>
 <h1>Alle Beiträge nach Datum</h1>
-<p class="lead">Jeden Tag kommt mindestens ein neuer Beitrag dazu. Hier finden Sie alles, was bisher erschienen ist.</p>
+<p class="lead">Jeden Tag kommt mindestens ein neuer Beitrag dazu. Hier findest du alles, was bisher erschienen ist.</p>
 {blocks}
 </div>"""
     write("archiv.html", layout("Archiv", body, 0, active="archiv"))
@@ -1626,7 +1626,7 @@ def build_search():
     colors = json.dumps({k: [f"var(--cc-{k})", f"var(--cb-{k})"] for k in PALETTE})
     body = f"""<div class="narrow page">
 <span class="eyebrow"><span class="pill">Suche</span></span>
-<h1>Was suchen Sie?</h1>
+<h1>Was suchst du?</h1>
 <div class="search-box">{SEARCH}<input type="search" id="q" placeholder="z.B. Kündigung, BVG, KI, Art. 336 OR" aria-label="Website durchsuchen" autocomplete="off" autofocus></div>
 <p class="search-status" id="status" aria-live="polite"></p>
 <div class="search-suggest" id="suggest">
@@ -1655,7 +1655,7 @@ def build_search():
       var s = (words.every(function (w) {{ return tl.indexOf(w) !== -1; }}) ? 4 : 0) + (a.u ? 2 : 0) + (tl.indexOf(q) === 0 ? 2 : 0);
       return {{ a: a, s: s }};
     }}).filter(Boolean).sort(function (x, y) {{ return y.s - x.s; }}).slice(0, 60).map(function (h) {{ return h.a; }});
-    status.textContent = hits.length ? hits.length + ' Treffer' : 'Keine Treffer für «' + input.value.trim() + '». Versuchen Sie einen anderen Begriff oder eines dieser Stichworte:';
+    status.textContent = hits.length ? hits.length + ' Treffer' : 'Keine Treffer für «' + input.value.trim() + '». Versuch es mit einem anderen Begriff oder einem dieser Stichworte:';
     suggest.hidden = hits.length > 0;
     hits.forEach(function (a) {{
       var link = document.createElement('a');
@@ -1674,7 +1674,7 @@ def build_search():
     var qp = new URLSearchParams(location.search).get('q');
     if (qp) {{ input.value = qp; }} else if (location.hash) {{ input.value = decodeURIComponent(location.hash.slice(1)); }}
     render();
-  }}).catch(function () {{ status.textContent = 'Die Suche konnte nicht geladen werden. Bitte laden Sie die Seite neu.'; }});
+  }}).catch(function () {{ status.textContent = 'Die Suche konnte nicht geladen werden. Bitte lade die Seite neu.'; }});
 }})();
 </script>"""
     write("suche.html", layout("Suche", body, 0, active="suche", noindex=True))
@@ -1749,23 +1749,23 @@ def build_newsletter_archive():
 
 
 NL_FAQ = [
-    ("Was kostet der HR-Newsletter?", "Nichts. Der Newsletter von HR Radar ist kostenlos und werbefrei. Sie können ihn jederzeit mit einem Klick abbestellen."),
-    ("Wie oft erscheint der Newsletter?", "Einmal pro Woche, jeweils am Dienstagmorgen. Eilmeldungen verschicken wir nur bei sehr wichtigen Entscheiden, höchstens wenige Male pro Jahr, und nur, wenn Sie das wünschen."),
+    ("Was kostet der HR-Newsletter?", "Nichts. Der Newsletter von HR Radar ist kostenlos und werbefrei. Du kannst ihn jederzeit mit einem Klick abbestellen."),
+    ("Wie oft erscheint der Newsletter?", "Einmal pro Woche, jeweils am Dienstagmorgen. Eilmeldungen verschicken wir nur bei sehr wichtigen Entscheiden, höchstens wenige Male pro Jahr, und nur, wenn du das wünschst."),
     ("Ist das auch ein Arbeitsrecht-Newsletter?", "Ja. Arbeitsrecht ist der Schwerpunkt: neue Urteile des Bundesgerichts mit Geschäftsnummer, Gesetzesänderungen und Vernehmlassungen, jeweils mit dem Abschnitt «Das heisst für HR». Wer nur Arbeitsrecht möchte, wählt bei der Anmeldung nur diese Rubrik."),
     ("Für wen ist der Newsletter gedacht?", "Für HR-Fachleute, HR-Leitungen, Payroll, Führungskräfte, Legal und Compliance in Schweizer Unternehmen sowie für alle, die sich auf eine HR-Weiterbildung vorbereiten."),
-    ("Welche Themen kommen vor?", "Arbeitsrecht und Urteile, neue Gesetze und Parlamentsentscheide, Lohn, AHV, BVG und Sozialversicherungen, Arbeitsmarkt, Gesundheit am Arbeitsplatz, HR-Tech und KI, HR-Praxis sowie Wirtschaftsrecht. Sie wählen selbst, welche Rubriken Sie erhalten."),
+    ("Welche Themen kommen vor?", "Arbeitsrecht und Urteile, neue Gesetze und Parlamentsentscheide, Lohn, AHV, BVG und Sozialversicherungen, Arbeitsmarkt, Gesundheit am Arbeitsplatz, HR-Tech und KI, HR-Praxis sowie Wirtschaftsrecht. Du wählst selbst, welche Rubriken du erhältst."),
     ("Wer steht hinter dem Newsletter?", "HR Radar wird von einem HR-Leiter herausgegeben, der Rechtsanwalt und Betriebswirtschafter ist. Alle Beiträge nennen ihre Quellen. Wie wir arbeiten, steht auf der Seite «So arbeitet die Redaktion»."),
 ]
 NL_FAQ_HTML = '<h2>Häufige Fragen zum HR-Newsletter</h2>' + "".join(
     f'<details class="faq-item"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in NL_FAQ)
 NL_FAQ_LD = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
     {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in NL_FAQ]}
-NL_INFO = """<h2>Das bekommen Sie jeden Dienstag</h2>
+NL_INFO = """<h2>Das bekommst du jeden Dienstag</h2>
 <ul class="edu-list">
 <li><b>Arbeitsrecht und Urteile.</b> – Neue Entscheide kurz erklärt, mit Geschäftsnummer und dem, was sie für Arbeitgeber bedeuten.</li>
 <li><b>Gesetze und Politik.</b> – Was das Parlament beschliesst, was in Kraft tritt und welche Fristen laufen.</li>
 <li><b>Lohn und Sozialversicherungen.</b> – AHV, BVG, Familienzulagen, Mindestlöhne und neue Werte zum Jahreswechsel.</li>
-<li><b>HR-Praxis.</b> – Checklisten, Vorlagen und Hintergrundartikel, die Sie direkt anwenden können.</li>
+<li><b>HR-Praxis.</b> – Checklisten, Vorlagen und Hintergrundartikel, die du direkt anwenden kannst.</li>
 </ul>"""
 
 
@@ -1790,7 +1790,7 @@ AR_NL_FAQ = [
     ("Was kostet der Arbeitsrecht-Newsletter?", "Nichts. Der Arbeitsrecht-Newsletter von HR Radar ist kostenlos und werbefrei, ohne Abo und ohne Mindestlaufzeit. Abbestellen geht jederzeit mit einem Klick."),
     ("Welche Urteile kommen im Newsletter vor?", "Neue Urteile des Bundesgerichts, des Bundesverwaltungsgerichts und kantonaler Gerichte zum Arbeitsrecht und zu den Sozialversicherungen, jeweils mit Geschäftsnummer, Link zum Urteil und dem Abschnitt «Das heisst für HR»."),
     ("Wie oft erscheint der Arbeitsrecht-Newsletter?", "Jeden Dienstagmorgen mit allen Beiträgen der letzten sieben Tage. Bei sehr wichtigen Entscheiden gibt es auf Wunsch eine Eilmeldung, höchstens wenige Male pro Jahr."),
-    ("Kann ich nur Arbeitsrecht abonnieren?", "Ja. Unter «Ihre Themen» auf «Anpassen» klicken und nur «Arbeitsrecht & Urteile» (und bei Bedarf «Gesetze & Politik») ausgewählt lassen. Dann erhalten Sie nur diese Rubriken."),
+    ("Kann ich nur Arbeitsrecht abonnieren?", "Ja. Unter «Deine Themen» auf «Anpassen» klicken und nur «Arbeitsrecht & Urteile» (und bei Bedarf «Gesetze & Politik») ausgewählt lassen. Dann erhältst du nur diese Rubriken."),
     ("Für wen ist der Newsletter gedacht?", "Für HR-Leitungen, HR-Fachleute, Payroll, Führungskräfte sowie Juristinnen und Juristen in Schweizer Unternehmen, die das Arbeitsrecht aus Arbeitgebersicht im Blick behalten wollen."),
 ]
 
@@ -1809,7 +1809,7 @@ def build_arbeitsrecht_newsletter(form_html, notice):
     body = f"""<div class="narrow page">
 <span class="eyebrow"><span class="pill">Newsletter</span>kostenlos, jeden Dienstag</span>
 <h1>Arbeitsrecht-Newsletter Schweiz</h1>
-<p class="lead">Der kostenlose Arbeitsrecht-Newsletter für Arbeitgeber und HR in der Schweiz: jeden Dienstag die neuen Urteile des Bundesgerichts und kantonaler Gerichte, Änderungen im OR und im Arbeitsgesetz und was das für Ihre Praxis heisst. Kurz eingeordnet, mit Quellen, ohne Abo und ohne Kosten.</p>
+<p class="lead">Der kostenlose Arbeitsrecht-Newsletter für Arbeitgeber und HR in der Schweiz: jeden Dienstag die neuen Urteile des Bundesgerichts und kantonaler Gerichte, Änderungen im OR und im Arbeitsgesetz und was das für deine Praxis heisst. Kurz eingeordnet, mit Quellen, ohne Abo und ohne Kosten.</p>
 {notice}
 {form_html}
 <h2>Das steht im Arbeitsrecht-Newsletter</h2>
@@ -1838,46 +1838,46 @@ def build_newsletter():
         action, notice, disabled = f'action="{e(NL_ACTION)}" method="post"', "", ""
     else:
         action = 'action="#" onsubmit="return false"'
-        notice = '<p class="notice">Der Newsletter startet in Kürze. Bis dahin finden Sie alle Beiträge hier auf der Seite und im <a href="feed.xml">RSS-Feed</a>.</p>'
+        notice = '<p class="notice">Der Newsletter startet in Kürze. Bis dahin findest du alle Beiträge hier auf der Seite und im <a href="feed.xml">RSS-Feed</a>.</p>'
         if FR:
-            notice = '<p class="notice">La newsletter en français démarre prochainement. D\'ici là, vous trouvez tous les articles ici sur le site et dans le <a href="feed.xml">flux RSS</a>.</p>'
+            notice = '<p class="notice">La newsletter en français démarre prochainement. D\'ici là, tu trouves tous les articles ici sur le site et dans le <a href="feed.xml">flux RSS</a>.</p>'
         disabled = " disabled"
     form_html = f"""<form class="nl" id="anmelden" {action}>
   <div class="field"><label for="nl-email">E-Mail-Adresse</label><input type="email" id="nl-email" name="EMAIL" required autocomplete="email" placeholder="vorname.name@firma.ch"></div>
   <div class="field"><label for="nl-name">Vorname (optional)</label><input type="text" id="nl-name" name="VORNAME" autocomplete="given-name"></div>
-  <details class="nl-topics"><summary><span class="nl-topics-label">Ihre Themen</span><span class="nl-topics-now" data-nl-count>Alle {len(CATS)} Rubriken, mit Eilmeldungen</span><span class="nl-topics-edit">Anpassen</span></summary>
-  <fieldset><legend>Welche Rubriken interessieren Sie?</legend><div class="interest-grid">{interests}</div></fieldset>
+  <details class="nl-topics"><summary><span class="nl-topics-label">Deine Themen</span><span class="nl-topics-now" data-nl-count>Alle {len(CATS)} Rubriken, mit Eilmeldungen</span><span class="nl-topics-edit">Anpassen</span></summary>
+  <fieldset><legend>Welche Rubriken interessieren dich?</legend><div class="interest-grid">{interests}</div></fieldset>
   <label class="interest alert-opt"><span class="mini-ico" aria-hidden="true">{ICONS['gesetze']}</span><div><b>Eilmeldungen</b><span>Sofort informiert bei sehr wichtigen Entscheiden, etwa einem wegweisenden Urteil oder einer kurzfristigen Gesetzesänderung. Höchstens wenige Male pro Jahr.</span></div><input type="checkbox" name="{nl.ALERT_ATTR}" value="1" checked></label>
   </details>
   <label class="consent"><input type="checkbox" id="nl-consent" name="OPT_IN" value="1" required><span>Ich möchte den Newsletter erhalten und bin einverstanden, dass meine E-Mail-Adresse, mein Vorname und meine Themenwahl dafür gespeichert und vom Versanddienst Brevo verarbeitet werden. Abmelden ist jederzeit über den Link in jeder E-Mail möglich.{" Mehr dazu in der <a href='datenschutz.html'>Datenschutzerklärung</a>." if HAS_PUBLISHER else ""}</span></label>
   <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
   <input type="hidden" name="locale" value="{'fr' if FR else 'de'}"><input type="hidden" name="html_type" value="simple">
   <div><button class="btn red" type="submit"{disabled}>Newsletter abonnieren</button></div>
-  <p class="nl-hint">Nach dem Absenden erhalten Sie eine E-Mail mit einem Bestätigungslink. Erst nach dem Klick darauf ist die Anmeldung aktiv.</p>
+  <p class="nl-hint">Nach dem Absenden erhältst du eine E-Mail mit einem Bestätigungslink. Erst nach dem Klick darauf ist die Anmeldung aktiv.</p>
 </form>"""
     archive = ''  # Liste bisheriger Ausgaben auf Wunsch entfernt; Archivseiten bleiben für Links aus den Mails erreichbar
     body = f"""<div class="narrow page">
 <span class="eyebrow"><span class="pill">Newsletter</span>kostenlos, jeden Dienstag</span>
 <h1>HR-Newsletter Schweiz: Arbeitsrecht, Lohn und HR-News</h1>
-<p class="lead">Der kostenlose Newsletter für HR und Arbeitsrecht in der Schweiz: jeden Dienstagmorgen die wichtigsten Urteile, Gesetzesänderungen, Sozialversicherungswerte und HR-News der Woche. Kompakt, mit Link zu jedem Beitrag und nur aus den Rubriken, die Sie wählen.</p>
+<p class="lead">Der kostenlose Newsletter für HR und Arbeitsrecht in der Schweiz: jeden Dienstagmorgen die wichtigsten Urteile, Gesetzesänderungen, Sozialversicherungswerte und HR-News der Woche. Kompakt, mit Link zu jedem Beitrag und nur aus den Rubriken, die du wählst.</p>
 {notice}
-<p class="nl-gift"><b>Dankeschön:</b> Nach der Bestätigung erhalten Sie die Jahreswechsel-Checkliste 2027 für HR und Legal als PDF, zum Ausdrucken und Abhaken.</p>
+<p class="nl-gift"><b>Dankeschön:</b> Nach der Bestätigung erhältst du die Jahreswechsel-Checkliste 2027 für HR und Legal als PDF, zum Ausdrucken und Abhaken.</p>
 {form_html}
 {NL_INFO}
 {nl_more_links("newsletter")}
-{support_box("", "Gefällt Ihnen HR Radar?")}
+{support_box("", "Gefällt dir HR Radar?")}
 {NL_FAQ_HTML}
 </div>"""
-    write("newsletter.html", layout("Newsletter", body, 0, active="newsletter", ld=[NL_FAQ_LD], desc="Der HR Radar Newsletter: jeden Dienstag die wichtigsten News zu Arbeitsrecht, HR und Legal in der Schweiz, nur aus den Rubriken, die Sie wählen. Kostenlos, jederzeit abbestellbar."))
+    write("newsletter.html", layout("Newsletter", body, 0, active="newsletter", ld=[NL_FAQ_LD], desc="Der HR Radar Newsletter: jeden Dienstag die wichtigsten News zu Arbeitsrecht, HR und Legal in der Schweiz, nur aus den Rubriken, die du wählst. Kostenlos, jederzeit abbestellbar."))
     build_arbeitsrecht_newsletter(form_html, notice)
-    GIFT = """<div class="pdf-cta"><div><b>Ihr Dankeschön: Jahreswechsel-Checkliste 2027</b><p>Alles, was HR, Lohn und Legal zum Jahreswechsel erledigen müssen, zum Ausdrucken und Abhaken.</p></div><a class="btn red" href="assets/downloads/hr-radar-jahreswechsel-checkliste-2027.pdf" download>PDF herunterladen</a></div>"""
+    GIFT = """<div class="pdf-cta"><div><b>Dein Dankeschön: Jahreswechsel-Checkliste 2027</b><p>Alles, was HR, Lohn und Legal zum Jahreswechsel erledigen müssen, zum Ausdrucken und Abhaken.</p></div><a class="btn red" href="assets/downloads/hr-radar-jahreswechsel-checkliste-2027.pdf" download>PDF herunterladen</a></div>"""
     for slug, title, lead, text in (
-        ("newsletter-danke", "Fast geschafft: Bitte bestätigen Sie Ihre Anmeldung",
-         "Wir haben Ihnen eine E-Mail mit einem Bestätigungslink geschickt.",
-         "Klicken Sie auf den Link in dieser E-Mail, damit Ihre Anmeldung aktiv wird. Sie finden die E-Mail nicht? Schauen Sie im Spam- oder Werbeordner nach. Die E-Mail kommt von newsletter@hr-radar.ch."),
+        ("newsletter-danke", "Fast geschafft: Bitte bestätige deine Anmeldung",
+         "Wir haben dir eine E-Mail mit einem Bestätigungslink geschickt.",
+         "Klick auf den Link in dieser E-Mail, damit deine Anmeldung aktiv wird. Du findest die E-Mail nicht? Schau im Spam- oder Werbeordner nach. Die E-Mail kommt von newsletter@hr-radar.ch."),
         ("newsletter-bestaetigt", "Willkommen beim HR Radar Newsletter",
-         "Ihre Anmeldung ist bestätigt. Danke für Ihr Interesse!",
-         "Die nächste Ausgabe kommt am Dienstagmorgen in Ihr Postfach, mit den Themen, die Sie gewählt haben. Bis dahin finden Sie alle aktuellen Beiträge hier auf der Seite.")):
+         "Deine Anmeldung ist bestätigt. Danke für dein Interesse!",
+         "Die nächste Ausgabe kommt am Dienstagmorgen in dein Postfach, mit den Themen, die du gewählt hast. Bis dahin findest du alle aktuellen Beiträge hier auf der Seite.")):
         page = f"""<div class="narrow page"><span class="eyebrow"><span class="pill">Newsletter</span></span>
 <h1>{e(title)}</h1><p class="lead">{e(lead)}</p><p>{e(text)}</p>
 {GIFT if slug == "newsletter-bestaetigt" else ""}
@@ -1900,7 +1900,7 @@ def build_legal():
 {f'<p>{e(SITE_NAME)} wird herausgegeben von {e(PUBLISHER_ABOUT)}. Mehr dazu unter <a href="redaktion.html">So arbeitet die Redaktion</a>.</p>' if PUBLISHER_ABOUT else ""}
 <h2>Kontakt</h2>
 <p>E-Mail: {mail}</p>
-<p>Fragen, Hinweise auf Fehler oder Themenvorschläge? Schreiben Sie uns.</p>
+<p>Fragen, Hinweise auf Fehler oder Themenvorschläge? Schreib uns.</p>
 <h2>Keine Rechtsberatung</h2>
 <p>Die Beiträge dienen der allgemeinen Information und ersetzen keine Beratung im Einzelfall. Trotz sorgfältiger Prüfung wird keine Gewähr für Richtigkeit, Vollständigkeit und Aktualität übernommen. Massgebend sind die verlinkten Originalquellen.</p>
 <h2>Links auf andere Websites</h2>
@@ -1912,7 +1912,7 @@ def build_legal():
     dse = f"""<div class="narrow page legal">
 <span class="eyebrow"><span class="pill">Datenschutz</span>Stand: {stand}</span>
 <h1>Datenschutzerklärung</h1>
-<p class="lead">Wir bearbeiten so wenige Personendaten wie möglich. Hier steht, welche Daten beim Besuch von {e(SITE_NAME)} und bei der Newsletter-Anmeldung anfallen und welche Rechte Sie haben.</p>
+<p class="lead">Wir bearbeiten so wenige Personendaten wie möglich. Hier steht, welche Daten beim Besuch von {e(SITE_NAME)} und bei der Newsletter-Anmeldung anfallen und welche Rechte du hast.</p>
 <h2>Verantwortlich</h2>
 <p>{e(PUBLISHER)}<br>Kontakt: {mail}</p>
 <h2>Besuch der Website</h2>
@@ -1921,17 +1921,17 @@ def build_legal():
 <h2>Reichweitenmessung</h2>
 <p>Wir zählen Seitenaufrufe mit GoatCounter, um zu sehen, welche Beiträge gelesen werden. GoatCounter setzt keine Cookies und erstellt keine Nutzerprofile. Erfasst werden zum Beispiel aufgerufene Seite, Herkunftsseite, Browser, Bildschirmgrösse und Land.</p>
 <h2>Newsletter</h2>
-<p>Für den Newsletter bearbeiten wir Ihre E-Mail-Adresse, freiwillig Ihren Vornamen, Ihre Themenwahl sowie Zeitpunkt und Bestätigung der Anmeldung. Grundlage ist Ihre Einwilligung, die Sie mit dem Bestätigungslink (Double-Opt-in) bestätigen. Versand und Verwaltung erfolgen über Brevo (Sendinblue SAS, Paris, Frankreich). Brevo erfasst standardmässig, ob ein Newsletter geöffnet und welche Links angeklickt werden. Sie können den Newsletter jederzeit über den Link in jeder E-Mail abbestellen und Ihre Einwilligung damit widerrufen.</p>
+<p>Für den Newsletter bearbeiten wir deine E-Mail-Adresse, freiwillig deinen Vornamen, deine Themenwahl sowie Zeitpunkt und Bestätigung der Anmeldung. Grundlage ist deine Einwilligung, die du mit dem Bestätigungslink (Double-Opt-in) bestätigst. Versand und Verwaltung erfolgen über Brevo (Sendinblue SAS, Paris, Frankreich). Brevo erfasst standardmässig, ob ein Newsletter geöffnet und welche Links angeklickt werden. Du kannst den Newsletter jederzeit über den Link in jeder E-Mail abbestellen und deine Einwilligung damit widerrufen.</p>
 <h2>Unterstützung</h2>
-<p>Wenn Sie {e(SITE_NAME)} über Buy Me a Coffee unterstützen, bearbeitet dieser Anbieter die dafür nötigen Daten nach seiner eigenen Datenschutzerklärung. Kartendaten sehen wir nicht.</p>
+<p>Wenn du {e(SITE_NAME)} über Buy Me a Coffee unterstützt, bearbeitet dieser Anbieter die dafür nötigen Daten nach seiner eigenen Datenschutzerklärung. Kartendaten sehen wir nicht.</p>
 <h2>Kontakt per E-Mail</h2>
-<p>Wenn Sie uns schreiben, bearbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten.</p>
+<p>Wenn du uns schreibst, bearbeiten wir deine Angaben, um deine Anfrage zu beantworten.</p>
 <h2>Bekanntgabe ins Ausland</h2>
 <p>Einzelne Dienstleister bearbeiten Daten in der EU (Brevo) oder in den USA (GitHub). Für die USA stützt sich dieser Anbieter auf das Swiss-U.S. Data Privacy Framework oder auf Standardvertragsklauseln.</p>
-<h2>Ihre Rechte</h2>
-<p>Sie können Auskunft über Ihre Daten verlangen, ihre Berichtigung oder Löschung beantragen und eine Einwilligung jederzeit widerrufen. Schreiben Sie dafür an {mail}. Sie haben zudem das Recht, sich beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) zu beschweren.</p>
+<h2>Deine Rechte</h2>
+<p>Du kannst Auskunft über deine Daten verlangen, ihre Berichtigung oder Löschung beantragen und eine Einwilligung jederzeit widerrufen. Schreib dafür an {mail}. Du hast zudem das Recht, dich beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) zu beschweren.</p>
 </div>"""
-    write("datenschutz.html", layout("Datenschutzerklärung", dse, 0, show_cats=False, desc=f"Datenschutzerklärung von {SITE_NAME}: welche Daten beim Besuch und beim Newsletter anfallen und welche Rechte Sie haben."))
+    write("datenschutz.html", layout("Datenschutzerklärung", dse, 0, show_cats=False, desc=f"Datenschutzerklärung von {SITE_NAME}: welche Daten beim Besuch und beim Newsletter anfallen und welche Rechte du hast."))
 
 
 def build_about():
@@ -1944,12 +1944,12 @@ def build_about():
 <h2>{RUBRIK_WORT} Rubriken</h2><ul class="cat-list">{cats}</ul>
 <h2>Themenseiten</h2><p>Für die häufigsten Fragen gibt es <a href="thema/index.html">Themenseiten</a> mit den Grundlagen, häufigen Fragen, Rechnern und allen aktuellen Beiträgen.</p>
 <h2>So entstehen die Beiträge</h2>
-<p>Grundlage sind öffentlich zugängliche Quellen: Urteile, Medienmitteilungen von Bund und Kantonen, Studien, Fachpublikationen und Medienberichte. Die Inhalte werden mit KI-Unterstützung recherchiert, in eigenen Worten zusammengefasst und redaktionell zusammengestellt. Jeder Beitrag nennt seine Quellen, damit Sie das Original nachlesen können. Die Regeln dazu stehen unter <a href="redaktion.html">So arbeitet die Redaktion</a>.</p>
+<p>Grundlage sind öffentlich zugängliche Quellen: Urteile, Medienmitteilungen von Bund und Kantonen, Studien, Fachpublikationen und Medienberichte. Die Inhalte werden mit KI-Unterstützung recherchiert, in eigenen Worten zusammengefasst und redaktionell zusammengestellt. Jeder Beitrag nennt seine Quellen, damit du das Original nachlesen kannst. Die Regeln dazu stehen unter <a href="redaktion.html">So arbeitet die Redaktion</a>.</p>
 {f'<h2>Wer dahinter steht</h2><p>{e(SITE_NAME)} wird herausgegeben von {e(PUBLISHER_ABOUT)}.</p>' if PUBLISHER_ABOUT else ""}
 <h2>Keine Rechtsberatung</h2>
 <p>Die Beiträge dienen der allgemeinen Information und ersetzen keine Beratung im Einzelfall. Trotz sorgfältiger Prüfung wird keine Gewähr für Vollständigkeit, Richtigkeit und Aktualität übernommen.</p>
 {f"<h2>Kontakt und Impressum</h2><p>Herausgeber: {e(PUBLISHER)}" + (f". Kontakt: {CONTACT_LINK}" if CONTACT_LINK else "") + '. Alle Angaben im <a href="impressum.html">Impressum</a>.</p>' if HAS_PUBLISHER else ""}
-{'<h2>Datenschutz</h2><p>Alles Wichtige zum Umgang mit Ihren Daten steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>' if HAS_PUBLISHER else ""}
+{'<h2>Datenschutz</h2><p>Alles Wichtige zum Umgang mit deinen Daten steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>' if HAS_PUBLISHER else ""}
 {"" if HAS_PUBLISHER else "<h2>Datenschutz</h2><p>Wir zählen Seitenaufrufe anonym mit GoatCounter, um zu sehen, welche Beiträge gelesen werden. Dabei werden keine Cookies gesetzt und keine Personendaten gespeichert. Die Newsletter-Anmeldung läuft über Brevo, Beiträge zur Unterstützung über Buy Me a Coffee.</p>" if GOATCOUNTER else ""}
 </div>"""
     write("ueber.html", layout("Über", body, 0, active="ueber"))
@@ -1975,9 +1975,9 @@ def build_redaktion():
 <li>Zahlen, Daten, Fristen, Gesetzesartikel und Geschäftsnummern werden an der Quelle geprüft, bei Rechtsthemen möglichst an der Primärquelle (Gesetz, Urteil, Behörde).</li>
 <li>Was sich nicht an einer verlässlichen Quelle bestätigen lässt, lassen wir weg oder bezeichnen es ausdrücklich als offen.</li>
 <li>Medienberichte werden nicht nacherzählt, sondern mit weiteren Quellen zusammengeführt und für die Praxis eingeordnet.</li>
-<li>Jeder Beitrag nennt seine Quellen mit Link, damit Sie das Original nachlesen können.</li>
+<li>Jeder Beitrag nennt seine Quellen mit Link, damit du das Original nachlesen kannst.</li>
 </ul>
-<h2>Was Sie in jedem Beitrag finden</h2>
+<h2>Was du in jedem Beitrag findest</h2>
 <ul>
 <li><b>In 30 Sekunden:</b> das Wichtigste in wenigen Sätzen.</li>
 <li><b>Das heisst für HR</b> bzw. <b>für Legal:</b> konkrete Hinweise für die Praxis.</li>
@@ -2092,7 +2092,7 @@ def _chipgroup(name, label, opts):
 
 
 SCHOOL_FILTER = ('<div class="school-filter" id="schulfinder"><h2>Schule finden</h2>'
-    '<p>Filtern Sie die Schulen nach Abschluss, Region, Unterrichtsform und Sprache. Online-Angebote erscheinen bei jeder Region.</p>'
+    '<p>Filtere die Schulen nach Abschluss, Region, Unterrichtsform und Sprache. Online-Angebote erscheinen bei jeder Region.</p>'
     '<input type="search" id="sf-q" class="ur-search" placeholder="Schule suchen, z.B. KV, NBW, Feusi">'
     + _chipgroup("a", "Abschluss", SCHOOL_ABS) + _chipgroup("r", "Region", SCHOOL_REG)
     + _chipgroup("f", "Unterricht", SCHOOL_FORM) + _chipgroup("l", "Sprache", {"de": "Deutsch", "fr": "Französisch"})
@@ -2170,7 +2170,7 @@ def build_themes():
                 lis += f'<li><label><input type="checkbox"><span><b>{e(it["t"])}</b>{(" – " + e(it["d"])) if it.get("d") else ""}{more}</span></label></li>'
             secs += f'<h2>{e(grp["h"])}</h2><ul class="checklist">{lis}</ul>'
         if t.get("pdf"):
-            secs = f"""<div class="pdf-cta"><div><b>Die Checkliste als PDF</b><p>Zum Ausdrucken und Abhaken im Team. Sie erhalten das PDF als Dankeschön, wenn Sie den HR Radar Newsletter abonnieren – jeden Dienstag die wichtigsten News für HR und Legal.</p></div><a class="btn red" href="{up}newsletter.html#anmelden">Newsletter abonnieren und PDF erhalten</a></div>""" + secs
+            secs = f"""<div class="pdf-cta"><div><b>Die Checkliste als PDF</b><p>Zum Ausdrucken und Abhaken im Team. Du erhältst das PDF als Dankeschön, wenn du den HR Radar Newsletter abonnierst – jeden Dienstag die wichtigsten News für HR und Legal.</p></div><a class="btn red" href="{up}newsletter.html#anmelden">Newsletter abonnieren und PDF erhalten</a></div>""" + secs
         if t.get("vorlage"):
             vs = t["vorlage"]
             secs = f"""<div class="dl-box"><div><b>Leitfaden als Word und PDF</b><p>Checkliste, Ablauf mit Formulierungen, Merkblatt für die betroffene Person und Gesprächsprotokoll. Ohne Gewähr.</p></div><div class="dl-btns"><a class="btn red" href="{up}assets/downloads/vorlagen/{vs}.docx" download>Word</a><a class="btn ghost" href="{up}assets/downloads/vorlagen/{vs}.pdf" download>PDF</a></div></div><p class="theme-note" style="margin-top:-14px">Mehr dazu: <a href="{up}vorlagen/{vs}.html">Vorschau und Hinweise zum Leitfaden</a> · <a href="{up}vorlagen/kuendigung-arbeitgeber.html">Vorlage Kündigungsschreiben</a></p>""" + secs
@@ -2239,7 +2239,7 @@ def build_themes():
   <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="index.html">Themen</a></div><span class="hand">Jahreswechsel</span><h1>Neuerungen {y}: Was sich für HR und Unternehmen ändert</h1><p class="lead">Alle Gesetzesänderungen, neuen Werte und Fristen {y} für Arbeitgeber, HR und Legal in der Schweiz auf einen Blick, chronologisch und mit Link zum ausführlichen Beitrag.</p><p class="count">{len(entries)} Einträge</p></div>
 </div></section>
 <section class="block"><div class="narrow"><ul class="chg-list">{rows or '<li>Noch keine Einträge.</li>'}</ul>
-<p class="theme-note">Laufend ergänzt. Die vollständige Zeitleiste über alle Jahre finden Sie unter <a href="{up}aenderungen.html">Das ändert sich</a>.</p></div></section>"""
+<p class="theme-note">Laufend ergänzt. Die vollständige Zeitleiste über alle Jahre findest du unter <a href="{up}aenderungen.html">Das ändert sich</a>.</p></div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": f"Neuerungen {y} für HR und Unternehmen in der Schweiz", "url": nurl, "inLanguage": "de-CH", "dateModified": DATA["updated"], "publisher": PUBLISHER_LD},
           breadcrumb([("Aktuell", SITE_URL), ("Themen", SITE_URL + "thema/"), (f"Neuerungen {y}", nurl)])]
     write(f"thema/{neuerungen_slug()}.html", layout(f"Neuerungen {y} für HR, Lohn und Unternehmen in der Schweiz", body, 1,
@@ -2294,7 +2294,7 @@ def build_praxis():
     mail = ""
     if CONTACT_EMAIL:
         mail = f'mailto:{CONTACT_EMAIL}?subject={quote("Frage für HR Radar")}&body={quote("Meine Frage (wird anonymisiert veröffentlicht):")}'
-    ask = (f'<div class="pf-ask"><div><h3>Ihre Frage an HR Radar</h3><p>Sie haben eine Frage aus dem HR-Alltag? Schicken Sie sie uns. Ausgewählte Fragen beantworten wir hier, '
+    ask = (f'<div class="pf-ask"><div><h3>Deine Frage an HR Radar</h3><p>Du hast eine Frage aus dem HR-Alltag? Schick sie uns. Ausgewählte Fragen beantworten wir hier, '
            f'anonymisiert und ohne Angaben zu Personen oder Firmen. Keine Beratung im Einzelfall.</p></div><a class="btn red" href="{mail}">Frage einreichen</a></div>') if mail else ""
     latest = fs[0]
     for i, f in enumerate(fs):
@@ -2351,7 +2351,7 @@ def build_praxis():
 def build_404():
     body = f"""<div class="narrow page"><span class="eyebrow"><span class="pill">404</span></span>
 <h1>Diese Seite gibt es nicht (mehr)</h1>
-<p class="lead">Vielleicht hilft die Suche weiter, oder Sie starten bei den aktuellen Beiträgen.</p>
+<p class="lead">Vielleicht hilft die Suche weiter, oder du startest bei den aktuellen Beiträgen.</p>
 <div class="search-box">{SEARCH}<form action="{SITE_URL}suche.html" method="get"><input type="search" name="q" placeholder="z.B. Kündigung, BVG, Transparenzregister" aria-label="Suche"></form></div>
 <p><a class="btn" href="{SITE_URL}index.html">Zur Startseite</a> <a class="btn ghost" href="{SITE_URL}thema/index.html">Themen</a></p></div>"""
     html_ = layout("Seite nicht gefunden", body, 0, noindex=True)

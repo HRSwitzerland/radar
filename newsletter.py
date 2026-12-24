@@ -219,7 +219,7 @@ def build_issue_html(issue, articles, cats, palette, order, site_name, site_url,
 <p style="margin:30px 0 0;text-align:center;">{_btn(site_url, 'Alle Beiträge auf HR Radar')}</p>
 {_support_box()}"""
     return _shell(site_name, site_url, intro[:120], inner,
-                  footer_extra=" Sie erhalten nur die Rubriken, die Sie gewählt haben.")
+                  footer_extra=" Du erhältst nur die Rubriken, die du gewählt hast.")
 
 
 def _support_box():
@@ -240,21 +240,21 @@ def build_alert_html(a, cats, palette, site_name, site_url):
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{SUN_SOFT};border-radius:20px;margin:0 0 24px;"><tr><td style="padding:18px 22px;">
 <div style="font-family:{SERIF};font-size:19px;font-weight:700;color:{CORAL};margin-bottom:8px;">{practice}</div><ul style="margin:0;padding-left:18px;">{takeaways}</ul></td></tr></table>
 <p style="margin:0;text-align:center;">{_btn(url, 'Ganzen Beitrag lesen', CORAL)}</p>"""
-    return _shell(site_name, site_url, a["teaser"][:120], inner, " Sie erhalten Eilmeldungen, weil Sie diese Option gewählt haben.")
+    return _shell(site_name, site_url, a["teaser"][:120], inner, " Du erhältst Eilmeldungen, weil du diese Option gewählt hast.")
 
 
 def build_doi_html(site_name, site_url):
     """Bestaetigungsmail (Double-Opt-in) fuer Brevo. {{ doubleoptin }} ist der Bestaetigungslink."""
     inner = f"""<div style="font-family:{SERIF};font-size:18px;font-weight:600;color:{CORAL};margin:0 0 4px;">Fast geschafft</div>
-<h1 class="h1" style="font-family:{SERIF};font-size:30px;line-height:1.2;font-weight:700;margin:0 0 16px;color:{INK};">Bitte bestätigen Sie Ihre Anmeldung</h1>
-<p style="margin:0 0 4px;">Guten Tag</p>
-<p style="margin:0 0 24px;">Vielen Dank für Ihr Interesse am {e(site_name)} Newsletter. Bitte bestätigen Sie mit einem Klick, dass Sie ihn erhalten möchten. Erst dann ist Ihre Anmeldung aktiv.</p>
+<h1 class="h1" style="font-family:{SERIF};font-size:30px;line-height:1.2;font-weight:700;margin:0 0 16px;color:{INK};">Bitte bestätige deine Anmeldung</h1>
+<p style="margin:0 0 4px;">Hallo</p>
+<p style="margin:0 0 24px;">Vielen Dank für dein Interesse am {e(site_name)} Newsletter. Bitte bestätige mit einem Klick, dass du ihn erhalten möchtest. Erst dann ist deine Anmeldung aktiv.</p>
 <p style="margin:0 0 28px;text-align:center;">{_btn('{{ doubleoptin }}', 'Anmeldung bestätigen', CORAL)}</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{SUN_SOFT};border-radius:20px;"><tr><td style="padding:18px 22px;font-size:15px;">
-<div style="font-family:{SERIF};font-size:19px;font-weight:700;color:{INK};margin-bottom:6px;">Das erwartet Sie</div>
-<ul style="margin:0;padding-left:18px;"><li style="margin:0 0 4px;">Jeden Dienstagmorgen die wichtigsten News der Woche zu Arbeitsrecht, HR und Legal</li><li style="margin:0 0 4px;">Nur aus den Rubriken, die Sie gewählt haben</li><li style="margin:0;">Auf Wunsch Eilmeldungen bei sehr wichtigen Entscheiden</li></ul></td></tr></table>
-<p style="margin:24px 0 0;font-size:13px;color:{MUTED};">Sie haben sich nicht angemeldet? Dann ignorieren Sie diese E-Mail einfach. Ohne Bestätigung erhalten Sie keine weiteren E-Mails von uns.</p>"""
-    return _shell(site_name, site_url, "Ein Klick, dann sind Sie dabei.", inner, unsubscribe=False, footer_text="Sie erhalten diese E-Mail, weil diese Adresse auf hr-radar.ch für den Newsletter angemeldet wurde.")
+<div style="font-family:{SERIF};font-size:19px;font-weight:700;color:{INK};margin-bottom:6px;">Das erwartet dich</div>
+<ul style="margin:0;padding-left:18px;"><li style="margin:0 0 4px;">Jeden Dienstagmorgen die wichtigsten News der Woche zu Arbeitsrecht, HR und Legal</li><li style="margin:0 0 4px;">Nur aus den Rubriken, die du gewählt hast</li><li style="margin:0;">Auf Wunsch Eilmeldungen bei sehr wichtigen Entscheiden</li></ul></td></tr></table>
+<p style="margin:24px 0 0;font-size:13px;color:{MUTED};">Du hast dich nicht angemeldet? Dann ignoriere diese E-Mail einfach. Ohne Bestätigung erhältst du keine weiteren E-Mails von uns.</p>"""
+    return _shell(site_name, site_url, "Ein Klick, dann bist du dabei.", inner, unsubscribe=False, footer_text="Du erhältst diese E-Mail, weil diese Adresse auf hr-radar.ch für den Newsletter angemeldet wurde.")
 
 
 def write_outbox(root, data, articles, cats, palette, order, site_name, site_url, upcoming, lang="de", transform=None):

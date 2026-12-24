@@ -97,8 +97,8 @@ function chf(n){return 'CHF '+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!
 
 $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var w=+$('wochen').value,p=+$('pensum').value,von=parseD($('von').value),bis=parseD($('bis').value);
-  if(!von||!bis||bis<von||!(p>0&&p<=100)){out('res','<p class="warn">Veuillez saisir une période valable et un taux d\'occupation entre 1 et 100 %.</p>');return;}
-  if(von.getUTCFullYear()!==bis.getUTCFullYear()){out('res','<p class="warn">Veuillez saisir une période située dans la même année.</p>');return;}
+  if(!von||!bis||bis<von||!(p>0&&p<=100)){out('res','<p class="warn">Saisis une période valable et un taux d\'occupation entre 1 et 100 %.</p>');return;}
+  if(von.getUTCFullYear()!==bis.getUTCFullYear()){out('res','<p class="warn">Saisis une période située dans la même année.</p>');return;}
   var y=von.getUTCFullYear(),daysYear=diffDays(new Date(Date.UTC(y,0,1)),new Date(Date.UTC(y+1,0,1))),days=diffDays(von,bis)+1;
   var full=w*5,pr=full*days/daysYear,tage=pr*p/100,rounded=Math.round(tage*2)/2;
   out('res','<p class="big">Droit aux vacances : <b>'+rounded.toString().replace('.',',')+' jours ouvrables</b></p><ul><li>Droit annuel complet : '+full.toString().replace('.',',')+' jours ouvrables à 100 %.</li><li>Prorata pour '+days+' von '+daysYear+' jours : '+pr.toFixed(2).replace('.',',')+' jours à 100 %.</li><li>À un taux de '+p+' % Pensum: '+tage.toFixed(2).replace('.',',')+' jours, arrondis à la demi-journée.</li><li>En cas de temps partiel, le droit peut aussi s\'exprimer en semaines : '+(w*days/daysYear).toFixed(2).replace('.',',')+' semaines, aux jours de travail habituels.</li></ul><p class="hint">Non pris en compte : réductions pour absences prolongées (art. 329b CO) et règles divergentes du contrat, du règlement ou de la CCT.</p>');

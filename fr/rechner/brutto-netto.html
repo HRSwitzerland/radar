@@ -75,7 +75,7 @@
     <div class="field"><label for="jahr">Année</label><select id="jahr"><option value="2027" selected>2027</option><option value="2026">2026</option></select></div>
   </div>
   <details class="calc-opt calc-more"><summary>Adapter les taux (accidents, indemnités journalières maladie, caisse de pension)</summary>
-    <p class="hint">Les valeurs sont des taux d'exemple. Pour un résultat précis, saisissez les taux de vos polices et du règlement de la caisse de pension.</p>
+    <p class="hint">Les valeurs sont des taux d'exemple. Pour un résultat précis, saisis les taux de tes polices et du règlement de la caisse de pension.</p>
     <div class="calc-grid">
       <div class="field"><label for="nbu">ANP en % (employé·e)</label><input type="number" id="nbu" min="0" max="5" step="0.01" value="1.00"><small>Accident non professionnel, très variable selon l'assureur et la branche.</small></div>
       <div class="field"><label for="bu">AP en % (employeur)</label><input type="number" id="bu" min="0" max="10" step="0.01" value="0.30"><small>Accident professionnel, selon le risque de l'entreprise.</small></div>
@@ -116,7 +116,7 @@ $('bvgmode').addEventListener('change',function(){var own=$('bvgmode').value==='
 function pc(n){return n.toFixed(2).replace('.',',')+' %';}
 $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var b=+$('brutto').value,per=$('per').value,n=+$('anz').value,a=+$('alter').value,j=$('jahr').value,v=BV[j];
-  if(!(b>0)||!(a>=15&&a<=75)){out('res','<p class="warn">Veuillez saisir un salaire brut et un âge entre 15 et 75 ans.</p>');return;}
+  if(!(b>0)||!(a>=15&&a<=75)){out('res','<p class="warn">Saisis un salaire brut et un âge entre 15 et 75 ans.</p>');return;}
   var G=per==='m'?b*n:b, rent=a>=65, jung=a<18;
   var ahvBase=jung?0:Math.max(0,G-(rent?FREI:0)), alvBase=(rent||jung)?0:Math.min(G,UVGMAX), uvBase=Math.min(G,UVGMAX);
   var rows=[],notes=[];
@@ -130,7 +130,7 @@ $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var k=0,bvan=0,bvag=0,bvinfo='';
   if(G>v.e&&a>=18){k=Math.min(G,v.o)-v.k;if(k<v.m)k=v.m;}
   if(k>0){
-    if($('bvgmode').value==='own'){bvan=k*(+$('bvgan').value)/100;bvag=k*(+$('bvgag').value)/100;bvinfo='selon vos taux';}
+    if($('bvgmode').value==='own'){bvan=k*(+$('bvgan').value)/100;bvag=k*(+$('bvgag').value)/100;bvinfo='gemäss deinen Sätzen';}
     else if(a>=25&&!rent){var r=a<=34?7:(a<=44?10:(a<=54?15:18));bvan=k*r/200;bvag=k*r/200;bvinfo='Bonification de vieillesse '+r+' %, à parts égales';}
     else{bvinfo=a<25?'risque uniquement (moins de 25 ans)':'pas de bonification après l\'âge de référence';}
   }
@@ -138,7 +138,7 @@ $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var san=0,sag=0;rows.forEach(function(r){san+=r[1];sag+=r[2];});
   var net=G-san, cost=G+sag;
   var tr=rows.map(function(r){return '<tr><th scope="row">'+r[0]+'<small>'+r[3]+'</small></th><td>'+(r[1]?'– '+chf(r[1]):'–')+'</td><td>'+(r[2]?chf(r[2]):'–')+'</td></tr>';}).join('');
-  if(rent)notes.push('Dès l\'âge de référence : AVS uniquement sur le salaire dépassant la franchise de '+chf(FREI)+' par an, pas d\'AC. L\'âge de référence des femmes passe progressivement à 65 ans d\'ici 2028 ; pour les classes d\'âge ayant un âge de référence inférieur, veuillez vérifier vous-même.');
+  if(rent)notes.push('Dès l\'âge de référence : AVS uniquement sur le salaire dépassant la franchise de '+chf(FREI)+' par an, pas d\'AC. L\'âge de référence des femmes passe progressivement à 65 ans d\'ici 2028 ; pour les classes d\'âge ayant un âge de référence inférieur, vérifie toi-même.');
   if(jung)notes.push('Les cotisations AVS commencent le 1er janvier qui suit le 17e anniversaire. Avant, les cotisations salariales ne sont dues qu\'exceptionnellement ; aucune cotisation AVS ni AC n\'est calculée ici.');
   if(a>=18&&a<25&&k>0&&$('bvgmode').value==='min')notes.push('Avant 25 ans, seuls les risques décès et invalidité sont assurés. La cotisation de risque est fixée par la caisse de pension ; elle n\'est pas comprise ici.');
   notes.push('Non compris : impôt à la source, frais d\'administration de la caisse de compensation AVS (employeur), cotisations de risque et d\'administration de la caisse de pension, allocations salariales et frais.');
