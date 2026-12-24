@@ -122,11 +122,10 @@ NL_JS_TXT = json.dumps({
     "en": ["All # sections", "No section selected", "# of $ sections", ", with breaking news", ", without breaking news"],
 }[LANG], ensure_ascii=False)
 
-# Sprachmenü (ohne JavaScript): die Links füllt i18n.link_languages() mit der Gegenseite jeder Sprache
-LANG_MENU = ('<!--notr--><details class="lang-menu"><summary class="lang-switch" aria-label="Sprache · Langue · Lingua · Language" title="Sprache · Langue · Lingua · Language">'
-             + LANG.upper() + '</summary><ul class="lang-list">'
-             + "".join(f'<li><a href="{{{{LANG_{l}}}}}" hreflang="{i18n.HREFLANG[l]}" lang="{l}"{" aria-current=\"true\"" if l == LANG else ""}><b>{l.upper()}</b> {i18n.LANG_NAMES[l]}</a></li>' for l in i18n.LANGS)
-             + '</ul></details><!--/notr-->')
+# Sprachleiste (ohne JavaScript): alle vier Sprachen direkt sichtbar, Links füllt i18n.link_languages()
+LANG_MENU = ('<!--notr--><div class="lang-bar"><div class="wrap"><nav class="lang-nav" aria-label="Sprache · Langue · Lingua · Language">'
+             + "".join(f'<a href="{{{{LANG_{l}}}}}" hreflang="{i18n.HREFLANG[l]}" lang="{l}" aria-label="{i18n.LANG_NAMES[l]}"{" aria-current=\"true\"" if l == LANG else ""}><span class="ln-full">{i18n.LANG_NAMES[l]}</span><span class="ln-short">{l.upper()}</span></a>' for l in i18n.LANGS)
+             + '</nav></div></div><!--/notr-->')
 
 def d_short(iso):
     y, m, d = iso.split("-")
@@ -538,6 +537,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
 <body>
 <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 {'<div class="progress" id="progress" aria-hidden="true"></div>' if article else ''}
+{LANG_MENU}
 <header class="site-head">
   <div class="wrap head-row">
     <a class="logo" href="{up}index.html">{LOGO}<span class="logo-text">{e(SITE_NAME)}<small>Was HR heute wissen muss</small></span></a>
@@ -551,7 +551,6 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
       {nav("newsletter.html", "Newsletter", "newsletter", "cta")}
       <button type="button" class="icon-link theme-toggle" id="theme-toggle" aria-label="Dunkel- oder Hellmodus umschalten" title="Hell/Dunkel umschalten"><span class="t-moon">{MOON}</span><span class="t-sun">{SUN}</span></button>
       <a href="{up}suche.html" class="icon-link{' is-active' if active == 'suche' else ''}" aria-label="Suche">{SEARCH}</a>
-      {LANG_MENU}
     </nav>
   </div>
 </header>
