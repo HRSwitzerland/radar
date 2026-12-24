@@ -3670,6 +3670,113 @@
     }
    ],
    "_src": "524913145d37"
+  },
+  "gefaelschte-arztzeugnisse": {
+   "title": "Falsificati, comprati, di compiacenza: come l'HR gestisce in modo giuridicamente sicuro i certificati medici dubbi",
+   "seo_title": "Certificati medici falsificati: cosa può fare il datore di lavoro",
+   "teaser": "Il fotoritocco e l'IA rendono facile falsificare un certificato medico, e il Parlamento discute dei certificati di compiacenza. Che cosa possono verificare i datori di lavoro, quando un licenziamento immediato regge e dove l'HR stesso corre rischi giuridici.",
+   "summary": "Un certificato medico non è una prova assoluta, ma viene valutato liberamente dal tribunale; l'onere della prova dell'incapacità lavorativa spetta ai lavoratori. Chi falsifica un certificato si rende colpevole di falsità in documenti secondo l'art. 251 CP, un medico con un certificato consapevolmente falso secondo l'art. 318 CP. Una falsificazione provata giustifica di regola il licenziamento immediato, un semplice sospetto invece no. Nel dicembre 2026, dopo il Consiglio nazionale, anche il Consiglio degli Stati ha approvato una mozione contro i certificati di compiacenza che vuole allentare in modo limitato il segreto medico nei confronti dei datori di lavoro; fino all'attuazione vale il diritto attuale.",
+   "takeaways": [
+    "Un certificato medico è un mezzo di prova forte, ma non assoluto; i dubbi fondati possono e devono essere verificati.",
+    "In caso di sospetto di falsificazione chiarire prima l'autenticità presso lo studio, non chiedere mai la diagnosi.",
+    "Licenziare con effetto immediato solo quando la falsificazione è provata, ma allora entro pochi giorni lavorativi.",
+    "In caso di dubbi sul contenuto di un certificato autentico lo strumento giusto è il medico di fiducia, non il licenziamento.",
+    "Sancire nel regolamento del personale l'obbligo di certificato dal primo giorno e il medico di fiducia.",
+    "La mozione 26.3002 contro i certificati di compiacenza per ora non cambia nulla alla situazione giuridica."
+   ],
+   "sections": [
+    {
+     "h": "Situazione di partenza: dalla fotocopiatrice all'IA",
+     "p": "I certificati medici falsificati non sono un fenomeno nuovo, ma sono diventati più facili. Dove un tempo servivano forbici, colla e fotocopiatrice, oggi basta un programma di fotoritocco o uno strumento di IA che crea in pochi secondi un documento ingannevolmente autentico con il logo dello studio. I media svizzeri riferiscono regolarmente di condanne, da ultimo per esempio di una donna nel Cantone di Berna che aveva falsificato un certificato con l'aiuto dell'IA. Accanto c'è un secondo problema, politicamente controverso: certificati autentici che medici rilasciano senza un esame sufficiente o per compiacenza. Per l'HR entrambi i casi sono delicati. Chi è troppo credulone paga salario per giorni in cui nessuno era malato. Chi reagisce troppo in fretta rischia un licenziamento immediato ingiustificato o una lesione della personalità. Come funzionano i periodi di protezione in caso di malattia HR Radar l'ha esposto in un articolo di approfondimento a parte; qui si tratta della questione di che cosa provi effettivamente un certificato."
+    },
+    {
+     "h": "La situazione giuridica: che cosa prova un certificato medico e che cosa no",
+     "p": "Chi pretende il salario per malattia secondo l'art. 324a CO deve provare l'incapacità lavorativa (art. 8 CC). La legge non prescrive da quale giorno sia necessario un certificato. Il datore di lavoro può in linea di principio chiederlo dal primo giorno; usuali sono regolamentazioni nel contratto di lavoro o nel regolamento del personale, per esempio dal terzo giorno. Il certificato medico non è una prova inconfutabile, ma un mezzo di prova che il tribunale valuta liberamente. Poiché proviene da una persona specializzata, ha un peso considerevole finché non sussistono dubbi fondati. Dubbi possono derivare per esempio da una forte retrodatazione, da un certificato basato solo sulle indicazioni della paziente, da certificati alterni di medici diversi o da un comportamento durante il certificato di malattia incompatibile con la limitazione attestata. La diagnosi non va nel certificato; è protetta dal segreto professionale. Un certificato dovrebbe però indicare inizio, durata prevista e grado dell'incapacità lavorativa nonché data e tipo della consultazione."
+    },
+    {
+     "h": "Diritto penale: falsificazione, falsità ideologica, certificato falso",
+     "p": "Sul piano penale vanno distinte tre costellazioni. Se una lavoratrice crea o modifica essa stessa un certificato, per esempio cambiando le date o inventando uno studio, sussiste falsità in documenti secondo l'art. 251 CP. I tribunali trattano coerentemente i certificati medici come documenti. Così il Tribunale d'appello di Argovia, nella decisione SST.2019.250 del 21 gennaio 2021, ha condannato tra l'altro per falsità in documenti un medico senza autorizzazione all'esercizio della professione che aveva rilasciato un certificato d'incapacità lavorativa a nome di un altro medico. Nel Cantone di Svitto un militante della protezione civile che con un certificato falsificato voleva evitare un corso e aveva trascurato un anno sbagliato ha ricevuto con decreto d'accusa una multa e una pena pecuniaria sospesa. Se una medica rilascia consapevolmente un certificato con un contenuto falso, si applica l'art. 318 CP: è punito il certificato medico falso destinato a essere usato per esempio nei confronti di datori di lavoro o assicuratori; la pena comminata è fino a tre anni, in caso di compenso fino a cinque anni. Chi rilascia per negligenza un certificato falso è punito con la multa (art. 318 n. 2 CP). A ciò si aggiungono conseguenze deontologiche per i medici."
+    },
+    {
+     "h": "Giurisprudenza: dove i tribunali tracciano il limite",
+     "p": "La prassi del diritto del lavoro mostra che non reggono né l'accettazione cieca né il sospetto generalizzato. Il Tribunale del lavoro di Zurigo ha rilevato il 20 febbraio 2004 (AN030224) che un certificato basato unicamente sulle indicazioni del paziente non prova la malattia; il licenziamento immediato dopo ripetute assenze ingiustificate era giustificato. In una decisione del 30 maggio 2005 (AN020856) l'incapacità lavorativa non era provata perché il medico non aveva neppure visto la paziente nel periodo in questione. Viceversa, il Tribunale amministrativo federale ha deciso il 9 dicembre 2019 (A-536/2019) che un certificato retrodatato di pochi giorni non è automaticamente inattendibile se sussistono indizi oggettivi di una malattia; il licenziamento era nullo. Uno sguardo alla Germania mostra dove va l'evoluzione: il Landesarbeitsgericht di Hamm ha confermato il 5 settembre 2025 (14 SLa 145/25) il licenziamento immediato di un lavoratore che aveva presentato un certificato di malattia comprato online senza alcun contatto con un medico. Il Bundesarbeitsgericht ha rilevato il 4 dicembre 2025 (2 AZR 13/25) che già il tentativo di ingannare con un attestato comprato su Internet può costituire in linea di principio un motivo grave. I tribunali svizzeri non vi sono vincolati, ma la valutazione dovrebbe essere simile."
+    },
+    {
+     "h": "Politica: mozione contro i certificati di compiacenza",
+     "p": "A livello politico si tratta meno di falsificazioni che di certificati di compiacenza. Nell'ottobre 2025 il Consiglio federale, nel suo rapporto sul postulato 22.3196, è giunto alla conclusione che tali certificati sono rari e che le regole vigenti bastano; punta sulla sensibilizzazione da parte delle associazioni professionali e dei datori di lavoro. La Commissione della sanità del Consiglio nazionale la pensava diversamente e ha presentato la mozione 26.3002, che chiede misure concrete contro i certificati medici di compiacenza e lacunosi a carico dei datori di lavoro e delle assicurazioni sociali. Il Consiglio nazionale l'ha approvata chiaramente nella sessione primaverile 2026, il Consiglio federale ne giudica scarso il valore aggiunto. Nella sessione invernale 2026 anche il Consiglio degli Stati ha approvato la mozione con 22 voti contro 21; essa prevede anche un allentamento limitato del segreto medico nei confronti dei datori di lavoro (vedi la nostra notizia del 3 dicembre 2026). I datori di lavoro dovrebbero così sapere quali attività sono ancora possibili, un'istanza della consigliera nazionale UDC Diana Gutjahr; il Consiglio federale lo respinge e rinvia al medico di fiducia e al certificato dal primo giorno. Per la pratica per ora non cambia nulla."
+    },
+    {
+     "h": "Errori tipici dei datori di lavoro",
+     "p": "L'errore più frequente è il licenziamento immediato su semplice sospetto. Chi licenzia con effetto immediato deve provare il motivo grave secondo l'art. 337 CO; se la falsificazione non risulta provata, il licenziamento è considerato ingiustificato, con salario sostitutivo e un'indennità fino a sei salari mensili (art. 337c CO). In secondo luogo si aspetta troppo: se la falsificazione è provata, il licenziamento deve avvenire rapidamente, di regola entro pochi giorni lavorativi; solo per un accertamento accurato ci si può prendere il tempo necessario. In terzo luogo i datori di lavoro superano i limiti della protezione dei dati chiedendo la diagnosi, interrogando medici o sorvegliando collaboratori sui social media. Secondo l'art. 328b CO i dati personali possono essere trattati solo nella misura in cui riguardano il rapporto di lavoro. In quarto luogo manca una base regolamentare: senza una regola chiara su quando è necessario un certificato e sul fatto che può essere coinvolto un medico di fiducia, le conseguenze sono più difficili da far valere. In quinto luogo ogni dubbio viene trattato allo stesso modo: un certificato impreciso ma autentico richiede una reazione diversa da un documento falsificato."
+    },
+    {
+     "h": "Come procedere a tappe",
+     "p": "1. Verificare: nome dello studio, indirizzo, numero di telefono e firma corrispondono alle indicazioni pubblicamente disponibili? Date, scrittura e impaginazione sono plausibili? Ci sono contraddizioni con certificati precedenti dello stesso studio? 2. Chiarire l'autenticità: in caso di sospetto concreto l'HR può chiedere allo studio indicato se il certificato proviene da esso. La diagnosi non può essere chiesta, e lo studio non può nemmeno indicarla. 3. Condurre un colloquio: confrontare la persona interessata con il sospetto e darle la possibilità di prendere posizione; verbalizzare il colloquio. 4. Coinvolgere il medico di fiducia: se sussistono dubbi sul contenuto di un certificato autentico, una visita del medico di fiducia a carico del datore di lavoro è lo strumento giusto; l'obbligo dovrebbe figurare nel regolamento. 5. Decidere: in caso di falsificazione provata decidere tempestivamente sul licenziamento immediato, assicurare le prove e rifiutare la continuazione del pagamento del salario per i giorni interessati. Una denuncia penale è possibile, ma non è un presupposto. 6. Prevenire: aggiornare il regolamento su notifica di malattia, obbligo di certificato e medico di fiducia, formare i quadri e affrontare presto le assenze nell'ambito del case management."
+    }
+   ],
+   "_src": "465e432bfa34"
+  },
+  "homeoffice-inserate-benefits-2026": {
+   "title": "Meno telelavoro negli annunci di lavoro, benché per chi cerca lavoro valga circa l'8 per cento del salario",
+   "seo_title": "Telelavoro negli annunci: meno, ma vale l'8 % del salario",
+   "teaser": "Secondo Indeed dall'estate i datori di lavoro svizzeri offrono nettamente meno spesso il telelavoro. Uno studio con la partecipazione del Politecnico mostra al tempo stesso quanto salario chi cerca lavoro rinuncerebbe per esso e quali benefit hanno scarso effetto.",
+   "summary": "Secondo la piattaforma di lavoro Indeed la quota di annunci con opzione di telelavoro in Svizzera è scesa dal 15,4 per cento di fine luglio al 13,1 per cento di fine settembre; nel confronto europeo la Svizzera è scesa dal 6° all'8° posto. Un esperimento sul campo con 265'000 persone in cerca d'impiego mostra che il telelavoro vale in media circa l'8 per cento del salario, un'auto aziendale circa il 10 per cento. Molti altri extra come eventi di team influenzano invece appena il comportamento di candidatura.",
+   "takeaways": [
+    "Se il telelavoro è possibile, indicarlo concretamente nell'annuncio (p. es. numero di giorni alla settimana). Un'indicazione mancante viene letta dai candidati piuttosto come «non possibile».",
+    "Verificare i benefit in base all'effetto. Secondo lo studio contano telelavoro, custodia dei bambini, mobilità e parcheggio, mentre eventi di team o mensa hanno scarso peso nella scelta del posto.",
+    "Una fascia salariale nell'annuncio aumenta l'attenzione e aiuta in vista di prescrizioni sulla trasparenza salariale come la direttiva UE per le sedi nello spazio UE.",
+    "Chi limita il telelavoro dovrebbe formulare le regole in modo chiaro e per iscritto e verificare gli accordi esistenti; a seconda della configurazione occorre una modifica contrattuale, e per le spese vale l'art. 327a CO."
+   ],
+   "sections": [
+    {
+     "h": "Che cosa mostrano i dati degli annunci",
+     "p": "Indeed analizza regolarmente quanti annunci di lavoro menzionano il telelavoro o il lavoro ibrido. A fine luglio la quota in Svizzera ha raggiunto con il 15,4 per cento il valore massimo dell'anno, a fine settembre era ancora del 13,1 per cento e quindi sotto il livello d'inizio anno. Nel confronto dei Paesi europei la Svizzera è scivolata dal 6° all'8° posto, tra l'altro dietro la Germania (13,9 per cento); in testa ci sono Polonia (24,5 per cento), Spagna (21,8 per cento) e Austria (17,2 per cento). Secondo un'economista di Indeed già negli anni precedenti c'era stato un calo simile dopo l'estate, ma è notevole l'entità. Se si tratti di una tendenza o di un movimento stagionale è aperto."
+    },
+    {
+     "h": "Grandi differenze per settori professionali",
+     "p": "Il telelavoro continua a essere offerto più spesso nello sviluppo software (circa il 35 per cento degli annunci), nel supporto IT (32,7 per cento), nel settore bancario e finanziario (31,9 per cento) nonché per dati e analisi (30,6 per cento). Nelle cure (2,5 per cento) e nella ristorazione (1,7 per cento) ha per natura scarso ruolo. Notevole è il calo proprio nell'IT: rispetto all'anno precedente Indeed indica per sistemi e soluzioni IT un meno 17 per cento, per il supporto IT il 10,5 e per lo sviluppo software il 9,9 per cento. Nel settore finanziario la quota è invece aumentata di oltre il 20 per cento. Watson interpreta l'evoluzione con il mercato del lavoro più disteso: se sono disponibili più persone in cerca d'impiego, i datori di lavoro devono fare meno concessioni."
+    },
+    {
+     "h": "Quanto valgono i benefit per chi cerca lavoro",
+     "p": "Quanto il telelavoro e altre prestazioni incidano sulla ricerca d'impiego l'ha esaminato un gruppo di ricerca con economisti del KOF del Politecnico di Zurigo; i risultati sono apparsi nell'ottobre 2026 come documento di discussione IZA. In un esperimento sul campo a circa 265'000 utenti di una rete svizzera di piattaforme di lavoro sono state mostrate in modo casuale indicazioni su salari e benefit tratte da una piattaforma di valutazione dei datori di lavoro. Delle dodici prestazioni testate quattro hanno avuto un effetto chiaro: l'auto aziendale con un valore di circa il 10 per cento del salario, il telelavoro con circa l'8 per cento, la custodia dei bambini sostenuta dall'azienda con circa il 6 per cento e un parcheggio con circa il 4 per cento. Extra come eventi di team, mensa o contributi per i pasti hanno influenzato appena il comportamento. Lo studio mostra inoltre che le indicazioni sul salario aumentano i clic su un annuncio, ma chi cerca lavoro sottovaluta fortemente le differenze salariali tra le aziende; secondo il KOF solo circa l'1 per cento degli annunci svizzeri indica un salario."
+    },
+    {
+     "h": "Inquadramento",
+     "p": "Le due analisi misurano cose diverse: Indeed conta le offerte negli annunci, non la prassi di telelavoro effettivamente vissuta nelle aziende. Lo studio misura come chi cerca lavoro reagisce alle informazioni, e non quanto i dipendenti siano soddisfatti in seguito. Insieme danno però un quadro chiaro: chi sopprime il telelavoro o non lo menziona rinuncia a un argomento che i candidati valutano in modo percettibile in franchi. Proprio nell'IT e nella finanza, dove la quota è alta, ciò può influenzare il reclutamento."
+    }
+   ],
+   "_src": "f9f9e8fbacfb"
+  },
+  "barometer-gute-arbeit-2026": {
+   "title": "Barometro Buone condizioni di lavoro: più della metà dei dipendenti si preoccupa del posto",
+   "seo_title": "Barometro Buone condizioni di lavoro 2026: metà teme per il posto",
+   "teaser": "La preoccupazione per il proprio posto di lavoro è aumentata sensibilmente in un anno, lo stress resta elevato. La nuova rilevazione di Travail.Suisse e della Scuola universitaria professionale di Berna mostra anche dove l'IA crea pressione nella quotidianità.",
+   "summary": "Nel «Barometro Buone condizioni di lavoro 2026» di Travail.Suisse e della Scuola universitaria professionale di Berna circa il 54 per cento dei 1419 lavoratori interpellati dichiara di preoccuparsi per il proprio posto di lavoro; l'anno precedente era poco meno del 49 per cento. Il 42 per cento si sente spesso o molto spesso stressato, il 28,6 per cento lavora spesso o molto spesso nel tempo libero. Più di un terzo usa regolarmente l'IA al lavoro, e molti si sentono poco sostenuti.",
+   "takeaways": [
+    "Le crescenti preoccupazioni per il posto si ripercuotono su impegno e salute. In caso di ristrutturazioni o programmi di risparmio comunicare presto e chiaramente che cosa è stabilito e che cosa no, invece di lasciare spazio alle voci.",
+    "Rendere regolarmente visibile il lavoro nel tempo libero (registrazione del tempo, analisi delle ore straordinarie) e discuterne con i quadri; secondo l'art. 6 LL e l'art. 328 CO il datore di lavoro è responsabile della protezione della salute.",
+    "Accompagnare le introduzioni dell'IA con formazione e aspettative chiare. Chi introduce strumenti dovrebbe stabilire se e come cambiano obiettivi e quantità di lavoro.",
+    "Per il reclutamento dei più giovani contano compiti interessanti e conciliabilità più dei livelli di carriera; verificare di conseguenza annunci di lavoro e immagine del datore di lavoro."
+   ],
+   "sections": [
+    {
+     "h": "Le preoccupazioni per il posto aumentano nettamente",
+     "p": "Travail.Suisse, l'organizzazione mantello dei lavoratori, ha presentato il 27 novembre 2026 la dodicesima edizione del suo barometro, realizzato insieme alla Scuola universitaria professionale di Berna (BFH). Sono stati interpellati in modo rappresentativo 1419 lavoratori tra i 16 e i 64 anni. Circa il 54 per cento si preoccupa per il proprio posto di lavoro, dopo poco meno del 49 per cento l'anno precedente. Secondo l'analisi la sicurezza del posto di lavoro a breve termine è scesa al livello più basso da sei anni. Il valore complessivo per la qualità del lavoro è invece salito leggermente a 67,7 su 100 punti (2025: 67,0)."
+    },
+    {
+     "h": "Stress ed esaurimento restano elevati",
+     "p": "Il 42 per cento degli interpellati si sente spesso o molto spesso stressato, praticamente quanto l'anno precedente (42,4 per cento). Circa il 41,5 per cento dichiara di essere emotivamente esausto dopo il lavoro. Il 28,6 per cento ha lavorato spesso o molto spesso nel tempo libero per soddisfare le esigenze del lavoro. I carichi fisici sono invece tendenzialmente diminuiti. Il quadro corrisponde ad altri risultati delle ultime settimane, per esempio all'aumento delle assenze per motivi psichici e alle preoccupazioni finanziarie di molti dipendenti."
+    },
+    {
+     "h": "IA nella quotidianità lavorativa: utilità con effetti collaterali",
+     "p": "Più di un terzo dei lavoratori usa regolarmente applicazioni di IA al lavoro. Secondo i dispacci d'agenzia circa un quinto riferisce che vi sono legate aspettative di produttività più elevate. Quasi il 60 per cento ha vissuto negli ultimi cinque anni importanti cambiamenti tecnologici, e quasi la metà ritiene che il datore di lavoro lo sostenga o formi troppo poco. Il 12 per cento teme di perdere il posto a causa delle tecnologie digitali."
+    },
+    {
+     "h": "Che cosa cercano i giovani e che cosa chiede l'organizzazione",
+     "p": "Per la prima volta sono stati analizzati separatamente i 16-29enni: per loro compiti interessanti (72,7 per cento) e la conciliabilità tra lavoro e vita privata (66,7 per cento) sono i criteri più importanti nella scelta del posto, le prospettive di carriera le cita il 40,1 per cento. Il tempo parziale è molto importante per il 39,3 per cento delle giovani donne e il 17,2 per cento dei giovani uomini. Travail.Suisse chiede più impegno da parte di datori di lavoro e politica e rivendica in particolare tempo retribuito per la formazione continua per accompagnare il cambiamento tecnologico. Al momento dei resoconti non c'era una presa di posizione dei datori di lavoro; la rilevazione proviene da una parte sociale e si basa su autodichiarazioni."
+    }
+   ],
+   "_src": "f128957e8b5c"
   }
  },
  "termine": {

@@ -3670,6 +3670,113 @@
     }
    ],
    "_src": "524913145d37"
+  },
+  "gefaelschte-arztzeugnisse": {
+   "title": "Forged, bought, issued as a favour: how HR can deal with dubious medical certificates with legal certainty",
+   "seo_title": "Forged medical certificates: what employers may do",
+   "teaser": "Image editing and AI make it easy to forge a medical certificate, and Parliament is debating certificates issued as a favour. What employers may check, when summary dismissal will stand and where HR itself takes legal risks.",
+   "summary": "A medical certificate is not absolute proof but is assessed freely by the court; the burden of proving incapacity for work lies with the employee. Anyone who forges a certificate is guilty of forgery of a document under Art. 251 Swiss Criminal Code, and a doctor issuing a knowingly false certificate under Art. 318 Swiss Criminal Code. A proven forgery generally justifies summary dismissal, but mere suspicion does not. In December 2026, following the National Council, the Council of States also adopted a motion against certificates issued as a favour that aims to relax medical confidentiality towards employers to a limited extent; until it is implemented, current law applies.",
+   "takeaways": [
+    "A medical certificate is strong but not absolute evidence; justified doubts may and should be examined.",
+    "If forgery is suspected, first check authenticity with the practice, and never ask about the diagnosis.",
+    "Only dismiss summarily once the forgery is proven, but then within a few working days.",
+    "If there are doubts about the content of a genuine certificate, the company's medical examiner is the right tool, not dismissal.",
+    "Set out the obligation to provide a certificate from the first day and the use of a medical examiner in the staff regulations.",
+    "Motion 26.3002 against certificates issued as a favour does not change the legal position for now."
+   ],
+   "sections": [
+    {
+     "h": "Starting point: from photocopier to AI",
+     "p": "Forged medical certificates are not a new phenomenon, but they have become easier. Where scissors, glue and a photocopier were once needed, today an image editing program or an AI tool that creates a deceptively genuine document with a practice logo in seconds is enough. Swiss media regularly report convictions, most recently for example a woman in the canton of Bern who had forged a certificate with the help of AI. Alongside this is a second, politically contested problem: genuine certificates issued by doctors without adequate examination or as a favour. Both cases are tricky for HR. Those who are too trusting pay wages for days when nobody was ill. Those who react too quickly risk an unjustified summary dismissal or an infringement of personality. HR Radar has explained how protection periods during illness work in a separate in-depth article; here the question is what a certificate actually proves."
+    },
+    {
+     "h": "The legal position: what a medical certificate proves and what it does not",
+     "p": "Anyone claiming pay during illness under Art. 324a CO must prove incapacity for work (Art. 8 Swiss Civil Code). The law does not specify from which day a certificate is required. The employer can in principle require one from the first day; it is common to regulate this in the employment contract or staff regulations, for example from the third day. The medical certificate is not irrefutable proof but evidence that the court assesses freely. Because it comes from a professional, it carries considerable weight as long as there are no justified doubts. Doubts may arise, for example, from significant backdating, from a certificate based only on what the patient said, from changing certificates from different doctors or from behaviour during sick leave that is incompatible with the certified limitation. The diagnosis does not belong in the certificate; it is protected by professional confidentiality. A certificate should, however, state the start, expected duration and degree of incapacity for work and the date and type of consultation."
+    },
+    {
+     "h": "Criminal law: forgery, false certification, false certificate",
+     "p": "Three situations must be distinguished under criminal law. If an employee creates or alters a certificate herself, for example by changing the dates or inventing a practice, this is forgery of a document under Art. 251 Swiss Criminal Code. The courts consistently treat medical certificates as documents. In decision SST.2019.250 of 21 January 2021, for example, the Aargau High Court convicted a doctor without a licence to practise who had issued a certificate of incapacity for work in another doctor's name, among other things of forgery of a document. In the canton of Schwyz, a civil defence member who wanted to avoid a course with a forged certificate and overlooked a wrong year received a fine and a suspended monetary penalty by summary penalty order. If a doctor knowingly issues a certificate with false content, Art. 318 Swiss Criminal Code applies: it punishes false medical certificates intended for use, for example, with employers or insurers; the penalty is up to three years, or up to five years if paid for. Anyone who negligently issues a false certificate is punished with a fine (Art. 318 no. 2 Swiss Criminal Code). Professional disciplinary consequences for doctors come on top of this."
+    },
+    {
+     "h": "Case law: where the courts draw the line",
+     "p": "Employment law practice shows that neither blind acceptance nor general suspicion holds up. On 20 February 2004 (AN030224), the Zurich labour court held that a certificate based solely on what the patient said does not prove illness; summary dismissal after repeated unexcused absences was justified. In a decision of 30 May 2005 (AN020856), incapacity for work was not proven because the doctor had not even seen the patient during the period in question. Conversely, on 9 December 2019 (A-536/2019), the Federal Administrative Court ruled that a certificate backdated by a few days is not automatically untrustworthy if there are objective indications of illness; the dismissal was void. A look at Germany shows where things are heading: on 5 September 2025 (14 SLa 145/25), the Hamm Regional Labour Court confirmed the summary dismissal of an employee who had submitted a sick note bought online without any contact with a doctor. On 4 December 2025 (2 AZR 13/25), the Federal Labour Court held that even attempting to deceive with a certificate bought online can in principle be a serious reason. Swiss courts are not bound by this, but their assessment is likely to be similar."
+    },
+    {
+     "h": "Politics: motion against certificates issued as a favour",
+     "p": "At the political level, the issue is less forgery than certificates issued as a favour. In October 2025, in its report on postulate 22.3196, the Federal Council concluded that such certificates are rare and the current rules sufficient; it relies on awareness-raising by professional and employers' associations. The National Council's health committee took a different view and submitted motion 26.3002, which calls for specific measures against medical certificates issued as a favour or with defects at the expense of employers and social insurance. The National Council adopted it clearly in the 2026 spring session, while the Federal Council considers its added value to be small. In the 2026 winter session, the Council of States also adopted the motion by 22 votes to 21; it also provides for a limited relaxation of medical confidentiality towards employers (see our report of 3 December 2026). Employers would thus learn which tasks are still possible, a concern of SVP National Councillor Diana Gutjahr; the Federal Council rejects this and points to the company's medical examiner and certificates from the first day. Nothing changes in practice for now."
+    },
+    {
+     "h": "Typical mistakes by employers",
+     "p": "The most common mistake is summary dismissal on mere suspicion. Anyone dismissing summarily must prove the serious reason under Art. 337 CO; if the forgery is not proven, the dismissal is considered unjustified, with pay in lieu and compensation of up to six months' salary (Art. 337c CO). Second, employers wait too long: once the forgery is proven, the dismissal must follow quickly, generally within a few working days; only a careful investigation justifies taking the time needed. Third, employers overstep data protection limits by asking about the diagnosis, questioning doctors or monitoring employees on social media. Under Art. 328b CO, personal data may only be processed insofar as it concerns the employment relationship. Fourth, there is no basis in the regulations: without clear rules on when a certificate is needed and that a medical examiner may be brought in, consequences are harder to enforce. Fifth, every doubt is treated the same: an imprecise but genuine certificate calls for a different response than a forged document."
+    },
+    {
+     "h": "How to proceed step by step",
+     "p": "1. Check: do the practice name, address, telephone number and signature match publicly available information? Are dates, font and layout plausible? Are there contradictions with earlier certificates from the same practice? 2. Establish authenticity: if there is a specific suspicion, HR can ask the practice named whether the certificate came from it. The diagnosis may not be asked about, and the practice may not disclose it either. 3. Hold a meeting: confront the person concerned with the suspicion and give them the opportunity to respond; keep a record of the meeting. 4. Involve the medical examiner: if there are doubts about the content of a genuine certificate, an examination by the company's medical examiner at the employer's expense is the right tool; the obligation should be set out in the regulations. 5. Decide: if forgery is proven, decide promptly on summary dismissal, secure the evidence and refuse continued pay for the days concerned. A criminal complaint is possible but not a prerequisite. 6. Prevent: update the regulations on reporting sickness, certificate obligations and the medical examiner, train managers and address absences early as part of case management."
+    }
+   ],
+   "_src": "465e432bfa34"
+  },
+  "homeoffice-inserate-benefits-2026": {
+   "title": "Less home office in job ads, even though it is worth around 8 percent of salary to jobseekers",
+   "seo_title": "Home office in job ads: less, but worth 8% of salary",
+   "teaser": "According to Indeed, Swiss employers have been offering home office significantly less often since the summer. At the same time, a study involving ETH shows how much salary jobseekers would give up for it and which benefits have little effect.",
+   "summary": "According to the job platform Indeed, the share of job ads with a home office option in Switzerland fell from 15.4 percent at the end of July to 13.1 percent at the end of September; in the European comparison, Switzerland dropped from 6th to 8th place. A field experiment with 265,000 jobseekers shows that home office is worth around 8 percent of salary on average, and a company car around 10 percent. Many other extras, such as team events, on the other hand hardly influence application behaviour.",
+   "takeaways": [
+    "If home office is possible, state it specifically in the ad (e.g. number of days per week). Applicants tend to read a missing mention as «not possible».",
+    "Review benefits by impact. According to the study, home office, childcare, mobility and parking count, while team events or a canteen carry little weight when choosing a job.",
+    "A salary range in the ad increases attention and helps with pay transparency requirements such as the EU directive for sites in the EU.",
+    "Anyone restricting home office should set out the rules clearly and in writing and review existing agreements; depending on the arrangement, a contract change may be needed, and Art. 327a CO applies to expenses."
+   ],
+   "sections": [
+    {
+     "h": "What the job ad data shows",
+     "p": "Indeed regularly analyses how many job ads mention home office or hybrid working. At the end of July, the share in Switzerland reached its high for the year at 15.4 percent; at the end of September it was still 13.1 percent, below the level at the start of the year. In the comparison of European countries, Switzerland slipped from 6th to 8th place, behind Germany among others (13.9 percent); at the top are Poland (24.5 percent), Spain (21.8 percent) and Austria (17.2 percent). According to an Indeed economist, there had been a similar decline after the summer in previous years, but the extent is striking. Whether this is a trend or a seasonal movement remains open."
+    },
+    {
+     "h": "Big differences between occupational fields",
+     "p": "Home office is still offered most often in software development (around 35 percent of ads), IT support (32.7 percent), banking and finance (31.9 percent) and data and analytics (30.6 percent). In nursing (2.5 percent) and hospitality (1.7 percent) it naturally plays hardly any role. The decline is notable precisely in IT: compared with the previous year, Indeed shows a drop of 17 percent for IT systems and solutions, 10.5 percent for IT support and 9.9 percent for software development. In finance, by contrast, the share rose by just over 20 percent. Watson attributes the trend to the more relaxed labour market: when more jobseekers are available, employers need to make fewer concessions."
+    },
+    {
+     "h": "What benefits are worth to jobseekers",
+     "p": "How strongly home office and other benefits affect job searching was investigated by a research team including economists from KOF at ETH Zurich; the results were published in October 2026 as an IZA discussion paper. In a field experiment, around 265,000 users of a Swiss network of job platforms were randomly shown pay and benefit information from an employer review platform. Of twelve benefits tested, four had a clear effect: a company car, worth around 10 percent of salary; home office, around 8 percent; employer-supported childcare, around 6 percent; and a parking space, around 4 percent. Extras such as team events, a canteen or meal allowances hardly influenced behaviour. The study also shows that pay information increases clicks on an ad, but that jobseekers greatly underestimate pay differences between companies; according to KOF, only around 1 percent of Swiss job ads state a salary at all."
+    },
+    {
+     "h": "Context",
+     "p": "The two analyses measure different things: Indeed counts offers in job ads, not actual home office practice in companies. The study measures how jobseekers react to information, not how satisfied employees are later. Together, however, they give a clear picture: anyone who removes or fails to mention home office gives up an argument that applicants value noticeably in francs. Particularly in IT and finance, where the share is high, this can affect recruitment."
+    }
+   ],
+   "_src": "f9f9e8fbacfb"
+  },
+  "barometer-gute-arbeit-2026": {
+   "title": "Good Work Barometer: more than half of employees are worried about their jobs",
+   "seo_title": "Good Work Barometer 2026: half worried about their job",
+   "teaser": "Concern about one's own job has risen noticeably within a year, and stress remains high. The new survey by Travail.Suisse and the Bern University of Applied Sciences also shows where AI is creating pressure in everyday work.",
+   "summary": "In the «Good Work Barometer 2026» by Travail.Suisse and the Bern University of Applied Sciences, around 54 percent of the 1,419 employees surveyed say they are worried about their job, up from just under 49 percent the previous year. 42 percent often or very often feel stressed, and 28.6 percent often or very often work in their free time. More than a third regularly use AI at work, and many feel they receive too little support.",
+   "takeaways": [
+    "Rising job worries affect engagement and health. In restructurings or savings programmes, communicate early and clearly what has been decided and what has not, rather than leaving room for rumours.",
+    "Regularly make work in free time visible (time recording, overtime analysis) and discuss it with managers; under Art. 6 ArG and Art. 328 CO, the employer is responsible for health protection.",
+    "Accompany AI roll-outs with training and clear expectations. Anyone introducing tools should set out whether and how targets and workloads will change.",
+    "When recruiting younger people, interesting tasks and work-life balance count for more than career levels; review job ads and employer branding accordingly."
+   ],
+   "sections": [
+    {
+     "h": "Job worries rise markedly",
+     "p": "Travail.Suisse, the umbrella organisation of employees, presented the twelfth edition of its barometer on 27 November 2026, produced together with the Bern University of Applied Sciences (BFH). A representative sample of 1,419 employees aged 16 to 64 was surveyed. Around 54 percent are worried about their job, after just under 49 percent the previous year. According to the analysis, short-term job security has fallen to its lowest level in six years. The overall score for quality of work, on the other hand, rose slightly to 67.7 out of 100 points (2025: 67.0)."
+    },
+    {
+     "h": "Stress and exhaustion remain high",
+     "p": "42 percent of respondents often or very often feel stressed, practically the same as the previous year (42.4 percent). Around 41.5 percent say they are emotionally exhausted after work. 28.6 percent have often or very often worked in their free time to meet the demands of their job. Physical strain, by contrast, has tended to decrease. The picture is consistent with other findings in recent weeks, such as the rise in absences for mental health reasons and the financial worries of many employees."
+    },
+    {
+     "h": "AI in everyday work: benefits with side effects",
+     "p": "More than a third of employees regularly use AI applications at work. According to agency reports, around a fifth say this comes with higher productivity expectations. Almost 60 percent have experienced major technological changes in the last five years, and almost half feel their employer gives them too little support or training. 12 percent fear losing their job because of digital technologies."
+    },
+    {
+     "h": "What young people are looking for and what the organisation demands",
+     "p": "For the first time, 16- to 29-year-olds were analysed separately: for them, interesting tasks (72.7 percent) and work-life balance (66.7 percent) are the most important criteria when choosing a job, while 40.1 percent cite career prospects. Part-time work is very important to 39.3 percent of young women and 17.2 percent of young men. Travail.Suisse is calling for more commitment from employers and policymakers and in particular for paid time for further training to accompany technological change. No statement from the employers' side was available at the time of reporting; the survey comes from one of the social partners and is based on self-reported data."
+    }
+   ],
+   "_src": "f128957e8b5c"
   }
  },
  "termine": {
