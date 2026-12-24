@@ -2363,6 +2363,99 @@
     }
    ],
    "_src": "331220fc94e8"
+  },
+  "8c-446-2026-arztzeugnis-rueckwirkend": {
+   "title": "FSC 8C_446/2026: when a medical certificate changed after the fact no longer counts",
+   "seo_title": "FSC 8C_446/2026: medical certificate changed retroactively",
+   "teaser": "A doctor had retroactively amended a certificate two months later so that his patient would receive unemployment benefit. The Federal Supreme Court does not accept this: without a new medical finding, the first certificate counts.",
+   "summary": "The Federal Supreme Court has rejected a medical certificate that was retroactively changed around two months after treatment ended, after the unemployment fund had refused benefits. If fitness for work is adjusted not because of an improvement or new insight but to achieve an insurance outcome, the certificate loses its function as objective evidence. The court also holds that a therapeutic work trial is not fitness for work. For HR, the judgment confirms that medical certificates may also be assessed critically.",
+   "takeaways": [
+    "Do not accept retroactive or subsequently amended medical certificates without checking; ask for the medical reason for the change and clarify doubts through the company's medical examiner.",
+    "In reintegration, record clearly whether this is a therapeutic work trial or certified partial fitness for work; this has consequences for pay, daily allowance and workload.",
+    "Carefully document contradictions between the certificate and the employee's own statements (e.g. notifications, absence forms); they can decisively weaken the evidential value of a certificate.",
+    "Remind employees whose daily sickness allowance is running out to register with the RAV (regional employment centre) and the IV (invalidity insurance); unemployment insurance only pays in advance if the person is not obviously unfit for placement."
+   ],
+   "sections": [
+    {
+     "h": "The case",
+     "p": "A man lost his job at the end of January 2024 after several months of sickness absence and registered with the RAV. In spring 2024 he spent several weeks in a clinic, during which his daily sickness allowance insurance benefit period expired. His treating doctor certified him as fully unfit for work until mid-June 2024 and considered only a therapeutic work trial of 20 to 25 percent possible for that period. The unemployment fund therefore found that he was not fit for placement for the first half of June. Only afterwards did the man see the doctor again, who in August 2024 issued an amended certificate: 20 percent fitness for work was now to apply from 5 June."
+    },
+    {
+     "h": "What the Federal Supreme Court decided",
+     "p": "The Basel-Landschaft Cantonal Court had treated the second certificate as decisive because the doctor knew the patient well. In its judgment of 18 November 2026, the Federal Supreme Court upheld the unemployment fund's appeal and called this assessment of the evidence arbitrary. No new medical reasons for the change were ever put forward, and the man himself had repeatedly stated in writing to the RAV and the fund that he was unfit for work until mid-June. If a doctor adjusts fitness for work after the fact at the patient's request in order to influence an insurance outcome, the certificate, according to the Federal Supreme Court, loses its function as objective evidence. The first certificate, issued at the end of treatment, remained decisive."
+    },
+    {
+     "h": "A work trial is not fitness for work",
+     "p": "In principle, unemployment insurance must pay in advance if someone has registered with the IV and is not obviously unfit for placement (Art. 70 para. 2 let. b ATSG, Art. 15 para. 3 AVIV). This is intended to avoid gaps in income replacement, for example when daily sickness allowance has run out and the IV is still assessing the case. However, only someone who can accept reasonable work of at least 20 percent of a normal full-time workload is fit for placement. A therapeutic work trial serves precisely to establish resilience in the first place and, according to the Federal Supreme Court, is not the same as fitness for work on the primary labour market. Anyone who can only undertake such a trial and describes themselves as unfit for work is considered obviously unfit for placement."
+    },
+    {
+     "h": "Why the judgment matters for employers",
+     "p": "The decision concerns unemployment insurance, but its reasoning on evidential value can be applied to everyday employment. In employment law, too, a medical certificate is important but not irrefutable evidence: retroactive certificates, changes without a new finding or contradictions with the employee's own conduct weaken it. At the same time, the judgment shows how important clear wording is, for example the distinction between incapacity for work, partial fitness for work and a work trial as part of reintegration. For HR, it is therefore worth asking what exactly is being certified in partial certificates and having doubts clarified by a medical examiner, rather than deciding unilaterally."
+    }
+   ],
+   "_src": "18eda8ac175e"
+  },
+  "obergericht-zh-la250008-arbeitnehmerhaftung-kyc": {
+   "title": "Employee liability under Art. 321e CO: adviser must repay a CHF 70,000 compliance penalty",
+   "seo_title": "Employee liability: CHF 70,000 for a false KYC confirmation",
+   "teaser": "A client adviser had confirmed that he had seen original passports, which was untrue. The penalty against the custodian bank ultimately ended up with him. At the same time, the employer failed with its summary dismissal and a claim of more than CHF 700,000 for poaching clients.",
+   "summary": "The Zurich High Court has ordered an employee of an asset manager to reimburse his employer CHF 70,000: the amount the employer had to pay on to the custodian bank for a contractual penalty over deficient client identification. The adviser had falsely confirmed on passport copies that he had seen the originals, which the court found to be intentional. The summary dismissal, on the other hand, was unjustified, because the employer could not specifically prove the alleged poaching of 38 clients. The judgment of 29 June 2026 can be appealed to the Federal Supreme Court.",
+   "takeaways": [
+    "Employee liability under Art. 321e CO is no paper tiger. In the case of intentional breaches of compliance duties, even high consequential costs such as contractual penalties can be passed on to employees.",
+    "Add a reservation for claims that are still unknown or pending to final settlements on departure, especially if internal investigations or supervisory proceedings are ongoing.",
+    "Prove allegations such as client poaching specifically (who, when, how) before a summary dismissal. Timing and clients who have left are not enough on their own in court.",
+    "Regulate variable pay such as revenue shares clearly and in writing; emails with sample calculations quickly become a point of dispute."
+   ],
+   "sections": [
+    {
+     "h": "The case",
+     "p": "A married couple worked for an independent asset manager in Zurich, he as a senior relationship manager and she as a managing director. In May 2022 both gave ordinary notice. A few days later, the employer dismissed the man summarily, accusing him of errors in client identification and of poaching clients. In court, the employer claimed around CHF 700,000 in damages from both of them jointly, on the grounds that 38 clients had left with them. In February 2025, the Zurich labour court ruled largely against the employer but awarded it CHF 70,000 against the man. On 29 June 2026, the High Court confirmed this judgment except on one minor point."
+    },
+    {
+     "h": "A false confirmation costs CHF 70,000",
+     "p": "For four clients, the adviser had signed passport copies for the custodian bank confirming that he had checked the originals, in some cases with place and date, although he had never seen them. In March 2023, the supervisory board under the Agreement on the Swiss banks' code of conduct with regard to the exercise of due diligence (CDB) imposed a contractual penalty of CHF 60,000 and procedural costs of CHF 10,000 on the bank. The bank reclaimed the amount on the basis of an indemnity clause in its contract with the asset manager, which in turn pursued the adviser. Under Art. 321e CO, an employee is liable for damage caused intentionally or negligently; here the court found intent and rejected any contributory fault on the part of the bank or the employer, who were entitled to rely on the confirmations. Importantly, the damage arose as soon as the bank made its claim, even though the employer had still not paid it around a year and a half later, and recording it in the accounts was not a requirement."
+    },
+    {
+     "h": "No waiver through unconditional final payment",
+     "p": "The adviser argued that by paying his final salary without reservation, the employer had waived any further claims. According to case law, such a tacit waiver (Art. 115 CO) is possible if an employer does not assert known claims by the end of the employment relationship. Here, however, the bank's penalty was not yet foreseeable at the time of the final settlement in May 2022. Knowing about a breach of duty does not mean knowing the damage that will result from it. The waiver argument therefore failed, particularly since the employee would have had to prove it."
+    },
+    {
+     "h": "Poaching alleged but not proven",
+     "p": "The employer lost entirely on its much larger claim for client poaching. It could not set out specifically when, by whom and how the 38 clients had allegedly been poached, and inferred poaching mainly from the cluster of terminations over a short period; the courts called this speculation. The fact that clients follow their adviser does not in itself breach the duty of loyalty under Art. 321a CO. Preparing future competing activity is generally permitted, whereas actively poaching clients during employment is not. Because the poaching was not proven, the ground for the summary dismissal also fell away: the employer must pay around CHF 53,700 gross in lieu of salary. A claim by the woman for an outstanding revenue share of CHF 127,481 also failed, because an email containing a calculation was not a binding acknowledgement of debt."
+    }
+   ],
+   "_src": "8abe101d4413"
+  },
+  "lohnunterschied-frauen-maenner-erwerbserfahrung-seco-studie": {
+   "title": "Gender pay gap: work experience explains around 40 percent of the unexplained gap",
+   "seo_title": "Gender pay gap Switzerland: SECO study on work experience",
+   "teaser": "A new study commissioned by SECO links pay data with AHV employment histories for the first time. The result: a large part of the previously unexplained pay gap is linked to fewer years in employment. What this means for pay analyses in companies.",
+   "summary": "Researchers from BSS and KOF linked the 2022 Swiss Earnings Structure Survey with individual AHV (old-age and survivors' insurance) accounts, thereby measuring actual work experience. Taking into account years of employment in full-time equivalents, career breaks and unemployment, the unexplained pay gap between women and men falls in the model from 7.4 to 4.3 percent. The authors stress that the remainder is not a direct measure of discrimination either, and that disadvantages in recruitment or promotion are not captured. The study provides the basis announced by the Federal Council in 2025 in its report on the causes of pay differences.",
+   "takeaways": [
+    "For the equal pay analysis with Logib, potential work experience continues to apply; the study does not change the statutory method.",
+    "Anyone who credits actual professional experience in their pay system needs clear rules set out in writing, for example on how part-time years and family breaks count.",
+    "Pay gaps do not arise only in pay itself; regularly check starting salaries, promotions and requested workloads after a return to work as well.",
+    "According to the findings, support for higher workloads (e.g. childcare, flexible working hours) has a direct effect on work experience and therefore on future pay."
+   ],
+   "sections": [
+    {
+     "h": "What the study measures for the first time",
+     "p": "Until now, the Federal Statistical Office's Swiss Earnings Structure Survey (SESS) lacked one key variable: how many years someone has actually been in employment. The authors from BSS Volkswirtschaftliche Beratung and KOF at ETH Zurich therefore linked the 2022 SESS with individual AHV accounts and other registers. For around 69 percent of the working population, this makes it possible to trace employment histories over up to 24 years (1999 to 2022), including receipt of unemployment benefit. Workload is not included in the AHV data and was taken from earlier surveys or estimated. The authors presented the results on 8 December 2026 in SECO's magazine «Die Volkswirtschaft»."
+    },
+    {
+     "h": "The key figures",
+     "p": "In the FSO standard model, the unexplained pay gap for 2022 in the group studied is 7.4 percent (excluding cross-border commuters and people who immigrated since 2018). Adding the number of years in employment reduces it to 6.7 percent, using years of employment in full-time equivalents to 5.2 percent, and including career breaks and unemployment to 4.3 percent. On average, women had been in employment around one year less than men, but in full-time equivalents the gap is 4.1 years. An additional full-time year of employment brings women and men roughly the same pay increase, with more recent years counting for more. The effect is seen mainly among married people and parents; among single people and those without children, work experience explains hardly anything."
+    },
+    {
+     "h": "Context: what the figures do and do not say",
+     "p": "According to the FSO, women in 2024 earned on average 15.7 percent less than men on a full-time basis; after accounting for characteristics such as education, age and sector, 6.5 percent remained unexplained. In August 2025, in its report on postulate 22.4500, the Federal Council noted that actual work experience is missing from the SESS and announced an exploratory SECO study. Employer representatives see the new figures as confirmation that the unexplained share is not a measure of discrimination. The authors themselves point out that the remaining 4.3 percent does not count as measured discrimination either, while, conversely, disadvantages in recruitment, promotion or task allocation are not visible at all in such models. In addition, career breaks are themselves often linked to how family work is shared."
+    },
+    {
+     "h": "What this means for equal pay analysis in the company",
+     "p": "The study makes no immediate difference to the statutory equal pay analysis under Art. 13a et seq. of the Gender Equality Act (GEA). The federal government's standard analysis tool Logib continues to use potential work experience, calculated as age minus years of education minus six, together with years of service in the company; the tolerance threshold of 5 percent remains decisive. However, the study shows how far potential experience can differ from actual experience in the case of part-time work and career breaks. For employers this means: anyone who takes creditable professional experience into account in their pay system should record it in a transparent, gender-neutral way and be able to justify it, for example on return after a family break. The Federal Council intends to present its report on the effectiveness of the analysis obligation at the end of 2027."
+    }
+   ],
+   "_src": "f90722604305"
   }
  },
  "termine": {

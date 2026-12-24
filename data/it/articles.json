@@ -2363,6 +2363,99 @@
     }
    ],
    "_src": "331220fc94e8"
+  },
+  "8c-446-2026-arztzeugnis-rueckwirkend": {
+   "title": "TF 8C_446/2026: quando un certificato medico modificato a posteriori non conta più",
+   "seo_title": "TF 8C_446/2026: certificato medico modificato retroattivamente",
+   "teaser": "Un medico aveva modificato retroattivamente un certificato due mesi dopo, affinché il suo paziente ricevesse l'indennità di disoccupazione. Il Tribunale federale non lo accetta: senza un nuovo reperto medico conta il primo certificato.",
+   "summary": "Il Tribunale federale ha respinto un certificato medico modificato retroattivamente circa due mesi dopo la fine del trattamento, dopo che la cassa disoccupazione aveva rifiutato le prestazioni. Se la capacità lavorativa viene adeguata non per un miglioramento o una nuova conoscenza, ma per ottenere un risultato assicurativo, l'attestato perde la sua funzione di mezzo di prova oggettivo. Il tribunale precisa inoltre che un tentativo di lavoro terapeutico non è capacità lavorativa. Per l'HR la sentenza conferma che anche i certificati medici possono essere valutati in modo critico.",
+   "takeaways": [
+    "Non accettare senza verifica certificati medici rilasciati retroattivamente o modificati a posteriori, ma chiedere il motivo medico della modifica e chiarire i dubbi tramite il medico di fiducia.",
+    "Nelle reintegrazioni stabilire chiaramente se si tratta di un tentativo di lavoro terapeutico o di una capacità lavorativa parziale attestata; ciò ha conseguenze su salario, indennità giornaliera e grado d'occupazione.",
+    "Documentare accuratamente le contraddizioni tra certificato e dichiarazioni dei collaboratori stessi (p. es. notifiche, moduli di assenza); possono indebolire in modo decisivo la forza probatoria di un attestato.",
+    "Ricordare ai collaboratori la cui indennità giornaliera di malattia sta per esaurirsi di annunciarsi all'URC e all'AI; l'assicurazione contro la disoccupazione anticipa le prestazioni solo se non sussiste un'evidente inidoneità al collocamento."
+   ],
+   "sections": [
+    {
+     "h": "Il caso",
+     "p": "Un uomo ha perso il posto a fine gennaio 2024 dopo un'assenza di diversi mesi per malattia e si è annunciato all'URC. Nella primavera 2024 è stato per diverse settimane in una clinica, e in quel periodo la durata delle prestazioni della sua assicurazione d'indennità giornaliera di malattia si è esaurita. Il medico curante gli ha attestato un'incapacità lavorativa totale fino a metà giugno 2024 e per quel periodo riteneva possibile soltanto un tentativo di lavoro terapeutico del 20-25 per cento. La cassa disoccupazione ha quindi negato l'idoneità al collocamento per la prima metà di giugno. Solo dopo l'uomo si è recato di nuovo dal medico, che nell'agosto 2024 ha rilasciato un certificato modificato: la capacità lavorativa del 20 per cento doveva valere già dal 5 giugno."
+    },
+    {
+     "h": "Che cosa ha deciso il Tribunale federale",
+     "p": "Il Tribunale cantonale di Basilea Campagna aveva considerato determinante il secondo certificato, perché il medico conosceva bene il paziente. Con sentenza del 18 novembre 2026 il Tribunale federale ha accolto il ricorso della cassa disoccupazione e ha definito arbitraria questa valutazione delle prove. Non sono mai stati fatti valere nuovi motivi medici per la modifica, e l'uomo stesso si era dichiarato più volte per iscritto all'URC e alla cassa incapace al lavoro fino a metà giugno. Se un medico adegua a posteriori la capacità lavorativa su richiesta del paziente per influenzare un risultato assicurativo, secondo il Tribunale federale l'attestato perde la sua funzione di mezzo di prova oggettivo. Determinante è rimasto il primo certificato, rilasciato alla conclusione del trattamento."
+    },
+    {
+     "h": "Un tentativo di lavoro non è capacità lavorativa",
+     "p": "In linea di principio l'assicurazione contro la disoccupazione deve anticipare le prestazioni se una persona è annunciata all'AI e non è manifestamente inidonea al collocamento (art. 70 cpv. 2 lett. b LPGA, art. 15 cpv. 3 OADI). In questo modo si vogliono evitare lacune nella compensazione del reddito, per esempio quando l'indennità giornaliera di malattia è esaurita e l'AI sta ancora svolgendo accertamenti. È però idoneo al collocamento solo chi può accettare un lavoro ragionevolmente esigibile di almeno il 20 per cento di un tempo pieno normale. Un tentativo di lavoro terapeutico serve proprio a chiarire la capacità di carico e, secondo il Tribunale federale, non è equiparabile a una capacità lavorativa sul mercato del lavoro primario. Chi può fare solo un simile tentativo e si dichiara egli stesso incapace al lavoro è considerato manifestamente inidoneo al collocamento."
+    },
+    {
+     "h": "Perché la sentenza conta per i datori di lavoro",
+     "p": "La decisione riguarda l'assicurazione contro la disoccupazione, ma le considerazioni sulla forza probatoria si possono trasferire alla quotidianità lavorativa. Anche nel diritto del lavoro un certificato medico è un mezzo di prova importante, ma non inconfutabile: attestati retroattivi, modifiche senza nuovo reperto o contraddizioni con il comportamento dei collaboratori stessi lo indeboliscono. Allo stesso tempo la sentenza mostra quanto siano importanti formulazioni chiare, per esempio la distinzione tra incapacità lavorativa, capacità lavorativa parziale e tentativo di lavoro nell'ambito di una reintegrazione. Per l'HR vale quindi la pena chiedere, nei certificati parziali, che cosa sia attestato esattamente e far chiarire i dubbi da un medico di fiducia, invece di decidere di propria iniziativa."
+    }
+   ],
+   "_src": "18eda8ac175e"
+  },
+  "obergericht-zh-la250008-arbeitnehmerhaftung-kyc": {
+   "title": "Responsabilità del lavoratore secondo l'art. 321e CO: un consulente deve rimborsare una sanzione di compliance di CHF 70'000",
+   "seo_title": "Responsabilità del lavoratore: CHF 70'000 per falsa conferma KYC",
+   "teaser": "Un consulente clienti aveva confermato di aver visto i passaporti originali, il che non era vero. La sanzione contro la banca depositaria è finita alla fine a suo carico. Al tempo stesso il datore di lavoro non ha avuto successo con il suo licenziamento immediato e con una pretesa di oltre CHF 700'000 per sottrazione di clienti.",
+   "summary": "Il Tribunale d'appello di Zurigo ha condannato un dipendente di un gestore patrimoniale a rimborsare al suo datore di lavoro CHF 70'000: tanto il datore di lavoro ha dovuto riversare alla banca depositaria per una pena convenzionale dovuta a una carente identificazione dei clienti. Il consulente aveva confermato falsamente su copie di passaporti di aver visto gli originali, cosa che il tribunale ha valutato come intenzionale. Il licenziamento immediato era invece ingiustificato, perché il datore di lavoro non ha potuto provare concretamente la presunta sottrazione di 38 clienti. La sentenza del 29 giugno 2026 può essere impugnata al Tribunale federale.",
+   "takeaways": [
+    "La responsabilità del lavoratore secondo l'art. 321e CO non è una tigre di carta. In caso di violazioni intenzionali di obblighi di compliance anche costi conseguenti elevati come pene convenzionali possono essere addossati ai collaboratori.",
+    "Munire i conteggi finali alle uscite di una riserva per pretese ancora sconosciute o in corso, soprattutto se sono pendenti indagini interne o procedure di vigilanza.",
+    "Provare concretamente accuse come la sottrazione di clienti prima di un licenziamento immediato (chi, quando, come). Nessi temporali e clienti partiti da soli non bastano in tribunale.",
+    "Disciplinare per iscritto e in modo univoco le remunerazioni variabili come le partecipazioni al fatturato; e-mail con calcoli d'esempio diventano rapidamente oggetto di lite."
+   ],
+   "sections": [
+    {
+     "h": "Il caso",
+     "p": "Una coppia sposata lavorava presso un gestore patrimoniale indipendente a Zurigo, lui come senior relationship manager, lei come managing director. Nel maggio 2022 entrambi hanno dato la disdetta ordinaria. Pochi giorni dopo il datore di lavoro ha licenziato l'uomo con effetto immediato, rimproverandogli errori nell'identificazione dei clienti e la sottrazione di clienti. In tribunale il datore di lavoro ha chiesto a entrambi insieme circa CHF 700'000 di risarcimento, perché 38 clienti se ne sarebbero andati con loro. Nel febbraio 2025 il tribunale del lavoro di Zurigo ha deciso in gran parte contro il datore di lavoro, riconoscendogli però CHF 70'000 nei confronti dell'uomo. Il 29 giugno 2026 il Tribunale d'appello ha confermato questa sentenza, salvo un punto secondario."
+    },
+    {
+     "h": "Una falsa conferma costa CHF 70'000",
+     "p": "Per quattro clienti il consulente aveva firmato su copie di passaporti destinate alla banca depositaria di aver verificato gli originali, in parte con luogo e data, benché non li avesse mai visti. La commissione di sorveglianza secondo la Convenzione relativa all'obbligo di diligenza delle banche (CDB) ha inflitto per questo alla banca nel marzo 2023 una pena convenzionale di CHF 60'000 e spese procedurali di CHF 10'000. La banca ha richiesto l'importo in base a una clausola di manleva nel contratto con il gestore patrimoniale, e questi si è rivalso sul consulente. Secondo l'art. 321e CO il lavoratore risponde del danno che cagiona intenzionalmente o per negligenza; qui il tribunale ha ammesso il dolo e negato una colpa concorrente della banca o del datore di lavoro, che potevano fidarsi delle conferme. Importante: il danno era già sorto con la pretesa della banca, anche se il datore di lavoro, circa un anno e mezzo dopo, non l'aveva ancora pagata, e una registrazione contabile non era un presupposto."
+    },
+    {
+     "h": "Nessuna rinuncia tramite pagamento finale senza riserva",
+     "p": "Il consulente sosteneva che il datore di lavoro, pagando senza riserva l'ultimo salario, avesse rinunciato ad altre pretese. Secondo la giurisprudenza una simile rinuncia tacita (art. 115 CO) è possibile se un datore di lavoro non fa valere pretese note fino alla fine del rapporto di lavoro. Qui però al momento del conteggio finale nel maggio 2022 la sanzione della banca non era ancora prevedibile. Chi sa di una violazione di un obbligo non conosce ancora per questo il danno che ne deriva. La rinuncia è quindi fallita, tanto più che il lavoratore avrebbe dovuto provarla."
+    },
+    {
+     "h": "Sottrazione affermata, ma non provata",
+     "p": "Con la pretesa molto più grande per sottrazione di clienti il datore di lavoro è stato soccombente in toto. Non ha potuto esporre concretamente quando, da chi e come i 38 clienti sarebbero stati sottratti, e ha dedotto la sottrazione soprattutto dalle disdette concentrate nel tempo; i tribunali l'hanno definita una speculazione. Che i clienti seguano il loro consulente non viola di per sé il dovere di fedeltà secondo l'art. 321a CO. Preparare una futura attività concorrente è in linea di principio permesso, mentre sottrarre attivamente clienti durante il rapporto di lavoro non lo è. Poiché la sottrazione non era provata, è venuto meno anche il motivo del licenziamento immediato: il datore di lavoro deve pagare circa CHF 53'700 lordi a titolo di salario sostitutivo. Anche una pretesa della donna di una partecipazione al fatturato di ancora CHF 127'481 è fallita, perché un'e-mail con un calcolo non era un riconoscimento di debito vincolante."
+    }
+   ],
+   "_src": "8abe101d4413"
+  },
+  "lohnunterschied-frauen-maenner-erwerbserfahrung-seco-studie": {
+   "title": "Differenza salariale tra donne e uomini: l'esperienza professionale spiega circa il 40 per cento della differenza non spiegata",
+   "seo_title": "Differenza salariale donne uomini: studio SECO sull'esperienza",
+   "teaser": "Un nuovo studio commissionato dalla SECO collega per la prima volta i dati salariali con i percorsi professionali AVS. Risultato: una gran parte della differenza salariale finora non spiegata è legata a meno anni di attività lucrativa. Cosa significa per le analisi salariali nelle aziende.",
+   "summary": "Ricercatori di BSS e del KOF hanno collegato la Rilevazione della struttura dei salari 2022 con i conti individuali AVS, misurando così l'esperienza professionale effettiva. Se si tiene conto degli anni di attività in equivalenti a tempo pieno, delle interruzioni e della disoccupazione, la differenza salariale non spiegata tra donne e uomini scende nel modello dal 7,4 al 4,3 per cento. Gli autori sottolineano che anche il resto non è una misura diretta della discriminazione e che svantaggi nell'assunzione o nella promozione non vengono rilevati. Lo studio fornisce la base annunciata dal Consiglio federale nel 2025 nel suo rapporto sulle cause delle differenze salariali.",
+   "takeaways": [
+    "Per l'analisi della parità salariale con Logib continua a valere l'esperienza professionale potenziale; lo studio non cambia nulla al metodo legale.",
+    "Chi nel sistema salariale computa l'esperienza professionale effettiva ha bisogno di regole chiare e messe per iscritto, per esempio su come contano gli anni a tempo parziale e le pause per la famiglia.",
+    "Le differenze salariali non nascono solo nel salario stesso; verificare regolarmente anche salari d'entrata, promozioni e richieste di grado d'occupazione dopo il rientro.",
+    "Il sostegno a gradi d'occupazione più alti (p. es. custodia dei bambini, orari flessibili) agisce secondo i risultati direttamente sull'esperienza professionale e quindi sui salari futuri."
+   ],
+   "sections": [
+    {
+     "h": "Che cosa misura di nuovo lo studio",
+     "p": "Finora nella Rilevazione della struttura dei salari (RSS) dell'Ufficio federale di statistica mancava una grandezza centrale: quanti anni una persona ha effettivamente lavorato. Gli autori di BSS Volkswirtschaftliche Beratung e del KOF del Politecnico di Zurigo hanno quindi collegato la RSS 2022 con i conti individuali AVS e altri registri. Per circa il 69 per cento della popolazione attiva è così possibile ricostruire il percorso professionale su un massimo di 24 anni (dal 1999 al 2022), compresa la percezione di indennità di disoccupazione. Il grado d'occupazione non è contenuto nei dati AVS ed è stato ripreso da rilevazioni precedenti o stimato. Gli autori hanno presentato i risultati l'8 dicembre 2026 nella rivista della SECO «La Vie économique»."
+    },
+    {
+     "h": "Le cifre principali",
+     "p": "Nel modello standard dell'UST la differenza salariale non spiegata per il 2022 nel gruppo esaminato è del 7,4 per cento (senza frontalieri e persone immigrate dal 2018). Se si aggiunge il numero di anni di attività, scende al 6,7 per cento, con gli anni di attività in equivalenti a tempo pieno al 5,2 per cento e includendo interruzioni e disoccupazione al 4,3 per cento. In media le donne hanno lavorato circa un anno meno degli uomini, ma in equivalenti a tempo pieno la distanza è di 4,1 anni. Un anno supplementare di attività a tempo pieno porta a donne e uomini circa lo stesso aumento salariale, e gli anni di attività più recenti contano di più. L'effetto si manifesta soprattutto tra le persone sposate e i genitori; tra i celibi e le persone senza figli l'esperienza professionale non spiega quasi nulla."
+    },
+    {
+     "h": "Inquadramento: che cosa dicono le cifre e che cosa no",
+     "p": "Secondo l'UST nel 2024 le donne guadagnavano in media, su base di tempo pieno, il 15,7 per cento in meno degli uomini; tenendo conto di caratteristiche come formazione, età e settore, il 6,5 per cento rimaneva non spiegato. Nell'agosto 2025 il Consiglio federale aveva constatato nel suo rapporto sul postulato 22.4500 che nella RSS manca l'esperienza professionale effettiva e aveva annunciato uno studio esplorativo della SECO. I rappresentanti dei datori di lavoro vedono nelle nuove cifre una conferma che la parte non spiegata non è una misura della discriminazione. Gli autori stessi fanno notare che anche il resto del 4,3 per cento non vale come discriminazione misurata, mentre, al contrario, svantaggi nell'assunzione, nella promozione o nell'attribuzione dei compiti in simili modelli non diventano affatto visibili. Inoltre le interruzioni dell'attività lucrativa sono a loro volta spesso legate alla ripartizione del lavoro familiare."
+    },
+    {
+     "h": "Cosa significa per l'analisi della parità salariale in azienda",
+     "p": "Per l'analisi legale della parità salariale secondo gli art. 13a segg. LPar lo studio non cambia nulla nell'immediato. Lo strumento d'analisi standard della Confederazione Logib continua a lavorare con l'esperienza professionale potenziale, calcolata come età meno anni di formazione meno sei, nonché con gli anni di servizio in azienda; determinante resta la soglia di tolleranza del 5 per cento. Lo studio mostra però quanto l'esperienza potenziale possa discostarsi da quella effettiva in caso di tempo parziale e interruzioni. Per i datori di lavoro ciò significa: chi tiene conto nel proprio sistema salariale dell'esperienza professionale computabile dovrebbe rilevarla in modo comprensibile e neutro rispetto al genere e poterla motivare, per esempio al rientro dopo una pausa per la famiglia. Il Consiglio federale intende presentare a fine 2027 il rapporto sull'efficacia dell'obbligo d'analisi."
+    }
+   ],
+   "_src": "f90722604305"
   }
  },
  "termine": {
