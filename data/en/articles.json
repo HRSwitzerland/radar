@@ -1173,6 +1173,303 @@
     }
    ],
    "_src": "1d8f22040f6b"
+  },
+  "4a-456-2026-krankentaggeld-gutachten-versicherer-arztzeugnis": {
+   "title": "FSC 4A_456/2026: sickness benefit – when the insurer's expert report counts for more than the medical certificate",
+   "seo_title": "FSC 4A_456/2026: sickness benefit, expert report over certificate",
+   "teaser": "A bank employee claimed over CHF 165,000 after his sickness benefit was stopped. The Federal Supreme Court backed the Geneva lower court: a careful expert report commissioned by the insurer could take precedence over brief medical certificates.",
+   "summary": "In ruling 4A_456/2026 of 17 November 2026, the Federal Supreme Court dismissed an employee's appeal against his employer's sickness benefit insurer. The Geneva lower court could, without arbitrariness, rely on the insurer's detailed psychiatric party expert report and give less weight to the short, unreasoned certificates of the treating doctors. A court-appointed expert and questioning of the doctors were not necessary. The ruling concerns supplementary insurance under the Insurance Contract Act (VVG) and an assessment of the individual case.",
+   "takeaways": [
+    "If the sickness benefit insurer stops payments based on an expert report, discuss with the person concerned how things will proceed; they can only challenge the insurer's decision with the insurer or in court. Health data stay with the insurer; HR only needs the statement on fitness for work (Art. 328b CO).",
+    "If the person continues to submit certificates of full incapacity, do not stop pay hastily: whether you still have to pay under the employment contract and Art. 324a CO is a separate question that the ruling left open.",
+    "If you doubt a medical certificate, you can require an examination by a medical examiner if the contract or regulations provide for this; the ruling confirms that a reasoned expert report can carry more weight than a brief certificate.",
+    "When dismissing someone during an ongoing incapacity for work, check the protection periods under Art. 336c CO and clearly regulate any garden leave and its pay consequences."
+   ],
+   "sections": [
+    {
+     "h": "The case: benefit stopped, then dismissal",
+     "p": "The man had worked for a bank in Geneva since February 2018 and was covered by the employer's collective sickness benefit insurance: 90 percent of pay for 730 days, after a 30-day waiting period. From mid-April 2024, according to certificates from his GP and later a psychiatrist, he was fully or partly unfit for work; an adjustment disorder had been diagnosed. The insurer paid until the end of September 2024 and then stopped payments, relying on a psychiatrist it had commissioned who found him fully fit for work from 23 September. In October 2024, the employer gave notice to the end of January 2025, placed the man on garden leave and stated that it owed no further pay from 1 October. A second expert report commissioned by the insurer in December 2024 found no psychiatric diagnosis at all."
+    },
+    {
+     "h": "Why the expert report tipped the balance",
+     "p": "The employee sued for daily allowances totalling CHF 165,327.32 up to the end of 2025. The Geneva Cour de justice dismissed the claim: the certificates were mere attestations without reasons, the GP was not a psychiatrist, and the new psychiatrist had only treated the man since October 2024 and had barely set out a history. The expert report, by contrast, was based on the entire file, its own examination and a comprehensible explanation of why it departed from the other doctors. The absence of intensive treatment, the daily routine described and the fact that the man had not registered with the IV also argued against full incapacity. The Federal Supreme Court did not find this arbitrary. That the expert was paid by the insurer is in the nature of a party expert report; here his reasons were convincing."
+    },
+    {
+     "h": "No court-appointed expert needed",
+     "p": "The employee complained that the court should have questioned the four doctors and obtained a court expert report. The Federal Supreme Court found no breach of the right to evidence: the lower court could dispense with this in an anticipatory assessment of evidence, because the doctors' reports were already in the file and he did not allege any further facts. Because the Federal Supreme Court only reviews the assessment of evidence for arbitrariness, the ruling is not a general rule that insurers' expert reports always prevail. According to case law, what matters is the content of a report, not who commissioned it. Whether the employer actually owed no further pay from October 2024 was not the subject of the proceedings."
+    },
+    {
+     "h": "What it means for employers",
+     "p": "Under collective insurance, the insurer decides on the daily allowance, not the employer; disputes are heard under the VVG before the civil courts. For HR, the follow-up question is important: if the insurer stops payments while medical certificates continue to attest full incapacity, the position on continued pay is unclear. The ruling shows that a brief certificate can carry little weight against a well-founded expert report. Whether and for how long the employer itself still owes pay, however, depends on the employment contract, the arrangement under Art. 324a CO and the individual case, and should be examined separately, especially where there is garden leave."
+    }
+   ],
+   "_src": "7d2ce2339a40"
+  },
+  "4a-369-2026-krankentaggeld-ende-arbeitsfaehigkeit-schadenminderung": {
+   "title": "FSC 4A_369/2026: sickness benefit ends when the person is fit for their previous job – without a transition period",
+   "seo_title": "FSC 4A_369/2026: sickness benefit ends without transition period",
+   "teaser": "A production worker wanted a further 18 months of benefits after her sickness benefit ended. The Federal Supreme Court said no: anyone fully fit for work again in their previous job has no loss left to mitigate and therefore no right to an adjustment period.",
+   "summary": "In ruling 4A_369/2026 of 18 November 2026, the Federal Supreme Court dismissed an insured person's appeal against her former employer's sickness benefit insurer. According to the expert report, she was fully fit for work in her previous activity again from 1 April 2024. The question of whether, and with what transition period, she would have had to switch to another activity (duty to mitigate loss under Art. 38a VVG) therefore did not arise at all. The Federal Supreme Court left open how long such an adjustment period must be.",
+   "takeaways": [
+    "For long absences, clarify early what the insurance terms assess and from when: incapacity for work in the previous job or incapacity to earn in a suitable alternative activity (here from the seventh month).",
+    "If the person receives a letter from the insurer referring them to another activity, HR can explain on request who is responsible; the insurer, not the employer, decides on daily allowances and deadlines.",
+    "How long an adjustment period must be in a genuine referral remains open after this ruling; the lower court considered four months appropriate in this case.",
+    "For fixed-term contracts, bear in mind that an ongoing illness can trigger collective insurance benefits beyond the end of the contract; when people leave, inform them about insurance cover, including any right to transfer to individual insurance if the policy provides for one."
+   ],
+   "sections": [
+    {
+     "h": "The case: fixed-term job, long illness",
+     "p": "From May to December 2023, the woman worked on a fixed-term contract as a production worker in Neuchâtel, mostly seated. From the end of October 2023, she was unfit for work after an operation and because of coccyx pain, and after a 60-day waiting period received daily allowances from the employer's collective insurance, including beyond the end of the contract. Under the insurance terms, from the seventh month the relevant criterion was no longer incapacity for work in the previous job but incapacity to earn in a suitable activity. In April 2024, the insurer announced that it would stop the daily allowances at the beginning of May; an expert had found a return to the previous job reasonable at 50 percent from mid-March and at 100 percent from 1 April 2024. The woman claimed daily allowances until October 2025."
+    },
+    {
+     "h": "The cantonal courts: nothing at first, then four more months",
+     "p": "The court of first instance dismissed the claim. The Neuchâtel Cantonal Court, however, awarded her CHF 11,113.05: the insurer had been entitled to refer her to a suitable activity, but at one month had left her too little time to adjust; four months from its letter were appropriate, i.e. daily allowances until the beginning of August 2024. The woman appealed; the insurer did not."
+    },
+    {
+     "h": "Federal Supreme Court: no loss, no mitigation",
+     "p": "The Federal Supreme Court noted that the woman had not challenged as arbitrary the finding that she was fully fit for work in her previous job from 1 April 2024. The duty to mitigate loss, however, presupposes an existing loss of earnings. If she could be fully deployed again in her usual job, there was no longer any loss that she would have had to reduce by changing job, and therefore no adjustment period either. By paying until the beginning of May, the insurer had already paid more than it owed, and the cantonal court with its four months even more. Because the insurer did not appeal, that result stood. In passing, the court noted that an insurer represented by its legal department counts as legally knowledgeable in the proceedings; the court then does not have to consider of its own motion contractual clauses that nobody has relied on."
+    },
+    {
+     "h": "What it means for employers",
+     "p": "For HR, the ruling mainly helps to explain the logic of sickness benefit insurance to employees and former employees. A transition or adjustment period becomes an issue when the insurer refers someone who remains restricted in their previous job to another activity. If the person is fit for work in their previous job again, benefits generally end at that point. The Federal Supreme Court did not decide what period is appropriate in a genuine referral; that depends on the insurance terms and the circumstances. Collective insurance benefits also often continue beyond the end of employment, as here with the fixed-term job."
+    }
+   ],
+   "_src": "4957597e6554"
+  },
+  "4a-448-2025-fristlose-kuendigung-vaterschaftsurlaub-absenz": {
+   "title": "FSC 4A_448/2025: summary dismissal shortly after the birth – a shift announced at 22:44 was too late",
+   "seo_title": "FSC 4A_448/2025: summary dismissal after absence unjustified",
+   "teaser": "At 22:44 on a Friday evening, a new father learns that he is to work on Saturday. He does not turn up and is dismissed with immediate effect. It costs the company around CHF 26,000. The case shows four typical mistakes: short-notice rotas, a vague warning, weak reasons and unresolved leave questions.",
+   "summary": "On 3 November 2026, the Federal Supreme Court dismissed the appeal of a Vaud company. It had dismissed an employee with immediate effect eight days after the birth of his daughter because he missed two Saturdays, had not deposited an emergency key and had previously been warned twice. The courts did not consider any of these reasons serious enough, not even a prohibited side job. The company owes CHF 25,968 gross for pay until the end of the notice period and untaken holidays.",
+   "takeaways": [
+    "Announce rotas in a way that allows receipt to be proven, and give everyone concerned access. A message late the evening before is no basis for summary dismissal.",
+    "Write warnings specifically: date, incident, duty breached, expected conduct and consequence if repeated. An earlier warning counts above all if it concerns the same misconduct.",
+    "Confirm paternity leave requests in writing and set out what happens if the baby arrives early and who will provide cover.",
+    "With a short notice period, ordinary dismissal is usually the safe route. The shorter the notice period, the more reasonable it is to wait for it to run."
+   ],
+   "sections": [
+    {
+     "h": "The case: paternity leave «we'll see»",
+     "p": "The man had worked since the end of 2021 for a building cleaning and staffing company. In December 2022, he requested two weeks' paternity leave from the birth, expected in mid-April 2023, on the holiday form. The company noted, in essence, that it would see and that he should give a month's notice. The child was born on 7 April, a week early. The next day he asked for the leave again, but then worked from 10 to 14 April. On Friday 14 April at 22:44, his superior wrote to him that he had to cover for a colleague on Saturday, as noted in the calendar. The man replied that night that he had known nothing about it and had no access to the calendar. He did not turn up for work on Saturday and was dismissed with immediate effect."
+    },
+    {
+     "h": "Why the reasons were not enough",
+     "p": "For the two Saturdays, the company could not prove that the employee had been informed in good time or could see the rota. It would have been up to the company to organise cover early enough. The courts regarded the emergency key not being deposited as a one-off oversight; the superior had a duplicate. The two warnings did not help either: the first was worded so vaguely that it was not clear what the employee was supposed to have done wrong. The second concerned, among other things, a phone line that had not been diverted, i.e. something else. There was therefore no repetition, which is what can turn less serious failings into good cause."
+    },
+    {
+     "h": "The prohibited side job did not justify summary dismissal either",
+     "p": "In court, the company also relied on a business card indicating work for third parties. The contract prohibited such a side job. Nevertheless, this was not enough: it had not been proven that the employee used the company's working time or resources for it. The reason was also not mentioned in the dismissal letter, the man had no particular responsibility, and the ordinary notice period was only two months. The company could have continued the employment for that long. The Federal Supreme Court only reviews such discretionary decisions with restraint and saw no reason to intervene. On top of the CHF 25,968 awarded, the company has to pay CHF 1,000 in court costs and CHF 2,500 towards the other side's legal costs for the Federal Supreme Court proceedings alone."
+    },
+    {
+     "h": "Planning paternity leave properly",
+     "p": "The Federal Supreme Court did not have to decide on the entitlement to paternity leave itself. But the case shows how a non-committal answer becomes a problem. The two weeks' leave is a statutory entitlement (Art. 329g CO). It can be taken within six months of the birth, in one block or as individual days; the timing should be agreed early, including a plan for an early birth. There is normally no protection period for the other parent as there is for maternity. However, if the employer gives ordinary notice, the notice period is extended by the leave days not yet taken (Art. 335c para. 3 CO)."
+    }
+   ],
+   "_src": "f53171df0964"
+  },
+  "4a-193-2026-arbeitsunfall-haftung-arbeitgeber-kontrolle": {
+   "title": "FSC 4A_193/2026: workplace accident – the employer does not have to supervise every job",
+   "seo_title": "FSC 4A_193/2026: employer liability for a workplace accident",
+   "teaser": "An experienced fitter falls while felling a tree and has been unfit for work ever since. His claim against his employer fails before the Federal Supreme Court, even though the company had supervised him too little. What mattered were the documented courses and whether a check would have prevented the accident.",
+   "summary": "On 12 October 2026, the Federal Supreme Court finally dismissed a seriously injured employee's claim against his employer. In 2017, while pruning a tree, the man had secured himself with only one rope instead of two and accidentally cut through the rope with the chainsaw. The employer owes minimal supervision, but not close monitoring. A spot check would only have prevented the accident if it had taken place on that very day, so the causal link between the omission and the accident was missing.",
+   "takeaways": [
+    "Document safety courses completely: date, duration, content, participants and refresher courses. Keep these records for a long time, because litigation after serious accidents can last many years.",
+    "Plan regular on-site spot checks and record them briefly (date, place, work observed, deficiencies, measures). Without any checks at all, the employer breaches its duty.",
+    "If safety rules are repeatedly ignored, intervene at once, retrain and issue a warning. Tolerating breaches significantly increases the liability risk.",
+    "Keep job descriptions and contracts up to date: in this case, the contract was 16 years old and the job description dated from after the accident."
+   ],
+   "sections": [
+    {
+     "h": "The case: one rope instead of two",
+     "p": "The employee had worked for the company or its predecessors since 1999 and specialised in overhead power lines. On 23 November 2017, he was sawing a tree near power lines. In doing so, he cut through his only safety rope with the chainsaw and fell. He suffered extremely serious head injuries and has been unfit for work and lacking capacity of judgement ever since. Double securing was mandatory; in the courts' view, a second rope would very probably have prevented the fall. In court, he claimed, among other things, CHF 121,440 in damages for pain and suffering and compensation for household and care costs. Right to the end, the proceedings only concerned whether the employer was liable at all."
+    },
+    {
+     "h": "Training and equipment were in order",
+     "p": "The employer must protect its staff's health and take the necessary and reasonable measures (Art. 328 para. 2 CO, Art. 82 UVG). This includes instruction on hiring and when there are important changes, repeated as necessary (Art. 6 VUV). Here, the company was able to prove several courses, including five days on chainsaws in 2006, five days on working at height in 2014 and a refresher in 2016. In the year of the accident, the man had even given a talk on protective equipment himself. That he knew the two-rope rule was also apparent from his own submission, which referred to forgetting the second rope. In the court's view, the guidelines do not require fresh instruction before every job. The rope also complied with Suva's information sheet, which does not require absolute cut protection."
+    },
+    {
+     "h": "Too little supervision, but no liability",
+     "p": "Supervision was the sensitive point for the company. The Graubünden Cantonal Court had already found in 2024 that it had breached its duty to supervise. However, anyone seeking damages must also show that, had the employer acted correctly, the accident would on the balance of probabilities not have happened. This is where the claim failed: the man otherwise followed the safety rules, and the missing rope was an exception. A check would therefore only have helped if it had taken place on exactly the day of the accident. The law does not require every job to be closely supervised. The Federal Supreme Court dismissed the appeal and ordered the claimant to pay CHF 15,500 in court costs and CHF 17,500 towards the other side's legal costs."
+    },
+    {
+     "h": "No free pass for employers",
+     "p": "The ruling depends heavily on the individual case. Had the man regularly ignored the rules, a spot check might have noticed, and the causal link could have been assessed differently. The same applies to new, poorly trained or temporary employees, for whom instruction and supervision are likely to be examined more strictly. Regardless of any claim, breaches of safety rules can also have consequences with Suva, the authorities or under criminal law. For the company, the proceedings took almost nine years from the accident to the ruling. Being able to produce courses and their content from more than ten years was crucial."
+    }
+   ],
+   "_src": "55f467c11466"
+  },
+  "kuendigung-schlechte-leistung-arbeitgeber": {
+   "title": "Dismissal for poor performance: what employers may do and how to go about it properly",
+   "seo_title": "Dismissal for poor performance: a guide for employers",
+   "teaser": "Annual reviews reveal who is not meeting expectations. Swiss law gives employers a lot of room here: poor performance is a permissible reason for dismissal, and a warning is not a legal requirement. It gets expensive with summary dismissals, unilateral pay deductions and long-serving older employees.",
+   "summary": "In the private sector, people who perform poorly may be given ordinary notice; the Code of Obligations has no general duty to warn or hear the employee (FSC 4A_44/2021). Poor performance is, however, generally not enough for summary dismissal. Nor may pay simply be cut because the quality is not right. The safest course is to set clear objectives, grant a probation-style improvement period with the threat of dismissal, and record everything.",
+   "takeaways": [
+    "Poor performance is a permissible reason for ordinary dismissal. The CO does not require a warning, but it is the cheapest safeguard.",
+    "Write honest annual appraisals: a good rating in January is hard to argue away in May.",
+    "Set an improvement period in writing, with measurable objectives, the threat of dismissal and the reservation that notice may be given earlier.",
+    "With older employees with many years of service, always seek dialogue, consider alternatives and document a last chance.",
+    "No pay deductions and no summary dismissal for mere poor performance. Bonus, change of role or ordinary dismissal are the right tools.",
+    "The reason for dismissal, the personnel file and the reference letter must tell the same story."
+   ],
+   "sections": [
+    {
+     "h": "Starting point: diligence is owed, success is not",
+     "p": "In December and January, many companies appraise their employees' performance. For most, it is about objectives and development; for some, it is about whether things can go on like this. This question is often put off for too long: the manager has been annoyed for months, yet the appraisal still says «meets requirements». Anyone who later wants to dismiss then has a document that says the opposite. In addition, many guides come from Germany, where the Dismissal Protection Act applies and a formal warning is usually required. In Switzerland, the legal position is much more favourable for employers. The starting point is the duty to work: employees must carry out the work assigned to them with due care (Art. 321a para. 1 CO) and follow instructions in good faith (Art. 321d CO). The employer may therefore specify what work is to be done, how and to what quality, set objectives and check results. Employees do not, however, owe a particular outcome. The degree of care that can be expected depends on the individual employment relationship, including the level of education and the abilities the employer knew or should have known about (Art. 321e para. 2 CO). It can therefore expect more from an experienced specialist on a corresponding salary than from a newcomer."
+    },
+    {
+     "h": "Ordinary dismissal: permissible, even without a warning",
+     "p": "Freedom to dismiss applies in the private sector. A permanent contract can be terminated without any particular reason provided the notice period is observed; only an unfair motive or procedure leads to compensation of up to six months' pay (Art. 336 and 336a CO). Poor performance is not such a motive. In ruling 4A_44/2021 of 2 June 2021, the Federal Supreme Court held that the Code of Obligations has no duty to hear or warn the other party before dismissal. Along these lines, the Zurich Labour Court dismissed a temporary employee's claim on 8 January 2026 (AH250092, first instance). He saw his dismissal as retaliation because he had reported an incident at the hiring company; in the court's view, the agency knew nothing about it. It could, however, point to minutes of a meeting with objectives that he had signed, which recorded declining performance and a lack of progress. In principle, the dismissed person must prove the unfair motive. It is different in the public sector. In the federal administration, ordinary dismissal requires objectively sufficient grounds, such as shortcomings in performance or conduct, and generally a prior warning (Art. 10 para. 3 FPersA). Cantons and municipalities have their own rules, and a collective labour agreement or the company's own staff regulations can also require additional steps."
+    },
+    {
+     "h": "Where freedom ends: older employees and illness",
+     "p": "With older employees with many years of service, the courts require more consideration. In case 4A_384/2014 of 12 November 2014, a company dismissed a 59-year-old key account manager. The shortcomings were real, and the employer had done quite a lot to help. However, it had never clearly told him that his job was at stake, nor given him a last chance. That cost it two months' pay. With 4A_44/2021, the Federal Supreme Court qualified this practice: all the circumstances are decisive, not age alone. With long-serving older employees, a last chance with a deadline and the threat of dismissal is nonetheless part of a safe procedure. The second limit is illness. During an incapacity for work after probation, dismissal is barred for 30 days in the first year of service, 90 days in the second to fifth years and 180 days from the sixth year, and is void if given (Art. 336c CO). If someone reports sick after a critical meeting, the process is interrupted but not over: after their return or once the protection period has expired, the employer can pick up where it left off. What then matters is that the performance shortcomings were recorded before the sick report. More on this in the article «Sick and dismissed: how HR handles protection periods, medical certificates and retaliation risks safely»."
+    },
+    {
+     "h": "Summary dismissal is generally not possible",
+     "p": "Summary dismissal requires a particularly serious breach or a less serious one repeated despite a warning (Art. 337 CO). In BGE 127 III 351, the Federal Supreme Court did not in principle accept the allegation that someone had deliberately slowed production as grounds for immediate dismissal, referring to its earlier practice (BGE 97 II 142). The dismissal was upheld there only because the man had seriously threatened a colleague. Minor lateness would have had to be repeated after a warning. The decisive distinction is between cannot and will not: anyone who persistently disregards instructions despite a clear warning breaches their duties; anyone who is out of their depth is given ordinary notice. If summary dismissal is unjustified, the employer owes pay until the end of the ordinary notice period and usually also compensation of up to six months' pay (Art. 337c CO)."
+    },
+    {
+     "h": "Cutting pay? Only with a contract change",
+     "p": "Anyone who works is entitled to the agreed pay, even if the result is disappointing. On 9 June 2026, the Dielsdorf Labour Court awarded a care worker three months of withheld pay (AH260006). Deficient reports and the concern that the insurer might demand money back did not justify stopping pay. The employer has three other options. First, damages: employees are liable for damage caused intentionally or negligently (Art. 321e CO). The damage must be quantified and proven, and the employer may only set it off against the seizable part of pay, unless the damage was caused intentionally (Art. 323b para. 2 CO). Second, variable pay: a genuine discretionary bonus may be lower for poor performance or, where there is no entitlement, dropped entirely. Third, adjusting role and pay, by agreement or by termination with altered terms. This requires an objective reason and only takes effect after the notice period. Threatening dismissal to force through an immediate pay cut is unfair (BGE 123 III 246)."
+    },
+    {
+     "h": "The improvement period: voluntary, but the best insurance",
+     "p": "Even though the law does not require it, an improvement period, often called a performance improvement plan, is worthwhile. In the best case, performance improves; otherwise, the reason for dismissal is on solid ground. In 2020, the Zurich High Court upheld the dismissal of a vocational school teacher whose shortcomings continued after an improvement period had been set (LA190012; private-law employment with references to cantonal staff law). There is no statutory duration; depending on the role, one to three months is usually sensible. The wording is crucial. The employer should expressly reserve the right to give notice before the period ends and not promise continued employment. In case 4A_189/2023 of 4 October 2023, a company dismissed an employee after a warning without any new incident having occurred. The Federal Supreme Court found the procedure questionable but not unfair. It is unwise to rely on this: inconsistent conduct can make a dismissal unfair."
+    },
+    {
+     "h": "Typical mistakes",
+     "p": "The annual appraisal is sugar-coated to avoid conflict. Criticism remains general («show more commitment»), without examples, goals or deadlines. The consequences are not spelled out, so the person does not realise how serious the situation is. The company only reacts after a sick report or a complaint, so that the dismissal looks like retaliation. The stated reason is «reorganisation» even though it is about performance: this undermines credibility in court. And the final reference contains praise that does not fit the reason for dismissal. The reference must be benevolent, but above all truthful; significant and documented performance shortcomings belong in it."
+    },
+    {
+     "h": "Seven steps to follow",
+     "p": "1. Use the probation period: raise doubts about suitability early and, if in doubt, give notice with the short period of generally seven days. 2. Identify the cause: is it a lack of ability, of will, or of induction and tools? A warning will not fix a lack of expertise; training, a different role or a separation will help here. 3. Hold the meeting: give three to five specific examples with dates and let the person respond. 4. Set objectives: measurable, achievable, with a deadline, interim reviews and the necessary support. 5. Spell out the consequences: record in writing that dismissal will follow if improvement is insufficient and that earlier notice remains reserved; have receipt confirmed. 6. Evaluate and decide: at the end of the period, a clear yes or no, without tacit extension. 7. Check before dismissing: protection period, age and length of service, open complaints, CLA and regulations. Then give notice in time and, on request, state the reasons in writing and truthfully (Art. 335 para. 2 CO)."
+    }
+   ],
+   "_src": "6732583ccf0e"
+  },
+  "obergericht-zh-ra260009-lohnforderung-substanziierung": {
+   "title": "Pay claims in court: 2,000 pages of documents are not enough (Zurich High Court RA260009)",
+   "seo_title": "Pay claims: 2,000 pages are not enough (RA260009)",
+   "teaser": "A construction worker claimed lunch allowances for 581 working days and submitted around 2,000 pages of documents. The Zurich High Court rejects his claim because he did not explain for which days the entitlement existed and why. What employers can take from this for pay claims and their own documentation.",
+   "summary": "Anyone claiming pay components for many individual days in court must explain, for each day or for clearly defined groups of similar days, why the entitlement exists. A pile of exhibits does not replace this explanation, not even in the simplified procedure for smaller amounts in dispute. The Zurich High Court decided this on 27 July 2026. For employers, this is an important line of defence, but no reason to account for allowances unclearly.",
+   "takeaways": [
+    "For aggregate claims after an employee leaves (allowances, expenses, overtime), first ask for a breakdown by day, place and reason before negotiating or paying.",
+    "In litigation, dispute claims early and specifically: state which information is missing instead of just rejecting the claim in general terms.",
+    "Show allowances individually on payslips. If a flat rate covers several entitlements, put this in the contract or expenses policy, in line with the CLA.",
+    "Record for each site or place of work whether meals are available and which allowance applies. And check limitation: in this case, allowances up to mid-November 2019 could no longer be enforced."
+   ],
+   "sections": [
+    {
+     "h": "The case: CHF 16 a day, 581 days",
+     "p": "An employee of a construction company worked full time on changing sites from 2018 to 2024. For each full working day he was entitled to a CHF 16 lunch allowance, provided the conditions of the national framework agreement for the main construction industry were met. Relevant factors include whether the business provides meals and whether the person can go home at lunchtime. After leaving, he sued for CHF 9,296, initially without a lawyer. The Andelfingen Labour Court dismissed the claim in December 2025. Before the High Court, he was still claiming CHF 5,968 because part of the claim was time-barred, and lost again."
+    },
+    {
+     "h": "Exhibits do not replace an explanation",
+     "p": "The man had submitted a table broken down by month and around 2,000 pages of work reports and payslips. That was not enough: the court does not have to piece together the facts itself from a mountain of files. The claimant should have explained for each day that no company meals were available and that the other conditions were met. Similar days may be grouped together, but only if it is clear which statement applies to which days. For sites with different travel times, this allocation was missing. The fact that the effort is great and the amount in dispute small makes no difference."
+    },
+    {
+     "h": "The social inquisitorial principle has limits",
+     "p": "In employment proceedings up to CHF 30,000, the court establishes the facts of its own motion (Art. 247 para. 2 CPC) and helps laypeople with questions. The first instance had done this: it pointed out the gaps and set additional deadlines. However, the court does not have to investigate the facts, and the requirements for substantiation are as high as in ordinary proceedings. The employer's documentation duties did not help the claimant either. Evidence only comes into play once the claim is sufficiently substantiated. Moreover, the fact that an allowance was not paid could easily be shown with the payslips."
+    },
+    {
+     "h": "What it means for employers",
+     "p": "For the defence, an early and specific objection is what counts. The defendant company had expressly argued that the claim was insufficiently substantiated. It is also said to have argued that the allowance was covered by a travel flat rate; the court did not have to clarify whether this was true. It is unwise to rely on this. With a clean list, such as «Site A, 12 March to 30 April, no canteen, going home at lunchtime not possible», the case could have turned out differently. There were no court costs in these proceedings, and no contribution to legal costs was awarded either. The company's own costs therefore remain with it even if it wins."
+    }
+   ],
+   "_src": "5eb3ff27fd6a"
+  },
+  "4a-129-2025-mitarbeiteraktien-geldleistung": {
+   "title": "FSC 4A_129/2025: shares not delivered, company owes former CFO CHF 2 million",
+   "seo_title": "FSC 4A_129/2025: employee shares turn into money",
+   "teaser": "If a company can no longer deliver awarded employee shares after a stock split, the claim becomes a money claim. The Federal Supreme Court clarifies which share price counts. For HR, the twelve-year dispute is an opportunity to review participation plans and leaver rules.",
+   "summary": "A finance director dismissed in 2014 had won shares from two participation plans in court. After a stock split, the shares no longer existed in that form. In its ruling of 29 October 2026, the Federal Supreme Court confirms that he receives money instead: CHF 2,021,800 plus interest. The valuation is based on the date on which the shares should have been delivered according to the judgment.",
+   "takeaways": [
+    "Check participation plans for clear rules: what lapses on which type of departure, until when options can be exercised, and what applies in the event of a split, merger or delisting?",
+    "Include a clause allowing the company to pay cash instead of delivering shares, with a fixed reference date for the share price.",
+    "Extend the exit checklist: ask the parent company about outstanding options and shares, confirm the balance in writing and deal with it expressly in any termination agreement.",
+    "Before a stock split, check with finance and legal whether shares are still owed under plans or court proceedings. After a final judgment, deliver quickly and in full."
+   ],
+   "sections": [
+    {
+     "h": "Twelve years of dispute over two participation plans",
+     "p": "From 2007, the man worked for a subsidiary, most recently as finance director, and was dismissed at the end of September 2014. He then fought the parent company over options under the 2010/2011 and 2012 plans. The Vaud courts awarded him 3,500 shares at CHF 19 and 30,000 shares at CHF 28. In March 2022, the Federal Supreme Court refused to hear the company's appeal, making the judgment final. In the meantime, however, the company had split its shares 5 for 1. It delivered 3,500 new shares, i.e. only a fifth of the first tranche."
+    },
+    {
+     "h": "From shares to money: how it was calculated",
+     "p": "If a judgment ordering performance in kind can no longer be enforced, the entitled party can request conversion into money (Art. 345 para. 1 let. b CPC). After the split, the 33,500 old shares corresponded to 167,500 new ones; less the 3,500 delivered, 164,000 remained. At a share price of CHF 17.45, that gives CHF 2,861,800. Deducting the exercise price still owed of CHF 840,000 leaves CHF 2,021,800. On top of that comes 5 percent interest, from July 2022 or September 2023 depending on the tranche."
+    },
+    {
+     "h": "Which share price counts",
+     "p": "With shares, the reference date can make a huge difference. The Federal Supreme Court holds that the value at the time when performance should have been rendered according to the judgment is decisive, here therefore when it became final in March 2022. The lower court had used later dates, but the result was the same amount. The company also failed with its objection that the exercise price had not been properly secured: deposit with a notary is sufficient. The appeal was dismissed insofar as it was admissible. For the Federal Supreme Court proceedings, the company pays CHF 17,500 in court costs and CHF 19,500 towards the other side's legal costs."
+    },
+    {
+     "h": "What HR and compensation can learn",
+     "p": "The ruling concerns enforcement, but the trigger lies earlier: in the question of what employees are entitled to under a participation plan after they leave. Such plans are often issued by the parent company, while the subsidiary's HR handles the departure. It is precisely at this interface that entitlements get forgotten. A simple example: someone holds 1,000 options at CHF 20 and the share price is CHF 35. If this is settled on departure, CHF 15,000 is at stake. If it is left open, the company also bears the risk of share price movements, interest and legal costs."
+    }
+   ],
+   "_src": "7cc5a2bff6ea"
+  },
+  "arbeitszeiterfassung-kader-120000-staenderat-nein": {
+   "title": "Time recording: Council of States rejects an exemption for salaries of CHF 120,000 and above",
+   "seo_title": "Time recording for managers: no exemption from CHF 120,000",
+   "teaser": "High earners remain subject to the Labour Act: the Council of States rejected motion 24.3779 on 15 December, so it is off the table. Companies still have room for manoeuvre. Three routes that already apply today, and where they fail in practice.",
+   "summary": "The Council of States has rejected a motion that would have largely exempted employees earning CHF 120,000 or more a year from the rules on working and rest time. The National Council had clearly approved it in April, but with the upper chamber's no it is dead. A high salary alone therefore still does not exempt anyone from time recording. However, relief is already available for managers and professionals with a lot of autonomy over their time, and in businesses with fewer than 50 employees a written agreement with the individual is enough.",
+   "takeaways": [
+    "Review management contracts: clauses such as «trust-based working time, no time recording» are not permitted even for high salaries without a CLA and individual consent, except for senior executives.",
+    "List the roles with genuine time autonomy and consider simplified recording for them. With fewer than 50 employees, this can be done by individual agreement, which must refer to the applicable working and rest times.",
+    "Link the annual discussion on workload firmly to the appraisal meeting and record it in writing.",
+    "Anyone using the full waiver should have the CLA, individual agreements and a register of the people concerned with their gross annual salary ready for inspections."
+   ],
+   "sections": [
+    {
+     "h": "What the Council of States decided",
+     "p": "The motion from the Green Liberals sought to largely relax the working and rest time provisions for employees with an annual salary of CHF 120,000 or more. The National Council adopted it on 27 April 2026 by 129 votes to 59 with 3 abstentions, and the Council of States' economic affairs committee also recommended a yes. The plenary did not follow: according to the specialist portal Medinside, the vote was 26 to 13 with two abstentions. A motion requires the approval of both chambers, so the matter is closed. The home office bill, which the Council of States approved on the same day, is not affected. It is not linked to salary but to a home office agreement and genuine autonomy over working time."
+    },
+    {
+     "h": "The arguments on both sides",
+     "p": "Supporters argued that well-paid employees usually have more autonomy and influence over their working conditions, and that the protection is intended mainly for low earners. Relaxing the rules would benefit companies and employees and make the labour market more attractive. Opponents countered that a high salary does not automatically mean self-determination. They cited senior hospital doctors, some of whom reach the salary threshold but whose shifts are set by the rota. The Federal Council also opposed the motion: existing law already allows a great deal of flexibility, and health protection should not depend on income."
+    },
+    {
+     "h": "Three routes already open today",
+     "p": "First, simplified recording (Art. 73b ArGV 1): anyone who sets a considerable part of their working time themselves only records the number of hours worked per day, without start, end and breaks. There is no salary threshold here. An agreement with the employee representatives or the majority of the workforce is required; in businesses with fewer than 50 employees, a written agreement with the individual is sufficient. Second, the full waiver (Art. 73a ArGV 1): this requires a high degree of autonomy, mostly self-determined working hours, a gross annual salary of more than CHF 120,000 including bonuses, a CLA providing for the waiver and the written consent of each person. For part-time work, the amount applies pro rata. Third, the act does not apply to senior executives (Art. 3 let. d ArG). This only covers those who take far-reaching decisions or decisively influence decisions of major significance, not everyone with a management title."
+    },
+    {
+     "h": "An example and the most common pitfalls",
+     "p": "An engineering firm with 35 employees and no CLA pays its project managers CHF 130,000. A waiver of time recording is ruled out because there is no CLA; only the motion could have changed that. Simplified recording, however, is possible if the project managers genuinely organise their own time. SECO cites at least a quarter of working time as a guideline; mere flexitime is not enough. Two points are often forgotten: night and Sunday work must still be recorded with start and end times, and individual agreements require a documented discussion of workload every year. Maximum working hours and rest periods apply unchanged in both variants; only the documentation is simplified."
+    }
+   ],
+   "_src": "4b6b5d039bcc"
+  },
+  "8c-685-2025-unfall-heilbehandlung-ohne-rente": {
+   "title": "FSC 8C_685/2025: medical treatment after an accident now also possible without a pension",
+   "seo_title": "FSC 8C_685/2025: UVG medical treatment without a pension",
+   "teaser": "The Federal Supreme Court is abandoning a long-standing practice: anyone who returns to full work after an accident but needs ongoing treatment can now claim it from the accident insurer even without a disability pension. What this means for employees with residual complaints and for absence management.",
+   "summary": "When the accident insurer closes a case, daily allowances and normal medical treatment end. Until now, it only paid for further treatment if the person received a disability pension. In its ruling of 11 November 2026, the Federal Supreme Court dropped this requirement: what matters is whether the insured person permanently needs treatment because of the accident in order to remain able to earn. This is good news for employers, as it helps avoid relapses and new absences.",
+   "takeaways": [
+    "Point employees whose accident case is being closed and who still need treatment to ruling 8C_685/2025. They file the application themselves, with a medical report showing the link to the accident and the benefit for their fitness for work.",
+    "Do not leave the accident insurer's case-closure decisions lying around: the deadline for objection is 30 days and cannot be extended.",
+    "Make regular therapy plannable: where possible, schedule appointments at the beginning or end of the working day or in free time, and regulate this uniformly in the absence policy.",
+    "If complaints arise after an old accident, check for a relapse and report it immediately. The insurer of the original accident is responsible, even after a change of job."
+   ],
+   "sections": [
+    {
+     "h": "The case: shoulder injured, fully fit for work, no pension",
+     "p": "A managing director injured his right shoulder in September 2019. The accident insurer initially paid daily allowances and treatment, closed the case as of 30 June 2023 and awarded compensation for impairment of integrity of 15 percent. It refused a pension: in a suitable activity, the man was fully fit for work, and a comparison of income of CHF 76,116 without and CHF 71,369 with the effects of the accident gave a degree of disability of around 6 percent. A pension is only payable from 10 percent. Under previous practice, this also ruled out any further treatment at the accident insurer's expense. The Graubünden High Court confirmed this in November 2025."
+    },
+    {
+     "h": "The change in practice: what matters is the review, not the pension",
+     "p": "Art. 21 para. 1 UVG gives the «recipient», after the pension has been set, a continuing right to treatment in certain cases. Until now, the Federal Supreme Court read this sentence literally and required receipt of a pension. Now it is enough that the insurer has examined the pension question, whatever the outcome. It would not be logical, the court reasons, to deny someone necessary treatment merely because they are almost fully able to earn again. It is also in the insurer's interest to prevent a relapse that could cost it more later. The man lost on the pension question itself; the insurer must decide anew on the treatment."
+    },
+    {
+     "h": "What stays the same: no free pass for permanent therapy",
+     "p": "Case closure remains a hard cut-off. As soon as no significant improvement can be expected from further treatment and any IV integration measures have ended, daily allowances and ordinary medical treatment end for everyone, with or without a pension. After that, the insurer only pays in the cases under Art. 21 para. 1 UVG, for example for occupational diseases, relapses and late effects, if earning capacity can be significantly improved or preserved by the treatment, or if ongoing treatment is needed to maintain the remaining earning capacity. The need must also be due to the accident. If the complaints are due to wear and tear or illness, health insurance remains responsible."
+    },
+    {
+     "h": "What this means in the workplace",
+     "p": "An example: after a knee injury, a logistics employee is back at work full time but, according to her doctor, permanently needs physiotherapy to keep the knee able to bear weight. Until now, after the case was closed without a pension, the accident insurer generally referred her to health insurance, where the deductible and co-payment apply. Now she can apply to the accident insurer to cover the costs. For the business, what matters most is that therapy is not discontinued for cost reasons and the person remains productive. The ruling does not say whether the insurer must review cases that have been finally closed. Those affected should clarify this directly with the insurer."
+    }
+   ],
+   "_src": "71d3e143c0e7"
   }
  },
  "termine": {

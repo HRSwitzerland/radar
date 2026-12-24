@@ -1173,6 +1173,303 @@
     }
    ],
    "_src": "1d8f22040f6b"
+  },
+  "4a-456-2026-krankentaggeld-gutachten-versicherer-arztzeugnis": {
+   "title": "TF 4A_456/2026: indennità giornaliera di malattia – quando la perizia dell'assicuratore conta più del certificato medico",
+   "seo_title": "TF 4A_456/2026: indennità di malattia, perizia prima del certificato",
+   "teaser": "Un impiegato di banca chiedeva oltre CHF 165'000 dopo lo stop della sua indennità giornaliera di malattia. Il Tribunale federale ha sostenuto l'istanza precedente ginevrina: una perizia accurata su mandato dell'assicuratore poteva prevalere su certificati medici succinti.",
+   "summary": "Con la sentenza 4A_456/2026 del 17 novembre 2026 il Tribunale federale ha respinto il ricorso di un dipendente contro l'assicuratore d'indennità giornaliera di malattia della sua datrice di lavoro. L'istanza precedente ginevrina poteva fondarsi senza arbitrio su una dettagliata perizia psichiatrica di parte dell'assicuratore e mettere in secondo piano i certificati brevi e non motivati dei medici curanti. Una perizia giudiziaria e l'audizione dei medici non erano necessarie. La sentenza riguarda un'assicurazione complementare secondo la LCA e una valutazione del singolo caso.",
+   "takeaways": [
+    "Se l'assicuratore d'indennità giornaliera di malattia sospende le prestazioni sulla base di una perizia, chiarisci con la persona interessata come procedere; la decisione dell'assicuratore può impugnarla solo presso di lui risp. in tribunale. I dati sulla salute restano presso l'assicuratore, l'HR ha bisogno solo dell'indicazione sulla capacità lavorativa (art. 328b CO).",
+    "Se la persona continua a presentare certificati che attestano un'incapacità lavorativa totale, non sospendere frettolosamente il salario: se devi ancora pagare secondo il contratto di lavoro e l'art. 324a CO è una questione a sé, che la sentenza ha lasciato aperta.",
+    "In caso di dubbi su un certificato medico puoi chiedere una visita presso il medico di fiducia, se il contratto o il regolamento lo prevedono; la sentenza conferma che una perizia motivata può avere più peso di un certificato succinto.",
+    "In caso di disdetta durante un'incapacità lavorativa in corso verificare i periodi di protezione secondo l'art. 336c CO e disciplinare chiaramente una liberazione dal lavoro con le relative conseguenze salariali."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: indennità sospesa, poi la disdetta",
+     "p": "L'uomo lavorava dal febbraio 2018 presso una banca a Ginevra ed era assicurato tramite l'assicurazione collettiva d'indennità giornaliera di malattia della datrice di lavoro: il 90 per cento del salario per 730 giorni, dopo un termine d'attesa di 30 giorni. Da metà aprile 2024 era, secondo i certificati del suo medico di famiglia e poi di uno psichiatra, totalmente o parzialmente incapace al lavoro; era stato diagnosticato un disturbo dell'adattamento. L'assicuratore ha pagato fino a fine settembre 2024 e poi ha sospeso le prestazioni, fondandosi su uno psichiatra da lui incaricato che riteneva una piena capacità lavorativa dal 23 settembre. Nell'ottobre 2024 la datrice di lavoro ha dato la disdetta per fine gennaio 2025, ha liberato l'uomo dal lavoro e ha dichiarato di non dovere più alcun salario dal 1° ottobre. Una seconda perizia su mandato dell'assicuratore non ha più trovato nel dicembre 2024 alcuna diagnosi psichiatrica."
+    },
+    {
+     "h": "Perché la perizia è stata determinante",
+     "p": "Il dipendente ha chiesto in giudizio indennità giornaliere per complessivi CHF 165'327.32 fino a fine 2025. La Cour de justice ginevrina ha respinto l'azione: i certificati sarebbero semplici attestazioni senza motivazione, il medico di famiglia non è psichiatra, e il nuovo psichiatra aveva in cura l'uomo solo dall'ottobre 2024 e aveva esposto a malapena un'anamnesi. La perizia si basava invece sull'intero dossier, su una propria visita e su una motivazione comprensibile del perché si discostava dagli altri medici. Contro un'incapacità lavorativa totale parlavano inoltre l'assenza di un trattamento intensivo, la giornata tipo descritta e il fatto che l'uomo non si fosse annunciato all'AI. Il Tribunale federale non l'ha ritenuto arbitrario. Il fatto che il perito fosse pagato dall'assicuratore è nella natura di una perizia di parte; qui i suoi motivi convincevano."
+    },
+    {
+     "h": "Nessuna perizia giudiziaria necessaria",
+     "p": "Il dipendente ha censurato che il tribunale avrebbe dovuto sentire i quattro medici e disporre una perizia giudiziaria. Il Tribunale federale ha negato una violazione del diritto alla prova: l'istanza precedente poteva rinunciarvi in un apprezzamento anticipato delle prove, perché i rapporti dei medici erano già nel dossier e lui non allegava fatti ulteriori. Poiché il Tribunale federale esamina l'apprezzamento delle prove solo sotto il profilo dell'arbitrio, la sentenza non è una regola generale secondo cui le perizie dell'assicuratore prevalgono sempre. Decisivo secondo la giurisprudenza è il contenuto di un rapporto, non chi lo ha commissionato. Se la datrice di lavoro dall'ottobre 2024 non dovesse effettivamente più alcun salario non era oggetto della procedura."
+    },
+    {
+     "h": "Valutazione per i datori di lavoro",
+     "p": "Nell'assicurazione collettiva è l'assicuratore a decidere sull'indennità giornaliera, non la datrice di lavoro; la lite si svolge secondo la LCA davanti al giudice civile. Per l'HR è importante la questione successiva: se l'assicuratore sospende i pagamenti mentre i certificati medici continuano ad attestare un'incapacità lavorativa totale, la situazione per la continuazione del pagamento del salario non è chiara. La sentenza mostra che un certificato succinto può avere poco peso rispetto a una perizia fondata. Se e per quanto tempo la datrice di lavoro stessa debba ancora il salario dipende però dal contratto di lavoro, dalla soluzione secondo l'art. 324a CO e dal singolo caso e dovrebbe essere verificato separatamente, in particolare in caso di liberazione dal lavoro."
+    }
+   ],
+   "_src": "7d2ce2339a40"
+  },
+  "4a-369-2026-krankentaggeld-ende-arbeitsfaehigkeit-schadenminderung": {
+   "title": "TF 4A_369/2026: l'indennità giornaliera di malattia termina con la capacità lavorativa nella professione precedente – senza termine transitorio",
+   "seo_title": "TF 4A_369/2026: indennità di malattia finisce senza termine transitorio",
+   "teaser": "Una collaboratrice di produzione voleva altri 18 mesi di prestazioni dopo la fine della sua indennità giornaliera di malattia. Il Tribunale federale ha respinto: chi è di nuovo pienamente capace al lavoro nella professione precedente non ha più alcun danno da ridurre e quindi nemmeno diritto a un termine di adattamento.",
+   "summary": "Con la sentenza 4A_369/2026 del 18 novembre 2026 il Tribunale federale ha respinto il ricorso di un'assicurata contro l'assicuratore d'indennità giornaliera di malattia della sua ex datrice di lavoro. Secondo la perizia era di nuovo pienamente capace al lavoro nella sua attività precedente dal 1° aprile 2024. La questione se e con quale termine transitorio avrebbe dovuto riconvertirsi a un'altra attività (obbligo di ridurre il danno secondo l'art. 38a LCA) non si poneva quindi affatto. Quanto debba durare un simile termine di adattamento, il Tribunale federale l'ha lasciato aperto.",
+   "takeaways": [
+    "In caso di lunghe assenze chiarire presto che cosa verificano le condizioni d'assicurazione e da quando: incapacità lavorativa nella professione precedente o incapacità al guadagno in un'attività adeguata (qui dal settimo mese).",
+    "Se la persona riceve una lettera dell'assicuratore sul rinvio a un'altra attività, l'HR può spiegare su richiesta chi è competente; su indennità giornaliera e termini decide l'assicuratore, non la datrice di lavoro.",
+    "Quanto debba durare un termine di adattamento in caso di vero rinvio è rimasto aperto con questa sentenza; l'istanza precedente ha ritenuto adeguati quattro mesi nel singolo caso.",
+    "Per i contratti a tempo determinato tenere presente: un caso di malattia in corso può far scattare prestazioni dell'assicurazione collettiva oltre la fine del contratto; all'uscita informare sulla copertura assicurativa, anche su un diritto di passaggio all'assicurazione individuale, se la polizza lo prevede."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: posto a tempo determinato, lunga malattia",
+     "p": "Da maggio a dicembre 2023 la donna ha lavorato a tempo determinato come collaboratrice di produzione a Neuchâtel, prevalentemente da seduta. Da fine ottobre 2023 era incapace al lavoro dopo un'operazione e per dolori al coccige e, dopo un termine d'attesa di 60 giorni, ha ricevuto indennità giornaliere dall'assicurazione collettiva della datrice di lavoro, anche oltre la fine del contratto. Secondo le condizioni d'assicurazione, dal settimo mese non contava più l'incapacità lavorativa nella professione precedente, ma l'incapacità al guadagno in un'attività adeguata. Nell'aprile 2024 l'assicuratore ha annunciato di sospendere le indennità giornaliere all'inizio di maggio; un perito aveva ritenuto esigibile il ritorno nella professione precedente al 50 per cento da metà marzo e al 100 per cento dal 1° aprile 2024. La donna chiedeva indennità giornaliere fino a ottobre 2025."
+    },
+    {
+     "h": "I cantoni: prima nulla, poi quattro mesi in più",
+     "p": "Il tribunale di prima istanza ha respinto l'azione. Il Tribunale cantonale di Neuchâtel le ha invece riconosciuto CHF 11'113.05: l'assicuratore poteva sì rinviarla a un'attività adeguata, ma con un mese le aveva lasciato troppo poco tempo per la riconversione; adeguati erano quattro mesi dalla sua lettera, quindi indennità giornaliera fino all'inizio di agosto 2024. La donna ha impugnato, l'assicuratore no."
+    },
+    {
+     "h": "Tribunale federale: senza danno nessuna riduzione del danno",
+     "p": "Il Tribunale federale ha rilevato che la donna non aveva impugnato come arbitrario l'accertamento della piena capacità lavorativa nella professione precedente dal 1° aprile 2024. L'obbligo di ridurre il danno presuppone però una perdita di guadagno esistente. Se era di nuovo pienamente impiegabile nella professione abituale, non c'era più alcuna perdita che avrebbe dovuto ridurre con un cambiamento di professione, e quindi nemmeno un termine di adattamento. L'assicuratore, con i pagamenti fino all'inizio di maggio, aveva già prestato più del dovuto, il Tribunale cantonale con i quattro mesi ancora di più. Poiché l'assicuratore non lo ha impugnato, si è rimasti a questo risultato. Incidentalmente il tribunale ha rilevato: un assicuratore che si fa rappresentare dal suo servizio giuridico è considerato esperto di diritto nel processo; il tribunale non deve allora prendere in considerazione d'ufficio clausole contrattuali che nessuno ha fatto valere."
+    },
+    {
+     "h": "Valutazione per i datori di lavoro",
+     "p": "Per l'HR la sentenza è soprattutto un aiuto per spiegare a collaboratori ed ex collaboratori la logica dell'assicurazione d'indennità giornaliera. Un termine transitorio o di adattamento è un tema quando l'assicuratore rinvia a un'altra attività qualcuno che resta limitato nella professione precedente. Se la persona è di nuovo capace al lavoro nella professione precedente, le prestazioni terminano in linea di principio con ciò. Quale termine sia adeguato in caso di vero rinvio il Tribunale federale non l'ha deciso; dipende dalle condizioni d'assicurazione e dalle circostanze. Le prestazioni delle assicurazioni collettive proseguono inoltre spesso oltre la fine del rapporto di lavoro, come qui nel caso del posto a tempo determinato."
+    }
+   ],
+   "_src": "4957597e6554"
+  },
+  "4a-448-2025-fristlose-kuendigung-vaterschaftsurlaub-absenz": {
+   "title": "TF 4A_448/2025: licenziamento immediato poco dopo la nascita, l'impiego annunciato alle 22.44 era troppo tardi",
+   "seo_title": "TF 4A_448/2025: licenziamento immediato dopo assenza ingiustificato",
+   "teaser": "Venerdì sera alle 22.44 un neopapà viene a sapere che sabato deve lavorare. Non si presenta e viene licenziato con effetto immediato. All'azienda costa circa CHF 26'000. Il caso mostra quattro errori tipici: piano di servizio a breve termine, ammonimento vago, motivi deboli e questioni sul congedo aperte.",
+   "summary": "Il 3 novembre 2026 il Tribunale federale ha respinto il ricorso di un'azienda vodese. Aveva licenziato con effetto immediato un dipendente otto giorni dopo la nascita di sua figlia, perché era mancato due sabati, non aveva depositato una chiave d'emergenza ed era stato ammonito due volte in precedenza. I tribunali non hanno ritenuto abbastanza grave nessuno di questi motivi, nemmeno un'attività accessoria vietata. L'azienda deve CHF 25'968 lordi per il salario fino alla fine del termine di disdetta e le vacanze non godute.",
+   "takeaways": [
+    "Comunicare i piani d'impiego in modo che la ricezione sia dimostrabile e dare accesso a tutti gli interessati. Un messaggio la sera tardi del giorno prima non è una base per un licenziamento immediato.",
+    "Scrivere gli ammonimenti in modo concreto: data, fatto, obbligo violato, comportamento atteso e conseguenza in caso di recidiva. Un ammonimento precedente conta soprattutto se riguarda lo stesso comportamento scorretto.",
+    "Confermare per iscritto le richieste di congedo di paternità e disciplinare cosa vale in caso di nascita anticipata e chi sostituisce.",
+    "Con un termine di disdetta breve la disdetta ordinaria è di solito la via sicura. Più il termine è breve, più è ragionevolmente esigibile attenderlo."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: congedo di paternità «vedremo»",
+     "p": "Dalla fine del 2021 l'uomo lavorava per un'azienda di pulizia di edifici e collocamento di personale. Nel dicembre 2022 ha chiesto sul modulo delle vacanze due settimane di congedo di paternità dalla nascita, attesa per metà aprile 2023. L'azienda ha annotato in sostanza che si sarebbe visto, e che avrebbe dovuto avvisare un mese prima. La bambina è nata il 7 aprile, una settimana prima. Il giorno dopo ha chiesto di nuovo il congedo, ma ha poi lavorato dal 10 al 14 aprile. Venerdì 14 aprile alle 22.44 il superiore gli ha scritto che sabato doveva sostituire un collega, come annotato nel calendario. L'uomo ha risposto ancora nella notte di non saperne nulla e di non avere accesso al calendario. Sabato non si è presentato in servizio ed è stato licenziato con effetto immediato."
+    },
+    {
+     "h": "Perché i motivi non bastavano",
+     "p": "Per l'impiego nei due sabati l'azienda non ha potuto provare che il dipendente fosse stato informato per tempo o potesse consultare il piano di servizio. Sarebbe stato compito suo organizzare la sostituzione abbastanza presto. La chiave d'emergenza non depositata i tribunali l'hanno considerata una svista unica; il superiore ne aveva un doppione. Nemmeno i due ammonimenti hanno aiutato: il primo era formulato in modo così vago che non era chiaro che cosa avesse sbagliato il dipendente. Il secondo riguardava tra l'altro una linea telefonica non deviata, quindi qualcos'altro. Mancava così la recidiva che può trasformare mancanze meno gravi in un motivo grave."
+    },
+    {
+     "h": "Nemmeno l'attività accessoria vietata reggeva il licenziamento immediato",
+     "p": "In tribunale l'azienda si è richiamata inoltre a un biglietto da visita che indicava un lavoro per terzi. Il contratto vietava una simile attività accessoria. Ciononostante non è bastato: non era provato che il dipendente vi impiegasse tempo di lavoro o mezzi dell'azienda. Nella lettera di disdetta questo motivo inoltre non figurava, l'uomo non aveva una responsabilità particolare e il termine di disdetta ordinario durava solo due mesi. Per tanto tempo l'azienda avrebbe potuto proseguire l'impiego. Il Tribunale federale esamina simili decisioni d'apprezzamento solo con riserbo e non ha visto motivo d'intervenire. Ai CHF 25'968 riconosciuti si aggiungono per l'azienda CHF 1'000 di spese giudiziarie e CHF 2'500 di indennità di parte solo per la procedura davanti al Tribunale federale."
+    },
+    {
+     "h": "Pianificare correttamente il congedo di paternità",
+     "p": "Sul diritto al congedo di paternità in sé il Tribunale federale non ha dovuto decidere. Il caso mostra però come una risposta vaga diventi un problema. Il congedo di due settimane è un diritto legale (art. 329g CO). Può essere preso entro sei mesi dalla nascita in una volta o a giornate; sul momento conviene accordarsi presto, con un piano per una nascita anticipata. Un periodo di protezione come per la maternità non c'è normalmente per l'altro genitore. Se però il datore di lavoro dà una disdetta ordinaria, il termine di disdetta si prolunga dei giorni di congedo non ancora goduti (art. 335c cpv. 3 CO)."
+    }
+   ],
+   "_src": "f53171df0964"
+  },
+  "4a-193-2026-arbeitsunfall-haftung-arbeitgeber-kontrolle": {
+   "title": "TF 4A_193/2026: infortunio professionale, il datore di lavoro non deve sorvegliare ogni intervento",
+   "seo_title": "TF 4A_193/2026: responsabilità del datore in caso di infortunio",
+   "teaser": "Un montatore esperto cade durante l'abbattimento di un albero ed è da allora incapace al lavoro. La sua azione contro il datore di lavoro fallisce davanti al Tribunale federale, sebbene l'azienda lo avesse controllato troppo poco. Decisivi sono stati i corsi documentati e la questione se un controllo avrebbe evitato l'infortunio.",
+   "summary": "Il 12 ottobre 2026 il Tribunale federale ha respinto definitivamente l'azione di un dipendente gravemente infortunato contro il suo datore di lavoro. Nel 2017, durante la potatura di un albero, l'uomo si era assicurato con una sola fune invece di due e aveva tagliato per errore la fune con la motosega. Il datore di lavoro deve una sorveglianza minima, ma non capillare. Un controllo a campione avrebbe evitato l'infortunio solo se fosse avvenuto proprio quel giorno; per questo mancava il nesso tra omissione e infortunio.",
+   "takeaways": [
+    "Documentare senza lacune i corsi di sicurezza: data, durata, contenuto, partecipanti e aggiornamenti. Conservare a lungo queste prove, perché i processi dopo infortuni gravi possono durare molti anni.",
+    "Pianificare controlli a campione regolari sul posto e verbalizzarli brevemente (data, luogo, lavoro osservato, carenze, misure). Senza alcun controllo il datore di lavoro viola il suo obbligo.",
+    "Se le regole di protezione vengono ripetutamente violate, intervenire subito, riformare e ammonire. Chi tollera le violazioni aumenta nettamente il suo rischio di responsabilità.",
+    "Tenere aggiornati descrizioni del posto e contratti: nel caso giudicato il contratto aveva 16 anni e la descrizione del posto risaliva al periodo successivo all'infortunio."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: una fune invece di due",
+     "p": "Il dipendente lavorava dal 1999 per l'azienda o per le aziende che l'avevano preceduta ed era specializzato in linee aeree. Il 23 novembre 2017 stava segando un albero vicino a linee elettriche. Con la motosega ha tagliato la sua unica fune di sicurezza ed è caduto. Ha riportato gravissime lesioni alla testa ed è da allora incapace al lavoro e di discernimento. Era prescritta una doppia sicurezza; secondo i tribunali una seconda fune avrebbe molto probabilmente evitato la caduta. In tribunale ha chiesto tra l'altro una riparazione morale di CHF 121'440 nonché il risarcimento delle spese di economia domestica e di cura. Le procedure si sono concentrate fino alla fine solo sulla questione se il datore di lavoro sia in qualche modo responsabile."
+    },
+    {
+     "h": "Formazione ed equipaggiamento erano in ordine",
+     "p": "Il datore di lavoro deve proteggere la salute del suo personale e adottare le misure necessarie e ragionevolmente esigibili (art. 328 cpv. 2 CO, art. 82 LAINF). Ne fa parte l'istruzione all'assunzione e in caso di cambiamenti importanti; va ripetuta se necessario (art. 6 OPI). Qui l'azienda ha potuto documentare diversi corsi, tra cui cinque giorni di motosega nel 2006, cinque giorni di lavoro in quota nel 2014 e un aggiornamento nel 2016. Nell'anno dell'infortunio l'uomo aveva persino tenuto lui stesso una relazione sull'equipaggiamento di protezione. Che conoscesse la regola delle due funi risultava anche dal suo stesso atto: vi si parlava di aver dimenticato la seconda fune. Secondo il tribunale le direttive non esigono una nuova istruzione prima di ogni intervento. Anche la fune era conforme all'opuscolo della Suva; questo non prescrive una protezione assoluta dal taglio."
+    },
+    {
+     "h": "Controllato troppo poco, eppure nessuna responsabilità",
+     "p": "Delicata per l'azienda era la sorveglianza. Il Tribunale cantonale dei Grigioni aveva già rilevato nel 2024 che aveva violato il suo obbligo di sorveglianza. Chi vuole un risarcimento deve però anche dimostrare che con un comportamento corretto l'infortunio sarebbe stato evitato con verosimiglianza preponderante. È qui che l'azione è fallita: per il resto l'uomo rispettava le regole di sicurezza, la fune mancante era un'eccezione. Un controllo sarebbe quindi servito solo se fosse avvenuto proprio il giorno dell'infortunio. La legge non esige di sorvegliare da vicino ogni intervento. Il Tribunale federale ha respinto il ricorso e ha posto a carico dell'attore CHF 15'500 di spese giudiziarie e CHF 17'500 di indennità di parte."
+    },
+    {
+     "h": "Nessun lasciapassare per i datori di lavoro",
+     "p": "La sentenza dipende molto dal singolo caso. Se l'uomo avesse violato regolarmente le regole, un controllo a campione forse lo avrebbe notato e il nesso avrebbe potuto essere valutato diversamente. Lo stesso vale per collaboratori nuovi, poco formati o temporanei, per i quali istruzione e sorveglianza potrebbero essere esaminate in modo più severo. Indipendentemente da un'azione, le violazioni delle prescrizioni di sicurezza possono inoltre avere conseguenze presso la Suva, presso le autorità o nel diritto penale. Per l'azienda la procedura è durata dall'infortunio alla sentenza quasi nove anni. Che potesse presentare corsi e contenuti di oltre dieci anni è stato centrale."
+    }
+   ],
+   "_src": "55f467c11466"
+  },
+  "kuendigung-schlechte-leistung-arbeitgeber": {
+   "title": "Disdetta per prestazioni insufficienti: cosa possono fare i datori di lavoro e come procedere correttamente",
+   "seo_title": "Disdetta per prestazioni insufficienti: guida per i datori di lavoro",
+   "teaser": "Nei colloqui annuali emerge chi non soddisfa le aspettative. Il diritto svizzero lascia qui ai datori di lavoro ampio margine: prestazioni deboli sono un motivo di disdetta ammissibile, e un ammonimento non è un presupposto legale. Diventa caro con i licenziamenti immediati, le trattenute salariali arbitrarie e i collaboratori anziani di lunga data.",
+   "summary": "Chi lavora male può essere licenziato in via ordinaria nell'economia privata; un obbligo generale di ammonimento o di audizione il Codice delle obbligazioni non lo conosce (TF 4A_44/2021). Per un licenziamento immediato prestazioni insufficienti non bastano invece di regola. Nemmeno il salario può essere semplicemente ridotto perché la qualità non è all'altezza. La via più sicura è fissare obiettivi chiari, concedere un periodo di prova con minaccia di disdetta e documentare tutto.",
+   "takeaways": [
+    "Prestazioni deboli sono un motivo ammissibile per una disdetta ordinaria. Il CO non esige un ammonimento, ma è la tutela più conveniente.",
+    "Scrivere valutazioni annuali oneste: un buon voto di gennaio è difficile da smentire a maggio.",
+    "Fissare per iscritto un periodo di prova, con obiettivi misurabili, minaccia di disdetta e riserva di disdire anche prima.",
+    "Con collaboratori anziani con molti anni di servizio cercare sempre il dialogo, valutare alternative e documentare un'ultima possibilità.",
+    "Nessuna trattenuta salariale e nessun licenziamento immediato per semplici prestazioni insufficienti. Bonus, cambio di funzione o disdetta ordinaria sono gli strumenti giusti.",
+    "Motivo della disdetta, dossier del personale e certificato di lavoro devono raccontare la stessa storia."
+   ],
+   "sections": [
+    {
+     "h": "Situazione di partenza: è dovuta diligenza, non un risultato",
+     "p": "In dicembre e gennaio molte imprese valutano le prestazioni dei loro collaboratori. Per la maggior parte si tratta di obiettivi e sviluppo, per alcuni della questione se si possa continuare così. Spesso questa questione viene rinviata troppo a lungo: il superiore è irritato da mesi, ma nella valutazione c'è comunque scritto «soddisfa i requisiti». Chi vuole poi disdire ha in mano un documento che dice il contrario. A ciò si aggiunge che molte guide provengono dalla Germania, dove vale la legge sulla protezione dalla disdetta ed è di regola necessario un richiamo formale. In Svizzera la situazione giuridica è nettamente più favorevole ai datori di lavoro. Il punto di partenza è l'obbligo di lavorare: i collaboratori devono eseguire con diligenza il lavoro affidato (art. 321a cpv. 1 CO) e seguire le istruzioni secondo le regole della buona fede (art. 321d CO). Il datore di lavoro può quindi stabilire che cosa, come e con quale qualità lavorare, fissare obiettivi e controllare i risultati. Un determinato risultato i dipendenti non lo devono invece. La diligenza che si può pretendere si determina in base al singolo rapporto di lavoro, tra l'altro in base al grado di formazione e alle capacità che il datore di lavoro conosceva o avrebbe dovuto conoscere (art. 321e cpv. 2 CO). Da uno specialista esperto con un salario corrispondente può quindi aspettarsi di più che da una principiante."
+    },
+    {
+     "h": "Disdetta ordinaria: ammessa, anche senza ammonimento",
+     "p": "Nell'economia privata vale la libertà di disdetta. Un contratto a tempo indeterminato può essere disdetto rispettando il termine senza un motivo particolare; solo un motivo o un modo di procedere abusivo comporta un'indennità di al massimo sei salari mensili (art. 336 e 336a CO). Prestazioni deboli non sono un simile motivo. Nella sentenza 4A_44/2021 del 2 giugno 2021 il Tribunale federale ha rilevato che il Codice delle obbligazioni non conosce un obbligo di sentire o ammonire l'altra parte prima di una disdetta. Su questa linea il tribunale del lavoro di Zurigo ha respinto l'8 gennaio 2026 l'azione di un collaboratore temporaneo (AH250092, prima istanza). Vedeva nella disdetta una rappresaglia, perché aveva segnalato un incidente nell'impresa acquisitrice; secondo il tribunale la prestatrice non ne sapeva nulla. Poteva invece rinviare a un verbale di colloquio con obiettivi da lui firmato, che documentava prestazioni in calo e mancanza di progressi. Il motivo abusivo deve in linea di principio provarlo la persona licenziata. Diverso è nel servizio pubblico. Presso la Confederazione una disdetta ordinaria richiede motivi oggettivamente sufficienti, per esempio carenze nelle prestazioni o nel comportamento, e di regola un ammonimento preventivo (art. 10 cpv. 3 LPers). Cantoni e comuni hanno regole proprie, e anche un contratto collettivo di lavoro o il proprio regolamento del personale può prescrivere passi supplementari."
+    },
+    {
+     "h": "Dove finisce la libertà: collaboratori anziani e malattia",
+     "p": "Con collaboratori anziani con molti anni di servizio i tribunali esigono più riguardo. Nel caso 4A_384/2014 del 12 novembre 2014 un'azienda ha licenziato un key account manager di 59 anni. Le carenze erano reali, e la datrice di lavoro aveva fatto parecchio per aiutarlo. Non gli aveva però mai detto chiaramente che il suo posto era in gioco, né gli aveva concesso un'ultima possibilità. Le è costato due salari mensili. Con la sentenza 4A_44/2021 il Tribunale federale ha relativizzato questa prassi: fanno stato tutte le circostanze, non solo l'età. Con collaboratori anziani di lunga data un'ultima possibilità con termine e minaccia di disdetta fa comunque parte del modo di procedere sicuro. Il secondo limite è la malattia. Durante un'incapacità lavorativa, dopo il periodo di prova, la disdetta è bloccata nel primo anno di servizio per 30, dal secondo al quinto per 90 e dal sesto per 180 giorni, ed è quindi nulla (art. 336c CO). Se qualcuno si annuncia malato dopo un colloquio critico, la procedura è interrotta, ma non conclusa: dopo il rientro o dopo la scadenza del periodo di protezione il datore di lavoro può riprendere da dove si era fermato. Allora conta che le carenze nelle prestazioni fossero già documentate prima dell'annuncio di malattia. Maggiori informazioni nell'articolo «Malati e licenziati: come l'HR gestisce in sicurezza periodi di protezione, certificati medici e rischi di rappresaglia»."
+    },
+    {
+     "h": "Con effetto immediato di regola non si può",
+     "p": "Un licenziamento immediato presuppone una mancanza particolarmente grave o una più lieve ripetuta nonostante un ammonimento (art. 337 CO). Nella DTF 127 III 351 il Tribunale federale non ha ammesso in linea di principio come motivo di licenziamento immediato il rimprovero di aver rallentato la produzione, rinviando alla sua prassi più antica (DTF 97 II 142). Il licenziamento è stato tutelato lì solo perché l'uomo aveva minacciato gravemente un collega. Piccoli ritardi avrebbero dovuto ripetersi dopo un ammonimento. Decisiva è la differenza tra non potere e non volere: chi disattende ostinatamente le istruzioni nonostante un chiaro ammonimento viola i suoi obblighi; chi è sovraccarico viene licenziato in via ordinaria. Se il licenziamento immediato è ingiustificato, il datore di lavoro deve il salario fino alla scadenza del termine ordinario e inoltre per lo più un'indennità fino a sei salari mensili (art. 337c CO)."
+    },
+    {
+     "h": "Ridurre il salario? Solo con modifica del contratto",
+     "p": "Chi lavora ha diritto al salario convenuto, anche se il risultato delude. Il 9 giugno 2026 il tribunale del lavoro di Dielsdorf ha riconosciuto a un collaboratore delle cure il salario trattenuto per tre mesi (AH260006). Rapporti carenti e il timore che l'assicurazione potesse chiedere la restituzione di denaro non giustificavano uno stop del salario. Al datore di lavoro restano tre altre vie. Primo, il risarcimento: per un danno causato intenzionalmente o per negligenza i collaboratori rispondono (art. 321e CO). Il danno deve essere quantificato e provato, e il datore di lavoro può compensarlo con il salario solo per la parte pignorabile, salvo che il danno sia stato causato intenzionalmente (art. 323b cpv. 2 CO). Secondo, il salario variabile: una vera gratifica può essere più bassa in caso di prestazioni deboli o, se non sussiste un diritto, venire meno del tutto. Terzo, l'adeguamento di funzione e salario, di comune accordo o con disdetta modificativa. Richiede un motivo oggettivo e produce effetto solo dopo la scadenza del termine di disdetta. Chi minaccia la disdetta per imporre una riduzione immediata del salario agisce in modo abusivo (DTF 123 III 246)."
+    },
+    {
+     "h": "Il periodo di prova: facoltativo, ma la migliore assicurazione",
+     "p": "Anche se la legge non lo esige, conviene un periodo di prova, spesso chiamato Performance Improvement Plan. Nel caso migliore la prestazione migliora, nell'altro il motivo della disdetta poggia su basi solide. Nel 2020 il Tribunale d'appello di Zurigo ha confermato la disdetta di un docente di scuola professionale le cui carenze erano proseguite dopo un periodo di prova fissato (LA190012; impiego di diritto privato con rinvii al diritto cantonale del personale). Una durata legale non c'è; a seconda del compito uno-tre mesi sono di solito sensati. Decisiva è la formulazione. Il datore di lavoro dovrebbe riservarsi espressamente di disdire anche prima della scadenza del termine e non promettere un proseguimento dell'impiego. Nel caso 4A_189/2023 del 4 ottobre 2023 un'azienda ha licenziato una collaboratrice dopo un ammonimento, senza che si fosse aggiunto un nuovo fatto. Il Tribunale federale ha ritenuto discutibile il modo di procedere, ma non abusivo. Non ci si dovrebbe fare affidamento: un comportamento contraddittorio può rendere abusiva una disdetta."
+    },
+    {
+     "h": "Errori tipici",
+     "p": "La valutazione annuale viene abbellita per evitare litigi. La critica resta generica («mostrare più impegno»), senza esempi, obiettivo e scadenza. Le conseguenze non vengono dette, così la persona non riconosce la gravità della situazione. L'azienda reagisce solo dopo un annuncio di malattia o un reclamo, per cui la disdetta appare come una rappresaglia. Nella motivazione c'è scritto «riorganizzazione», sebbene si tratti delle prestazioni: ciò indebolisce la credibilità davanti al tribunale. E nel certificato finale figura una lode che non si accorda con il motivo della disdetta. Il certificato deve essere benevolo, ma soprattutto veritiero; carenze di prestazione essenziali e documentate vi vanno inserite."
+    },
+    {
+     "h": "Come procedere in sette passi",
+     "p": "1. Sfruttare il periodo di prova: affrontare presto i dubbi sull'idoneità e, nel dubbio, disdire con il termine breve di regola di sette giorni. 2. Chiarire la causa: manca la capacità, la volontà o l'introduzione e i mezzi di lavoro? La mancanza di conoscenze specialistiche non si risolve con un ammonimento; qui aiutano formazione, un altro compito o la separazione. 3. Condurre il colloquio: citare tre-cinque esempi concreti con data e lasciare che la persona prenda posizione. 4. Fissare obiettivi: misurabili, raggiungibili, con termine, colloqui intermedi e il sostegno necessario. 5. Prospettare le conseguenze: documentare per iscritto che in caso di miglioramento insufficiente seguirà la disdetta e che resta riservata una disdetta anticipata; farsi confermare la ricezione. 6. Valutare e decidere: alla fine del termine un chiaro sì o no, senza proroga tacita. 7. Verificare prima della disdetta: periodo di protezione, età e anni di servizio, reclami pendenti, CCL e regolamento. Poi disdire nei termini e, su richiesta, motivare per iscritto e in modo veritiero (art. 335 cpv. 2 CO)."
+    }
+   ],
+   "_src": "6732583ccf0e"
+  },
+  "obergericht-zh-ra260009-lohnforderung-substanziierung": {
+   "title": "Credito salariale in tribunale: 2'000 pagine di giustificativi non bastano (Tribunale d'appello ZH RA260009)",
+   "seo_title": "Credito salariale: 2'000 pagine non bastano (RA260009)",
+   "teaser": "Un operaio edile chiedeva indennità per il pranzo per 581 giorni di lavoro e ha presentato circa 2'000 pagine di documenti. Il Tribunale d'appello di Zurigo lo respinge, perché non ha spiegato per quali giorni il diritto sussisteva e perché. Cosa ne traggono i datori di lavoro per le azioni salariali e la propria documentazione.",
+   "summary": "Chi in tribunale chiede componenti salariali per molti singoli giorni deve esporre per ogni giorno o per gruppi chiaramente delimitati di giorni analoghi perché il diritto sussiste. Una pila di allegati non sostituisce questa spiegazione, nemmeno nella procedura semplificata per valori litigiosi minori. Lo ha deciso il Tribunale d'appello di Zurigo il 27 luglio 2026. Per i datori di lavoro è un'importante linea di difesa, ma non un motivo per conteggiare le indennità in modo poco chiaro.",
+   "takeaways": [
+    "In caso di pretese cumulative dopo l'uscita (indennità, spese, ore supplementari) chiedere prima un prospetto per giorno, luogo e motivo, prima di trattare o pagare.",
+    "Nel processo contestare presto e in modo concreto: indicare quali indicazioni mancano, invece di respingere solo genericamente la pretesa.",
+    "Indicare singolarmente le indennità nel conteggio salariale. Se un forfait copre più pretese, va nel contratto o nel regolamento spese, in armonia con il CCL.",
+    "Annotare per ogni cantiere o luogo d'impiego se c'è vitto e quale indennità vale. E verificare la prescrizione: nel caso le indennità fino a metà novembre 2019 non erano più esigibili."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: CHF 16 al giorno, 581 giorni",
+     "p": "Un collaboratore di un'impresa edile ha lavorato dal 2018 al 2024 a tempo pieno su cantieri diversi. Per ogni giornata di lavoro completa gli spettavano CHF 16 di indennità per il pranzo, se erano adempiti i presupposti del contratto nazionale mantello dell'edilizia principale. Determinante è tra l'altro se l'azienda offre il vitto e se qualcuno può rientrare a casa a mezzogiorno. Dopo l'uscita ha chiesto in giudizio CHF 9'296, dapprima senza avvocato. Il tribunale del lavoro di Andelfingen ha respinto l'azione nel dicembre 2025. Davanti al Tribunale d'appello chiedeva ancora CHF 5'968, perché una parte della pretesa era prescritta, ed è nuovamente soccombente."
+    },
+    {
+     "h": "Gli allegati non sostituiscono una spiegazione",
+     "p": "L'uomo aveva presentato una tabella suddivisa per mesi e circa 2'000 pagine di rapporti di lavoro e conteggi salariali. Non è bastato: il tribunale non deve ricostruire da sé i fatti da una montagna di atti. L'attore avrebbe dovuto esporre per ogni giorno che non c'era vitto aziendale e che gli altri presupposti erano adempiti. Giorni analoghi si possono raggruppare, ma solo se è chiaro quale affermazione vale per quali giorni. Per i cantieri con tempi di trasferta diversi mancava questa attribuzione. Il fatto che l'onere sia grande e il valore litigioso piccolo non cambia nulla."
+    },
+    {
+     "h": "La massima inquisitoria sociale ha dei limiti",
+     "p": "Nelle procedure di diritto del lavoro fino a CHF 30'000 il tribunale accerta d'ufficio i fatti (art. 247 cpv. 2 CPC) e aiuta i profani con domande. La prima istanza lo aveva fatto: ha segnalato le lacune e fissato termini supplementari. Il tribunale non deve però indagare sui fatti, e le esigenze di motivazione sono le stesse della procedura ordinaria. Nemmeno gli obblighi di documentazione del datore di lavoro hanno aiutato l'attore. Le prove entrano in gioco solo quando la pretesa è sufficientemente motivata. Il fatto che un'indennità non sia stata pagata si può inoltre mostrare senz'altro con i conteggi salariali."
+    },
+    {
+     "h": "Cosa significa per i datori di lavoro",
+     "p": "Per la difesa conta l'indicazione precoce e concreta. L'impresa convenuta aveva fatto valere espressamente che la pretesa era motivata in modo insufficiente. Avrebbe anche addotto che l'indennità era compensata con un forfait di viaggio; se ciò sia vero il tribunale non ha dovuto chiarirlo. Non ci si dovrebbe fare affidamento. Con un elenco pulito, per esempio «cantiere A, dal 12 marzo al 30 aprile, nessuna mensa, rientro a casa a mezzogiorno non possibile», il caso avrebbe potuto finire diversamente. Spese giudiziarie in questa procedura non ce ne sono state, e non è stata riconosciuta nemmeno un'indennità di parte. Il proprio onere resta quindi a carico dell'azienda anche in caso di vittoria."
+    }
+   ],
+   "_src": "5eb3ff27fd6a"
+  },
+  "4a-129-2025-mitarbeiteraktien-geldleistung": {
+   "title": "TF 4A_129/2025: azioni non consegnate, l'azienda deve CHF 2 milioni all'ex direttore finanziario",
+   "seo_title": "TF 4A_129/2025: le azioni dei collaboratori diventano denaro",
+   "teaser": "Se un'azienda non può più consegnare azioni dei collaboratori attribuite dopo un frazionamento azionario, ne nasce un credito in denaro. Il Tribunale federale chiarisce quale corso conta. Per l'HR la lite durata dodici anni è l'occasione per verificare piani di partecipazione e regole d'uscita.",
+   "summary": "Un direttore finanziario licenziato nel 2014 aveva ottenuto in tribunale azioni da due piani di partecipazione. Dopo un frazionamento azionario i titoli non esistevano più in quella forma. Con la sentenza del 29 ottobre 2026 il Tribunale federale conferma che riceve invece denaro: CHF 2'021'800 più interessi. Per la valutazione conta il momento in cui secondo la sentenza le azioni avrebbero dovuto essere consegnate.",
+   "takeaways": [
+    "Verificare che i piani di partecipazione abbiano regole chiare: che cosa decade con quale tipo di uscita, fino a quando si può esercitare e cosa vale in caso di frazionamento, fusione o revoca della quotazione?",
+    "Prevedere una clausola secondo cui l'azienda può fornire denaro invece di azioni, con una data di riferimento fissa per il corso.",
+    "Completare la check-list d'uscita: chiedere alla società madre opzioni e azioni aperte, confermare per iscritto il saldo e disciplinarlo espressamente in un accordo di risoluzione.",
+    "Prima di un frazionamento azionario chiarire con finanze e Legal se sono ancora dovute azioni da piani o procedure giudiziarie. Dopo una sentenza definitiva consegnare rapidamente e integralmente."
+   ],
+   "sections": [
+    {
+     "h": "Dodici anni di lite su due piani di partecipazione",
+     "p": "Dal 2007 l'uomo lavorava per una società affiliata, da ultimo come direttore finanziario, ed è stato licenziato a fine settembre 2014. In seguito ha litigato con la società madre su opzioni dei piani 2010/2011 e 2012. I tribunali vodesi gli hanno riconosciuto 3'500 azioni a CHF 19 e 30'000 azioni a CHF 28. Nel marzo 2022 il Tribunale federale non è entrato nel merito del ricorso dell'azienda, e la sentenza è così passata in giudicato. Nel frattempo l'azienda aveva però frazionato le sue azioni nel rapporto da 1 a 5. Ha consegnato 3'500 nuove azioni, quindi solo un quinto della prima tranche."
+    },
+    {
+     "h": "Dalle azioni al denaro: ecco il calcolo",
+     "p": "Se una sentenza su una prestazione in natura non può più essere eseguita, l'avente diritto può chiedere la conversione in denaro (art. 345 cpv. 1 lett. b CPC). Dopo il frazionamento le 33'500 vecchie azioni corrispondevano a 167'500 nuove; dedotte le 3'500 consegnate ne restavano 164'000. Al corso di CHF 17.45 risultano CHF 2'861'800. Se ne deduce il prezzo d'esercizio ancora dovuto di CHF 840'000, restano CHF 2'021'800. A ciò si aggiungono interessi del 5 per cento, a seconda della tranche da luglio 2022 o da settembre 2023."
+    },
+    {
+     "h": "Quale corso conta",
+     "p": "Con le azioni la data di riferimento decide di moltissimo denaro. Il Tribunale federale rileva: determinante è il valore nel momento in cui la prestazione avrebbe dovuto essere fornita secondo la sentenza, qui quindi con il passaggio in giudicato nel marzo 2022. L'istanza precedente si era basata su date successive, ma nel risultato l'importo è rimasto lo stesso. L'azienda non ha prevalso nemmeno con l'obiezione che il prezzo d'esercizio non fosse garantito correttamente: il deposito presso un notaio basta. Il ricorso è stato respinto nella misura in cui era ricevibile. Per la procedura davanti al Tribunale federale l'azienda paga CHF 17'500 di spese giudiziarie e CHF 19'500 di indennità di parte."
+    },
+    {
+     "h": "Cosa ne imparano HR e Compensation",
+     "p": "La sentenza riguarda l'esecuzione, ma il fattore scatenante sta prima: nella questione di che cosa spetti ai collaboratori da un piano di partecipazione dopo l'uscita. Simili piani sono spesso emanati dalla società madre, mentre l'HR della filiale gestisce l'uscita. Proprio in questo punto di contatto le pretese vengono dimenticate. Un esempio semplice: qualcuno ha 1'000 opzioni a CHF 20, il corso è a CHF 35. Se viene chiarito all'uscita, si tratta di CHF 15'000. Se resta aperto, l'azienda sopporta il rischio dell'andamento del corso, degli interessi e delle spese processuali."
+    }
+   ],
+   "_src": "7cc5a2bff6ea"
+  },
+  "arbeitszeiterfassung-kader-120000-staenderat-nein": {
+   "title": "Registrazione del tempo di lavoro: il Consiglio degli Stati respinge un'eccezione per salari da CHF 120'000",
+   "seo_title": "Registrazione del tempo dei quadri: nessuna eccezione da CHF 120'000",
+   "teaser": "Chi guadagna bene resta assoggettato alla legge sul lavoro: il 15 dicembre il Consiglio degli Stati ha respinto la mozione 24.3779, che è quindi tolta dal tavolo. Le aziende hanno comunque margine. Tre vie che valgono già oggi, e dove falliscono nella pratica.",
+   "summary": "Il Consiglio degli Stati ha respinto una mozione che voleva esentare ampiamente dalle regole su durata del lavoro e del riposo i dipendenti con un salario annuo da CHF 120'000. Il Consiglio nazionale l'aveva ancora approvata nettamente in aprile; con il no della Camera alta è liquidata. Un salario elevato da solo continua quindi a non esentare nessuno dalla registrazione del tempo. Per quadri e specialisti con molta autonomia nel tempo esistono però già oggi agevolazioni, e nelle aziende con meno di 50 dipendenti basta un accordo scritto con la singola persona.",
+   "takeaways": [
+    "Verificare i contratti dei quadri: clausole come «orario di fiducia, nessuna registrazione del tempo» non sono ammesse senza CCL e consenso individuale nemmeno con salari elevati, salvo per i dirigenti con funzioni elevate.",
+    "Allestire un elenco delle funzioni con vera autonomia nel tempo e verificare per esse la registrazione semplificata. Sotto i 50 dipendenti è possibile con un accordo individuale, che deve rinviare alle durate del lavoro e del riposo vigenti.",
+    "Collegare in modo fisso il colloquio annuale sul carico di lavoro al colloquio con il collaboratore e documentarlo per iscritto.",
+    "Chi sfrutta la rinuncia completa tiene pronti per i controlli CCL, accordi individuali e un elenco delle persone interessate con il salario annuo lordo."
+   ],
+   "sections": [
+    {
+     "h": "Che cosa ha deciso il Consiglio degli Stati",
+     "p": "La mozione proveniente dalle file dei Verdi liberali voleva allentare ampiamente le disposizioni su durata del lavoro e del riposo per i dipendenti con un salario annuo da CHF 120'000. Il Consiglio nazionale l'aveva accolta il 27 aprile 2026 con 129 voti contro 59 e 3 astensioni, e anche la commissione dell'economia del Consiglio degli Stati raccomandava un sì. Il plenum non l'ha seguita: secondo il portale specializzato Medinside la decisione è caduta con 26 voti contro 13 e due astensioni. Una mozione richiede l'approvazione di entrambe le Camere, perciò l'oggetto è chiuso. Non è toccato il progetto sul telelavoro, che il Consiglio degli Stati ha approvato lo stesso giorno. Non si collega al salario, ma a un accordo sul telelavoro e a una vera autonomia nel tempo."
+    },
+    {
+     "h": "Gli argomenti delle due parti",
+     "p": "I fautori hanno sostenuto che i dipendenti ben pagati hanno di solito più autonomia e influenza sulle loro condizioni di lavoro; la protezione è pensata soprattutto per i redditi bassi. Un allentamento gioverebbe ad aziende e collaboratori e renderebbe il mercato del lavoro più attrattivo. Gli oppositori hanno ribattuto che un salario elevato non significa automaticamente autodeterminazione. Come esempio sono servite le capoclinica e i capoclinica, che in parte raggiungono il limite salariale, ma i cui impieghi sono stabiliti dal piano di servizio. Anche il Consiglio federale era contrario alla mozione: il diritto vigente consente già molta flessibilità e la protezione della salute non deve dipendere dal reddito."
+    },
+    {
+     "h": "Tre vie già aperte oggi",
+     "p": "Primo, la registrazione semplificata (art. 73b OLL 1): chi stabilisce da sé una parte considerevole del suo tempo di lavoro registra solo il numero di ore al giorno, senza inizio, fine e pause. Qui non c'è un limite salariale. È necessario un accordo con la rappresentanza dei lavoratori o con la maggioranza del personale; nelle aziende con meno di 50 dipendenti basta un accordo scritto con la singola persona. Secondo, la rinuncia completa (art. 73a OLL 1): richiede grande autonomia, tempi di lavoro stabiliti in maggioranza da sé, oltre CHF 120'000 di salario annuo lordo bonus compresi, un CCL che preveda la rinuncia e il consenso scritto di ogni persona. In caso di tempo parziale l'importo conta pro rata. Terzo, la legge non si applica ai dirigenti con funzioni elevate (art. 3 lett. d LL). Si intende solo chi decide in modo esteso o influenza in modo determinante decisioni di grande portata, non ogni persona con un titolo di quadro."
+    },
+    {
+     "h": "Un esempio e gli ostacoli più frequenti",
+     "p": "Uno studio d'ingegneria con 35 dipendenti e senza CCL paga ai suoi capiprogetto CHF 130'000. Una rinuncia alla registrazione è esclusa perché manca il CCL; solo la mozione avrebbe potuto cambiare qualcosa. La registrazione semplificata è invece possibile se i capiprogetto organizzano davvero da sé il loro tempo. Come valore indicativo la SECO cita almeno un quarto del tempo di lavoro; il semplice orario flessibile non basta. Due punti vengono spesso dimenticati: il lavoro notturno e domenicale va ancora registrato con inizio e fine, e con accordi individuali serve ogni anno un colloquio documentato sul carico di lavoro. Durata massima del lavoro e tempi di riposo valgono invariati in entrambe le varianti; viene agevolata solo la documentazione."
+    }
+   ],
+   "_src": "4b6b5d039bcc"
+  },
+  "8c-685-2025-unfall-heilbehandlung-ohne-rente": {
+   "title": "TF 8C_685/2025: la cura medica dopo un infortunio è ora possibile anche senza rendita",
+   "seo_title": "TF 8C_685/2025: cura medica LAINF anche senza rendita",
+   "teaser": "Il Tribunale federale abbandona una prassi pluriennale: chi dopo un infortunio lavora di nuovo pienamente, ma ha bisogno di cure durevoli, può chiederle all'assicuratore infortuni anche senza rendita d'invalidità. Cosa significa per i collaboratori con disturbi residui e per la gestione delle assenze.",
+   "summary": "Quando l'assicuratore infortuni chiude un caso, terminano l'indennità giornaliera e la normale cura medica. Finora pagava ulteriori cure solo se qualcuno riceveva una rendita d'invalidità. Con la sentenza dell'11 novembre 2026 il Tribunale federale ha abbandonato questo presupposto: decisivo è se la persona assicurata necessita durevolmente della cura a causa dell'infortunio per mantenere la capacità di guadagno. Per i datori di lavoro è una buona notizia, perché aiuta a evitare ricadute e nuove assenze.",
+   "takeaways": [
+    "Segnalare la sentenza 8C_685/2025 ai collaboratori il cui caso d'infortunio viene chiuso e che hanno ancora bisogno di cure. La domanda la presentano loro stessi, con un rapporto medico che mostri il nesso con l'infortunio e l'utilità per la capacità lavorativa.",
+    "Non lasciare in sospeso le decisioni dell'assicuratore infortuni sulla chiusura del caso: il termine d'opposizione è di 30 giorni e non è prorogabile.",
+    "Rendere pianificabili le terapie regolari: se possibile collocare gli appuntamenti ai margini della giornata lavorativa o nel tempo libero e disciplinarli in modo uniforme nel regolamento sulle assenze.",
+    "In caso di disturbi dopo un vecchio infortunio verificare una ricaduta e annunciarla subito. È competente l'assicuratore dell'infortunio di allora, anche dopo un cambio di posto."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: spalla ferita, piena capacità lavorativa, nessuna rendita",
+     "p": "Nel settembre 2019 un gerente si è ferito alla spalla destra. L'assicuratore infortuni ha dapprima pagato indennità giornaliera e cure, ha chiuso il caso al 30 giugno 2023 e ha riconosciuto un'indennità per menomazione dell'integrità del 15 per cento. Ha respinto una rendita: in un'attività adeguata l'uomo era pienamente capace al lavoro, e dal confronto dei redditi di CHF 76'116 senza e CHF 71'369 con le conseguenze dell'infortunio risultava un grado d'invalidità di circa il 6 per cento. Una rendita spetta solo dal 10 per cento. Secondo la prassi finora seguita decadeva così anche ogni ulteriore cura a carico dell'assicuratore infortuni. Il Tribunale d'appello dei Grigioni lo ha confermato nel novembre 2025."
+    },
+    {
+     "h": "Il cambiamento di prassi: decisivo è l'esame, non la rendita",
+     "p": "L'art. 21 cpv. 1 LAINF dà al «beneficiario», dopo la fissazione della rendita, in determinati casi ancora diritto alla cura. Finora il Tribunale federale leggeva la frase alla lettera ed esigeva la riscossione di una rendita. Ora basta che l'assicuratore abbia esaminato la rendita, indipendentemente dall'esito. Non sarebbe logico, motiva il tribunale, rifiutare a qualcuno la cura necessaria solo perché è di nuovo quasi pienamente capace al guadagno. Inoltre è anche nell'interesse dell'assicuratore evitare una ricaduta che potrebbe costargli di più in seguito. La questione della rendita stessa l'uomo l'ha persa; sulla cura l'assicuratore deve decidere di nuovo."
+    },
+    {
+     "h": "Cosa resta uguale: nessun lasciapassare per terapie permanenti",
+     "p": "La chiusura del caso resta un taglio netto. Non appena da un'ulteriore cura non ci si può più attendere un sensibile miglioramento e le eventuali misure d'integrazione dell'AI sono concluse, terminano per tutti indennità giornaliera e cura medica ordinaria, con o senza rendita. In seguito l'assicuratore paga solo nei casi dell'art. 21 cpv. 1 LAINF, per esempio in caso di malattie professionali, di ricadute e postumi, se la capacità di guadagno può essere sensibilmente migliorata o preservata dalla cura, o se è necessaria una cura durevole per mantenere la capacità di guadagno residua. Il bisogno deve inoltre risalire all'infortunio. Se i disturbi sono dovuti a usura o malattia, resta competente l'assicurazione malattie."
+    },
+    {
+     "h": "Cosa significa in azienda",
+     "p": "Un esempio: dopo una lesione al ginocchio una collaboratrice della logistica lavora di nuovo a tempo pieno, ma secondo il medico ha bisogno durevolmente di fisioterapia affinché il ginocchio resti sollecitabile. Finora, dopo la chiusura del caso senza rendita, l'assicuratore infortuni la rinviava di regola alla cassa malati, dove si applicano franchigia e aliquota percentuale. Ora può chiedere l'assunzione dei costi all'assicuratore infortuni. Per l'azienda conta soprattutto che una terapia non venga interrotta per motivi di costi e che la persona resti efficiente. Se l'assicuratore debba riesaminare casi chiusi con decisione definitiva, la sentenza non lo dice. Le persone interessate dovrebbero chiarirlo direttamente con lui."
+    }
+   ],
+   "_src": "71d3e143c0e7"
   }
  },
  "termine": {
