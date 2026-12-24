@@ -26,9 +26,10 @@ SUPPORT_URL = ""  # wird von write_outbox aus data/articles.json (site.support_u
 MAX_AGE_DAYS = 3  # ältere, nicht versendete Ausgaben werden nicht mehr verschickt
 
 
-INK, MUTED, LINE, CORAL, SUN, SUN_SOFT, LILAC, BG = "#2b2540", "#6b6580", "#ece8f2", "#d9452f", "#ffd76e", "#fff4d1", "#ddd3ff", "#f6f3ee"
-SERIF = "'Fraunces',Georgia,'Times New Roman',serif"
-SANS = "'Nunito','Segoe UI','Helvetica Neue',Arial,sans-serif"
+INK, MUTED, LINE, CORAL, SUN, SUN_SOFT, LILAC, BG = "#2b2540", "#6b6580", "#ece8f2", "#d9452f", "#ffd76e", "#fff4d1", "#ddd3ff", "#f4f2f7"
+DARK = "#1f1a2e"  # Kopf wie das Titelbild der Website (seit 24.12.2026)
+SERIF = "'Inter Tight','Inter','Helvetica Neue',Helvetica,Arial,sans-serif"  # Titelschrift (Name historisch)
+SANS = "'Inter','Helvetica Neue',Helvetica,'Segoe UI',Arial,sans-serif"
 
 
 def _btn(url, label, color=INK):
@@ -46,18 +47,22 @@ def _shell(site_name, site_url, preheader, inner, footer_extra="", unsubscribe=T
         for href, label in (("news.html", "News"), ("aenderungen.html", "Das ändert sich"), ("tools.html", "Tools"), ("karriere.html", "Karriere")))
     unsub = f' &nbsp;·&nbsp; <a href="{{{{ unsubscribe }}}}" style="color:{MUTED};">Newsletter abbestellen</a>' if unsubscribe else ""
     return f"""<!DOCTYPE html><html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>{e(site_name)}</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
-<style>@media (max-width:640px){{.pad{{padding-left:20px!important;padding-right:20px!important}}.h1{{font-size:26px!important}}.h2{{font-size:22px!important}}.cardpad{{padding:18px 16px 20px!important}}}}</style></head>
+<link href="{site_url}assets/email-fonts.css" rel="stylesheet">
+<style>@media (max-width:640px){{.pad{{padding-left:20px!important;padding-right:20px!important}}.h1{{font-size:26px!important}}.h2{{font-size:22px!important}}.cardpad{{padding:18px 16px 20px!important}}.hide-sm{{display:none!important}}}}</style></head>
 <body style="margin:0;padding:0;background:{BG};">
 <span style="display:none;max-height:0;overflow:hidden;opacity:0;">{e(preheader)}</span>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{BG};"><tr><td align="center" style="padding:28px 12px;">
 <table role="presentation" width="640" cellpadding="0" cellspacing="0" style="max-width:640px;width:100%;">
-<tr><td class="pad" style="padding:0 8px 18px;">
+<tr><td style="background:{DARK};border-radius:22px 22px 0 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+<td class="pad" style="padding:22px 0 22px 30px;vertical-align:middle;">
 <table role="presentation" cellpadding="0" cellspacing="0"><tr>
-<td style="vertical-align:middle;padding-right:12px;"><a href="{site_url}"><img src="{logo}" width="44" height="44" alt="" style="display:block;border:0;border-radius:50%;"></a></td>
-<td style="vertical-align:middle;"><a href="{site_url}" style="text-decoration:none;"><div style="font-family:{SERIF};font-size:24px;font-weight:700;color:{INK};line-height:1.1;">{e(site_name)}</div>
-<div style="font-family:{SERIF};font-size:15px;font-weight:600;color:{CORAL};line-height:1.3;">Was HR heute wissen muss</div></a></td></tr></table></td></tr>
-<tr><td style="background:#ffffff;border-radius:26px;overflow:hidden;border:1px solid {LINE};">
+<td style="vertical-align:middle;padding-right:12px;"><a href="{site_url}"><img src="{logo}" width="42" height="42" alt="" style="display:block;border:0;"></a></td>
+<td style="vertical-align:middle;"><a href="{site_url}" style="text-decoration:none;"><div style="font-family:{SERIF};font-size:23px;font-weight:800;letter-spacing:-.01em;color:#ffffff;line-height:1.1;">{e(site_name)}</div>
+<div style="font-family:{SANS};font-size:13px;font-weight:600;color:#b9b2cc;line-height:1.4;margin-top:2px;">Was HR heute wissen muss</div></a></td></tr></table></td>
+<td class="hide-sm" align="right" style="vertical-align:bottom;padding:0;font-size:0;line-height:0;"><img src="{site_url}assets/og/newsletter-ordner.png" width="230" height="96" alt="" style="display:block;border:0;border-radius:0 22px 0 0;"></td>
+</tr></table></td></tr>
+<tr><td style="background:#ffffff;border-radius:0 0 22px 22px;overflow:hidden;border:1px solid {LINE};border-top:0;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td class="pad" style="padding:30px 36px 34px;font-family:{SANS};font-size:16px;line-height:1.65;color:{INK};">
 {inner}</td></tr></table>
 </td></tr>
@@ -155,10 +160,10 @@ def _intro(text, max_sentences=2):
 def _top_card(a, site_url, cats, palette):
     color, soft = palette[a["category"]]
     url = f"{site_url}artikel/{a['id']}.html"
-    return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:22px 0 0;background:{soft};border-radius:20px;border-collapse:separate;">
-<tr><td height="5" style="background:{color};border-radius:20px 20px 0 0;font-size:0;line-height:0;">&nbsp;</td></tr>
-<tr><td class="cardpad" style="padding:16px 22px 20px;">
-<div style="font-family:{SANS};font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:{color};margin:0 0 8px;"><span style="display:inline-block;background:{SUN};color:{INK};padding:3px 10px;border-radius:999px;margin-right:8px;">Top-Thema</span><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:{color};margin-right:6px;"></span>{e(cats[a['category']][1])}</div>
+    return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:22px 0 0;background:{soft};border-radius:16px;border-collapse:separate;">
+<tr><td width="12" style="width:12px;background:{color};border-radius:16px 0 0 16px;font-size:0;line-height:0;">&nbsp;</td>
+<td class="cardpad" style="padding:16px 22px 20px;">
+<div style="font-family:{SANS};font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:{color};margin:0 0 8px;"><span style="display:inline-block;background:{SUN};color:{INK};padding:3px 10px;border-radius:999px;margin-right:8px;">Top-Thema</span>{e(cats[a['category']][1])}</div>
 <a href="{url}" class="h2" style="display:block;font-family:{SERIF};font-size:22px;font-weight:700;color:{INK};text-decoration:none;line-height:1.25;margin:0 0 6px;">{e(a['title'])}</a>
 <div style="font-family:{SANS};font-size:15px;line-height:1.5;color:{MUTED};">{e(_short(a['teaser']))} <a href="{url}" style="color:{color};font-weight:800;text-decoration:none;white-space:nowrap;">Weiterlesen →</a></div></td></tr></table>"""
 
@@ -176,7 +181,7 @@ def _entry(a, site_url, first=False, top=False):
 def _rubric_block(k, group, site_url, cats, palette):
     color, soft = palette[k]
     return f"""<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:24px 0 0;">
-<tr><td style="padding:0 0 6px;border-bottom:2px solid {LINE};font-family:{SANS};font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:{color};"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:{color};margin-right:7px;"></span>{e(cats[k][1])}</td></tr>
+<tr><td style="padding:0 0 8px;border-bottom:2px solid {LINE};font-family:{SANS};font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:{color};"><span style="display:inline-block;width:6px;height:16px;border-radius:2px;background:{color};margin-right:9px;vertical-align:-3px;"></span>{e(cats[k][1])}</td></tr>
 {"".join(_entry(a, site_url, i == 0) for i, a in enumerate(group))}</table>"""
 
 

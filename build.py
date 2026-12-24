@@ -102,7 +102,7 @@ BOOK = _I + '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19
 SEARCH = _I + '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>'
 MOON = _I + '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>'
 SUN = _I + '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
-LOGO = '<svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--sun)"/><circle cx="20" cy="20" r="11.5" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-dasharray="3 3.2"/><path d="M20 20 L31 11" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="20" r="3" fill="var(--accent)"/><circle cx="28" cy="25" r="2.4" fill="var(--accent)"/></svg>'
+LOGO = '<svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="6" width="31" height="8.5" rx="2" fill="#5a46d6"/><rect x="8.5" y="8.3" width="12" height="3.9" rx="1" fill="#fbf8f1"/><circle cx="31" cy="10.25" r="1.7" fill="#fbf8f1"/><rect x="3" y="15.8" width="31" height="8.5" rx="2" fill="#217b5d"/><rect x="6.5" y="18.1" width="12" height="3.9" rx="1" fill="#fbf8f1"/><circle cx="29" cy="20.05" r="1.7" fill="#fbf8f1"/><rect x="6" y="25.6" width="31" height="8.5" rx="2" fill="#ff6f59"/><rect x="9.5" y="27.9" width="12" height="3.9" rx="1" fill="#fbf8f1"/><circle cx="32" cy="29.85" r="1.7" fill="#fbf8f1"/></svg>'  # Ordnerstapel (seit 24.12.2026)
 MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
 SHORT_MONTHS = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"]
 WEEKDAYS = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
@@ -376,7 +376,7 @@ def tag(k, up):
 
 
 OG_ART_DIR = "assets/og/fr/artikel" if FR else "assets/og/artikel"
-OG_VERSION = "1"  # erhöhen, wenn sich die Gestaltung in og.py ändert: dann werden alle Bilder neu erzeugt
+OG_VERSION = "2"  # erhöhen, wenn sich die Gestaltung in og.py ändert: dann werden alle Bilder neu erzeugt
 _OG_MAN = os.path.join(ROOT, OG_ART_DIR, "manifest.json")
 OG_MANIFEST = json.load(open(_OG_MAN, encoding="utf-8")) if os.path.exists(_OG_MAN) else {}
 
@@ -513,8 +513,8 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
 {extra_head}{palette_css()}{ld_html}
 <!--LANGALT-->
 <link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{up}feed.xml">
-<link rel="preload" href="{up}assets/fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{up}assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{up}assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{up}assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}assets/style.css">
 <script>try{{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}}catch(err){{}}</script>
 </head>
@@ -1729,7 +1729,8 @@ def build_newsletter_archive():
     rows = ""
     for i in issues:
         html_web = nl.build_issue_html(i, articles(), CATS, PALETTE, ORDER, SITE_NAME, SITE_URL, upcoming_list(), personalized=False)
-        html_web = re.sub(r'<link[^>]+fonts\.googleapis\.com[^>]*>', '', html_web)
+        ff = "".join(f'@font-face{{font-family:"{n}";font-weight:100 900;font-display:swap;src:url({up}assets/fonts/{f}) format("woff2")}}' for n, f in (("Inter Tight", "inter-tight-latin-wght-normal.woff2"), ("Inter", "inter-latin-wght-normal.woff2")))
+        html_web = re.sub(r'<link[^>]+email-fonts\.css[^>]*>', lambda m: f"<style>{ff}</style>", html_web)
         html_web = html_web.replace('<a href="{{ unsubscribe }}" style="color:#6b6580;">Newsletter abbestellen</a>', f'<a href="{SITE_URL}newsletter.html" style="color:#6b6580;">Newsletter abonnieren</a>')
         nl_t = f"HR-Newsletter {i['label']}: {i.get('title') or 'Ausgabe'}"
         if len(nl_t) > 64:

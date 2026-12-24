@@ -72,13 +72,16 @@ Aktiv seit 30.11.2026: Herausgeber «HR Radar», Kontakt `newsletter@hr-radar.ch
 `build.py` (`build_calendar`) erzeugt bei jedem Build `termine.ics`: alle `effective`-Daten der Artikel und alle `termine`, kommend plus die letzten 60 Tage. Abonnieren über `aenderungen.html#kalender` (webcal-Link, Google Kalender, Link zum Kopieren für Outlook). Die Startseite verlinkt im Termine-Panel dorthin.
 
 ## Schriften
-Fraunces, Nunito und IBM Plex Mono liegen lokal in `assets/fonts/` (SIL Open Font License, Lizenzdateien im Ordner) und werden in `assets/style.css` per `@font-face` geladen. Keine Anfragen an Google Fonts; Caveat (Handschrift) wird nicht mehr verwendet.
+Seit 24.12.2026: Inter Tight (Titel, `--font-display`), Inter (Text, `--font-body`) und IBM Plex Mono liegen lokal in `assets/fonts/` (SIL Open Font License, Lizenzdateien im Ordner) und werden in `assets/style.css` per `@font-face` geladen. Der Newsletter lädt dieselben Dateien über `assets/email-fonts.css`. Keine Anfragen an Google Fonts. Fraunces und Nunito werden nicht mehr verwendet.
+
+## Logo und Bildwelt
+Logo seit 24.12.2026: Ordnerstapel (drei liegende Bundesordner in Violett, Grün, Koralle; `LOGO` in build.py). Ordner-Motiv: Titelbild der Startseite (`binder_stack_svg`), Ordnerrücken auf Rubrik-, Themen- und Übersichtsseiten (`.cat-big`), Kacheln der Startseite, Newsletter-Kopf. Logo-PNG, Favicons, Apple-Touch-Icon, feste Vorschaubilder (`assets/og/default.png`, Rubrikbilder) und das Newsletter-Kopfbild erzeugt `python3 scripts/brand_assets.py` (Playwright + Pillow), nur bei Designänderungen nötig.
 
 ## Newsletter-Hinweise
 `nl_inline()` in build.py: kurze Anmeldung (alle Rubriken und Eilmeldungen) auf der Startseite, unter jedem Artikel (Titel mit Rubrikname) und auf jeder Themenseite.
 
 ## Vorschaubilder pro Artikel
-`og.py` zeichnet für jeden Artikel ein Vorschaubild (1200 x 630, `assets/og/artikel/<id>.png`) mit Rubrikfarbe, Logo, Rubrik, Titel und Datum, dazu Hinweise wie «gilt ab» oder «Hintergrund». `build.py` (`article_og`) zeichnet ein Bild nur neu, wenn sich Titel, Rubrik, Datum oder Hinweise ändern (`manifest.json`), und hängt `?v=` an die Adresse, damit LinkedIn und Teams neue Bilder laden. Benötigt Pillow; ohne Pillow gilt weiterhin das Rubrikbild. Schriften für die Bilder: `assets/og/fonts` (SIL OFL). Nach Gestaltungsänderungen in `og.py` `OG_VERSION` in build.py erhöhen.
+`og.py` zeichnet für jeden Artikel ein Vorschaubild (1200 x 630, `assets/og/artikel/<id>.png`) mit Rubrikfarbe, Logo, Rubrik, Titel und Datum, dazu Hinweise wie «gilt ab» oder «Hintergrund». `build.py` (`article_og`) zeichnet ein Bild nur neu, wenn sich Titel, Rubrik, Datum oder Hinweise ändern (`manifest.json`), und hängt `?v=` an die Adresse, damit LinkedIn und Teams neue Bilder laden. Benötigt Pillow; ohne Pillow gilt weiterhin das Rubrikbild. Schriften für die Bilder: `assets/og/fonts` (Inter, Inter Tight; SIL OFL). Nach Gestaltungsänderungen in `og.py` `OG_VERSION` in build.py erhöhen.
 
 ## Startseite: Aufbau
 Reihenfolge: Top-Thema (ohne Illustration, mit erstem «Das heisst für HR»-Hinweis) und «Ebenfalls wichtig», dann «Auf einen Blick» (Kennzahlen, Termine). Jeder Beitrag erscheint nur einmal als Karte: Top-Thema, «Ebenfalls wichtig», Hintergrund-Block, «Neueste Beiträge» (auf dem Handy zuerst 6, Rest per Knopf). «Die Rubriken» ist ein kompaktes Verzeichnis mit Beiträgen, die weiter oben noch nicht stehen. Nach «Neueste Beiträge» steht eine kurze Newsletter-Anmeldung (alle Rubriken und Eilmeldungen; Themenwahl auf `newsletter.html`).

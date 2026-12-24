@@ -1,7 +1,7 @@
 """Vorschaubilder (Open Graph) pro Artikel: 1200 x 630 PNG in den Farben der Rubrik.
 
 Wird von build.py aufgerufen (article_og). Benötigt Pillow; fehlt Pillow, verwendet build.py
-weiterhin das Rubrikbild aus assets/og/<rubrik>.png. Schriften: assets/og/fonts (SIL OFL).
+weiterhin das Rubrikbild aus assets/og/<rubrik>.png. Schriften: assets/og/fonts (Inter, Inter Tight; SIL OFL).
 """
 import os
 
@@ -21,13 +21,13 @@ def _font(name, size, axes):
     return f
 
 
-def _serif(size):
-    # Fraunces: opsz, wght, SOFT, WONK wie auf der Website (600, weich)
-    return _font("Fraunces.ttf", size, [72, 600, 100, 1])
+def _serif(size, weight=700):
+    # Titel: Inter Tight wie auf der Website (seit 24.12.2026; Name _serif aus Kompatibilitätsgründen)
+    return _font("InterTight.ttf", size, [weight])
 
 
 def _sans(size, weight=800):
-    return _font("Nunito.ttf", size, [weight])
+    return _font("Inter.ttf", size, [weight])
 
 
 def _wrap(draw, text, font, width):
@@ -77,13 +77,15 @@ def render(path, title, kicker, date_txt, accent, bg, pills=()):
     accent: Rubrik-Akzentfarbe (lesbar auf bg), bg: helle Rubrikfarbe, pills: [(Text, Schriftfarbe, Hintergrund)]."""
     img = Image.new("RGB", (W, H), bg)
     d = ImageDraw.Draw(img)
-    # Farbbalken links in der Rubrikfarbe
-    d.rectangle([0, 0, 15, H], fill=accent)
+    # Ordnerrücken links in der Rubrikfarbe, mit Griffloch (Ordner-Motiv der Website)
+    d.rectangle([0, 0, 26, H], fill=accent)
+    d.ellipse([3, H - 62, 23, H - 42], fill="#cfced6")
+    d.ellipse([8, H - 57, 18, H - 47], fill="#17141f")
     # Logo und Name
     if os.path.exists(LOGO):
         logo = Image.open(LOGO).convert("RGBA").resize((64, 64), Image.LANCZOS)
         img.paste(logo, (M, 64), logo)
-    d.text((M + 82, 96), "HR Radar", font=_serif(40), fill=INK, anchor="lm")
+    d.text((M + 82, 96), "HR Radar", font=_serif(40, 750), fill=INK, anchor="lm")
     # Kicker: Rubrik
     _spaced(d, (M, 178), kicker.upper(), _sans(25), accent, 2.2)
     # Titel
