@@ -2395,7 +2395,7 @@ def build_sitemap():
     from urllib.parse import urlparse
     base = urlparse(SITE_URL).path or "/"
     _llms = [f"# {SITE_NAME}", "",
-             "> Unabhängige Plattform für HR-Verantwortliche in der Schweiz: tägliche HR- und Arbeitsrecht-News, Zusammenfassungen von Bundesgerichtsurteilen, Themenseiten mit FAQ, Rechner und Vorlagen. Sprache: Deutsch (Schweiz). Inhalte aus Arbeitgebersicht, mit Quellen und Gesetzesartikeln; keine Rechtsberatung im Einzelfall.", "",
+             "> Unabhängige Plattform für HR-Verantwortliche in der Schweiz: tägliche HR- und Arbeitsrecht-News, Zusammenfassungen von Bundesgerichtsurteilen, Themenseiten mit FAQ, Rechner und Vorlagen. Sprachen: Deutsch (Schweiz) unter https://hr-radar.ch/, Französisch unter https://hr-radar.ch/fr/, Italienisch unter https://hr-radar.ch/it/ und Englisch unter https://hr-radar.ch/en/ (gleiche Inhalte, jede Seite mit hreflang-Verweisen). Inhalte aus Arbeitgebersicht, mit Quellen und Gesetzesartikeln; keine Rechtsberatung im Einzelfall.", "",
              "## Übersichten",
              f"- [Arbeitsrecht Schweiz: Überblick für Arbeitgeber und HR]({SITE_URL}thema/arbeitsrecht-schweiz.html): Rechtsquellen, Arbeitsvertrag, Lohn, Arbeitszeit, Krankheit, Kündigung",
              f"- [HR-News Schweiz]({SITE_URL}news.html): neueste Beiträge",

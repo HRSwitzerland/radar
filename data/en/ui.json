@@ -1612,7 +1612,8 @@
   "Persönlichkeitsschutz und Überwachung": "Personality protection and monitoring",
   "Probezeit, Fristen und Zugang": "Probation, deadlines and receipt",
   "Sicherheitsprüfung": "Security vetting",
-  "Systeme, mit denen du Stellen ausschreibst, Bewerbungen sammelst, gemeinsam beurteilst und Absagen oder Zusagen verschickst.": "Systems you use to advertise jobs, collect applications, assess them together and send rejections or offers."
+  "Systeme, mit denen du Stellen ausschreibst, Bewerbungen sammelst, gemeinsam beurteilst und Absagen oder Zusagen verschickst.": "Systems you use to advertise jobs, collect applications, assess them together and send rejections or offers.",
+  "Beispiel ansehen: die letzte Ausgabe (Week {n}/{n})": "See an example: the latest issue (week {n}/{n})"
  },
  "sub": {
   "Ereignis vom ": "Event of ",
@@ -1661,6 +1662,7 @@
   " Juni ": " June ",
   " November ": " November ",
   "Themenseite: ": "Topic page: ",
-  " und den anderen HR-Themen jeden Dienstag kompakt im Postfach. Kostenlos und jederzeit abbestellbar.": " and the other HR topics in your inbox every Tuesday in brief. Free and you can unsubscribe at any time."
+  " und den anderen HR-Themen jeden Dienstag kompakt im Postfach. Kostenlos und jederzeit abbestellbar.": " and the other HR topics in your inbox every Tuesday in brief. Free and you can unsubscribe at any time.",
+  "Bundesgerichtsurteile Arbeitsrecht ": "Federal Supreme Court employment law rulings "
  }
 }

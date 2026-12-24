@@ -87,7 +87,7 @@ def all_items(B):
         tags = a.get("tags", [])
         thema = next((t for k, t in TAG_THEMA for tag in tags if tag == k), None) or \
             next((t for k, t in TAG_THEMA for tag in tags if k.lower() in tag.lower()), "Weitere Urteile")
-        title = re.sub(r"^BGer [0-9A-Z_/]+:\s*", "", a["title"])
+        title = re.sub(r"^(?:BGer|TF|FSC) [0-9A-Z_/]+\s?:\s*", "", a["title"])
         out.append({"az": f"BGer {az}", "date": a.get("date") or a["published"], "thema": thema, "titel": title,
                     "kern": a["teaser"], "praxis": "", "themen": sorted({TAG_SLUG[t] for t in tags if t in TAG_SLUG}),
                     "slug": a["id"], "href": f"artikel/{a['id']}.html", "url": bger_url(f"BGer {az}"), "auto": True,
