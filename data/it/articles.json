@@ -4261,6 +4261,102 @@
     }
    ],
    "_src": "28b849fc5a5a"
+  },
+  "konsultationsverfahren-stellenabbau-november-2026": {
+   "title": "Riduzioni di personale in autunno: che cosa ottiene davvero la procedura di consultazione",
+   "seo_title": "Procedura di consultazione nei tagli: che cosa ottiene",
+   "teaser": "Sunrise, Energy, Gucci: diverse aziende hanno condotto o avviato procedure di consultazione nelle ultime settimane. Gli esempi mostrano che le proposte del personale possono evitare licenziamenti e dove l'HR deve evitare errori.",
+   "summary": "In Sunrise il numero di licenziamenti dopo la procedura di consultazione è sceso da un massimo di 450 a 358, nel gruppo Energy da un massimo di 15 a 11. Il 17 novembre Gucci ha avviato a Cortaillod una procedura per circa 30 dei 95 posti. La procedura di consultazione secondo l'art. 335f CO non è una formalità: se non è condotta correttamente, i licenziamenti sono abusivi.",
+   "takeaways": [
+    "In ogni ristrutturazione verifica presto se le soglie secondo l'art. 335d CO vengono raggiunte entro 30 giorni, comprese le disdette con riserva di modifica.",
+    "Nessun licenziamento e nessun colloquio di licenziamento prima della conclusione della consultazione e della notifica all'ufficio del lavoro.",
+    "Documenta ogni proposta del personale e la tua risposta motivata; è la tua prova più importante che la procedura era seria.",
+    "Da 250 collaboratori e 30 licenziamenti un piano sociale è obbligatorio; al di sotto, un piano sociale volontario può migliorare l'accettazione."
+   ],
+   "sections": [
+    {
+     "h": "I casi attuali",
+     "p": "A settembre Sunrise aveva prospettato una riduzione fino a 450 posti; dopo la procedura di consultazione l'azienda ha annunciato 358 licenziamenti per motivi aziendali, facendo espresso riferimento a proposte della rappresentanza dei lavoratori e del sindacato Syndicom. Nel gruppo Energy i collaboratori potevano presentare proposte fino al 6 novembre; invece di un massimo di 15 persone, ora ne vengono licenziate 11. Nella divisione orologi di Gucci a Cortaillod NE è stata avviata il 17 novembre una procedura: sono interessati circa 30 dei 95 posti, perché la logistica dovrebbe essere trasferita in Italia; secondo il sindacato i licenziamenti sono da attendersi al più presto nel 2027."
+    },
+    {
+     "h": "Che cosa chiede la legge",
+     "p": "Si ha un licenziamento collettivo quando entro 30 giorni vengono licenziati, per motivi non inerenti alla loro persona, almeno 10 lavoratori nelle aziende con più di 20 e meno di 100 collaboratori, almeno il 10 per cento nelle aziende con 100-299 e almeno 30 persone a partire da 300 collaboratori (art. 335d CO). In tal caso il datore di lavoro deve consultare la rappresentanza dei lavoratori o, dove non esiste, i lavoratori stessi e dare loro la possibilità di formulare proposte per evitare o limitare i licenziamenti e attenuarne le conseguenze. Deve informare per iscritto sui motivi, sul numero di lavoratori interessati e occupati e sul periodo, e trasmetterne copia all'ufficio cantonale del lavoro (art. 335f CO). Solo dopo la consultazione il licenziamento collettivo viene notificato all'ufficio del lavoro; i rapporti di lavoro terminano al più presto 30 giorni dopo (art. 335g CO). Da 250 collaboratori e 30 licenziamenti vige inoltre l'obbligo di un piano sociale (art. 335i CO)."
+    },
+    {
+     "h": "Esito aperto o no?",
+     "p": "Gli esempi mostrano due modelli. In Sunrise ed Energy la procedura ha portato a meno licenziamenti. Alla SSR l'entità della riduzione annunciata di 900 posti a tempo pieno è rimasta invariata dopo la procedura di fine 2025. Entrambe le cose sono giuridicamente ammesse: la legge non esige una riduzione, ma esige che la decisione non sia ancora definitiva e che le proposte siano esaminate seriamente. Chi pronuncia già licenziamenti o fissa colloqui di licenziamento prima della conclusione della consultazione rischia che i licenziamenti siano considerati abusivi (art. 336 cpv. 2 lett. c CO); l'indennità ammonta allora fino a due salari mensili per persona (art. 336a cpv. 3 CO)."
+    },
+    {
+     "h": "Pratica: dove spesso si inciampa",
+     "p": "Punti deboli frequenti sono termini troppo brevi per le proposte, informazioni incomplete e una cattiva documentazione di come le proposte sono state esaminate. Utili sono un calendario chiaro con un termine realistico per le proposte, una risposta scritta alle proposte presentate e un conteggio accurato dei licenziamenti entro 30 giorni, perché anche le disdette con riserva di modifica contano. Importante è inoltre la comunicazione tempestiva con l'ufficio cantonale del lavoro e gli URC, che sostengono le persone interessate nella ricerca di un impiego."
+    }
+   ],
+   "_src": "dfa22ed51c6d"
+  },
+  "transparenzregister-fristen-2027": {
+   "title": "Registro per la trasparenza: per molte SA il termine di notifica scade il 1° gennaio 2027",
+   "seo_title": "Registro per la trasparenza: termine 1° gennaio 2027 per le SA",
+   "teaser": "Dal 1° ottobre 2026 vale la nuova legge sulla trasparenza. Le società esistenti devono notificare i loro aventi economicamente diritto in modo scaglionato fino ad aprile 2027, una SA con revisione ordinaria già tra cinque settimane.",
+   "summary": "La legge federale sulla trasparenza delle persone giuridiche (LTPG) e la legge sul riciclaggio di denaro riveduta sono entrate in vigore il 1° ottobre 2026. SA, Sagl e cooperative devono notificare i loro aventi economicamente diritto tramite EasyGov al registro per la trasparenza non pubblico. Per le società esistenti decorrono termini scaglionati dal 1° gennaio al 1° aprile 2027; se tutti gli aventi diritto sono già iscritti nel registro di commercio, restano due anni. Le violazioni intenzionali possono essere punite con multe fino a CHF 500'000.",
+   "takeaways": [
+    "Verifica ora per ogni società del gruppo forma giuridica, tipo di revisione e termine; le SA con revisione ordinaria devono aver notificato entro il 1° gennaio 2027.",
+    "Per le società madri estere chiarisci la catena di partecipazioni fino alle persone fisiche e documenta l'accertamento.",
+    "Crea per tempo i login AGOV e le autorizzazioni EasyGov; le procure per i fiduciari richiedono tempo.",
+    "Ancora un processo che notifichi le modifiche (trasferimenti di azioni, aumenti di capitale, nuovi contratti) entro un mese; la responsabilità spetta al consiglio d'amministrazione o alla direzione."
+   ],
+   "sections": [
+    {
+     "h": "Che cosa vale dal 1° ottobre",
+     "p": "Il 12 giugno 2026 il Consiglio federale ha deciso di mettere in vigore la legge sul riciclaggio di denaro riveduta e la nuova legge sulla trasparenza il 1° ottobre 2026; fanno eccezione solo le disposizioni sui notariati pubblici, perché a tal fine i Cantoni devono adeguare le loro leggi. Esiste così per la prima volta un registro federale centrale degli aventi economicamente diritto. È tenuto dall'Ufficio federale di giustizia, non è pubblico ed è accessibile solo ad autorità e intermediari finanziari. Finora le società dovevano tenere questi dati solo in un elenco interno; gli attuali obblighi di notifica degli azionisti e dei soci secondo gli art. 697j e 790a CO sono stati trasferiti nella LTPG."
+    },
+    {
+     "h": "Chi deve notificare e che cosa",
+     "p": "Sono soggette all'obbligo di notifica in particolare le società anonime, le Sagl e le cooperative nonché le società estere con un legame con la Svizzera, per esempio una succursale. Di regola non sono contemplate associazioni, fondazioni, ditte individuali e società di persone; sono inoltre escluse le società quotate in borsa. È considerato avente economicamente diritto chi detiene direttamente o indirettamente almeno il 25 per cento del capitale o dei voti o controlla la società in altro modo, per esempio tramite patti parasociali o diritti di veto. Se non si può determinare nessuno, va notificato sussidiariamente il membro più alto dell'organo direttivo. Responsabile di una notifica corretta e tempestiva è l'organo superiore di direzione, anche se delega il lavoro."
+    },
+    {
+     "h": "I termini per le società esistenti",
+     "p": "I termini transitori decorrono dal 1° ottobre 2026 e sono scaglionati secondo forma giuridica e tipo di revisione: società anonime con revisione ordinaria entro il 1° gennaio 2027, altre società con revisione ordinaria entro il 1° febbraio 2027, società anonime senza revisione ordinaria entro il 1° marzo 2027 e tutte le altre entro il 1° aprile 2027. Se tutti gli aventi economicamente diritto sono già iscritti nel registro di commercio come soci o organi, vale un termine di due anni, quindi fino al 1° ottobre 2028. Attenzione: chi modifica prima la propria iscrizione nel registro di commercio deve notificare entro un mese. Dopo la prima notifica le modifiche vanno notificate ogni volta entro un mese."
+    },
+    {
+     "h": "Notifica semplificata ed EasyGov",
+     "p": "Per le situazioni semplici c'è una procedura semplificata: per una Sagl i cui soci sono tutti persone fisiche e che è controllata tramite il capitale basta una conferma. Lo stesso vale per la SA unipersonale il cui unico azionista è anche l'unico membro del consiglio d'amministrazione. La notifica avviene tramite la piattaforma EasyGov; ogni persona che notifica necessita di un login AGOV personale. Fiduciari o avvocati possono notificare per la società, ma la procura per via postale può richiedere fino a due settimane."
+    },
+    {
+     "h": "Che cosa si rischia in caso di violazioni",
+     "p": "Oltre a misure di vigilanza la legge prevede multe fino a CHF 500'000. Secondo l'interpretazione diffusa è punibile la violazione intenzionale degli obblighi di notifica. Proprio nei gruppi con una società madre estera conviene chiarire presto la catena fino alle persone fisiche, perché le partecipazioni indirette vengono ricalcolate: c'è controllo per esempio se qualcuno detiene più del 50 per cento di una società intermedia che a sua volta possiede almeno il 25 per cento."
+    }
+   ],
+   "_src": "5c8dd44d07ff"
+  },
+  "patentrecht-2027": {
+   "title": "Nuovo diritto dei brevetti dal 1° gennaio 2027: ogni domanda riceve una ricerca",
+   "seo_title": "Nuovo diritto dei brevetti 2027: ricerca per ogni domanda",
+   "teaser": "Da gennaio l'IPI esamina lo stato della tecnica per ogni domanda di brevetto, su richiesta anche in modo completo secondo lo standard internazionale. Che cosa dovrebbero sapere PMI e inventori prima della data di riferimento.",
+   "summary": "La legge sui brevetti riveduta e l'ordinanza sui brevetti totalmente riveduta entrano in vigore il 1° gennaio 2027. La ricerca sullo stato della tecnica diventa obbligatoria per ogni domanda (CHF 500). I richiedenti possono continuare a scegliere un brevetto parzialmente esaminato o chiedere ora un esame completo di novità e attività inventiva. Per le domande pendenti valgono regole transitorie con termini fino al 1° aprile 2027.",
+   "takeaways": [
+    "Adeguare il budget PI 2027; ogni domanda di brevetto svizzera costa d'ora in poi obbligatoriamente la tassa di ricerca di CHF 500.",
+    "Esaminare le domande pendenti al più tardi entro il 1° aprile 2027 riguardo alle opzioni transitorie.",
+    "Verificare se per le invenzioni centrali il nuovo esame completo abbia senso, per esempio in vista dell'applicazione dei diritti o del patent box."
+   ],
+   "sections": [
+    {
+     "h": "Che cosa ha deciso il Consiglio federale",
+     "p": "Il 20 maggio 2026 il Consiglio federale ha approvato l'ordinanza sui brevetti totalmente riveduta e messo in vigore la legge sui brevetti modificata il 1° gennaio 2027. Gli obiettivi sono maggiore certezza del diritto e procedure più snelle. La revisione dovrebbe offrire condizioni quadro migliori proprio alle PMI e alle inventrici e agli inventori individuali."
+    },
+    {
+     "h": "La ricerca diventa obbligatoria, l'esame completo diventa possibile",
+     "p": "In futuro una ricerca sullo stato della tecnica completa ogni domanda di brevetto. Finora era facoltativa; la tassa resta di CHF 500, ma diventa obbligatoria. Inoltre le richiedenti e i richiedenti hanno ora la scelta: possono chiedere come oggi un brevetto parzialmente esaminato o far esaminare la domanda in modo completo, cioè anche su novità e attività inventiva. La ricerca dà presto un'indicazione se un'invenzione sia effettivamente proteggibile e crea maggiore trasparenza anche per i terzi."
+    },
+    {
+     "h": "Tasse e diritto transitorio",
+     "p": "Secondo la panoramica delle tasse dell'IPI, la tassa di deposito resta di CHF 200; le rivendicazioni supplementari costano d'ora in poi CHF 50 ciascuna solo a partire dalla 16a anziché dall'11a rivendicazione. Le tasse annuali aumentano leggermente, e per le tasse che scadono dal 1° marzo 2027 è dovuta una tassa annuale già dal terzo anno dopo il deposito. Per le domande già pendenti valgono disposizioni transitorie; determinate richieste vanno presentate al più tardi tre mesi dopo l'entrata in vigore, quindi entro il 1° aprile 2027."
+    },
+    {
+     "h": "Che cosa dovrebbero fare ora le aziende",
+     "p": "Chi deposita brevetti dovrebbe adeguare il budget per il 2027 e chiarire con la consulente o il consulente in brevetti se per le domande pendenti abbia senso un passaggio al nuovo diritto. Per il patent box il nuovo esame completo può essere interessante, perché un brevetto esaminato è considerato un diritto di protezione più forte; le conseguenze fiscali vanno esaminate nel singolo caso."
+    }
+   ],
+   "_src": "2882e8f02988"
   }
  },
  "termine": {
