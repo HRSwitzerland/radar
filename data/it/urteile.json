@@ -141,6 +141,158 @@
    "kern": "L'art. 26 OLL 3 non vieta ogni sorveglianza tecnica. Un sistema GPS può essere ammissibile se è necessario per altri motivi, per esempio per l'organizzazione o la sicurezza, ed è impiegato in modo proporzionato. Una localizzazione al di fuori del tempo di lavoro costituisce una grave ingerenza nella sfera privata ed equivale a uno spionaggio.",
    "praxis": "Stabilire lo scopo della localizzazione, informare preventivamente i collaboratori, limitare la localizzazione al tempo di lavoro e fissare le regole in un regolamento.",
    "_src": "5766f22915a0"
+  },
+  "BGE 139 II 7": {
+   "thema": "Protezione della personalità e sorveglianza",
+   "titel": "Programma spia sul computer di lavoro",
+   "kern": "Un datore di lavoro aveva fatto funzionare segretamente un programma di sorveglianza sul computer di un collaboratore per provare l'uso privato di internet e della posta elettronica. Si trattava di una sorveglianza del comportamento inammissibile. Le prove così ottenute non potevano essere utilizzate, e il licenziamento basato su di esse non era valido.",
+   "praxis": "Regolare l'uso privato in un regolamento. In caso di sospetto effettuare prima analisi anonimizzate o pseudonimizzate e informare i collaboratori, invece di sorvegliare segretamente.",
+   "_src": "adc239a9c288"
+  },
+  "BGE 130 III 145": {
+   "thema": "Salario, bonus e spese",
+   "titel": "Parità salariale: confronto con predecessore e successore",
+   "kern": "Una discriminazione salariale può essere resa verosimile anche tramite il confronto con il predecessore o il successore nello stesso posto. Il datore di lavoro deve allora provare che la differenza è oggettivamente giustificata, per esempio da formazione, anzianità di servizio, qualifica, esperienza, ambito di compiti o prestazione (art. 6 LPar).",
+   "praxis": "Motivare e documentare con criteri oggettivi le decisioni salariali a ogni assunzione, anche nelle successioni.",
+   "seo": "Parità salariale: confronto con il predecessore",
+   "_src": "50c83a4ae396"
+  },
+  "BGE 124 III 249": {
+   "thema": "Durata del lavoro, vacanze ed esonero",
+   "titel": "Il servizio di picchetto va indennizzato",
+   "kern": "Chi attende lavoro in azienda presta normale tempo di lavoro. Anche il servizio di picchetto al di fuori dell'azienda va indennizzato, ma non necessariamente nella stessa misura del lavoro vero e proprio. In assenza di un accordo il datore di lavoro deve l'indennità usuale.",
+   "praxis": "Regolare chiaramente nel contratto o nel regolamento il servizio di picchetto e di disponibilità: reperibilità, tempo di intervento e importo dell'indennità.",
+   "_src": "351547ec505e"
+  },
+  "BGE 118 II 58": {
+   "thema": "Licenziamento e protezione dal licenziamento",
+   "titel": "Accordo di risoluzione invece di licenziamento",
+   "kern": "I periodi di protezione secondo l'art. 336c CO valgono solo per i licenziamenti da parte del datore di lavoro, non per un accordo di risoluzione. Poiché i lavoratori non possono rinunciare a diritti imperativi (art. 341 CO), un accordo di risoluzione è però valido solo se entrambe le parti fanno concessioni adeguate.",
+   "praxis": "Non usare gli accordi di risoluzione per aggirare i periodi di protezione. Convenire vere controprestazioni, per esempio un'indennità o un outplacement, e dare alla persona un tempo di riflessione.",
+   "_src": "bf2a6cc7eb0f"
+  },
+  "BGE 123 III 176": {
+   "thema": "Licenziamento collettivo",
+   "titel": "Consultazione prima della decisione",
+   "kern": "In caso di licenziamento collettivo il datore di lavoro deve avviare la consultazione dei lavoratori così presto che sia conclusa prima della decisione definitiva. I lavoratori necessitano di tempo sufficiente per accertamenti e proposte. Le regole valgono anche in caso di concordato con abbandono dell'attivo, e le associazioni possono agire in giudizio.",
+   "praxis": "Avviare la consultazione finché la decisione è ancora aperta, fissare un termine adeguato e rispondere per iscritto alle proposte del personale.",
+   "_src": "43eef0d0e4cf"
+  },
+  "BGE 136 III 513": {
+   "thema": "Licenziamento e protezione dal licenziamento",
+   "titel": "Licenziamento per vendetta solo in caso di causalità",
+   "kern": "Un licenziamento per vendetta secondo l'art. 336 cpv. 1 lett. d CO sussiste solo se le pretese fatte valere in buona fede sono state causali per la decisione di licenziare. Il dovere di assistenza esige misure di protezione adeguate, ma non che il datore di lavoro tolleri a lungo un comportamento che alimenta i conflitti.",
+   "praxis": "Documentare accuratamente i motivi di licenziamento, soprattutto se la persona ha avanzato pretese poco prima. In caso di conflitti adottare prima misure e registrarle.",
+   "_src": "adcb87383d9d"
+  },
+  "BGer 4A_396/2022": {
+   "thema": "Licenziamento e protezione dal licenziamento",
+   "titel": "Licenziamento dopo la scadenza del periodo di protezione nonostante la malattia",
+   "kern": "Se il periodo di protezione è scaduto, si può licenziare anche durante una malattia che continua. Se un conflitto sul posto di lavoro ha portato alla malattia psichica, il licenziamento di principio non è abusivo. È abusivo solo eccezionalmente, per esempio se il datore di lavoro ha causato direttamente la malattia.",
+   "praxis": "Prima di un licenziamento dopo una lunga malattia verificare se il periodo di protezione è scaduto e se il datore di lavoro ha contribuito alla malattia, per esempio per mancata protezione dal mobbing.",
+   "seo": "Licenziamento dopo la scadenza del periodo di protezione",
+   "_src": "db18c5039ed8"
+  },
+  "BGE 133 III 512": {
+   "thema": "Partenariato sociale e CCL",
+   "titel": "Licenziamento di un rappresentante eletto dei lavoratori",
+   "kern": "L'art. 336 cpv. 2 lett. b CO protegge i rappresentanti eletti dei lavoratori da licenziamenti fondati sul malcontento per la loro attività. Un licenziamento per motivi economici è di principio ammesso se non è legato all'attività di rappresentanza. Il motivo giustificato deve provarlo il datore di lavoro.",
+   "praxis": "In caso di licenziamento di membri della commissione del personale documentare particolarmente bene il motivo oggettivo, in particolare economico.",
+   "_src": "802187e0c332"
+  },
+  "BGE 138 III 359": {
+   "thema": "Partenariato sociale e CCL",
+   "titel": "Rappresentanti dei lavoratori: i motivi economici restano ammessi",
+   "kern": "Nonostante le critiche alla sua giurisprudenza, il Tribunale federale ha ribadito che anche nei confronti di un rappresentante eletto dei lavoratori un motivo economico può costituire un motivo giustificato di licenziamento.",
+   "praxis": "Nelle ristrutturazioni motivare in modo comprensibile perché è toccato proprio il posto della rappresentanza dei lavoratori.",
+   "seo": "Licenziamento di rappresentanti dei lavoratori",
+   "_src": "3bd60b6a7d3d"
+  },
+  "BGer 4A_105/2018": {
+   "thema": "Licenziamento immediato",
+   "titel": "Licenziamento immediato per molestie sessuali",
+   "kern": "Il Tribunale federale ha confermato il licenziamento immediato di un lavoratore per molestie sessuali sul posto di lavoro. Le molestie sessuali possono giustificare un licenziamento immediato.",
+   "praxis": "Chiarire rapidamente ed equamente le accuse, proteggere la persona interessata e decidere senza indugio dopo la conclusione dell'accertamento.",
+   "seo": "Licenziamento immediato per molestie",
+   "_src": "3a3e0aa0cfff"
+  },
+  "BGE 120 II 124": {
+   "thema": "Periodi di protezione, malattia e gravidanza",
+   "titel": "Ogni malattia ha il proprio periodo di protezione",
+   "kern": "Il periodo di protezione viene calcolato separatamente per ogni malattia e ogni infortunio. Una malattia è considerata nuova se non ha alcun nesso con una malattia precedente. I periodi di protezione di diverse malattie non vengono sommati in un credito complessivo annuo.",
+   "praxis": "In caso di assenze ripetute verificare separatamente per ogni malattia se decorre un nuovo periodo di protezione.",
+   "_src": "12ca31f6bc5b"
+  },
+  "BGE 143 III 21": {
+   "thema": "Periodi di protezione, malattia e gravidanza",
+   "titel": "La gravidanza inizia con la fecondazione",
+   "kern": "Per la protezione dal licenziamento secondo l'art. 336c CO la gravidanza inizia con la fecondazione dell'ovulo. Nel caso deciso la fecondazione è avvenuta poco prima della mezzanotte e quindi prima della ricezione del licenziamento, per cui il licenziamento è caduto nel periodo di protezione. È rimasto aperto che cosa valga per la fecondazione artificiale.",
+   "praxis": "In caso di licenziamento poco prima di una gravidanza resa nota, mettere in conto che il licenziamento possa essere nullo, anche se la collaboratrice stessa non ne sapeva ancora nulla.",
+   "_src": "b14ddffd800d"
+  },
+  "BGE 134 III 108": {
+   "thema": "Periodo di prova, termini e ricezione",
+   "titel": "Licenziamento abusivo anche nel periodo di prova",
+   "kern": "La protezione dal licenziamento abusivo secondo l'art. 336 CO vale di principio anche durante il periodo di prova. Va però considerato lo scopo del periodo di prova: ciò che altrimenti sarebbe abusivo può essere ammesso nel periodo di prova se è legato allo scopo della reciproca conoscenza.",
+   "praxis": "Saper motivare oggettivamente anche i licenziamenti durante il periodo di prova, in particolare se è in gioco un motivo delicato come malattia o gravidanza.",
+   "_src": "8d293eb927c9"
+  },
+  "BGE 148 III 126": {
+   "thema": "Periodo di prova, termini e ricezione",
+   "titel": "Prolungamento del periodo di prova in caso di malattia",
+   "kern": "Se una persona è assente durante il periodo di prova per malattia, infortunio o servizio obbligatorio, il periodo di prova si prolunga di conseguenza (art. 335b cpv. 3 CO). Il Tribunale federale ha chiarito che il prolungamento è calcolato in base ai giorni di lavoro persi.",
+   "praxis": "Registrare con precisione le assenze nel periodo di prova e calcolare la nuova fine del periodo di prova prima di licenziare con il breve termine del periodo di prova.",
+   "_src": "e672b5ffbd9a"
+  },
+  "BGE 134 III 354": {
+   "thema": "Periodo di prova, termini e ricezione",
+   "titel": "Termine di disdetta prolungato: calcolo a ritroso dal termine finale",
+   "kern": "Se il termine di disdetta è interrotto da un periodo di protezione, lo si calcola a ritroso dalla fine prevista del rapporto di lavoro. I giorni del termine di disdetta non decorsi a causa del periodo di protezione vengono aggiunti alla fine, poi la fine si sposta al termine successivo.",
+   "praxis": "In caso di malattia durante il termine di disdetta determinare la nuova data di uscita con il metodo del calcolo a ritroso, per esempio con il calcolatore dei termini di disdetta.",
+   "seo": "Calcolare il termine di disdetta prolungato",
+   "_src": "272ef4181df0"
+  },
+  "BGE 137 III 208": {
+   "thema": "Periodo di prova, termini e ricezione",
+   "titel": "Quando un licenziamento è stato ricevuto",
+   "kern": "Un licenziamento diventa efficace non appena giunge nella sfera d'influenza della destinataria e questa, secondo il corso ordinario delle cose, può prenderne conoscenza. Non conta la presa di conoscenza effettiva.",
+   "praxis": "Notificare i licenziamenti in modo che la ricezione sia provabile, e prevedere tempo sufficiente fino alla fine del mese.",
+   "_src": "1c9e83126d43"
+  },
+  "BGE 129 III 171": {
+   "thema": "Durata del lavoro, vacanze ed esonero",
+   "titel": "Ore supplementari dei quadri",
+   "kern": "I quadri per i quali non è convenuta una determinata durata del lavoro hanno diritto a un'indennità per ore supplementari solo eccezionalmente: se vengono loro affidati compiti supplementari oltre il contratto o se l'intero personale presta per un periodo prolungato ore supplementari in misura considerevole.",
+   "praxis": "Regolare chiaramente nei contratti dei quadri se vale una durata del lavoro e se il lavoro supplementare è compensato con il salario (per iscritto).",
+   "_src": "9e4cf4e93f5f"
+  },
+  "BGE 126 III 337": {
+   "thema": "Durata del lavoro, vacanze ed esonero",
+   "titel": "Chi ha una funzione dirigenziale elevata?",
+   "kern": "La nozione di lavoratore con funzione dirigenziale elevata, al quale non si applica la legge sul lavoro, va interpretata in modo restrittivo. La collaboratrice dirigente di un'agenzia pubblicitaria non è stata considerata con funzione dirigenziale elevata, benché facesse parte della direzione allargata. Titolo e organigramma da soli non decidono, determinante è la facoltà di prendere decisioni essenziali.",
+   "praxis": "Non ritenere troppo in fretta che i quadri siano esclusi dalla legge sul lavoro. In caso di dubbio registrare durata del lavoro e lavoro straordinario.",
+   "_src": "4d198527ec2e"
+  },
+  "BGE 116 II 69": {
+   "thema": "Durata del lavoro, vacanze ed esonero",
+   "titel": "Le regole del CCL sulle ore supplementari prevalgono",
+   "kern": "Se un contratto collettivo di lavoro disciplina l'indennità per le ore supplementari, datore di lavoro e lavoratore non possono validamente convenire qualcosa di più sfavorevole.",
+   "praxis": "Nelle aziende con CCL riprendere nei contratti e nei regolamenti le regole del CCL sulle ore supplementari invece di adottare soluzioni proprie.",
+   "_src": "cd708a7d8e41"
+  },
+  "BGE 123 III 84": {
+   "thema": "Durata del lavoro, vacanze ed esonero",
+   "titel": "Ridurre le ore supplementari solo con il consenso",
+   "kern": "Le ore supplementari possono essere compensate con tempo libero solo se datore di lavoro e lavoratore sono d'accordo, anche sul momento. Senza accordo vanno di principio pagate.",
+   "praxis": "Convenire per iscritto la compensazione delle ore supplementari, con il periodo. In caso di esonero ottenere espressamente il consenso alla compensazione.",
+   "_src": "63d63fa448f6"
+  },
+  "BGer 4A_381/2020": {
+   "thema": "Durata del lavoro, vacanze ed esonero",
+   "titel": "Vacanze e ore supplementari durante il termine di disdetta",
+   "kern": "Durante il termine di disdetta le ore supplementari possono di principio essere compensate con tempo libero solo con il consenso della lavoratrice. Durante un esonero le vacanze possono essere considerate godute solo in parte, perché l'esonero serve anche alla ricerca di un impiego.",
+   "praxis": "In caso di esonero stabilire espressamente se e in quale misura vacanze e ore supplementari sono considerate compensate, e ottenere il consenso per le ore supplementari.",
+   "_src": "3efaa449e6c2"
   }
  }
 }

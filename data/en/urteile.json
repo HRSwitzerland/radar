@@ -141,6 +141,158 @@
    "kern": "Art. 26 ArGV 3 does not prohibit all technical monitoring. A GPS system can be permissible if it is needed for other reasons, such as organisation or safety, and is used proportionately. Tracking outside working hours is a serious intrusion into privacy and amounts to spying.",
    "praxis": "Define the purpose of tracking, inform employees in advance, limit tracking to working hours and set out the rules in regulations.",
    "_src": "5766f22915a0"
+  },
+  "BGE 139 II 7": {
+   "thema": "Personality protection and monitoring",
+   "titel": "Spyware on a work computer",
+   "kern": "An employer secretly ran a monitoring program on an employee's computer to prove private use of the internet and email. This was unlawful monitoring of behaviour. The evidence obtained in this way could not be used, and the dismissal based on it was invalid.",
+   "praxis": "Regulate private use in regulations. If there is a suspicion, first carry out anonymised or pseudonymised analyses and inform employees, rather than monitoring secretly.",
+   "_src": "adc239a9c288"
+  },
+  "BGE 130 III 145": {
+   "thema": "Pay, bonuses and expenses",
+   "titel": "Equal pay: comparison with predecessor and successor",
+   "kern": "Pay discrimination can also be made credible by comparison with the predecessor or successor in the same position. The employer must then prove that the difference is objectively justified, for example by training, length of service, qualifications, experience, area of responsibility or performance (Art. 6 GEA).",
+   "praxis": "Justify and document pay decisions with objective criteria for every hire, including in succession arrangements.",
+   "seo": "Equal pay: comparison with predecessor",
+   "_src": "50c83a4ae396"
+  },
+  "BGE 124 III 249": {
+   "thema": "Working time, holidays and garden leave",
+   "titel": "Standby duty must be paid",
+   "kern": "Anyone waiting for work on the premises is working normal working time. Standby duty outside the premises must also be paid, but not necessarily at the same rate as actual work. If there is no agreement, the employer owes the customary compensation.",
+   "praxis": "Regulate on-call and standby duty clearly in the contract or regulations: availability, response time and amount of compensation.",
+   "_src": "351547ec505e"
+  },
+  "BGE 118 II 58": {
+   "thema": "Dismissal and protection against dismissal",
+   "titel": "Termination agreement instead of dismissal",
+   "kern": "The protection periods under Art. 336c CO only apply to dismissals by the employer, not to a termination agreement. However, because employees cannot waive mandatory entitlements (Art. 341 CO), a termination agreement is only valid if both sides make appropriate concessions.",
+   "praxis": "Do not use termination agreements as a way around protection periods. Agree genuine consideration, such as compensation or outplacement, and give the person time to think it over.",
+   "_src": "bf2a6cc7eb0f"
+  },
+  "BGE 123 III 176": {
+   "thema": "Mass redundancies",
+   "titel": "Consultation before the decision",
+   "kern": "In a mass redundancy, the employer must start consulting employees early enough for the consultation to be completed before it takes its final decision. Employees need enough time for investigations and proposals. The rules also apply in a liquidation under a composition agreement, and associations can bring proceedings.",
+   "praxis": "Start the consultation while the decision is still open, set an appropriate deadline and reply in writing to the workforce's proposals.",
+   "_src": "43eef0d0e4cf"
+  },
+  "BGE 136 III 513": {
+   "thema": "Dismissal and protection against dismissal",
+   "titel": "Retaliatory dismissal only where there is causation",
+   "kern": "A retaliatory dismissal under Art. 336 para. 1 let. d CO only exists if the claims asserted in good faith were the cause of the decision to dismiss. The duty of care requires appropriate protective measures, but not that the employer tolerate conflict-provoking behaviour indefinitely.",
+   "praxis": "Document reasons for dismissal carefully, especially if the person has made claims shortly beforehand. In conflicts, take measures first and record them.",
+   "_src": "adcb87383d9d"
+  },
+  "BGer 4A_396/2022": {
+   "thema": "Dismissal and protection against dismissal",
+   "titel": "Dismissal after the protection period despite continuing illness",
+   "kern": "Once the protection period has expired, notice may be given even during a continuing illness. If a conflict at work led to a mental illness, the dismissal is in principle not unfair. It is only unfair in exceptional cases, for example if the employer directly caused the illness.",
+   "praxis": "Before dismissing someone after a long illness, check whether the protection period has expired and whether the employer contributed to the illness, for example by failing to protect against bullying.",
+   "seo": "Dismissal after the protection period",
+   "_src": "db18c5039ed8"
+  },
+  "BGE 133 III 512": {
+   "thema": "Social partnership and CLAs",
+   "titel": "Dismissal of an elected employee representative",
+   "kern": "Art. 336 para. 2 let. b CO protects elected employee representatives against dismissals based on displeasure with their activities. Dismissal for economic reasons is permissible in principle if it is not connected with the representative activity. The employer must prove that there was justified cause.",
+   "praxis": "When dismissing members of the staff committee, document the objective, in particular economic, reason especially well.",
+   "_src": "802187e0c332"
+  },
+  "BGE 138 III 359": {
+   "thema": "Social partnership and CLAs",
+   "titel": "Employee representatives: economic reasons remain permissible",
+   "kern": "Despite criticism of its case law, the Federal Supreme Court held that an economic reason can constitute justified cause for dismissal even in the case of an elected employee representative.",
+   "praxis": "In restructurings, explain clearly why it is precisely the position of the employee representative that is affected.",
+   "seo": "Dismissal of employee representatives",
+   "_src": "3bd60b6a7d3d"
+  },
+  "BGer 4A_105/2018": {
+   "thema": "Summary dismissal",
+   "titel": "Summary dismissal for sexual harassment",
+   "kern": "The Federal Supreme Court upheld the summary dismissal of an employee for sexual harassment at work. Sexual harassment can justify summary dismissal.",
+   "praxis": "Investigate allegations quickly and fairly, protect the person affected and decide without delay once the investigation is complete.",
+   "seo": "Summary dismissal for harassment",
+   "_src": "3a3e0aa0cfff"
+  },
+  "BGE 120 II 124": {
+   "thema": "Protection periods, illness and pregnancy",
+   "titel": "Each illness has its own protection period",
+   "kern": "The protection period is calculated separately for each illness and each accident. An illness is regarded as new if it has no connection with an earlier illness. The protection periods for different illnesses are not added together into an overall annual allowance.",
+   "praxis": "Where absences are repeated, check separately for each illness whether a new protection period is running.",
+   "_src": "12ca31f6bc5b"
+  },
+  "BGE 143 III 21": {
+   "thema": "Protection periods, illness and pregnancy",
+   "titel": "Pregnancy begins with fertilisation",
+   "kern": "For dismissal protection under Art. 336c CO, pregnancy begins with the fertilisation of the egg. In the case decided, fertilisation took place shortly before midnight and thus before the notice was received, so the dismissal fell within the protection period. The position for artificial fertilisation was left open.",
+   "praxis": "If notice is given shortly before a pregnancy becomes known, expect that the dismissal may be void, even if the employee herself did not yet know.",
+   "_src": "b14ddffd800d"
+  },
+  "BGE 134 III 108": {
+   "thema": "Probation, deadlines and receipt",
+   "titel": "Unfair dismissal is possible during probation too",
+   "kern": "Protection against unfair dismissal under Art. 336 CO in principle also applies during probation. However, the purpose of probation must be taken into account: what would otherwise be unfair may be permissible during probation if it relates to the purpose of getting to know each other.",
+   "praxis": "Be able to give objective reasons for dismissals during probation too, especially where a sensitive motive such as illness or pregnancy is involved.",
+   "_src": "8d293eb927c9"
+  },
+  "BGE 148 III 126": {
+   "thema": "Probation, deadlines and receipt",
+   "titel": "Extension of probation due to illness",
+   "kern": "If a person is absent during probation because of illness, accident or compulsory service, the probation period is extended accordingly (Art. 335b para. 3 CO). The Federal Supreme Court has clarified that the extension is calculated according to the working days lost.",
+   "praxis": "Record absences during probation precisely and calculate the new end of probation before giving notice with the short probation notice period.",
+   "_src": "e672b5ffbd9a"
+  },
+  "BGE 134 III 354": {
+   "thema": "Probation, deadlines and receipt",
+   "titel": "Extended notice period: counting back from the end date",
+   "kern": "If the notice period is interrupted by a protection period, it is calculated backwards from the planned end of the employment relationship. The days of the notice period that have not run because of the protection period are added at the end, after which the end moves to the next end date.",
+   "praxis": "If an employee is ill during the notice period, determine the new leaving date using the counting-back method, for example with the notice period calculator.",
+   "seo": "Calculating an extended notice period",
+   "_src": "272ef4181df0"
+  },
+  "BGE 137 III 208": {
+   "thema": "Probation, deadlines and receipt",
+   "titel": "When notice has been received",
+   "kern": "Notice takes effect as soon as it reaches the recipient's sphere of control and she can, in the ordinary course of events, take note of it. Actual knowledge is not what matters.",
+   "praxis": "Deliver notice in a way that allows receipt to be proved, and allow enough time before the end of the month.",
+   "_src": "1c9e83126d43"
+  },
+  "BGE 129 III 171": {
+   "thema": "Working time, holidays and garden leave",
+   "titel": "Overtime for managerial staff",
+   "kern": "Managerial staff for whom no specific working time has been agreed are only exceptionally entitled to overtime compensation: if they are given additional tasks beyond their contract, or if the entire workforce works substantial overtime over a longer period.",
+   "praxis": "In management contracts, make clear whether set working hours apply and whether additional work is covered by the salary (in writing).",
+   "_src": "9e4cf4e93f5f"
+  },
+  "BGE 126 III 337": {
+   "thema": "Working time, holidays and garden leave",
+   "titel": "Who is a senior executive?",
+   "kern": "The concept of a senior executive, to whom the Employment Act does not apply, must be interpreted narrowly. The manager at an advertising agency was not regarded as a senior executive even though she belonged to the extended management board. Title and organisation chart alone are not decisive; what matters is the authority to take key decisions.",
+   "praxis": "Do not be quick to assume that managers are exempt from the Employment Act. If in doubt, record working time and excess hours.",
+   "_src": "4d198527ec2e"
+  },
+  "BGE 116 II 69": {
+   "thema": "Working time, holidays and garden leave",
+   "titel": "CLA rules on overtime take precedence",
+   "kern": "If a collective labour agreement regulates compensation for overtime, employer and employee cannot validly agree anything less favourable.",
+   "praxis": "In businesses covered by a CLA, adopt the CLA's overtime rules in contracts and regulations rather than creating your own solutions.",
+   "_src": "cd708a7d8e41"
+  },
+  "BGE 123 III 84": {
+   "thema": "Working time, holidays and garden leave",
+   "titel": "Reducing overtime only with consent",
+   "kern": "Overtime may only be compensated with time off if employer and employee agree on this, including on the timing. Without agreement, it must in principle be paid out.",
+   "praxis": "Agree compensation of overtime in writing, including the period. During garden leave, expressly obtain consent to compensation.",
+   "_src": "63d63fa448f6"
+  },
+  "BGer 4A_381/2020": {
+   "thema": "Working time, holidays and garden leave",
+   "titel": "Holidays and overtime during the notice period",
+   "kern": "During the notice period, overtime can in principle only be compensated with time off with the employee's consent. During garden leave, holiday may only partly be treated as taken, because garden leave also serves the job search.",
+   "praxis": "For garden leave, state expressly whether and to what extent holiday and overtime are deemed compensated, and obtain consent for the overtime.",
+   "_src": "3efaa449e6c2"
   }
  }
 }
