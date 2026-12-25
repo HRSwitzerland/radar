@@ -1061,15 +1061,19 @@
    "sections": [
     {
      "h": "The main protection periods",
-     "p": "Where an employee is unable to work through no fault of their own because of illness or accident, a protection period of 30 days applies in the first year of service, 90 days from the second up to and including the fifth year of service and 180 days from the sixth year of service. During pregnancy and in the 16 weeks after childbirth, dismissal by the employer is excluded. People doing compulsory military, civil protection or civilian service are also protected: during the service and, if it lasts more than eleven days, for an additional four weeks before and after."
+     "p": "Where an employee is unable to work through no fault of their own because of illness or accident, a protection period of 30 days applies in the first year of service, 90 days from the second up to and including the fifth year of service and 180 days from the sixth year of service; partial incapacity for work is also sufficient. During pregnancy and in the 16 weeks after childbirth, dismissal by the employer is excluded. People doing compulsory military, civil protection or civilian service are also protected: during the service and, if it lasts more than eleven days, for an additional four weeks before and after. Further protection periods apply until the end of an extended maternity leave where the newborn is in hospital, for as long as the entitlement to care leave for a seriously ill or injured child exists (at most six months), since 2024 during the leave of the surviving parent if the mother or father dies shortly after the birth, and during authorised participation in an aid mission abroad (Art. 336c para. 1 CO)."
     },
     {
      "h": "Notice during or before the protection period",
      "p": "Notice given by the employer during a protection period is void and must be repeated after it has expired. If notice was given beforehand and the protection period begins during the notice period, the notice period is interrupted and only continues after the end of the protection period. If a particular end date applies, such as the end of a month, the end moves to the next such date."
     },
     {
+     "h": "What the case law clarifies",
+     "p": "A new illness or a new accident unrelated to an earlier incapacity for work triggers a new protection period; relapses and deteriorations do not (FSC 4A_549/2024). The burden of proving that the conditions are unrelated lies with the employee; however, an employer that calls in a medical examiner of its choice must also accept that doctor's assessment when it goes against the employer (FSC 4A_236/2026). If the incapacity for work relates purely to the workplace, for example because of a conflict, and does not prevent the person from working for another employer, the protection period does not apply according to the case law (FSC 1C_595/2023, federal staff law referring to Art. 336c CO); as a rule, the employer must prove this by means of a medical examiner. Whether notice falls within a protection period depends on when it is received, not on the date on the letter. A cantonal judgment held that relying on a three-day incapacity for work after a routine procedure was an abuse of rights (AppGer BS ZB.2026.6); an appeal is pending before the Federal Supreme Court, so it should not be relied upon."
+    },
+    {
      "h": "What HR should look out for",
-     "p": "Before any dismissal, it is worth checking current absences, medical certificates and known pregnancies. Several illnesses with different causes can each trigger their own protection period. Protection periods do not apply to resignations by employees or to summary dismissals for good cause, although strict requirements of their own apply there."
+     "p": "Before any dismissal, it is worth checking current absences, medical certificates and known pregnancies. Make sure you can prove receipt of the notice, especially shortly before the end of a month. If you have doubts about a medical certificate, you can order an examination by a medical examiner of your choice; you may not, however, demand the diagnosis. Protection periods do not apply to resignations by employees, to termination agreements concluded by mutual consent or to summary dismissals for good cause, although strict requirements of their own apply there. If notice is given despite an alleged workplace-related incapacity, a precautionary second notice after the hypothetical protection period has expired is a common way of limiting the risk."
     }
    ],
    "faq": [
@@ -1084,9 +1088,21 @@
     {
      "q": "What happens to notice given during the protection period?",
      "a": "It is void, i.e. has no effect. The employer must give notice again after the protection period has ended."
+    },
+    {
+     "q": "Does every new illness trigger a new protection period?",
+     "a": "Yes, if it is unrelated to the earlier incapacity for work. Relapses and deteriorations of the same illness do not trigger a new protection period. The employee must prove that the conditions are unrelated (FSC 4A_549/2024, 4A_236/2026)."
+    },
+    {
+     "q": "Does the protection period also apply to a workplace-related incapacity for work?",
+     "a": "According to the case law, not if the impairment is so limited that it does not prevent employment with another employer. If the illness affects the person's whole life, for example in the case of burnout, the protection period applies. A medical examiner should provide the evidence."
+    },
+    {
+     "q": "Does the protection period also apply to a termination agreement?",
+     "a": "No. Art. 336c CO only protects against ordinary notice given by the employer. A termination agreement concluded during an illness is, however, only valid if both sides make concessions and the person understands its content."
     }
    ],
-   "_src": "94c2bd593653"
+   "_src": "34418dff726e"
   },
   "fristlose-kuendigung": {
    "title": "Summary dismissal: good cause, reaction time and consequences",
@@ -1100,11 +1116,15 @@
     },
     {
      "h": "Act quickly",
-     "p": "Anyone wishing to dismiss summarily must react quickly. According to Federal Supreme Court case law, there is only a short period for reflection, usually a few working days, to establish the facts and decide. If the employer waits too long, this is taken as a sign that continuing the relationship is in fact reasonable."
+     "p": "Anyone wishing to dismiss summarily must react quickly. According to Federal Supreme Court case law, there is generally only a period for reflection of two to three working days. More time is permitted where the facts must first be established, for example by hearing the person concerned, or where a body such as the board of directors has to decide; the employer must then proceed without delay. If the employer waits too long, this is taken as a sign that continuing the relationship is in fact reasonable. A proven approach: release the person from work immediately, record the facts and witnesses, grant the right to be heard and decide as soon as the investigation is complete."
+    },
+    {
+     "h": "What the company knows and what may be added later",
+     "p": "What responsible managers know and tolerate is attributed to the company: conduct that management has tolerated can hardly justify a summary dismissal later (FSC 4A_56/2026). Reasons may only be added later in court proceedings if they already existed before the dismissal and the employer neither knew nor could have known of them at the time. So clarify before deciding who knew what internally, and state all known reasons. Recent judgments also show how much weight is given to length of service, history and the behaviour of supervisors: a single outburst by a long-serving employee was not enough (FSC 4A_444/2026), nor were several minor failings despite earlier warnings (FSC 4A_448/2025)."
     },
     {
      "h": "Consequences of an unjustified summary dismissal",
-     "p": "Even an unjustified summary dismissal ends the employment relationship immediately. However, the employer owes the salary that the person would have earned until the end of the ordinary notice period, less what they earn elsewhere or save. In addition, the court can award compensation of up to six months' salary (Art. 337c CO)."
+     "p": "Even an unjustified summary dismissal ends the employment relationship immediately. However, the employer owes the salary that the person would have earned until the end of the ordinary notice period, less what they earn elsewhere, intentionally fail to earn or save. In addition, the court can award compensation of up to six months' salary (Art. 337c CO); how the company behaves during the separation influences the amount. Conversely, an employee who leaves without good cause owes the employer compensation of a quarter of a month's salary and possibly further damages (Art. 337d CO). If in doubt, ordinary notice with garden leave is usually the cheaper route: it costs the salary for the notice period, but avoids compensation under Art. 337c para. 3 CO."
     }
    ],
    "faq": [
@@ -1114,14 +1134,22 @@
     },
     {
      "q": "How quickly must the employer dismiss summarily?",
-     "a": "Very soon after learning of the reason. The courts usually allow only a few working days for reflection; a little more time may be permitted for investigations."
+     "a": "Very soon after learning of the reason. The courts generally allow two to three working days for reflection; a little more time may be permitted for necessary investigations or decisions by a body such as the board."
     },
     {
      "q": "What does an unjustified summary dismissal cost?",
      "a": "Pay in lieu until the end of the ordinary notice period, plus compensation of up to six months' salary (Art. 337c CO)."
+    },
+    {
+     "q": "Can I add further reasons after a summary dismissal?",
+     "a": "Only reasons that already existed before the dismissal and that you neither knew nor could have known of at the time. What was known or only happened after the dismissal does not count (FSC 4A_56/2026)."
+    },
+    {
+     "q": "Do the protection periods also apply to a summary dismissal?",
+     "a": "No. The protection periods under Art. 336c CO only concern ordinary notice. Summary dismissal for good cause is possible even during an illness, but it is examined particularly closely if it follows shortly after a medical certificate."
     }
    ],
-   "_src": "b0508719bd9e"
+   "_src": "79901e34c0fa"
   },
   "massenentlassung": {
    "title": "Mass redundancies: thresholds, consultation and social plan",
@@ -5143,6 +5171,105 @@
     }
    ],
    "_src": "796c05bf2fac"
+  },
+  "arbeitszeit-ruhezeit": {
+   "title": "Working time and rest periods: maximum hours, breaks, night and Sunday work, on-call duty",
+   "short": "Working time and rest periods",
+   "seo_title": "Working time in Switzerland: rest, night work, on-call",
+   "description": "Maximum hours, overtime, breaks, rest, night and Sunday work and on-call duty under the Employment Act: what employers may plan and what applies.",
+   "intro": "The Employment Act (ArG) determines how long and when employees may work and how much rest they are entitled to. The rules are public law: the labour inspectorates monitor them, and they cannot be excluded by contract. Within this framework, however, employers have considerable room for manoeuvre in planning, for example with evening work, shift models, on-call duty or compensating overtime with time off. This page summarises the most important values and obligations from the employer's point of view.",
+   "sections": [
+    {
+     "h": "Who the Employment Act applies to",
+     "p": "The rules on working and rest time apply to most private businesses in industry, trade, commerce and services. Exceptions include public administrations, agriculture, private households and senior executives with far-reaching decision-making powers (Arts. 2 and 3 ArG); this exception is interpreted narrowly, and a title or a high salary is not enough. For individual industries and types of business such as hospitals, hospitality or bakeries, Ordinance 2 (ArGV 2) contains special provisions, and stricter rules apply to young people. Independently of the Employment Act, the duty of care under Art. 328 CO remains, which prohibits excessive workloads for managers too."
+    },
+    {
+     "h": "Maximum working hours and statutory overtime",
+     "p": "The maximum weekly working time is 45 hours for employees in industrial businesses, for office staff, technical and other salaried employees and for sales staff in large retail businesses, and 50 hours for all others (Art. 9 ArG). Anyone working beyond this performs statutory overtime (Überzeit). It is only permitted exceptionally, for example because of urgent work, an exceptional volume of work, stocktaking and year-end closing or operational disruptions, and may not exceed two hours a day or 170 hours (45-hour week) or 140 hours (50-hour week) per calendar year (Art. 12 ArG). The wage supplement is at least 25 per cent; for office staff, technical and other salaried employees and sales staff in large businesses, only from the 61st hour of statutory overtime in the year. If the statutory overtime is compensated, with the person's consent and within a reasonable period, by time off of the same length, no supplement is due (Art. 13 ArG). This must be distinguished from contractual overtime (Überstunden) under Art. 321c CO, i.e. work beyond the contractual hours but below the statutory maximum: it can be settled contractually by written agreement, whereas statutory overtime under the Employment Act cannot."
+    },
+    {
+     "h": "Day and evening work, breaks and rest periods",
+     "p": "Day work runs from 6 am to 8 pm, evening work from 8 pm to 11 pm; neither requires a permit. The employer may introduce evening work after consulting the employee representatives or, where there are none, the employees concerned. With the consent of the representatives or of the majority of those concerned, the company's working window can be moved within 5 am and midnight, but it may not exceed 17 hours. For each individual, work including breaks and statutory overtime must fall within 14 hours (Art. 10 ArG). Breaks are at least 15 minutes for more than five and a half hours of work, 30 minutes for more than seven hours and one hour for more than nine hours; if employees may not leave their workplace, breaks count as working time (Art. 15 ArG). The daily rest period is at least eleven consecutive hours; for adults it may be reduced to eight hours once a week, provided that an average of eleven hours is observed over two weeks (Art. 15a ArG). Working hours must generally be announced two weeks in advance (Art. 69 ArGV 1)."
+    },
+    {
+     "h": "Night work",
+     "p": "Work between 11 pm and 6 am is prohibited in principle and requires a permit (Arts. 16 and 17 ArG). Permanent or regularly recurring night work is authorised by SECO if it is indispensable for technical or economic reasons; temporary night work is authorised by the canton where an urgent need is demonstrated. For certain types of business, night work is permitted without a permit under ArGV 2. In all cases, the person's consent is required (Art. 17 para. 6 ArG). For temporary night work, a wage supplement of at least 25 per cent is due. For permanent or regular night work, there is instead a time credit of 10 per cent of the night working time, to be granted as compensatory rest within one year; it does not apply, among other things, if the average shift length including breaks does not exceed seven hours or for a four-night week (Art. 17b ArG). Anyone who works nights for a longer period is entitled to a medical examination and advice (Art. 17c ArG)."
+    },
+    {
+     "h": "Sunday work and public holidays",
+     "p": "Work is prohibited in principle from 11 pm on Saturday to 11 pm on Sunday (Art. 18 ArG). Exceptions require a permit or an exemption under ArGV 2 and the person's consent. For temporary Sunday work, a wage supplement of 50 per cent is due (Art. 19 ArG). Sunday work of up to five hours must be compensated with time off; if it lasts longer, a compensatory rest day of at least 24 consecutive hours must be granted on a working day in the preceding or following week, and at least one full Sunday must be free within two weeks (Art. 20 ArG). 1 August is treated as a Sunday, and the cantons may treat up to eight further public holidays as Sundays (Art. 20a ArG). In retail, the cantons may still release a maximum of four Sundays a year for trading without a permit; an extension to twelve Sundays finally failed in Parliament in December 2026."
+    },
+    {
+     "h": "On-call duty",
+     "p": "During on-call duty, employees are available, in addition to their normal work, for call-outs to deal with faults, emergencies or inspection rounds (Art. 14 ArGV 1). A person may be on call on a maximum of seven days within four weeks; this must be followed by two weeks without on-call duty. Exceptionally, up to 14 days in four weeks are permitted if, because of its size and structure, the business does not have enough staff and there are no more than five call-outs per month on average over the year. Short-notice changes may only be made for employees with family responsibilities with their consent. On-call duty on the premises counts fully as working time; on-call duty away from the premises only counts to the extent that work is actually done, including travel time (Art. 15 ArGV 1). In judgment 1C_505/2025, the Federal Supreme Court confirmed in 2026 that where response times are very short in accommodation provided by the employer, the entire time counts as working time; what matters is how freely the person can use their time. Special rules apply to hospitals and clinics (Art. 8a ArGV 2). Mere availability must also be paid, but according to the case law the rate may be lower than normal pay (BGE 124 III 249); set it out in the contract or regulations."
+    },
+    {
+     "h": "Room for manoeuvre and political developments",
+     "p": "Employers can make active use of the rules: plan evening work until 11 pm without a permit, move the company's working window with the consent of the workforce, compensate statutory overtime with time off instead of a supplement by agreement, and agree simplified time recording for employees with a lot of autonomy over their working time. Documentation remains important, because without time recording neither statutory overtime nor rest periods can be proven. Politically, a relaxation for working from home is under way: with parliamentary initiative 16.484, the National Council and the Council of States want to extend the daily window from 14 to 17 hours and reduce the rest period to nine hours for adults who have agreed to telework and have a high degree of autonomy over their working time. The Council of States approved this on 15 December 2026, but differences remain on Sunday work without a permit and on the right to be unreachable. Nothing is in force yet; for the time being, the current rules apply."
+    }
+   ],
+   "checklist": [
+    {
+     "h": "Planning working hours in a legally sound way",
+     "items": [
+      {
+       "t": "Clarify the scope",
+       "d": "Is the business subject to the Employment Act, do special provisions under ArGV 2 apply, who is a senior executive?"
+      },
+      {
+       "t": "Determine the maximum working time",
+       "d": "Set 45 or 50 hours per week for each staff category and monitor statutory overtime per person and year."
+      },
+      {
+       "t": "Announce rotas in good time",
+       "d": "Generally two weeks in advance; plan breaks, the 14-hour window and eleven hours of rest."
+      },
+      {
+       "t": "Check permits",
+       "d": "For night and Sunday work, clarify the permit or exemption under ArGV 2 and record employees' consent in writing."
+      },
+      {
+       "t": "Regulate supplements and compensation",
+       "d": "Reflect supplements for statutory overtime, night and Sunday work, time credits and compensatory rest correctly in the payroll system."
+      },
+      {
+       "t": "Organise on-call duty",
+       "d": "No more than seven days in four weeks per person; set the response time and on-call pay in the regulations."
+      },
+      {
+       "t": "Ensure time recording",
+       "d": "Record working time in full or in simplified form and keep the records for at least five years."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the maximum number of hours per week you may work in Switzerland?",
+     "a": "45 hours for industry, office staff, technical and other salaried employees and sales staff in large retail businesses, 50 hours for all others (Art. 9 ArG). Beyond that, statutory overtime is only permitted exceptionally and to a limited extent: no more than two hours a day and 170 or 140 hours a year."
+    },
+    {
+     "q": "How long must the rest period between two working days be?",
+     "a": "At least eleven consecutive hours. For adults it may be reduced to eight hours once a week, provided an average of eleven hours is observed over two weeks (Art. 15a ArG)."
+    },
+    {
+     "q": "Does work until 11 pm require a permit?",
+     "a": "No. Evening work from 8 pm to 11 pm does not require a permit; the employer must first consult the employee representatives or the employees concerned. However, an individual's work including breaks and statutory overtime must fall within 14 hours."
+    },
+    {
+     "q": "What supplement applies to night and Sunday work?",
+     "a": "For temporary night work, a wage supplement of at least 25 per cent; for permanent or regular night work, a time credit of 10 per cent. For temporary Sunday work, a wage supplement of 50 per cent, plus compensatory rest under Art. 20 ArG."
+    },
+    {
+     "q": "Does on-call duty at home count as working time?",
+     "a": "Only the actual call-outs and travel time (Art. 15 para. 2 ArGV 1). However, if the person has to respond so quickly that they are in effect tied to one place, the entire on-call time may count as working time. Mere availability must still be paid; a lower rate is permitted."
+    },
+    {
+     "q": "May I require employees to work at night or on Sundays against their will?",
+     "a": "No. Night and Sunday work require the person's consent in addition to the permit or exemption (Art. 17 para. 6 and Art. 19 para. 5 ArG). So clarify in the employment contract whether shift, night or Sunday work is part of the job."
+    }
+   ],
+   "_src": "5e310eb8ec87"
   }
  }
 }

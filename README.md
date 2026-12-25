@@ -159,7 +159,7 @@ Ziel: mehr Besucher aus Google, Google News und Discover. Ausführlich im Projek
   - [x] Kündigung älterer Mitarbeitender (erhöhte Fürsorgepflicht, BGer-Praxis) – erledigt am 04.12.2026: `kuendigung-aeltere-mitarbeitende`
   - [x] Krankentaggeldversicherung aus Arbeitgebersicht – erledigt am 11.12.2026: `krankentaggeldversicherung`
   - [x] Mobbing und sexuelle Belästigung: Pflichten des Arbeitgebers – erledigt am 18.12.2026: `mobbing-sexuelle-belaestigung`
-  - [ ] Arbeitszeit, Ruhezeit, Nacht- und Sonntagsarbeit, Pikettdienst
+  - [x] Arbeitszeit, Ruhezeit, Nacht- und Sonntagsarbeit, Pikettdienst – erledigt am 25.12.2026: `arbeitszeit-ruhezeit`
   - [ ] Bewerbungsgespräch: erlaubte Fragen und Referenzauskunft
   - [ ] Personaldossier und Aufbewahrungsfristen
   - [ ] Arbeitsbewilligungen (L, B, G) aus Arbeitgebersicht

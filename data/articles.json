@@ -21,6 +21,115 @@
   "updated": "2026-12-25",
   "articles": [
     {
+      "id": "kartellrecht-vertriebsvertraege-kmu-revision-kartellgesetz-2027",
+      "published": "2026-12-25",
+      "type": "hintergrund",
+      "category": "legal",
+      "tags": [
+        "Kartellrecht",
+        "WEKO",
+        "Vertriebsverträge",
+        "Wettbewerb",
+        "Compliance"
+      ],
+      "title": "Kartellrecht und Vertriebsverträge: Was KMU vor der Revision 2027 prüfen sollten",
+      "seo_title": "Kartellrecht Vertriebsverträge: Was KMU 2027 prüfen",
+      "teaser": "Das revidierte Kartellgesetz kommt voraussichtlich 2027 und korrigiert die strenge Gaba-Praxis. Ein Freipass für Preisbindung und Gebietsschutz ist es nicht. Wo Hersteller, Importeure und Händler Spielraum haben und wo Bussen von bis zu 10 Prozent des Schweizer Umsatzes drohen.",
+      "summary": "Das Parlament hat die Teilrevision des Kartellgesetzes am 19. Dezember 2025 verabschiedet; das Inkrafttreten legt der Bundesrat fest, erwartet wird 2027. Neu wird die Erheblichkeit einer Wettbewerbsbeschränkung im Einzelfall mit qualitativen und quantitativen Elementen geprüft, was die strenge Gaba-Rechtsprechung relativiert. Mindest- und Festpreise sowie absoluter Gebietsschutz in Vertriebsverträgen bleiben aber vermutungsweise unzulässig und sanktionierbar. Wer Verträge, Preiskommunikation und Online-Regeln jetzt prüft und ein dokumentiertes Compliance-Programm aufbaut, nutzt die neuen Entlastungen und senkt das Bussenrisiko.",
+      "sections": [
+        {
+          "h": "Ausgangslage: Die Revision kommt, das Datum fehlt noch",
+          "p": "Am 19. Dezember 2025 haben National- und Ständerat die Teilrevision des Kartellgesetzes (KG) in der Schlussabstimmung angenommen. Der Bundesrat hat am 27. Mai 2026 die Vernehmlassung zu drei total revidierten Verordnungen eröffnet (Zusammenschluss-, Sanktions- sowie Gebühren- und Entschädigungsverordnung), die bis 17. September 2026 lief. Laut SECO sollen Gesetz und Verordnungen voraussichtlich 2027 in Kraft treten; ein Datum hat der Bundesrat bis heute nicht beschlossen. Über die strengere Fusionskontrolle haben wir bereits berichtet. Dieser Beitrag konzentriert sich auf das, was im Alltag von KMU häufiger vorkommt: Vertriebs-, Händler- und Lizenzverträge, Preisempfehlungen und Online-Verkauf. Gerade hier gab es in den letzten Jahren die heikelsten Verfahren, und gerade hier bringt die Revision spürbare, aber begrenzte Erleichterungen."
+        },
+        {
+          "h": "Rechtslage: Was Art. 5 KG im Vertrieb verbietet",
+          "p": "Als Wettbewerbsabrede gilt nicht nur ein unterschriebener Vertrag, sondern auch eine nicht erzwingbare Absprache oder ein aufeinander abgestimmtes Verhalten, und zwar auch zwischen Unternehmen verschiedener Marktstufen, etwa Hersteller und Händler (Art. 4 Abs. 1 KG). Für Vertriebsverträge enthält Art. 5 Abs. 4 KG zwei Vermutungen: Abreden über Mindest- oder Festpreise für den Wiederverkauf und Abreden, die einem Vertriebspartner ein Gebiet so zuweisen, dass Verkäufe von gebietsfremden Vertriebspartnern ausgeschlossen werden (absoluter Gebietsschutz), beseitigen vermutungsweise den wirksamen Wettbewerb. Diese Vermutung lässt sich widerlegen, etwa mit dem Nachweis von genügend Wettbewerb unter den Händlern derselben Marke oder zwischen Marken. Danach ist aber weiter zu prüfen, ob die Abrede den Wettbewerb erheblich beeinträchtigt und sich nicht durch Effizienzgründe rechtfertigen lässt (Art. 5 Abs. 1 und 2 KG). Für Abreden dieser Typen kann die Wettbewerbskommission (WEKO) direkt eine Sanktion von bis zu 10 Prozent des in den letzten drei Geschäftsjahren in der Schweiz erzielten Umsatzes verhängen (Art. 49a Abs. 1 KG). Wie die WEKO vertikale Abreden beurteilt, steht in ihrer Vertikalbekanntmachung vom 12. Dezember 2022, die seit 1. Januar 2023 gilt; sie bindet die Gerichte nicht, ist für die Praxis aber der wichtigste Massstab."
+        },
+        {
+          "h": "Rechtsprechung: Gaba und die Folgen",
+          "p": "Mit BGE 143 II 297 (Gaba, Urteil vom 28. Juni 2016) hat das Bundesgericht entschieden, dass Abreden nach Art. 5 Abs. 3 und 4 KG grundsätzlich schon aufgrund ihres Gegenstands erheblich sind; Marktanteile und konkrete Auswirkungen mussten nicht mehr nachgewiesen werden, es genügte, dass die Abrede den Wettbewerb potenziell beeinträchtigen kann. Im Fall ging es um eine vertikale Vertriebsabrede mit absolutem Gebietsschutz, mit der Lieferungen von Zahnpasta aus Österreich in die Schweiz verhindert werden sollten; eine Rechtfertigung durch Effizienzgründe gelang nicht, die Sanktion wurde bestätigt. Mit BGE 144 II 246 (2018) hat das Gericht nachgedoppelt: Eine einseitige Mindestpreisvorgabe des Herstellers, die die Händler stillschweigend befolgten, war eine Abrede. Die Vermutung der Wettbewerbsbeseitigung war zwar widerlegt, weil die Preisbandbreite noch Wettbewerb unter den Händlern zuliess; die Abrede blieb wegen ihrer qualitativen Schwere trotzdem unzulässig. Diese Praxis machte Preisvorgaben und Exportverbote zu einem der grössten Bussenrisiken für Hersteller, Importeure und Generalvertreter in der Schweiz."
+        },
+        {
+          "h": "Was die Revision ändert und was bleibt",
+          "p": "Der neue Art. 5 Abs. 1bis KG verlangt, dass die Erheblichkeit einer Wettbewerbsbeeinträchtigung einzelfallweise in einer Gesamtbeurteilung geprüft wird, unter Berücksichtigung qualitativer und quantitativer Elemente wie Marktanteile und Marktzutrittsschranken. Damit setzt das Parlament eine Motion um, die die Gaba-Praxis korrigieren wollte; nach Einschätzung mehrerer Anwaltskanzleien gilt die Gesamtbeurteilung auch für die vermuteten Abreden nach Abs. 3 und 4. Bei Abreden unter Konkurrenten wird der direkt sanktionierbare Preisbereich eingeschränkt: Erfasst sind noch Mindest-, Fest- und nachfrageseitige Höchstpreise (Art. 5 Abs. 3 lit. a KG), was etwa Bruttopreislisten mit Rabattwettbewerb entlastet. Arbeitsgemeinschaften, die wirksamen Wettbewerb erst ermöglichen oder stärken, gelten nicht als Abrede (Art. 4 Abs. 1bis KG). Bei der Sanktion können neu angemessene Vorkehrungen zur Vermeidung von Verstössen mindernd berücksichtigt werden, ebenso freiwillige Leistungen an Geschädigte (Art. 49a KG); die Kriterien legt der Bundesrat in der Sanktionsverordnung fest. Wer ein Verhalten vor der Umsetzung meldet, ist neu nur noch belastet, wenn die WEKO innert zwei statt fünf Monaten eine Untersuchung eröffnet und das Unternehmen danach am Verhalten festhält. Auf der anderen Seite wird das Kartellzivilrecht gestärkt: Die Verjährung von Forderungen aus unzulässigen Wettbewerbsbeschränkungen beginnt während einer WEKO-Untersuchung nicht oder steht still (Art. 12a KG). Unverändert bleibt der Wortlaut von Art. 5 Abs. 4 KG: Mindest- und Festpreise sowie absoluter Gebietsschutz bleiben vermutungsweise unzulässig und sanktionierbar. Die Revision ist deshalb eine Erleichterung im Nachweis, kein Freipass für Preisbindung."
+        },
+        {
+          "h": "Spielräume: Was in Vertriebsverträgen zulässig bleibt",
+          "p": "Für Hersteller und Lieferanten bleibt viel Gestaltungsfreiheit, wenn die Grenzen sauber gezogen sind. Unverbindliche Preisempfehlungen sind zulässig, solange sie nicht mit Druck, Rabattentzug oder Anreizen durchgesetzt werden; als Empfehlung getarnte Preisbindung erfasst Art. 5 Abs. 4 KG dagegen ebenfalls. Vorgaben zu Höchstpreisen fallen nicht unter die gesetzliche Vermutung, die nur Mindest- und Festpreise nennt; sie sind im Einzelfall zu beurteilen und dürfen nicht faktisch als Festpreis wirken. Exklusivgebiete sind möglich: Nach der Praxis der WEKO darf ein Lieferant seinen Händlern untersagen, aktiv in Gebiete oder Kundengruppen zu verkaufen, die er sich selbst oder einem anderen Händler vorbehalten hat, solange passive Verkäufe an Kunden, die sich von sich aus melden, möglich bleiben. Qualitative Anforderungen an den Online-Auftritt und selektive Vertriebssysteme mit objektiven Kriterien sind zulässig; wer aber die wirksame Nutzung des Internets zum Verkauf verhindert, begeht nach der Vertikalbekanntmachung eine qualitativ schwerwiegende Beschränkung. Wettbewerbsverbote für Händler sind bis fünf Jahre und nachvertraglich in der Regel bis ein Jahr unproblematisch. Bei kleineren Marktanteilen hilft die Vertikalbekanntmachung zusätzlich: Liegt der Anteil keiner Partei über 15 Prozent, gilt eine Abrede, die nicht zu den schweren Beschränkungen gehört, in der Regel als nicht erheblich, und bis 30 Prozent ist sie in der Regel aus Effizienzgründen gerechtfertigt. Umgekehrt haben Schweizer Händler ein Instrument zur Hand: Wer von einem Lieferanten so abhängig ist, dass es keine zumutbaren Ausweichmöglichkeiten gibt, kann sich seit 2022 auf die relative Marktmacht berufen (Art. 4 Abs. 2bis KG), etwa um zu den im Ausland üblichen Bedingungen beliefert zu werden. Eine Sonderregel gilt für Buchungsplattformen: Paritätsklauseln gegenüber Hotels sind seit Dezember 2022 unlauter (Art. 8a UWG)."
+        },
+        {
+          "h": "Typische Fehler in der Praxis",
+          "p": "Die meisten Verstösse stehen nicht im Vertrag, sondern in E-Mails, Aussendienstberichten und Händlerkonditionen. Häufig ist die Kombination aus einer unverbindlichen Preisempfehlung und einem Preismonitoring, bei dem Händler, die darunter verkaufen, angerufen, gemahnt oder schlechter beliefert werden. Ebenso riskant sind Klauseln, die ausländischen Händlern Lieferungen in die Schweiz untersagen, oder Rabattsysteme, die Parallelimporte faktisch unattraktiv machen; hier ist das Schweizer Recht strenger als die Praxis in der EU, weshalb übernommene Konzernvorlagen aus der EU nicht ungeprüft passen. Verbreitet sind auch pauschale Online-Verbote oder das Verbot, über Marktplätze zu verkaufen, ohne qualitative Begründung. Ein weiterer Klassiker sind alte Händlerverträge aus der Zeit vor 2023, die nie an die neue Vertikalbekanntmachung angepasst wurden. Und schliesslich unterschätzen viele Unternehmen, dass auch ein mündliches Gentlemen's Agreement oder eine stillschweigend befolgte Vorgabe als Abrede zählt."
+        },
+        {
+          "h": "Vorgehen in sechs Schritten",
+          "p": "1. Erstelle ein Inventar aller Vertriebs-, Händler-, Lizenz- und Agenturverträge sowie der Konditionenblätter und Rabattsysteme. 2. Markiere rot, was nach Art. 5 Abs. 4 KG vermutet unzulässig ist: Mindest- oder Festpreise, Export- oder Lieferverbote in die Schweiz, Verbote passiver Verkäufe und Online-Verbote. 3. Schätze für die wichtigsten Produkte die Marktanteile, denn unter 15 beziehungsweise 30 Prozent hilft die Vertikalbekanntmachung, und nach der Revision zählen quantitative Elemente auch bei schweren Abreden. 4. Schule Verkauf, Aussendienst und Geschäftsleitung: keine Preisvorgaben per Telefon, keine Sanktionen gegen Händler wegen ihrer Verkaufspreise, keine Absprachen mit Konkurrenten an Branchenanlässen. 5. Baue ein dokumentiertes Compliance-Programm auf, das zu Grösse und Branche passt; nach dem revidierten Art. 49a KG kann es die Sanktion mindern, die genauen Kriterien kommen mit der Sanktionsverordnung. 6. Nutze bei Unsicherheit das Meldeverfahren vor der Umsetzung oder eine Beratung, und verfolge den Entscheid des Bundesrats über das Inkrafttreten, damit Verträge und Weisungen rechtzeitig angepasst sind."
+        }
+      ],
+      "takeaways": [
+        "Prüfe Händler- und Lizenzverträge sowie Konditionen jetzt auf Mindest- oder Festpreise, Exportverbote in die Schweiz und Verbote passiver oder Online-Verkäufe: Diese bleiben auch nach der Revision vermutungsweise unzulässig und mit bis zu 10 Prozent des Schweizer Umsatzes der letzten drei Jahre sanktionierbar.",
+        "Nutze die erlaubten Spielräume aktiv: unverbindliche Preisempfehlungen ohne Druck, Exklusivgebiete mit Verbot aktiver Verkäufe, qualitative Online-Vorgaben, selektiver Vertrieb und Wettbewerbsverbote bis fünf Jahre.",
+        "Übernimm EU-Konzernvorlagen nicht ungeprüft: Beim Schutz gegen Parallelimporte ist die Schweizer Praxis seit Gaba strenger.",
+        "Dokumentiere ein Compliance-Programm mit Schulungen und Kontrollen; nach dem revidierten Art. 49a KG kann es eine Sanktion mindern, die Kriterien legt der Bundesrat noch fest.",
+        "Rechne bei der Planung mit 2027, aber nicht mit einem bestimmten Datum: Das Inkrafttreten hat der Bundesrat noch nicht beschlossen, bis dahin gilt das bisherige Recht mit der Gaba-Praxis."
+      ],
+      "refs": [
+        "Art. 4 Abs. 1 und 2bis KG",
+        "Art. 5 KG",
+        "Art. 49a KG",
+        "Art. 4 Abs. 1bis, Art. 5 Abs. 1bis und Art. 12a KG (Änderung vom 19. Dezember 2025, noch nicht in Kraft)",
+        "Art. 8a UWG",
+        "BGE 143 II 297",
+        "BGE 144 II 246",
+        "Vertikalbekanntmachung der WEKO vom 12. Dezember 2022"
+      ],
+      "see_also": [
+        "kartellgesetz-revision-2027"
+      ],
+      "sources": [
+        {
+          "label": "SECO: Wettbewerbsrecht – Stand der KG-Revision",
+          "url": "https://www.seco.admin.ch/de/wettbewerbsrecht"
+        },
+        {
+          "label": "Parlament: Schlussabstimmungstext Kartellgesetz, Änderung vom 19. Dezember 2025 (23.047)",
+          "url": "https://www.parlament.ch/centers/eparl/curia/2023/20230047/Schlussabstimmungstext%201%20SN%20D.pdf"
+        },
+        {
+          "label": "Bundesrat: Vernehmlassung zur Revision der KG-Verordnungen, 27.05.2026",
+          "url": "https://www.admin.ch/de/newnsb/TO8Va1gKIBcynMpwqrF2L"
+        },
+        {
+          "label": "Fedlex: Kartellgesetz (KG), SR 251",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1996/546_546_546/de"
+        },
+        {
+          "label": "WEKO: Vertikalbekanntmachung vom 12. Dezember 2022",
+          "url": "https://www.weko.admin.ch/dam/weko/de/dokumente/2022/vertikalbekanntmachung_vom_12_dezember_2022.pdf.download.pdf/Vertikalbekanntmachung vom 12. Dezember 2022.pdf"
+        },
+        {
+          "label": "BGE 143 II 297 (Gaba)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bge_143%20II%20297"
+        },
+        {
+          "label": "BGE 144 II 246",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bge_144%20II%20246"
+        },
+        {
+          "label": "Homburger: Parlament beschliesst Teilrevision des Kartellgesetzes",
+          "url": "https://www.homburger.ch/de/insights/parlament-beschliesst-teilrevision-des-kartellgesetzes"
+        },
+        {
+          "label": "Kellerhals Carrard: Teilrevision des Kartellgesetzes",
+          "url": "https://kellerhals-carrard.ch/de/news-und-publikationen/news/newsletter-teilrevision-des-kartellgesetzes"
+        },
+        {
+          "label": "CMS: Parlament verabschiedet Teilrevision des Kartellgesetzes, 19.12.2025",
+          "url": "https://cms.law/de/che/publication/legal-flash/revision-des-schweizer-kartellgesetzes-parlament-verabschiedet-teilrevision-was-sie-wissen-muessen"
+        }
+      ]
+    },
+    {
       "id": "mitarbeitergespraech-protokoll-aendern-personaldossier-dsg",
       "published": "2026-12-25",
       "date": "2026-10-01",

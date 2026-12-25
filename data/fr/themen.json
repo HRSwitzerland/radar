@@ -375,15 +375,19 @@
    "sections": [
     {
      "h": "Les principales périodes de protection",
-     "p": "En cas d'incapacité de travail non fautive due à une maladie ou un accident, la période de protection est de 30 jours la première année de service, de 90 jours de la deuxième à la cinquième année incluse et de 180 jours dès la sixième année. Pendant la grossesse et les 16 semaines qui suivent l'accouchement, un congé de l'employeur est exclu. Sont notamment aussi protégées les personnes accomplissant un service obligatoire militaire, de protection civile ou civil : pendant le service et, s'il dure plus de onze jours, en outre durant les quatre semaines qui précèdent et qui suivent."
+     "p": "En cas d'incapacité de travail non fautive due à une maladie ou un accident, la période de protection est de 30 jours la première année de service, de 90 jours de la deuxième à la cinquième année incluse et de 180 jours dès la sixième année ; une incapacité de travail partielle suffit aussi. Pendant la grossesse et les 16 semaines qui suivent l'accouchement, un congé de l'employeur est exclu. Sont notamment aussi protégées les personnes accomplissant un service obligatoire militaire, de protection civile ou civil : pendant le service et, s'il dure plus de onze jours, en outre durant les quatre semaines qui précèdent et qui suivent. D'autres périodes de protection s'appliquent jusqu'à la fin d'un congé de maternité prolongé en cas d'hospitalisation du nouveau-né, tant que dure le droit au congé de prise en charge d'un enfant gravement malade ou victime d'un accident (six mois au maximum), depuis 2024 pendant les congés du parent survivant lorsque la mère ou le père décède peu après la naissance, ainsi qu'en cas de participation autorisée à un service d'aide à l'étranger (art. 336c al. 1 CO)."
     },
     {
      "h": "Congé pendant ou avant la période de protection",
      "p": "Un congé donné par l'employeur pendant une période de protection est nul et doit être renouvelé après son échéance. Si le congé a été donné avant et que la période de protection commence pendant le délai de congé, celui-ci est suspendu et ne reprend qu'à la fin de la période de protection. Si une échéance déterminée s'applique, par exemple la fin d'un mois, la fin est reportée à la prochaine échéance."
     },
     {
+     "h": "Ce que la jurisprudence précise",
+     "p": "Une nouvelle maladie ou un nouvel accident sans lien avec une incapacité de travail antérieure déclenche une nouvelle période de protection, mais pas les rechutes ni les aggravations (TF 4A_549/2024). Le fardeau de la preuve de l'indépendance incombe au travailleur ou à la travailleuse ; l'employeur qui fait appel à un médecin-conseil doit toutefois aussi se laisser opposer l'appréciation de celui-ci (TF 4A_236/2026). Si l'incapacité de travail est purement liée au poste de travail, par exemple en raison d'un conflit, et qu'elle n'empêche pas la personne d'occuper un emploi chez un autre employeur, la période de protection ne s'applique pas selon la jurisprudence (TF 1C_595/2023, droit du personnel de la Confédération renvoyant à l'art. 336c CO) ; la preuve doit en règle générale être apportée par l'employeur au moyen d'un médecin-conseil. Pour savoir si un congé tombe dans une période de protection, c'est la réception du congé qui est déterminante, et non la date figurant sur la lettre. Un arrêt cantonal a jugé abusif de se prévaloir d'une incapacité de travail de trois jours après une intervention de routine (AppGer BS ZB.2026.6) ; un recours est pendant devant le Tribunal fédéral, il ne faut donc pas s'y fier."
+    },
+    {
      "h": "Ce à quoi les RH doivent veiller",
-     "p": "Avant tout licenciement, il vaut la peine de vérifier les absences en cours, les certificats médicaux et les grossesses connues. Plusieurs maladies de causes différentes peuvent chacune déclencher une période de protection propre. Les périodes de protection ne s'appliquent pas aux congés donnés par les travailleurs ni aux licenciements immédiats pour justes motifs ; ceux-ci sont toutefois soumis à leurs propres conditions strictes."
+     "p": "Avant tout licenciement, il vaut la peine de vérifier les absences en cours, les certificats médicaux et les grossesses connues. Assure-toi de pouvoir prouver la réception du congé, en particulier peu avant une fin de mois. En cas de doute sur un certificat médical, tu peux ordonner un examen par un médecin-conseil ; tu ne peux en revanche pas exiger le diagnostic. Les périodes de protection ne s'appliquent pas aux congés donnés par les travailleurs, ni aux conventions de résiliation conclues d'un commun accord, ni aux licenciements immédiats pour justes motifs ; ceux-ci sont toutefois soumis à leurs propres conditions strictes. Si un congé est donné malgré une incapacité prétendument liée au poste, un deuxième congé donné à titre préventif après l'échéance de la période de protection hypothétique est un moyen répandu de limiter le risque."
     }
    ],
    "faq": [
@@ -398,9 +402,21 @@
     {
      "q": "Qu'advient-il d'un congé donné pendant la période de protection ?",
      "a": "Il est nul, donc sans effet. L'employeur doit résilier à nouveau après la fin de la période de protection."
+    },
+    {
+     "q": "Toute nouvelle maladie déclenche-t-elle une nouvelle période de protection ?",
+     "a": "Oui, si elle n'a pas de lien avec l'incapacité de travail antérieure. Les rechutes et aggravations de la même maladie ne déclenchent pas de nouvelle période de protection. Le travailleur ou la travailleuse doit prouver l'indépendance (TF 4A_549/2024, 4A_236/2026)."
+    },
+    {
+     "q": "La période de protection s'applique-t-elle aussi en cas d'incapacité de travail liée au poste ?",
+     "a": "Selon la jurisprudence, non, si l'atteinte est limitée au point de ne pas empêcher un emploi chez un autre employeur. Si la maladie affecte toute la vie, par exemple en cas de burnout, la période de protection s'applique. La preuve devrait être apportée par un médecin-conseil."
+    },
+    {
+     "q": "La période de protection s'applique-t-elle aussi à une convention de résiliation ?",
+     "a": "Non. L'art. 336c CO ne protège que contre le congé ordinaire donné par l'employeur. Une convention de résiliation conclue pendant une maladie n'est toutefois valable que si les deux parties font des concessions et si la personne comprend son contenu."
     }
    ],
-   "_src": "94c2bd593653"
+   "_src": "34418dff726e"
   },
   "lohnfortzahlung-krankheit": {
    "title": "Maintien du salaire en cas de maladie et d'accident",
@@ -500,11 +516,15 @@
     },
     {
      "h": "Agir rapidement",
-     "p": "Qui veut licencier avec effet immédiat doit réagir rapidement. Selon la jurisprudence du Tribunal fédéral, seul un bref délai de réflexion est disponible, en règle générale quelques jours ouvrables, pour établir les faits et décider. Si l'employeur attend trop longtemps, cela est interprété comme le signe que la poursuite était tout de même exigible."
+     "p": "Qui veut licencier avec effet immédiat doit réagir rapidement. Selon la jurisprudence du Tribunal fédéral, seul un délai de réflexion de deux à trois jours ouvrables est en règle générale disponible. Davantage de temps est admis dans la mesure où les faits doivent d'abord être établis, par exemple en entendant la personne concernée, ou lorsqu'un organe comme le conseil d'administration doit décider ; il faut alors procéder sans tarder. Si l'employeur attend trop longtemps, cela est interprété comme le signe que la poursuite était tout de même exigible. Une approche éprouvée : libérer immédiatement la personne de l'obligation de travailler, consigner les faits et les témoins, accorder le droit d'être entendu et décider aussitôt les investigations terminées."
+    },
+    {
+     "h": "Ce que l'entreprise sait et ce qui peut être invoqué après coup",
+     "p": "Ce que les cadres compétents savent et tolèrent est imputable à l'entreprise : un comportement que la direction a toléré ne justifie guère, plus tard, un licenciement immédiat (TF 4A_56/2026). Des motifs ne peuvent être invoqués après coup dans la procédure que s'ils existaient déjà avant le congé et que l'employeur ne les connaissait pas et ne pouvait pas les connaître à ce moment-là. Clarifie donc avant la décision qui savait quoi en interne, et indique tous les motifs connus. Des arrêts récents montrent en outre le poids accordé à l'ancienneté, aux antécédents et au comportement des supérieurs : un accès de colère unique d'un collaborateur de longue date n'a pas suffi (TF 4A_444/2026), pas plus que plusieurs manquements mineurs malgré des avertissements antérieurs (TF 4A_448/2025)."
     },
     {
      "h": "Conséquences d'un licenciement immédiat injustifié",
-     "p": "Même injustifié, un licenciement immédiat met fin immédiatement aux rapports de travail. L'employeur doit toutefois le salaire que la personne aurait gagné jusqu'à l'échéance du délai de congé ordinaire, sous déduction de ce qu'elle a gagné ailleurs ou épargné. Le tribunal peut en outre allouer une indemnité allant jusqu'à six mois de salaire (art. 337c CO)."
+     "p": "Même injustifié, un licenciement immédiat met fin immédiatement aux rapports de travail. L'employeur doit toutefois le salaire que la personne aurait gagné jusqu'à l'échéance du délai de congé ordinaire, sous déduction de ce qu'elle a gagné ailleurs, de ce qu'elle a intentionnellement renoncé à gagner ou de ce qu'elle a épargné. Le tribunal peut en outre allouer une indemnité allant jusqu'à six mois de salaire (art. 337c CO) ; la manière dont l'entreprise se comporte lors de la séparation influence son montant. À l'inverse, le collaborateur qui quitte son emploi sans justes motifs doit à l'employeur une indemnité égale au quart de son salaire mensuel et, le cas échéant, des dommages-intérêts supplémentaires (art. 337d CO). En cas de doute, le congé ordinaire avec libération de l'obligation de travailler est généralement la voie la moins coûteuse : il coûte le salaire du délai de congé, mais évite l'indemnité selon l'art. 337c al. 3 CO."
     }
    ],
    "faq": [
@@ -514,14 +534,22 @@
     },
     {
      "q": "À quelle vitesse l'employeur doit-il licencier avec effet immédiat ?",
-     "a": "Très rapidement après avoir eu connaissance du motif. Les tribunaux n'accordent généralement que quelques jours ouvrables de réflexion ; un peu plus de temps peut être admis pour des investigations."
+     "a": "Très rapidement après avoir eu connaissance du motif. Les tribunaux accordent en règle générale deux à trois jours ouvrables de réflexion ; pour des investigations nécessaires ou la décision d'un organe, un peu plus de temps peut être admis."
     },
     {
      "q": "Que coûte un licenciement immédiat injustifié ?",
      "a": "Le salaire jusqu'à la fin du délai de congé ordinaire et en outre une indemnité allant jusqu'à six mois de salaire (art. 337c CO)."
+    },
+    {
+     "q": "Puis-je invoquer d'autres motifs après le licenciement immédiat ?",
+     "a": "Seulement des motifs qui existaient déjà avant le congé et que tu ne connaissais pas et ne pouvais pas connaître à ce moment-là. Ce qui était connu ou ne s'est produit qu'après le congé ne compte pas (TF 4A_56/2026)."
+    },
+    {
+     "q": "Les périodes de protection s'appliquent-elles aussi en cas de licenciement immédiat ?",
+     "a": "Non. Les périodes de protection selon l'art. 336c CO ne concernent que le congé ordinaire. Un licenciement immédiat pour justes motifs est possible même pendant une maladie, mais il est examiné de manière particulièrement attentive s'il intervient peu après un certificat médical."
     }
    ],
-   "_src": "b0508719bd9e"
+   "_src": "79901e34c0fa"
   },
   "arbeitszeugnis": {
    "title": "Certificat de travail : droit, contenu et litiges",
@@ -5143,6 +5171,105 @@
     }
    ],
    "_src": "1b0eac7fb43c"
+  },
+  "arbeitszeit-ruhezeit": {
+   "title": "Temps de travail et temps de repos : durée maximale, pauses, travail de nuit et du dimanche, service de piquet",
+   "short": "Temps de travail et temps de repos",
+   "seo_title": "Temps de travail en Suisse : repos, nuit, piquet",
+   "description": "Durée maximale, travail supplémentaire, pauses, repos, travail de nuit et du dimanche, piquet selon la LTr : ce que l'employeur peut planifier et ce qui s'applique.",
+   "intro": "La loi sur le travail (LTr) fixe combien de temps et à quels moments les collaborateurs peuvent travailler et le repos auquel ils ont droit. Ces règles relèvent du droit public : les inspections du travail les contrôlent et elles ne peuvent pas être écartées par contrat. Dans ce cadre, l'employeur dispose toutefois d'une marge de manœuvre considérable dans la planification, par exemple pour le travail du soir, les modèles d'équipes, le piquet ou la compensation du travail supplémentaire par du temps libre. Cette page résume les principales valeurs et obligations du point de vue de l'employeur.",
+   "sections": [
+    {
+     "h": "À qui s'applique la loi sur le travail",
+     "p": "Les prescriptions sur la durée du travail et du repos s'appliquent à la plupart des entreprises privées de l'industrie, de l'artisanat, du commerce et des services. En sont notamment exclues les administrations publiques, l'agriculture, les ménages privés et les travailleurs exerçant une fonction dirigeante élevée avec un pouvoir de décision étendu (art. 2 et 3 LTr) ; cette exception est interprétée de manière restrictive, un titre ou un salaire élevé ne suffit pas. Pour certaines branches et catégories d'entreprises comme les hôpitaux, l'hôtellerie-restauration ou les boulangeries, l'ordonnance 2 (OLT 2) contient des dispositions spéciales, et des règles plus strictes s'appliquent aux jeunes. Indépendamment de la loi sur le travail, le devoir d'assistance selon l'art. 328 CO demeure ; il interdit aussi une charge excessive pour les cadres."
+    },
+    {
+     "h": "Durée maximale du travail et travail supplémentaire",
+     "p": "La durée maximale de la semaine de travail est de 45 heures pour les travailleurs occupés dans les entreprises industrielles, pour le personnel de bureau, le personnel technique et les autres employés ainsi que pour le personnel de vente des grandes entreprises du commerce de détail, et de 50 heures pour tous les autres (art. 9 LTr). Qui travaille au-delà effectue du travail supplémentaire. Celui-ci n'est admis qu'exceptionnellement, par exemple en raison de l'urgence du travail, d'un surcroît extraordinaire de travail, d'inventaires et de bouclements ou de perturbations de l'exploitation, et ne peut dépasser deux heures par jour ni, par année civile, 170 heures (semaine de 45 heures) ou 140 heures (semaine de 50 heures) (art. 12 LTr). Le supplément de salaire est d'au moins 25 % ; pour le personnel de bureau, le personnel technique et les autres employés ainsi que pour le personnel de vente des grandes entreprises, il n'est dû qu'à partir de la 61e heure de travail supplémentaire dans l'année. Si le travail supplémentaire est compensé, avec l'accord de la personne, par un congé de même durée dans un délai convenable, aucun supplément n'est dû (art. 13 LTr). Il faut distinguer les heures supplémentaires selon l'art. 321c CO, c'est-à-dire le travail dépassant la durée contractuelle mais inférieur à la durée maximale légale : elles peuvent être réglées contractuellement par accord écrit, ce qui n'est pas possible pour le travail supplémentaire au sens de la loi sur le travail."
+    },
+    {
+     "h": "Travail de jour et du soir, pauses et temps de repos",
+     "p": "Le travail de jour s'étend de 6 h à 20 h, le travail du soir de 20 h à 23 h ; tous deux sont exempts d'autorisation. L'employeur peut introduire le travail du soir après avoir consulté la représentation des travailleurs ou, à défaut, les personnes concernées. Avec l'accord de la représentation ou de la majorité des personnes concernées, le cadre de l'entreprise peut être déplacé entre 5 h et 24 h, mais il ne peut pas dépasser 17 heures. Pour chaque personne, le travail, pauses et travail supplémentaire compris, doit être compris dans un espace de 14 heures (art. 10 LTr). Les pauses sont d'au moins 15 minutes au-delà de cinq heures et demie de travail, de 30 minutes au-delà de sept heures et d'une heure au-delà de neuf heures ; si les collaborateurs ne sont pas autorisés à quitter leur poste de travail, elles comptent comme temps de travail (art. 15 LTr). Le repos quotidien est d'au moins onze heures consécutives ; pour les adultes, il peut être réduit à huit heures une fois par semaine, pour autant que la moyenne de onze heures soit respectée sur deux semaines (art. 15a LTr). Les horaires de travail doivent en règle générale être communiqués deux semaines à l'avance (art. 69 OLT 1)."
+    },
+    {
+     "h": "Travail de nuit",
+     "p": "Le travail entre 23 h et 6 h est en principe interdit et requiert une autorisation (art. 16 et 17 LTr). Le SECO autorise le travail de nuit durable ou régulier lorsqu'il est indispensable pour des raisons techniques ou économiques ; le canton autorise le travail de nuit temporaire en cas de besoin urgent dûment établi. Pour certaines catégories d'entreprises, le travail de nuit est admis sans autorisation en vertu de l'OLT 2. Dans tous les cas, l'accord de la personne est nécessaire (art. 17 al. 6 LTr). Pour le travail de nuit temporaire, un supplément de salaire d'au moins 25 % est dû. Pour le travail de nuit durable ou régulier, une compensation en temps de 10 % de la durée du travail de nuit est due à la place, à accorder sous forme de repos compensatoire dans un délai d'une année ; elle n'est notamment pas due si la durée moyenne des équipes, pauses comprises, ne dépasse pas sept heures ou en cas de semaine de quatre nuits (art. 17b LTr). Qui effectue du travail de nuit pendant une période prolongée a droit à un examen médical et à des conseils (art. 17c LTr)."
+    },
+    {
+     "h": "Travail du dimanche et jours fériés",
+     "p": "Du samedi 23 h au dimanche 23 h, le travail est en principe interdit (art. 18 LTr). Les exceptions requièrent une autorisation ou une dispense en vertu de l'OLT 2 ainsi que l'accord de la personne. Pour le travail dominical temporaire, un supplément de salaire de 50 % est dû (art. 19 LTr). Le travail dominical d'une durée allant jusqu'à cinq heures doit être compensé par du temps libre ; s'il dure plus longtemps, un jour de repos compensatoire d'au moins 24 heures consécutives doit être accordé un jour ouvrable pendant la semaine précédente ou suivante, et au moins un dimanche entier doit être libre en l'espace de deux semaines (art. 20 LTr). Le 1er août est assimilé au dimanche ; les cantons peuvent assimiler au dimanche huit autres jours fériés au plus (art. 20a LTr). Dans le commerce de détail, les cantons peuvent toujours libérer au maximum quatre dimanches par an pour la vente sans autorisation ; une extension à douze dimanches a définitivement échoué au Parlement en décembre 2026."
+    },
+    {
+     "h": "Service de piquet",
+     "p": "Lors du service de piquet, les collaborateurs se tiennent prêts, en plus du travail normal, pour des interventions en cas de perturbations, d'urgences ou de rondes de contrôle (art. 14 OLT 1). Une personne peut être de piquet au maximum sept jours sur une période de quatre semaines ; suivent ensuite deux semaines sans piquet. Exceptionnellement, jusqu'à 14 jours sur quatre semaines sont admis si l'entreprise, en raison de sa taille et de sa structure, ne dispose pas de suffisamment de personnel et que le nombre d'interventions ne dépasse pas cinq par mois en moyenne annuelle. Les modifications à court terme ne peuvent intervenir pour les collaborateurs ayant des responsabilités familiales qu'avec leur accord. Le piquet dans l'entreprise est entièrement du temps de travail ; le piquet hors de l'entreprise ne compte que dans la mesure où un travail est effectivement fourni, trajet compris (art. 15 OLT 1). Dans l'arrêt 1C_505/2025, le Tribunal fédéral a confirmé en 2026 qu'en cas de délais d'intervention très courts dans un logement mis à disposition par l'employeur, tout le temps compte comme temps de travail ; ce qui est déterminant, c'est la liberté dont la personne dispose sur son temps. Des règles spéciales s'appliquent aux hôpitaux et cliniques (art. 8a OLT 2). La simple disponibilité doit aussi être rémunérée, mais selon la jurisprudence, le taux peut être inférieur au salaire normal (ATF 124 III 249) ; fixe-le dans le contrat ou le règlement."
+    },
+    {
+     "h": "Marges de manœuvre et évolution politique",
+     "p": "Les employeurs peuvent utiliser activement les règles : planifier le travail du soir jusqu'à 23 h sans autorisation, déplacer le cadre de l'entreprise avec l'accord du personnel, compenser le travail supplémentaire par du temps libre plutôt que par un supplément après accord, et convenir de l'enregistrement simplifié du temps de travail pour les collaborateurs disposant d'une grande autonomie. La documentation reste importante, car sans enregistrement du temps de travail, ni le travail supplémentaire ni les temps de repos ne peuvent être prouvés. Sur le plan politique, un assouplissement pour le télétravail est en cours : avec l'initiative parlementaire 16.484, le Conseil national et le Conseil des États veulent, pour les adultes ayant convenu du télétravail et disposant d'une grande autonomie dans l'organisation de leur temps, étendre le cadre quotidien de 14 à 17 heures et abaisser le temps de repos à neuf heures. Le Conseil des États a approuvé le projet le 15 décembre 2026, mais des divergences subsistent sur le travail dominical sans autorisation et sur le droit à la déconnexion. Rien n'est en vigueur ; jusqu'à nouvel avis, les règles actuelles s'appliquent."
+    }
+   ],
+   "checklist": [
+    {
+     "h": "Planifier les horaires de travail en toute sécurité juridique",
+     "items": [
+      {
+       "t": "Clarifier le champ d'application",
+       "d": "L'entreprise est-elle soumise à la loi sur le travail, des dispositions spéciales de l'OLT 2 s'appliquent-elles, qui exerce une fonction dirigeante élevée ?"
+      },
+      {
+       "t": "Déterminer la durée maximale du travail",
+       "d": "Fixer 45 ou 50 heures par semaine selon la catégorie de personnel et surveiller le travail supplémentaire par personne et par année."
+      },
+      {
+       "t": "Communiquer les plans d'intervention à temps",
+       "d": "En règle générale deux semaines à l'avance ; prévoir les pauses, le cadre de 14 heures et les onze heures de repos."
+      },
+      {
+       "t": "Vérifier les autorisations",
+       "d": "Clarifier l'autorisation ou la dispense selon l'OLT 2 pour le travail de nuit et du dimanche et consigner par écrit l'accord des collaborateurs."
+      },
+      {
+       "t": "Régler suppléments et compensations",
+       "d": "Reproduire correctement dans le système salarial les suppléments pour travail supplémentaire, de nuit et du dimanche, les compensations en temps et le repos compensatoire."
+      },
+      {
+       "t": "Organiser le piquet",
+       "d": "Au maximum sept jours sur quatre semaines par personne ; fixer le délai d'intervention et l'indemnité de piquet dans le règlement."
+      },
+      {
+       "t": "Garantir l'enregistrement du temps de travail",
+       "d": "Enregistrer le temps de travail de manière complète ou simplifiée et conserver les documents au moins cinq ans."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Combien d'heures par semaine peut-on travailler au maximum en Suisse ?",
+     "a": "45 heures pour l'industrie, le personnel de bureau, le personnel technique et les autres employés ainsi que le personnel de vente des grandes entreprises du commerce de détail, 50 heures pour tous les autres (art. 9 LTr). Au-delà, le travail supplémentaire n'est admis qu'exceptionnellement et de manière limitée : au maximum deux heures par jour et 170 ou 140 heures par année."
+    },
+    {
+     "q": "Combien de temps doit durer le repos entre deux jours de travail ?",
+     "a": "Au moins onze heures consécutives. Pour les adultes, il peut être réduit à huit heures une fois par semaine, pour autant que la moyenne de onze heures soit respectée sur deux semaines (art. 15a LTr)."
+    },
+    {
+     "q": "Le travail jusqu'à 23 h est-il soumis à autorisation ?",
+     "a": "Non. Le travail du soir de 20 h à 23 h est exempt d'autorisation ; l'employeur doit au préalable consulter la représentation des travailleurs ou les collaborateurs concernés. Le travail d'une personne doit toutefois, pauses et travail supplémentaire compris, être compris dans un espace de 14 heures."
+    },
+    {
+     "q": "Quel supplément s'applique au travail de nuit et du dimanche ?",
+     "a": "Pour le travail de nuit temporaire, un supplément de salaire d'au moins 25 %, pour le travail de nuit durable ou régulier, une compensation en temps de 10 %. Pour le travail dominical temporaire, un supplément de salaire de 50 %, plus le repos compensatoire selon l'art. 20 LTr."
+    },
+    {
+     "q": "Le piquet à domicile compte-t-il comme temps de travail ?",
+     "a": "Seulement les interventions effectives et le temps de trajet (art. 15 al. 2 OLT 1). Si la personne doit toutefois intervenir si rapidement qu'elle est de fait liée à un lieu, tout le temps de piquet peut compter comme temps de travail. La simple disponibilité doit néanmoins être indemnisée ; un taux inférieur est admis."
+    },
+    {
+     "q": "Puis-je faire travailler des collaborateurs la nuit ou le dimanche contre leur volonté ?",
+     "a": "Non. Pour le travail de nuit et du dimanche, il faut, en plus de l'autorisation ou de la dispense, l'accord de la personne (art. 17 al. 6 et art. 19 al. 5 LTr). Clarifie donc déjà dans le contrat de travail si des interventions en équipes, de nuit ou le dimanche font partie du poste."
+    }
+   ],
+   "_src": "5e310eb8ec87"
   }
  }
 }

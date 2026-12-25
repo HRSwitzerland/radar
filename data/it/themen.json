@@ -1061,15 +1061,19 @@
    "sections": [
     {
      "h": "I periodi di protezione principali",
-     "p": "In caso di incapacità al lavoro non colpevole per malattia o infortunio vale un periodo di protezione di 30 giorni nel primo anno di servizio, 90 giorni dal secondo al quinto anno di servizio compreso e 180 giorni dal sesto anno di servizio. Durante la gravidanza e nelle 16 settimane successive al parto è escluso un licenziamento da parte del datore di lavoro. Sono protette tra l'altro anche le persone in servizio militare, di protezione civile o civile obbligatorio: durante il servizio e, se dura più di undici giorni, in aggiunta quattro settimane prima e dopo."
+     "p": "In caso di incapacità al lavoro non colpevole per malattia o infortunio vale un periodo di protezione di 30 giorni nel primo anno di servizio, 90 giorni dal secondo al quinto anno di servizio compreso e 180 giorni dal sesto anno di servizio; basta anche un'incapacità al lavoro parziale. Durante la gravidanza e nelle 16 settimane successive al parto è escluso un licenziamento da parte del datore di lavoro. Sono protette tra l'altro anche le persone in servizio militare, di protezione civile o civile obbligatorio: durante il servizio e, se dura più di undici giorni, in aggiunta quattro settimane prima e dopo. Altri periodi di protezione valgono fino alla fine di un congedo di maternità prolungato in caso di degenza ospedaliera del neonato, finché sussiste il diritto al congedo di assistenza per un figlio gravemente malato o infortunato (al massimo sei mesi), dal 2024 durante i congedi del genitore superstite se la madre o il padre muore poco dopo la nascita, nonché in caso di partecipazione autorizzata a un servizio d'aiuto all'estero (art. 336c cpv. 1 CO)."
     },
     {
      "h": "Licenziamento durante o prima del periodo di protezione",
      "p": "Un licenziamento pronunciato dal datore di lavoro durante un periodo di protezione è nullo e deve essere ripetuto dopo la sua scadenza. Se il licenziamento è stato pronunciato prima e il periodo di protezione inizia durante il termine di disdetta, questo è interrotto e prosegue solo dopo la fine del periodo di protezione. Se vale un determinato termine, per esempio la fine del mese, la fine si sposta al termine successivo."
     },
     {
+     "h": "Che cosa precisa la giurisprudenza",
+     "p": "Una nuova malattia o un nuovo infortunio senza nesso con una precedente incapacità al lavoro fa scattare un nuovo periodo di protezione, le ricadute e i peggioramenti no (TF 4A_549/2024). L'onere della prova dell'indipendenza spetta al lavoratore o alla lavoratrice; chi ricorre a un medico di fiducia deve però accettare anche contro di sé la sua valutazione (TF 4A_236/2026). Se l'incapacità al lavoro è puramente legata al posto di lavoro, per esempio a causa di un conflitto, e non impedisce alla persona di lavorare presso un altro datore di lavoro, secondo la giurisprudenza il periodo di protezione non si applica (TF 1C_595/2023, diritto del personale federale con rinvio all'art. 336c CO); la prova deve di regola essere fornita dal datore di lavoro tramite un medico di fiducia. Per stabilire se un licenziamento cade in un periodo di protezione è determinante la ricezione della disdetta, non la data sulla lettera. Una sentenza cantonale ha giudicato abusivo invocare un'incapacità al lavoro di tre giorni dopo un intervento di routine (AppGer BS ZB.2026.6); contro la decisione è pendente un ricorso al Tribunale federale, non conviene farci affidamento."
+    },
+    {
      "h": "A che cosa dovrebbe prestare attenzione l'HR",
-     "p": "Prima di ogni licenziamento conviene dare un'occhiata alle assenze in corso, ai certificati medici e alle gravidanze note. Più malattie con cause diverse possono far scattare ciascuna un proprio periodo di protezione. I periodi di protezione non valgono per le disdette da parte dei lavoratori e non per i licenziamenti immediati per motivi gravi; lì valgono però propri presupposti severi."
+     "p": "Prima di ogni licenziamento conviene dare un'occhiata alle assenze in corso, ai certificati medici e alle gravidanze note. Assicurati di poter provare la ricezione della disdetta, soprattutto poco prima della fine di un mese. In caso di dubbi su un certificato medico puoi ordinare una visita presso un medico di fiducia; la diagnosi invece non puoi pretenderla. I periodi di protezione non valgono per le disdette da parte dei lavoratori, non per le convenzioni di scioglimento consensuali e non per i licenziamenti immediati per motivi gravi; lì valgono però propri presupposti severi. Se si licenzia nonostante un'incapacità asseritamente legata al posto di lavoro, una seconda disdetta cautelativa dopo la scadenza dell'ipotetico periodo di protezione è un mezzo diffuso per limitare il rischio."
     }
    ],
    "faq": [
@@ -1084,9 +1088,21 @@
     {
      "q": "Che cosa succede con un licenziamento pronunciato durante il periodo di protezione?",
      "a": "È nullo, cioè inefficace. Il datore di lavoro deve licenziare di nuovo dopo la scadenza del periodo di protezione."
+    },
+    {
+     "q": "Ogni nuova malattia fa scattare un nuovo periodo di protezione?",
+     "a": "Sì, se non è collegata alla precedente incapacità al lavoro. Ricadute e peggioramenti della stessa malattia non fanno scattare un nuovo periodo di protezione. L'indipendenza deve essere provata dal lavoratore o dalla lavoratrice (TF 4A_549/2024, 4A_236/2026)."
+    },
+    {
+     "q": "Il periodo di protezione vale anche in caso di incapacità al lavoro legata al posto di lavoro?",
+     "a": "Secondo la giurisprudenza no, se la limitazione è così circoscritta da non impedire un impiego presso un altro datore di lavoro. Se la malattia si ripercuote su tutta la vita, per esempio in caso di burnout, il periodo di protezione si applica. La prova dovrebbe fornirla un medico di fiducia."
+    },
+    {
+     "q": "Il periodo di protezione vale anche per una convenzione di scioglimento?",
+     "a": "No. L'art. 336c CO protegge solo dalla disdetta ordinaria da parte del datore di lavoro. Una convenzione di scioglimento durante una malattia è però valida solo se entrambe le parti fanno concessioni e la persona ne comprende il contenuto."
     }
    ],
-   "_src": "94c2bd593653"
+   "_src": "34418dff726e"
   },
   "fristlose-kuendigung": {
    "title": "Licenziamento immediato: motivo grave, tempo di reazione e conseguenze",
@@ -1100,11 +1116,15 @@
     },
     {
      "h": "Agire rapidamente",
-     "p": "Chi vuole licenziare con effetto immediato deve reagire rapidamente. Secondo la giurisprudenza del Tribunale federale è disponibile solo un breve tempo di riflessione, di regola pochi giorni lavorativi, per chiarire i fatti e decidere. Se il datore di lavoro attende troppo, ciò è considerato un segno che la continuazione è tutto sommato ragionevolmente esigibile."
+     "p": "Chi vuole licenziare con effetto immediato deve reagire rapidamente. Secondo la giurisprudenza del Tribunale federale è di regola disponibile solo un tempo di riflessione di due-tre giorni lavorativi. Più tempo è ammesso nella misura in cui i fatti devono prima essere chiariti, per esempio con un'audizione della persona interessata, o se deve decidere un organo come il consiglio di amministrazione; in tal caso occorre procedere senza indugio. Se il datore di lavoro attende troppo, ciò è considerato un segno che la continuazione è tutto sommato ragionevolmente esigibile. Un metodo collaudato: liberare subito la persona dall'obbligo di lavorare, documentare fatti e testimoni, concedere il diritto di essere sentiti e decidere immediatamente dopo la conclusione degli accertamenti."
+    },
+    {
+     "h": "Che cosa sa l'impresa e che cosa può essere addotto a posteriori",
+     "p": "Ciò che i quadri competenti sanno e tollerano è imputabile all'impresa: un comportamento tollerato dalla direzione difficilmente giustifica in seguito un licenziamento immediato (TF 4A_56/2026). Nel processo possono essere addotti a posteriori solo motivi che esistevano già prima della disdetta e che allora il datore di lavoro non conosceva né poteva conoscere. Chiarisci quindi prima della decisione chi sapeva che cosa all'interno e indica tutti i motivi noti. Sentenze recenti mostrano inoltre quanto pesino anzianità di servizio, precedenti e comportamento dei superiori: un singolo scatto d'ira di un collaboratore di lunga data non è bastato (TF 4A_444/2026), così come non sono bastate diverse mancanze minori nonostante precedenti ammonimenti (TF 4A_448/2025)."
     },
     {
      "h": "Conseguenze di un licenziamento immediato ingiustificato",
-     "p": "Anche un licenziamento immediato ingiustificato pone fine immediatamente al rapporto di lavoro. Il datore di lavoro deve però il salario che la persona avrebbe guadagnato fino alla scadenza del termine di disdetta ordinario, dedotto ciò che ha guadagnato altrove o risparmiato. Inoltre il tribunale può riconoscere un'indennità fino a sei salari mensili (art. 337c CO)."
+     "p": "Anche un licenziamento immediato ingiustificato pone fine immediatamente al rapporto di lavoro. Il datore di lavoro deve però il salario che la persona avrebbe guadagnato fino alla scadenza del termine di disdetta ordinario, dedotto ciò che ha guadagnato altrove, ha intenzionalmente omesso di guadagnare o ha risparmiato. Inoltre il tribunale può riconoscere un'indennità fino a sei salari mensili (art. 337c CO); il modo in cui l'impresa si comporta al momento della separazione ne influenza l'importo. Al contrario, il collaboratore che abbandona l'impiego senza motivo grave deve al datore di lavoro un'indennità pari a un quarto del salario mensile ed eventualmente un ulteriore risarcimento (art. 337d CO). In caso di dubbio la disdetta ordinaria con liberazione dall'obbligo di lavorare è per lo più la via più conveniente: costa il salario del termine di disdetta, ma evita l'indennità secondo l'art. 337c cpv. 3 CO."
     }
    ],
    "faq": [
@@ -1114,14 +1134,22 @@
     },
     {
      "q": "Quanto rapidamente deve licenziare con effetto immediato il datore di lavoro?",
-     "a": "Molto rapidamente dopo aver avuto conoscenza del motivo. I tribunali concedono per lo più solo pochi giorni lavorativi di riflessione; per gli accertamenti può essere ammesso un po' più di tempo."
+     "a": "Molto rapidamente dopo aver avuto conoscenza del motivo. I tribunali concedono di regola due-tre giorni lavorativi di riflessione; per accertamenti necessari o decisioni di un organo può essere ammesso un po' più di tempo."
     },
     {
      "q": "Quanto costa un licenziamento immediato ingiustificato?",
      "a": "Il salario fino alla fine del termine di disdetta ordinario e in aggiunta un'indennità fino a sei salari mensili (art. 337c CO)."
+    },
+    {
+     "q": "Posso addurre altri motivi dopo il licenziamento immediato?",
+     "a": "Solo motivi che esistevano già prima della disdetta e che allora non conoscevi né potevi conoscere. Ciò che era noto o è accaduto solo dopo la disdetta non conta (TF 4A_56/2026)."
+    },
+    {
+     "q": "I periodi di protezione valgono anche in caso di licenziamento immediato?",
+     "a": "No. I periodi di protezione secondo l'art. 336c CO riguardano solo la disdetta ordinaria. Un licenziamento immediato per motivi gravi è possibile anche durante una malattia, ma se avviene a breve distanza da un certificato medico viene esaminato con particolare attenzione."
     }
    ],
-   "_src": "b0508719bd9e"
+   "_src": "79901e34c0fa"
   },
   "massenentlassung": {
    "title": "Licenziamento collettivo: soglie, consultazione e piano sociale",
@@ -5143,6 +5171,105 @@
     }
    ],
    "_src": "796c05bf2fac"
+  },
+  "arbeitszeit-ruhezeit": {
+   "title": "Durata del lavoro e del riposo: durata massima, pause, lavoro notturno e domenicale, servizio di picchetto",
+   "short": "Durata del lavoro e del riposo",
+   "seo_title": "Durata del lavoro in Svizzera: riposo, notte, picchetto",
+   "description": "Durata massima, lavoro straordinario, pause, riposo, lavoro notturno e domenicale e picchetto secondo la LL: che cosa può pianificare il datore di lavoro.",
+   "intro": "La legge sul lavoro (LL) stabilisce quanto e quando i collaboratori possono lavorare e quanto riposo spetta loro. Le regole sono di diritto pubblico: gli ispettorati del lavoro le controllano e non possono essere escluse per contratto. All'interno di questo quadro il datore di lavoro ha però un notevole margine di manovra nella pianificazione, per esempio per il lavoro serale, i modelli a turni, il picchetto o la compensazione del lavoro straordinario con tempo libero. Questa pagina riassume i valori e gli obblighi principali dal punto di vista del datore di lavoro.",
+   "sections": [
+    {
+     "h": "A chi si applica la legge sul lavoro",
+     "p": "Le prescrizioni sulla durata del lavoro e del riposo valgono per la maggior parte delle aziende private dell'industria, dell'artigianato, del commercio e dei servizi. Sono esclusi tra l'altro le amministrazioni pubbliche, l'agricoltura, le economie domestiche private e i lavoratori che svolgono una funzione dirigenziale elevata con ampi poteri decisionali (art. 2 e 3 LL); questa eccezione è interpretata in modo restrittivo, un titolo o un salario elevato non bastano. Per singoli settori e tipi di azienda come ospedali, ristorazione o panetterie l'ordinanza 2 (OLL 2) contiene disposizioni speciali, per i giovani valgono regole più severe. Indipendentemente dalla legge sul lavoro resta il dovere di assistenza secondo l'art. 328 CO, che vieta un carico eccessivo anche per i quadri."
+    },
+    {
+     "h": "Durata massima del lavoro e lavoro straordinario",
+     "p": "La durata massima settimanale del lavoro è di 45 ore per i lavoratori delle aziende industriali, per il personale d'ufficio, i tecnici e gli altri impiegati e per il personale di vendita delle grandi imprese del commercio al dettaglio, per tutti gli altri di 50 ore (art. 9 LL). Chi lavora oltre presta lavoro straordinario. È ammesso solo eccezionalmente, per esempio per urgenza del lavoro, aumento straordinario del lavoro, inventari e chiusure dei conti o perturbazioni aziendali, e non può superare due ore al giorno e 170 ore (settimana di 45 ore) rispettivamente 140 ore (settimana di 50 ore) per anno civile (art. 12 LL). Il supplemento salariale è di almeno il 25 per cento; per il personale d'ufficio, i tecnici e gli altri impiegati e per il personale di vendita delle grandi imprese solo a partire dalla 61a ora di lavoro straordinario nell'anno. Se il lavoro straordinario è compensato con il consenso della persona entro un termine adeguato con tempo libero di uguale durata, il supplemento non è dovuto (art. 13 LL). Vanno distinte le ore supplementari secondo l'art. 321c CO, cioè il lavoro oltre la durata contrattuale ma sotto la durata massima legale: possono essere compensate contrattualmente con accordo scritto, il lavoro straordinario secondo la legge sul lavoro no."
+    },
+    {
+     "h": "Lavoro diurno e serale, pause e riposo",
+     "p": "Il lavoro diurno va dalle 6 alle 20, il lavoro serale dalle 20 alle 23; entrambi non sono soggetti ad autorizzazione. Il datore di lavoro può introdurre il lavoro serale dopo aver sentito la rappresentanza dei lavoratori o, dove non esiste, le persone interessate. Con il consenso della rappresentanza o della maggioranza delle persone interessate l'inizio e la fine del lavoro aziendale possono essere fissati diversamente tra le 5 e le 24, ma l'intervallo non può superare 17 ore. Per la singola persona il lavoro, pause e lavoro straordinario compresi, deve essere compreso in uno spazio di 14 ore (art. 10 LL). Le pause sono di almeno 15 minuti con più di cinque ore e mezza, 30 minuti con più di sette e un'ora con più di nove ore di lavoro; se i collaboratori non possono lasciare il posto di lavoro, contano come durata del lavoro (art. 15 LL). Il riposo giornaliero è di almeno undici ore consecutive; per gli adulti può scendere a otto ore una volta alla settimana, se in media su due settimane sono rispettate undici ore (art. 15a LL). Gli orari di lavoro vanno di regola comunicati con due settimane di anticipo (art. 69 OLL 1)."
+    },
+    {
+     "h": "Lavoro notturno",
+     "p": "Il lavoro tra le 23 e le 6 è di principio vietato e richiede un'autorizzazione (art. 16 e 17 LL). Il lavoro notturno durevole o regolarmente ricorrente è autorizzato dalla SECO se è indispensabile per motivi tecnici o economici; il lavoro notturno temporaneo è autorizzato dal Cantone in caso di urgente necessità comprovata. Per determinati tipi di azienda il lavoro notturno è ammesso senza autorizzazione in base all'OLL 2. In ogni caso occorre il consenso della persona (art. 17 cpv. 6 LL). Per il lavoro notturno temporaneo è dovuto un supplemento salariale di almeno il 25 per cento. Per il lavoro notturno durevole o regolare spetta invece una compensazione in tempo del 10 per cento della durata del lavoro notturno, da concedere entro un anno come riposo compensativo; non è dovuta tra l'altro se la durata media dei turni, pause comprese, non supera sette ore o con una settimana di quattro notti (art. 17b LL). Chi presta lavoro notturno per un periodo prolungato ha diritto a un esame medico e a una consulenza (art. 17c LL)."
+    },
+    {
+     "h": "Lavoro domenicale e giorni festivi",
+     "p": "Dal sabato alle 23 alla domenica alle 23 il lavoro è di principio vietato (art. 18 LL). Le eccezioni richiedono un'autorizzazione o un'esenzione in base all'OLL 2 e il consenso della persona. Per il lavoro domenicale temporaneo è dovuto un supplemento salariale del 50 per cento (art. 19 LL). Il lavoro domenicale fino a cinque ore va compensato con tempo libero; se dura di più, nella settimana precedente o successiva va concesso un giorno di riposo compensativo di almeno 24 ore consecutive in un giorno feriale, ed entro due settimane almeno una domenica intera deve essere libera (art. 20 LL). Il 1° agosto è parificato alla domenica, i Cantoni possono parificare al massimo otto altri giorni festivi (art. 20a LL). Nel commercio al dettaglio i Cantoni possono continuare a liberare per la vendita senza autorizzazione al massimo quattro domeniche all'anno; un'estensione a dodici domeniche è definitivamente fallita in Parlamento nel dicembre 2026."
+    },
+    {
+     "h": "Servizio di picchetto",
+     "p": "Durante il servizio di picchetto i collaboratori si tengono pronti, oltre al lavoro normale, per interventi in caso di guasti, emergenze o giri di controllo (art. 14 OLL 1). Una persona può essere di picchetto al massimo sette giorni in un periodo di quattro settimane; seguono poi due settimane senza picchetto. Eccezionalmente sono ammessi fino a 14 giorni in quattro settimane, se l'azienda per dimensioni e struttura non dispone di personale sufficiente e nella media annua non si superano cinque interventi al mese. Modifiche a breve termine possono essere fatte per i collaboratori con responsabilità familiari solo con il loro consenso. Il picchetto in azienda è interamente durata del lavoro; il picchetto fuori dall'azienda conta solo nella misura in cui si lavora effettivamente, tragitto compreso (art. 15 OLL 1). Nella sentenza 1C_505/2025 il Tribunale federale ha confermato nel 2026 che in caso di tempi di intervento molto brevi in un alloggio messo a disposizione dal datore di lavoro tutto il tempo conta come durata del lavoro; determinante è quanto liberamente la persona può disporre del proprio tempo. Per ospedali e cliniche valgono regole speciali (art. 8a OLL 2). Anche la semplice disponibilità va indennizzata, ma secondo la giurisprudenza la tariffa può essere inferiore al salario normale (DTF 124 III 249); fissala nel contratto o nel regolamento."
+    },
+    {
+     "h": "Margini di manovra e sviluppi politici",
+     "p": "I datori di lavoro possono sfruttare attivamente le regole: pianificare il lavoro serale fino alle 23 senza autorizzazione, spostare l'intervallo aziendale con il consenso del personale, compensare il lavoro straordinario d'intesa con tempo libero invece che con un supplemento e convenire la registrazione semplificata della durata del lavoro per i collaboratori con molta autonomia nella gestione del tempo. Resta importante la documentazione, perché senza registrazione del tempo di lavoro non si possono provare né il lavoro straordinario né i periodi di riposo. Sul piano politico è in corso un allentamento per il telelavoro: con l'iniziativa parlamentare 16.484 Consiglio nazionale e Consiglio degli Stati vogliono estendere, per gli adulti che hanno convenuto il telelavoro e dispongono di grande autonomia nella gestione del tempo, l'intervallo giornaliero da 14 a 17 ore e ridurre il riposo a nove ore. Il Consiglio degli Stati ha approvato il 15 dicembre 2026, ma restano divergenze sul lavoro domenicale senza autorizzazione e sul diritto alla non reperibilità. Nulla è in vigore; fino a nuovo avviso valgono le regole attuali."
+    }
+   ],
+   "checklist": [
+    {
+     "h": "Pianificare gli orari di lavoro in modo giuridicamente sicuro",
+     "items": [
+      {
+       "t": "Chiarire il campo d'applicazione",
+       "d": "L'azienda è sottoposta alla legge sul lavoro, valgono disposizioni speciali secondo l'OLL 2, chi svolge una funzione dirigenziale elevata?"
+      },
+      {
+       "t": "Determinare la durata massima del lavoro",
+       "d": "Fissare 45 o 50 ore settimanali per categoria di personale e sorvegliare il lavoro straordinario per persona e anno."
+      },
+      {
+       "t": "Comunicare per tempo i piani di servizio",
+       "d": "Di regola con due settimane di anticipo; pianificare pause, intervallo di 14 ore e undici ore di riposo."
+      },
+      {
+       "t": "Verificare le autorizzazioni",
+       "d": "Per il lavoro notturno e domenicale chiarire autorizzazione o esenzione secondo l'OLL 2 e documentare per iscritto il consenso dei collaboratori."
+      },
+      {
+       "t": "Regolare supplementi e compensazioni",
+       "d": "Riportare correttamente nel sistema salariale i supplementi per lavoro straordinario, notturno e domenicale, le compensazioni in tempo e il riposo compensativo."
+      },
+      {
+       "t": "Organizzare il picchetto",
+       "d": "Al massimo sette giorni in quattro settimane per persona; fissare nel regolamento tempo di intervento e indennità di picchetto."
+      },
+      {
+       "t": "Garantire la registrazione del tempo di lavoro",
+       "d": "Registrare la durata del lavoro in modo completo o semplificato e conservare la documentazione per almeno cinque anni."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Quante ore alla settimana si possono lavorare al massimo in Svizzera?",
+     "a": "45 ore per l'industria, il personale d'ufficio, i tecnici e gli altri impiegati e il personale di vendita delle grandi imprese del commercio al dettaglio, 50 ore per tutti gli altri (art. 9 LL). Oltre, il lavoro straordinario è ammesso solo eccezionalmente e in misura limitata: al massimo due ore al giorno e 170 rispettivamente 140 ore all'anno."
+    },
+    {
+     "q": "Quanto deve durare il riposo tra due giorni di lavoro?",
+     "a": "Almeno undici ore consecutive. Per gli adulti può essere ridotto a otto ore una volta alla settimana, se in media su due settimane sono rispettate undici ore (art. 15a LL)."
+    },
+    {
+     "q": "Il lavoro fino alle 23 è soggetto ad autorizzazione?",
+     "a": "No. Il lavoro serale dalle 20 alle 23 non è soggetto ad autorizzazione; il datore di lavoro deve prima sentire la rappresentanza dei lavoratori o i collaboratori interessati. Il lavoro di una persona deve però, pause e lavoro straordinario compresi, essere compreso in uno spazio di 14 ore."
+    },
+    {
+     "q": "Quale supplemento vale per il lavoro notturno e domenicale?",
+     "a": "Per il lavoro notturno temporaneo almeno il 25 per cento di supplemento salariale, per il lavoro notturno durevole o regolare il 10 per cento di compensazione in tempo. Per il lavoro domenicale temporaneo il 50 per cento di supplemento salariale, più il riposo compensativo secondo l'art. 20 LL."
+    },
+    {
+     "q": "Il picchetto da casa conta come durata del lavoro?",
+     "a": "Solo gli interventi effettivi e il tempo di tragitto (art. 15 cpv. 2 OLL 1). Se però la persona deve intervenire così rapidamente da essere di fatto vincolata a un luogo, tutto il tempo di picchetto può contare come durata del lavoro. La semplice disponibilità va comunque indennizzata, una tariffa inferiore è ammessa."
+    },
+    {
+     "q": "Posso impiegare collaboratori di notte o di domenica contro la loro volontà?",
+     "a": "No. Per il lavoro notturno e domenicale occorre, oltre all'autorizzazione o all'esenzione, il consenso della persona (art. 17 cpv. 6 e art. 19 cpv. 5 LL). Chiarisci quindi già nel contratto di lavoro se interventi a turni, notturni o domenicali fanno parte del posto."
+    }
+   ],
+   "_src": "5e310eb8ec87"
   }
  }
 }

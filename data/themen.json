@@ -1214,15 +1214,19 @@
       "sections": [
         {
           "h": "Die wichtigsten Sperrfristen",
-          "p": "Bei unverschuldeter Arbeitsunfähigkeit wegen Krankheit oder Unfall gilt eine Sperrfrist von 30 Tagen im ersten Dienstjahr, 90 Tagen vom zweiten bis und mit fünften Dienstjahr und 180 Tagen ab dem sechsten Dienstjahr. Während der Schwangerschaft und in den 16 Wochen nach der Niederkunft ist eine Kündigung durch den Arbeitgeber ausgeschlossen. Geschützt sind unter anderem auch Personen im obligatorischen Militär-, Zivilschutz- oder Zivildienst: während des Dienstes und, wenn er mehr als elf Tage dauert, zusätzlich vier Wochen davor und danach."
+          "p": "Bei unverschuldeter Arbeitsunfähigkeit wegen Krankheit oder Unfall gilt eine Sperrfrist von 30 Tagen im ersten Dienstjahr, 90 Tagen vom zweiten bis und mit fünften Dienstjahr und 180 Tagen ab dem sechsten Dienstjahr; auch eine teilweise Arbeitsunfähigkeit genügt. Während der Schwangerschaft und in den 16 Wochen nach der Niederkunft ist eine Kündigung durch den Arbeitgeber ausgeschlossen. Geschützt sind unter anderem auch Personen im obligatorischen Militär-, Zivilschutz- oder Zivildienst: während des Dienstes und, wenn er mehr als elf Tage dauert, zusätzlich vier Wochen davor und danach. Weitere Sperrfristen gelten bis zum Ende eines verlängerten Mutterschaftsurlaubs bei Spitalaufenthalt des Neugeborenen, solange der Anspruch auf Betreuungsurlaub für ein schwer krankes oder verunfalltes Kind besteht (höchstens sechs Monate), seit 2024 während der Urlaube des hinterlassenen Elternteils, wenn Mutter oder Vater kurz nach der Geburt stirbt, sowie bei bewilligten Einsätzen für Hilfsaktionen im Ausland (Art. 336c Abs. 1 OR)."
         },
         {
           "h": "Kündigung während oder vor der Sperrfrist",
           "p": "Eine Kündigung, die der Arbeitgeber während einer Sperrfrist ausspricht, ist nichtig und muss nach Ablauf wiederholt werden. Wurde die Kündigung vorher ausgesprochen und beginnt die Sperrfrist während der Kündigungsfrist, wird diese unterbrochen und erst nach Ende der Sperrfrist fortgesetzt. Gilt ein bestimmter Endtermin, etwa ein Monatsende, verschiebt sich das Ende auf den nächstfolgenden Endtermin."
         },
         {
+          "h": "Was die Rechtsprechung präzisiert",
+          "p": "Eine neue Krankheit oder ein neuer Unfall ohne Zusammenhang mit einer früheren Arbeitsunfähigkeit löst eine neue Sperrfrist aus, Rückfälle und Verschlimmerungen nicht (BGer 4A_549/2024). Die Beweislast für die Unabhängigkeit trägt die Arbeitnehmerin oder der Arbeitnehmer; wer einen Vertrauensarzt beizieht, muss dessen Beurteilung aber auch gegen sich gelten lassen (BGer 4A_236/2026). Ist die Arbeitsunfähigkeit rein arbeitsplatzbezogen, etwa wegen eines Konflikts, und hindert sie die Person nicht an einer Stelle bei einem anderen Arbeitgeber, greift die Sperrfrist nach der Rechtsprechung nicht (BGer 1C_595/2023, Bundespersonalrecht mit Verweis auf Art. 336c OR); den Nachweis muss in der Regel der Arbeitgeber mit einem Vertrauensarzt erbringen. Massgebend für die Frage, ob eine Kündigung in eine Sperrfrist fällt, ist der Zugang der Kündigung, nicht das Datum auf dem Schreiben. Ein kantonales Urteil hat die Berufung auf eine dreitägige Arbeitsunfähigkeit nach einem Routineeingriff als rechtsmissbräuchlich beurteilt (AppGer BS ZB.2026.6); dagegen ist eine Beschwerde beim Bundesgericht hängig, verlassen sollte man sich darauf nicht."
+        },
+        {
           "h": "Worauf HR achten sollte",
-          "p": "Vor jeder Kündigung lohnt sich ein Blick auf laufende Absenzen, Arztzeugnisse und bekannte Schwangerschaften. Mehrere Krankheiten mit unterschiedlichen Ursachen können je eine eigene Sperrfrist auslösen. Die Sperrfristen gelten nicht für Kündigungen durch die Arbeitnehmenden und nicht für fristlose Entlassungen aus wichtigem Grund; dort gelten aber eigene strenge Voraussetzungen."
+          "p": "Vor jeder Kündigung lohnt sich ein Blick auf laufende Absenzen, Arztzeugnisse und bekannte Schwangerschaften. Sichere den Zugang der Kündigung beweisbar, besonders kurz vor einem Monatsende. Bei Zweifeln an einem Arztzeugnis kannst du eine vertrauensärztliche Untersuchung anordnen; die Diagnose selbst darfst du nicht verlangen. Die Sperrfristen gelten nicht für Kündigungen durch die Arbeitnehmenden, nicht für einvernehmliche Aufhebungsverträge und nicht für fristlose Entlassungen aus wichtigem Grund; dort gelten aber eigene strenge Voraussetzungen. Wird trotz behaupteter Arbeitsplatzbezogenheit gekündigt, ist eine vorsorgliche zweite Kündigung nach Ablauf der hypothetischen Sperrfrist ein verbreitetes Mittel, das Risiko zu begrenzen."
         }
       ],
       "faq": [
@@ -1237,6 +1241,18 @@
         {
           "q": "Was passiert mit einer Kündigung, die während der Sperrfrist ausgesprochen wurde?",
           "a": "Sie ist nichtig, also unwirksam. Der Arbeitgeber muss nach Ablauf der Sperrfrist erneut kündigen."
+        },
+        {
+          "q": "Löst jede neue Krankheit eine neue Sperrfrist aus?",
+          "a": "Ja, wenn sie mit der früheren Arbeitsunfähigkeit nicht zusammenhängt. Rückfälle und Verschlimmerungen derselben Krankheit lösen keine neue Sperrfrist aus. Die Unabhängigkeit muss die Arbeitnehmerin oder der Arbeitnehmer beweisen (BGer 4A_549/2024, 4A_236/2026)."
+        },
+        {
+          "q": "Gilt die Sperrfrist auch bei einer arbeitsplatzbezogenen Arbeitsunfähigkeit?",
+          "a": "Nach der Rechtsprechung nicht, wenn die Beeinträchtigung so beschränkt ist, dass sie eine Stelle bei einem anderen Arbeitgeber nicht verhindert. Wirkt sich die Erkrankung auf das ganze Leben aus, etwa bei einem Burnout, greift die Sperrfrist. Den Nachweis sollte ein Vertrauensarzt erbringen."
+        },
+        {
+          "q": "Gilt die Sperrfrist auch bei einem Aufhebungsvertrag?",
+          "a": "Nein. Art. 336c OR schützt nur vor der ordentlichen Kündigung durch den Arbeitgeber. Ein Aufhebungsvertrag während einer Krankheit ist aber nur gültig, wenn beide Seiten Zugeständnisse machen und die Person den Inhalt versteht."
         }
       ],
       "tools": [
@@ -1244,7 +1260,13 @@
       ],
       "refs": [
         "Art. 336c OR",
-        "Art. 336d OR"
+        "Art. 336d OR",
+        "Art. 335b Abs. 3 OR",
+        "Art. 328b OR",
+        "BGer 4A_549/2024",
+        "BGer 4A_236/2026",
+        "BGer 1C_595/2023",
+        "AppGer BS ZB.2026.6"
       ],
       "match": {
         "tags": [
@@ -1259,7 +1281,7 @@
           "krank"
         ]
       },
-      "stand": "2026-12-01"
+      "stand": "2026-12-25"
     },
     {
       "slug": "fristlose-kuendigung",
@@ -1275,11 +1297,15 @@
         },
         {
           "h": "Schnell handeln",
-          "p": "Wer fristlos kündigen will, muss rasch reagieren. Nach der Rechtsprechung des Bundesgerichts steht nur eine kurze Bedenkzeit zur Verfügung, in der Regel wenige Arbeitstage, um den Sachverhalt abzuklären und zu entscheiden. Wartet der Arbeitgeber zu lange, gilt dies als Zeichen, dass die Fortsetzung doch zumutbar ist."
+          "p": "Wer fristlos kündigen will, muss rasch reagieren. Nach der Rechtsprechung des Bundesgerichts steht in der Regel nur eine Bedenkzeit von zwei bis drei Arbeitstagen zur Verfügung. Mehr Zeit ist zulässig, soweit der Sachverhalt zuerst abgeklärt werden muss, etwa mit einer Anhörung der betroffenen Person, oder wenn ein Gremium wie der Verwaltungsrat entscheiden muss; dann ist zügig vorzugehen. Wartet der Arbeitgeber zu lange, gilt dies als Zeichen, dass die Fortsetzung doch zumutbar ist. Bewährt hat sich: Person sofort freistellen, Fakten und Zeugen festhalten, rechtliches Gehör gewähren und unmittelbar nach Abschluss der Abklärung entscheiden."
+        },
+        {
+          "h": "Was das Unternehmen weiss und was nachgeschoben werden darf",
+          "p": "Was zuständige Führungspersonen wissen und dulden, muss sich das Unternehmen anrechnen lassen: Ein Verhalten, das die Geschäftsleitung toleriert hat, rechtfertigt später kaum eine fristlose Kündigung (BGer 4A_56/2026). Gründe dürfen im Prozess nur nachgeschoben werden, wenn sie schon vor der Kündigung bestanden und dem Arbeitgeber damals weder bekannt waren noch bekannt sein konnten. Kläre deshalb vor dem Entscheid, wer intern was wusste, und nenne alle bekannten Gründe. Aktuelle Urteile zeigen zudem, wie stark Dienstalter, Vorgeschichte und Verhalten der Vorgesetzten gewichtet werden: Ein einmaliger Wutausbruch eines langjährigen Mitarbeiters genügte nicht (BGer 4A_444/2026), ebenso wenig mehrere kleinere Verfehlungen trotz früherer Verwarnungen (BGer 4A_448/2025)."
         },
         {
           "h": "Folgen einer ungerechtfertigten fristlosen Kündigung",
-          "p": "Auch eine ungerechtfertigte fristlose Kündigung beendet das Arbeitsverhältnis sofort. Der Arbeitgeber schuldet aber den Lohn, den die Person bis zum Ablauf der ordentlichen Kündigungsfrist verdient hätte, abzüglich dessen, was sie anderweitig verdient oder einspart. Zusätzlich kann das Gericht eine Entschädigung von bis zu sechs Monatslöhnen zusprechen (Art. 337c OR)."
+          "p": "Auch eine ungerechtfertigte fristlose Kündigung beendet das Arbeitsverhältnis sofort. Der Arbeitgeber schuldet aber den Lohn, den die Person bis zum Ablauf der ordentlichen Kündigungsfrist verdient hätte, abzüglich dessen, was sie anderweitig verdient, absichtlich zu verdienen unterlassen oder eingespart hat. Zusätzlich kann das Gericht eine Entschädigung von bis zu sechs Monatslöhnen zusprechen (Art. 337c OR); wie das Unternehmen bei der Trennung auftritt, beeinflusst deren Höhe. Verlässt umgekehrt ein Mitarbeiter die Stelle ohne wichtigen Grund fristlos, schuldet er dem Arbeitgeber eine Entschädigung von einem Viertel eines Monatslohns und allenfalls weiteren Schadenersatz (Art. 337d OR). Bei Zweifeln ist die ordentliche Kündigung mit Freistellung meist der günstigere Weg: Sie kostet den Lohn der Kündigungsfrist, vermeidet aber die Entschädigung nach Art. 337c Abs. 3 OR."
         }
       ],
       "faq": [
@@ -1289,11 +1315,19 @@
         },
         {
           "q": "Wie schnell muss der Arbeitgeber fristlos kündigen?",
-          "a": "Sehr rasch nach Kenntnis des Grundes. Die Gerichte gewähren meist nur wenige Arbeitstage Bedenkzeit; für Abklärungen kann etwas mehr Zeit zulässig sein."
+          "a": "Sehr rasch nach Kenntnis des Grundes. Die Gerichte gewähren in der Regel zwei bis drei Arbeitstage Bedenkzeit; für notwendige Abklärungen oder Entscheide eines Gremiums kann etwas mehr Zeit zulässig sein."
         },
         {
           "q": "Was kostet eine ungerechtfertigte fristlose Kündigung?",
           "a": "Lohnersatz bis zum Ende der ordentlichen Kündigungsfrist und zusätzlich eine Entschädigung von bis zu sechs Monatslöhnen (Art. 337c OR)."
+        },
+        {
+          "q": "Darf ich nach der fristlosen Kündigung weitere Gründe nachschieben?",
+          "a": "Nur Gründe, die schon vor der Kündigung bestanden und dir damals weder bekannt waren noch bekannt sein konnten. Was bekannt war oder erst nach der Kündigung geschah, zählt nicht (BGer 4A_56/2026)."
+        },
+        {
+          "q": "Gelten die Sperrfristen auch bei einer fristlosen Kündigung?",
+          "a": "Nein. Die Sperrfristen nach Art. 336c OR betreffen nur die ordentliche Kündigung. Eine fristlose Kündigung aus wichtigem Grund ist auch während einer Krankheit möglich, wird bei zeitlicher Nähe zu einem Arztzeugnis aber besonders genau geprüft."
         }
       ],
       "tools": [
@@ -1302,7 +1336,13 @@
       "refs": [
         "Art. 337 OR",
         "Art. 337c OR",
-        "Art. 337d OR"
+        "Art. 337d OR",
+        "Art. 336c OR",
+        "BGE 138 I 113",
+        "BGer 4A_56/2026",
+        "BGer 4A_444/2026",
+        "BGer 4A_448/2025",
+        "BGer 4A_223/2026"
       ],
       "match": {
         "tags": [
@@ -1313,7 +1353,7 @@
           "fristlos"
         ]
       },
-      "stand": "2026-12-01"
+      "stand": "2026-12-25"
     },
     {
       "slug": "massenentlassung",
@@ -6198,6 +6238,147 @@
         }
       ],
       "stand": "2026-12-18"
+    },
+    {
+      "slug": "arbeitszeit-ruhezeit",
+      "category": "arbeitsrecht",
+      "short": "Arbeitszeit und Ruhezeit",
+      "title": "Arbeitszeit und Ruhezeit: Höchstarbeitszeit, Pausen, Nacht- und Sonntagsarbeit, Pikett",
+      "seo_title": "Arbeitszeit Schweiz: Ruhezeit, Nachtarbeit, Pikett",
+      "description": "Höchstarbeitszeit, Überzeit, Pausen, Ruhezeit, Nacht- und Sonntagsarbeit und Pikettdienst nach Arbeitsgesetz: Was Arbeitgeber planen dürfen und was gilt.",
+      "intro": "Das Arbeitsgesetz (ArG) legt fest, wie lange und wann Mitarbeitende arbeiten dürfen und wie viel Ruhe ihnen zusteht. Die Regeln sind öffentliches Recht: Die Arbeitsinspektorate kontrollieren sie, und sie lassen sich nicht durch Vertrag wegbedingen. Innerhalb dieses Rahmens hat der Arbeitgeber aber erheblichen Spielraum bei der Planung, etwa bei Abendarbeit, Schichtmodellen, Pikett oder dem Ausgleich von Überzeit mit Freizeit. Diese Seite fasst die wichtigsten Werte und Pflichten aus Arbeitgebersicht zusammen.",
+      "sections": [
+        {
+          "h": "Für wen das Arbeitsgesetz gilt",
+          "p": "Die Arbeits- und Ruhezeitvorschriften gelten für die meisten privaten Betriebe in Industrie, Gewerbe, Handel und Dienstleistung. Ausgenommen sind unter anderem öffentliche Verwaltungen, die Landwirtschaft, private Haushalte und höhere leitende Angestellte mit weitreichenden Entscheidungsbefugnissen (Art. 2 und 3 ArG); diese Ausnahme wird eng ausgelegt, ein Titel oder ein hoher Lohn genügt nicht. Für einzelne Branchen und Betriebsarten wie Spitäler, Gastgewerbe oder Bäckereien enthält die Verordnung 2 (ArGV 2) Sonderbestimmungen, für Jugendliche gelten strengere Regeln. Unabhängig vom Arbeitsgesetz bleibt die Fürsorgepflicht nach Art. 328 OR, die auch bei Kaderleuten übermässige Belastung verbietet."
+        },
+        {
+          "h": "Höchstarbeitszeit und Überzeit",
+          "p": "Die wöchentliche Höchstarbeitszeit beträgt 45 Stunden für Mitarbeitende in industriellen Betrieben, für Büropersonal, technische und andere Angestellte sowie für das Verkaufspersonal in Grossbetrieben des Detailhandels, für alle übrigen 50 Stunden (Art. 9 ArG). Wer darüber hinaus arbeitet, leistet Überzeit. Sie ist nur ausnahmsweise zulässig, etwa wegen dringender Arbeit, ausserordentlichen Arbeitsandrangs, Inventaren und Abschlüssen oder Betriebsstörungen, und darf höchstens zwei Stunden pro Tag sowie 170 Stunden (45-Stunden-Woche) beziehungsweise 140 Stunden (50-Stunden-Woche) pro Kalenderjahr betragen (Art. 12 ArG). Der Lohnzuschlag beträgt mindestens 25 Prozent; beim Büropersonal, bei technischen und anderen Angestellten sowie beim Verkaufspersonal in Grossbetrieben erst ab der 61. Überzeitstunde im Jahr. Wird die Überzeit im Einverständnis mit der Person innert angemessener Frist mit gleich viel Freizeit ausgeglichen, entfällt der Zuschlag (Art. 13 ArG). Zu unterscheiden sind die Überstunden nach Art. 321c OR, also Arbeit über die vertragliche, aber unter der gesetzlichen Höchstarbeitszeit: Sie lassen sich mit schriftlicher Abrede vertraglich abgelten, die Überzeit nach Arbeitsgesetz nicht."
+        },
+        {
+          "h": "Tages- und Abendarbeit, Pausen und Ruhezeit",
+          "p": "Tagesarbeit dauert von 6 bis 20 Uhr, Abendarbeit von 20 bis 23 Uhr; beide sind bewilligungsfrei. Abendarbeit kann der Arbeitgeber nach Anhörung der Arbeitnehmervertretung oder, wo es keine gibt, der Betroffenen einführen. Mit Zustimmung der Vertretung oder der Mehrheit der Betroffenen lässt sich der betriebliche Rahmen zwischen 5 und 24 Uhr verschieben, er darf aber höchstens 17 Stunden umfassen. Für die einzelne Person muss die Arbeit einschliesslich Pausen und Überzeit innerhalb von 14 Stunden liegen (Art. 10 ArG). Die Pausen betragen mindestens 15 Minuten bei mehr als fünfeinhalb Stunden, 30 Minuten bei mehr als sieben und eine Stunde bei mehr als neun Stunden Arbeit; dürfen Mitarbeitende den Arbeitsplatz nicht verlassen, gelten sie als Arbeitszeit (Art. 15 ArG). Die tägliche Ruhezeit beträgt mindestens elf aufeinanderfolgende Stunden; für Erwachsene darf sie einmal pro Woche auf acht Stunden sinken, wenn im Schnitt von zwei Wochen elf Stunden eingehalten werden (Art. 15a ArG). Die Arbeitszeiten sind in der Regel zwei Wochen im Voraus bekannt zu geben (Art. 69 ArGV 1)."
+        },
+        {
+          "h": "Nachtarbeit",
+          "p": "Arbeit zwischen 23 und 6 Uhr ist grundsätzlich verboten und braucht eine Bewilligung (Art. 16 und 17 ArG). Dauernde oder regelmässig wiederkehrende Nachtarbeit bewilligt das SECO, wenn sie aus technischen oder wirtschaftlichen Gründen unentbehrlich ist; vorübergehende Nachtarbeit bewilligt der Kanton bei einem nachgewiesenen dringenden Bedürfnis. Für bestimmte Betriebsarten ist Nachtarbeit nach ArGV 2 ohne Bewilligung zulässig. In jedem Fall braucht es das Einverständnis der Person (Art. 17 Abs. 6 ArG). Bei vorübergehender Nachtarbeit ist ein Lohnzuschlag von mindestens 25 Prozent geschuldet. Bei dauernder oder regelmässiger Nachtarbeit gibt es stattdessen eine Zeitgutschrift von 10 Prozent der Nachtarbeitszeit, die innert eines Jahres als Ausgleichsruhe zu gewähren ist; sie entfällt unter anderem bei einer durchschnittlichen Schichtdauer von höchstens sieben Stunden inklusive Pausen oder bei einer Vier-Nächte-Woche (Art. 17b ArG). Wer längere Zeit Nachtarbeit leistet, hat Anspruch auf eine medizinische Untersuchung und Beratung (Art. 17c ArG)."
+        },
+        {
+          "h": "Sonntagsarbeit und Feiertage",
+          "p": "Von Samstag 23 Uhr bis Sonntag 23 Uhr ist Arbeit grundsätzlich verboten (Art. 18 ArG). Ausnahmen brauchen eine Bewilligung oder eine Befreiung nach ArGV 2 und das Einverständnis der Person. Für vorübergehende Sonntagsarbeit ist ein Lohnzuschlag von 50 Prozent geschuldet (Art. 19 ArG). Sonntagsarbeit bis fünf Stunden ist mit Freizeit auszugleichen; dauert sie länger, ist in der Woche davor oder danach ein Ersatzruhetag von mindestens 24 aufeinanderfolgenden Stunden an einem Werktag zu gewähren, und innert zweier Wochen muss mindestens einmal ein ganzer Sonntag frei sein (Art. 20 ArG). Der 1. August ist dem Sonntag gleichgestellt, die Kantone können höchstens acht weitere Feiertage gleichstellen (Art. 20a ArG). Im Detailhandel dürfen die Kantone weiterhin höchstens vier Sonntage pro Jahr ohne Bewilligung für den Verkauf freigeben; eine Ausweitung auf zwölf Sonntage ist im Dezember 2026 im Parlament endgültig gescheitert."
+        },
+        {
+          "h": "Pikettdienst",
+          "p": "Beim Pikettdienst halten sich Mitarbeitende neben der normalen Arbeit für Einsätze bei Störungen, Notfällen oder Kontrollgängen bereit (Art. 14 ArGV 1). Eine Person darf innerhalb von vier Wochen an höchstens sieben Tagen Pikett leisten; danach folgen zwei Wochen ohne Pikett. Ausnahmsweise sind bis 14 Tage in vier Wochen zulässig, wenn der Betrieb aufgrund seiner Grösse und Struktur nicht genügend Personal hat und im Jahresschnitt höchstens fünf Einsätze pro Monat anfallen. Kurzfristige Änderungen dürfen bei Mitarbeitenden mit Familienpflichten nur mit deren Einverständnis erfolgen. Pikett im Betrieb ist vollständig Arbeitszeit; Pikett ausserhalb zählt nur, soweit tatsächlich gearbeitet wird, samt Wegzeit (Art. 15 ArGV 1). Das Bundesgericht hat 2026 im Urteil 1C_505/2025 bestätigt, dass bei sehr kurzen Ausrückzeiten in einer vom Arbeitgeber gestellten Wohnung die ganze Zeit als Arbeitszeit gilt; massgebend ist, wie frei die Person über ihre Zeit verfügen kann. Für Spitäler und Kliniken gelten Sonderregeln (Art. 8a ArGV 2). Auch reine Bereitschaft ist zu entschädigen, der Ansatz darf nach der Rechtsprechung aber tiefer sein als der normale Lohn (BGE 124 III 249); halte ihn im Vertrag oder Reglement fest."
+        },
+        {
+          "h": "Spielräume und politische Entwicklung",
+          "p": "Arbeitgeber können die Regeln aktiv nutzen: Abendarbeit bis 23 Uhr ohne Bewilligung einplanen, den betrieblichen Rahmen mit Zustimmung der Belegschaft verschieben, Überzeit nach Absprache mit Freizeit statt Zuschlag ausgleichen und für Mitarbeitende mit viel Zeitautonomie die vereinfachte Arbeitszeiterfassung vereinbaren. Wichtig bleibt die Dokumentation, denn ohne Zeiterfassung lassen sich weder Überzeit noch Ruhezeiten belegen. Politisch ist eine Lockerung für Homeoffice unterwegs: Mit der parlamentarischen Initiative 16.484 wollen National- und Ständerat für Erwachsene mit vereinbarter Telearbeit und grosser Zeitautonomie den täglichen Rahmen von 14 auf 17 Stunden erweitern und die Ruhezeit auf neun Stunden senken. Der Ständerat hat am 15. Dezember 2026 zugestimmt, bei der bewilligungsfreien Sonntagsarbeit und beim Recht auf Nichterreichbarkeit bestehen aber noch Differenzen. In Kraft ist nichts; bis auf Weiteres gelten die heutigen Regeln."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wie viele Stunden pro Woche darf man in der Schweiz höchstens arbeiten?",
+          "a": "45 Stunden für Industrie, Büropersonal, technische und andere Angestellte sowie Verkaufspersonal in Grossbetrieben des Detailhandels, 50 Stunden für alle übrigen (Art. 9 ArG). Darüber hinaus ist Überzeit nur ausnahmsweise und begrenzt zulässig: höchstens zwei Stunden pro Tag und 170 beziehungsweise 140 Stunden pro Jahr."
+        },
+        {
+          "q": "Wie lange muss die Ruhezeit zwischen zwei Arbeitstagen sein?",
+          "a": "Mindestens elf aufeinanderfolgende Stunden. Für Erwachsene darf sie einmal pro Woche auf acht Stunden verkürzt werden, wenn im Durchschnitt von zwei Wochen elf Stunden eingehalten werden (Art. 15a ArG)."
+        },
+        {
+          "q": "Ist Arbeit bis 23 Uhr bewilligungspflichtig?",
+          "a": "Nein. Abendarbeit von 20 bis 23 Uhr ist bewilligungsfrei; der Arbeitgeber muss vorher die Arbeitnehmervertretung oder die betroffenen Mitarbeitenden anhören. Die Arbeit einer Person muss aber samt Pausen und Überzeit innerhalb von 14 Stunden liegen."
+        },
+        {
+          "q": "Welcher Zuschlag gilt für Nacht- und Sonntagsarbeit?",
+          "a": "Bei vorübergehender Nachtarbeit mindestens 25 Prozent Lohnzuschlag, bei dauernder oder regelmässiger Nachtarbeit 10 Prozent Zeitgutschrift. Bei vorübergehender Sonntagsarbeit 50 Prozent Lohnzuschlag, dazu Ersatzruhe nach Art. 20 ArG."
+        },
+        {
+          "q": "Zählt Pikett zu Hause als Arbeitszeit?",
+          "a": "Nur die tatsächlichen Einsätze und die Wegzeit (Art. 15 Abs. 2 ArGV 1). Muss die Person aber so rasch ausrücken, dass sie faktisch an einen Ort gebunden ist, kann die ganze Pikettzeit als Arbeitszeit gelten. Die reine Bereitschaft ist trotzdem zu entschädigen, ein tieferer Ansatz ist zulässig."
+        },
+        {
+          "q": "Darf ich Mitarbeitende gegen ihren Willen nachts oder sonntags einsetzen?",
+          "a": "Nein. Für Nacht- und Sonntagsarbeit braucht es neben der Bewilligung oder Befreiung das Einverständnis der Person (Art. 17 Abs. 6 und Art. 19 Abs. 5 ArG). Kläre deshalb schon im Arbeitsvertrag, ob Schicht-, Nacht- oder Sonntagseinsätze zur Stelle gehören."
+        }
+      ],
+      "checklist": [
+        {
+          "h": "Arbeitszeiten rechtssicher planen",
+          "items": [
+            {
+              "t": "Geltungsbereich klären",
+              "d": "Untersteht der Betrieb dem Arbeitsgesetz, gelten Sonderbestimmungen nach ArGV 2, wer ist höherer leitender Angestellter?"
+            },
+            {
+              "t": "Höchstarbeitszeit bestimmen",
+              "d": "45 oder 50 Stunden pro Woche je Personalkategorie festhalten und Überzeit pro Person und Jahr überwachen."
+            },
+            {
+              "t": "Einsatzpläne rechtzeitig bekannt geben",
+              "d": "In der Regel zwei Wochen im Voraus; Pausen, 14-Stunden-Rahmen und elf Stunden Ruhezeit einplanen."
+            },
+            {
+              "t": "Bewilligungen prüfen",
+              "d": "Für Nacht- und Sonntagsarbeit Bewilligung oder Befreiung nach ArGV 2 klären und das Einverständnis der Mitarbeitenden schriftlich festhalten."
+            },
+            {
+              "t": "Zuschläge und Ausgleich regeln",
+              "d": "Überzeit-, Nacht- und Sonntagszuschläge, Zeitgutschriften und Ersatzruhe im Lohnsystem korrekt abbilden."
+            },
+            {
+              "t": "Pikett organisieren",
+              "d": "Höchstens sieben Tage in vier Wochen pro Person, Interventionszeit und Pikettentschädigung im Reglement festlegen."
+            },
+            {
+              "t": "Zeiterfassung sicherstellen",
+              "d": "Arbeitszeit vollständig oder vereinfacht erfassen und die Unterlagen mindestens fünf Jahre aufbewahren."
+            }
+          ]
+        }
+      ],
+      "tools": [],
+      "refs": [
+        "Art. 2 und 3 ArG",
+        "Art. 9 ArG",
+        "Art. 10 ArG",
+        "Art. 12 ArG",
+        "Art. 13 ArG",
+        "Art. 15 ArG",
+        "Art. 15a ArG",
+        "Art. 16 und 17 ArG",
+        "Art. 17b ArG",
+        "Art. 17c ArG",
+        "Art. 18 bis 20a ArG",
+        "Art. 14 ArGV 1",
+        "Art. 15 ArGV 1",
+        "Art. 69 ArGV 1",
+        "Art. 8a ArGV 2",
+        "Art. 321c OR",
+        "Art. 328 OR",
+        "BGE 124 III 249",
+        "BGer 1C_505/2025"
+      ],
+      "match": {
+        "tags": [
+          "Arbeitszeit",
+          "Ruhezeit",
+          "Nachtarbeit",
+          "Sonntagsarbeit",
+          "Pikettdienst",
+          "Arbeitsgesetz",
+          "Überzeit"
+        ],
+        "words": [
+          "Ruhezeit",
+          "Nachtarbeit",
+          "Sonntagsarbeit",
+          "Pikett",
+          "Arbeitsgesetz"
+        ]
+      },
+      "stand": "2026-12-25"
     }
   ]
 }
