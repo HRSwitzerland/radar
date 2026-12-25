@@ -143,6 +143,50 @@
     "Simplement ignorer un certificat douteux au lieu de faire appel à un médecin-conseil."
    ],
    "_src": "8d558775f00a"
+  },
+  "ferien-waehrend-freistellung-beziehen": {
+   "title": "Les vacances doivent-elles être prises pendant la libération de l'obligation de travailler ?",
+   "kurz": "En règle générale oui, et cela même sans instruction expresse : les collaborateurs libérés de l'obligation de travailler doivent prendre leur solde de vacances dans la mesure du possible pendant la libération, tant qu'il leur reste suffisamment de temps pour chercher un emploi. Ce qui compte, c'est le rapport entre la durée de la libération et le nombre de jours de vacances restants. Cela ne vaut pas automatiquement pour les heures supplémentaires ; leur compensation requiert une base contractuelle ou l'accord des collaborateurs.",
+   "sections": [
+    {
+     "h": "Principe : les vacances sont absorbées par la libération",
+     "p": "La loi ne règle pas expressément la libération de l'obligation de travailler. Le Tribunal fédéral a toutefois jugé que les collaborateurs libérés doivent prendre leurs jours de vacances dans la mesure du possible, sans que l'employeur doive l'ordonner (ATF 128 III 271 consid. 4). Il se fonde sur le devoir de fidélité, qui s'applique jusqu'au dernier jour des rapports de travail (art. 321a CO) : qui est libéré tout en étant payé doit utiliser le temps libre comme des vacances et ne pas occasionner en plus à l'employeur une indemnité de vacances. Parallèlement, l'interdiction de remplacer les vacances par de l'argent continue de s'appliquer : pendant les rapports de travail, les vacances doivent être effectivement prises et ne peuvent pas être remplacées par des prestations en argent (art. 329d al. 2 CO). Un paiement à la fin n'entre en ligne de compte que dans la mesure où la prise des vacances jusqu'au départ n'était pas possible ou pas exigible."
+    },
+    {
+     "h": "Quand la libération est-elle assez longue ?",
+     "p": "Il n'existe pas de formule fixe. Ce qui compte, c'est le rapport entre la durée de la libération et le nombre de jours de vacances restants, calculé en jours ouvrables et non en jours civils. Il doit en outre rester suffisamment de temps pour la recherche d'emploi, car elle a la priorité sur la prise des vacances (art. 329 al. 3 CO). Les tribunaux tiennent aussi compte de la durée du délai de congé et de la difficulté pour la personne de trouver un nouvel emploi, par exemple en raison de son âge. La pratique est plutôt généreuse en faveur de l'employeur : le Tribunal fédéral a considéré comme pris 38 jours de vacances restants pour 137 jours ouvrables de libération, même pour un collaborateur de près de 60 ans (TF 4A_83/2019 consid. 4), et a admis dans un autre cas 13 jours de vacances pour 35 jours ouvrables de libération (TF 4A_178/2017 consid. 8). La règle empirique répandue selon laquelle les vacances ne devraient pas représenter plus d'environ un tiers de la libération n'est qu'un repère ; c'est toujours le cas d'espèce qui compte."
+    },
+    {
+     "h": "La maladie et un nouvel emploi réduisent le temps imputable",
+     "p": "Les jours où la personne est en incapacité de travail pour cause de maladie ou d'accident ne sont pas disponibles pour le repos. Dans l'affaire 4A_83/2019, les tribunaux n'ont donc pas compté les jours d'hospitalisation dans la durée de la libération. Une incapacité de travail survenue après le congé peut en outre prolonger le délai de congé selon l'art. 336c al. 2 CO ; la libération se poursuit alors en règle générale jusqu'au nouveau terme, ce qui crée à son tour du temps pour prendre les vacances. Si la personne commence un nouvel emploi avant la fin du délai de congé, le temps à partir de l'entrée en fonction ne compte plus comme temps libre pour les vacances (ATF 128 III 271 consid. 4b). Elle doit en règle générale se laisser imputer le nouveau salaire (art. 324 al. 2 CO), sauf si tu y as renoncé."
+    },
+    {
+     "h": "Heures supplémentaires : ici, tu as besoin d'une base",
+     "p": "Contrairement aux vacances, la loi ne permet à l'employeur de compenser les heures supplémentaires par du temps libre qu'avec l'accord des collaborateurs (art. 321c al. 2 CO). Le Tribunal fédéral a retenu que cela vaut aussi en cas de libération de l'obligation de travailler (TF 4C.337/2001). En l'absence de réglementation, la personne peut donc exiger le paiement de son solde d'heures supplémentaires malgré une longue libération. Tu peux te protéger en prévoyant dans le contrat de travail ou le règlement du personnel que l'employeur peut ordonner la compensation des heures supplémentaires, expressément aussi pendant une libération, ou en consignant la compensation des heures supplémentaires dans une convention de libération signée par les deux parties."
+    },
+    {
+     "h": "Comment te protéger",
+     "p": "Même si les vacances sont en principe absorbées sans instruction : indique expressément dans la déclaration de libération que le solde de vacances (avec le nombre de jours) et, dans la mesure où le contrat le permet, le solde d'heures supplémentaires doivent être pris pendant la libération et sont ainsi compensés. Cela évite les litiges d'interprétation et montre que tu as exigé la prise. La situation probatoire est également importante : en cas de litige, c'est l'employeur qui doit prouver combien de jours de vacances ont été pris (ATF 128 III 271 consid. 2a). Consigne donc par écrit le solde de vacances et d'heures supplémentaires au début de la libération et exige que toute incapacité de travail et toute entrée en fonction te soient annoncées immédiatement. Si la libération est courte par rapport au solde, prévois le paiement du reste avec le décompte final."
+    }
+   ],
+   "checklist": [
+    "Déterminer le solde de vacances et d'heures supplémentaires au début de la libération en jours ouvrables et le consigner par écrit.",
+    "Vérifier le rapport entre la durée de la libération et les jours de vacances restants, en tenant compte de suffisamment de temps pour la recherche d'emploi.",
+    "Indiquer expressément dans la déclaration de libération que le solde de vacances (avec le nombre de jours) est pris pendant la libération.",
+    "N'ordonner la compensation des heures supplémentaires que si le contrat ou le règlement le permet, sinon la convenir par écrit.",
+    "Prévoir une obligation d'annoncer toute incapacité de travail et toute entrée en fonction pendant la libération.",
+    "En cas de maladie, calculer la nouvelle date de départ selon l'art. 336c al. 2 CO et ne pas compter les jours de maladie comme vacances.",
+    "En cas de libération courte et de solde élevé, prévoir le paiement du solde de vacances dans le décompte final."
+   ],
+   "fehler": [
+    "Partir du principe que les vacances sont automatiquement compensées lors de toute libération, même si celle-ci est à peine plus longue que le solde de vacances.",
+    "Compter des jours civils au lieu de jours ouvrables pour calculer le rapport entre libération et vacances.",
+    "Déclarer unilatéralement les heures supplémentaires « compensées par la libération » sans base contractuelle ni accord.",
+    "Imputer comme vacances prises les jours de maladie pendant la libération.",
+    "Ne pas documenter les soldes : en cas de litige, l'employeur supporte le fardeau de la preuve de la prise des vacances."
+   ],
+   "seo_title": "Vacances pendant la libération : faut-il les prendre ?",
+   "_src": "4bafc6d0e319"
   }
  }
 }

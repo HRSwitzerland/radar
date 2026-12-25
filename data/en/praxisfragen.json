@@ -143,6 +143,50 @@
     "Simply ignoring a dubious certificate instead of involving a medical examiner."
    ],
    "_src": "8d558775f00a"
+  },
+  "ferien-waehrend-freistellung-beziehen": {
+   "title": "Does holiday have to be taken during garden leave?",
+   "kurz": "As a rule, yes, and even without an express instruction: employees on garden leave must take their remaining holiday during the garden leave where possible, as long as enough time remains for the job search. What counts is the ratio between the length of the garden leave and the number of open holiday days. This does not apply automatically to overtime; compensating it requires a contractual basis or the employees' consent.",
+   "sections": [
+    {
+     "h": "Principle: holiday is absorbed by garden leave",
+     "p": "The law does not expressly regulate garden leave. However, the Federal Supreme Court has ruled that employees on garden leave must take their holiday days where possible, without the employer having to order it (BGE 128 III 271 E. 4). The reasoning is based on the duty of loyalty, which applies until the last day of the employment relationship (Art. 321a CO): anyone released from work on full pay should use the free time like holiday and not cause the employer an additional holiday payment. At the same time, the ban on paying out holiday continues to apply: during the employment relationship, holiday must actually be taken and may not be replaced by money (Art. 329d para. 2 CO). A payment at the end only comes into question to the extent that taking the holiday before leaving was not possible or could not reasonably be expected."
+    },
+    {
+     "h": "When is garden leave long enough?",
+     "p": "There is no fixed formula. What counts is the ratio between the length of the garden leave and the number of open holiday days, calculated in working days, not calendar days. In addition, enough time must remain for the job search, because it takes priority over taking holiday (Art. 329 para. 3 CO). The courts also take into account the length of the notice period and how difficult it is for the person to find a new job, for example because of their age. Case law is fairly generous in the employer's favour: the Federal Supreme Court treated 38 open holiday days as taken during 137 working days of garden leave, even for an employee aged almost 60 (FSC 4A_83/2019 E. 4), and in another case accepted 13 holiday days during 35 working days of garden leave (FSC 4A_178/2017 E. 8). The widespread rule of thumb that holiday should make up no more than about a third of the garden leave is only a guide; the individual case always decides."
+    },
+    {
+     "h": "Illness and a new job reduce the time that counts",
+     "p": "Days on which the person is unable to work due to illness or accident are not available for rest. In case 4A_83/2019, the courts therefore did not count the days of hospitalisation towards the length of the garden leave. Incapacity for work after notice has been given can also extend the notice period under Art. 336c para. 2 CO; the garden leave then generally continues until the new end date, which in turn creates time for taking holiday. If the person starts a new job before the end of the notice period, the time from the start date no longer counts as free time for holiday (BGE 128 III 271 E. 4b). As a rule, they must accept that the new salary is offset (Art. 324 para. 2 CO), unless you have waived this."
+    },
+    {
+     "h": "Overtime: here you need a basis",
+     "p": "Unlike holiday, the law only allows the employer to compensate overtime with time off with the employees' consent (Art. 321c para. 2 CO). The Federal Supreme Court has held that this also applies during garden leave (FSC 4C.337/2001). Without a provision, the person can therefore demand payment of their overtime balance despite long garden leave. You can protect yourself by providing in the employment contract or staff regulations that the employer may order overtime to be compensated, expressly also during garden leave, or by recording the compensation of overtime in a garden leave agreement signed by both parties."
+    },
+    {
+     "h": "How to protect yourself",
+     "p": "Even though holiday is in principle absorbed without an instruction: state expressly in the garden leave notice that the holiday balance (with the number of days) and, where the contract allows, the overtime balance are to be taken during the garden leave and are thereby compensated. This avoids disputes over interpretation and shows that you required the holiday to be taken. The evidence also matters: in a dispute, the employer must prove how many holiday days were taken (BGE 128 III 271 E. 2a). So record the holiday and overtime balance in writing at the start of the garden leave and require that any incapacity for work and any start of a new job are reported to you immediately. If the garden leave is short in relation to the balance, plan to pay out the remainder with the final settlement."
+    }
+   ],
+   "checklist": [
+    "Determine the holiday and overtime balance in working days at the start of the garden leave and record it in writing.",
+    "Check the ratio between the length of the garden leave and the open holiday days, allowing enough time for the job search.",
+    "State expressly in the garden leave notice that the remaining holiday (with the number of days) is taken during the garden leave.",
+    "Only order overtime to be compensated if the contract or regulations allow it; otherwise agree it in writing.",
+    "Set a duty to report any incapacity for work and any start of a new job during the garden leave.",
+    "In case of illness, calculate the new leaving date under Art. 336c para. 2 CO and do not count sick days as holiday.",
+    "If the garden leave is short and the balance high, provide for payment of the remaining holiday in the final settlement."
+   ],
+   "fehler": [
+    "Assuming that holiday is automatically compensated with any garden leave, even if the garden leave is barely longer than the holiday balance.",
+    "Counting calendar days instead of working days when calculating the ratio between garden leave and holiday.",
+    "Unilaterally declaring overtime \"compensated by the garden leave\" without a contractual basis or consent.",
+    "Counting sick days during garden leave as holiday taken.",
+    "Not documenting balances: in a dispute, the employer bears the burden of proof that holiday was taken."
+   ],
+   "seo_title": "Holiday during garden leave: does it have to be taken?",
+   "_src": "4bafc6d0e319"
   }
  }
 }

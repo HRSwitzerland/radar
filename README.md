@@ -183,7 +183,7 @@ Hintergrundartikel (montags und mittwochs; freitags gilt weiter die Regel mit Hi
   - [ ] Mi 20.01.2027 · Kündigung älterer Mitarbeitender: Vorgehen Schritt für Schritt, aktuelle Rechtsprechung → `kuendigung-aeltere-mitarbeitende`
 
 Frage der Woche (freitags):
-  - [ ] Fr 25.12.2026 · «Müssen Ferien während der Freistellung bezogen werden?» → `freistellung`, `ferien`
+  - [x] Fr 25.12.2026 · «Müssen Ferien während der Freistellung bezogen werden?» → `freistellung`, `ferien` – erledigt am 25.12.2026: `ferien-waehrend-freistellung-beziehen`
   - [ ] Fr 01.01.2027 · «Verlängert sich die Probezeit, wenn jemand krank ist?» → `probezeit`
   - [ ] Fr 08.01.2027 · «Gilt ein Konkurrenzverbot auch ohne Entschädigung?» → `konkurrenzverbot`
   - [ ] Fr 15.01.2027 · «Gehören Geschenke und Gutscheine in den Lohnausweis?» → `lohnausweis`

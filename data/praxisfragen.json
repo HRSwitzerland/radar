@@ -2,6 +2,73 @@
   "_hinweis": "Praxisfragen («Frage der Woche»). Neueste zuerst. Fragen aus der Leserschaft werden anonymisiert. Felder: id, date, title (die Frage), category, kurz (Kurzantwort, 2-3 Sätze), sections [{h, p}], checklist, fehler, refs, themen (slugs), tools (Rechner-Keys), herkunft ('leser' oder 'praxis').",
   "fragen": [
     {
+      "id": "ferien-waehrend-freistellung-beziehen",
+      "date": "2026-12-25",
+      "title": "Müssen Ferien während der Freistellung bezogen werden?",
+      "category": "arbeitsrecht",
+      "herkunft": "praxis",
+      "kurz": "In der Regel ja, und zwar auch ohne ausdrückliche Anweisung: Freigestellte Mitarbeitende müssen ihre Restferien nach Möglichkeit während der Freistellung beziehen, solange daneben genug Zeit für die Stellensuche bleibt. Massgebend ist das Verhältnis zwischen der Dauer der Freistellung und den offenen Ferientagen. Für Überstunden gilt das nicht automatisch; ihre Kompensation braucht eine vertragliche Grundlage oder das Einverständnis der Mitarbeitenden.",
+      "sections": [
+        {
+          "h": "Grundsatz: Ferien gehen in der Freistellung auf",
+          "p": "Das Gesetz regelt die Freistellung nicht ausdrücklich. Das Bundesgericht hat aber entschieden, dass freigestellte Mitarbeitende ihre Ferientage nach Möglichkeit beziehen müssen, ohne dass der Arbeitgeber dies anordnen muss (BGE 128 III 271 E. 4). Begründet wird das mit der Treuepflicht, die bis zum letzten Tag des Arbeitsverhältnisses gilt (Art. 321a OR): Wer bezahlt freigestellt ist, soll die freie Zeit wie Ferien nutzen und dem Arbeitgeber nicht zusätzlich eine Ferienentschädigung verursachen. Gleichzeitig gilt das Abgeltungsverbot weiter: Ferien sind während des Arbeitsverhältnisses tatsächlich zu beziehen und dürfen nicht durch Geld ersetzt werden (Art. 329d Abs. 2 OR). Eine Auszahlung am Ende kommt nur in Frage, soweit der Bezug bis zum Austritt nicht möglich oder nicht zumutbar war."
+        },
+        {
+          "h": "Wann die Freistellung lang genug ist",
+          "p": "Eine feste Formel gibt es nicht. Massgebend ist das Verhältnis zwischen der Freistellungsdauer und der Anzahl offener Ferientage, gerechnet in Arbeitstagen, nicht in Kalendertagen. Daneben muss genug Zeit für die Stellensuche bleiben, denn sie hat Vorrang vor dem Ferienbezug (Art. 329 Abs. 3 OR). Die Gerichte berücksichtigen dabei auch die Länge der Kündigungsfrist und wie schwierig es für die Person ist, eine neue Stelle zu finden, etwa wegen ihres Alters. Die Praxis ist eher grosszügig zugunsten des Arbeitgebers: Das Bundesgericht hat 38 offene Ferientage bei 137 Arbeitstagen Freistellung als bezogen betrachtet, auch bei einem fast 60-jährigen Mitarbeiter (BGer 4A_83/2019 E. 4), und in einem anderen Fall 13 Ferientage bei 35 Arbeitstagen Freistellung zugelassen (BGer 4A_178/2017 E. 8). Die verbreitete Faustregel, dass die Ferien höchstens rund einen Drittel der Freistellung ausmachen sollten, ist nur ein Anhaltspunkt; es zählt immer der Einzelfall."
+        },
+        {
+          "h": "Krankheit und neue Stelle verkürzen die anrechenbare Zeit",
+          "p": "Tage, an denen die Person wegen Krankheit oder Unfall arbeitsunfähig ist, stehen nicht zur Erholung zur Verfügung. Im Fall 4A_83/2019 rechneten die Gerichte die Tage der Hospitalisierung deshalb nicht zur Freistellungsdauer. Eine Arbeitsunfähigkeit nach der Kündigung kann zudem die Kündigungsfrist nach Art. 336c Abs. 2 OR verlängern; die Freistellung dauert dann in der Regel bis zum neuen Endtermin weiter, was wiederum Zeit für den Ferienbezug schafft. Tritt die Person vor dem Ende der Kündigungsfrist eine neue Stelle an, zählt die Zeit ab Stellenantritt nicht mehr als Freizeit für die Ferien (BGE 128 III 271 E. 4b). Den neuen Lohn muss sie sich in der Regel anrechnen lassen (Art. 324 Abs. 2 OR), sofern du nicht darauf verzichtet hast."
+        },
+        {
+          "h": "Überstunden: hier brauchst du eine Grundlage",
+          "p": "Anders als Ferien darf der Arbeitgeber Überstunden nach dem Gesetz nur im Einverständnis mit den Mitarbeitenden durch Freizeit ausgleichen (Art. 321c Abs. 2 OR). Das Bundesgericht hat festgehalten, dass dies auch bei einer Freistellung gilt (BGer 4C.337/2001). Fehlt eine Regelung, kann die Person also trotz langer Freistellung die Auszahlung ihres Überstundensaldos verlangen. Absichern kannst du dich, indem Arbeitsvertrag oder Personalreglement vorsehen, dass der Arbeitgeber die Kompensation von Überstunden anordnen darf, ausdrücklich auch während einer Freistellung, oder indem du den Überstundenbezug in einer von beiden Seiten unterzeichneten Freistellungsvereinbarung festhältst."
+        },
+        {
+          "h": "So sicherst du dich ab",
+          "p": "Auch wenn Ferien grundsätzlich ohne Anweisung aufgehen: Halte in der Freistellungserklärung ausdrücklich fest, dass das Ferienguthaben (mit Angabe der Tage) und, soweit vertraglich zulässig, der Überstundensaldo während der Freistellung zu beziehen sind und damit abgegolten werden. Das vermeidet Streit über die Auslegung und zeigt, dass du den Bezug verlangt hast. Wichtig ist auch die Beweislage: Im Streitfall muss der Arbeitgeber beweisen, wie viele Ferientage bezogen wurden (BGE 128 III 271 E. 2a). Halte deshalb den Ferien- und Überstundensaldo per Freistellungsbeginn schriftlich fest und verlange, dass dir Arbeitsunfähigkeiten und ein Stellenantritt sofort gemeldet werden. Ist die Freistellung im Verhältnis zum Guthaben kurz, plane eine Auszahlung des Rests mit der Schlussabrechnung ein."
+        }
+      ],
+      "checklist": [
+        "Ferien- und Überstundensaldo per Beginn der Freistellung in Arbeitstagen feststellen und schriftlich festhalten.",
+        "Verhältnis zwischen Freistellungsdauer und offenen Ferientagen prüfen und genug Zeit für die Stellensuche einrechnen.",
+        "In der Freistellungserklärung ausdrücklich festhalten, dass die Restferien (mit Anzahl Tagen) während der Freistellung bezogen werden.",
+        "Überstundenkompensation nur anordnen, wenn Vertrag oder Reglement das erlauben, sonst schriftlich vereinbaren.",
+        "Meldepflicht für Arbeitsunfähigkeit und für einen Stellenantritt während der Freistellung festlegen.",
+        "Bei Krankheit das neue Austrittsdatum nach Art. 336c Abs. 2 OR berechnen und Krankheitstage nicht als Ferien zählen.",
+        "Bei kurzer Freistellung und hohem Guthaben die Auszahlung der Restferien in der Schlussabrechnung vorsehen."
+      ],
+      "fehler": [
+        "Davon ausgehen, dass Ferien bei jeder Freistellung automatisch abgegolten sind, auch wenn die Freistellung kaum länger ist als das Ferienguthaben.",
+        "Kalendertage statt Arbeitstage zählen, wenn das Verhältnis von Freistellung und Ferien berechnet wird.",
+        "Überstunden ohne vertragliche Grundlage oder Einverständnis einseitig als «mit der Freistellung kompensiert» erklären.",
+        "Krankheitstage während der Freistellung als bezogene Ferien anrechnen.",
+        "Keine Saldi dokumentieren: Im Streitfall trägt der Arbeitgeber die Beweislast für den Ferienbezug."
+      ],
+      "refs": [
+        "Art. 321a OR",
+        "Art. 321c Abs. 2 OR",
+        "Art. 324 Abs. 2 OR",
+        "Art. 329 Abs. 3 OR",
+        "Art. 329d Abs. 2 OR",
+        "Art. 336c Abs. 2 OR",
+        "BGE 128 III 271",
+        "BGer 4A_83/2019",
+        "BGer 4C.337/2001"
+      ],
+      "themen": [
+        "freistellung",
+        "ferien",
+        "unterschied-freistellung-ferien"
+      ],
+      "tools": [
+        "ferien",
+        "kuendigung"
+      ],
+      "seo_title": "Ferien während der Freistellung: Müssen sie bezogen werden?"
+    },
+    {
       "id": "ferien-verfallen-ende-jahr-auszahlen",
       "date": "2026-12-18",
       "title": "Verfallen nicht bezogene Ferien Ende Jahr, und dürfen wir sie auszahlen?",

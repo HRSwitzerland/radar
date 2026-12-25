@@ -143,6 +143,50 @@
     "Ignorare semplicemente un certificato dubbio invece di ricorrere a un medico di fiducia."
    ],
    "_src": "8d558775f00a"
+  },
+  "ferien-waehrend-freistellung-beziehen": {
+   "title": "Le vacanze devono essere godute durante l'esonero dall'obbligo di lavorare?",
+   "kurz": "Di regola sì, e anche senza un'istruzione esplicita: i collaboratori esonerati dall'obbligo di lavorare devono godere le vacanze residue per quanto possibile durante l'esonero, purché resti loro tempo sufficiente per la ricerca di un impiego. Determinante è il rapporto tra la durata dell'esonero e i giorni di vacanza aperti. Per le ore supplementari ciò non vale automaticamente; la loro compensazione richiede una base contrattuale o il consenso dei collaboratori.",
+   "sections": [
+    {
+     "h": "Principio: le vacanze sono assorbite dall'esonero",
+     "p": "La legge non disciplina espressamente l'esonero dall'obbligo di lavorare. Il Tribunale federale ha però stabilito che i collaboratori esonerati devono godere i loro giorni di vacanza per quanto possibile, senza che il datore di lavoro debba ordinarlo (DTF 128 III 271 consid. 4). La motivazione è il dovere di fedeltà, che vale fino all'ultimo giorno del rapporto di lavoro (art. 321a CO): chi è esonerato e retribuito deve utilizzare il tempo libero come vacanze e non causare al datore di lavoro anche un'indennità per vacanze. Nel contempo continua a valere il divieto di sostituire le vacanze con denaro: durante il rapporto di lavoro le vacanze vanno effettivamente godute e non possono essere sostituite da prestazioni in denaro (art. 329d cpv. 2 CO). Un pagamento alla fine entra in considerazione solo nella misura in cui il godimento fino all'uscita non era possibile o non era ragionevolmente esigibile."
+    },
+    {
+     "h": "Quando l'esonero è abbastanza lungo",
+     "p": "Non esiste una formula fissa. Determinante è il rapporto tra la durata dell'esonero e il numero di giorni di vacanza aperti, calcolato in giorni lavorativi e non in giorni di calendario. Deve inoltre restare tempo sufficiente per la ricerca di un impiego, che ha la precedenza sul godimento delle vacanze (art. 329 cpv. 3 CO). I tribunali considerano anche la durata del termine di disdetta e quanto sia difficile per la persona trovare un nuovo impiego, ad esempio a causa della sua età. La prassi è piuttosto generosa a favore del datore di lavoro: il Tribunale federale ha considerato godute 38 giornate di vacanza aperte su 137 giorni lavorativi di esonero, anche per un collaboratore di quasi 60 anni (TF 4A_83/2019 consid. 4), e in un altro caso ha ammesso 13 giorni di vacanza su 35 giorni lavorativi di esonero (TF 4A_178/2017 consid. 8). La diffusa regola empirica secondo cui le vacanze non dovrebbero superare circa un terzo dell'esonero è solo un punto di riferimento; conta sempre il singolo caso."
+    },
+    {
+     "h": "Malattia e nuovo impiego riducono il tempo computabile",
+     "p": "I giorni in cui la persona è inabile al lavoro per malattia o infortunio non sono disponibili per il riposo. Nel caso 4A_83/2019 i tribunali non hanno quindi computato i giorni di ospedalizzazione nella durata dell'esonero. Un'inabilità lavorativa dopo la disdetta può inoltre prolungare il termine di disdetta secondo l'art. 336c cpv. 2 CO; l'esonero prosegue allora di regola fino al nuovo termine, il che a sua volta crea tempo per godere le vacanze. Se la persona inizia un nuovo impiego prima della fine del termine di disdetta, il tempo a partire dall'entrata in servizio non conta più come tempo libero per le vacanze (DTF 128 III 271 consid. 4b). Di regola deve lasciarsi computare il nuovo salario (art. 324 cpv. 2 CO), salvo che tu vi abbia rinunciato."
+    },
+    {
+     "h": "Ore supplementari: qui ti serve una base",
+     "p": "A differenza delle vacanze, per legge il datore di lavoro può compensare le ore supplementari con tempo libero solo con il consenso dei collaboratori (art. 321c cpv. 2 CO). Il Tribunale federale ha stabilito che ciò vale anche in caso di esonero dall'obbligo di lavorare (TF 4C.337/2001). In assenza di una regolamentazione, la persona può quindi esigere il pagamento del suo saldo di ore supplementari nonostante un lungo esonero. Puoi tutelarti prevedendo nel contratto di lavoro o nel regolamento del personale che il datore di lavoro può ordinare la compensazione delle ore supplementari, espressamente anche durante un esonero, oppure fissando la compensazione delle ore supplementari in un accordo di esonero firmato da entrambe le parti."
+    },
+    {
+     "h": "Come tutelarti",
+     "p": "Anche se le vacanze sono di principio assorbite senza istruzione: stabilisci espressamente nella dichiarazione di esonero che il saldo di vacanze (con il numero di giorni) e, nella misura consentita dal contratto, il saldo di ore supplementari devono essere goduti durante l'esonero e sono così compensati. Ciò evita controversie interpretative e dimostra che hai preteso il godimento. Importante è anche la situazione probatoria: in caso di controversia è il datore di lavoro a dover provare quanti giorni di vacanza sono stati goduti (DTF 128 III 271 consid. 2a). Fissa quindi per iscritto il saldo di vacanze e di ore supplementari all'inizio dell'esonero e pretendi che ogni inabilità lavorativa e ogni entrata in servizio ti siano annunciate immediatamente. Se l'esonero è breve rispetto al saldo, prevedi il pagamento del residuo con il conteggio finale."
+    }
+   ],
+   "checklist": [
+    "Determinare il saldo di vacanze e di ore supplementari all'inizio dell'esonero in giorni lavorativi e fissarlo per iscritto.",
+    "Verificare il rapporto tra durata dell'esonero e giorni di vacanza aperti, calcolando tempo sufficiente per la ricerca di un impiego.",
+    "Stabilire espressamente nella dichiarazione di esonero che le vacanze residue (con il numero di giorni) sono godute durante l'esonero.",
+    "Ordinare la compensazione delle ore supplementari solo se il contratto o il regolamento lo consentono, altrimenti convenirla per iscritto.",
+    "Prevedere l'obbligo di annunciare ogni inabilità lavorativa e ogni entrata in servizio durante l'esonero.",
+    "In caso di malattia, calcolare la nuova data di uscita secondo l'art. 336c cpv. 2 CO e non contare i giorni di malattia come vacanze.",
+    "In caso di esonero breve e saldo elevato, prevedere il pagamento delle vacanze residue nel conteggio finale."
+   ],
+   "fehler": [
+    "Presumere che le vacanze siano compensate automaticamente con ogni esonero, anche se l'esonero è appena più lungo del saldo di vacanze.",
+    "Contare giorni di calendario anziché giorni lavorativi per calcolare il rapporto tra esonero e vacanze.",
+    "Dichiarare unilateralmente le ore supplementari «compensate con l'esonero» senza base contrattuale né consenso.",
+    "Computare come vacanze godute i giorni di malattia durante l'esonero.",
+    "Non documentare i saldi: in caso di controversia l'onere della prova del godimento delle vacanze spetta al datore di lavoro."
+   ],
+   "seo_title": "Vacanze durante l'esonero dal lavoro: vanno godute?",
+   "_src": "4bafc6d0e319"
   }
  }
 }
