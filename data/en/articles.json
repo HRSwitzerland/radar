@@ -5029,6 +5029,37 @@
     }
    ],
    "_src": "02504cf7c12b"
+  },
+  "4a-319-2026-krankentaggeld-firmeninhaber-schadensversicherung-rueckforderung": {
+   "title": "FSC 4A_319/2026: Sickness daily allowance without loss of earnings – business owner must repay CHF 87,738",
+   "seo_title": "FSC 4A_319/2026: No daily allowance without lost earnings",
+   "teaser": "A business owner had insured herself for a daily allowance of 100 per cent of a CHF 156,000 salary and drew benefits twice. Because she had not been gainfully active for years, she must repay a large part. The Federal Supreme Court upheld the Fribourg ruling.",
+   "summary": "In judgment 4A_319/2026 of 20 November 2026, the Federal Supreme Court dismissed the appeal of an insured person who had covered her business with a sickness daily allowance insurance under the Insurance Contract Act (VVG). The Cantonal Court of Fribourg had classified the contract as indemnity insurance: without gainful activity and without loss of salary, there is no daily allowance. She must repay CHF 87,738.20 plus 5 per cent interest. The insurer's duty to inform about the type of insurance, in force since 2022, did not help her, because the contract was older.",
+   "sections": [
+    {
+     "h": "The case: high allowance, no activity",
+     "p": "In 2014 the woman took out sickness daily allowance insurance for her business which, according to the policy, covered the occupation of «journalist»: 100 per cent of an insured annual salary of CHF 156,000 for 730 days, after a 14-day waiting period. For an incapacity for work in 2014 she received CHF 10,685, and for a second from May 2015 to September 2016 CHF 167,909.75. When she reported a third case in 2021, the insurer refused to pay because she could prove neither professional activity nor income. It declared the contract retroactively cancelled and claimed back the earlier allowances; in the end it sued for around CHF 87,900."
+    },
+    {
+     "h": "Fribourg: indemnity insurance, no cover",
+     "p": "The Second Social Insurance Chamber of the Cantonal Court of Fribourg interpreted the general terms and concluded that this was indemnity insurance, not fixed-sum insurance. Under the terms, cover ended when gainful activity ceased; since 2014, however, the woman had no longer carried out any self-employed activity in journalism or a related field. In addition, the entitlement to the allowance required an actual loss of earnings, and someone who does not work even when healthy loses no salary through illness. The court based the repayment on unjust enrichment. It did not examine the limitation period because the woman had not raised it; a court may not do so of its own motion (Art. 142 CO)."
+    },
+    {
+     "h": "Federal Supreme Court: no arbitrariness, no new law",
+     "p": "The woman relied on a letter from the insurer in the proceedings which referred to a contract based on a fixed sum rather than on salary, and on a confirmation from the agent that he had sold her fixed-sum insurance. The Federal Supreme Court found no breach of the duty to give reasons: the lower court had assessed the agent's confirmation and did not have to discuss every document individually; against the other indications of indemnity insurance, the passage did not carry enough weight. Her complaint that the insurer had not informed her properly also failed. The duty to inform in an understandable way and in text form about the scope and type of cover (Art. 3 para. 1 VVG) has applied since 1 January 2022 and does not cover the 2014 contract (Art. 1 Final Title Civil Code, Art. 103a VVG). The woman bears court costs of CHF 4,500 and pays the insurer CHF 5,500 in party costs."
+    },
+    {
+     "h": "What it means for employers and SMEs",
+     "p": "In practice, sickness daily allowance insurance under the VVG is usually designed as indemnity insurance: it replaces salary or profit actually lost, not simply an agreed amount. This is particularly important for owners of small companies who insure themselves as well, because under many terms the cover ends when the insured activity is given up or interrupted. Continuing to pay premiums therefore does not automatically give a right to benefits. The judgment also shows the financial risk: the insurer can claim back allowances years later if it turns out that there was no loss at all. For newer contracts, the insurer must inform clearly about the type of cover before the contract is concluded."
+    }
+   ],
+   "takeaways": [
+    "Check whether the group policy is indemnity or fixed-sum insurance and which salary is insured; with indemnity insurance, the insurer only pays what is actually lost.",
+    "If the owner is also insured, regularly adjust the insured salary to actual income and inform the insurer if the activity is given up or greatly reduced.",
+    "Anyone who receives a claim for repayment of daily allowances should have it checked early for time-barring: the limitation period must be raised expressly, the court does not examine it of its own motion.",
+    "When taking out or changing sickness daily allowance insurance, keep the insurer's written information on the scope and type of cover; it has been mandatory since 2022."
+   ],
+   "_src": "6b796d1c201b"
   }
  },
  "termine": {

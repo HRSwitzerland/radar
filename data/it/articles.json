@@ -5029,6 +5029,37 @@
     }
    ],
    "_src": "02504cf7c12b"
+  },
+  "4a-319-2026-krankentaggeld-firmeninhaber-schadensversicherung-rueckforderung": {
+   "title": "TF 4A_319/2026: Indennità giornaliera di malattia senza perdita di guadagno – titolare d'impresa deve restituire CHF 87'738",
+   "seo_title": "TF 4A_319/2026: Nessuna indennità senza perdita di guadagno",
+   "teaser": "Un'imprenditrice si era assicurata per un'indennità giornaliera pari al 100 per cento di un salario di CHF 156'000 e aveva ricevuto prestazioni due volte. Poiché da anni non esercitava più alcuna attività lucrativa, deve restituirne gran parte. Il Tribunale federale ha confermato la sentenza friburghese.",
+   "summary": "Con la sentenza 4A_319/2026 del 20 novembre 2026, il Tribunale federale ha respinto il ricorso di un'assicurata che aveva assicurato la propria impresa presso un'assicurazione d'indennità giornaliera di malattia secondo la LCA. Il Tribunale cantonale di Friburgo aveva qualificato il contratto come assicurazione contro i danni: senza attività lucrativa e senza perdita di salario non vi è indennità giornaliera. Deve restituire CHF 87'738.20 più interessi del 5 per cento. L'obbligo dell'assicuratore di informare sul tipo di assicurazione, in vigore dal 2022, non le è servito, perché il contratto era anteriore.",
+   "sections": [
+    {
+     "h": "Il caso: indennità elevata, nessuna attività",
+     "p": "Nel 2014 la donna aveva stipulato per la sua impresa un'assicurazione d'indennità giornaliera di malattia che, secondo la polizza, copriva la professione di «giornalista»: 100 per cento di un salario annuo assicurato di CHF 156'000 per 730 giorni, dopo un periodo d'attesa di 14 giorni. Per un'incapacità lavorativa nel 2014 ricevette CHF 10'685, per una seconda da maggio 2015 a settembre 2016 CHF 167'909.75. Quando nel 2021 annunciò un terzo caso, l'assicuratore rifiutò la prestazione, perché lei non poteva dimostrare né un'attività professionale né un reddito. Dichiarò il contratto annullato retroattivamente e chiese la restituzione delle indennità precedenti; alla fine ha agito in giudizio per circa CHF 87'900."
+    },
+    {
+     "h": "Friburgo: assicurazione contro i danni, nessuna copertura",
+     "p": "La II Corte delle assicurazioni sociali del Tribunale cantonale di Friburgo ha interpretato le condizioni generali e concluso che si trattava di un'assicurazione contro i danni, non di un'assicurazione di somme. Secondo le condizioni, la copertura terminava con la cessazione dell'attività lucrativa; dal 2014 la donna non esercitava però più alcuna attività indipendente nel giornalismo o in un settore affine. Inoltre il diritto all'indennità presupponeva una perdita di guadagno effettiva, e chi già da sano non lavora non perde alcun salario a causa della malattia. Il tribunale ha fondato la restituzione sull'indebito arricchimento. Non ha esaminato la prescrizione, perché la donna non l'aveva fatta valere; un giudice non può farlo d'ufficio (art. 142 CO)."
+    },
+    {
+     "h": "Tribunale federale: nessun arbitrio, nessun nuovo diritto",
+     "p": "La donna si richiamava a uno scritto dell'assicuratore nel processo, in cui si parlava di un contratto basato su una somma fissa anziché sul salario, e a una conferma dell'agente secondo cui le aveva venduto un'assicurazione di somme. Il Tribunale federale non vi ha ravvisato alcuna violazione dell'obbligo di motivazione: l'istanza precedente aveva valutato la conferma dell'agente e non doveva discutere ogni documento singolarmente; di fronte agli altri indizi di un'assicurazione contro i danni, quel passaggio non pesava abbastanza. Anche la censura secondo cui l'assicuratore non l'avrebbe informata correttamente è rimasta senza esito. L'obbligo di informare in modo comprensibile e in forma testuale sull'estensione e sul tipo di copertura (art. 3 cpv. 1 LCA) vale dal 1° gennaio 2022 e non riguarda il contratto del 2014 (art. 1 tit. fin. CC, art. 103a LCA). La donna sopporta spese giudiziarie di CHF 4'500 e versa all'assicuratore CHF 5'500 di ripetibili."
+    },
+    {
+     "h": "Inquadramento per datori di lavoro e PMI",
+     "p": "Nella prassi le assicurazioni d'indennità giornaliera di malattia secondo la LCA sono per lo più concepite come assicurazioni contro i danni: risarciscono un salario o un guadagno effettivamente perso, non semplicemente un importo convenuto. Per i titolari di piccole imprese che si assicurano anche personalmente ciò è particolarmente importante, perché secondo molte condizioni la copertura termina quando l'attività assicurata viene abbandonata o interrotta. Chi continua a pagare i premi non ha quindi automaticamente diritto alle prestazioni. La sentenza mostra anche il rischio finanziario: l'assicuratore può chiedere la restituzione delle indennità percepite anche anni dopo, se risulta che non vi era alcun danno. Per i contratti più recenti l'assicuratore deve informare chiaramente sul tipo di copertura prima della stipulazione."
+    }
+   ],
+   "takeaways": [
+    "Verificare nella polizza collettiva se si tratta di un'assicurazione contro i danni o di somme e quale salario è assicurato; nell'assicurazione contro i danni l'assicuratore paga solo quanto effettivamente perso.",
+    "Se la o il titolare è coassicurato, adeguare regolarmente il salario assicurato al reddito effettivo e informare l'assicuratore se l'attività viene abbandonata o fortemente ridotta.",
+    "Chi riceve una richiesta di restituzione di indennità giornaliere dovrebbe far verificare presto se è prescritta: la prescrizione va fatta valere espressamente, il giudice non la esamina d'ufficio.",
+    "Alla stipulazione o al cambio dell'assicurazione d'indennità giornaliera di malattia conservare le informazioni scritte dell'assicuratore su estensione e tipo di copertura; sono obbligatorie dal 2022."
+   ],
+   "_src": "6b796d1c201b"
   }
  },
  "termine": {

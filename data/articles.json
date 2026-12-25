@@ -21,6 +21,79 @@
   "updated": "2026-12-25",
   "articles": [
     {
+      "id": "4a-319-2026-krankentaggeld-firmeninhaber-schadensversicherung-rueckforderung",
+      "published": "2026-12-25",
+      "date": "2026-11-20",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Bundesgericht",
+        "Krankentaggeld",
+        "Krankentaggeldversicherung",
+        "Selbständigerwerbende"
+      ],
+      "themen": [
+        "krankentaggeldversicherung"
+      ],
+      "see_also": [
+        "4a-369-2026-krankentaggeld-ende-arbeitsfaehigkeit-schadenminderung",
+        "4a-456-2026-krankentaggeld-gutachten-versicherer-arztzeugnis"
+      ],
+      "title": "BGer 4A_319/2026: Krankentaggeld ohne Erwerbsausfall – Firmeninhaberin muss CHF 87'738 zurückzahlen",
+      "seo_title": "BGer 4A_319/2026: Kein Krankentaggeld ohne Erwerbsausfall",
+      "teaser": "Eine Unternehmerin hatte sich für ein Taggeld von 100 Prozent eines Lohns von CHF 156'000 versichert und zweimal Leistungen bezogen. Weil sie seit Jahren gar nicht mehr erwerbstätig war, muss sie einen grossen Teil zurückzahlen. Das Bundesgericht bestätigte das Urteil aus Freiburg.",
+      "summary": "Mit Urteil 4A_319/2026 vom 20. November 2026 hat das Bundesgericht die Beschwerde einer Versicherten abgewiesen, die ihr Unternehmen bei einer Krankentaggeldversicherung nach VVG versichert hatte. Das Kantonsgericht Freiburg hatte den Vertrag als Schadensversicherung eingestuft: Ohne Erwerbstätigkeit und ohne Lohnausfall gibt es kein Taggeld. Sie muss CHF 87'738.20 nebst 5 Prozent Zins zurückzahlen. Die seit 2022 geltende Pflicht des Versicherers, über die Art der Versicherung zu informieren, half ihr nicht, weil der Vertrag älter war.",
+      "sections": [
+        {
+          "h": "Der Fall: hohes Taggeld, keine Tätigkeit",
+          "p": "Die Frau schloss 2014 für ihr Unternehmen eine Krankentaggeldversicherung ab, die der Police nach den Beruf «Journalistin» abdeckte: 100 Prozent eines versicherten Jahreslohns von CHF 156'000 während 730 Tagen, nach 14 Tagen Wartefrist. Für eine Arbeitsunfähigkeit 2014 erhielt sie CHF 10'685, für eine zweite von Mai 2015 bis September 2016 CHF 167'909.75. Als sie 2021 einen dritten Fall meldete, verweigerte der Versicherer die Leistung, weil sie weder eine berufliche Tätigkeit noch ein Einkommen nachweisen konnte. Er erklärte den Vertrag rückwirkend für aufgehoben und forderte die früheren Taggelder zurück; eingeklagt hat er schliesslich rund CHF 87'900."
+        },
+        {
+          "h": "Freiburg: Schadensversicherung, keine Deckung",
+          "p": "Die zweite Sozialversicherungskammer des Kantonsgerichts Freiburg legte die allgemeinen Bedingungen aus und kam zum Schluss, dass es sich um eine Schadensversicherung handelt, nicht um eine Summenversicherung. Nach den Bedingungen endete die Deckung mit der Aufgabe der Erwerbstätigkeit; seit 2014 hatte die Frau aber keine selbständige Tätigkeit im Journalismus oder einem verwandten Bereich mehr ausgeübt. Zudem setzte der Taggeldanspruch einen tatsächlichen Erwerbsausfall voraus, und wer schon gesund nicht arbeitet, verliert durch Krankheit keinen Lohn. Die Rückforderung stützte das Gericht auf die ungerechtfertigte Bereicherung. Die Verjährung prüfte es nicht, weil die Frau sie nicht geltend gemacht hatte; ein Gericht darf das nicht von sich aus tun (Art. 142 OR)."
+        },
+        {
+          "h": "Bundesgericht: keine Willkür, kein neues Recht",
+          "p": "Die Frau berief sich auf ein Schreiben des Versicherers im Prozess, in dem von einem Vertrag mit fester Summe statt mit Lohnbezug die Rede war, und auf eine Bestätigung des Agenten, er habe ihr eine Summenversicherung verkauft. Das Bundesgericht sah darin keine Verletzung der Begründungspflicht: Die Vorinstanz habe die Bestätigung des Agenten gewürdigt und müsse nicht jedes Dokument einzeln besprechen; gegen die übrigen Hinweise auf eine Schadensversicherung wiege die Passage nicht genug. Auch die Rüge, der Versicherer habe sie nicht richtig informiert, blieb erfolglos. Die Pflicht, verständlich und in Textform über Umfang und Art der Deckung zu informieren (Art. 3 Abs. 1 VVG), gilt seit 1. Januar 2022 und erfasst den Vertrag von 2014 nicht (Art. 1 SchlT ZGB, Art. 103a VVG). Die Frau trägt Gerichtskosten von CHF 4'500 und zahlt dem Versicherer CHF 5'500 Parteientschädigung."
+        },
+        {
+          "h": "Einordnung für Arbeitgeber und KMU",
+          "p": "Krankentaggeldversicherungen nach VVG sind in der Praxis meist als Schadensversicherung ausgestaltet: Sie ersetzen einen tatsächlich entgangenen Lohn oder Gewinn, nicht einfach einen vereinbarten Betrag. Für Inhaberinnen und Inhaber kleiner Firmen, die sich selbst mitversichern, ist das besonders wichtig, weil die Deckung nach vielen Bedingungen endet, wenn die versicherte Tätigkeit aufgegeben oder unterbrochen wird. Wer weiter Prämien zahlt, hat deshalb nicht automatisch Anspruch auf Leistungen. Das Urteil zeigt auch das finanzielle Risiko: Der Versicherer kann bezogene Taggelder Jahre später zurückfordern, wenn sich herausstellt, dass gar kein Schaden bestand. Bei neueren Verträgen muss der Versicherer vor Abschluss klar über die Art der Deckung informieren."
+        }
+      ],
+      "takeaways": [
+        "Bei der Kollektivpolice prüfen, ob es sich um eine Schadens- oder Summenversicherung handelt und welcher Lohn versichert ist; bei Schadensversicherung zahlt der Versicherer nur, was tatsächlich ausfällt.",
+        "Ist der Inhaber oder die Inhaberin mitversichert, den versicherten Lohn regelmässig an das tatsächliche Einkommen anpassen und den Versicherer informieren, wenn die Tätigkeit aufgegeben oder stark reduziert wird.",
+        "Wer eine Rückforderung von Taggeldern erhält, sollte früh rechtlich prüfen lassen, ob sie verjährt ist: Die Verjährung muss ausdrücklich geltend gemacht werden, das Gericht prüft sie nicht von sich aus.",
+        "Bei Abschluss oder Wechsel der Krankentaggeldversicherung die schriftlichen Informationen des Versicherers zu Deckungsumfang und Art der Versicherung aufbewahren; sie sind seit 2022 Pflicht."
+      ],
+      "refs": [
+        "BGer 4A_319/2026 vom 20.11.2026",
+        "Art. 3 Abs. 1 VVG",
+        "Art. 103a VVG",
+        "Art. 1 SchlT ZGB",
+        "Art. 62 ff. OR",
+        "Art. 142 OR"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 4A_319/2026 vom 20. November 2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F20-11-2026-4A_319-2026"
+        },
+        {
+          "label": "opencaselaw: BGer 4A_319/2026 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bger_4A_319_2026"
+        },
+        {
+          "label": "Fedlex: Versicherungsvertragsgesetz (VVG)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/24/719_735_717/de"
+        },
+        {
+          "label": "Fedlex: Obligationenrecht, Art. 142",
+          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_142"
+        }
+      ]
+    },
+    {
       "id": "kartellrecht-vertriebsvertraege-kmu-revision-kartellgesetz-2027",
       "published": "2026-12-25",
       "type": "hintergrund",
@@ -468,7 +541,8 @@
         }
       ],
       "see_also": [
-        "4a-369-2026-krankentaggeld-ende-arbeitsfaehigkeit-schadenminderung"
+        "4a-369-2026-krankentaggeld-ende-arbeitsfaehigkeit-schadenminderung",
+        "4a-319-2026-krankentaggeld-firmeninhaber-schadensversicherung-rueckforderung"
       ]
     },
     {
@@ -486,7 +560,8 @@
         "krankentaggeldversicherung"
       ],
       "see_also": [
-        "4a-456-2026-krankentaggeld-gutachten-versicherer-arztzeugnis"
+        "4a-456-2026-krankentaggeld-gutachten-versicherer-arztzeugnis",
+        "4a-319-2026-krankentaggeld-firmeninhaber-schadensversicherung-rueckforderung"
       ],
       "title": "BGer 4A_369/2026: Krankentaggeld endet mit der Arbeitsfähigkeit im bisherigen Beruf – ohne Übergangsfrist",
       "seo_title": "BGer 4A_369/2026: Krankentaggeld endet ohne Übergangsfrist",

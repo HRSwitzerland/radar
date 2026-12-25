@@ -5051,6 +5051,37 @@
     }
    ],
    "_src": "02504cf7c12b"
+  },
+  "4a-319-2026-krankentaggeld-firmeninhaber-schadensversicherung-rueckforderung": {
+   "title": "TF 4A_319/2026: Indemnités journalières maladie sans perte de gain – une cheffe d'entreprise doit rembourser CHF 87'738",
+   "seo_title": "TF 4A_319/2026: Pas d'indemnités sans perte de gain",
+   "teaser": "Une entrepreneuse s'était assurée pour des indemnités journalières de 100 % d'un salaire de CHF 156'000 et avait touché des prestations à deux reprises. Comme elle n'exerçait plus d'activité lucrative depuis des années, elle doit en rembourser une grande partie. Le Tribunal fédéral a confirmé l'arrêt fribourgeois.",
+   "summary": "Par arrêt 4A_319/2026 du 20 novembre 2026, le Tribunal fédéral a rejeté le recours d'une assurée qui avait assuré son entreprise auprès d'une assurance d'indemnités journalières maladie soumise à la LCA. Le Tribunal cantonal fribourgeois avait qualifié le contrat d'assurance dommages: sans activité lucrative et sans perte de salaire, pas d'indemnités journalières. Elle doit rembourser CHF 87'738.20 avec intérêts à 5 %. L'obligation d'informer sur la nature de l'assurance, en vigueur depuis 2022, ne lui a pas servi, car le contrat était plus ancien.",
+   "sections": [
+    {
+     "h": "Les faits: indemnité élevée, aucune activité",
+     "p": "En 2014, la femme a conclu pour son entreprise une assurance d'indemnités journalières maladie qui, selon la police, couvrait la profession de «journaliste»: 100 % d'un salaire annuel assuré de CHF 156'000 pendant 730 jours, après un délai d'attente de 14 jours. Pour une incapacité de travail en 2014, elle a reçu CHF 10'685, pour une deuxième de mai 2015 à septembre 2016 CHF 167'909.75. Lorsqu'elle a annoncé un troisième cas en 2021, l'assureur a refusé de prester, car elle ne pouvait prouver ni activité professionnelle ni revenu. Il a déclaré le contrat annulé rétroactivement et réclamé les indemnités antérieures; il a finalement ouvert action pour environ CHF 87'900."
+    },
+    {
+     "h": "Fribourg: assurance dommages, pas de couverture",
+     "p": "La IIe Cour des assurances sociales du Tribunal cantonal fribourgeois a interprété les conditions générales et conclu qu'il s'agissait d'une assurance dommages et non d'une assurance de sommes. Selon les conditions, la couverture prenait fin à la cessation de l'activité lucrative; or, depuis 2014, la femme n'exerçait plus d'activité indépendante dans le journalisme ou un domaine proche. De plus, le droit aux indemnités supposait une perte de gain effective, et qui ne travaille déjà pas en bonne santé ne perd aucun salaire en raison de la maladie. Le tribunal a fondé la restitution sur l'enrichissement illégitime. Il n'a pas examiné la prescription, car la femme ne l'avait pas invoquée; un tribunal ne peut pas le faire d'office (art. 142 CO)."
+    },
+    {
+     "h": "Tribunal fédéral: pas d'arbitraire, pas de nouveau droit",
+     "p": "La femme invoquait un courrier de l'assureur dans la procédure, qui parlait d'un contrat basé sur une somme fixe plutôt que sur un salaire, ainsi qu'une attestation de l'agent affirmant lui avoir vendu une assurance de sommes. Le Tribunal fédéral n'y a vu aucune violation du droit à une décision motivée: l'instance précédente avait apprécié l'attestation de l'agent et n'avait pas à discuter chaque document séparément; face aux autres éléments plaidant pour une assurance dommages, ce passage ne pesait pas assez lourd. Le grief selon lequel l'assureur ne l'aurait pas correctement informée a également échoué. L'obligation d'informer de manière compréhensible et sous forme de texte sur l'étendue et la nature de la couverture (art. 3 al. 1 LCA) s'applique depuis le 1er janvier 2022 et ne vise pas le contrat de 2014 (art. 1 Tit. fin. CC, art. 103a LCA). La femme supporte des frais judiciaires de CHF 4'500 et verse à l'assureur CHF 5'500 de dépens."
+    },
+    {
+     "h": "Mise en perspective pour les employeurs et les PME",
+     "p": "En pratique, les assurances d'indemnités journalières maladie soumises à la LCA sont le plus souvent conçues comme des assurances dommages: elles compensent un salaire ou un gain effectivement perdu, et non simplement un montant convenu. C'est particulièrement important pour les propriétaires de petites entreprises qui s'assurent eux-mêmes, car selon de nombreuses conditions, la couverture prend fin lorsque l'activité assurée est abandonnée ou interrompue. Continuer à payer des primes ne donne donc pas automatiquement droit à des prestations. L'arrêt montre aussi le risque financier: l'assureur peut réclamer des années plus tard les indemnités versées s'il s'avère qu'il n'y avait aucun dommage. Pour les contrats plus récents, l'assureur doit informer clairement sur la nature de la couverture avant la conclusion."
+    }
+   ],
+   "takeaways": [
+    "Vérifier pour la police collective s'il s'agit d'une assurance dommages ou de sommes et quel salaire est assuré; en cas d'assurance dommages, l'assureur ne paie que ce qui est effectivement perdu.",
+    "Si la ou le propriétaire est co-assuré, adapter régulièrement le salaire assuré au revenu effectif et informer l'assureur lorsque l'activité est abandonnée ou fortement réduite.",
+    "En cas de demande de remboursement d'indemnités journalières, faire vérifier rapidement si elle est prescrite: la prescription doit être invoquée expressément, le tribunal ne l'examine pas d'office.",
+    "Lors de la conclusion ou du changement d'assurance d'indemnités journalières maladie, conserver les informations écrites de l'assureur sur l'étendue et la nature de la couverture; elles sont obligatoires depuis 2022."
+   ],
+   "_src": "6b796d1c201b"
   }
  },
  "termine": {
