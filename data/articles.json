@@ -18,8 +18,155 @@
     "brevo_list_id_en": 8,
     "brevo_alert_segment_id_en": 4
   },
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "articles": [
+    {
+      "id": "mitarbeitergespraech-protokoll-aendern-personaldossier-dsg",
+      "published": "2026-12-25",
+      "date": "2026-10-01",
+      "category": "praxis",
+      "featured": true,
+      "tags": [
+        "Mitarbeitergespräch",
+        "Personaldossier",
+        "Datenschutz",
+        "DSG"
+      ],
+      "themen": [
+        "datenschutz-arbeitsverhaeltnis"
+      ],
+      "see_also": [
+        "aufbewahrungsfristen-personaldossier-arbeitgeber"
+      ],
+      "title": "Mitarbeitergespräch: Wann Mitarbeitende eine Änderung am Protokoll verlangen können",
+      "seo_title": "Protokoll Mitarbeitergespräch: Wann Korrekturen nötig sind",
+      "teaser": "Ein Jurist des Kantons Waadt wollte das Protokoll seines Beurteilungsgesprächs ändern lassen, obwohl es nur gute Noten enthielt, und scheiterte vor Gericht an einer Frist. Für private Arbeitgeber gelten andere Regeln: Massgebend sind das Datenschutzgesetz und Art. 328b OR. So gehst du mit Korrekturwünschen um.",
+      "summary": "Das Arbeitsgericht für das Waadtländer Staatspersonal hat am 1. Oktober 2026 die Klage eines Mitarbeiters abgewiesen, der Änderungen am Protokoll seines Beurteilungsgesprächs verlangte; er hatte die kantonale Frist von 60 Tagen verpasst. Der Entscheid beruht auf dem kantonalen Personalgesetz und lässt sich nicht direkt auf private Arbeitsverhältnisse übertragen. Dort können Mitarbeitende nach Art. 32 Abs. 1 DSG die Berichtigung unrichtiger Daten verlangen; bei Wertungen, deren Richtigkeit sich nicht klären lässt, sieht das Gesetz im Streitfall einen Bestreitungsvermerk vor.",
+      "sections": [
+        {
+          "h": "Der Waadtländer Fall",
+          "p": "Ein befristet angestellter Jurist der Waadtländer Verwaltung verlangte ein Zwischenzeugnis, worauf sein Beurteilungsgespräch stattfand. Im Protokoll erhielt er in allen Punkten die Bewertung «erfüllt die Anforderungen voll» oder «übertrifft sie». Trotzdem wollte er, dass seine tatsächlichen Aufgaben vollständiger beschrieben, Formulierungen angepasst und eine Schlussbemerkung seiner Vorgesetzten gestrichen werden. Im Oktober 2025 lehnte die Direktion weitere Änderungen ab und wies auf den Rechtsweg hin; das Schlichtungsgesuch reichte er erst im Februar 2026 ein. Das Gericht (Tribunal de prud'hommes de l'Administration cantonale, TPRAC 2026/13) wies die Klage ab, weil die 60-Tage-Frist des kantonalen Personalgesetzes für Klagen ohne Geldforderung abgelaufen war. Gegen den Entscheid war eine Berufung ans Kantonsgericht möglich; ob sie erhoben wurde, ist nicht bekannt."
+        },
+        {
+          "h": "Öffentliches Personalrecht ist ein Sonderfall",
+          "p": "Das Waadtländer Personalgesetz sieht für Streit über ein Beurteilungsgespräch einen eigenen Weg vor: zuerst an den Vorgesetzten der beurteilenden Person, dann an das Gericht, das die Bewertung nur auf Rechtmässigkeit und Willkür prüft (Art. 36 Abs. 3 LPers-VD). Das Gericht deutete an, dass ein Protokoll mit ausschliesslich guten Bewertungen kaum willkürlich sein dürfte und es Formulierungen kaum selbst umschreiben könnte; entschieden hat es diese Frage wegen der verpassten Frist aber nicht. Das Obligationenrecht kennt weder ein solches Verfahren noch eine solche Frist. Wer in der Privatwirtschaft arbeitet, kann sich deshalb nicht auf den Entscheid berufen, und Arbeitgeber können umgekehrt nicht mit einer 60-Tage-Frist rechnen."
+        },
+        {
+          "h": "Was für private Arbeitgeber gilt",
+          "p": "Gesprächsprotokolle im Personaldossier sind Personendaten. Der Arbeitgeber darf sie nur bearbeiten, soweit sie die Eignung für die Stelle betreffen oder für die Durchführung des Arbeitsvertrags nötig sind (Art. 328b OR), und muss sich über ihre Richtigkeit vergewissern (Art. 6 Abs. 5 DSG). Mitarbeitende können verlangen, dass unrichtige Daten berichtigt werden (Art. 32 Abs. 1 DSG), und haben ein Auskunftsrecht über ihr Dossier, das in der Regel innert 30 Tagen zu erfüllen ist (Art. 25 DSG). Bei Tatsachen, etwa welche Projekte jemand geleitet hat oder ob ein Ziel erreicht wurde, lässt sich eine Unrichtigkeit oft belegen. Bei Wertungen ist das viel schwieriger; für Fälle, in denen sich im Prozess weder Richtigkeit noch Unrichtigkeit feststellen lässt, sieht Art. 32 Abs. 3 DSG einen Bestreitungsvermerk vor. Vom Protokoll zu unterscheiden ist das Arbeitszeugnis: Der Anspruch darauf ergibt sich aus Art. 330a OR und wird unabhängig davon beurteilt."
+        },
+        {
+          "h": "So gehst du mit Korrekturwünschen um",
+          "p": "Trenne im Protokoll klar zwischen Fakten, Zielen und Bewertungen, und lass Mitarbeitende das Protokoll vor der Ablage lesen und unterschreiben. Prüfe einen Korrekturwunsch zuerst darauf, ob er Tatsachen betrifft; nachweislich falsche Angaben korrigierst du rasch und vermerkst, wann und weshalb. Lehnst du eine Änderung an einer Bewertung ab, biete an, eine schriftliche Stellungnahme der Mitarbeiterin oder des Mitarbeiters zum Protokoll zu legen; das entschärft den Streit und entspricht im Ergebnis dem Bestreitungsvermerk, den ein Gericht anordnen könnte. Halte deinen Entscheid schriftlich und datiert fest und sag, wer ihn überprüfen kann, etwa die nächsthöhere Führungsebene oder HR. Bei öffentlich-rechtlichen Arbeitgebern gelten zusätzlich die Fristen und Verfahren des jeweiligen Personalrechts."
+        }
+      ],
+      "takeaways": [
+        "Protokolle von Mitarbeitergesprächen gehören zum Personaldossier und unterstehen Art. 328b OR und dem DSG: nur aufnehmen, was für Eignung und Vertragserfüllung nötig ist.",
+        "Falsche Tatsachen im Protokoll korrigieren, sobald sie belegt sind; Mitarbeitende können die Berichtigung unrichtiger Daten nach Art. 32 Abs. 1 DSG verlangen.",
+        "Bei umstrittenen Bewertungen eine schriftliche Stellungnahme der betroffenen Person zum Protokoll nehmen, statt die Bewertung umzuschreiben oder den Wunsch einfach abzulehnen.",
+        "Das Waadtländer Urteil betrifft kantonales Personalrecht; private Arbeitgeber können sich nicht auf dessen 60-Tage-Frist stützen."
+      ],
+      "refs": [
+        "TPRAC 2026/13 (Tribunal de prud'hommes de l'Administration cantonale VD) vom 01.10.2026",
+        "Art. 328b OR",
+        "Art. 330a OR",
+        "Art. 6 Abs. 5 DSG",
+        "Art. 25 DSG",
+        "Art. 32 Abs. 1 und 3 DSG",
+        "Art. 16 Abs. 3 und Art. 36 Abs. 3 LPers-VD"
+      ],
+      "sources": [
+        {
+          "label": "Tribunal de prud'hommes de l'Administration cantonale VD: Jugement TPRAC 2026/13 du 1er octobre 2026 (PDF)",
+          "url": "https://prestations.vd.ch/pub/101623/api/decision/download/aea40727-6d15-4415-b8ac-9bc2b401ef54"
+        },
+        {
+          "label": "opencaselaw: TPRAC 2026/13 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/vd_gerichte_aea40727-6d15-4415-b8ac-9bc2b401ef54"
+        },
+        {
+          "label": "Fedlex: Bundesgesetz über den Datenschutz (DSG, SR 235.1)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/2022/491/de"
+        },
+        {
+          "label": "Fedlex: Obligationenrecht, Art. 328b OR",
+          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_328b"
+        }
+      ]
+    },
+    {
+      "id": "bvger-a-9433-2025-dsg-auskunft-edoeb-anzeige-zivilweg",
+      "published": "2026-12-25",
+      "date": "2026-12-09",
+      "category": "legal",
+      "tags": [
+        "Datenschutz",
+        "DSG",
+        "EDÖB",
+        "Auskunftsrecht"
+      ],
+      "themen": [
+        "datenschutz-arbeitsverhaeltnis"
+      ],
+      "see_also": [
+        "4a-4-2026-datenschutz-auskunftsrecht-firmen-einpersonen-gmbh"
+      ],
+      "title": "DSG-Auskunft: Anzeige beim EDÖB erzwingt keine Untersuchung (BVGer A-9433/2025)",
+      "seo_title": "DSG-Auskunft: Anzeige beim EDÖB gibt keine Parteistellung",
+      "teaser": "Wer meint, ein Unternehmen habe sein Auskunftsbegehren schlecht beantwortet, kann den EDÖB einschalten, aber keinen förmlichen Entscheid erzwingen. Das Bundesverwaltungsgericht verweist solche Streitigkeiten auf den Zivilweg. Für Firmen heisst das: Der eigentliche Streit um eine Auskunft findet vor dem Zivilgericht statt.",
+      "summary": "Ein Bankkunde hatte sich beim EDÖB beschwert, weil die Bank ihm die verlangten Unterlagen zuerst nur in einer Filiale zur Verfügung stellen wollte und die spätere elektronische Auskunft aus seiner Sicht lückenhaft war. Der EDÖB eröffnete keine Untersuchung und lehnte eine anfechtbare Verfügung ab. Das Bundesverwaltungsgericht hat dieses Vorgehen mit Urteil A-9433/2025 vom 9. Dezember 2026 bestätigt: Die anzeigende Person hat nur Anspruch auf Information, nicht auf Parteistellung, und muss ihre Ansprüche zivilrechtlich durchsetzen. Das Urteil kann innert 30 Tagen ans Bundesgericht weitergezogen werden.",
+      "sections": [
+        {
+          "h": "Der Fall: Unterlagen nur in der Filiale",
+          "p": "Ein Kunde verlangte von seiner Bank Auskunft über die Daten, die sie über ihn bearbeitet. Die Bank teilte ihm mit, die Unterlagen lägen in einer Filiale für ihn bereit; er wollte sie aber elektronisch oder per Post erhalten. Im Juli 2025 zeigte er die Bank beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) an. Im Oktober 2025 teilte der EDÖB mit, die Bank werde die Auskunft über eine gesicherte Plattform elektronisch erteilen, weshalb er nichts weiter unternehme. Der Kunde bemängelte darauf, die Unterlagen seien unstrukturiert und unvollständig, und verlangte eine Untersuchung oder zumindest eine anfechtbare Verfügung. Der EDÖB lehnte beides ab und verwies ihn auf den Zivilweg."
+        },
+        {
+          "h": "Was das Gericht entschieden hat",
+          "p": "Das Bundesverwaltungsgericht wies die Rechtsverweigerungsbeschwerde ab. Bevor der EDÖB eine Untersuchung nach Art. 49 DSG eröffnet, klärt er formlos ab, ob genügend Anzeichen für einen Verstoss bestehen; weder die Eröffnung noch der Verzicht wird verfügt. Hat die betroffene Person Anzeige erstattet, muss der EDÖB sie nach Art. 49 Abs. 4 DSG über seine Schritte und das Ergebnis informieren, gemäss dem Urteil auch dann, wenn er keine Untersuchung eröffnet. Diese Information kann allgemein gehalten sein, braucht keine Begründung und kann per E-Mail erfolgen. Partei ist nach Art. 52 Abs. 2 DSG nur das Unternehmen oder Bundesorgan, gegen das eine Untersuchung läuft, nicht die anzeigende Person. Der Kunde musste Verfahrenskosten von CHF 1'500 tragen."
+        },
+        {
+          "h": "Der Streit um die Auskunft gehört vor das Zivilgericht",
+          "p": "Wer findet, ein privates Unternehmen habe seine Auskunftspflicht nach Art. 25 DSG verletzt, muss gemäss Urteil gegen das Unternehmen klagen; Art. 32 Abs. 2 DSG verweist dafür auf den Persönlichkeitsschutz nach Art. 28 ff. ZGB. Ob die Auskunft der Bank vollständig war, hat das Gericht deshalb nicht geprüft. Für Unternehmen ist das eine Klarstellung, aber kein Freipass: Der EDÖB kann weiterhin von sich aus oder auf Anzeige eine Untersuchung eröffnen, wenn genügend Anzeichen für einen Verstoss bestehen, und das Unternehmen muss dann mitwirken. Im Arbeitsverhältnis gilt dasselbe, wenn Mitarbeitende oder Bewerbende Auskunft über ihre Daten verlangen und mit der Antwort nicht zufrieden sind."
+        },
+        {
+          "h": "Was die Datenschutzverordnung zur Form sagt",
+          "p": "Zur Form der Auskunft äusserte sich das Gericht nicht, weil es darauf nicht ankam. Die Datenschutzverordnung regelt sie aber: Das Gesuch ist schriftlich zu stellen, die Auskunft erfolgt schriftlich oder in der Form, in der die Daten vorliegen, und beides darf elektronisch geschehen (Art. 16 DSV). Eine Einsicht vor Ort ist dort nur im gegenseitigen Einvernehmen vorgesehen, und die Auskunft muss verständlich sein. Sie ist grundsätzlich kostenlos und innert 30 Tagen zu erteilen; geht das nicht, muss das Unternehmen innerhalb dieser Frist mitteilen, bis wann die Auskunft kommt (Art. 25 Abs. 6 DSG, Art. 18 DSV). Wer diese Regeln einhält, gibt einem EDÖB-Verfahren wie einer Klage wenig Angriffsfläche."
+        }
+      ],
+      "takeaways": [
+        "Rechne bei Streit um ein Auskunftsbegehren mit einer Zivilklage der betroffenen Person, nicht mit einem Verfahren, in dem sie Partei vor dem EDÖB ist; dokumentiere deshalb Eingang, Frist und Inhalt jeder Auskunft so, dass du sie vor Gericht belegen kannst.",
+        "Verlange nicht einseitig, dass Unterlagen vor Ort abgeholt oder eingesehen werden: Nach Art. 16 DSV ist die Auskunft schriftlich oder elektronisch zu erteilen, Einsicht vor Ort nur im Einvernehmen.",
+        "Liefere die Auskunft geordnet und verständlich, und halte die 30-Tage-Frist ein; kündige eine Verzögerung innerhalb der Frist mit neuem Termin an.",
+        "Nimm Anfragen des EDÖB trotzdem ernst: Er kann bei genügenden Anzeichen weiterhin eine Untersuchung eröffnen, und dann bist du als Unternehmen Partei mit Mitwirkungspflicht."
+      ],
+      "refs": [
+        "BVGer A-9433/2025 vom 09.12.2026",
+        "Art. 25 DSG",
+        "Art. 32 Abs. 2 DSG",
+        "Art. 49 DSG",
+        "Art. 52 Abs. 2 DSG",
+        "Art. 16 DSV",
+        "Art. 18 DSV"
+      ],
+      "sources": [
+        {
+          "label": "Bundesverwaltungsgericht: Urteil A-9433/2025 vom 9. Dezember 2026",
+          "url": "https://bvger.weblaw.ch/cache?id=e8ee6789-80e4-45fe-b682-89687b7c0492&guiLanguage=de"
+        },
+        {
+          "label": "opencaselaw: BVGer A-9433/2025 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bvger_A-9433_2025"
+        },
+        {
+          "label": "Fedlex: Bundesgesetz über den Datenschutz (DSG, SR 235.1)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/2022/491/de"
+        },
+        {
+          "label": "Fedlex: Datenschutzverordnung (DSV, SR 235.11)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/2022/568/de"
+        }
+      ]
+    },
     {
       "id": "4a-506-2026-mittagszulage-spesen-lmv-substanziierung",
       "published": "2026-12-24",
@@ -285,7 +432,6 @@
       "published": "2026-12-24",
       "date": "2026-11-10",
       "category": "arbeitsrecht",
-      "featured": true,
       "tags": [
         "Bundesgericht",
         "Rachekündigung",
@@ -11322,10 +11468,6 @@
   },
   "termine": [
     {
-      "date": "2026-12-10",
-      "label": "Nationalrat sagt Ja zum Lohnschutz im Paket Schweiz-EU, inkl. Kündigungsschutz für Arbeitnehmervertretungen (Massnahme 14); Lohnschutz bereinigt"
-    },
-    {
       "date": "2026-12-16",
       "label": "Nationalrat sagt Ja zum Paket Schweiz-EU (112 zu 81) und will nur das Volksmehr; Differenzbereinigung im Ständerat im Frühjahr 2027"
     },
@@ -11451,6 +11593,11 @@
     }
   ],
   "weeks": [
+    {
+      "id": "2026-52",
+      "title": "Bundesgericht vor Weihnachten: Krankentaggeld, Mindestlohn und Rachekündigung",
+      "intro": "In der Woche vor Weihnachten hat vor allem das Bundesgericht die Agenda bestimmt. Zwei Urteile zum Krankentaggeld zeigen, wann die Leistungen enden, sobald jemand im bisherigen Beruf wieder arbeitsfähig ist, und wann das Gutachten des Versicherers mehr zählt als das Arztzeugnis. Ein 30-Prozent-Vertrag bei faktischer Vollzeitarbeit ist nichtig, wenn er den Mindestlohn umgeht, und eine Kündigung nach einer Lohnforderung ist nicht automatisch eine Rachekündigung. Für den Jahreswechsel sind nun die Quellensteuertarife aller 26 Kantone verfügbar, und Schweizer Zertifikate für Maschinen werden in der EU weiter anerkannt. Im Legal-Bereich standen das Auskunftsrecht nach Datenschutzgesetz und die Verzugszinsen bei der Verrechnungssteuer im Zentrum."
+    },
     {
       "id": "2026-51",
       "title": "Arbeitsgesetz im Ständerat, EU-Paket im Nationalrat",

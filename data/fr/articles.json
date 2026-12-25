@@ -4945,6 +4945,68 @@
     "En cas de corrections fiscales pendantes, clarifie tôt avec l'AFC la manière de décompter : l'intérêt court jusqu'au paiement."
    ],
    "_src": "4732edf8fdc5"
+  },
+  "mitarbeitergespraech-protokoll-aendern-personaldossier-dsg": {
+   "title": "Entretien d'évaluation : quand les collaborateurs peuvent exiger une modification du compte rendu",
+   "seo_title": "Entretien d'évaluation : quand corriger le compte rendu",
+   "teaser": "Un juriste de l'Etat de Vaud voulait faire modifier le compte rendu de son entretien d'appréciation, alors qu'il ne contenait que de bonnes notes, et a échoué devant le tribunal à cause d'un délai. Pour les employeurs privés, d'autres règles s'appliquent : la loi sur la protection des données et l'art. 328b CO sont déterminants. Voici comment traiter les demandes de correction.",
+   "summary": "Le Tribunal de prud'hommes de l'Administration cantonale vaudoise a rejeté le 1er octobre 2026 la demande d'un collaborateur qui voulait faire modifier le compte rendu de son entretien d'appréciation ; il avait manqué le délai cantonal de 60 jours. La décision repose sur la loi cantonale sur le personnel et ne peut pas être transposée directement aux rapports de travail privés. Dans ceux-ci, les collaborateurs peuvent exiger la rectification de données inexactes selon l'art. 32 al. 1 LPD ; pour des appréciations dont l'exactitude ne peut pas être établie, la loi prévoit en cas de litige une mention du caractère litigieux.",
+   "sections": [
+    {
+     "h": "Le cas vaudois",
+     "p": "Un juriste engagé à durée déterminée par l'administration vaudoise a demandé un certificat de travail intermédiaire, après quoi son entretien d'appréciation a eu lieu. Dans le compte rendu, il a obtenu sur tous les points l'appréciation « répond pleinement aux exigences » ou « dépasse les exigences ». Il voulait néanmoins que ses tâches effectives soient décrites de manière plus complète, que des formulations soient adaptées et qu'une remarque finale de sa responsable soit supprimée. En octobre 2025, la direction a refusé toute nouvelle modification et l'a renvoyé aux voies de droit ; il n'a déposé sa requête de conciliation qu'en février 2026. Le tribunal (Tribunal de prud'hommes de l'Administration cantonale, TPRAC 2026/13) a rejeté la demande, car le délai de 60 jours de la loi cantonale sur le personnel pour les actions sans conclusions pécuniaires était échu. Un appel au Tribunal cantonal était possible contre ce jugement ; on ne sait pas s'il a été formé."
+    },
+    {
+     "h": "Le droit du personnel public est un cas particulier",
+     "p": "La loi vaudoise sur le personnel prévoit une voie propre en cas de litige sur un entretien d'appréciation : d'abord auprès du supérieur de la personne qui a évalué, puis devant le tribunal, qui n'examine l'appréciation que sous l'angle de la légalité et de l'arbitraire (art. 36 al. 3 LPers-VD). Le tribunal a laissé entendre qu'un compte rendu ne contenant que des appréciations favorables ne serait guère arbitraire et qu'il pourrait difficilement réécrire lui-même des formulations ; il n'a toutefois pas tranché cette question en raison du délai manqué. Le Code des obligations ne connaît ni une telle procédure ni un tel délai. Les personnes employées dans le secteur privé ne peuvent donc pas se prévaloir de ce jugement, et les employeurs ne peuvent pas, à l'inverse, compter sur un délai de 60 jours."
+    },
+    {
+     "h": "Ce qui vaut pour les employeurs privés",
+     "p": "Les comptes rendus d'entretien versés au dossier personnel sont des données personnelles. L'employeur ne peut les traiter que dans la mesure où elles portent sur les aptitudes au poste ou sont nécessaires à l'exécution du contrat de travail (art. 328b CO), et il doit s'assurer de leur exactitude (art. 6 al. 5 LPD). Les collaborateurs peuvent exiger la rectification de données inexactes (art. 32 al. 1 LPD) et disposent d'un droit d'accès à leur dossier, qui doit en règle générale être satisfait dans les 30 jours (art. 25 LPD). Pour des faits, par exemple les projets qu'une personne a dirigés ou l'atteinte d'un objectif, une inexactitude peut souvent être prouvée. Pour des appréciations, c'est beaucoup plus difficile ; lorsque, dans un procès, ni l'exactitude ni l'inexactitude ne peut être établie, l'art. 32 al. 3 LPD prévoit une mention du caractère litigieux. Le certificat de travail doit être distingué du compte rendu : le droit à celui-ci découle de l'art. 330a CO et s'apprécie indépendamment."
+    },
+    {
+     "h": "Comment traiter les demandes de correction",
+     "p": "Distingue clairement dans le compte rendu les faits, les objectifs et les appréciations, et fais lire et signer le compte rendu aux collaborateurs avant de le classer. Examine d'abord si une demande de correction porte sur des faits ; corrige rapidement les indications manifestement fausses et note quand et pourquoi. Si tu refuses de modifier une appréciation, propose de joindre au compte rendu une prise de position écrite de la collaboratrice ou du collaborateur ; cela désamorce le litige et correspond dans le résultat à la mention du caractère litigieux qu'un tribunal pourrait ordonner. Consigne ta décision par écrit et datée, et indique qui peut la revoir, par exemple l'échelon hiérarchique supérieur ou les RH. Chez les employeurs de droit public, les délais et procédures du droit du personnel applicable s'ajoutent."
+    }
+   ],
+   "takeaways": [
+    "Les comptes rendus d'entretien font partie du dossier personnel et sont soumis à l'art. 328b CO et à la LPD : n'y inscrire que ce qui est nécessaire pour les aptitudes et l'exécution du contrat.",
+    "Corriger les faits erronés du compte rendu dès qu'ils sont prouvés ; les collaborateurs peuvent exiger la rectification de données inexactes selon l'art. 32 al. 1 LPD.",
+    "En cas d'appréciation contestée, joindre au compte rendu une prise de position écrite de la personne concernée, plutôt que de réécrire l'appréciation ou de simplement refuser la demande.",
+    "Le jugement vaudois concerne le droit cantonal du personnel ; les employeurs privés ne peuvent pas s'appuyer sur son délai de 60 jours."
+   ],
+   "_src": "1e2c4036e911"
+  },
+  "bvger-a-9433-2025-dsg-auskunft-edoeb-anzeige-zivilweg": {
+   "title": "Droit d'accès LPD : une dénonciation au PFPDT n'impose pas d'enquête (TAF A-9433/2025)",
+   "seo_title": "Droit d'accès LPD : pas de qualité de partie devant le PFPDT",
+   "teaser": "Qui estime qu'une entreprise a mal répondu à sa demande d'accès peut saisir le PFPDT, mais ne peut pas obtenir de décision formelle. Le Tribunal administratif fédéral renvoie ces litiges à la voie civile. Pour les entreprises, cela signifie que le véritable litige sur un droit d'accès se déroule devant le juge civil.",
+   "summary": "Un client d'une banque s'était plaint auprès du PFPDT parce que la banque voulait d'abord ne mettre les documents demandés à sa disposition que dans une succursale et que la réponse électronique ultérieure était, selon lui, lacunaire. Le PFPDT n'a pas ouvert d'enquête et a refusé de rendre une décision sujette à recours. Le Tribunal administratif fédéral a confirmé cette manière de faire par arrêt A-9433/2025 du 9 décembre 2026 : la personne qui dénonce n'a droit qu'à une information, pas à la qualité de partie, et doit faire valoir ses prétentions par la voie civile. L'arrêt peut être porté devant le Tribunal fédéral dans les 30 jours.",
+   "sections": [
+    {
+     "h": "Le cas : des documents uniquement en succursale",
+     "p": "Un client a demandé à sa banque des renseignements sur les données qu'elle traite à son sujet. La banque lui a indiqué que les documents étaient à sa disposition dans une succursale ; il voulait toutefois les recevoir par voie électronique ou par la poste. En juillet 2025, il a dénoncé la banque au Préposé fédéral à la protection des données et à la transparence (PFPDT). En octobre 2025, le PFPDT a fait savoir que la banque fournirait les renseignements par voie électronique via une plateforme sécurisée et qu'il ne prendrait donc pas d'autres mesures. Le client a alors reproché que les documents étaient non structurés et incomplets, et a demandé une enquête ou au moins une décision sujette à recours. Le PFPDT a refusé les deux et l'a renvoyé à la voie civile."
+    },
+    {
+     "h": "Ce que le tribunal a décidé",
+     "p": "Le Tribunal administratif fédéral a rejeté le recours pour déni de justice. Avant d'ouvrir une enquête selon l'art. 49 LPD, le PFPDT examine de manière informelle s'il existe suffisamment d'indices d'une violation ; ni l'ouverture ni la renonciation ne font l'objet d'une décision. Si la personne concernée a dénoncé, le PFPDT doit l'informer, selon l'art. 49 al. 4 LPD, des suites données et du résultat, et selon l'arrêt également lorsqu'il n'ouvre pas d'enquête. Cette information peut rester générale, n'a pas à être motivée et peut être donnée par courriel. Selon l'art. 52 al. 2 LPD, seule a qualité de partie l'entreprise ou l'organe fédéral visé par une enquête, et non la personne qui dénonce. Le client a dû supporter des frais de procédure de CHF 1'500."
+    },
+    {
+     "h": "Le litige sur l'accès relève du juge civil",
+     "p": "Qui estime qu'une entreprise privée a violé son obligation de renseigner selon l'art. 25 LPD doit, selon l'arrêt, agir en justice contre l'entreprise ; l'art. 32 al. 2 LPD renvoie pour cela à la protection de la personnalité selon les art. 28 ss CC. Le tribunal n'a donc pas examiné si les renseignements de la banque étaient complets. Pour les entreprises, c'est une clarification, mais pas un blanc-seing : le PFPDT peut toujours ouvrir une enquête d'office ou sur dénonciation s'il existe suffisamment d'indices d'une violation, et l'entreprise doit alors collaborer. Dans les rapports de travail, il en va de même lorsque des collaborateurs ou des candidats demandent des renseignements sur leurs données et ne sont pas satisfaits de la réponse."
+    },
+    {
+     "h": "Ce que l'ordonnance dit de la forme",
+     "p": "Le tribunal ne s'est pas prononcé sur la forme des renseignements, car elle n'était pas déterminante. L'ordonnance sur la protection des données la règle toutefois : la demande doit être présentée par écrit, les renseignements sont fournis par écrit ou sous la forme dans laquelle les données se présentent, et les deux peuvent se faire par voie électronique (art. 16 OPDo). La consultation sur place n'y est prévue que d'un commun accord, et les renseignements doivent être compréhensibles. Ils sont en principe gratuits et doivent être fournis dans les 30 jours ; si ce n'est pas possible, l'entreprise doit indiquer dans ce délai quand ils seront fournis (art. 25 al. 6 LPD, art. 18 OPDo). Qui respecte ces règles offre peu de prise tant à une procédure devant le PFPDT qu'à une action en justice."
+    }
+   ],
+   "takeaways": [
+    "En cas de litige sur une demande d'accès, attends-toi à une action civile de la personne concernée, pas à une procédure où elle est partie devant le PFPDT ; documente donc la réception, le délai et le contenu de chaque réponse de manière à pouvoir les prouver en justice.",
+    "N'exige pas unilatéralement que des documents soient retirés ou consultés sur place : selon l'art. 16 OPDo, les renseignements sont fournis par écrit ou par voie électronique, la consultation sur place seulement d'un commun accord.",
+    "Fournis les renseignements de manière ordonnée et compréhensible, et respecte le délai de 30 jours ; annonce un retard dans le délai, avec une nouvelle échéance.",
+    "Prends malgré tout au sérieux les demandes du PFPDT : en présence d'indices suffisants, il peut toujours ouvrir une enquête, et l'entreprise est alors partie avec une obligation de collaborer."
+   ],
+   "_src": "a899255b35c8"
   }
  },
  "termine": {
@@ -5004,6 +5066,11 @@
    "title": "Responsabilité des entreprises, prévoyance et un marché du travail dans l'expectative",
    "intro": "La semaine précédant la votation sur le financement de la 13e rente AVS était placée sous le signe de la prévoyance : près de la moitié des nouveaux retraités ne perçoivent plus que du capital, et la réforme de l'intégration AI doit augmenter les cotisations salariales. Dans le domaine Legal, le Conseil fédéral a présenté la loi sur la gouvernance d'entreprise durable, qui limite l'obligation de rapport à environ 110 entreprises ; parallèlement, des échéances comme le registre de transparence, le nouveau droit des brevets, le règlement européen sur les machines et l'ordonnance sur les emballages se rapprochent. Les données du marché du travail donnent une image contrastée : plus de personnes occupées qu'il y a un an, mais davantage d'entreprises prévoyant des suppressions. En fin de semaine, le « Baromètre Bon travail » a montré que plus de la moitié des employés s'inquiètent pour leur emploi, alors que le télétravail se fait plus rare dans les offres d'emploi, bien qu'il ait beaucoup de valeur pour les personnes en recherche d'emploi. Et dès le 2 décembre, la présomption d'emploi s'applique dans l'UE pour le travail de plateforme.",
    "_src": "a1e7b4a06854"
+  },
+  "2026-52": {
+   "title": "Le Tribunal fédéral avant Noël : indemnités journalières maladie, salaire minimum et congé-représailles",
+   "intro": "Durant la semaine précédant Noël, c'est surtout le Tribunal fédéral qui a fait l'actualité. Deux arrêts sur les indemnités journalières maladie montrent quand les prestations prennent fin dès qu'une personne retrouve sa capacité de travail dans sa profession habituelle, et quand l'expertise de l'assureur pèse plus lourd que le certificat médical. Un contrat à 30 % pour un travail effectif à plein temps est nul s'il contourne le salaire minimum, et un licenciement après une réclamation salariale n'est pas automatiquement un congé-représailles. Pour le changement d'année, les barèmes de l'impôt à la source des 26 cantons sont désormais disponibles, et les certificats suisses pour les machines restent reconnus dans l'UE. Côté Legal, le droit d'accès selon la loi sur la protection des données et les intérêts moratoires sur l'impôt anticipé étaient au centre.",
+   "_src": "368315a718bd"
   }
  },
  "newsletters": {

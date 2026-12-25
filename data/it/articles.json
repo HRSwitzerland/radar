@@ -4923,6 +4923,68 @@
     "In caso di correzioni fiscali pendenti chiarisci presto con l'AFC come conteggiare: gli interessi decorrono fino al pagamento."
    ],
    "_src": "4732edf8fdc5"
+  },
+  "mitarbeitergespraech-protokoll-aendern-personaldossier-dsg": {
+   "title": "Colloquio di valutazione: quando i collaboratori possono chiedere di modificare il verbale",
+   "seo_title": "Colloquio di valutazione: quando correggere il verbale",
+   "teaser": "Un giurista del Cantone di Vaud voleva far modificare il verbale del suo colloquio di valutazione, benché contenesse solo buoni giudizi, ed è fallito in tribunale a causa di un termine. Per i datori di lavoro privati valgono altre regole: determinanti sono la legge sulla protezione dei dati e l'art. 328b CO. Ecco come gestire le richieste di correzione.",
+   "summary": "Il 1° ottobre 2026 il tribunale del lavoro per il personale dello Stato di Vaud ha respinto l'azione di un collaboratore che chiedeva modifiche al verbale del suo colloquio di valutazione; aveva mancato il termine cantonale di 60 giorni. La decisione si fonda sulla legge cantonale sul personale e non può essere trasposta direttamente ai rapporti di lavoro privati. In questi, i collaboratori possono chiedere la rettifica di dati inesatti secondo l'art. 32 cpv. 1 LPD; per valutazioni la cui esattezza non può essere accertata, la legge prevede in caso di controversia una menzione del carattere contestato.",
+   "sections": [
+    {
+     "h": "Il caso vodese",
+     "p": "Un giurista assunto a tempo determinato dall'amministrazione vodese ha chiesto un certificato di lavoro intermedio, dopodiché si è svolto il suo colloquio di valutazione. Nel verbale ha ottenuto su tutti i punti la valutazione «risponde pienamente ai requisiti» o «supera i requisiti». Voleva comunque che i suoi compiti effettivi fossero descritti in modo più completo, che alcune formulazioni fossero adattate e che un'osservazione finale della sua responsabile fosse stralciata. Nell'ottobre 2025 la direzione ha rifiutato ulteriori modifiche e lo ha rinviato alle vie di ricorso; l'istanza di conciliazione l'ha presentata solo nel febbraio 2026. Il tribunale (Tribunal de prud'hommes de l'Administration cantonale, TPRAC 2026/13) ha respinto l'azione perché il termine di 60 giorni della legge cantonale sul personale per le azioni senza conclusioni pecuniarie era scaduto. Contro la decisione era possibile un appello al Tribunale cantonale; non è noto se sia stato interposto."
+    },
+    {
+     "h": "Il diritto del personale pubblico è un caso particolare",
+     "p": "La legge vodese sul personale prevede una via propria per le controversie su un colloquio di valutazione: prima presso il superiore della persona che ha valutato, poi davanti al tribunale, che esamina la valutazione solo sotto il profilo della legalità e dell'arbitrio (art. 36 cpv. 3 LPers-VD). Il tribunale ha lasciato intendere che un verbale con sole valutazioni positive difficilmente sarebbe arbitrario e che difficilmente potrebbe riscrivere esso stesso le formulazioni; a causa del termine mancato non ha però deciso la questione. Il Codice delle obbligazioni non conosce né una tale procedura né un tale termine. Chi lavora nel settore privato non può quindi richiamarsi a questa decisione, e i datori di lavoro, al contrario, non possono contare su un termine di 60 giorni."
+    },
+    {
+     "h": "Cosa vale per i datori di lavoro privati",
+     "p": "I verbali dei colloqui nel dossier personale sono dati personali. Il datore di lavoro può trattarli solo nella misura in cui concernono l'idoneità al posto o sono necessari all'esecuzione del contratto di lavoro (art. 328b CO), e deve accertarsi della loro esattezza (art. 6 cpv. 5 LPD). I collaboratori possono chiedere la rettifica di dati inesatti (art. 32 cpv. 1 LPD) e hanno un diritto d'accesso al loro dossier, che va di regola soddisfatto entro 30 giorni (art. 25 LPD). Per i fatti, per esempio quali progetti una persona ha diretto o se un obiettivo è stato raggiunto, un'inesattezza può spesso essere provata. Per le valutazioni è molto più difficile; per i casi in cui, in un processo, non si possono accertare né l'esattezza né l'inesattezza, l'art. 32 cpv. 3 LPD prevede una menzione del carattere contestato. Dal verbale va distinto il certificato di lavoro: il diritto a quest'ultimo deriva dall'art. 330a CO e viene valutato indipendentemente."
+    },
+    {
+     "h": "Come gestire le richieste di correzione",
+     "p": "Distingui chiaramente nel verbale tra fatti, obiettivi e valutazioni, e fai leggere e firmare il verbale ai collaboratori prima di archiviarlo. Esamina innanzitutto se una richiesta di correzione riguarda dei fatti; correggi rapidamente le indicazioni dimostrabilmente errate e annota quando e perché. Se rifiuti di modificare una valutazione, offri di allegare al verbale una presa di posizione scritta della collaboratrice o del collaboratore; ciò smorza la controversia e corrisponde nel risultato alla menzione del carattere contestato che un tribunale potrebbe ordinare. Metti per iscritto e con data la tua decisione e indica chi può riesaminarla, per esempio il livello gerarchico superiore o le risorse umane. Per i datori di lavoro di diritto pubblico si aggiungono i termini e le procedure del rispettivo diritto del personale."
+    }
+   ],
+   "takeaways": [
+    "I verbali dei colloqui fanno parte del dossier personale e sottostanno all'art. 328b CO e alla LPD: inserirvi solo ciò che è necessario per l'idoneità e l'esecuzione del contratto.",
+    "Correggere i fatti errati nel verbale non appena sono provati; i collaboratori possono chiedere la rettifica di dati inesatti secondo l'art. 32 cpv. 1 LPD.",
+    "In caso di valutazioni contestate, allegare al verbale una presa di posizione scritta della persona interessata, invece di riscrivere la valutazione o di respingere semplicemente la richiesta.",
+    "La decisione vodese concerne il diritto cantonale del personale; i datori di lavoro privati non possono basarsi sul suo termine di 60 giorni."
+   ],
+   "_src": "1e2c4036e911"
+  },
+  "bvger-a-9433-2025-dsg-auskunft-edoeb-anzeige-zivilweg": {
+   "title": "Diritto d'accesso LPD: una segnalazione all'IFPDT non impone un'inchiesta (TAF A-9433/2025)",
+   "seo_title": "Accesso LPD: nessuna qualità di parte davanti all'IFPDT",
+   "teaser": "Chi ritiene che un'azienda abbia risposto male alla sua richiesta d'accesso può rivolgersi all'IFPDT, ma non può ottenere una decisione formale. Il Tribunale amministrativo federale rinvia queste controversie alla via civile. Per le aziende significa che la vera controversia su un diritto d'accesso si svolge davanti al giudice civile.",
+   "summary": "Un cliente di una banca si era lamentato presso l'IFPDT perché la banca voleva dapprima mettere a sua disposizione i documenti richiesti solo in una filiale e la successiva risposta elettronica era, a suo parere, lacunosa. L'IFPDT non ha aperto un'inchiesta e ha rifiutato di emanare una decisione impugnabile. Con sentenza A-9433/2025 del 9 dicembre 2026 il Tribunale amministrativo federale ha confermato questo modo di procedere: chi segnala ha diritto solo a un'informazione, non alla qualità di parte, e deve far valere le proprie pretese per via civile. La sentenza può essere impugnata davanti al Tribunale federale entro 30 giorni.",
+   "sections": [
+    {
+     "h": "Il caso: documenti solo in filiale",
+     "p": "Un cliente ha chiesto alla sua banca informazioni sui dati che essa tratta su di lui. La banca gli ha comunicato che i documenti erano a sua disposizione in una filiale; lui voleva però riceverli per via elettronica o per posta. Nel luglio 2025 ha segnalato la banca all'Incaricato federale della protezione dei dati e della trasparenza (IFPDT). Nell'ottobre 2025 l'IFPDT ha comunicato che la banca avrebbe fornito le informazioni per via elettronica tramite una piattaforma sicura e che quindi non avrebbe intrapreso altro. Il cliente ha allora lamentato che i documenti erano non strutturati e incompleti, e ha chiesto un'inchiesta o almeno una decisione impugnabile. L'IFPDT ha rifiutato entrambe e lo ha rinviato alla via civile."
+    },
+    {
+     "h": "Cosa ha deciso il tribunale",
+     "p": "Il Tribunale amministrativo federale ha respinto il ricorso per denegata giustizia. Prima di aprire un'inchiesta secondo l'art. 49 LPD, l'IFPDT accerta in modo informale se vi sono sufficienti indizi di una violazione; né l'apertura né la rinuncia sono oggetto di una decisione. Se la persona interessata ha fatto una segnalazione, secondo l'art. 49 cpv. 4 LPD l'IFPDT deve informarla sui passi intrapresi e sull'esito, secondo la sentenza anche quando non apre un'inchiesta. Questa informazione può essere generica, non deve essere motivata e può avvenire per e-mail. Secondo l'art. 52 cpv. 2 LPD è parte solo l'azienda o l'organo federale contro cui è aperta un'inchiesta, non la persona che segnala. Il cliente ha dovuto sostenere spese processuali di CHF 1'500."
+    },
+    {
+     "h": "La controversia sull'accesso spetta al giudice civile",
+     "p": "Chi ritiene che un'azienda privata abbia violato il suo obbligo d'informare secondo l'art. 25 LPD deve, secondo la sentenza, agire in giudizio contro l'azienda; l'art. 32 cpv. 2 LPD rinvia a tal fine alla protezione della personalità secondo gli art. 28 segg. CC. Il tribunale non ha quindi esaminato se le informazioni della banca fossero complete. Per le aziende è un chiarimento, ma non un lasciapassare: l'IFPDT può sempre aprire un'inchiesta d'ufficio o su segnalazione se vi sono sufficienti indizi di una violazione, e l'azienda deve allora collaborare. Nel rapporto di lavoro vale lo stesso quando collaboratori o candidati chiedono informazioni sui loro dati e non sono soddisfatti della risposta."
+    },
+    {
+     "h": "Cosa dice l'ordinanza sulla forma",
+     "p": "Il tribunale non si è pronunciato sulla forma delle informazioni, perché non era determinante. L'ordinanza sulla protezione dei dati la disciplina però: la richiesta va presentata per scritto, le informazioni sono fornite per scritto o nella forma in cui i dati sono disponibili, ed entrambe possono avvenire per via elettronica (art. 16 OPDa). La consultazione sul posto vi è prevista solo di comune accordo, e le informazioni devono essere comprensibili. Sono di principio gratuite e vanno fornite entro 30 giorni; se ciò non è possibile, l'azienda deve comunicare entro questo termine quando le fornirà (art. 25 cpv. 6 LPD, art. 18 OPDa). Chi rispetta queste regole offre poco spazio sia a una procedura davanti all'IFPDT sia a un'azione in giudizio."
+    }
+   ],
+   "takeaways": [
+    "In caso di controversia su una richiesta d'accesso, aspettati un'azione civile della persona interessata, non una procedura in cui essa è parte davanti all'IFPDT; documenta quindi ricezione, termine e contenuto di ogni risposta in modo da poterli provare in giudizio.",
+    "Non esigere unilateralmente che i documenti vengano ritirati o consultati sul posto: secondo l'art. 16 OPDa le informazioni sono fornite per scritto o per via elettronica, la consultazione sul posto solo di comune accordo.",
+    "Fornisci le informazioni in modo ordinato e comprensibile, e rispetta il termine di 30 giorni; annuncia un ritardo entro il termine, con una nuova scadenza.",
+    "Prendi comunque sul serio le richieste dell'IFPDT: in presenza di indizi sufficienti può sempre aprire un'inchiesta, e allora l'azienda è parte con un obbligo di collaborare."
+   ],
+   "_src": "a899255b35c8"
   }
  },
  "termine": {
@@ -4979,6 +5041,11 @@
    "title": "Responsabilità delle imprese, previdenza e un mercato del lavoro in attesa",
    "intro": "La settimana prima della votazione sul finanziamento della 13a rendita AVS è stata all'insegna della previdenza: quasi la metà dei nuovi pensionati preleva ormai solo il capitale, e la riforma AI per l'integrazione dovrebbe aumentare i contributi salariali. Nell'ambito legal il Consiglio federale ha presentato la legge sulla gestione sostenibile delle imprese, che limita l'obbligo di rendiconto a circa 110 aziende; inoltre si avvicinano scadenze come il registro per la trasparenza, il nuovo diritto dei brevetti, il regolamento UE macchine e l'ordinanza sugli imballaggi. I dati sul mercato del lavoro mostrano un quadro misto: più occupati di un anno fa, ma più aziende con piani di riduzione. A fine settimana il «Barometro Buon lavoro» ha mostrato che più della metà dei dipendenti è preoccupata per il proprio posto, mentre il telelavoro diventa più raro negli annunci di lavoro, benché per chi cerca lavoro valga molto. E dal 2 dicembre nell'UE vale la presunzione di rapporto di lavoro per il lavoro mediante piattaforme.",
    "_src": "a1e7b4a06854"
+  },
+  "2026-52": {
+   "title": "Il Tribunale federale prima di Natale: indennità giornaliere di malattia, salario minimo e disdetta per rappresaglia",
+   "intro": "Nella settimana prima di Natale è stato soprattutto il Tribunale federale a dettare l'agenda. Due sentenze sulle indennità giornaliere di malattia mostrano quando le prestazioni terminano non appena una persona torna abile al lavoro nella professione abituale, e quando la perizia dell'assicuratore conta più del certificato medico. Un contratto al 30 % per un lavoro di fatto a tempo pieno è nullo se elude il salario minimo, e una disdetta dopo una rivendicazione salariale non è automaticamente una disdetta per rappresaglia. Per il cambio d'anno sono ora disponibili le tariffe dell'imposta alla fonte di tutti i 26 Cantoni, e i certificati svizzeri per le macchine restano riconosciuti nell'UE. Nell'ambito Legal erano al centro il diritto d'accesso secondo la legge sulla protezione dei dati e gli interessi di mora sull'imposta preventiva.",
+   "_src": "368315a718bd"
   }
  },
  "newsletters": {

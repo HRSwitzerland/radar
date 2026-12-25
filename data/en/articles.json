@@ -4923,6 +4923,68 @@
     "If tax corrections are pending, clarify early with the ESTV how the tax will be settled: interest continues to run until payment."
    ],
    "_src": "4732edf8fdc5"
+  },
+  "mitarbeitergespraech-protokoll-aendern-personaldossier-dsg": {
+   "title": "Appraisal interview: when employees can demand changes to the record",
+   "seo_title": "Appraisal interview record: when corrections are needed",
+   "teaser": "A lawyer working for the Canton of Vaud wanted the record of his appraisal interview changed, even though it contained only good ratings, and failed in court because of a deadline. Different rules apply to private employers: the Data Protection Act (FADP) and Art. 328b CO are decisive. Here is how to handle requests for corrections.",
+   "summary": "On 1 October 2026, the employment tribunal for Vaud cantonal staff dismissed the claim of an employee who wanted changes to the record of his appraisal interview; he had missed the cantonal 60-day deadline. The decision is based on the cantonal staff act and cannot be applied directly to private employment relationships. There, employees can demand the correction of inaccurate data under Art. 32 para. 1 FADP; for assessments whose accuracy cannot be established, the law provides for a note that the data is disputed if the matter goes to court.",
+   "sections": [
+    {
+     "h": "The Vaud case",
+     "p": "A lawyer on a fixed-term contract with the Vaud cantonal administration requested an interim reference, after which his appraisal interview took place. In the record, he was rated on every point as either «fully meets the requirements» or «exceeds them». He nevertheless wanted his actual duties described more fully, some wording adjusted and a closing remark by his manager deleted. In October 2025, the directorate refused further changes and pointed him to the legal remedies; he did not file his request for conciliation until February 2026. The tribunal (Tribunal de prud'hommes de l'Administration cantonale, TPRAC 2026/13) dismissed the claim because the 60-day deadline in the cantonal staff act for claims without a monetary demand had expired. An appeal to the cantonal court was possible against the decision; it is not known whether one was filed."
+    },
+    {
+     "h": "Public-sector staff law is a special case",
+     "p": "The Vaud staff act provides its own route for disputes about an appraisal interview: first to the superior of the person who carried out the appraisal, then to the tribunal, which reviews the assessment only for lawfulness and arbitrariness (Art. 36 para. 3 LPers-VD). The tribunal indicated that a record containing only favourable ratings was unlikely to be arbitrary and that it could hardly rewrite wording itself; because of the missed deadline, however, it did not decide that question. The Code of Obligations has neither such a procedure nor such a deadline. People employed in the private sector therefore cannot rely on the decision, and employers, conversely, cannot count on a 60-day deadline."
+    },
+    {
+     "h": "What applies to private employers",
+     "p": "Interview records in the personnel file are personal data. The employer may only process them to the extent that they concern suitability for the job or are necessary for performing the employment contract (Art. 328b CO), and must satisfy itself that they are accurate (Art. 6 para. 5 FADP). Employees can demand that inaccurate data be corrected (Art. 32 para. 1 FADP) and have a right of access to their file, which must generally be met within 30 days (Art. 25 FADP). For facts, such as which projects someone led or whether a target was reached, inaccuracy can often be proven. For assessments it is much harder; for cases in which, in court proceedings, neither accuracy nor inaccuracy can be established, Art. 32 para. 3 FADP provides for a note that the data is disputed. The employment reference must be distinguished from the record: the right to it arises from Art. 330a CO and is assessed separately."
+    },
+    {
+     "h": "How to handle requests for corrections",
+     "p": "Clearly separate facts, targets and assessments in the record, and have employees read and sign the record before it is filed. First check whether a correction request concerns facts; correct demonstrably wrong information promptly and note when and why. If you refuse to change an assessment, offer to attach a written statement by the employee to the record; this defuses the dispute and in effect matches the note of dispute that a court could order. Record your decision in writing with a date and state who can review it, for example the next management level or HR. For public-sector employers, the deadlines and procedures of the applicable staff law also apply."
+    }
+   ],
+   "takeaways": [
+    "Records of appraisal interviews are part of the personnel file and are subject to Art. 328b CO and the FADP: only include what is necessary for suitability and performance of the contract.",
+    "Correct wrong facts in the record as soon as they are proven; employees can demand the correction of inaccurate data under Art. 32 para. 1 FADP.",
+    "Where an assessment is disputed, attach a written statement by the person concerned to the record instead of rewriting the assessment or simply rejecting the request.",
+    "The Vaud decision concerns cantonal staff law; private employers cannot rely on its 60-day deadline."
+   ],
+   "_src": "1e2c4036e911"
+  },
+  "bvger-a-9433-2025-dsg-auskunft-edoeb-anzeige-zivilweg": {
+   "title": "FADP access: a complaint to the FDPIC does not force an investigation (FAC A-9433/2025)",
+   "seo_title": "FADP access: no party status for complaints to the FDPIC",
+   "teaser": "Anyone who thinks a company has answered their access request poorly can turn to the FDPIC, but cannot obtain a formal ruling. The Federal Administrative Court refers such disputes to the civil courts. For companies, this means the real dispute over a right of access takes place before a civil court.",
+   "summary": "A bank customer had complained to the FDPIC because the bank initially only wanted to make the requested documents available to him at a branch and, in his view, the later electronic response was incomplete. The FDPIC did not open an investigation and refused to issue an appealable ruling. In judgment A-9433/2025 of 9 December 2026, the Federal Administrative Court upheld this: the person who files a complaint is only entitled to information, not to party status, and must enforce their claims through the civil courts. The judgment can be appealed to the Federal Supreme Court within 30 days.",
+   "sections": [
+    {
+     "h": "The case: documents only at the branch",
+     "p": "A customer asked his bank for information about the data it processes about him. The bank told him the documents were available to him at a branch; he wanted to receive them electronically or by post. In July 2025, he reported the bank to the Federal Data Protection and Information Commissioner (FDPIC). In October 2025, the FDPIC announced that the bank would provide the information electronically via a secure platform and that it would therefore take no further action. The customer then complained that the documents were unstructured and incomplete, and demanded an investigation or at least an appealable ruling. The FDPIC refused both and referred him to the civil courts."
+    },
+    {
+     "h": "What the court decided",
+     "p": "The Federal Administrative Court dismissed the appeal for denial of justice. Before opening an investigation under Art. 49 FADP, the FDPIC informally clarifies whether there are sufficient indications of a breach; neither opening nor not opening an investigation is the subject of a ruling. If the data subject has filed a complaint, the FDPIC must inform them under Art. 49 para. 4 FADP of the steps taken and the outcome, and according to the judgment also when it does not open an investigation. This information can be general, requires no reasons and can be given by email. Under Art. 52 para. 2 FADP, only the company or federal body against which an investigation has been opened is a party, not the person who filed the complaint. The customer had to bear procedural costs of CHF 1,500."
+    },
+    {
+     "h": "Disputes over access belong in the civil courts",
+     "p": "According to the judgment, anyone who believes a private company has breached its duty to provide information under Art. 25 FADP must bring an action against the company; Art. 32 para. 2 FADP refers for this to the protection of personality under Art. 28 et seq. of the Civil Code (CC). The court therefore did not examine whether the bank's information was complete. For companies this is a clarification, but not a free pass: the FDPIC can still open an investigation on its own initiative or following a complaint if there are sufficient indications of a breach, and the company must then cooperate. The same applies in employment when employees or applicants request information about their data and are not satisfied with the answer."
+    },
+    {
+     "h": "What the ordinance says about form",
+     "p": "The court did not comment on the form of the information because it was not decisive. The Data Protection Ordinance (DPO) does regulate it, however: the request must be made in writing, the information is provided in writing or in the form in which the data exists, and both can be done electronically (Art. 16 DPO). Inspection on site is only provided for by mutual agreement, and the information must be understandable. It is in principle free of charge and must be provided within 30 days; if that is not possible, the company must state within that period when the information will follow (Art. 25 para. 6 FADP, Art. 18 DPO). Following these rules leaves little room for attack, whether in FDPIC proceedings or in a lawsuit."
+    }
+   ],
+   "takeaways": [
+    "In a dispute over an access request, expect a civil action by the data subject, not proceedings in which they are a party before the FDPIC; document receipt, deadline and content of every response so that you can prove them in court.",
+    "Do not unilaterally require documents to be collected or inspected on site: under Art. 16 DPO, information is provided in writing or electronically, and on-site inspection only by mutual agreement.",
+    "Provide the information in an orderly and understandable way, and meet the 30-day deadline; announce any delay within the deadline, with a new date.",
+    "Still take FDPIC requests seriously: where there are sufficient indications, it can still open an investigation, and your company is then a party with a duty to cooperate."
+   ],
+   "_src": "a899255b35c8"
   }
  },
  "termine": {
@@ -4979,6 +5041,11 @@
    "title": "Corporate responsibility, pensions and a labour market in wait-and-see mode",
    "intro": "The week before the vote on financing the 13th AHV pension was dominated by pensions: almost half of new retirees now take only a lump sum, and the disability insurance integration reform is set to raise payroll contributions. In the legal area, the Federal Council presented the Sustainable Corporate Governance Act, which limits the reporting obligation to around 110 firms; meanwhile, deadlines such as the transparency register, the new patent law, the EU Machinery Regulation and the Packaging Ordinance are drawing closer. The labour market data paint a mixed picture: more people in work than a year ago, but more firms planning cuts. At the end of the week, the «Good Work Barometer» showed that more than half of employees are worried about their jobs, while home office is becoming rarer in job advertisements even though jobseekers value it highly. And from 2 December, the presumption of employment for platform work applies in the EU.",
    "_src": "a1e7b4a06854"
+  },
+  "2026-52": {
+   "title": "The Federal Supreme Court before Christmas: sickness daily allowance, minimum wage and retaliatory dismissal",
+   "intro": "In the week before Christmas, the Federal Supreme Court set the agenda above all. Two judgments on sickness daily allowance show when benefits end as soon as someone is fit to work again in their previous occupation, and when the insurer's expert report counts for more than the medical certificate. A 30% contract for what is in fact full-time work is void if it circumvents the minimum wage, and a dismissal following a pay claim is not automatically a retaliatory dismissal. For the turn of the year, the withholding tax rates of all 26 cantons are now available, and Swiss certificates for machinery will continue to be recognised in the EU. In the Legal area, the right of access under the Data Protection Act and default interest on withholding tax were in focus.",
+   "_src": "368315a718bd"
   }
  },
  "newsletters": {
