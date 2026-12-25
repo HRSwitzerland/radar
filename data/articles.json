@@ -21,6 +21,74 @@
   "updated": "2026-12-25",
   "articles": [
     {
+      "id": "sozialplan-kuendigungsschreiben-kuendigungsfrist-kger-vd-caci-2026-460",
+      "published": "2026-12-25",
+      "date": "2026-11-26",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Sozialplan",
+        "Kündigungsfrist",
+        "Sperrfrist",
+        "Stellenabbau",
+        "Arbeitslosenversicherung"
+      ],
+      "themen": [
+        "massenentlassung",
+        "kuendigung",
+        "sperrfristen"
+      ],
+      "title": "Sozialplan im Kündigungsschreiben: Wer ihn freiwillig anwendet, ist gebunden – aber nur an seinen Inhalt (KGer VD CACI 2026/460)",
+      "seo_title": "Sozialplan im Kündigungsschreiben: Was gilt? (CACI 2026/460)",
+      "teaser": "Ein Arbeitgeber verwies im Kündigungsschreiben eines Mitarbeiters auf einen Sozialplan, der für dessen Abteilung gar nicht gedacht war. Das Waadtländer Kantonsgericht sagt: Damit galt der ganze Plan, aber eine längere Kündigungsfrist ergab sich daraus nicht. Gegen das Urteil war nur noch ein eingeschränkter Weiterzug ans Bundesgericht möglich.",
+      "summary": "Mit Urteil CACI 2026/460 vom 26. November 2026 hat die Cour d'appel civile des Waadtländer Kantonsgerichts eine Klage der Arbeitslosenkasse gegen einen Arbeitgeber abgewiesen. Der Arbeitgeber hatte im Kündigungsschreiben erklärt, er wende einen Sozialplan an; nach dem Vertrauensprinzip galt dieser deshalb für den Mitarbeiter, auch wenn seine Abteilung nicht dazugehörte. Die Verlängerung der Kündigungsfrist, auf die sich die Kasse stützte, stand aber nicht im Sozialplan, sondern im GAV, und dieser galt für den Mitarbeiter nicht. Weil die Krankheit erst nach dem Vertragsende begann, verschob sie das Ende des Arbeitsverhältnisses nicht.",
+      "sections": [
+        {
+          "h": "Der Fall: Kündigung mit Hinweis auf den Sozialplan",
+          "p": "Ein Druck- und Logistikunternehmen hatte nach einer 2022 angekündigten Reorganisation mit der Personalkommission einen Sozialplan ausgehandelt, gültig bis Ende 2025. Er galt für die Mitarbeitenden, deren Stellen wegen dieser Reorganisation wegfielen, und sah vor allem Abgangsentschädigungen nach Alter und Dienstjahren vor. Ende Februar 2024 kündigte die Firma einem langjährigen Mitarbeiter der Logistik aus wirtschaftlichen Gründen auf Ende Mai 2024, mit der vertraglichen Frist von drei Monaten. Im Schreiben hielt sie fest, sie setze «einen Sozialplan» um, sprach ihm eine Abgangsentschädigung zu und verwies für weitere Leistungen auf den beigelegten Plan. Der Mitarbeiter war ab Mitte Juni 2024 krank und bezog Taggelder der Arbeitslosenversicherung. Die Arbeitslosenkasse verlangte vom Arbeitgeber die Taggelder zurück: Nach dem Sozialplan habe die Kündigungsfrist fünf Monate betragen, und die Krankheit habe das Ende zusätzlich hinausgeschoben."
+        },
+        {
+          "h": "Erste Frage: Galt der Sozialplan überhaupt?",
+          "p": "Unbestritten war, dass die Logistikabteilung bei den Verhandlungen über den Sozialplan nicht beteiligt war und von der Reorganisation nicht betroffen sein sollte. Der Arbeitgeber machte deshalb geltend, er habe nur die Entschädigung und die Härtefallleistungen gewähren wollen. Das Kantonsgericht liess das nicht gelten. Eine tatsächliche übereinstimmende Absicht liess sich nicht nachweisen; massgebend war deshalb, wie der Mitarbeiter das Kündigungsschreiben nach Treu und Glauben verstehen durfte (Art. 18 OR, Vertrauensprinzip). Der Text war nach dem Gericht klar: Wer schreibt, er setze einen Sozialplan um, und diesen beilegt, unterstellt den Mitarbeiter dem ganzen Plan. Spätere Beteuerungen des Arbeitgebers ändern daran nichts."
+        },
+        {
+          "h": "Zweite Frage: Was stand im Sozialplan wirklich?",
+          "p": "Hier bekam der Arbeitgeber recht. Der Sozialplan regelte nur die Abgangsentschädigung und kürzte sie, wenn jemand dank einer längeren Kündigungsfrist länger freigestellt war. Die längeren Fristen selbst, je nach Dienstjahren ein bis vier Monate zusätzlich, ergaben sich aus dem GAV der grafischen Industrie, auf den der Plan nur verwies. Dieser GAV galt für den Mitarbeiter unbestritten nicht, und niemand behauptete, der Arbeitgeber habe ihn mit dem Kündigungsschreiben dem GAV unterstellt. Damit endete das Arbeitsverhältnis Ende Mai 2024. Die Arbeitsunfähigkeit begann erst am 14. Juni und damit nach dem Vertragsende; eine Sperrfrist nach Art. 336c OR kommt nur während eines laufenden Arbeitsverhältnisses in Betracht. Das Arbeitsgericht Lausanne hatte der Kasse noch rund CHF 11'300 zugesprochen; das Kantonsgericht wies die Klage nun vollständig ab."
+        },
+        {
+          "h": "Einordnung für HR",
+          "p": "Das Urteil zeigt zweierlei. Erstens kann ein Kündigungsschreiben selbst Ansprüche begründen: Wer einen Sozialplan freiwillig auf Mitarbeitende ausserhalb seines Geltungsbereichs anwendet, muss damit rechnen, dass alle Leistungen des Plans gelten, nicht nur die gewünschten. Zweitens kommt es auf den genauen Inhalt des Plans an; ein Verweis auf einen GAV macht diesen noch nicht anwendbar. Wichtig ist auch die Rolle der Arbeitslosenkasse: Zahlt sie Taggelder für eine Zeit, für die der Arbeitgeber noch Lohn schulden könnte, tritt sie in die Lohnansprüche ein (Art. 29 AVIG) und klagt diese selbst ein. Es handelt sich um einen kantonalen Entscheid; wegen des Streitwerts unter CHF 15'000 war vor Bundesgericht nur noch eine eingeschränkte Beschwerde möglich, ob sie erhoben wurde, ist nicht bekannt."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Im Kündigungsschreiben genau festhalten, welche Leistungen eines Sozialplans gewährt werden; ein allgemeiner Satz wie «wir setzen einen Sozialplan um» kann den ganzen Plan anwendbar machen.",
+        "Sozialpläne klar formulieren: Geltungsbereich, Leistungen und das Verhältnis zu GAV-Bestimmungen (z.B. längere Kündigungsfristen) ausdrücklich regeln, statt nur zu verweisen.",
+        "Kündigungsfristen bei jeder Kündigung im Stellenabbau einzeln prüfen (Arbeitsvertrag, GAV, Sozialplan); davon hängt ab, ob eine spätere Krankheit noch in eine Sperrfrist fällt.",
+        "Mit Forderungen der Arbeitslosenkasse rechnen: Sie kann für bezahlte Taggelder die Lohnansprüche der Mitarbeitenden gegen den Arbeitgeber geltend machen."
+      ],
+      "refs": [
+        "KGer VD CACI 2026/460 vom 26.11.2026",
+        "Art. 18 OR",
+        "Art. 336c OR",
+        "Art. 335h ff. OR",
+        "Art. 29 AVIG",
+        "Art. 8 ZGB"
+      ],
+      "sources": [
+        {
+          "label": "Kantonsgericht Waadt, Cour d'appel civile: Urteil CACI 2026/460 vom 26. November 2026",
+          "url": "https://prestations.vd.ch/pub/101623/"
+        },
+        {
+          "label": "opencaselaw: KGer VD CACI 2026/460 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/vd_gerichte_082f5170-fade-4ed2-86d3-bc9b4f929085"
+        },
+        {
+          "label": "Fedlex: Obligationenrecht, Art. 335h ff. (Sozialplan) und Art. 336c (Sperrfristen)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+        }
+      ]
+    },
+    {
       "id": "4a-319-2026-krankentaggeld-firmeninhaber-schadensversicherung-rueckforderung",
       "published": "2026-12-25",
       "date": "2026-11-20",

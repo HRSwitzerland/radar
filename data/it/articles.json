@@ -5060,6 +5060,37 @@
     "Alla stipulazione o al cambio dell'assicurazione d'indennità giornaliera di malattia conservare le informazioni scritte dell'assicuratore su estensione e tipo di copertura; sono obbligatorie dal 2022."
    ],
    "_src": "6b796d1c201b"
+  },
+  "sozialplan-kuendigungsschreiben-kuendigungsfrist-kger-vd-caci-2026-460": {
+   "title": "Piano sociale nella lettera di disdetta: chi lo applica volontariamente è vincolato, ma solo al suo contenuto (TC VD CACI 2026/460)",
+   "seo_title": "Piano sociale nella lettera di disdetta: cosa vale? (CACI 2026/460)",
+   "teaser": "Un datore di lavoro ha rinviato, nella lettera di disdetta di un collaboratore, a un piano sociale che non era previsto per il suo reparto. Il Tribunale cantonale vodese afferma che si applicava l'intero piano, ma che da esso non derivava alcun termine di disdetta più lungo. Contro la sentenza era possibile solo un ricorso limitato al Tribunale federale.",
+   "summary": "Con sentenza CACI 2026/460 del 26 novembre 2026, la Cour d'appel civile del Tribunale cantonale vodese ha respinto l'azione della cassa di disoccupazione contro un datore di lavoro. Questi aveva dichiarato nella lettera di disdetta di applicare un piano sociale; secondo il principio dell'affidamento, il piano valeva quindi per il collaboratore, anche se il suo reparto non ne faceva parte. La proroga del termine di disdetta invocata dalla cassa non figurava però nel piano sociale, bensì nel CCL, che non si applicava al collaboratore. Poiché l'incapacità lavorativa è iniziata solo dopo la fine del contratto, non ha posticipato la fine del rapporto di lavoro.",
+   "takeaways": [
+    "Cosa significa per le HR: indicare con precisione nella lettera di disdetta quali prestazioni di un piano sociale vengono concesse; una frase generica come «applichiamo un piano sociale» può rendere applicabile l'intero piano.",
+    "Formulare chiaramente i piani sociali: disciplinare espressamente campo d'applicazione, prestazioni e rapporto con le disposizioni di un CCL (p. es. termini di disdetta più lunghi), invece di limitarsi a rinviarvi.",
+    "Verificare singolarmente i termini di disdetta per ogni licenziamento nell'ambito di una soppressione di posti (contratto di lavoro, CCL, piano sociale); da questo dipende se una malattia successiva cade ancora in un periodo di protezione.",
+    "Mettere in conto pretese della cassa di disoccupazione: per le indennità giornaliere versate, può far valere nei confronti del datore di lavoro i crediti salariali dei collaboratori."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: disdetta con rinvio al piano sociale",
+     "p": "Un'azienda di stampa e logistica aveva negoziato con la commissione del personale, dopo una riorganizzazione annunciata nel 2022, un piano sociale valido fino a fine 2025. Si applicava ai collaboratori il cui posto veniva soppresso a causa di questa riorganizzazione e prevedeva soprattutto indennità di partenza secondo età e anni di servizio. A fine febbraio 2024 l'azienda ha licenziato per motivi economici un collaboratore di lunga data della logistica per fine maggio 2024, con il termine contrattuale di tre mesi. Nella lettera indicava di applicare «un piano sociale», gli assegnava un'indennità di partenza e rinviava al piano allegato per altre prestazioni. Il collaboratore è stato malato da metà giugno 2024 e percepiva indennità giornaliere dell'assicurazione contro la disoccupazione. La cassa di disoccupazione ha chiesto al datore di lavoro il rimborso di queste indennità: secondo il piano sociale, il termine di disdetta sarebbe stato di cinque mesi e la malattia avrebbe ulteriormente posticipato la fine del rapporto."
+    },
+    {
+     "h": "Prima questione: il piano sociale si applicava?",
+     "p": "Era pacifico che il reparto logistica non aveva partecipato ai negoziati sul piano sociale e non doveva essere toccato dalla riorganizzazione. Il datore di lavoro sosteneva quindi di aver voluto concedere solo l'indennità e le prestazioni per i casi di rigore. Il Tribunale cantonale non lo ha seguito. Una reale e concorde volontà non ha potuto essere accertata; determinante era quindi il senso che il collaboratore poteva attribuire in buona fede alla lettera di disdetta (art. 18 CO, principio dell'affidamento). Secondo il tribunale il testo era chiaro: chi scrive di applicare un piano sociale e lo allega sottopone il collaboratore all'intero piano. Le affermazioni successive del datore di lavoro non cambiano nulla."
+    },
+    {
+     "h": "Seconda questione: cosa conteneva davvero il piano sociale?",
+     "p": "Su questo punto il datore di lavoro ha avuto ragione. Il piano sociale disciplinava solo l'indennità di partenza e la riduceva quando una persona era esonerata più a lungo grazie a un termine di disdetta più lungo. I termini più lunghi stessi, da uno a quattro mesi in più secondo gli anni di servizio, derivavano dal CCL dell'industria grafica, al quale il piano si limitava a rinviare. Era pacifico che questo CCL non si applicava al collaboratore, e nessuno sosteneva che il datore di lavoro ve lo avesse sottoposto con la lettera di disdetta. Il rapporto di lavoro è quindi terminato a fine maggio 2024. L'incapacità lavorativa è iniziata solo il 14 giugno, cioè dopo la fine del contratto; un periodo di protezione secondo l'art. 336c CO entra in linea di conto solo durante un rapporto di lavoro in corso. Il Tribunale del lavoro di Losanna aveva ancora riconosciuto alla cassa circa CHF 11'300; il Tribunale cantonale ha ora respinto integralmente l'azione."
+    },
+    {
+     "h": "Inquadramento per le HR",
+     "p": "La sentenza mostra due cose. In primo luogo, una lettera di disdetta può fondare essa stessa delle pretese: chi applica volontariamente un piano sociale a collaboratori al di fuori del suo campo d'applicazione deve aspettarsi che valgano tutte le prestazioni del piano, non solo quelle desiderate. In secondo luogo, conta il contenuto esatto del piano; un rinvio a un CCL non lo rende ancora applicabile. Importante è anche il ruolo della cassa di disoccupazione: se versa indennità giornaliere per un periodo per il quale il datore di lavoro potrebbe ancora dovere il salario, subentra nei crediti salariali (art. 29 LADI) e li fa valere essa stessa in giudizio. Si tratta di una decisione cantonale; a causa di un valore litigioso inferiore a CHF 15'000, davanti al Tribunale federale era possibile solo un ricorso limitato, e non è noto se sia stato interposto."
+    }
+   ],
+   "_src": "77ba3dc30ea5"
   }
  },
  "termine": {

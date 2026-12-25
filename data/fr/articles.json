@@ -5082,6 +5082,37 @@
     "Lors de la conclusion ou du changement d'assurance d'indemnités journalières maladie, conserver les informations écrites de l'assureur sur l'étendue et la nature de la couverture; elles sont obligatoires depuis 2022."
    ],
    "_src": "6b796d1c201b"
+  },
+  "sozialplan-kuendigungsschreiben-kuendigungsfrist-kger-vd-caci-2026-460": {
+   "title": "Plan social dans la lettre de licenciement : qui l'applique volontairement est lié, mais seulement par son contenu (TC VD CACI 2026/460)",
+   "seo_title": "Plan social dans la lettre de congé : que vaut-il ? (CACI 2026/460)",
+   "teaser": "Un employeur a renvoyé, dans la lettre de licenciement d'un collaborateur, à un plan social qui n'était pas prévu pour son département. Le Tribunal cantonal vaudois juge que l'ensemble du plan s'appliquait, mais qu'il n'en découlait aucun délai de congé plus long. Contre cet arrêt, seul un recours limité au Tribunal fédéral restait possible.",
+   "summary": "Par arrêt CACI 2026/460 du 26 novembre 2026, la Cour d'appel civile du Tribunal cantonal vaudois a rejeté l'action de la caisse de chômage contre un employeur. Celui-ci avait déclaré dans la lettre de licenciement qu'il appliquait un plan social ; selon le principe de la confiance, ce plan valait donc pour le collaborateur, même si son département n'en faisait pas partie. La prolongation du délai de congé invoquée par la caisse ne figurait toutefois pas dans le plan social, mais dans la CCT, qui ne s'appliquait pas au collaborateur. L'incapacité de travail ayant débuté seulement après la fin du contrat, elle n'a pas reporté la fin des rapports de travail.",
+   "takeaways": [
+    "Ce que cela signifie pour les RH : indiquer précisément dans la lettre de licenciement quelles prestations d'un plan social sont accordées ; une phrase générale comme « nous mettons en œuvre un plan social » peut rendre l'ensemble du plan applicable.",
+    "Rédiger clairement les plans sociaux : régler expressément le champ d'application, les prestations et le rapport avec les dispositions d'une CCT (p. ex. des délais de congé plus longs), au lieu de simplement y renvoyer.",
+    "Vérifier individuellement les délais de congé lors de chaque licenciement dans le cadre d'une suppression de postes (contrat de travail, CCT, plan social) ; c'est de cela que dépend si une maladie ultérieure tombe encore dans une période de protection.",
+    "S'attendre à des prétentions de la caisse de chômage : pour les indemnités journalières versées, elle peut faire valoir contre l'employeur les créances de salaire des collaborateurs."
+   ],
+   "sections": [
+    {
+     "h": "Le cas : un licenciement avec renvoi au plan social",
+     "p": "Une entreprise d'impression et de logistique avait négocié avec la commission du personnel, à la suite d'une réorganisation annoncée en 2022, un plan social valable jusqu'à fin 2025. Il s'appliquait aux collaborateurs dont le poste était supprimé en raison de cette réorganisation et prévoyait surtout des indemnités de départ selon l'âge et les années de service. Fin février 2024, l'entreprise a licencié pour des raisons économiques un collaborateur de longue date de la logistique pour fin mai 2024, avec le délai contractuel de trois mois. Dans la lettre, elle indiquait qu'elle mettait en œuvre « un plan social », lui allouait une indemnité de départ et renvoyait au plan annexé pour d'autres prestations. Le collaborateur a été malade dès la mi-juin 2024 et percevait des indemnités journalières de l'assurance-chômage. La caisse de chômage a réclamé ces indemnités à l'employeur : selon le plan social, le délai de congé aurait été de cinq mois, et la maladie aurait encore reporté la fin des rapports de travail."
+    },
+    {
+     "h": "Première question : le plan social s'appliquait-il ?",
+     "p": "Il n'était pas contesté que le département logistique n'avait pas participé aux négociations du plan social et ne devait pas être touché par la réorganisation. L'employeur soutenait dès lors qu'il avait seulement voulu accorder l'indemnité et les prestations pour cas de rigueur. Le Tribunal cantonal ne l'a pas suivi. Une intention réelle et commune n'a pas pu être établie ; était donc déterminant le sens que le collaborateur pouvait donner de bonne foi à la lettre de licenciement (art. 18 CO, principe de la confiance). Selon le tribunal, le texte était clair : qui écrit qu'il met en œuvre un plan social et l'annexe soumet le collaborateur à l'ensemble du plan. Les affirmations ultérieures de l'employeur n'y changent rien."
+    },
+    {
+     "h": "Deuxième question : que contenait réellement le plan social ?",
+     "p": "Sur ce point, l'employeur a obtenu gain de cause. Le plan social ne réglait que l'indemnité de départ et la réduisait lorsqu'une personne était libérée plus longtemps grâce à un délai de congé plus long. Les délais plus longs eux-mêmes, d'un à quatre mois supplémentaires selon les années de service, découlaient de la CCT de l'industrie graphique, à laquelle le plan se bornait à renvoyer. Il n'était pas contesté que cette CCT ne s'appliquait pas au collaborateur, et personne ne soutenait que l'employeur l'y avait soumis par la lettre de licenciement. Les rapports de travail ont donc pris fin fin mai 2024. L'incapacité de travail n'a débuté que le 14 juin, donc après la fin du contrat ; une période de protection selon l'art. 336c CO n'entre en ligne de compte que pendant des rapports de travail en cours. Le Tribunal de prud'hommes de Lausanne avait encore alloué environ CHF 11'300 à la caisse ; le Tribunal cantonal a désormais rejeté entièrement l'action."
+    },
+    {
+     "h": "Mise en perspective pour les RH",
+     "p": "L'arrêt montre deux choses. Premièrement, une lettre de licenciement peut elle-même fonder des prétentions : qui applique volontairement un plan social à des collaborateurs hors de son champ d'application doit s'attendre à ce que toutes les prestations du plan s'appliquent, et pas seulement celles souhaitées. Deuxièmement, tout dépend du contenu exact du plan ; un renvoi à une CCT ne rend pas encore celle-ci applicable. Le rôle de la caisse de chômage est aussi important : si elle verse des indemnités journalières pour une période pour laquelle l'employeur pourrait encore devoir le salaire, elle est subrogée dans les créances de salaire (art. 29 LACI) et les fait valoir elle-même en justice. Il s'agit d'une décision cantonale ; en raison d'une valeur litigieuse inférieure à CHF 15'000, seul un recours limité restait possible devant le Tribunal fédéral, et on ignore s'il a été interjeté."
+    }
+   ],
+   "_src": "77ba3dc30ea5"
   }
  },
  "termine": {

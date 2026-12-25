@@ -5060,6 +5060,37 @@
     "When taking out or changing sickness daily allowance insurance, keep the insurer's written information on the scope and type of cover; it has been mandatory since 2022."
    ],
    "_src": "6b796d1c201b"
+  },
+  "sozialplan-kuendigungsschreiben-kuendigungsfrist-kger-vd-caci-2026-460": {
+   "title": "Social plan in the termination letter: applying it voluntarily binds you, but only to what it contains (Vaud Cantonal Court CACI 2026/460)",
+   "seo_title": "Social plan in the termination letter: what applies? (CACI 2026/460)",
+   "teaser": "In an employee's termination letter, an employer referred to a social plan that was not intended for his department. The Vaud Cantonal Court holds that the whole plan therefore applied, but that it did not give rise to a longer notice period. Only a limited appeal to the Federal Supreme Court remained possible against the judgment.",
+   "summary": "In judgment CACI 2026/460 of 26 November 2026, the Civil Court of Appeal of the Vaud Cantonal Court dismissed a claim brought by the unemployment insurance fund against an employer. The employer had stated in the termination letter that it was applying a social plan; under the principle of reliance, the plan therefore applied to the employee, even though his department was not covered by it. However, the extension of the notice period relied on by the fund was not in the social plan but in the CLA (collective labour agreement), which did not apply to the employee. Because the incapacity for work began only after the contract had ended, it did not postpone the end of the employment relationship.",
+   "takeaways": [
+    "What this means for HR: state precisely in the termination letter which benefits of a social plan are granted; a general sentence such as “we are implementing a social plan” can make the entire plan applicable.",
+    "Draft social plans clearly: expressly regulate the scope, the benefits and the relationship with CLA provisions (e.g. longer notice periods), rather than merely referring to them.",
+    "Check notice periods individually for every dismissal in a redundancy programme (employment contract, CLA, social plan); whether a later illness still falls within a protection period depends on this.",
+    "Expect claims from the unemployment insurance fund: for daily allowances it has paid, it can assert the employees' wage claims against the employer."
+   ],
+   "sections": [
+    {
+     "h": "The case: dismissal with a reference to the social plan",
+     "p": "Following a reorganisation announced in 2022, a printing and logistics company had negotiated a social plan with the staff committee, valid until the end of 2025. It applied to employees whose jobs were cut as a result of this reorganisation and mainly provided for severance payments based on age and years of service. At the end of February 2024, the company dismissed a long-serving logistics employee for economic reasons with effect from the end of May 2024, observing the contractual notice period of three months. In the letter, it stated that it was implementing “a social plan”, granted him a severance payment and referred to the enclosed plan for further benefits. The employee was ill from mid-June 2024 and was receiving daily allowances from unemployment insurance. The unemployment insurance fund sought reimbursement of these allowances from the employer: under the social plan, it argued, the notice period would have been five months, and the illness would have further postponed the end of employment."
+    },
+    {
+     "h": "First question: did the social plan apply at all?",
+     "p": "It was undisputed that the logistics department had not taken part in the social plan negotiations and was not meant to be affected by the reorganisation. The employer therefore argued that it had only intended to grant the severance payment and the hardship benefits. The Cantonal Court did not accept this. A real, mutual intention could not be established; what mattered was therefore how the employee could understand the termination letter in good faith (Art. 18 CO, principle of reliance). According to the court, the text was clear: anyone who writes that they are implementing a social plan and encloses it subjects the employee to the whole plan. Later assertions by the employer do not change this."
+    },
+    {
+     "h": "Second question: what did the social plan actually contain?",
+     "p": "On this point the employer prevailed. The social plan only governed the severance payment and reduced it where someone was released from work for longer thanks to a longer notice period. The longer periods themselves, one to four additional months depending on years of service, derived from the CLA for the graphics industry, to which the plan merely referred. It was undisputed that this CLA did not apply to the employee, and nobody argued that the employer had made it applicable through the termination letter. The employment relationship therefore ended at the end of May 2024. The incapacity for work only began on 14 June, i.e. after the contract had ended; a protection period under Art. 336c CO can only arise during an ongoing employment relationship. The Lausanne Labour Court had awarded the fund around CHF 11,300; the Cantonal Court has now dismissed the claim in full."
+    },
+    {
+     "h": "What it means for HR",
+     "p": "The judgment shows two things. First, a termination letter can itself give rise to claims: an employer that voluntarily applies a social plan to employees outside its scope must expect all of the plan's benefits to apply, not just the ones it intended. Second, the exact content of the plan is decisive; a reference to a CLA does not in itself make that CLA applicable. The role of the unemployment insurance fund is also important: if it pays daily allowances for a period for which the employer might still owe wages, it is subrogated to the wage claims (Art. 29 AVIG, the Unemployment Insurance Act) and pursues them in court itself. This is a cantonal decision; because the amount in dispute was below CHF 15,000, only a limited appeal to the Federal Supreme Court was possible, and it is not known whether one was lodged."
+    }
+   ],
+   "_src": "77ba3dc30ea5"
   }
  },
  "termine": {
