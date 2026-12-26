@@ -5091,6 +5091,37 @@
     }
    ],
    "_src": "77ba3dc30ea5"
+  },
+  "mindestlohn-medien-2027-branchenvereinbarung-journalisten": {
+   "title": "Minimum wage in Swiss media 2027: what the new sector agreement requires of publishers",
+   "seo_title": "Minimum wage Swiss media 2027: sector agreement signed",
+   "teaser": "After more than 20 years without a collective labour agreement, media professionals in German-speaking Switzerland and Ticino once again have binding minimum standards. On 24 December the professional association Impressum signed as well. What publishers must implement by 1 April 2027, and what the model shows for other sectors.",
+   "summary": "The publishers' association Schweizer Medien (VSM), the union Syndicom and, since 24 December, the professional association Impressum back a sector agreement for private media in German-speaking Switzerland and Ticino. It applies from 1 April 2027 to the end of 2029 to the signatory publishers and provides, among other things, for an entry salary of CHF 5,300 (CHF 5,800 at large media groups), a 13th monthly salary and at least five weeks' holiday. It is expressly not a collective labour agreement; the required quorum of three quarters of the employees covered was reached with around 77 per cent.",
+   "sections": [
+    {
+     "h": "What has been decided",
+     "p": "On 16 December VSM and Syndicom announced that the sector agreement had been concluded: publishers employing around 77 per cent of the media professionals covered have signed, against the three quarters required. On 24 December the professional association Impressum followed; in the spring it had still opposed signing, mainly because of the rules for freelancers. According to the parties, large, medium-sized and small publishing houses have signed; further media companies, including in Ticino, are considering joining. The agreement enters into force on 1 April 2027 and runs until the end of 2029. Until then publishers have time to implement it internally, but existing working conditions may not be made worse. More than 30 rounds of negotiation preceded it; VSM members had approved it in May by 73 votes to 4, with 3 abstentions."
+    },
+    {
+     "h": "The minimum standards at a glance",
+     "p": "Permanent staff receive an entry salary of at least CHF 5,300 a month, and at least CHF 5,800 at large media companies; according to the parties, a media group counts as large if it has at least 500 employees working predominantly in journalism. Trainees and interns receive at least CHF 3,000 to 3,500 a month. In addition there is a 13th monthly salary and at least five weeks' holiday, rising to six weeks from age 50. The agreement also contains minimum rules on regular night and Sunday work, on maternity and paternity leave and on legal protection; the parties have not published figures for these details. It covers journalistic and technical editorial staff at the signatory publishers. It does not cover the newsrooms of local radio and regional television stations, which since 2023 have had a separate agreement between Telesuisse and the Swiss Private Radio Association."
+    },
+    {
+     "h": "Freelancers: guidelines instead of rates",
+     "p": "Only certain provisions of the agreement apply to regular freelancers. There are no fixed fees; a separate guidance note sets out principles for appropriate pay, such as the effort involved, the value to the company and the copyrights transferred. This was precisely the sticking point: Impressum had called for pay based on time spent, while the publishers' association refused further concessions. The union and the publishers' association now both speak of an important step for a sector under economic pressure and facing job cuts. For employers working with many freelancers, the key question remains whether, in a given case, there is in fact an employment relationship: if so, the rules for employees apply, regardless of what the contract is called."
+    },
+    {
+     "h": "Sector agreement rather than CLA: what the difference means",
+     "p": "The publishers' association continues to reject a collective labour agreement; since it left the former CLA in 2004, there has been no such agreement for media professionals in German-speaking Switzerland and Ticino. The new agreement binds the publishers that have signed it. A declaration of general applicability by the Confederation, as the law provides for collective labour agreements, is not an option for it; media houses that do not sign are therefore not covered. For HR in other sectors, the case shows that minimum standards can also be agreed through an association, without the instruments of a CLA such as joint inspections or general applicability. French-speaking Switzerland is not part of this agreement."
+    }
+   ],
+   "takeaways": [
+    "If you work at a signatory publisher: compare the payroll with the minimum wages by March 2027 at the latest, including trainees, interns and the 13th monthly salary, and correctly determine the size of the media group (threshold of 500 employees).",
+    "Update holiday entitlements in the HR system: at least five weeks, six weeks from age 50; check the agreement text for the exact date on which the change applies.",
+    "Do not adjust existing employment contracts downwards: the agreement expressly prohibits making conditions worse during implementation.",
+    "Review contracts with regular freelancers against the guidance note and document why there is no employment relationship; where there is subordination and fixed assignments, back claims for wages and social security contributions are possible."
+   ],
+   "_src": "4b3cd0b961c1"
   }
  },
  "termine": {
@@ -5125,7 +5156,8 @@
   "Kryptowerte (CARF): Erste Meldung der Anbieter an die ESTV für das Jahr 2027": "Crypto assets (CARF): providers' first report to the FTA for 2027",
   "Transparenzregister: Frist, wenn alle wirtschaftlich Berechtigten im Handelsregister eingetragen sind": "Transparency register: deadline where all beneficial owners are entered in the commercial register",
   "MRA Schweiz-EU: Befristete Aktualisierung des Kapitels Maschinen läuft aus (Neubeurteilung mit dem Paket Schweiz-EU)": "MRA Switzerland-EU: temporary update of the machinery chapter expires (reassessment with the Switzerland-EU package)",
-  "Zustellung am Wochenende: Fristen beginnen im ganzen Bundesrecht erst am nächsten Werktag": "Delivery at weekends: throughout federal law, deadlines only start on the next working day"
+  "Zustellung am Wochenende: Fristen beginnen im ganzen Bundesrecht erst am nächsten Werktag": "Delivery at weekends: throughout federal law, deadlines only start on the next working day",
+  "Branchenvereinbarung private Medien (Deutschschweiz, Tessin) in Kraft: Mindestlöhne ab CHF 5'300, 13. Monatslohn, fünf Wochen Ferien": "Sector agreement for private media (German-speaking Switzerland, Ticino) in force: minimum wages from CHF 5,300, 13th monthly salary, five weeks' holiday"
  },
  "weeks": {
   "2026-51": {

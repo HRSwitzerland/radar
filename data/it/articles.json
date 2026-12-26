@@ -5091,6 +5091,37 @@
     }
    ],
    "_src": "77ba3dc30ea5"
+  },
+  "mindestlohn-medien-2027-branchenvereinbarung-journalisten": {
+   "title": "Salario minimo media 2027: cosa chiede agli editori il nuovo accordo di settore",
+   "seo_title": "Salario minimo media 2027: accordo di settore firmato",
+   "teaser": "Dopo oltre 20 anni senza contratto collettivo di lavoro, i professionisti dei media della Svizzera tedesca e del Ticino hanno di nuovo standard minimi vincolanti. Il 24 dicembre ha firmato anche l'associazione professionale Impressum. Cosa devono attuare gli editori entro il 1° aprile 2027 e cosa mostra il modello per altri settori.",
+   "summary": "L'associazione degli editori Schweizer Medien (VSM), il sindacato Syndicom e, dal 24 dicembre, anche l'associazione professionale Impressum sostengono un accordo di settore per i media privati della Svizzera tedesca e del Ticino. Si applica dal 1° aprile 2027 a fine 2029 agli editori firmatari e prevede tra l'altro un salario d'entrata di CHF 5'300 (CHF 5'800 nei grandi gruppi mediatici), una 13a mensilità e almeno cinque settimane di vacanza. Non si tratta espressamente di un contratto collettivo di lavoro; il quorum richiesto di tre quarti dei dipendenti interessati è stato raggiunto con circa il 77 per cento.",
+   "sections": [
+    {
+     "h": "Cosa è stato deciso",
+     "p": "Il 16 dicembre VSM e Syndicom hanno annunciato che l'accordo di settore è stato concluso: hanno firmato editori che occupano complessivamente circa il 77 per cento dei professionisti dei media interessati, mentre erano richiesti tre quarti. Il 24 dicembre ha seguito l'associazione professionale Impressum, che in primavera si era ancora opposta a una firma, soprattutto a causa delle regole per i liberi professionisti. Secondo le parti hanno firmato case editrici grandi, medie e piccole; altre aziende mediatiche, anche in Ticino, valutano un'adesione. L'accordo entra in vigore il 1° aprile 2027 e dura fino a fine 2029. Fino ad allora gli editori hanno tempo per l'attuazione interna, senza poter peggiorare le condizioni di lavoro esistenti. Sono state necessarie oltre 30 tornate negoziali; i membri della VSM avevano approvato l'accordo a maggio con 73 voti contro 4 e 3 astensioni."
+    },
+    {
+     "h": "Gli standard minimi in sintesi",
+     "p": "I dipendenti fissi ricevono un salario d'entrata di almeno CHF 5'300 al mese, nelle grandi aziende mediatiche di almeno CHF 5'800; secondo le parti è considerato grande un gruppo mediatico con almeno 500 dipendenti con attività prevalentemente giornalistica. Per stagisti e praticanti valgono almeno CHF 3'000-3'500 al mese. A ciò si aggiungono una 13a mensilità e almeno cinque settimane di vacanza, sei settimane dai 50 anni. L'accordo contiene inoltre regole minime sul lavoro notturno e domenicale regolare, sul congedo di maternità e di paternità e sulla protezione giuridica; le parti non hanno quantificato pubblicamente questi dettagli. Sono coperti i collaboratori redazionali giornalistici e tecnici degli editori firmatari. Non sono coperte le redazioni delle radio locali e delle televisioni regionali, per le quali dal 2023 vale un accordo separato di Telesuisse e dell'Associazione delle radio private svizzere."
+    },
+    {
+     "h": "Liberi professionisti: linee guida invece di tariffe",
+     "p": "Per i liberi professionisti regolari valgono solo singole disposizioni dell'accordo. Non ci sono onorari fissi; un promemoria separato indica i principi per un compenso adeguato, come l'impegno, l'utilità per l'azienda e i diritti d'autore ceduti. Proprio qui stava il punto di contrasto: Impressum chiedeva un pagamento in base al tempo impiegato, l'associazione degli editori ha rifiutato ulteriori concessioni. Sindacato e associazione degli editori parlano ora entrambi di un passo importante per un settore sotto pressione economica e colpito da tagli di posti. Per i datori di lavoro con molti liberi professionisti resta comunque centrale la questione se nel singolo caso non vi sia in realtà un rapporto di lavoro: in tal caso valgono le regole per i dipendenti, indipendentemente dalla denominazione nel contratto."
+    },
+    {
+     "h": "Accordo di settore invece di CCL: cosa significa la differenza",
+     "p": "L'associazione degli editori continua a rifiutare un contratto collettivo di lavoro; da quando nel 2004 è uscita dal precedente CCL, per i professionisti dei media della Svizzera tedesca e del Ticino non esiste più un tale contratto. Il nuovo accordo vincola gli editori che lo hanno firmato. Un conferimento del carattere obbligatorio generale da parte della Confederazione, come la legge lo prevede per i contratti collettivi di lavoro, non entra in considerazione; le aziende mediatiche che non firmano non sono quindi coperte. Per le risorse umane di altri settori il caso mostra che standard minimi possono essere convenuti anche tramite un'associazione, senza gli strumenti del CCL come i controlli paritetici o il carattere obbligatorio generale. La Svizzera romanda non fa parte di questo accordo."
+    }
+   ],
+   "takeaways": [
+    "Se lavori in una casa editrice firmataria: confronta la lista salari con i salari minimi al più tardi entro marzo 2027, inclusi stagisti, praticanti e 13a mensilità, e determina correttamente la dimensione del gruppo mediatico (soglia di 500 dipendenti).",
+    "Adegua i diritti alle vacanze nel sistema HR: almeno cinque settimane, sei settimane dai 50 anni; verifica nel testo dell'accordo la data determinante per il passaggio.",
+    "Non adeguare al ribasso i contratti di lavoro esistenti: l'accordo vieta espressamente peggioramenti nell'attuazione.",
+    "Esamina i contratti con i liberi professionisti regolari sulla base del promemoria e documenta perché non sussiste un rapporto di lavoro; in caso di subordinazione e impieghi fissi sono possibili richieste di arretrati salariali e contributi sociali."
+   ],
+   "_src": "4b3cd0b961c1"
   }
  },
  "termine": {
@@ -5125,7 +5156,8 @@
   "Kryptowerte (CARF): Erste Meldung der Anbieter an die ESTV für das Jahr 2027": "Criptovalute (CARF): prima notifica dei fornitori all'AFC per l'anno 2027",
   "Transparenzregister: Frist, wenn alle wirtschaftlich Berechtigten im Handelsregister eingetragen sind": "Registro per la trasparenza: termine se tutti gli aventi economicamente diritto sono iscritti nel registro di commercio",
   "MRA Schweiz-EU: Befristete Aktualisierung des Kapitels Maschinen läuft aus (Neubeurteilung mit dem Paket Schweiz-EU)": "MRA Svizzera-UE: scade l'aggiornamento temporaneo del capitolo macchine (nuova valutazione con il pacchetto Svizzera-UE)",
-  "Zustellung am Wochenende: Fristen beginnen im ganzen Bundesrecht erst am nächsten Werktag": "Notifica nel fine settimana: in tutto il diritto federale i termini iniziano solo il giorno feriale successivo"
+  "Zustellung am Wochenende: Fristen beginnen im ganzen Bundesrecht erst am nächsten Werktag": "Notifica nel fine settimana: in tutto il diritto federale i termini iniziano solo il giorno feriale successivo",
+  "Branchenvereinbarung private Medien (Deutschschweiz, Tessin) in Kraft: Mindestlöhne ab CHF 5'300, 13. Monatslohn, fünf Wochen Ferien": "Entra in vigore l'accordo di settore dei media privati (Svizzera tedesca, Ticino): salari minimi da CHF 5'300, 13a mensilità, cinque settimane di vacanza"
  },
  "weeks": {
   "2026-51": {

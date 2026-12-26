@@ -18,8 +18,80 @@
     "brevo_list_id_en": 8,
     "brevo_alert_segment_id_en": 4
   },
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "articles": [
+    {
+      "id": "mindestlohn-medien-2027-branchenvereinbarung-journalisten",
+      "published": "2026-12-26",
+      "date": "2026-12-24",
+      "category": "lohn",
+      "tags": [
+        "Mindestlohn",
+        "GAV",
+        "Ferien",
+        "13. Monatslohn",
+        "Freelancer"
+      ],
+      "title": "Mindestlohn Medien 2027: Was die neue Branchenvereinbarung von Verlagen verlangt",
+      "seo_title": "Mindestlohn Medien 2027: Branchenvereinbarung steht",
+      "teaser": "Nach über 20 Jahren ohne Gesamtarbeitsvertrag gibt es für Medienschaffende in der Deutschschweiz und im Tessin wieder verbindliche Mindeststandards. Am 24. Dezember hat auch der Berufsverband Impressum unterschrieben. Was Verlage bis 1. April 2027 umsetzen müssen und was das Modell für andere Branchen zeigt.",
+      "summary": "Der Verlegerverband Schweizer Medien (VSM), die Gewerkschaft Syndicom und seit dem 24. Dezember auch der Berufsverband Impressum tragen eine Branchenvereinbarung für private Medien in der Deutschschweiz und im Tessin. Sie gilt vom 1. April 2027 bis Ende 2029 für die unterzeichnenden Verlage und sieht unter anderem einen Einstiegslohn von CHF 5'300 (in grossen Medienhäusern CHF 5'800), einen 13. Monatslohn und mindestens fünf Wochen Ferien vor. Es handelt sich ausdrücklich nicht um einen Gesamtarbeitsvertrag; das nötige Quorum von drei Vierteln der erfassten Angestellten wurde mit rund 77 Prozent erreicht.",
+      "sections": [
+        {
+          "h": "Was beschlossen ist",
+          "p": "VSM und Syndicom gaben am 16. Dezember bekannt, dass die Branchenvereinbarung zustande gekommen ist: Verlage, die zusammen rund 77 Prozent der erfassten Medienschaffenden beschäftigen, haben unterzeichnet, verlangt waren drei Viertel. Am 24. Dezember zog der Berufsverband Impressum nach, der sich im Frühling noch gegen eine Unterschrift gestellt hatte, vor allem wegen der Regeln für Freischaffende. Unterschrieben haben laut den Beteiligten grosse, mittlere und kleine Verlagshäuser; weitere Medienunternehmen, auch im Tessin, prüfen einen Beitritt. Die Vereinbarung tritt am 1. April 2027 in Kraft und läuft bis Ende 2029. Bis dahin haben die Verlage Zeit für die interne Umsetzung, wobei bestehende Arbeitsbedingungen nicht verschlechtert werden dürfen. Vorausgegangen waren über 30 Verhandlungsrunden; die VSM-Mitglieder hatten im Mai mit 73 zu 4 Stimmen bei 3 Enthaltungen zugestimmt."
+        },
+        {
+          "h": "Die Mindeststandards im Überblick",
+          "p": "Festangestellte erhalten einen Einstiegslohn von mindestens CHF 5'300 pro Monat, in grossen Medienunternehmen mindestens CHF 5'800; als gross gilt laut den Beteiligten eine Mediengruppe mit mindestens 500 Angestellten in überwiegend journalistischer Tätigkeit. Für Stagiaires und Volontärinnen und Volontäre gelten mindestens CHF 3'000 bis 3'500 pro Monat. Hinzu kommen ein 13. Monatslohn sowie mindestens fünf Wochen Ferien, ab 50 Jahren sechs Wochen. Die Vereinbarung enthält zudem Mindestregeln zu regelmässiger Nacht- und Sonntagsarbeit, zu Mutterschafts- und Vaterschaftsurlaub und zum Rechtsschutz; Einzelheiten dazu haben die Parteien öffentlich nicht beziffert. Erfasst sind journalistisch und technisch tätige Redaktionsangestellte der unterzeichnenden Verlage. Nicht erfasst sind die Redaktionen von Lokalradios und Regionalfernsehen, für die seit 2023 eine eigene Vereinbarung von Telesuisse und dem Verband Schweizer Privatradios gilt."
+        },
+        {
+          "h": "Freischaffende: Leitlinien statt Tarife",
+          "p": "Für regelmässig Freischaffende gelten nur einzelne Bestimmungen der Vereinbarung. Feste Honorare gibt es nicht; ein separates Merkblatt nennt Grundsätze, nach denen sich eine angemessene Entschädigung richten soll, etwa der Aufwand, der Nutzen für das Unternehmen und die übertragenen Urheberrechte. Genau hier lag der Streitpunkt: Impressum hatte eine Bezahlung nach Zeitaufwand gefordert, der Verlegerverband lehnte weitere Zugeständnisse ab. Gewerkschaft und Verlegerverband sprechen nun beide von einem wichtigen Schritt für die Branche, die unter wirtschaftlichem Druck und Stellenabbau steht. Für Arbeitgeber mit vielen Freischaffenden bleibt ohnehin die Frage zentral, ob im Einzelfall nicht ein Arbeitsverhältnis vorliegt: Dann gelten die Regeln für Angestellte, unabhängig von der Bezeichnung im Vertrag."
+        },
+        {
+          "h": "Branchenvereinbarung statt GAV: was der Unterschied bedeutet",
+          "p": "Der Verlegerverband lehnt einen Gesamtarbeitsvertrag weiterhin ab; seit er 2004 aus dem früheren GAV ausgestiegen ist, gibt es für Medienschaffende in der Deutschschweiz und im Tessin keinen solchen Vertrag mehr. Die neue Vereinbarung bindet die Verlage, die unterschrieben haben. Eine Allgemeinverbindlicherklärung durch den Bund, wie sie das Gesetz für Gesamtarbeitsverträge vorsieht, kommt für sie nicht in Frage; Medienhäuser, die nicht unterzeichnen, sind also nicht erfasst. Für HR in anderen Branchen zeigt der Fall, dass Mindeststandards auch über einen Verband vereinbart werden können, ohne die Instrumente des GAV wie paritätische Kontrollen oder Allgemeinverbindlichkeit. Die Romandie ist nicht Teil dieser Vereinbarung."
+        }
+      ],
+      "takeaways": [
+        "Arbeitest du in einem Verlag, der unterschrieben hat: Lohnliste bis spätestens März 2027 mit den Mindestlöhnen abgleichen, inklusive Stagiaires, Volontariate und 13. Monatslohn, und die Grösse des Medienhauses (Schwelle 500 Angestellte) korrekt bestimmen.",
+        "Ferienansprüche im HR-System anpassen: mindestens fünf Wochen, ab 50 Jahren sechs Wochen; den genauen Stichtag für den Wechsel im Vertragstext nachlesen.",
+        "Bestehende Arbeitsverträge nicht nach unten anpassen: Die Vereinbarung verbietet ausdrücklich Verschlechterungen bei der Umsetzung.",
+        "Verträge mit regelmässig Freischaffenden anhand des Merkblatts überprüfen und dokumentieren, warum kein Arbeitsverhältnis vorliegt; bei Weisungsgebundenheit und festen Einsätzen drohen Lohn- und Sozialversicherungsnachforderungen."
+      ],
+      "refs": [
+        "Art. 356 ff. OR",
+        "AVEG (SR 221.215.311)",
+        "Art. 329a OR"
+      ],
+      "effective": "2027-04-01",
+      "see_also": [
+        "gav-zustellung-2027-allgemeinverbindlich-kuriere-lieferdienste"
+      ],
+      "sources": [
+        {
+          "label": "Keystone-SDA via nau.ch: Branchenvereinbarung für private Medien tritt 2027 in Kraft (24.12.2026)",
+          "url": "https://www.nau.ch/politik/bundeshaus/branchenvereinbarung-fur-private-medien-tritt-2027-in-kraft-67219184"
+        },
+        {
+          "label": "persoenlich.com: Impressum – jetzt unterschreibt auch der dritte Partner (24.12.2026)",
+          "url": "https://www.persoenlich.com/medien/jetzt-unterschreibt-auch-der-dritte-partner"
+        },
+        {
+          "label": "persoenlich.com: Verlage verpflichten sich zu Mindestlöhnen (16.12.2026)",
+          "url": "https://www.persoenlich.com/medien/verlage-verpflichten-sich-zu-mindestlohnen"
+        },
+        {
+          "label": "m&k: Branchenvereinbarung von VSM und Syndicom kommt zustande (17.12.2026)",
+          "url": "https://www.markt-kom.com/de/verbands-news/branchenvereinbarung-von-vsm-und-syndicom-kommt-zustande/"
+        },
+        {
+          "label": "SWI swissinfo.ch: Swiss private media union deal to come into force in 2027 (24.12.2026)",
+          "url": "https://www.swissinfo.ch/eng/workplace/industry-agreement-for-private-media-to-come-into-force-in-2027/92593574"
+        }
+      ]
+    },
     {
       "id": "sozialplan-kuendigungsschreiben-kuendigungsfrist-kger-vd-caci-2026-460",
       "published": "2026-12-25",
@@ -4537,6 +4609,9 @@
           "label": "Bote der Urschweiz: GAV Zustellung, gleiche Mindestlöhne für Pöstler und Velokuriere (14.12.2026)",
           "url": "https://www.bote.ch/nachrichten/schweizundwelt/gav-zustellung-gleiche-mindestloehne-fuer-poestler-und-velokuriere-art-1737057"
         }
+      ],
+      "see_also": [
+        "mindestlohn-medien-2027-branchenvereinbarung-journalisten"
       ]
     },
     {
@@ -11798,6 +11873,10 @@
     {
       "date": "2027-04-01",
       "label": "Transparenzregister: Meldefrist für alle übrigen Gesellschaften (u.a. GmbH ohne ordentliche Revision)"
+    },
+    {
+      "date": "2027-04-01",
+      "label": "Branchenvereinbarung private Medien (Deutschschweiz, Tessin) in Kraft: Mindestlöhne ab CHF 5'300, 13. Monatslohn, fünf Wochen Ferien"
     },
     {
       "date": "2027-06-01",

@@ -5113,6 +5113,37 @@
     }
    ],
    "_src": "77ba3dc30ea5"
+  },
+  "mindestlohn-medien-2027-branchenvereinbarung-journalisten": {
+   "title": "Salaire minimum médias 2027 : ce que la nouvelle convention de branche exige des éditeurs",
+   "seo_title": "Salaire minimum médias 2027 : convention de branche",
+   "teaser": "Après plus de 20 ans sans convention collective de travail, les professionnels des médias de Suisse alémanique et du Tessin disposent à nouveau de standards minimaux contraignants. Le 24 décembre, l'association professionnelle Impressum a elle aussi signé. Ce que les éditeurs doivent mettre en œuvre d'ici au 1er avril 2027 et ce que ce modèle montre pour d'autres branches.",
+   "summary": "L'association des éditeurs Médias Suisses (VSM), le syndicat Syndicom et, depuis le 24 décembre, l'association professionnelle Impressum portent une convention de branche pour les médias privés de Suisse alémanique et du Tessin. Elle s'applique du 1er avril 2027 à fin 2029 aux éditeurs signataires et prévoit notamment un salaire d'entrée de CHF 5'300 (CHF 5'800 dans les grands groupes de médias), un 13e salaire et au moins cinq semaines de vacances. Il ne s'agit expressément pas d'une convention collective de travail ; le quorum requis de trois quarts des employés concernés a été atteint avec environ 77 %.",
+   "sections": [
+    {
+     "h": "Ce qui a été décidé",
+     "p": "La VSM et Syndicom ont annoncé le 16 décembre que la convention de branche était conclue : des éditeurs employant ensemble environ 77 % des professionnels des médias concernés ont signé, alors que trois quarts étaient requis. Le 24 décembre, l'association professionnelle Impressum a suivi ; au printemps, elle s'était encore opposée à une signature, surtout en raison des règles applicables aux pigistes. Selon les parties, de grandes, moyennes et petites maisons d'édition ont signé ; d'autres entreprises de médias, y compris au Tessin, examinent une adhésion. La convention entre en vigueur le 1er avril 2027 et court jusqu'à fin 2029. D'ici là, les éditeurs disposent de temps pour la mise en œuvre interne, sans pouvoir détériorer les conditions de travail existantes. Plus de 30 rondes de négociation ont précédé l'accord ; les membres de la VSM l'avaient approuvé en mai par 73 voix contre 4 et 3 abstentions."
+    },
+    {
+     "h": "Les standards minimaux en bref",
+     "p": "Les employés fixes reçoivent un salaire d'entrée d'au moins CHF 5'300 par mois, et d'au moins CHF 5'800 dans les grandes entreprises de médias ; selon les parties, est réputé grand un groupe de médias comptant au moins 500 employés exerçant une activité principalement journalistique. Les stagiaires et les volontaires touchent au moins CHF 3'000 à 3'500 par mois. S'y ajoutent un 13e salaire ainsi qu'au moins cinq semaines de vacances, six semaines dès 50 ans. La convention contient en outre des règles minimales sur le travail de nuit et du dimanche régulier, sur le congé de maternité et de paternité et sur la protection juridique ; les parties n'ont pas chiffré publiquement ces détails. Sont couverts les collaborateurs rédactionnels journalistiques et techniques des éditeurs signataires. Ne sont pas couvertes les rédactions des radios locales et télévisions régionales, pour lesquelles une convention distincte de Telesuisse et de l'Association des radios privées suisses s'applique depuis 2023."
+    },
+    {
+     "h": "Pigistes : des lignes directrices plutôt que des tarifs",
+     "p": "Pour les pigistes réguliers, seules certaines dispositions de la convention s'appliquent. Il n'y a pas d'honoraires fixes ; un aide-mémoire distinct énonce les principes d'une rémunération appropriée, comme le travail fourni, l'utilité pour l'entreprise et les droits d'auteur cédés. C'est précisément là que se situait le point de friction : Impressum demandait une rémunération selon le temps consacré, l'association des éditeurs refusait de nouvelles concessions. Le syndicat et l'association des éditeurs parlent désormais tous deux d'une étape importante pour une branche sous pression économique et touchée par des suppressions d'emplois. Pour les employeurs qui recourent à de nombreux pigistes, la question centrale reste de savoir si, dans le cas concret, il n'existe pas en réalité un contrat de travail : les règles applicables aux employés s'appliquent alors, quelle que soit la dénomination du contrat."
+    },
+    {
+     "h": "Convention de branche plutôt que CCT : ce que la différence signifie",
+     "p": "L'association des éditeurs continue de refuser une convention collective de travail ; depuis sa sortie de l'ancienne CCT en 2004, il n'existe plus de tel contrat pour les professionnels des médias de Suisse alémanique et du Tessin. La nouvelle convention lie les éditeurs qui l'ont signée. Une extension par la Confédération, telle que la loi la prévoit pour les conventions collectives de travail, n'entre pas en ligne de compte pour elle ; les maisons de médias qui ne signent pas ne sont donc pas couvertes. Pour les RH d'autres branches, le cas montre que des standards minimaux peuvent aussi être convenus via une association, sans les instruments de la CCT comme les contrôles paritaires ou l'extension. La Suisse romande ne fait pas partie de cette convention."
+    }
+   ],
+   "takeaways": [
+    "Si tu travailles dans une maison d'édition signataire : compare la liste des salaires avec les salaires minimaux d'ici à mars 2027 au plus tard, y compris stagiaires, volontaires et 13e salaire, et détermine correctement la taille du groupe de médias (seuil de 500 employés).",
+    "Adapte les droits aux vacances dans le système RH : au moins cinq semaines, six semaines dès 50 ans ; vérifie dans le texte de la convention la date déterminante pour le passage.",
+    "N'adapte pas les contrats de travail existants à la baisse : la convention interdit expressément toute détérioration lors de la mise en œuvre.",
+    "Examine les contrats avec les pigistes réguliers à l'aide de l'aide-mémoire et documente pourquoi il n'y a pas de contrat de travail ; en cas de lien de subordination et d'engagements fixes, des rappels de salaire et de cotisations sociales sont possibles."
+   ],
+   "_src": "4b3cd0b961c1"
   }
  },
  "termine": {
@@ -5150,7 +5181,8 @@
   "Zustellung am Wochenende: Fristen beginnen im ganzen Bundesrecht erst am nächsten Werktag": "Notification le week-end : dans tout le droit fédéral, les délais ne commencent à courir que le jour ouvrable suivant",
   "EU-Maschinenverordnung und revidierte Schweizer Maschinenverordnung gelten; dank MRA-Aktualisierung werden Schweizer Konformitätsbewertungen in der EU weiter anerkannt": "Le règlement européen sur les machines et l'ordonnance suisse révisée sur les machines s'appliquent ; grâce à l'actualisation de l'ARM, les évaluations de la conformité suisses restent reconnues dans l'UE",
   "MRA Schweiz-EU: Befristete Aktualisierung des Kapitels Maschinen läuft aus (Neubeurteilung mit dem Paket Schweiz-EU)": "ARM Suisse-UE : fin de l'actualisation limitée dans le temps du chapitre Machines (réévaluation avec le paquet Suisse-UE)",
-  "SECO: Arbeitslosenzahlen Dezember 2026 und Jahresbilanz 2026 zu Arbeitslosigkeit und Kurzarbeit": "SECO: chiffres du chômage de décembre 2026 et bilan 2026 du chômage et du chômage partiel"
+  "SECO: Arbeitslosenzahlen Dezember 2026 und Jahresbilanz 2026 zu Arbeitslosigkeit und Kurzarbeit": "SECO: chiffres du chômage de décembre 2026 et bilan 2026 du chômage et du chômage partiel",
+  "Branchenvereinbarung private Medien (Deutschschweiz, Tessin) in Kraft: Mindestlöhne ab CHF 5'300, 13. Monatslohn, fünf Wochen Ferien": "Entrée en vigueur de la convention de branche des médias privés (Suisse alémanique, Tessin) : salaires minimaux dès CHF 5'300, 13e salaire, cinq semaines de vacances"
  },
  "weeks": {
   "2026-51": {
