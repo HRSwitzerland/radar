@@ -898,6 +898,28 @@
    "l": [
     "de"
    ]
+  },
+  {
+   "n": "veriva",
+   "v": "veriva, Basel",
+   "c": [
+    "lernen"
+   ],
+   "s": [
+    "k",
+    "m"
+   ],
+   "p": "ab CHF 19 pro Person und Schulung ohne Abo; Jahrespakete ab CHF 780 (3 Schulungen, bis 25 Personen); 2 Wochen gratis testen",
+   "d": "Schweizer Plattform für Compliance-Schulungen nach Schweizer Recht: neun fertige Kurse wie Arbeitsrecht für Führungskräfte, Respekt am Arbeitsplatz, Cybersicherheit und KI-Kompetenz, eigene Reglemente als Schulung, Onboarding mit Fristen und jährlicher Auffrischung. Nachweis pro Person als PDF oder CSV; 30 bis 40 Minuten pro Kurs im Browser, ohne App.",
+   "u": "https://www.veriva.ch",
+   "host": "CH",
+   "sd": false,
+   "l": [
+    "de",
+    "fr",
+    "it",
+    "en"
+   ]
   }
  ]
 }
