@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  issues: write
 
 jobs:
   linkcheck:
@@ -40,3 +41,10 @@ jobs:
         with:
           name: lychee-report
           path: lychee-report.md
+      - name: Bericht im Issue «Linkprüfung (automatisch)» ablegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          head -c 60000 lychee-report.md > body.md
+          num=$(gh issue list --state open --search "Linkprüfung (automatisch) in:title" --json number -q '.[0].number')
+          if [ -n "$num" ]; then gh issue edit "$num" --body-file body.md; else gh issue create --title "Linkprüfung (automatisch)" --body-file body.md; fi
