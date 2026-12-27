@@ -342,6 +342,8 @@ def fix_paths(content, site_url):
                      lambda m: site_url + PREFIX + m.group(1), content)
     content = content.replace('<html lang="de-CH">', f'<html lang="{HREFLANG[LANG]}">').replace('content="de_CH"', f'content="{OG_LOCALE[LANG]}"')
     content = content.replace('"inLanguage": "de-CH"', f'"inLanguage": "{HREFLANG[LANG]}"')
+    # übersetzte Titel sind oft länger: den Markenzusatz weglassen, wenn der Titel sonst über 70 Zeichen hätte
+    content = re.sub(r"<title>(.{58,}?) · HR Radar</title>", lambda m: f"<title>{m.group(1)}</title>" if len(m.group(1)) + 11 > 70 else m.group(0), content, count=1)
     return content
 
 

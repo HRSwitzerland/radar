@@ -1688,7 +1688,19 @@
   "Wohlwollend, aber wahr; prüfe Leistungs- und Verhaltensbeurteilung auf Widersprüche.": "Benevole ma veritiere; verifica che la valutazione delle prestazioni e del comportamento non si contraddica.",
   "Schweizer Plattform für Compliance-Schulungen nach Schweizer Recht: neun fertige Kurse wie Arbeitsrecht für Führungskräfte, Respekt am Arbeitsplatz, Cybersicherheit und KI-Kompetenz, eigene Reglemente als Schulung, Onboarding mit Fristen und jährlicher Auffrischung. Nachweis pro Person als PDF oder CSV; {n} bis {n} Minuten pro Kurs im Browser, ohne App.": "Piattaforma svizzera per formazioni compliance secondo il diritto svizzero: nove corsi pronti come diritto del lavoro per i quadri, rispetto sul posto di lavoro, cibersicurezza e competenze IA, i tuoi regolamenti trasformati in formazione, onboarding con scadenze e aggiornamento annuale. Prova per persona in PDF o CSV; da {n} a {n} minuti per corso nel browser, senza app.",
   "ab CHF {n} pro Person und Schulung ohne Abo; Jahrespakete ab CHF {n} ({n} Schulungen, bis {n} Personen); {n} Wochen gratis testen": "da CHF {n} per persona e formazione senza abbonamento; pacchetti annuali da CHF {n} ({n} formazioni, fino a {n} persone); prova gratuita di {n} settimane",
-  "Schweizer Plattform für Compliance-Schulungen nach Schweizer Recht: neun fertige Kurse wie Arbeitsrecht für Führungskräfte, Respekt am Arbeitsplatz, Cybersicherheit und KI-Kompetenz, eigene Reglemente als Schulung, Onboa": "Piattaforma svizzera per formazioni compliance secondo il diritto svizzero: nove corsi pronti come diritto del lavoro per i quadri, rispetto sul posto di lavoro, cibersicurezza e competenze IA, i tuoi regolamenti trasformati in"
+  "Schweizer Plattform für Compliance-Schulungen nach Schweizer Recht: neun fertige Kurse wie Arbeitsrecht für Führungskräfte, Respekt am Arbeitsplatz, Cybersicherheit und KI-Kompetenz, eigene Reglemente als Schulung, Onboa": "Piattaforma svizzera per formazioni compliance secondo il diritto svizzero: nove corsi pronti come diritto del lavoro per i quadri, rispetto sul posto di lavoro, cibersicurezza e competenze IA, i tuoi regolamenti trasformati in",
+  "Aufbewahrungsfristen": "Termini di conservazione",
+  "Aufhebungsvertrag": "Accordo di risoluzione",
+  "Auskunftsrecht": "Diritto d'accesso",
+  "Gesundheitsschutz": "Protezione della salute",
+  "Interessenkonflikt": "Conflitto d'interessi",
+  "Lohnabrechnung": "Conteggio salariale",
+  "Personaldossier": "Dossier del personale",
+  "Personalrecht": "Diritto del personale",
+  "Selbständigerwerbende": "Lavoratori indipendenti",
+  "Umsatzbeteiligung": "Partecipazione al fatturato",
+  "Verpflegung": "Vitto",
+  "Verrechnungssteuer": "Imposta preventiva"
  },
  "sub": {
   "Ereignis vom ": "Evento del ",

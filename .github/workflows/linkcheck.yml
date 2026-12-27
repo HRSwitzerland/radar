@@ -1,0 +1,42 @@
+name: Externe Links prüfen
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 1 * *"   # monatlich am 1. um 04:17 UTC
+
+permissions:
+  contents: read
+
+jobs:
+  linkcheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Externe Links der deutschen Seiten prüfen
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # Deutsche Fassung genügt: FR/IT/EN verlinken dieselben externen Quellen
+          args: >-
+            --no-progress
+            --max-concurrency 8
+            --timeout 25
+            --max-retries 2
+            --accept 200..=299,403,429
+            --exclude-path fr --exclude-path it --exclude-path en
+            --exclude-path newsletter/vorlagen --exclude-path vorschau
+            --exclude "^https?://(www\.)?hr-radar\.ch"
+            --exclude "linkedin\.com|x\.com|twitter\.com|facebook\.com"
+            --exclude "^mailto:|^tel:|^webcal:"
+            --scheme https --scheme http
+            "./**/*.html"
+          format: markdown
+          output: lychee-report.md
+          fail: false
+          jobSummary: true
+      - name: Bericht hochladen
+        uses: actions/upload-artifact@v4
+        with:
+          name: lychee-report
+          path: lychee-report.md

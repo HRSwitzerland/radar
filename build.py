@@ -1762,7 +1762,7 @@ def build_newsletter_archive():
             nl_t = f"HR-Newsletter {i['label']}: " + ", ".join(parts) if parts else f"HR-Newsletter {i['label']} · {SITE_NAME}"
         nl_d = _short_desc(f"HR-Newsletter Schweiz vom {d_long(i['date'])}: " + (i.get("intro") or ""))
         head = (f'<title>{e(nl_t)}</title><meta name="description" content="{e(nl_d)}"><meta name="robots" content="index, follow">'
-                f'<meta property="og:title" content="{e(nl_t)}"><meta property="og:description" content="{e(nl_d)}"><meta property="og:image" content="{og_image()}"><!--SEO:CANON-->')
+                f'<meta property="og:title" content="{e(nl_t)}"><meta property="og:description" content="{e(nl_d)}"><meta property="og:image" content="{og_image()}"><!--SEO:CANON--><!--LANGALT-->')
         html_web = re.sub(r"<title>.*?</title>", lambda m: head, html_web, count=1, flags=re.S)
         LASTMOD[f"newsletter/archiv/{i['id']}.html"] = i["date"]
         write(f"newsletter/archiv/{i['id']}.html", html_web)
@@ -2474,6 +2474,10 @@ def main():
     build_sitemap()
     if TR:
         print(f"{LANG.upper()}: {len(DATA['articles'])} Artikel, {len(THEMEN)} Themenseiten, {len(i18n.MISSING)} Oberflächentexte ohne Übersetzung")
+        _ui = i18n._load("ui.json", {}).get("exact", {})
+        _tags = sorted({t for a in DATA["articles"] for t in a.get("tags", []) if t not in _ui})
+        if _tags:
+            print(f"{LANG.upper()}: Schlagworte ohne Übersetzung in data/{LANG}/ui.json (exact): " + ", ".join(_tags))
         os.makedirs(os.path.join(ROOT, "data", LANG), exist_ok=True)
         with open(os.path.join(ROOT, "data", LANG, "_kontrolle_unuebersetzt.json"), "w", encoding="utf-8") as f2:
             json.dump(sorted(i18n.ALL_KEPT, key=lambda k: -i18n.ALL_KEPT[k]), f2, ensure_ascii=False, indent=0)

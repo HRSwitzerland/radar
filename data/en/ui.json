@@ -1688,7 +1688,19 @@
   "Wohlwollend, aber wahr; prüfe Leistungs- und Verhaltensbeurteilung auf Widersprüche.": "Favourable but true; check that the assessment of performance and conduct is consistent.",
   "Schweizer Plattform für Compliance-Schulungen nach Schweizer Recht: neun fertige Kurse wie Arbeitsrecht für Führungskräfte, Respekt am Arbeitsplatz, Cybersicherheit und KI-Kompetenz, eigene Reglemente als Schulung, Onboarding mit Fristen und jährlicher Auffrischung. Nachweis pro Person als PDF oder CSV; {n} bis {n} Minuten pro Kurs im Browser, ohne App.": "Swiss platform for compliance training under Swiss law: nine ready-made courses such as employment law for managers, respect at work, cyber security and AI literacy, your own regulations turned into training, onboarding with deadlines and an annual refresher. Proof per person as PDF or CSV; {n} to {n} minutes per course in the browser, no app needed.",
   "ab CHF {n} pro Person und Schulung ohne Abo; Jahrespakete ab CHF {n} ({n} Schulungen, bis {n} Personen); {n} Wochen gratis testen": "from CHF {n} per person and training without a subscription; annual packages from CHF {n} ({n} trainings, up to {n} people); {n}-week free trial",
-  "Schweizer Plattform für Compliance-Schulungen nach Schweizer Recht: neun fertige Kurse wie Arbeitsrecht für Führungskräfte, Respekt am Arbeitsplatz, Cybersicherheit und KI-Kompetenz, eigene Reglemente als Schulung, Onboa": "Swiss platform for compliance training under Swiss law: nine ready-made courses such as employment law for managers, respect at work, cyber security and AI literacy, your own regulations turned into training, onboarding with"
+  "Schweizer Plattform für Compliance-Schulungen nach Schweizer Recht: neun fertige Kurse wie Arbeitsrecht für Führungskräfte, Respekt am Arbeitsplatz, Cybersicherheit und KI-Kompetenz, eigene Reglemente als Schulung, Onboa": "Swiss platform for compliance training under Swiss law: nine ready-made courses such as employment law for managers, respect at work, cyber security and AI literacy, your own regulations turned into training, onboarding with",
+  "Aufbewahrungsfristen": "Retention periods",
+  "Aufhebungsvertrag": "Termination agreement",
+  "Auskunftsrecht": "Right of access",
+  "Gesundheitsschutz": "Health protection",
+  "Interessenkonflikt": "Conflict of interest",
+  "Lohnabrechnung": "Payslip",
+  "Personaldossier": "Personnel file",
+  "Personalrecht": "Public staff law",
+  "Selbständigerwerbende": "Self-employed",
+  "Umsatzbeteiligung": "Revenue share",
+  "Verpflegung": "Meals",
+  "Verrechnungssteuer": "Withholding tax (Verrechnungssteuer)"
  },
  "sub": {
   "Ereignis vom ": "Event of ",
