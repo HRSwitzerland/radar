@@ -154,8 +154,9 @@ def build(B):
         items = [t for t in tools if key in t["c"]]
         others = " · ".join(f'<a href="{c[1]}.html">{e(c[2])}</a>' for c in CATS if c[0] != key)
         body = hero(h1, intro, f'<a href="index.html">HR-Software</a> › {e(name)}') + f"""
-<div class="wrap page sw-page">
-  <div class="sw-tips"><h2>Worauf du achten solltest</h2><ul class="checklist">{"".join(f"<li>{e(x)}</li>" for x in tips)}</ul></div>
+<div class="wrap page sw-page" style="{B.cat_style('digital')}">
+  <section class="sw-tips"><div class="sw-tip-grid"><div class="sw-tips-head"><span class="hand">Vor dem Entscheid</span><h2>Worauf du achten solltest</h2><p>Diese Fragen klärst du am besten vor der ersten Demo.</p></div>
+  <ol>{"".join(f'<li><span class="sw-tip-n" aria-hidden="true">{i:02d}</span><h3>{e(x.split(": ", 1)[0])}</h3><p>{e(x.split(": ", 1)[1][:1].upper() + x.split(": ", 1)[1][1:])}</p></li>' for i, x in enumerate(tips, 1))}</ol></div></section>
   <section class="sw-sec"><h2>{len(items)} Tools für {e(name)}</h2><div class="sw-grid">{"".join(card(t, up, key) for t in items)}</div></section>
   <p class="theme-note">{e(NOTE)} Stand: {stand}.</p>
   <p class="theme-note"><a href="index.html">Alle HR-Tools mit Filter</a> · Weitere Bereiche: {others}</p>
