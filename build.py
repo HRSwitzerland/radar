@@ -131,6 +131,12 @@ LANG_MENU = ('<!--notr--><div class="lang-bar"><div class="wrap"><nav class="lan
              + "".join(f'<a href="{{{{LANG_{l}}}}}" hreflang="{i18n.HREFLANG[l]}" lang="{l}" aria-label="{i18n.LANG_NAMES[l]}"{" aria-current=\"true\"" if l == LANG else ""}><span class="ln-full">{i18n.LANG_NAMES[l]}</span><span class="ln-short">{l.upper()}</span></a>' for l in i18n.LANGS)
              + '</nav></div></div><!--/notr-->')
 
+def tag_q(t):
+    """Suchanker für ein Schlagwort: in der Sprachfassung übersetzt und URL-kodiert."""
+    from urllib.parse import quote
+    return quote(i18n._tr_text(t) if TR else t, safe="")
+
+
 def d_short(iso):
     y, m, d = iso.split("-")
     return f"{d}.{m}.{y}"
@@ -796,7 +802,7 @@ def build_news():
     for a in arts:
         for t in a.get("tags", []):
             tags[t] = tags.get(t, 0) + 1
-    tag_html = "".join(f'<a class="topic" href="suche.html#{e(t)}">{e(t)}<span>{n}</span></a>' for t, n in sorted(tags.items(), key=lambda x: (-x[1], x[0]))[:18])
+    tag_html = "".join(f'<a class="topic" href="suche.html#{tag_q(t)}">{e(t)}<span>{n}</span></a>' for t, n in sorted(tags.items(), key=lambda x: (-x[1], x[0]))[:18])
     # Chronologische Liste nach Erscheinungstag, jeder Beitrag genau einmal.
     from itertools import groupby
     rest_all = [x for x in arts if x is not lead]
@@ -1220,7 +1226,7 @@ def build_article(a, draft=False):
         return f'<span class="ref">{e(r)}</span>'
     refs = "".join(_ref(r) for r in a.get("refs", []))
     srcs = "".join(f'<li><a href="{e(s["url"])}" rel="noopener">{e(s["label"])}</a></li>' for s in a.get("sources", []))
-    tags_html = "".join(f'<a class="topic" href="{up}suche.html#{e(t)}">{e(t)}</a>' for t in a.get("tags", []))
+    tags_html = "".join(f'<a class="topic" href="{up}suche.html#{tag_q(t)}">{e(t)}</a>' for t in a.get("tags", []))
     _all = {x["id"]: x for x in articles()}
     see = [_all[i] for i in a.get("see_also", []) if i in _all and i != a["id"]]
     if not see:
@@ -2408,7 +2414,7 @@ def build_sitemap():
              f"- [Praxisfragen]({SITE_URL}praxis/index.html): kurze Antworten auf häufige HR-Fragen",
              f"- [Redaktion und Quellen]({SITE_URL}redaktion.html): Arbeitsweise, KI-Einsatz, Korrekturen", "",
              "## Themenseiten"]
-    _llms += [f"- [{t['title']}]({SITE_URL}thema/{t['slug']}.html): {t.get('description', '')}" for t in THEMEN]
+    _llms += [f"- [{t['title']}]({SITE_URL}thema/{t['slug']}.html): {t.get('description', '')}" for t in THEMEN if t['slug'] != 'arbeitsrecht-schweiz']
     _llms += ["", "## Neueste Beiträge"]
     _llms += [f"- [{a['title']}]({SITE_URL}artikel/{a['id']}.html) ({a['published']}): {a.get('teaser', '')}" for a in articles()[:40]]
     write("llms.txt", "\n".join(_llms) + "\n")
