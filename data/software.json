@@ -919,7 +919,8 @@
     "fr",
     "it",
     "en"
-   ]
+   ],
+   "follow": true
   }
  ]
 }

@@ -60,6 +60,7 @@ def load(B):
 
 
 def card(t, up, primary=None):
+    rel = "noopener" if t.get("follow") else "noopener nofollow"
     tags = [CAT[c][2] for c in t["c"] if c != primary][:2]
     meta = [SIZE[s] for s in t["s"]]
     flags = []
@@ -73,12 +74,12 @@ def card(t, up, primary=None):
         flags.append('<span class="sw-flag">Französisch</span>')
     data = (f' data-c="{" ".join(t["c"])}" data-s="{" ".join(t["s"])}" data-ch="{1 if "CH" in t.get("host", "") else 0}"'
             f' data-sd="{1 if t.get("sd") else 0}" data-fr="{1 if "fr" in t.get("l", []) else 0}" data-n="{e((t["n"] + " " + t["v"]).lower())}"')
-    return (f'<article class="sw-card"{data}><div class="sw-head"><h3><a href="{e(t["u"])}" target="_blank" rel="noopener nofollow">{e(t["n"])}</a></h3>'
+    return (f'<article class="sw-card"{data}><div class="sw-head"><h3><a href="{e(t["u"])}" target="_blank" rel="{rel}">{e(t["n"])}</a></h3>'
             f'<span class="sw-vendor">{e(t["v"])}</span></div>'
             f'<p>{e(t["d"])}</p>'
             f'<dl class="sw-facts"><div><dt>Geeignet für</dt><dd>{" · ".join(meta)}</dd></div><div><dt>Preis</dt><dd>{e(t["p"])}</dd></div></dl>'
             f'<div class="sw-flags">{"".join(flags)}{"".join(f"<span class=sw-flag>Auch: {e(x)}</span>" for x in tags)}</div>'
-            f'<a class="sw-link" href="{e(t["u"])}" target="_blank" rel="noopener nofollow">Zur Website des Anbieters →</a></article>')
+            f'<a class="sw-link" href="{e(t["u"])}" target="_blank" rel="{rel}">Zur Website des Anbieters →</a></article>')
 
 
 NOTE = ("Auswahl der Redaktion in alphabetischer Reihenfolge, ohne Wertung und ohne bezahlte Einträge. "
