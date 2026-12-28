@@ -56,10 +56,10 @@ def ergebnis(disp):
     d = disp[:600].lower()
     teile = [x.lower() for x in re.split(r"(?:^|\s)\d{1,2}\.\s+(?!" + MON_RX + r")(?=[A-ZÀ-ÜÉ])", " " + disp[:600])]
     teile = [x for x in teile if x.strip()][:5]
-    rel = [x for x in teile if re.search(r"beschwerde|recours|ricorso|retrait|rückzug|abgeschrieben|rayée|stralciat", x)
+    rel = [x for x in teile if re.search(r"beschwerde|berufung|recours|ricorso|retrait|rückzug|abgeschrieben|rayée|stralciat", x)
            and not re.search(r"unentgeltlich|assistance judiciaire|assistenza giudiziaria|gesuch um|requête|domanda di", x)]
     rel = [x for x in rel if not re.search(r"vereinigt|jointes|riunit", x)]
-    haupt = [x for x in rel if not re.search(r"subsidiäre verfassungsbeschwerde|recours constitutionnel subsidiaire|ricorso sussidiario", x)]
+    haupt = [x for x in rel if not re.search(r"subsidiäre verfassungsbeschwerde|recours constitutionnel subsidiaire|ricorso sussidiario|staatsrechtliche beschwerde|recours de droit public|ricorso di diritto pubblico", x)]
     VERB = r"gutgeheissen|abgewiesen|nicht eingetreten|\badmis|rejet|irrecevable|accolt|respint|inammissibil"
     ergeb = [x for x in haupt if re.search(VERB, x)]
     if len(ergeb) >= 2:

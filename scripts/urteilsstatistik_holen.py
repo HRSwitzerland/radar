@@ -109,14 +109,23 @@ def auszug(ref, s):
 def main():
     os.makedirs(OUT, exist_ok=True)
     ids = []
+    diag = {}
     for von, bis in monate():
         hits = liste(von, bis)
         n0 = len(ids)
+        bsp = []
         for h in hits:
-            ref = ((h.get("_source") or {}).get("reference") or [""])
-            ref = ref[0] if isinstance(ref, list) else ref
-            if re.match(r"(?:4A|4D)_\d+/\d{4}$|4[CP]\.\d+/\d{4}$", ref or ""):
-                ids.append((h["_id"], ref))
+            refs = ((h.get("_source") or {}).get("reference") or [""])
+            refs = refs if isinstance(refs, list) else [refs]
+            ref = next((r for r in refs if re.match(r"\s*4[ADCP][._ ]\s?\d+/\d{4}", r or "")), refs[0] if refs else "")
+            if len(bsp) < 3 and ref and ref[:1] == "4":
+                bsp.append(ref)
+            m = re.match(r"\s*(4[ADCP])[._ ]\s?(\d+/\d{4})", ref or "")
+            if m:
+                sep = "." if m.group(1) in ("4C", "4P") else "_"
+                ids.append((h["_id"], m.group(1) + sep + m.group(2)))
+        if von[:4] in ("2006", "2007") or von.endswith("-01-01"):
+            diag[von] = {"treffer": len(hits), "bsp": bsp}
         print(f"{von}: {len(hits)} BGer-Entscheide, davon {len(ids) - n0} aus 4A/4D/4C/4P", flush=True)
     print(f"Total 4A/4D/4C/4P: {len(ids)}", flush=True)
     rows, gesehen = [], set()
@@ -143,7 +152,7 @@ def main():
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
             ft.write(json.dumps({"ref": r["ref"], "text": t}, ensure_ascii=False) + "\n")
     json.dump({"stand": date.today().isoformat(), "quelle": "entscheidsuche.ch (offene Daten des Bundesgerichts)",
-               "urteile": len(rows), "abteilungen": list(ABT), "ab": START_JAHR},
+               "urteile": len(rows), "abteilungen": list(ABT), "ab": START_JAHR, "diagnose": diag},
               open(os.path.join(OUT, "roh_info.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"Fertig: {len(rows)} arbeitsrechtliche Urteile gespeichert")
 

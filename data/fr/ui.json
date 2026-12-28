@@ -1931,7 +1931,10 @@
   "Dienstjahr(e)": "années de service",
   "Arbeitsrecht": "Droit du travail",
   "fristlose Kündigung": "licenciement immédiat",
-  "missbräuchliche Kündigung": "licenciement abusif"
+  "missbräuchliche Kündigung": "licenciement abusif",
+  "alle auf entscheidsuche.ch veröffentlichten Urteile der I. zivilrechtlichen Abteilung des Bundesgerichts zum Arbeitsvertrag seit {n} sowie die veröffentlichten arbeitsrechtlichen Urteile der kantonalen Zivil-Rechtsmittelinstanzen. Öffentliches Personalrecht (Staatsangestellte) und Sozialversicherungen sind nicht enthalten.": "tous les arrêts de la Ire Cour de droit civil du Tribunal fédéral sur le contrat de travail publiés sur entscheidsuche.ch depuis {n}, ainsi que les jugements publiés des instances cantonales de recours en matière civile dans le domaine du droit du travail. Le droit de la fonction publique et les assurances sociales ne sont pas inclus.",
+  "Verfahrensrecht im Wandel:": "Évolution de la procédure :",
+  "Bis Ende {n} galt das alte Bundesrechtspflegegesetz mit Berufung und staatsrechtlicher Beschwerde (Dossiers {n}C und {n}P), seit {n} das Bundesgerichtsgesetz mit Beschwerde in Zivilsachen und subsidiärer Verfassungsbeschwerde ({n}A und {n}D). Seit {n} gilt zudem die eidgenössische Zivilprozessordnung statt der kantonalen Prozessordnungen. Die Regeln zur Entschädigung (Art. {n} und {n} OR) sind im ganzen Zeitraum gleich geblieben.": "Jusqu'à fin {n}, l'ancienne loi d'organisation judiciaire s'appliquait, avec le recours en réforme et le recours de droit public (dossiers {n}C et {n}P) ; depuis {n}, la loi sur le Tribunal fédéral, avec le recours en matière civile et le recours constitutionnel subsidiaire ({n}A et {n}D). Depuis {n}, le code de procédure civile fédéral remplace en outre les codes cantonaux. Les règles sur l'indemnité (art. {n} et {n} CO) sont restées les mêmes sur toute la période."
  },
  "sub": {
   "Ereignis vom ": "Événement du ",

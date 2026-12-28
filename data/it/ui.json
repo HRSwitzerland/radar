@@ -1932,7 +1932,10 @@
   "Dienstjahr(e)": "anni di servizio",
   "Arbeitsrecht": "Diritto del lavoro",
   "fristlose Kündigung": "licenziamento immediato",
-  "missbräuchliche Kündigung": "licenziamento abusivo"
+  "missbräuchliche Kündigung": "licenziamento abusivo",
+  "alle auf entscheidsuche.ch veröffentlichten Urteile der I. zivilrechtlichen Abteilung des Bundesgerichts zum Arbeitsvertrag seit {n} sowie die veröffentlichten arbeitsrechtlichen Urteile der kantonalen Zivil-Rechtsmittelinstanzen. Öffentliches Personalrecht (Staatsangestellte) und Sozialversicherungen sind nicht enthalten.": "tutte le sentenze della I Corte di diritto civile del Tribunale federale sul contratto di lavoro pubblicate su entscheidsuche.ch dal {n}, nonché le sentenze pubblicate delle istanze cantonali di ricorso civili in diritto del lavoro. Il diritto del personale pubblico e le assicurazioni sociali non sono inclusi.",
+  "Verfahrensrecht im Wandel:": "Evoluzione della procedura:",
+  "Bis Ende {n} galt das alte Bundesrechtspflegegesetz mit Berufung und staatsrechtlicher Beschwerde (Dossiers {n}C und {n}P), seit {n} das Bundesgerichtsgesetz mit Beschwerde in Zivilsachen und subsidiärer Verfassungsbeschwerde ({n}A und {n}D). Seit {n} gilt zudem die eidgenössische Zivilprozessordnung statt der kantonalen Prozessordnungen. Die Regeln zur Entschädigung (Art. {n} und {n} OR) sind im ganzen Zeitraum gleich geblieben.": "Fino alla fine del {n} valeva la vecchia legge sull'organizzazione giudiziaria con ricorso per riforma e ricorso di diritto pubblico (incarti {n}C e {n}P), dal {n} la legge sul Tribunale federale con ricorso in materia civile e ricorso sussidiario in materia costituzionale ({n}A e {n}D). Dal {n} vige inoltre il codice di procedura civile federale al posto dei codici cantonali. Le regole sull'indennità (art. {n} e {n} CO) sono rimaste invariate per tutto il periodo."
  },
  "sub": {
   "Ereignis vom ": "Evento del ",

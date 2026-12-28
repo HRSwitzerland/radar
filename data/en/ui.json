@@ -1932,7 +1932,10 @@
   "Dienstjahr(e)": "years of service",
   "Arbeitsrecht": "Employment law",
   "fristlose Kündigung": "summary dismissal",
-  "missbräuchliche Kündigung": "abusive dismissal"
+  "missbräuchliche Kündigung": "abusive dismissal",
+  "alle auf entscheidsuche.ch veröffentlichten Urteile der I. zivilrechtlichen Abteilung des Bundesgerichts zum Arbeitsvertrag seit {n} sowie die veröffentlichten arbeitsrechtlichen Urteile der kantonalen Zivil-Rechtsmittelinstanzen. Öffentliches Personalrecht (Staatsangestellte) und Sozialversicherungen sind nicht enthalten.": "all judgments of the First Civil Law Division of the Federal Supreme Court on employment contracts published on entscheidsuche.ch since {n}, plus the published employment law judgments of the cantonal civil appeal courts. Public-sector employment law and social insurance are not included.",
+  "Verfahrensrecht im Wandel:": "Changes in procedural law:",
+  "Bis Ende {n} galt das alte Bundesrechtspflegegesetz mit Berufung und staatsrechtlicher Beschwerde (Dossiers {n}C und {n}P), seit {n} das Bundesgerichtsgesetz mit Beschwerde in Zivilsachen und subsidiärer Verfassungsbeschwerde ({n}A und {n}D). Seit {n} gilt zudem die eidgenössische Zivilprozessordnung statt der kantonalen Prozessordnungen. Die Regeln zur Entschädigung (Art. {n} und {n} OR) sind im ganzen Zeitraum gleich geblieben.": "Until the end of {n}, the old Federal Judicature Act applied, with appeals for reform and public law appeals (files {n}C and {n}P); since {n}, the Federal Supreme Court Act, with civil law appeals and subsidiary constitutional complaints ({n}A and {n}D). Since {n}, the federal Civil Procedure Code has also replaced the cantonal codes. The rules on compensation (Art. {n} and {n} CO) have stayed the same throughout."
  },
  "sub": {
   "Ereignis vom ": "Event of ",
