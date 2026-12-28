@@ -5286,6 +5286,68 @@
     }
    ],
    "_src": "a31c22de9517"
+  },
+  "9c-66-2026-schwarzarbeit-ahv-nachzahlung-lohnsumme-schaetzung": {
+   "title": "TF 9C_66/2026 : travail au noir – comment l'AVS estime les salaires non déclarés",
+   "seo_title": "TF 9C_66/2026 : rappel de cotisations AVS et travail au noir",
+   "teaser": "Une entreprise payait du travail au noir au moyen de fausses factures. La caisse de compensation voulait soumettre à cotisations l'ensemble des montants facturés, le tribunal a retenu une estimation nettement plus basse, et le Tribunal fédéral le confirme. L'arrêt montre comment les cotisations sont calculées sur des salaires non décomptés.",
+   "summary": "Par arrêt 9C_66/2026 du 9 décembre 2026, le Tribunal fédéral a rejeté le recours d'une caisse de compensation. Celle-ci avait traité l'ensemble des fausses factures comme des salaires non décomptés, dans une entreprise dont les organes avaient été condamnés pénalement pour fausses factures et travail au noir. Le tribunal cantonal a estimé les masses salariales nettement plus bas et retenu des charges salariales de 50 % du chiffre d'affaires, parce que l'argent avait aussi financé des prélèvements de bénéfices dissimulés. Le Tribunal fédéral n'y a vu aucun arbitraire ; les salaires minimaux de la CCT n'ont pas à être pris en compte dans l'estimation lorsque des montants inférieurs ont effectivement été versés.",
+   "sections": [
+    {
+     "h": "Le cas : de fausses factures au lieu d'un décompte de salaires",
+     "p": "Une société était affiliée depuis 2010 comme employeur soumis à cotisations auprès de la caisse de compensation du canton de Saint-Gall. Selon l'acte d'accusation, ses deux dirigeants de fait se sont fait établir de 2016 à 2021 des factures pour des prestations jamais fournies, afin de réduire le bénéfice, de sortir de l'argent de l'entreprise et de payer du travail au noir. Un tribunal d'arrondissement les a condamnés tous deux en 2023, notamment pour faux dans les titres, fraude fiscale, délits contre la LAVS et emploi d'étrangers sans autorisation. La caisse de compensation a ensuite mené une procédure de rappel pour les années non prescrites 2018 à 2021. Elle a retenu des masses salariales non décomptées comprises entre environ CHF 260'000 et CHF 301'000 par an et réclamé des cotisations de plus de CHF 158'000 au total, plus des intérêts moratoires."
+    },
+    {
+     "h": "Ce qu'a décidé le Tribunal fédéral",
+     "p": "Le tribunal des assurances de Saint-Gall a fixé les masses salariales soumises à cotisations nettement plus bas, par exemple à CHF 116'036.50 pour 2018 et CHF 91'962.50 pour 2019, et a renvoyé la cause pour une nouvelle décision de cotisations. Il s'est fondé sur les investigations du ministère public et de la Suva, selon lesquelles les fausses factures avaient aussi financé des distributions dissimulées de bénéfices et un projet immobilier. Le Tribunal fédéral a rejeté le recours de la caisse de compensation : le tribunal des assurances sociales n'est certes pas lié par les constatations des autorités pénales, mais ne s'en écarte que si elles ne convainquent pas. Environ CHF 700'000 investis dans le projet immobilier constituent un prélèvement de bénéfice dissimulé et non un salaire des deux dirigeants, car ceux-ci n'avaient fourni aucune prestation de travail en contrepartie. Les frais judiciaires de CHF 4'500 sont à la charge de la caisse de compensation."
+    },
+    {
+     "h": "Comment la masse salariale est estimée",
+     "p": "Avant les fausses factures, les salaires déclarés représentaient en moyenne 72 % du produit, ensuite seulement 36 %. Pour les années litigieuses, le tribunal cantonal a retenu des charges salariales de 50 % du chiffre d'affaires, parce qu'une partie du personnel n'était pas rémunérée selon les usages de la branche. Le Tribunal fédéral a relevé qu'une autre solution pourrait certes être plus plausible, mais que l'estimation n'est pas arbitraire. La caisse de compensation voulait en outre prendre en compte les salaires CCT comme montant minimal ; le tribunal l'a refusé. L'estimation doit être aussi proche que possible de la réalité, et lorsqu'il est incontesté que moins que le salaire CCT a été versé, c'est ce montant inférieur qui compte."
+    },
+    {
+     "h": "Mise en perspective pour les employeurs",
+     "p": "Qui ne décompte pas ou pas entièrement les salaires doit s'attendre à un contrôle d'employeur et à une procédure de rappel, souvent déclenchés par la police, les autorités pénales ou la Suva. Les cotisations peuvent en principe être fixées par décision jusqu'à cinq ans après la fin de l'année civile concernée ; en cas d'infraction pénale, le délai de prescription plus long du droit pénal s'applique (art. 16 al. 1 LAVS). L'arrêt montre aussi que la caisse de compensation et la Suva n'évaluent pas forcément les mêmes masses salariales de la même manière, et que les pièces de la procédure pénale ont beaucoup de poids dans la procédure de cotisations. Pour les employeurs honnêtes, le cas rappelle que tout paiement en espèces au personnel doit être décompté comme salaire déterminant, y compris pour les auxiliaires et les missions courtes."
+    }
+   ],
+   "takeaways": [
+    "Décompter intégralement tous les salaires, y compris les paiements en espèces, les auxiliaires et les missions courtes, par la comptabilité salariale auprès de l'AVS, de la Suva ou de l'assureur LAA et de la caisse de pension.",
+    "Lors d'un contrôle d'employeur, tenir prêts et classés les documents salariaux, les contrats et les justificatifs de prestations de tiers ; des factures de tiers sans prestation démontrable sont un signal d'alarme.",
+    "Examiner attentivement les décisions de rappel de la caisse de compensation : l'estimation de la masse salariale doit se fonder sur la situation réelle et peut être contestée.",
+    "Mettre en place des contrôles internes pour les paiements aux sous-traitants et aux bailleurs de services, afin que le travail au noir ne soit même pas possible dans l'entreprise."
+   ],
+   "_src": "b62dabfcb239"
+  },
+  "9c-602-2025-invaliditaet-pensionskasse-stellenwechsel-zeitlicher-zusammenhang": {
+   "title": "TF 9C_602/2025 : invalidité après un changement d'emploi – quand l'ancienne caisse de pension paie",
+   "seo_title": "TF 9C_602/2025 : quelle caisse de pension paie la rente ?",
+   "teaser": "Un collaborateur atteint d'une maladie psychique a changé d'emploi après avoir perdu son poste, puis est devenu totalement invalide. Le Tribunal fédéral a jugé que ce n'est pas la nouvelle caisse de pension, mais celle de l'ancien employeur qui doit verser la rente d'invalidité, malgré une phase de six mois de travail sans particularité.",
+   "summary": "Par arrêt 9C_602/2025 du 14 décembre 2026, le Tribunal fédéral a mis la rente d'invalidité de la prévoyance professionnelle à la charge de la caisse de pension de l'ancien employeur. Ce qui compte, c'est l'institution auprès de laquelle la personne était assurée lors de la survenance de l'incapacité de travail qui a ensuite conduit à l'invalidité, et si la connexité temporelle a été interrompue depuis. L'instance précédente s'était estimée liée par le début du délai d'attente AI ; le Tribunal fédéral a nié ce lien et a examiné lui-même la question. Pour les maladies évoluant par poussées, comme un trouble bipolaire, un critère moins strict s'applique.",
+   "sections": [
+    {
+     "h": "Le cas : deux caisses de pension, une invalidité",
+     "p": "Un collaborateur travaillait à plein temps depuis 2007 pour une Sàrl et était assuré auprès de sa caisse de pension. En raison d'un trouble bipolaire, il était totalement incapable de travailler dès la mi-mai 2016 ; l'employeur a résilié les rapports de travail pour des raisons de santé pour fin 2016. Il a ensuite touché des indemnités de chômage, a travaillé en 2017 environ quatre mois à durée déterminée à 60 % et, dès janvier 2018, à plein temps dans une nouvelle entreprise, où il était assuré auprès d'une autre caisse de pension. Après d'autres séjours en clinique, l'AI lui a octroyé une rente entière dès octobre 2019. Les deux caisses de pension ont refusé toute prestation, et l'homme a ouvert action contre les deux."
+    },
+    {
+     "h": "Pas de lien avec le début du délai d'attente AI",
+     "p": "Les prestations d'invalidité sont dues par l'institution de prévoyance auprès de laquelle la personne était assurée lors de la survenance de l'incapacité de travail déterminante (art. 23 let. a LPP), y compris la couverture prolongée selon l'art. 10 al. 3 LPP. Le tribunal des assurances sociales de Zurich a condamné la nouvelle caisse, parce que l'office AI n'avait ouvert le délai d'attente d'un an que le 11 octobre 2018. Le Tribunal fédéral a relevé que cette constatation de l'AI ne couvre que les 30 derniers jours avant cette date : l'AI n'avait pas à examiner si l'incapacité de travail était déjà survenue en 2016. Pour la question de savoir si la connexité a été interrompue depuis mai 2016, il n'y a donc pas de lien avec la décision AI, et le tribunal l'a examinée lui-même."
+    },
+    {
+     "h": "Six mois sans particularité n'interrompent pas la connexité",
+     "p": "La connexité temporelle est en règle générale interrompue lorsque la personne est capable de travailler à plus de 80 % pendant plus de trois mois et peut ainsi réaliser un revenu excluant une rente AI. Pour les maladies évoluant par poussées, auxquelles les troubles bipolaires peuvent s'apparenter, un critère assoupli s'applique : il est déterminant de savoir si une phase de travail prolongée offrait réellement la perspective d'une activité professionnelle durable. En l'espèce, il manquait une attestation médicale d'une pleine capacité de travail, la perception d'indemnités de chômage ne comptait pas comme un travail effectif, et l'emploi à plein temps a été suivi, après deux mois, de nouveaux séjours en clinique. Les quelque six mois de travail largement sans particularité, de fin mars à début octobre 2018, ne suffisaient donc pas non plus. L'ancienne caisse paie la rente obligatoire ; l'instance précédente doit statuer à nouveau sur les prestations surobligatoires selon le règlement en vigueur en 2019."
+    },
+    {
+     "h": "Ce que cela signifie pour les employeurs",
+     "p": "Pour les employeurs, il ne s'agit pas de leurs propres paiements, mais des informations sur lesquelles se fondent l'AI, les caisses de pension et les tribunaux. Le Tribunal fédéral a notamment utilisé l'information de l'employeur selon laquelle le collaborateur n'avait été absent que deux jours pendant une phase, ainsi que le motif de licenciement indiqué. Une documentation en temps réel des absences, du taux d'occupation et de la capacité de rendement est donc importante, sans enregistrer de diagnostics. Qui engage une personne après une longue maladie devrait en outre savoir que, si elle devient invalide plus tard, la rente peut tout de même incomber à l'ancienne caisse de pension. Les caisses associées à la procédure AI doivent contester les décisions AI si elles ne sont pas d'accord avec le début de l'incapacité de travail, dans la mesure où cette question était déterminante pour l'AI."
+    }
+   ],
+   "takeaways": [
+    "Classer sans lacune et rapidement les absences, le taux d'occupation et les certificats d'incapacité de travail ; ces données décident souvent plus tard quelle caisse de pension paie.",
+    "Répondre de manière factuelle et complète au questionnaire AI pour l'employeur et aux demandes de la caisse de pension, avec les dates des absences et des changements de taux d'occupation, sans spéculations médicales.",
+    "Lors du départ d'une personne en incapacité de travail, informer la caisse de pension de l'incapacité de travail en cours en même temps que de la sortie.",
+    "Signaler aux collaborateurs dont l'incapacité de travail a commencé avant l'entrée en fonction que des prétentions peuvent aussi être invoquées auprès de l'ancienne caisse de pension."
+   ],
+   "_src": "a5d38bbe41ec"
   }
  },
  "termine": {

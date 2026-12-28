@@ -5264,6 +5264,68 @@
     }
    ],
    "_src": "a31c22de9517"
+  },
+  "9c-66-2026-schwarzarbeit-ahv-nachzahlung-lohnsumme-schaetzung": {
+   "title": "FSC 9C_66/2026: undeclared work – how AHV estimates unreported wages",
+   "seo_title": "FSC 9C_66/2026: AHV back contributions for undeclared work",
+   "teaser": "A company paid for undeclared work through sham invoices. The compensation office wanted to levy contributions on the full invoiced amount, the court estimated a much lower figure, and the Federal Supreme Court has upheld that. The ruling shows how contributions are calculated on wages that were never declared.",
+   "summary": "In ruling 9C_66/2026 of 9 December 2026, the Federal Supreme Court dismissed an appeal by a compensation office. The office had treated all sham invoices as undeclared wages at a company whose officers had been criminally convicted for sham invoices and undeclared work. The cantonal court estimated the payrolls much lower and assumed wage costs of 50 per cent of turnover, because the money had also funded concealed profit withdrawals. The Federal Supreme Court found nothing arbitrary in this; CLA minimum wages do not have to be applied in the estimate where less was actually paid.",
+   "sections": [
+    {
+     "h": "The case: sham invoices instead of payroll",
+     "p": "Since 2010, a company had been affiliated with the compensation office of the Canton of St. Gallen as an employer liable for contributions. According to the indictment, its two de facto managers had invoices issued to them from 2016 to 2021 for services never rendered, in order to reduce profits, take money out of the company and pay for undeclared work. A district court convicted both in 2023, among other things for forgery of documents, tax fraud, offences under the AHVG (Old-Age and Survivors' Insurance Act) and employing foreign nationals without a permit. The compensation office then carried out a supplementary assessment for the years 2018 to 2021, which were not yet time-barred. It assumed undeclared payrolls of between around CHF 260,000 and CHF 301,000 a year and claimed contributions totalling more than CHF 158,000, plus default interest."
+    },
+    {
+     "h": "What the Federal Supreme Court decided",
+     "p": "The St. Gallen Insurance Court set the payrolls subject to contributions much lower, for example at CHF 116,036.50 for 2018 and CHF 91,962.50 for 2019, and referred the matter back for a new contribution ruling. It relied on the findings of the public prosecutor and Suva, according to which the sham invoices had also funded concealed profit distributions and a property project. The Federal Supreme Court dismissed the compensation office's appeal: the social insurance court is not bound by the findings of the criminal authorities, but departs from them only if they are unconvincing. Around CHF 700,000 that went into the property project counts as a concealed profit withdrawal and not as wages of the two managers, because they had performed no work in return. The court costs of CHF 4,500 are borne by the compensation office."
+    },
+    {
+     "h": "How the payroll is estimated",
+     "p": "Before the sham invoices, declared wages averaged 72 per cent of revenue; afterwards only 36 per cent. For the years in question, the cantonal court assumed wage costs of 50 per cent of turnover, because some of the staff had not been paid in line with industry standards. The Federal Supreme Court noted that another solution might be more plausible, but that the estimate was not arbitrary. The compensation office also wanted CLA wages applied as a minimum; the court rejected this. The estimate should come as close as possible to actual circumstances, and where it is undisputed that less than the CLA wage was paid, that lower amount counts."
+    },
+    {
+     "h": "What it means for employers",
+     "p": "Anyone who does not declare wages, or declares them only in part, must expect an employer audit and a supplementary assessment, often triggered by the police, criminal authorities or Suva. Contributions can in principle be assessed up to five years after the end of the calendar year concerned; where a criminal offence is involved, the longer limitation period of criminal law applies (Art. 16 para. 1 AHVG). The ruling also shows that the compensation office and Suva do not necessarily assess the same payrolls in the same way, and that files from the criminal proceedings carry great weight in the contribution proceedings. For honest employers, the case is a reminder that every cash payment to staff must be declared as relevant wages, including for temporary helpers and short assignments."
+    }
+   ],
+   "takeaways": [
+    "Declare all wages in full through payroll to AHV, Suva or the UVG insurer and the pension fund, including cash payments, temporary helpers and short assignments.",
+    "In an employer audit, have payroll records, contracts and supporting documents for third-party services organised and ready; third-party invoices without demonstrable services are a warning sign.",
+    "Check compensation office back-payment rulings carefully: the payroll estimate must be based on actual circumstances and can be challenged.",
+    "Set up internal controls for payments to subcontractors and staffing agencies so that undeclared work is not even possible in your own business."
+   ],
+   "_src": "b62dabfcb239"
+  },
+  "9c-602-2025-invaliditaet-pensionskasse-stellenwechsel-zeitlicher-zusammenhang": {
+   "title": "FSC 9C_602/2025: disability after a job change – when the old pension fund pays",
+   "seo_title": "FSC 9C_602/2025: which pension fund pays the pension?",
+   "teaser": "An employee with a mental illness changed jobs after losing his post and later became fully disabled. The Federal Supreme Court ruled that the pension fund of the former employer, not the new one, must pay the disability pension, despite a six-month phase of unremarkable work.",
+   "summary": "In ruling 9C_602/2025 of 14 December 2026, the Federal Supreme Court assigned the occupational disability pension to the pension fund of the former employer. What matters is the fund with which the person was insured when the incapacity for work that later led to disability began, and whether the link in time has since been broken. The lower court had considered itself bound by the start of the IV (disability insurance) waiting period; the Federal Supreme Court denied this and examined the question itself. For illnesses that run in episodes, such as bipolar disorder, a less strict standard applies.",
+   "sections": [
+    {
+     "h": "The case: two pension funds, one disability",
+     "p": "An employee had worked full time for a limited liability company since 2007 and was insured with its pension fund. Because of bipolar disorder, he was fully unable to work from mid-May 2016; the employer terminated the employment for health reasons with effect from the end of 2016. He then received unemployment benefits, worked for around four months on a fixed-term basis at 60 per cent in 2017 and, from January 2018, full time at a new company, where he was insured with another pension fund. After further stays in hospital, the IV granted him a full pension from October 2019. Both pension funds refused benefits, and the man sued both."
+    },
+    {
+     "h": "Not bound by the start of the IV waiting period",
+     "p": "Disability benefits are owed by the pension institution with which the person was insured when the relevant incapacity for work began (Art. 23 let. a BVG, the Occupational Pensions Act), including extended cover under Art. 10 para. 3 BVG. The Zurich Social Insurance Court ordered the new fund to pay, because the IV office had only opened the one-year waiting period on 11 October 2018. The Federal Supreme Court held that this IV finding covers only the last 30 days before that date: the IV did not have to examine whether the incapacity for work had already begun in 2016. On the question of whether the link had been broken since May 2016, there is therefore no binding effect of the IV decision, and the court examined it itself."
+    },
+    {
+     "h": "Six unremarkable months do not break the link",
+     "p": "As a rule, the link in time is broken if the person is more than 80 per cent able to work for more than three months and can thus earn an income that rules out an IV pension. For illnesses that run in episodes, which bipolar disorders can resemble, a relaxed standard applies: the decisive question is whether a longer period of work genuinely offered the prospect of lasting employment. Here, there was no medical confirmation of full capacity for work, receiving unemployment benefits did not count like actual work, and the full-time job was followed by new hospital stays after two months. The roughly six months of largely unremarkable work from the end of March to early October 2018 were therefore not enough either. The former fund pays the mandatory pension; the lower court must decide afresh on extra-mandatory benefits under the regulations in force in 2019."
+    },
+    {
+     "h": "What it means for employers",
+     "p": "For employers, this is not about their own payments, but about the information on which the IV, pension funds and courts rely. The Federal Supreme Court used, among other things, the employer's statement that the employee had been absent for only two days during one phase, as well as the stated reason for dismissal. Timely documentation of absences, working hours and performance is therefore important, without recording diagnoses. Anyone hiring a person after a long illness should also know that if they later become disabled, the pension may still lie with the former pension fund. Funds involved in the IV procedure must challenge IV rulings if they disagree with the start of the incapacity for work, insofar as that question was decisive for the IV."
+    }
+   ],
+   "takeaways": [
+    "File absences, working hours and medical certificates of incapacity completely and promptly; this information often decides later which pension fund pays.",
+    "Answer the IV employer questionnaire and pension fund enquiries factually and completely, with dates of absences and changes in working hours, without medical speculation.",
+    "When a person on sick leave leaves the company, inform the pension fund of the ongoing incapacity for work together with the exit notification.",
+    "Point out to employees whose incapacity for work began before they joined that claims can also be made against the former pension fund."
+   ],
+   "_src": "a5d38bbe41ec"
   }
  },
  "termine": {

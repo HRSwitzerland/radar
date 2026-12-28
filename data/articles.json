@@ -21,6 +21,133 @@
   "updated": "2026-12-28",
   "articles": [
     {
+      "id": "9c-66-2026-schwarzarbeit-ahv-nachzahlung-lohnsumme-schaetzung",
+      "published": "2026-12-28",
+      "date": "2026-12-09",
+      "category": "lohn",
+      "tags": [
+        "Bundesgericht",
+        "AHV",
+        "Schwarzarbeit",
+        "Sozialversicherungen"
+      ],
+      "title": "BGer 9C_66/2026: Schwarzarbeit – wie die AHV verschwiegene Löhne schätzt",
+      "seo_title": "BGer 9C_66/2026: AHV-Nachzahlung bei Schwarzarbeit",
+      "teaser": "Eine Firma bezahlte Schwarzarbeit über Scheinrechnungen. Die Ausgleichskasse wollte die ganze Rechnungssumme als Lohn verabgaben, das Gericht schätzte deutlich tiefer, und das Bundesgericht bestätigt das. Das Urteil zeigt, wie Beiträge auf nicht abgerechneten Löhnen berechnet werden.",
+      "summary": "Mit Urteil 9C_66/2026 vom 9. Dezember 2026 hat das Bundesgericht die Beschwerde einer Ausgleichskasse abgewiesen. Sie hatte bei einer Firma, deren Organe wegen Scheinrechnungen und Schwarzarbeit strafrechtlich verurteilt worden waren, die gesamten Scheinrechnungen als nicht abgerechnete Löhne behandelt. Das kantonale Gericht schätzte die Lohnsummen deutlich tiefer und ging von Lohnkosten von 50 Prozent des Umsatzes aus, weil mit dem Geld auch verdeckte Gewinnentnahmen finanziert wurden. Das Bundesgericht sah darin keine Willkür; GAV-Mindestlöhne müssen bei der Schätzung nicht angerechnet werden, wenn tatsächlich weniger bezahlt wurde.",
+      "sections": [
+        {
+          "h": "Der Fall: Scheinrechnungen statt Lohnabrechnung",
+          "p": "Eine Gesellschaft war seit 2010 als beitragspflichtige Arbeitgeberin bei der Ausgleichskasse des Kantons St. Gallen angeschlossen. Ihre beiden faktischen Leiter liessen sich laut Anklage von 2016 bis 2021 Rechnungen für nie erbrachte Leistungen ausstellen, um den Gewinn zu drücken, Geld aus der Firma zu ziehen und Schwarzarbeit zu bezahlen. Ein Kreisgericht verurteilte beide 2023 unter anderem wegen Urkundenfälschung, Steuerbetrugs, Vergehen gegen das AHVG und Beschäftigung von Ausländerinnen und Ausländern ohne Bewilligung. Die Ausgleichskasse führte danach ein Nachtragsverfahren für die noch nicht verjährten Jahre 2018 bis 2021 durch. Sie ging von nicht abgerechneten Lohnsummen zwischen rund CHF 260'000 und CHF 301'000 pro Jahr aus und verlangte Beiträge von insgesamt über CHF 158'000 plus Verzugszinsen."
+        },
+        {
+          "h": "Was das Bundesgericht entschied",
+          "p": "Das Versicherungsgericht St. Gallen setzte die zu verabgabenden Lohnsummen deutlich tiefer an, zum Beispiel auf CHF 116'036.50 für 2018 und CHF 91'962.50 für 2019, und wies die Sache zur neuen Beitragsverfügung zurück. Es stützte sich auf die Abklärungen der Staatsanwaltschaft und der Suva, wonach mit den Scheinrechnungen auch verdeckte Gewinnausschüttungen und ein Immobilienprojekt finanziert worden waren. Das Bundesgericht wies die Beschwerde der Ausgleichskasse ab: Das Sozialversicherungsgericht ist zwar nicht an die Feststellungen der Strafbehörden gebunden, weicht davon aber nur ab, wenn sie nicht überzeugen. Rund CHF 700'000, die in das Immobilienprojekt flossen, gelten als verdeckte Gewinnentnahme und nicht als Lohn der beiden Leiter, weil diese dafür keine Arbeitsleistung erbracht hatten. Die Gerichtskosten von CHF 4'500 trägt die Ausgleichskasse."
+        },
+        {
+          "h": "So wird die Lohnsumme geschätzt",
+          "p": "Vor den Scheinrechnungen machten die deklarierten Löhne im Durchschnitt 72 Prozent des Ertrags aus, danach nur noch 36 Prozent. Das kantonale Gericht ging für die fraglichen Jahre von Lohnkosten von 50 Prozent des Umsatzes aus, weil ein Teil der Mitarbeitenden nicht branchenüblich entlöhnt worden war. Das Bundesgericht hielt fest, dass eine andere Lösung zwar plausibler sein könnte, die Schätzung aber nicht willkürlich ist. Die Ausgleichskasse wollte zudem GAV-Löhne als Mindestgrösse anrechnen; das lehnte das Gericht ab. Die Schätzung soll möglichst nahe an den tatsächlichen Verhältnissen liegen, und wenn unbestritten weniger als der GAV-Lohn bezahlt wurde, zählt dieser tiefere Betrag."
+        },
+        {
+          "h": "Einordnung für Arbeitgeber",
+          "p": "Wer Löhne nicht oder nicht vollständig abrechnet, muss mit einer Arbeitgeberkontrolle und einem Nachtragsverfahren rechnen, oft ausgelöst durch Polizei, Strafbehörden oder die Suva. Beiträge können grundsätzlich bis fünf Jahre nach Ablauf des betreffenden Kalenderjahres verfügt werden; bei strafbaren Handlungen gilt die längere Verjährungsfrist des Strafrechts (Art. 16 Abs. 1 AHVG). Das Urteil zeigt zudem, dass Ausgleichskasse und Suva die gleichen Lohnsummen nicht zwingend gleich einschätzen und dass Akten aus dem Strafverfahren im Beitragsverfahren viel Gewicht haben. Für ehrliche Arbeitgeber ist der Fall eine Erinnerung, dass jede Barzahlung an Mitarbeitende als massgebender Lohn abzurechnen ist, auch für Aushilfen und kurze Einsätze."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Alle Löhne, auch Barzahlungen, Aushilfen und kurze Einsätze, vollständig über die Lohnbuchhaltung bei AHV, Suva bzw. UVG-Versicherer und Pensionskasse abrechnen.",
+        "Bei einer Arbeitgeberkontrolle Lohnunterlagen, Verträge und Belege zu Fremdleistungen geordnet bereithalten; Rechnungen von Dritten ohne nachweisbare Leistung sind ein Warnsignal.",
+        "Nachzahlungsverfügungen der Ausgleichskasse genau prüfen: Die Schätzung der Lohnsumme muss sich an den tatsächlichen Verhältnissen orientieren und kann angefochten werden.",
+        "Interne Kontrollen bei Zahlungen an Subunternehmer und Personalverleiher einrichten, damit Schwarzarbeit im eigenen Betrieb gar nicht erst möglich wird."
+      ],
+      "refs": [
+        "BGer 9C_66/2026 vom 9.12.2026",
+        "Art. 5 AHVG",
+        "Art. 14 AHVG",
+        "Art. 16 Abs. 1 AHVG",
+        "Art. 105 BGG"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 9C_66/2026 vom 9. Dezember 2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F09-12-2026-9C_66-2026"
+        },
+        {
+          "label": "opencaselaw: BGer 9C_66/2026 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bger_9C_66_2026"
+        },
+        {
+          "label": "BSV: AHV – Gesetze und Verordnungen",
+          "url": "https://www.bsv.admin.ch/de/ahv-gesetze-verordnungen"
+        },
+        {
+          "label": "SECO: Schwarzarbeitsbekämpfung in der Schweiz",
+          "url": "https://www.seco.admin.ch/de/schwarzarbeitsbekaempfung-in-der-schweiz"
+        }
+      ]
+    },
+    {
+      "id": "9c-602-2025-invaliditaet-pensionskasse-stellenwechsel-zeitlicher-zusammenhang",
+      "published": "2026-12-28",
+      "date": "2026-12-14",
+      "category": "gesundheit",
+      "tags": [
+        "Bundesgericht",
+        "BVG",
+        "Pensionskasse",
+        "Psychische Gesundheit",
+        "Sozialversicherungen"
+      ],
+      "title": "BGer 9C_602/2025: Invalidität nach Stellenwechsel – wann die alte Pensionskasse zahlt",
+      "seo_title": "BGer 9C_602/2025: Welche Pensionskasse zahlt die IV-Rente?",
+      "teaser": "Ein Mitarbeiter mit einer psychischen Erkrankung wechselte nach dem Jobverlust die Stelle und wurde später voll invalid. Das Bundesgericht entschied: Nicht die neue, sondern die Pensionskasse des früheren Arbeitgebers muss die Invalidenrente zahlen, trotz einer sechsmonatigen Phase unauffälliger Arbeit.",
+      "summary": "Mit Urteil 9C_602/2025 vom 14. Dezember 2026 hat das Bundesgericht die Invalidenrente aus der beruflichen Vorsorge der Pensionskasse des früheren Arbeitgebers zugewiesen. Entscheidend ist, bei welcher Kasse die Person versichert war, als die Arbeitsunfähigkeit eintrat, die später zur Invalidität führte, und ob der zeitliche Zusammenhang seither unterbrochen wurde. Die Vorinstanz hatte sich an den Beginn der IV-Wartezeit gebunden gefühlt; das Bundesgericht verneinte diese Bindung und prüfte selbst. Bei schubweise verlaufenden Krankheiten wie einer bipolaren Störung gilt ein weniger strenger Massstab.",
+      "sections": [
+        {
+          "h": "Der Fall: zwei Pensionskassen, eine Invalidität",
+          "p": "Ein Mitarbeiter war ab 2007 Vollzeit bei einer GmbH angestellt und bei deren Pensionskasse versichert. Wegen einer bipolaren Störung war er ab Mitte Mai 2016 vollständig arbeitsunfähig; der Arbeitgeber löste das Arbeitsverhältnis aus gesundheitlichen Gründen auf Ende 2016 auf. Danach bezog er Arbeitslosenentschädigung, arbeitete 2017 rund vier Monate befristet zu 60 Prozent und ab Januar 2018 Vollzeit bei einer neuen Firma, wo er bei einer anderen Pensionskasse versichert war. Nach weiteren Klinikaufenthalten sprach ihm die IV eine ganze Rente ab Oktober 2019 zu. Beide Pensionskassen lehnten Leistungen ab, und der Mann klagte gegen beide."
+        },
+        {
+          "h": "Keine Bindung an den Beginn der IV-Wartezeit",
+          "p": "Invalidenleistungen schuldet die Vorsorgeeinrichtung, bei der die Person beim Eintritt der massgebenden Arbeitsunfähigkeit versichert war (Art. 23 lit. a BVG), inklusive Nachdeckung nach Art. 10 Abs. 3 BVG. Das Sozialversicherungsgericht Zürich verpflichtete die neue Kasse, weil die IV-Stelle die einjährige Wartezeit erst am 11. Oktober 2018 eröffnet hatte. Das Bundesgericht hielt fest, dass diese IV-Feststellung nur die letzten 30 Tage vor diesem Datum abdeckt: Die IV musste nicht prüfen, ob die Arbeitsunfähigkeit schon 2016 eingetreten war. Für die Frage, ob der Zusammenhang seit Mai 2016 unterbrochen wurde, besteht deshalb keine Bindung an den IV-Entscheid, und das Gericht prüfte sie selbst."
+        },
+        {
+          "h": "Sechs unauffällige Monate unterbrechen den Zusammenhang nicht",
+          "p": "Der zeitliche Zusammenhang gilt in der Regel als unterbrochen, wenn die Person mehr als drei Monate zu über 80 Prozent arbeitsfähig ist und damit ein Einkommen erzielen kann, das eine IV-Rente ausschliesst. Bei Schubkrankheiten, denen bipolare Störungen ähneln können, gilt ein gelockerter Massstab: Entscheidend ist, ob eine längere Arbeitsphase wirklich die Perspektive einer dauerhaften Berufsausübung hatte. Hier fehlte eine ärztliche Bestätigung einer vollen Arbeitsfähigkeit, der Arbeitslosenbezug zählte nicht wie effektive Arbeit, und auf die Vollzeitstelle folgten nach zwei Monaten wieder Klinikaufenthalte. Auch die rund sechs Monate weitgehend unauffälliger Arbeit von Ende März bis Anfang Oktober 2018 genügten deshalb nicht. Die frühere Kasse zahlt die obligatorische Rente; über überobligatorische Leistungen muss die Vorinstanz nach dem 2019 gültigen Reglement neu entscheiden."
+        },
+        {
+          "h": "Was das für Arbeitgeber bedeutet",
+          "p": "Für Arbeitgeber geht es nicht um eigene Zahlungen, aber um die Angaben, auf die sich IV, Pensionskassen und Gerichte stützen. Das Bundesgericht nutzte unter anderem die Auskunft des Arbeitgebers, wonach der Mitarbeiter in einer Phase nur zwei Tage gefehlt hatte, und den angegebenen Kündigungsgrund. Echtzeitliche Dokumentation von Absenzen, Pensum und Leistungsfähigkeit ist deshalb wichtig, ohne Diagnosen zu erfassen. Wer eine Person nach einer längeren Krankheit anstellt, sollte zudem wissen: Wird sie später invalid, kann die Rente trotzdem bei der früheren Pensionskasse liegen. Kassen, die im IV-Verfahren einbezogen sind, müssen IV-Verfügungen anfechten, wenn sie mit dem Beginn der Arbeitsunfähigkeit nicht einverstanden sind, soweit diese Frage für die IV entscheidend war."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Absenzen, Pensum und Arbeitsunfähigkeitszeugnisse lückenlos und zeitnah ablegen; diese Angaben entscheiden später oft, welche Pensionskasse zahlt.",
+        "Den IV-Fragebogen für Arbeitgeber und Anfragen der Pensionskasse sachlich und vollständig beantworten, mit Daten zu Fehlzeiten und Pensumsänderungen, ohne medizinische Spekulationen.",
+        "Bei Austritt einer krankgeschriebenen Person die Pensionskasse mit dem Austritt über die laufende Arbeitsunfähigkeit informieren.",
+        "Mitarbeitende, deren Arbeitsunfähigkeit vor dem Stellenantritt begann, darauf hinweisen, dass Ansprüche auch bei der früheren Pensionskasse geltend gemacht werden können."
+      ],
+      "refs": [
+        "BGer 9C_602/2025 vom 14.12.2026",
+        "Art. 10 Abs. 3 BVG",
+        "Art. 23 lit. a BVG",
+        "Art. 26 Abs. 1 BVG",
+        "Art. 28 Abs. 1 lit. b IVG"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 9C_602/2025 vom 14. Dezember 2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F14-12-2026-9C_602-2025"
+        },
+        {
+          "label": "opencaselaw: BGer 9C_602/2025 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bger_9C_602_2025"
+        },
+        {
+          "label": "Fedlex: Bundesgesetz über die berufliche Vorsorge (BVG)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1983/797_797_797/de"
+        }
+      ]
+    },
+    {
       "id": "sozialplan-abstimmung-einigungsstelle-just-eat",
       "published": "2026-12-28",
       "date": "2026-12-23",

@@ -5264,6 +5264,68 @@
     }
    ],
    "_src": "a31c22de9517"
+  },
+  "9c-66-2026-schwarzarbeit-ahv-nachzahlung-lohnsumme-schaetzung": {
+   "title": "TF 9C_66/2026: lavoro nero – come l'AVS stima i salari non dichiarati",
+   "seo_title": "TF 9C_66/2026: contributi AVS arretrati e lavoro nero",
+   "teaser": "Un'azienda pagava lavoro nero tramite fatture fittizie. La cassa di compensazione voleva assoggettare a contributi l'intero importo fatturato, il tribunale ha stimato un importo nettamente inferiore e il Tribunale federale lo conferma. La sentenza mostra come si calcolano i contributi sui salari non conteggiati.",
+   "summary": "Con la sentenza 9C_66/2026 del 9 dicembre 2026 il Tribunale federale ha respinto il ricorso di una cassa di compensazione. Questa aveva trattato l'insieme delle fatture fittizie come salari non conteggiati, in un'azienda i cui organi erano stati condannati penalmente per fatture fittizie e lavoro nero. Il tribunale cantonale ha stimato le masse salariali in modo nettamente inferiore, ipotizzando costi salariali pari al 50 % della cifra d'affari, perché il denaro aveva finanziato anche prelievi occulti di utili. Il Tribunale federale non vi ha ravvisato arbitrio; nella stima non vanno computati i salari minimi del CCL se di fatto sono stati pagati importi inferiori.",
+   "sections": [
+    {
+     "h": "Il caso: fatture fittizie al posto del conteggio dei salari",
+     "p": "Una società era affiliata dal 2010 come datrice di lavoro soggetta a contributi alla cassa di compensazione del Canton San Gallo. Secondo l'atto d'accusa, i suoi due dirigenti di fatto si erano fatti emettere dal 2016 al 2021 fatture per prestazioni mai fornite, per ridurre l'utile, prelevare denaro dall'azienda e pagare lavoro nero. Un tribunale distrettuale li ha condannati entrambi nel 2023, tra l'altro per falsità in documenti, frode fiscale, delitti contro la LAVS e impiego di stranieri senza permesso. La cassa di compensazione ha poi svolto una procedura di ricupero per gli anni non prescritti dal 2018 al 2021. Ha ipotizzato masse salariali non conteggiate tra circa CHF 260'000 e CHF 301'000 all'anno e chiesto contributi per oltre CHF 158'000 complessivi, oltre agli interessi di mora."
+    },
+    {
+     "h": "Che cosa ha deciso il Tribunale federale",
+     "p": "Il tribunale delle assicurazioni di San Gallo ha fissato le masse salariali da assoggettare in modo nettamente inferiore, per esempio a CHF 116'036.50 per il 2018 e a CHF 91'962.50 per il 2019, e ha rinviato la causa per una nuova decisione sui contributi. Si è basato sugli accertamenti del ministero pubblico e della Suva, secondo cui le fatture fittizie avevano finanziato anche distribuzioni occulte di utili e un progetto immobiliare. Il Tribunale federale ha respinto il ricorso della cassa di compensazione: il tribunale delle assicurazioni sociali non è vincolato dagli accertamenti delle autorità penali, ma se ne scosta solo se non convincono. Circa CHF 700'000 confluiti nel progetto immobiliare costituiscono un prelievo occulto di utili e non un salario dei due dirigenti, poiché questi non avevano fornito alcuna prestazione lavorativa in cambio. Le spese giudiziarie di CHF 4'500 sono a carico della cassa di compensazione."
+    },
+    {
+     "h": "Come si stima la massa salariale",
+     "p": "Prima delle fatture fittizie i salari dichiarati rappresentavano in media il 72 % del ricavo, in seguito solo il 36 %. Per gli anni in questione il tribunale cantonale ha ipotizzato costi salariali pari al 50 % della cifra d'affari, perché una parte del personale non era retribuita secondo gli usi del settore. Il Tribunale federale ha rilevato che un'altra soluzione potrebbe essere più plausibile, ma che la stima non è arbitraria. La cassa di compensazione voleva inoltre computare i salari del CCL come importo minimo; il tribunale lo ha respinto. La stima deve avvicinarsi il più possibile alla situazione reale e, se è incontestato che è stato pagato meno del salario CCL, conta questo importo inferiore."
+    },
+    {
+     "h": "Inquadramento per i datori di lavoro",
+     "p": "Chi non conteggia i salari o li conteggia solo in parte deve aspettarsi un controllo del datore di lavoro e una procedura di ricupero, spesso avviati da polizia, autorità penali o Suva. I contributi possono di principio essere fissati mediante decisione fino a cinque anni dopo la fine dell'anno civile in questione; in caso di reati si applica il termine di prescrizione più lungo del diritto penale (art. 16 cpv. 1 LAVS). La sentenza mostra inoltre che cassa di compensazione e Suva non valutano necessariamente allo stesso modo le stesse masse salariali e che gli atti del procedimento penale hanno molto peso nella procedura contributiva. Per i datori di lavoro onesti il caso ricorda che ogni pagamento in contanti al personale va conteggiato come salario determinante, anche per ausiliari e impieghi brevi."
+    }
+   ],
+   "takeaways": [
+    "Conteggiare integralmente tutti i salari, anche pagamenti in contanti, ausiliari e impieghi brevi, tramite la contabilità salariale presso AVS, Suva o assicuratore LAINF e cassa pensione.",
+    "In caso di controllo del datore di lavoro tenere pronti e ordinati documenti salariali, contratti e giustificativi di prestazioni di terzi; fatture di terzi senza prestazione dimostrabile sono un campanello d'allarme.",
+    "Esaminare con attenzione le decisioni di ricupero della cassa di compensazione: la stima della massa salariale deve basarsi sulla situazione reale e può essere impugnata.",
+    "Introdurre controlli interni sui pagamenti a subappaltatori e prestatori di personale, affinché il lavoro nero non sia nemmeno possibile nella propria azienda."
+   ],
+   "_src": "b62dabfcb239"
+  },
+  "9c-602-2025-invaliditaet-pensionskasse-stellenwechsel-zeitlicher-zusammenhang": {
+   "title": "TF 9C_602/2025: invalidità dopo un cambio d'impiego – quando paga la vecchia cassa pensione",
+   "seo_title": "TF 9C_602/2025: quale cassa pensione paga la rendita?",
+   "teaser": "Un collaboratore con una malattia psichica ha cambiato impiego dopo aver perso il posto e in seguito è diventato totalmente invalido. Il Tribunale federale ha deciso che non la nuova, ma la cassa pensione del precedente datore di lavoro deve versare la rendita d'invalidità, nonostante sei mesi di lavoro senza particolarità.",
+   "summary": "Con la sentenza 9C_602/2025 del 14 dicembre 2026 il Tribunale federale ha posto la rendita d'invalidità della previdenza professionale a carico della cassa pensione del precedente datore di lavoro. Determinante è presso quale istituto la persona era assicurata quando è insorta l'incapacità al lavoro che ha poi portato all'invalidità, e se da allora la connessione temporale è stata interrotta. L'istanza precedente si era ritenuta vincolata all'inizio del periodo d'attesa AI; il Tribunale federale ha negato questo vincolo e ha esaminato la questione da sé. Per le malattie che evolvono a fasi, come un disturbo bipolare, vale un criterio meno severo.",
+   "sections": [
+    {
+     "h": "Il caso: due casse pensioni, un'invalidità",
+     "p": "Un collaboratore lavorava dal 2007 a tempo pieno presso una Sagl ed era assicurato presso la sua cassa pensione. A causa di un disturbo bipolare era totalmente incapace al lavoro da metà maggio 2016; il datore di lavoro ha sciolto il rapporto di lavoro per motivi di salute per fine 2016. In seguito ha percepito indennità di disoccupazione, ha lavorato nel 2017 circa quattro mesi a tempo determinato al 60 % e da gennaio 2018 a tempo pieno presso una nuova ditta, dove era assicurato presso un'altra cassa pensione. Dopo altre degenze in clinica, l'AI gli ha concesso una rendita intera da ottobre 2019. Entrambe le casse pensioni hanno rifiutato prestazioni e l'uomo le ha convenute in giudizio entrambe."
+    },
+    {
+     "h": "Nessun vincolo con l'inizio del periodo d'attesa AI",
+     "p": "Le prestazioni d'invalidità sono dovute dall'istituto di previdenza presso il quale la persona era assicurata all'insorgere dell'incapacità al lavoro determinante (art. 23 lett. a LPP), compresa la protezione prolungata secondo l'art. 10 cpv. 3 LPP. Il tribunale delle assicurazioni sociali di Zurigo ha condannato la nuova cassa, perché l'ufficio AI aveva aperto il periodo d'attesa di un anno solo l'11 ottobre 2018. Il Tribunale federale ha rilevato che questo accertamento dell'AI copre solo gli ultimi 30 giorni prima di tale data: l'AI non doveva esaminare se l'incapacità al lavoro fosse già insorta nel 2016. Per la questione se la connessione sia stata interrotta da maggio 2016 non vi è quindi alcun vincolo con la decisione AI, e il tribunale l'ha esaminata da sé."
+    },
+    {
+     "h": "Sei mesi senza particolarità non interrompono la connessione",
+     "p": "Di regola la connessione temporale è interrotta se la persona è abile al lavoro in misura superiore all'80 % per più di tre mesi e può così conseguire un reddito che esclude una rendita AI. Per le malattie che evolvono a fasi, alle quali i disturbi bipolari possono assomigliare, vale un criterio attenuato: è determinante se una fase lavorativa prolungata offrisse davvero la prospettiva di un'attività professionale duratura. Nel caso concreto mancava un'attestazione medica di piena capacità lavorativa, la percezione di indennità di disoccupazione non contava come lavoro effettivo e all'impiego a tempo pieno sono seguite, dopo due mesi, nuove degenze in clinica. Anche i circa sei mesi di lavoro in gran parte senza particolarità, da fine marzo a inizio ottobre 2018, non bastavano quindi. La vecchia cassa paga la rendita obbligatoria; sulle prestazioni sovraobbligatorie l'istanza precedente deve decidere di nuovo in base al regolamento in vigore nel 2019."
+    },
+    {
+     "h": "Che cosa significa per i datori di lavoro",
+     "p": "Per i datori di lavoro non si tratta di pagamenti propri, ma delle informazioni su cui si basano AI, casse pensioni e tribunali. Il Tribunale federale ha utilizzato tra l'altro l'informazione del datore di lavoro secondo cui il collaboratore in una fase era stato assente solo due giorni, nonché il motivo di disdetta indicato. È quindi importante documentare in tempo reale assenze, grado d'occupazione e capacità di rendimento, senza registrare diagnosi. Chi assume una persona dopo una lunga malattia dovrebbe inoltre sapere che, se in seguito diventa invalida, la rendita può comunque spettare alla precedente cassa pensione. Le casse coinvolte nella procedura AI devono impugnare le decisioni AI se non concordano con l'inizio dell'incapacità al lavoro, nella misura in cui questa questione era determinante per l'AI."
+    }
+   ],
+   "takeaways": [
+    "Archiviare senza lacune e tempestivamente assenze, grado d'occupazione e certificati d'incapacità al lavoro; questi dati spesso decidono in seguito quale cassa pensione paga.",
+    "Rispondere in modo oggettivo e completo al questionario AI per il datore di lavoro e alle richieste della cassa pensione, con le date delle assenze e dei cambiamenti di grado d'occupazione, senza speculazioni mediche.",
+    "All'uscita di una persona in incapacità al lavoro, informare la cassa pensione dell'incapacità in corso insieme all'uscita.",
+    "Segnalare ai collaboratori la cui incapacità al lavoro è iniziata prima dell'entrata in servizio che le pretese possono essere fatte valere anche presso la precedente cassa pensione."
+   ],
+   "_src": "a5d38bbe41ec"
   }
  },
  "termine": {
