@@ -15,6 +15,11 @@ START = "2016-01-01"
 SUCHE = ('"Arbeitsvertrag" OR "Arbeitsverhältnis" OR "missbräuchliche Kündigung" OR "fristlose Kündigung" OR '
          '"contrat de travail" OR "licenciement abusif" OR "licenciement immédiat" OR '
          '"contratto di lavoro" OR "licenziamento abusivo" OR "licenziamento immediato"')
+# Nur kantonale Zivil-Rechtsmittelinstanzen (Arbeitsrecht nach OR); Verwaltungs- und Sozialversicherungsgerichte
+# sind bewusst weggelassen (öffentliches Personalrecht folgt anderen Regeln).
+ZIVIL = ["GE_CJ", "VD_TC", "ZH_OG", "ZH_HG", "BS_APG", "BE_OG", "TI_TRAC", "FR_TC", "BL_KG", "AG_OG", "SO_OG",
+         "GR_KG", "NE_TC", "SZ_KG", "ZG_OG", "AR_OG", "SG_KG", "LU_KG", "TG_OG", "SH_OG", "NW_OG", "UR_OG",
+         "GL_OG", "JU_TC", "VS_BZG", "VS_TC", "OW_OG", "AI_KG", "SG_HG", "BE_HG", "AG_HG"]
 KERN = re.compile(r"Arbeitsvertrag|Arbeitsverh[äa]ltnis|Arbeitgeber|Arbeitnehmer|contrat de travail|employeur|travailleur|"
                   r"contratto di lavoro|datore di lavoro|lavoratore", re.I)
 
@@ -36,7 +41,7 @@ def basis(von=START, bis=None):
     if bis:
         rng["lt"] = bis
     return {"bool": {"must": [{"query_string": {"query": SUCHE}}],
-                     "filter": [{"range": {"date": rng}}],
+                     "filter": [{"range": {"date": rng}}] + ([] if os.environ.get("NUR_UEBERSICHT") else [{"terms": {"hierarchy": ZIVIL}}]),
                      "must_not": [{"prefix": {"hierarchy": "CH_"}}]}}
 
 
@@ -51,10 +56,10 @@ SATZ = re.compile(r"[^.;\n]{0,300}(?:Monatsl[öo]hn|Monatsgeh|mois de salaire|sa
 
 def kuerzen(t):
     """Kopf (Parteien, Gegenstand, Vorinstanz), alle Sätze zu Entschädigungen und Schluss (Dispositiv)."""
-    if len(t) <= 14000:
+    if len(t) <= 10000:
         return t
-    mitte = " … ".join(m.group(0).strip() for m in SATZ.finditer(t[5000:-5000]))[:5000]
-    return t[:5000] + "\n[…]\n" + mitte + "\n[…]\n" + t[-5000:]
+    mitte = " … ".join(m.group(0).strip() for m in SATZ.finditer(t[4000:-3500]))[:3000]
+    return t[:4000] + "\n[…]\n" + mitte + "\n[…]\n" + t[-3500:]
 
 
 def main():
