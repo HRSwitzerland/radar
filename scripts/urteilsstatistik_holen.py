@@ -1,5 +1,5 @@
 """Holt arbeitsrechtliche Bundesgerichtsurteile (private Arbeitsverträge, Abteilungen 4A/4D)
-ab 2016 von entscheidsuche.ch und speichert kompakte Auszüge für die Urteils-Statistik.
+ab 2006 von entscheidsuche.ch (bis 2007: Dossiers 4C/4P nach altem OG) und speichert kompakte Auszüge für die Urteils-Statistik.
 
 Läuft als GitHub Action (.github/workflows/urteilsstatistik.yml, manuell oder monatlich).
 Ergebnis: data/urteilsstatistik/roh.jsonl.gz (ein Urteil pro Zeile). Die Auswertung macht
@@ -11,8 +11,8 @@ from datetime import date
 API = "https://entscheidsuche.ch/_search.php"
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "urteilsstatistik")
 UA = {"User-Agent": "HR-Radar-Urteilsstatistik (+https://hr-radar.ch)", "Content-Type": "application/json"}
-START_JAHR = 2016
-ABT = ("4A", "4D")
+START_JAHR = 2006
+ABT = ("4A", "4D", "4C", "4P")
 ARBEIT = re.compile(r"Arbeitsvertrag|Arbeitsverhältnis|Arbeitsrecht|Arbeitgeber|Arbeitnehmer|contrat de travail|droit du travail|"
                     r"contratto di lavoro|diritto del lavoro|Kündigung|licenciement|licenziamento|Lohn|salaire|salario|Konkurrenzverbot|"
                     r"prohibition de concurrence|Arbeitszeugnis|certificat de travail|Gleichstellung|égalité", re.I)
@@ -92,7 +92,7 @@ def auszug(ref, s):
         return None
     i_geg = max(t.find("\nGegenstand"), t.find("\nObjet"), t.find("\nOggetto"))
     rubrum = re.sub(r"\s+", " ", t[:i_geg if i_geg > 0 else 2500])[-2200:]
-    vorinstanz = abschnitt(t, r"(?:Beschwerde gegen (?:den|das|die)|Recours contre (?:l'arr[êe]t|le jugement|la d[ée]cision)|Ricorso contro (?:la sentenza|il giudizio|la decisione))", 320)
+    vorinstanz = abschnitt(t, r"(?:Beschwerde gegen (?:den|das|die)|Berufung gegen (?:den|das|die)|recours en réforme contre (?:l'arr[êe]t|le jugement)|recours de droit public contre (?:l'arr[êe]t|le jugement)|ricorso per riforma contro (?:la sentenza|il giudizio)|Recours contre (?:l'arr[êe]t|le jugement|la d[ée]cision)|Ricorso contro (?:la sentenza|il giudizio|la decisione))", 320)
     dispositiv = abschnitt(t, DISP, 900)
     erw_start = re.search(r"\n(?:Erwägungen|Considérant en droit|Considerando in diritto|Considérants|Erwägung)\s*:?\s*\n", t)
     erw = t[erw_start.end():] if erw_start else t
@@ -115,10 +115,10 @@ def main():
         for h in hits:
             ref = ((h.get("_source") or {}).get("reference") or [""])
             ref = ref[0] if isinstance(ref, list) else ref
-            if re.match(r"(4A|4D)_\d+/\d{4}$", ref or ""):
+            if re.match(r"(?:4A|4D)_\d+/\d{4}$|4[CP]\.\d+/\d{4}$", ref or ""):
                 ids.append((h["_id"], ref))
-        print(f"{von}: {len(hits)} BGer-Entscheide, davon {len(ids) - n0} aus 4A/4D", flush=True)
-    print(f"Total 4A/4D: {len(ids)}", flush=True)
+        print(f"{von}: {len(hits)} BGer-Entscheide, davon {len(ids) - n0} aus 4A/4D/4C/4P", flush=True)
+    print(f"Total 4A/4D/4C/4P: {len(ids)}", flush=True)
     rows, gesehen = [], set()
     for i in range(0, len(ids), 40):
         chunk = ids[i:i + 40]
