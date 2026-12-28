@@ -1708,7 +1708,13 @@
   "Gewerkschaften": "Trade unions",
   "Personalverleih": "Staff leasing",
   "Art. 3 und 5 Mitwirkungsgesetz": "Art. 3 and 5 Participation Act",
-  "Schwarzarbeit": "Undeclared work"
+  "Schwarzarbeit": "Undeclared work",
+  "Dein Dankeschön: HR-Fristenkalender {n}": "Your thank-you: HR deadline calendar {n}",
+  "Der Fristenkalender als PDF": "The deadline calendar as a PDF",
+  "Nach der Bestätigung erhältst du die Jahreswechsel-Checkliste {n} und den HR-Fristenkalender {n} als PDF, zum Ausdrucken und Abhaken.": "Once you confirm, you get the year-end checklist {n} and the HR deadline calendar {n} as PDFs, to print and tick off.",
+  "Nach der Bestätigung erhältst du den HR-Fristenkalender {n} als PDF: alle wichtigen Fristen des Jahres für HR, Lohn und Legal, zum Aufhängen und Abhaken.": "Once you confirm, you get the HR deadline calendar {n} as a PDF: all the key deadlines of the year for HR, payroll and legal, to pin up and tick off.",
+  "Alle wichtigen Fristen und Termine des Jahres für HR, Lohn und Legal, Monat für Monat.": "All the key deadlines and dates of the year for HR, payroll and legal, month by month.",
+  "Zum Ausdrucken und Abhaken im Team.": "To print and tick off as a team."
  },
  "sub": {
   "Ereignis vom ": "Event of ",

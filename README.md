@@ -122,6 +122,7 @@ Optional ergänzt die Freitags-Ausgabe eine redaktionelle Einordnung in `weeks`:
 - Versand: GitHub Action `.github/workflows/newsletter.yml` ruft `send_newsletter.py` auf (Brevo-API). Benötigt Secret `BREVO_API_KEY` und Variablen `BREVO_LIST_ID`, `BREVO_ALERT_SEGMENT_ID`, `SENDER_EMAIL`, `SENDER_NAME`. Ohne Key passiert nichts.
 - Themenwahl: Brevo-Kontaktattribute `THEMA_ARBEITSRECHT`, `THEMA_GESETZE`, `THEMA_LOHN`, `THEMA_ARBEITSMARKT`, `THEMA_GESUNDHEIT`, `THEMA_DIGITAL`, `THEMA_PRAXIS`, `THEMA_LEGAL`, `EILMELDUNG` (Typ Boolean), `VORNAME` (Text).
 - Anmeldeformular: Formular-URL von Brevo in `site.newsletter_form_action` eintragen.
+- **Dankeschön-PDF für neue Abonnenten (seit 28.12.2026):** Bis 28.2.2027 gibt es die Jahreswechsel-Checkliste 2027 und den HR-Fristenkalender 2027, ab 1.3.2027 nur noch den Fristenkalender (`GIFT_SWITCH` und `gift_slugs()` in `build.py`; danach zeigt die Checklisten-Seite einen direkten Download). PDFs pro Sprache erzeugen mit `python3 scripts/checkliste_pdf.py <slug> <de|fr|it|en>` → `assets/downloads/hr-radar-<slug>.pdf` bzw. `-<lang>.pdf`. Ändert sich der Inhalt einer dieser Themenseiten (inkl. Übersetzungen), die PDFs neu erzeugen.
 
 
 ## Redaktionsplan und Suchbegriffe (SEO), Stand 30.11.2026

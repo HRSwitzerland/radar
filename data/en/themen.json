@@ -146,8 +146,8 @@
        "a": "iv-integrationsreform-lohnbeitraege"
       },
       {
-       "t": "Vote of 29 November 2026",
-       "d": "Including on financing the 13th AHV pension through VAT; the result may affect pay and pricing plans.",
+       "t": "Financing of the 13th AHV pension remains open",
+       "d": "The people and the cantons rejected the VAT increase on 29 November 2026. The Federal Council is looking for a new solution and has reserved the option of also proposing higher wage contributions; this affects pay planning for the coming years.",
        "a": "abstimmung-ahv-mwst-29-november"
       }
      ]
@@ -167,7 +167,7 @@
      "a": "Entry threshold CHF 23,040, coordination deduction CHF 26,880, upper threshold CHF 92,160 and minimum interest rate of 2 percent."
     }
    ],
-   "_src": "85d8a09c2db7"
+   "_src": "c5d9b75f4159"
   },
   "mindestloehne": {
    "title": "Minimum wages 2027: cantons, cities and what employers need to know",
@@ -5270,6 +5270,217 @@
     }
    ],
    "_src": "5e310eb8ec87"
+  },
+  "hr-fristenkalender-2027": {
+   "title": "HR deadline calendar 2027: all key deadlines and dates for HR, payroll and legal",
+   "short": "HR deadline calendar 2027",
+   "seo_title": "HR deadline calendar 2027: HR and payroll",
+   "description": "All key 2027 deadlines for HR, payroll and legal in Switzerland, month by month: AHV salary declaration, withholding tax, salary certificate, short-time work, transparency register and new rules.",
+   "intro": "The deadlines and dates HR, payroll and legal need to keep an eye on in 2027, month by month: from the AHV salary declaration in January and the withholding tax applications in March to the last pillar 3a payment in December. Plus the recurring obligations that apply all year and the new rules coming into force in 2027.",
+   "sections": [
+    {
+     "h": "How to use the deadline calendar",
+     "p": "Put the fixed deadlines straight into your calendar and plan the preparation two to four weeks ahead. Many dates depend on your compensation fund, your insurers and your canton; their requirements always apply. New dates added during the year are listed under «What's changing», where you can also subscribe to the list of dates as a calendar."
+    }
+   ],
+   "checklist": [
+    {
+     "h": "All year",
+     "items": [
+      {
+       "t": "Pay AHV advance contributions on time",
+       "d": "Monthly or quarterly depending on the arrangement, within 10 days after the end of the payment period. If payment has not arrived by the 30th day, 5% default interest runs.",
+       "th": "sozialversicherungen-lohn"
+      },
+      {
+       "t": "Settle withholding tax",
+       "d": "Usually monthly, within 30 days after the end of the settlement period; longer periods only with the tax office's approval. Report new employees subject to withholding tax promptly.",
+       "th": "quellensteuer"
+      },
+      {
+       "t": "Report significant changes in total payroll",
+       "d": "If total payroll rises or falls significantly, inform the compensation fund so that the advance contributions are adjusted."
+      }
+     ]
+    },
+    {
+     "h": "January",
+     "items": [
+      {
+       "t": "New 2027 values in the first payroll run",
+       "d": "AHV/IV pensions, BVG entry threshold CHF 23,040, coordination deduction CHF 26,880, BVG minimum interest rate 2%, pillar 3a up to CHF 7,373.",
+       "th": "jahreswechsel-checkliste-2027"
+      },
+      {
+       "t": "Issue the 2026 salary certificates",
+       "d": "January is usual; some cantons also require submission to the tax administration.",
+       "th": "lohnausweis"
+      },
+      {
+       "t": "30 January: AHV salary declaration 2026",
+       "d": "The annual salary declaration for AHV/IV/EO, unemployment insurance and family allowances must reach the compensation fund by 30 January; otherwise default interest may be charged.",
+       "th": "sozialversicherungen-lohn"
+      },
+      {
+       "t": "UVG and daily sickness allowance salary declaration",
+       "d": "Deadline as set in the insurance contract, usually the end of January.",
+       "th": "unfall-uvg"
+      },
+      {
+       "t": "31 January: short-time work with a 24-month entitlement period ends",
+       "d": "From 1 February, a maximum of 18 months applies, temporarily until 31 July 2027.",
+       "th": "kurzarbeit",
+       "a": "kurzarbeit-hoechstbezugsdauer-18-monate-februar-2027"
+      }
+     ]
+    },
+    {
+     "h": "February",
+     "items": [
+      {
+       "t": "1 February: transparency register",
+       "d": "Reporting deadline for the other companies with an ordinary audit.",
+       "th": "transparenzregister",
+       "a": "transparenzregister-fristen-2027"
+      },
+      {
+       "t": "28 February: Vaud, home working of French cross-border commuters",
+       "d": "Deadline for reporting the 2026 home-working days.",
+       "a": "grenzgaenger-homeoffice-lohndatenaustausch-2027"
+      },
+      {
+       "t": "28 February: popular vote on CLA minimum wages",
+       "d": "Among other things on whether minimum wages in generally binding CLAs take precedence over cantonal minimum wages.",
+       "th": "mindestloehne",
+       "a": "gav-mindestlohn-referendum"
+      },
+      {
+       "t": "Remind employees subject to withholding tax about 31 March",
+       "d": "A short reminder in February helps ensure that applications for recalculation or subsequent ordinary assessment arrive in time.",
+       "th": "quellensteuer"
+      }
+     ]
+    },
+    {
+     "h": "March",
+     "items": [
+      {
+       "t": "1 March: transparency register",
+       "d": "Reporting deadline for public limited companies without an ordinary audit.",
+       "th": "transparenzregister",
+       "a": "transparenzregister-fristen-2027"
+      },
+      {
+       "t": "31 March: withholding tax applications for 2026",
+       "d": "By then, employees subject to withholding tax must apply for a recalculation or a subsequent ordinary assessment; the deadline cannot be extended.",
+       "th": "quellensteuer"
+      },
+      {
+       "t": "Plan the summer holidays",
+       "d": "Collect holiday requests and set the plan; the employer decides on the timing, taking employees' wishes into account.",
+       "th": "ferien"
+      }
+     ]
+    },
+    {
+     "h": "April to June",
+     "items": [
+      {
+       "t": "1 April: transparency register",
+       "d": "Reporting deadline for all other companies, including GmbHs (limited liability companies) without an ordinary audit.",
+       "th": "transparenzregister",
+       "a": "transparenzregister-fristen-2027"
+      },
+      {
+       "t": "1 April: industry agreement for private media",
+       "d": "Minimum wages from CHF 5,300, a 13th-month salary and five weeks' holiday in German-speaking Switzerland and Ticino.",
+       "a": "mindestlohn-medien-2027-branchenvereinbarung-journalisten"
+      },
+      {
+       "t": "1 June: pillar 3a with a more flexible order of beneficiaries",
+       "d": "Point employees with pension questions to the new options.",
+       "a": "bvv-anpassungen"
+      }
+     ]
+    },
+    {
+     "h": "July to September",
+     "items": [
+      {
+       "t": "1 July: EO benefits for parents aligned",
+       "d": "Review regulations and information on maternity and paternity leave.",
+       "th": "mutterschaft-vaterschaft",
+       "a": "eo-angleichung"
+      },
+      {
+       "t": "1 July: daily sickness allowance allocation for uninsured companies",
+       "d": "Companies that had no daily sickness allowance insurance on 1 January 2027 can apply for allocation.",
+       "th": "krankentaggeldversicherung",
+       "a": "krankentaggeld-2027-freizuegigkeitsabkommen-zuweisung"
+      },
+      {
+       "t": "31 July: temporary 18-month short-time work entitlement period ends",
+       "d": "The Federal Council will decide on the follow-up arrangement in spring 2027.",
+       "th": "kurzarbeit"
+      }
+     ]
+    },
+    {
+     "h": "October and November",
+     "items": [
+      {
+       "t": "Prepare the 2028 pay round",
+       "d": "Gather the budget, inflation and market pay data; the decision and communication usually come in November."
+      },
+      {
+       "t": "Keep an eye on the new 2028 social insurance values",
+       "d": "The Federal Council usually sets changes for the following year in the autumn; enter the values in the payroll system before the turn of the year.",
+       "th": "sozialversicherungen-lohn"
+      }
+     ]
+    },
+    {
+     "h": "December",
+     "items": [
+      {
+       "t": "Check holiday and overtime balances",
+       "d": "Check them before the end of the year and arrange for them to be taken or compensated.",
+       "th": "ueberstunden-ueberzeit"
+      },
+      {
+       "t": "Prepare the 2027 salary certificates",
+       "d": "Under the new guidance, only the amount above CHF 600 has to be declared for gifts in kind worth more than CHF 600.",
+       "th": "lohnausweis",
+       "a": "lohnausweis-2027-wegleitung-naturalgeschenke"
+      },
+      {
+       "t": "31 December: City of Zurich, transitional period for the minimum wage ends",
+       "d": "From then on, the city's minimum wage must be implemented.",
+       "th": "mindestloehne",
+       "a": "mindestlohn-wallis-nein-zuerich-2027"
+      },
+      {
+       "t": "31 December: last payment into pillar 3a",
+       "d": "Up to CHF 7,373 with a pension fund; remind employees in good time."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "When must the 2026 AHV salary declaration be submitted?",
+     "a": "By 30 January 2027 to the compensation fund. If it arrives later, default interest may be charged."
+    },
+    {
+     "q": "When can employees subject to withholding tax request a recalculation?",
+     "a": "By 31 March of the following year, so for 2026 by 31 March 2027. The deadline cannot be extended."
+    },
+    {
+     "q": "When are AHV advance contributions due?",
+     "a": "Within 10 days after the end of the monthly or quarterly payment period. If payment has not arrived by the 30th day, 5% default interest runs."
+    }
+   ],
+   "_src": "69611ed4eaab"
   }
  }
 }

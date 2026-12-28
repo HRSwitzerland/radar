@@ -150,8 +150,8 @@
               "a": "iv-integrationsreform-lohnbeitraege"
             },
             {
-              "t": "Abstimmung vom 29. November 2026",
-              "d": "Unter anderem zur Finanzierung der 13. AHV-Rente über die Mehrwertsteuer; das Ergebnis kann Lohn- und Preisplanung beeinflussen.",
+              "t": "Finanzierung der 13. AHV-Rente bleibt offen",
+              "d": "Volk und Stände haben die höhere Mehrwertsteuer am 29. November 2026 abgelehnt. Der Bundesrat sucht eine neue Lösung und hat sich vorbehalten, auch höhere Lohnbeiträge vorzuschlagen; das betrifft die Lohnplanung der kommenden Jahre.",
               "a": "abstimmung-ahv-mwst-29-november"
             }
           ]
@@ -194,7 +194,246 @@
         ]
       },
       "pdf": "assets/downloads/hr-radar-jahreswechsel-checkliste-2027.pdf",
-      "stand": "2026-12-21"
+      "stand": "2026-12-28"
+    },
+    {
+      "slug": "hr-fristenkalender-2027",
+      "category": "praxis",
+      "short": "HR-Fristenkalender 2027",
+      "title": "HR-Fristenkalender 2027: alle wichtigen Fristen und Termine für HR, Lohn und Legal",
+      "seo_title": "HR-Fristenkalender 2027: Fristen für HR und Lohn",
+      "description": "Alle wichtigen Fristen 2027 für HR, Lohnbuchhaltung und Legal in der Schweiz, Monat für Monat: AHV-Lohndeklaration, Quellensteuer, Lohnausweis, Kurzarbeit, Transparenzregister und neue Regeln.",
+      "intro": "Welche Fristen und Termine HR, Lohn und Legal 2027 im Blick haben müssen, Monat für Monat: von der AHV-Lohndeklaration im Januar über die Quellensteuer-Anträge im März bis zur letzten Säule-3a-Einzahlung im Dezember. Dazu die wiederkehrenden Pflichten, die das ganze Jahr gelten, und die neuen Regeln, die 2027 in Kraft treten.",
+      "sections": [
+        {
+          "h": "So nutzt du den Fristenkalender",
+          "p": "Trag die festen Fristen gleich in deinen Kalender ein und plane die Vorbereitung zwei bis vier Wochen vorher. Viele Termine hängen von deiner Ausgleichskasse, deinen Versicherern und deinem Kanton ab; massgebend sind immer deren Vorgaben. Neue Termine, die im Laufe des Jahres dazukommen, findest du laufend unter «Das ändert sich», dort lässt sich die Terminliste auch als Kalender abonnieren."
+        }
+      ],
+      "checklist": [
+        {
+          "h": "Das ganze Jahr",
+          "items": [
+            {
+              "t": "AHV-Akontobeiträge pünktlich zahlen",
+              "d": "Je nach Vereinbarung monatlich oder quartalsweise, innert 10 Tagen nach Ablauf der Zahlungsperiode. Trifft die Zahlung nicht bis zum 30. Tag ein, laufen 5 % Verzugszins.",
+              "th": "sozialversicherungen-lohn"
+            },
+            {
+              "t": "Quellensteuer abrechnen",
+              "d": "In der Regel monatlich innert 30 Tagen nach Ablauf der Abrechnungsperiode; längere Perioden nur mit Bewilligung des Steueramts. Neue quellensteuerpflichtige Mitarbeitende rasch melden.",
+              "th": "quellensteuer"
+            },
+            {
+              "t": "Wesentliche Änderungen der Lohnsumme melden",
+              "d": "Steigt oder sinkt die Lohnsumme deutlich, die Ausgleichskasse informieren, damit die Akontobeiträge angepasst werden."
+            }
+          ]
+        },
+        {
+          "h": "Januar",
+          "items": [
+            {
+              "t": "Neue Werte 2027 im ersten Lohnlauf",
+              "d": "AHV/IV-Renten, BVG-Eintrittsschwelle CHF 23'040, Koordinationsabzug CHF 26'880, BVG-Mindestzins 2 %, Säule 3a bis CHF 7'373.",
+              "th": "jahreswechsel-checkliste-2027"
+            },
+            {
+              "t": "Lohnausweise 2026 zustellen",
+              "d": "Üblich ist der Januar; einzelne Kantone verlangen zusätzlich die Einreichung bei der Steuerverwaltung.",
+              "th": "lohnausweis"
+            },
+            {
+              "t": "30. Januar: AHV-Lohnbescheinigung 2026",
+              "d": "Die Jahreslohndeklaration für AHV/IV/EO, ALV und Familienzulagen muss bis 30. Januar bei der Ausgleichskasse eintreffen; sonst drohen Verzugszinsen.",
+              "th": "sozialversicherungen-lohn"
+            },
+            {
+              "t": "UVG- und Krankentaggeld-Lohndeklaration",
+              "d": "Frist gemäss Versicherungsvertrag, meist Ende Januar.",
+              "th": "unfall-uvg"
+            },
+            {
+              "t": "31. Januar: Kurzarbeit mit 24 Monaten Bezugsdauer endet",
+              "d": "Ab 1. Februar gelten höchstens 18 Monate, befristet bis 31. Juli 2027.",
+              "th": "kurzarbeit",
+              "a": "kurzarbeit-hoechstbezugsdauer-18-monate-februar-2027"
+            }
+          ]
+        },
+        {
+          "h": "Februar",
+          "items": [
+            {
+              "t": "1. Februar: Transparenzregister",
+              "d": "Meldefrist für die übrigen Gesellschaften mit ordentlicher Revision.",
+              "th": "transparenzregister",
+              "a": "transparenzregister-fristen-2027"
+            },
+            {
+              "t": "28. Februar: Waadt, Homeoffice französischer Grenzgänger",
+              "d": "Frist für die Meldung der Homeoffice-Tage 2026.",
+              "a": "grenzgaenger-homeoffice-lohndatenaustausch-2027"
+            },
+            {
+              "t": "28. Februar: Volksabstimmung zu GAV-Mindestlöhnen",
+              "d": "Unter anderem über den Vorrang allgemeinverbindlicher GAV-Mindestlöhne vor kantonalen Mindestlöhnen.",
+              "th": "mindestloehne",
+              "a": "gav-mindestlohn-referendum"
+            },
+            {
+              "t": "Quellensteuerpflichtige an den 31. März erinnern",
+              "d": "Ein kurzer Hinweis im Februar hilft, dass Anträge auf Neuberechnung oder nachträgliche ordentliche Veranlagung rechtzeitig eingehen.",
+              "th": "quellensteuer"
+            }
+          ]
+        },
+        {
+          "h": "März",
+          "items": [
+            {
+              "t": "1. März: Transparenzregister",
+              "d": "Meldefrist für Aktiengesellschaften ohne ordentliche Revision.",
+              "th": "transparenzregister",
+              "a": "transparenzregister-fristen-2027"
+            },
+            {
+              "t": "31. März: Quellensteuer-Anträge für 2026",
+              "d": "Bis dann müssen quellensteuerpflichtige Mitarbeitende eine Neuberechnung oder eine nachträgliche ordentliche Veranlagung beantragen; die Frist kann nicht verlängert werden.",
+              "th": "quellensteuer"
+            },
+            {
+              "t": "Sommerferien planen",
+              "d": "Ferienwünsche einholen und den Plan festlegen; den Zeitpunkt bestimmt der Arbeitgeber, er nimmt dabei Rücksicht auf die Wünsche der Mitarbeitenden.",
+              "th": "ferien"
+            }
+          ]
+        },
+        {
+          "h": "April bis Juni",
+          "items": [
+            {
+              "t": "1. April: Transparenzregister",
+              "d": "Meldefrist für alle übrigen Gesellschaften, unter anderem GmbH ohne ordentliche Revision.",
+              "th": "transparenzregister",
+              "a": "transparenzregister-fristen-2027"
+            },
+            {
+              "t": "1. April: Branchenvereinbarung private Medien",
+              "d": "Mindestlöhne ab CHF 5'300, 13. Monatslohn und fünf Wochen Ferien in der Deutschschweiz und im Tessin.",
+              "a": "mindestlohn-medien-2027-branchenvereinbarung-journalisten"
+            },
+            {
+              "t": "1. Juni: Säule 3a mit flexiblerer Begünstigtenordnung",
+              "d": "Mitarbeitende bei Fragen zur Vorsorge auf die neuen Möglichkeiten hinweisen.",
+              "a": "bvv-anpassungen"
+            }
+          ]
+        },
+        {
+          "h": "Juli bis September",
+          "items": [
+            {
+              "t": "1. Juli: EO-Leistungen für Eltern angeglichen",
+              "d": "Reglemente und Informationen zu Mutterschafts- und Vaterschaftsurlaub prüfen.",
+              "th": "mutterschaft-vaterschaft",
+              "a": "eo-angleichung"
+            },
+            {
+              "t": "1. Juli: Krankentaggeld-Zuweisung für unversicherte Firmen",
+              "d": "Firmen, die am 1. Januar 2027 ohne Krankentaggeldversicherung waren, können eine Zuweisung beantragen.",
+              "th": "krankentaggeldversicherung",
+              "a": "krankentaggeld-2027-freizuegigkeitsabkommen-zuweisung"
+            },
+            {
+              "t": "31. Juli: befristete Kurzarbeits-Bezugsdauer von 18 Monaten endet",
+              "d": "Der Bundesrat entscheidet im Frühling 2027 über die Folgeregelung.",
+              "th": "kurzarbeit"
+            }
+          ]
+        },
+        {
+          "h": "Oktober und November",
+          "items": [
+            {
+              "t": "Lohnrunde 2028 vorbereiten",
+              "d": "Budget, Teuerung und Marktlöhne zusammentragen; Entscheid und Kommunikation fallen meist im November."
+            },
+            {
+              "t": "Neue Sozialversicherungswerte 2028 im Blick",
+              "d": "Der Bundesrat legt Änderungen für das Folgejahr in der Regel im Herbst fest; die Werte vor dem Jahreswechsel im Lohnsystem hinterlegen.",
+              "th": "sozialversicherungen-lohn"
+            }
+          ]
+        },
+        {
+          "h": "Dezember",
+          "items": [
+            {
+              "t": "Ferien- und Überzeitsaldi prüfen",
+              "d": "Vor Jahresende kontrollieren und Bezug oder Kompensation regeln.",
+              "th": "ueberstunden-ueberzeit"
+            },
+            {
+              "t": "Lohnausweise 2027 vorbereiten",
+              "d": "Nach der neuen Wegleitung ist bei Naturalgeschenken über CHF 600 nur noch der Mehrbetrag zu deklarieren.",
+              "th": "lohnausweis",
+              "a": "lohnausweis-2027-wegleitung-naturalgeschenke"
+            },
+            {
+              "t": "31. Dezember: Stadt Zürich, Übergangsfrist Mindestlohn endet",
+              "d": "Ab dann muss der städtische Mindestlohn umgesetzt sein.",
+              "th": "mindestloehne",
+              "a": "mindestlohn-wallis-nein-zuerich-2027"
+            },
+            {
+              "t": "31. Dezember: letzte Einzahlung in die Säule 3a",
+              "d": "Bis CHF 7'373 mit Pensionskasse; Mitarbeitende rechtzeitig daran erinnern."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Bis wann muss die AHV-Lohnbescheinigung 2026 eingereicht werden?",
+          "a": "Bis 30. Januar 2027 bei der Ausgleichskasse. Trifft sie später ein, können Verzugszinsen anfallen."
+        },
+        {
+          "q": "Bis wann können Quellensteuerpflichtige eine Neuberechnung verlangen?",
+          "a": "Bis 31. März des Folgejahres, für das Jahr 2026 also bis 31. März 2027. Die Frist kann nicht verlängert werden."
+        },
+        {
+          "q": "Wann sind die AHV-Akontobeiträge fällig?",
+          "a": "Innert 10 Tagen nach Ablauf der monatlichen oder vierteljährlichen Zahlungsperiode. Trifft die Zahlung nicht bis zum 30. Tag ein, laufen 5 % Verzugszins."
+        }
+      ],
+      "tools": [
+        "bvg",
+        "ferien"
+      ],
+      "refs": [
+        "Art. 34 AHVV",
+        "Art. 36 AHVV",
+        "Art. 88 DBG",
+        "Art. 89a DBG",
+        "Art. 329c OR"
+      ],
+      "match": {
+        "tags": [
+          "Fristen",
+          "Termine",
+          "2027",
+          "Lohnausweis",
+          "Quellensteuer",
+          "Transparenzregister"
+        ],
+        "words": [
+          "Frist 2027",
+          "Fristen 2027"
+        ]
+      },
+      "pdf": "assets/downloads/hr-radar-hr-fristenkalender-2027.pdf",
+      "stand": "2026-12-28"
     },
     {
       "slug": "mindestloehne",

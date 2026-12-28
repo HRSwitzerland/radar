@@ -146,8 +146,8 @@
        "a": "iv-integrationsreform-lohnbeitraege"
       },
       {
-       "t": "Votazione del 29 novembre 2026",
-       "d": "Tra l'altro sul finanziamento della 13a rendita AVS tramite l'IVA; l'esito può influire sulla pianificazione di salari e prezzi.",
+       "t": "Il finanziamento della 13a rendita AVS resta aperto",
+       "d": "Popolo e Cantoni hanno respinto l'aumento dell'IVA il 29 novembre 2026. Il Consiglio federale cerca una nuova soluzione e si è riservato di proporre anche contributi salariali più alti; ciò riguarda la pianificazione salariale dei prossimi anni.",
        "a": "abstimmung-ahv-mwst-29-november"
       }
      ]
@@ -167,7 +167,7 @@
      "a": "Soglia d'entrata CHF 23'040, deduzione di coordinamento CHF 26'880, importo limite superiore CHF 92'160 e tasso d'interesse minimo del 2 per cento."
     }
    ],
-   "_src": "85d8a09c2db7"
+   "_src": "c5d9b75f4159"
   },
   "mindestloehne": {
    "title": "Salari minimi 2027: Cantoni, città e che cosa devono considerare i datori di lavoro",
@@ -5270,6 +5270,217 @@
     }
    ],
    "_src": "5e310eb8ec87"
+  },
+  "hr-fristenkalender-2027": {
+   "title": "Scadenzario HR 2027: tutte le scadenze e le date importanti per HR, salari e legal",
+   "short": "Scadenzario HR 2027",
+   "seo_title": "Scadenzario HR 2027: scadenze per HR e salari",
+   "description": "Tutte le scadenze importanti del 2027 per HR, contabilità salariale e legal in Svizzera, mese per mese: dichiarazione dei salari AVS, imposta alla fonte, certificato di salario, lavoro ridotto, registro della trasparenza e nuove regole.",
+   "intro": "Le scadenze e le date che HR, salari e legal devono tenere d'occhio nel 2027, mese per mese: dalla dichiarazione dei salari AVS a gennaio, passando per le richieste relative all'imposta alla fonte a marzo, fino all'ultimo versamento nel pilastro 3a a dicembre. In più gli obblighi ricorrenti validi tutto l'anno e le nuove regole che entrano in vigore nel 2027.",
+   "sections": [
+    {
+     "h": "Come usare lo scadenzario",
+     "p": "Inserisci subito le scadenze fisse nella tua agenda e pianifica la preparazione da due a quattro settimane prima. Molte date dipendono dalla tua cassa di compensazione, dai tuoi assicuratori e dal tuo Cantone; fanno sempre stato le loro direttive. Le nuove date che si aggiungono nel corso dell'anno le trovi costantemente sotto «Cosa cambia», dove puoi anche abbonarti all'elenco delle date come calendario."
+    }
+   ],
+   "checklist": [
+    {
+     "h": "Tutto l'anno",
+     "items": [
+      {
+       "t": "Pagare puntualmente gli acconti AVS",
+       "d": "A seconda dell'accordo mensilmente o trimestralmente, entro 10 giorni dalla fine del periodo di pagamento. Se il pagamento non perviene entro il 30° giorno, decorre un interesse di mora del 5 %.",
+       "th": "sozialversicherungen-lohn"
+      },
+      {
+       "t": "Conteggiare l'imposta alla fonte",
+       "d": "Di regola mensilmente entro 30 giorni dalla fine del periodo di conteggio; periodi più lunghi solo con l'autorizzazione dell'autorità fiscale. Notificare rapidamente i nuovi collaboratori soggetti all'imposta alla fonte.",
+       "th": "quellensteuer"
+      },
+      {
+       "t": "Notificare i cambiamenti importanti della massa salariale",
+       "d": "Se la massa salariale aumenta o diminuisce in modo marcato, informare la cassa di compensazione affinché gli acconti vengano adeguati."
+      }
+     ]
+    },
+    {
+     "h": "Gennaio",
+     "items": [
+      {
+       "t": "Nuovi valori 2027 nel primo calcolo dei salari",
+       "d": "Rendite AVS/AI, soglia d'entrata LPP CHF 23'040, deduzione di coordinamento CHF 26'880, tasso d'interesse minimo LPP 2 %, pilastro 3a fino a CHF 7'373.",
+       "th": "jahreswechsel-checkliste-2027"
+      },
+      {
+       "t": "Consegnare i certificati di salario 2026",
+       "d": "Di solito a gennaio; alcuni Cantoni esigono inoltre l'invio all'amministrazione fiscale.",
+       "th": "lohnausweis"
+      },
+      {
+       "t": "30 gennaio: attestazione di salario AVS 2026",
+       "d": "La dichiarazione annua dei salari per AVS/AI/IPG, AD e assegni familiari deve pervenire alla cassa di compensazione entro il 30 gennaio; altrimenti si rischiano interessi di mora.",
+       "th": "sozialversicherungen-lohn"
+      },
+      {
+       "t": "Dichiarazione dei salari LAINF e indennità giornaliera di malattia",
+       "d": "Termine secondo il contratto d'assicurazione, per lo più fine gennaio.",
+       "th": "unfall-uvg"
+      },
+      {
+       "t": "31 gennaio: termina il lavoro ridotto con una durata di riscossione di 24 mesi",
+       "d": "Dal 1° febbraio valgono al massimo 18 mesi, a titolo temporaneo fino al 31 luglio 2027.",
+       "th": "kurzarbeit",
+       "a": "kurzarbeit-hoechstbezugsdauer-18-monate-februar-2027"
+      }
+     ]
+    },
+    {
+     "h": "Febbraio",
+     "items": [
+      {
+       "t": "1° febbraio: registro della trasparenza",
+       "d": "Termine di notifica per le altre società con revisione ordinaria.",
+       "th": "transparenzregister",
+       "a": "transparenzregister-fristen-2027"
+      },
+      {
+       "t": "28 febbraio: Vaud, telelavoro dei frontalieri francesi",
+       "d": "Termine per notificare i giorni di telelavoro 2026.",
+       "a": "grenzgaenger-homeoffice-lohndatenaustausch-2027"
+      },
+      {
+       "t": "28 febbraio: votazione popolare sui salari minimi dei CCL",
+       "d": "Tra l'altro sulla priorità dei salari minimi dei CCL di obbligatorietà generale rispetto ai salari minimi cantonali.",
+       "th": "mindestloehne",
+       "a": "gav-mindestlohn-referendum"
+      },
+      {
+       "t": "Ricordare il 31 marzo alle persone soggette all'imposta alla fonte",
+       "d": "Un breve promemoria a febbraio aiuta a far sì che le richieste di ricalcolo o di tassazione ordinaria ulteriore arrivino in tempo.",
+       "th": "quellensteuer"
+      }
+     ]
+    },
+    {
+     "h": "Marzo",
+     "items": [
+      {
+       "t": "1° marzo: registro della trasparenza",
+       "d": "Termine di notifica per le società anonime senza revisione ordinaria.",
+       "th": "transparenzregister",
+       "a": "transparenzregister-fristen-2027"
+      },
+      {
+       "t": "31 marzo: richieste relative all'imposta alla fonte per il 2026",
+       "d": "Entro tale data i collaboratori soggetti all'imposta alla fonte devono chiedere un ricalcolo o una tassazione ordinaria ulteriore; il termine non può essere prorogato.",
+       "th": "quellensteuer"
+      },
+      {
+       "t": "Pianificare le vacanze estive",
+       "d": "Raccogliere i desideri di vacanza e fissare il piano; il momento lo stabilisce il datore di lavoro, tenendo conto dei desideri dei collaboratori.",
+       "th": "ferien"
+      }
+     ]
+    },
+    {
+     "h": "Da aprile a giugno",
+     "items": [
+      {
+       "t": "1° aprile: registro della trasparenza",
+       "d": "Termine di notifica per tutte le altre società, tra cui le Sagl senza revisione ordinaria.",
+       "th": "transparenzregister",
+       "a": "transparenzregister-fristen-2027"
+      },
+      {
+       "t": "1° aprile: convenzione di settore dei media privati",
+       "d": "Salari minimi da CHF 5'300, 13a mensilità e cinque settimane di vacanza nella Svizzera tedesca e in Ticino.",
+       "a": "mindestlohn-medien-2027-branchenvereinbarung-journalisten"
+      },
+      {
+       "t": "1° giugno: pilastro 3a con un ordine dei beneficiari più flessibile",
+       "d": "Segnalare le nuove possibilità ai collaboratori che hanno domande sulla previdenza.",
+       "a": "bvv-anpassungen"
+      }
+     ]
+    },
+    {
+     "h": "Da luglio a settembre",
+     "items": [
+      {
+       "t": "1° luglio: prestazioni IPG per i genitori armonizzate",
+       "d": "Verificare i regolamenti e le informazioni sui congedi di maternità e paternità.",
+       "th": "mutterschaft-vaterschaft",
+       "a": "eo-angleichung"
+      },
+      {
+       "t": "1° luglio: assegnazione dell'indennità giornaliera di malattia per le aziende non assicurate",
+       "d": "Le aziende che al 1° gennaio 2027 erano senza assicurazione d'indennità giornaliera di malattia possono chiedere un'assegnazione.",
+       "th": "krankentaggeldversicherung",
+       "a": "krankentaggeld-2027-freizuegigkeitsabkommen-zuweisung"
+      },
+      {
+       "t": "31 luglio: termina la durata di riscossione temporanea di 18 mesi per il lavoro ridotto",
+       "d": "Il Consiglio federale deciderà nella primavera 2027 la regolamentazione successiva.",
+       "th": "kurzarbeit"
+      }
+     ]
+    },
+    {
+     "h": "Ottobre e novembre",
+     "items": [
+      {
+       "t": "Preparare la tornata salariale 2028",
+       "d": "Raccogliere budget, rincaro e salari di mercato; decisione e comunicazione avvengono per lo più a novembre."
+      },
+      {
+       "t": "Tenere d'occhio i nuovi valori delle assicurazioni sociali 2028",
+       "d": "Il Consiglio federale stabilisce di regola in autunno le modifiche per l'anno successivo; inserire i valori nel sistema salariale prima del cambio d'anno.",
+       "th": "sozialversicherungen-lohn"
+      }
+     ]
+    },
+    {
+     "h": "Dicembre",
+     "items": [
+      {
+       "t": "Verificare i saldi di vacanze e di lavoro straordinario",
+       "d": "Controllare prima della fine dell'anno e regolare la fruizione o la compensazione.",
+       "th": "ueberstunden-ueberzeit"
+      },
+      {
+       "t": "Preparare i certificati di salario 2027",
+       "d": "Secondo le nuove istruzioni, per i regali in natura superiori a CHF 600 va dichiarata solo l'eccedenza.",
+       "th": "lohnausweis",
+       "a": "lohnausweis-2027-wegleitung-naturalgeschenke"
+      },
+      {
+       "t": "31 dicembre: Città di Zurigo, termina il periodo transitorio per il salario minimo",
+       "d": "Da allora il salario minimo cittadino deve essere attuato.",
+       "th": "mindestloehne",
+       "a": "mindestlohn-wallis-nein-zuerich-2027"
+      },
+      {
+       "t": "31 dicembre: ultimo versamento nel pilastro 3a",
+       "d": "Fino a CHF 7'373 con cassa pensioni; ricordarlo per tempo ai collaboratori."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Entro quando va inoltrata l'attestazione di salario AVS 2026?",
+     "a": "Entro il 30 gennaio 2027 alla cassa di compensazione. Se arriva più tardi, possono essere dovuti interessi di mora."
+    },
+    {
+     "q": "Entro quando le persone soggette all'imposta alla fonte possono chiedere un ricalcolo?",
+     "a": "Entro il 31 marzo dell'anno successivo, quindi per il 2026 entro il 31 marzo 2027. Il termine non può essere prorogato."
+    },
+    {
+     "q": "Quando sono dovuti gli acconti AVS?",
+     "a": "Entro 10 giorni dalla fine del periodo di pagamento mensile o trimestrale. Se il pagamento non perviene entro il 30° giorno, decorre un interesse di mora del 5 %."
+    }
+   ],
+   "_src": "69611ed4eaab"
   }
  }
 }

@@ -1707,7 +1707,13 @@
   "Gewerkschaften": "Syndicats",
   "Personalverleih": "Location de services",
   "Art. 3 und 5 Mitwirkungsgesetz": "Art. 3 et 5 loi sur la participation",
-  "Schwarzarbeit": "Travail au noir"
+  "Schwarzarbeit": "Travail au noir",
+  "Dein Dankeschön: HR-Fristenkalender {n}": "Ton cadeau : calendrier des délais RH {n}",
+  "Der Fristenkalender als PDF": "Le calendrier des délais en PDF",
+  "Nach der Bestätigung erhältst du die Jahreswechsel-Checkliste {n} und den HR-Fristenkalender {n} als PDF, zum Ausdrucken und Abhaken.": "Après la confirmation, tu reçois la check-list de fin d'année {n} et le calendrier des délais RH {n} en PDF, à imprimer et cocher.",
+  "Nach der Bestätigung erhältst du den HR-Fristenkalender {n} als PDF: alle wichtigen Fristen des Jahres für HR, Lohn und Legal, zum Aufhängen und Abhaken.": "Après la confirmation, tu reçois le calendrier des délais RH {n} en PDF : tous les délais importants de l'année pour les RH, les salaires et le juridique, à afficher et cocher.",
+  "Alle wichtigen Fristen und Termine des Jahres für HR, Lohn und Legal, Monat für Monat.": "Tous les délais et échéances importants de l'année pour les RH, les salaires et le juridique, mois par mois.",
+  "Zum Ausdrucken und Abhaken im Team.": "À imprimer et cocher en équipe."
  },
  "sub": {
   "Ereignis vom ": "Événement du ",

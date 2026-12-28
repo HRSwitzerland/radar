@@ -131,6 +131,19 @@ LANG_MENU = ('<!--notr--><div class="lang-bar"><div class="wrap"><nav class="lan
              + "".join(f'<a href="{{{{LANG_{l}}}}}" hreflang="{i18n.HREFLANG[l]}" lang="{l}" aria-label="{i18n.LANG_NAMES[l]}"{" aria-current=\"true\"" if l == LANG else ""}><span class="ln-full">{i18n.LANG_NAMES[l]}</span><span class="ln-short">{l.upper()}</span></a>' for l in i18n.LANGS)
              + '</nav></div></div><!--/notr-->')
 
+# Newsletter-Dankeschön: bis Ende Februar 2027 Jahreswechsel-Checkliste und Fristenkalender, ab 1. März nur noch der Fristenkalender
+GIFT_SWITCH = "2027-03-01"
+
+
+def gift_slugs():
+    return ["hr-fristenkalender-2027"] if date.today().isoformat() >= GIFT_SWITCH else ["jahreswechsel-checkliste-2027", "hr-fristenkalender-2027"]
+
+
+def pdf_href(path):
+    """PDF in der Sprache der Seite (FR/IT/EN mit Sprachkürzel im Dateinamen)."""
+    return path.replace(".pdf", f"-{LANG}.pdf") if TR else path
+
+
 def tag_q(t):
     """Suchanker für ein Schlagwort: in der Sprachfassung übersetzt und URL-kodiert."""
     from urllib.parse import quote
@@ -1885,13 +1898,16 @@ def build_newsletter():
   <div><button class="btn red" type="submit"{disabled}>Newsletter abonnieren</button></div>
   <p class="nl-hint">Nach dem Absenden erhältst du eine E-Mail mit einem Bestätigungslink. Erst nach dem Klick darauf ist die Anmeldung aktiv.</p>
 </form>"""
+    GIFT_NOTE = ('<p class="nl-gift"><b>Dankeschön:</b> Nach der Bestätigung erhältst du den HR-Fristenkalender 2027 als PDF: alle wichtigen Fristen des Jahres für HR, Lohn und Legal, zum Aufhängen und Abhaken.</p>'
+                 if gift_slugs() == ["hr-fristenkalender-2027"] else
+                 '<p class="nl-gift"><b>Dankeschön:</b> Nach der Bestätigung erhältst du die Jahreswechsel-Checkliste 2027 und den HR-Fristenkalender 2027 als PDF, zum Ausdrucken und Abhaken.</p>')
     archive = ''  # Liste bisheriger Ausgaben auf Wunsch entfernt; Archivseiten bleiben für Links aus den Mails erreichbar
     body = f"""<div class="narrow page">
 <span class="eyebrow"><span class="pill">Newsletter</span>kostenlos, jeden Dienstag</span>
 <h1>HR-Newsletter Schweiz: Arbeitsrecht, Lohn und HR-News</h1>
 <p class="lead">Der kostenlose Newsletter für HR und Arbeitsrecht in der Schweiz: jeden Dienstagmorgen die wichtigsten Urteile, Gesetzesänderungen, Sozialversicherungswerte und HR-News der Woche. Kompakt, mit Link zu jedem Beitrag und nur aus den Rubriken, die du wählst.</p>
 {notice}
-<p class="nl-gift"><b>Dankeschön:</b> Nach der Bestätigung erhältst du die Jahreswechsel-Checkliste 2027 für HR und Legal als PDF, zum Ausdrucken und Abhaken.</p>
+{GIFT_NOTE}
 {form_html}
 {NL_INFO}
 {nl_more_links("newsletter")}
@@ -1900,7 +1916,9 @@ def build_newsletter():
 </div>"""
     write("newsletter.html", layout("Newsletter", body, 0, active="newsletter", ld=[NL_FAQ_LD], desc="Der HR Radar Newsletter: jeden Dienstag die wichtigsten News zu Arbeitsrecht, HR und Legal in der Schweiz, nur aus den Rubriken, die du wählst. Kostenlos, jederzeit abbestellbar."))
     build_arbeitsrecht_newsletter(form_html, notice)
-    GIFT = """<div class="pdf-cta"><div><b>Dein Dankeschön: Jahreswechsel-Checkliste 2027</b><p>Alles, was HR, Lohn und Legal zum Jahreswechsel erledigen müssen, zum Ausdrucken und Abhaken.</p></div><a class="btn red" href="assets/downloads/hr-radar-jahreswechsel-checkliste-2027.pdf" download>PDF herunterladen</a></div>"""
+    _gifts = {"jahreswechsel-checkliste-2027": ("Jahreswechsel-Checkliste 2027", "Alles, was HR, Lohn und Legal zum Jahreswechsel erledigen müssen, zum Ausdrucken und Abhaken."),
+              "hr-fristenkalender-2027": ("HR-Fristenkalender 2027", "Alle wichtigen Fristen und Termine des Jahres für HR, Lohn und Legal, Monat für Monat.")}
+    GIFT = "".join(f'<div class="pdf-cta"><div><b>Dein Dankeschön: {_gifts[g][0]}</b><p>{_gifts[g][1]}</p></div><a class="btn red" href="{pdf_href(f"assets/downloads/hr-radar-{g}.pdf")}" download>PDF herunterladen</a></div>' for g in gift_slugs())
     for slug, title, lead, text in (
         ("newsletter-danke", "Fast geschafft: Bitte bestätige deine Anmeldung",
          "Wir haben dir eine E-Mail mit einem Bestätigungslink geschickt.",
@@ -2199,8 +2217,10 @@ def build_themes():
                 more = f' <span class="cl-links">{" · ".join(links)}</span>' if links else ""
                 lis += f'<li><label><input type="checkbox"><span><b>{e(it["t"])}</b>{(" – " + e(it["d"])) if it.get("d") else ""}{more}</span></label></li>'
             secs += f'<h2>{e(grp["h"])}</h2><ul class="checklist">{lis}</ul>'
-        if t.get("pdf"):
-            secs = f"""<div class="pdf-cta"><div><b>Die Checkliste als PDF</b><p>Zum Ausdrucken und Abhaken im Team. Du erhältst das PDF als Dankeschön, wenn du den HR Radar Newsletter abonnierst – jeden Dienstag die wichtigsten News für HR und Legal.</p></div><a class="btn red" href="{up}newsletter.html#anmelden">Newsletter abonnieren und PDF erhalten</a></div>""" + secs
+        if t.get("pdf") and t["slug"] not in gift_slugs():
+            secs = f"""<div class="pdf-cta"><div><b>Die Checkliste als PDF</b><p>Zum Ausdrucken und Abhaken im Team.</p></div><a class="btn red" href="{up}{pdf_href(t["pdf"])}" download>PDF herunterladen</a></div>""" + secs
+        elif t.get("pdf"):
+            secs = f"""<div class="pdf-cta"><div><b>{"Der Fristenkalender als PDF" if t["slug"] == "hr-fristenkalender-2027" else "Die Checkliste als PDF"}</b><p>Zum Ausdrucken und Abhaken im Team. Du erhältst das PDF als Dankeschön, wenn du den HR Radar Newsletter abonnierst – jeden Dienstag die wichtigsten News für HR und Legal.</p></div><a class="btn red" href="{up}newsletter.html#anmelden">Newsletter abonnieren und PDF erhalten</a></div>""" + secs
         if t.get("vorlage"):
             vs = t["vorlage"]
             secs = f"""<div class="dl-box"><div><b>Leitfaden als Word und PDF</b><p>Checkliste, Ablauf mit Formulierungen, Merkblatt für die betroffene Person und Gesprächsprotokoll. Ohne Gewähr.</p></div><div class="dl-btns"><a class="btn red" href="{up}assets/downloads/vorlagen/{vs}.docx" download>Word</a><a class="btn ghost" href="{up}assets/downloads/vorlagen/{vs}.pdf" download>PDF</a></div></div><p class="theme-note" style="margin-top:-14px">Mehr dazu: <a href="{up}vorlagen/{vs}.html">Vorschau und Hinweise zum Leitfaden</a> · <a href="{up}vorlagen/kuendigung-arbeitgeber.html">Vorlage Kündigungsschreiben</a></p>""" + secs

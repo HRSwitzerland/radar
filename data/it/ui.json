@@ -1708,7 +1708,13 @@
   "Gewerkschaften": "Sindacati",
   "Personalverleih": "Fornitura di personale",
   "Art. 3 und 5 Mitwirkungsgesetz": "Art. 3 e 5 legge sulla partecipazione",
-  "Schwarzarbeit": "Lavoro nero"
+  "Schwarzarbeit": "Lavoro nero",
+  "Dein Dankeschön: HR-Fristenkalender {n}": "Il tuo regalo: scadenzario HR {n}",
+  "Der Fristenkalender als PDF": "Lo scadenzario in PDF",
+  "Nach der Bestätigung erhältst du die Jahreswechsel-Checkliste {n} und den HR-Fristenkalender {n} als PDF, zum Ausdrucken und Abhaken.": "Dopo la conferma ricevi la check-list di fine anno {n} e lo scadenzario HR {n} in PDF, da stampare e spuntare.",
+  "Nach der Bestätigung erhältst du den HR-Fristenkalender {n} als PDF: alle wichtigen Fristen des Jahres für HR, Lohn und Legal, zum Aufhängen und Abhaken.": "Dopo la conferma ricevi lo scadenzario HR {n} in PDF: tutte le scadenze importanti dell'anno per HR, salari e legal, da appendere e spuntare.",
+  "Alle wichtigen Fristen und Termine des Jahres für HR, Lohn und Legal, Monat für Monat.": "Tutte le scadenze e le date importanti dell'anno per HR, salari e legal, mese per mese.",
+  "Zum Ausdrucken und Abhaken im Team.": "Da stampare e spuntare in team."
  },
  "sub": {
   "Ereignis vom ": "Evento del ",
