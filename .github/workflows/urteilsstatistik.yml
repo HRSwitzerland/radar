@@ -1,0 +1,44 @@
+name: Urteils-Statistik Daten holen
+
+# Holt die arbeitsrechtlichen Bundesgerichtsurteile ab 2016 (entscheidsuche.ch) nach
+# data/urteilsstatistik/roh.jsonl.gz. Manuell oder monatlich am 3. um 03:37 UTC.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 3 3 * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: urteilsstatistik
+  cancel-in-progress: false
+
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Urteile holen
+        run: python scripts/urteilsstatistik_holen.py
+      - name: Speichern
+        run: |
+          rm -rf /tmp/us && cp -r data/urteilsstatistik /tmp/us
+          git config user.name "HR Radar Urteile"
+          git config user.email "HRSwitzerland@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            mkdir -p data/urteilsstatistik
+            cp /tmp/us/roh.jsonl.gz /tmp/us/roh_info.json data/urteilsstatistik/
+            if [ -z "$(git status --porcelain data/urteilsstatistik)" ]; then echo "Keine Änderung"; exit 0; fi
+            git add data/urteilsstatistik
+            git commit -q -m "Urteils-Statistik: Rohdaten aktualisiert"
+            if git push -q origin main; then exit 0; fi
+            sleep 10
+          done
+          exit 1
