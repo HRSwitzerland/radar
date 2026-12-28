@@ -17,14 +17,16 @@ concurrency:
 jobs:
   holen:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 170
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Urteile holen
+      - name: Urteile holen (Bundesgericht)
         run: python scripts/urteilsstatistik_holen.py
+      - name: Urteile holen (Kantone)
+        run: python scripts/urteilsstatistik_kantone.py
       - name: Speichern
         run: |
           rm -rf /tmp/us && cp -r data/urteilsstatistik /tmp/us
@@ -34,7 +36,7 @@ jobs:
             git fetch -q origin main
             git reset -q --hard origin/main
             mkdir -p data/urteilsstatistik
-            cp /tmp/us/roh.jsonl.gz /tmp/us/roh_info.json data/urteilsstatistik/
+            cp /tmp/us/*.gz /tmp/us/*.json data/urteilsstatistik/
             if [ -z "$(git status --porcelain data/urteilsstatistik)" ]; then echo "Keine Änderung"; exit 0; fi
             git add data/urteilsstatistik
             git commit -q -m "Urteils-Statistik: Rohdaten aktualisiert"

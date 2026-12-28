@@ -80,7 +80,7 @@ def gegenstand(t):
 
 DISP = r"(?:Demnach erkennt das Bundesgericht|Par ces motifs,? le Tribunal f[ée]d[ée]ral (?:prononce|d[ée]cide)|Per questi motivi,? il Tribunale federale (?:pronuncia|decide|dispone))\s*:?"
 SATZ_ENTSCH = re.compile(r"[^.;]{0,260}(?:Monatsl[öo]hn|Monatsgeh|Monatssal|mois de salaire|salaires? mensuels?|mensilit|salari mensili)[^.;]{0,200}", re.I)
-ART = re.compile(r"Art\.\s*(\d{3}[a-z]?)\s*(?:Abs\.\s*\d+\s*|al\.\s*\d+\s*|cpv\.\s*\d+\s*)?(?:lit\.\s*[a-z]\s*|let\.\s*[a-z]\s*)?(?:OR|CO)\b")
+ART = re.compile(r"(?i)art\.\s*(\d{3}[a-z]?)\s*(?:Abs\.\s*\d+\s*|al\.\s*\d+\s*|cpv\.\s*\d+\s*)?(?:lit\.\s*[a-z]\s*|let\.\s*[a-z]\s*)?(?:OR|CO)\b")
 
 
 def auszug(ref, s):
@@ -103,7 +103,7 @@ def auszug(ref, s):
     sach = re.sub(r"\s+", " ", t[i_geg:i_geg + 2600]) if i_geg > 0 else ""
     return {"ref": ref, "date": s.get("date", ""), "lang": s.get("language", ""), "gegenstand": geg,
             "rubrum": rubrum, "vorinstanz": vorinstanz, "dispositiv": dispositiv, "saetze": saetze,
-            "art": arts, "sachverhalt": sach, "laenge": len(t)}
+            "art": arts, "sachverhalt": sach, "laenge": len(t), "_text": t}
 
 
 def main():
@@ -136,9 +136,12 @@ def main():
         if i % 800 == 0:
             print(f"  Volltexte {i}/{len(ids)}, arbeitsrechtlich bisher {len(rows)}", flush=True)
     rows.sort(key=lambda r: (r["date"], r["ref"]))
-    with gzip.open(os.path.join(OUT, "roh.jsonl.gz"), "wt", encoding="utf-8") as f:
+    with gzip.open(os.path.join(OUT, "roh.jsonl.gz"), "wt", encoding="utf-8") as f, \
+            gzip.open(os.path.join(OUT, "texte.jsonl.gz"), "wt", encoding="utf-8") as ft:
         for r in rows:
+            t = r.pop("_text")
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
+            ft.write(json.dumps({"ref": r["ref"], "text": t}, ensure_ascii=False) + "\n")
     json.dump({"stand": date.today().isoformat(), "quelle": "entscheidsuche.ch (offene Daten des Bundesgerichts)",
                "urteile": len(rows), "abteilungen": list(ABT), "ab": START_JAHR},
               open(os.path.join(OUT, "roh_info.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

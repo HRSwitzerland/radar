@@ -1,0 +1,122 @@
+"""Holt veröffentlichte arbeitsrechtliche Urteile kantonaler Gerichte ab 2016 von entscheidsuche.ch
+für die Urteils-Statistik (zweiter Teil neben dem Bundesgericht).
+
+Läuft in .github/workflows/urteilsstatistik.yml nach dem Bundesgerichtsteil.
+Ergebnis: data/urteilsstatistik/kantone_roh.jsonl.gz, kantone_texte.jsonl.gz und kantone_info.json
+(inkl. Übersicht, welche Gerichte wie viele Treffer haben).
+"""
+import gzip, json, os, re, sys, time, urllib.request
+from datetime import date
+
+API = "https://entscheidsuche.ch/_search.php"
+OUT = os.path.join(os.path.dirname(__file__), "..", "data", "urteilsstatistik")
+UA = {"User-Agent": "HR-Radar-Urteilsstatistik (+https://hr-radar.ch)", "Content-Type": "application/json"}
+START = "2016-01-01"
+SUCHE = ('"Arbeitsvertrag" OR "Arbeitsverhältnis" OR "missbräuchliche Kündigung" OR "fristlose Kündigung" OR '
+         '"contrat de travail" OR "licenciement abusif" OR "licenciement immédiat" OR '
+         '"contratto di lavoro" OR "licenziamento abusivo" OR "licenziamento immediato"')
+KERN = re.compile(r"Arbeitsvertrag|Arbeitsverh[äa]ltnis|Arbeitgeber|Arbeitnehmer|contrat de travail|employeur|travailleur|"
+                  r"contratto di lavoro|datore di lavoro|lavoratore", re.I)
+
+
+def post(q, versuche=4):
+    for i in range(versuche):
+        try:
+            req = urllib.request.Request(API, data=json.dumps(q).encode(), headers=UA)
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return json.load(r)
+        except Exception as ex:
+            print("  Fehler:", ex, file=sys.stderr)
+            time.sleep(5 * (i + 1))
+    raise SystemExit("entscheidsuche.ch nicht erreichbar")
+
+
+def basis(von=START, bis=None):
+    rng = {"gte": von}
+    if bis:
+        rng["lt"] = bis
+    return {"bool": {"must": [{"query_string": {"query": SUCHE}}],
+                     "filter": [{"range": {"date": rng}}],
+                     "must_not": [{"prefix": {"hierarchy": "CH_"}}]}}
+
+
+def text_bereinigen(t):
+    t = re.sub(r"[ \t\u00a0]+", " ", t)
+    t = re.sub(r" *\n *", "\n", t)
+    return re.sub(r"\n{3,}", "\n\n", t).strip()
+
+
+SATZ = re.compile(r"[^.;\n]{0,300}(?:Monatsl[öo]hn|Monatsgeh|mois de salaire|salaires? mensuels?|mensilit|salari mensili|336a|337c|Entschädigung|indemnité|indennità)[^.;\n]{0,250}", re.I)
+
+
+def kuerzen(t):
+    """Kopf (Parteien, Gegenstand, Vorinstanz), alle Sätze zu Entschädigungen und Schluss (Dispositiv)."""
+    if len(t) <= 14000:
+        return t
+    mitte = " … ".join(m.group(0).strip() for m in SATZ.finditer(t[5000:-5000]))[:5000]
+    return t[:5000] + "\n[…]\n" + mitte + "\n[…]\n" + t[-5000:]
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    info = {"stand": date.today().isoformat(), "ab": START}
+    # 1) Übersicht nach Gericht (Aggregation; fällt das Proxy-Skript darauf nicht ein, zählen wir selbst)
+    try:
+        agg = post({"size": 0, "query": basis(), "aggs": {"h": {"terms": {"field": "hierarchy", "size": 400}}}})
+        info["total_hits"] = agg.get("hits", {}).get("total")
+        info["gerichte"] = {b["key"]: b["doc_count"] for b in agg.get("aggregations", {}).get("h", {}).get("buckets", [])}
+    except SystemExit:
+        info["gerichte"] = {}
+    print("Treffer gesamt:", info.get("total_hits"), "Gerichte:", len(info.get("gerichte", {})), flush=True)
+    # 2) Volltexte holen, Jahr für Jahr in Halbmonaten (Seitenlimit der Suche)
+    rows = []
+    gesehen = set()
+    j0 = int(START[:4])
+    for j in range(j0, date.today().year + 1):
+        for m in range(1, 13):
+            for von_t, bis_t in ((1, 16), (16, 0)):
+                von = date(j, m, von_t)
+                bis = date(j, m, 16) if bis_t else date(j + (m == 12), m % 12 + 1, 1)
+                if von > date.today():
+                    break
+                start = 0
+                while True:
+                    q = {"size": 100, "from": start, "query": basis(von.isoformat(), bis.isoformat()),
+                         "_source": ["reference", "date", "language", "hierarchy", "attachment.content", "title", "canton"]}
+                    hits = post(q)["hits"]["hits"]
+                    for h in hits:
+                        s = h.get("_source") or {}
+                        if h["_id"] in gesehen:
+                            continue
+                        gesehen.add(h["_id"])
+                        t = text_bereinigen((s.get("attachment") or {}).get("content", ""))
+                        if not t or not KERN.search(t[:6000]):
+                            continue
+                        ref = s.get("reference") or [""]
+                        ref = ref[0] if isinstance(ref, list) else ref
+                        hier = s.get("hierarchy") or ""
+                        hier = hier if isinstance(hier, str) else "/".join(hier) if isinstance(hier, list) else str(hier)
+                        title = s.get("title") or ""
+                        title = title.get("de") or next(iter(title.values()), "") if isinstance(title, dict) else (title[0] if isinstance(title, list) and title else str(title))
+                        rows.append({"id": h["_id"], "ref": ref, "date": s.get("date", ""), "lang": s.get("language", ""),
+                                     "hierarchy": hier, "canton": s.get("canton", ""), "title": title[:300],
+                                     "laenge": len(t), "text": kuerzen(t)})
+                    if len(hits) < 100 or start >= 9800:
+                        break
+                    start += 100
+        print(f"{j}: bisher {len(rows)} Urteile", flush=True)
+    rows.sort(key=lambda r: (r["date"], r["id"]))
+    with gzip.open(os.path.join(OUT, "kantone_texte.jsonl.gz"), "wt", encoding="utf-8") as f:
+        for r in rows:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    info["urteile"] = len(rows)
+    zaehl = {}
+    for r in rows:
+        zaehl[r["hierarchy"]] = zaehl.get(r["hierarchy"], 0) + 1
+    info["gespeichert_nach_gericht"] = dict(sorted(zaehl.items(), key=lambda x: -x[1]))
+    json.dump(info, open(os.path.join(OUT, "kantone_info.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("Fertig:", len(rows))
+
+
+if __name__ == "__main__":
+    main()
