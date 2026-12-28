@@ -66,25 +66,38 @@ def gericht(hier):
     return None
 
 
+SIGNAL = re.compile(r"(?:Demnach (?:erkennt|beschliesst|verfügt|entscheidet)[^:]{0,80}:|Es wird (?:erkannt|beschlossen|entschieden|verfügt)[^:]{0,30}:|"
+                    r"Par ces motifs|PAR CES MOTIFS|p\s?r\s?o\s?n\s?o\s?n\s?c\s?e\s*:|Per questi motivi|decide\s*:|pronuncia\s*:|://:|erkannt\s*:|beschlossen\s*:|"
+                    r"Au fond\s*:|A la forme\s*:|À la forme\s*:|Dispositiv\s*:|Entscheid\s*:)", re.I)
+VERDIKT = re.compile(r"abgewiesen|gutgeheissen|gutgeheißen|eingetreten|bestätigt|aufgehoben|rejet|admis|confirm|annul|réform|respint|accolt|irricevib|irrecevab|"
+                     r"verpflichtet|condamn|abgeschrieben|rayée|stralciat|Klage", re.I)
+
+
 def dispositiv(t):
-    """Kantonale Dispositive sind uneinheitlich; wir nehmen den Schlussteil ab dem letzten Dispositiv-Signal."""
-    tail = t[-4500:]
-    m = None
-    for m in re.finditer(r"(?:Demnach (?:erkennt|beschliesst|verfügt|entscheidet)[^:]{0,80}:|Es wird (?:erkannt|beschlossen|entschieden)\s*:|"
-                         r"Par ces motifs|PAR CES MOTIFS|prononce\s*:|Per questi motivi|decide\s*:|pronuncia\s*:|Dispositiv|Entscheid\s*:|erkannt\s*:|"
-                         r"Au fond\s*:|A la forme\s*:|À la forme\s*:)", tail):
-        pass
-    return re.sub(r"\s+", " ", tail[m.start():] if m else tail[-1500:])
+    """Kantonale Dispositive sind uneinheitlich: letztes Dispositiv-Signal, auf das ein Entscheid folgt."""
+    tail = t[-9000:]
+    best = None
+    for m in SIGNAL.finditer(tail):
+        if VERDIKT.search(tail[m.end():m.end() + 700]):
+            best = m
+    if best is None:
+        ms = list(SIGNAL.finditer(tail))
+        best = ms[-1] if ms else None
+    return re.sub(r"\s+", " ", tail[best.end():] if best else tail[-1500:])
 
 
 def ergebnis(d):
-    x = d[:1500].lower()
+    x = re.sub(r"\b([A-Za-z]{1,3})\.?_{2,}", r"\1", d[:1500]).lower()
     if re.search(r"abgeschrieben|rayée? du rôle|stralciat|gegenstandslos|sans objet|privo d'oggetto|retrait de l'appel|rückzug", x[:400]):
         return "abgeschrieben"
     teil = re.search(r"teilweise gutgeheissen|teilweise gutgeheißen|partiellement admis|parzialmente accolt|admet partiellement|l'admet partiellement|réforme partiellement|in parte", x)
-    gut = re.search(r"(?:berufung|beschwerde|appel|recours|appello|ricorso)[^.]{0,80}(?:gutgeheissen|gutgeheißen|admis|accolt)|(?:admet|accoglie) l[ae'] ?(?:appel|recours|appello|ricorso)|\bannule\b|\bréforme\b|l'admet|les admet|renvoie la cause|zurückgewiesen|aufgehoben|annullat|riformat", x)
-    ab = re.search(r"(?:berufung|beschwerde|appel|recours|appello|ricorso)[^.]{0,80}(?:abgewiesen|rejet|respint)|rejette l'appel|rejette le recours|\b(?:le|la|les) rejette\b|rejette ledit|rejette (?:cet|ces) |\bconfirme\b|bestätigt|confermat|respinge", x)
-    nicht = re.search(r"nicht eingetreten|irrecevable|inammissibil|n'entre pas en matière", x)
+    gut = re.search(r"(?:berufung|beschwerde|appel|recours|appello|ricorso|reclamo)[^.]{0,100}(?:gutgeheissen|gutgeheißen|admis|accolt)|(?:admet|accoglie) l[ae'] ?(?:appel|recours|appello|ricorso|reclamo)|\bannule\b|\bréforme\b|l'admet|les admet|renvoie la cause|zurückgewiesen|aufgehoben|annullat|riformat", x)
+    ab = re.search(r"(?:berufung|beschwerde|appel|recours|appello|ricorso|reclamo)[^.]{0,100}(?:abgewiesen|rejet|respint)|rejette l'appel|rejette le recours|\b(?:le|la|les) rejette\b|rejette ledit|rejette (?:cet|ces) |\bconfirme\b|bestätigt|confermat|respinge", x)
+    x = re.sub(r"soweit (?:darauf )?(?:einzutreten ist|eingetreten werden kann)|dans la mesure (?:où il est |de sa )?recevab\w*|nella misura in cui è ammissibile", "", x)
+    nicht = re.search(r"nicht eingetreten|irrecevable|inammissibil|irricevibil|n'entre pas en matière", x)
+    erste = not (gut or ab or teil) and not re.search(r"berufung|beschwerde|appel|recours|appello|ricorso|reclamo|rekurs", x[:700]) and re.search(r"klage wird|demande|conclusions|petizione|azione", x[:700])
+    if erste:
+        return "erste_instanz"
     if teil or (gut and ab):
         return "teilweise"
     if gut:
@@ -99,13 +112,20 @@ def ergebnis(d):
 def berufung_von(t):
     """Wer hat das Rechtsmittel ergriffen (Arbeitnehmer/in oder Arbeitgeber/in)?"""
     kopf = re.sub(r"\s+", " ", t[:5000])
-    w_ag = r"(?:employeu\w*|Arbeitgeber\w*|datore|datrice|défenderesse|Beklagte\w*|convenut\w*|société|SA\b|Sàrl|AG\b|GmbH|Sagl)"
-    w_an = r"(?:employée?|travailleu\w*|Arbeitnehmer\w*|lavorat\w*|dipendente|demandeu\w*|Kläger\w*|attor\w*|attrice)"
+    w_ag = r"\b(?:employeu\w*|Arbeitgeber\w*|datore|datrice|défenderesse|Beklagte\w*|convenut\w*|société|SA\b|Sàrl|AG\b|GmbH|Sagl)"
+    w_an = r"\b(?:employée?|travailleu\w*|Arbeitnehmer\w*|lavorat\w*|dipendente|demandeu\w*|Kläger\w*|attor\w*|attrice)"
     rolle = r"(?:appelante?|Berufungskläger\w*|appellante|recourante?|Beschwerdeführer\w*|ricorrente)"
+    v = re.search(r"(?:appel|recours) interjeté par [^,]{0,70},(?: à [^,]{0,50},)? (demand|défend)", kopf)
+    if v:
+        return "AN" if v.group(1) == "demand" else "AG"
     m = re.search(rolle, kopf)
     if not m:
         return None
-    fenster = kopf[max(0, m.start() - 260):m.end() + 60]
+    fenster = kopf[max(0, m.start() - 260):m.start()]
+    cut = list(re.finditer(r"\bgegen\b|\bcontre\b|d'avec|\bcontro\b|\bin Sachen\b|\bParteien\b|\bEntre\b|\bEn la cause\b|\bnella causa\b|Gerichtsschreiber\w*|greffi\w+", fenster))
+    if cut:
+        fenster = fenster[cut[-1].end():]
+    fenster += kopf[m.start():m.end()]
     ag = re.search(w_ag, fenster)
     an = re.search(w_an, fenster)
     # Bezeichnung «(ci-après: l'employée)» o.ä. nahe beim Rollenwort gewinnt
@@ -113,8 +133,13 @@ def berufung_von(t):
         return "AG"
     if an and not ag:
         return "AN"
+    if not ag and not an:
+        f2 = fenster
+        if re.search(r"\b(?:Monsieur|Madame|Herr|Frau|Signora?)\b", f2):
+            return "AN"
+        return None
     if ag and an:
-        return "AG" if abs(ag.start() - (m.start() - max(0, m.start() - 260))) < abs(an.start() - (m.start() - max(0, m.start() - 260))) else "AN"
+        return "AG" if ag.start() > an.start() else "AN"
     return None
 
 
@@ -147,6 +172,10 @@ def main():
             raus["kein_arbeitsrecht"] += 1
             continue
         arbeitsgericht = re.search(r"prud.?hom|Arbeitsgericht|Pretura|arbeitsrechtliche Forderung|Forderung aus Arbeitsvertrag", kopf, re.I)
+        zivil = arbeitsgericht or re.search(r"courd.appelcivile|chambredesprud|zivilkammer|cameracivile|chambrecivile", re.sub(r"[\s’]", "", kopf).lower().replace("'", "'"))
+        if not zivil and len(re.findall(r"\bStPO\b|\bCPP\b|Beschuldigt|imputat[oa]|Staatsanwaltschaft|Ministère public|Ministero pubblico", t)) >= 3:
+            raus["strafrecht"] += 1
+            continue
         if not arbeitsgericht and len(OEFFENTLICH.findall(t)) >= 2:
             raus["oeffentlich"] += 1
             continue
@@ -175,7 +204,7 @@ def main():
             raus["vom_bger_geaendert"] += 1
             continue
         fb = "337c" if "fristlos" in th else "336a" if ("missbraeuchlich" in th or "sperrfrist" in th) else "glg" if "gleichstellung" in th else None
-        bst, _ = ENT.bestes(t, fb) if (fb or arts.get("336a") or arts.get("337c")) else (None, [])
+        bst, _ = ENT.bestes(t, fb, kantonal=True) if (fb or arts.get("336a") or arts.get("337c")) else (None, [])
         rec = {"id": r["id"], "ref": r["ref"], "date": r["date"][:10], "lang": r["lang"], "gericht": g, "kanton": kt,
                "ergebnis": e, "berufung_von": berufung_von(t), "themen": th, "bger": bref, "bger_status": bstatus,
                "entsch": {"art": bst["art"], "mt": bst["v"], "quelle": "auto"} if bst else None,

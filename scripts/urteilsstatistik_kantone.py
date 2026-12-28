@@ -77,9 +77,14 @@ def volltexte(rows):
     ids = list(by)
     for i in range(0, len(ids), 40):
         chunk = ids[i:i + 40]
-        hits = post({"size": 40, "query": {"ids": {"values": chunk}}, "_source": ["attachment.content"]})["hits"]["hits"]
+        hits = post({"size": 40, "query": {"ids": {"values": chunk}}})["hits"]["hits"]
         for h in hits:
-            t = text_bereinigen(((h.get("_source") or {}).get("attachment") or {}).get("content", ""))
+            src = h.get("_source") or {}
+            att = src.get("attachment") or {}
+            t = text_bereinigen(att.get("content", ""))
+            meta = {k: v for k, v in src.items() if k not in ("attachment", "abstract", "title") and isinstance(v, (str, int, list)) and len(str(v)) < 400}
+            meta.update({"att_" + k: v for k, v in att.items() if k != "content" and isinstance(v, (str, int)) and len(str(v)) < 400})
+            by[h["_id"]]["meta"] = meta
             if t:
                 by[h["_id"]]["laenge"] = len(t)
                 by[h["_id"]]["text"] = t if len(t) <= 90000 else t[:30000] + "\n[…]\n" + t[-60000:]

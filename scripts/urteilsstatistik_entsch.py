@@ -11,8 +11,8 @@ NUM = r"(\d(?:[.,]\d{1,2})?|" + "|".join(sorted(WORT, key=len, reverse=True)).re
 MON = re.compile(r"(?<![\w])" + NUM + r"(\s+et\s+demi|\s+e\s+mezzo)?\s*(?:mois(?:\s+(?:de|du)\s+(?:son\s+|leur\s+)?salaire)?|Monatsl[öo]hne?n?|Monatsgeh[äa]lt(?:er|ern)?|Monatssal[äa]r(?:e|en)?|mensilit[àa]|salari\s+mensili|mesi\s+di\s+salario)", re.I)
 KW = re.compile(r"336a|337c|art\.\s*5\s*(?:al\.|Abs\.|cpv\.)?\s*\d?\s*(?:LEg|GlG|LPar)|Entschädigung|indemnit|indennit|pénalité|Pönale|Strafzahlung", re.I)
 VERWEIS = re.compile(r"arrêts? \d|\barrêt [A-Z0-9]|sentenz|Urteile? \d|Urteil [0-9]|\bBGE\b|\bATF\b|casuistique|précédent|Kasuistik|jurisprudence|Rechtsprechung|giurisprudenza|témoin|Zeug(?:e|in)|testimon|plus d'un mois|mehr als (?:einen|ein) Monat|le plus souvent|in der Regel|d'ordinaire", re.I)
-GESETZ = re.compile(r"au maximum|ne peut (?:toutefois )?(?:pas )?(?:dépasser|excéder)|sans (?:toutefois )?(?:dépasser|excéder)|n'excéd|au plus\b|maximum (?:de|légal)|nicht übersteigen|höchstens|maximal|bis zu sechs|bis maximal|non può (?:superare|eccedere)|al massimo|fino a sei|pouvant atteindre|jusqu'à six|plafon", re.I)
-ANTRAG = re.compile(r"tendant|de l'avis de|revêtirait|ouvrirait|\bserait\b|wäre\b|würde|sarebbe|\\w+rebbe\\b|pourrait|könnte|potrebbe|conclu(?:ait|ant|t|ent|aient|sions)|réclam|requiert|requis|requérai|demandai|a demandé|demande que|demandant|prétend|soutient|fait valoir|estime|selon (?:elle|lui|la recourante|le recourant)|devrait|aurait dû|reproche|critique|sollicit|verlangt|beantragt|zuzusprechen|geltend|fordert|rügt|macht .{0,40} geltend|chiesto|chiede|domand|postul|pretend|sostiene|propos|offert|offr", re.I)
+GESETZ = re.compile(r"au maximum|überschreiten|nicht übersteig|ne peut (?:toutefois )?(?:pas )?(?:dépasser|excéder)|sans (?:toutefois )?(?:dépasser|excéder)|n'excéd|au plus\b|maximum (?:de|légal)|nicht übersteigen|höchstens|maximal|bis zu sechs|bis maximal|non può (?:superare|eccedere)|al massimo|fino a sei|pouvant atteindre|jusqu'à six|plafon", re.I)
+ANTRAG = re.compile(r"acte déposé|a assigné|ouvert action|saisi le Tribunal|a introduit|Klage (?:ein|erhob)|erhob .{0,40}Klage|reichte .{0,60}Klage|rivendicat|reclamat|chiest[oa]|convenuto in giudizio|petizione|Klagebegehren|Rechtsbegehren|Berufungsanträge|tendant|de l'avis de|revêtirait|ouvrirait|\bserait\b|wäre\b|würde|sarebbe|\\w+rebbe\\b|pourrait|könnte|potrebbe|conclu(?:ait|ant|t|ent|aient|sions)|réclam|requiert|requis|requérai|demandai|a demandé|demande que|demandant|prétend|soutient|fait valoir|estime|selon (?:elle|lui|la recourante|le recourant)|devrait|aurait dû|reproche|critique|sollicit|verlangt|beantragt|zuzusprechen|geltend|fordert|rügt|macht .{0,40} geltend|chiesto|chiede|domand|postul|pretend|sostiene|propos|offert|offr", re.I)
 POS = re.compile(r"correspond|équival|représent|abouti|entsprechend|corrispondent|calcul|portant|allou|fix(?:é|e|ant|ait|er)|arrêt[ée]|confirm|accord|octroy|condamn|retenu|réduit|ramen|port[ée] (?:l'indemnité|à)|astreint|due?\b|justifi|approprié|équitable|zugesprochen|festgesetzt|festgelegt|bestätigt|verpflichtet|herabgesetzt|reduziert|angemessen|sprach|gewährt|bemessen|riconosc|fissat|concess|accordat|confermat|condannat|ridott|stabilit|attribuit", re.I)
 PERSON = re.compile(r"\b(?:par année|pro Dienstjahr|pro Jahr|per anno|concurrence|Konkurrenz|concorrenza|peine conventionnelle|Konventionalstrafe|pena convenzionale|Gesamtarbeitsvertrag|CCT|CCL|GAV|indemnité de départ|Abgangsentschädigung|severance|Ferien|vacances|vacanze|délai de congé|Kündigungsfrist|337c al\. 1|337c Abs\. 1|al\. 1 CO\)|art\. 49|Genugtuung|tort moral|torto morale)", re.I)
 
@@ -49,8 +49,20 @@ def art_aus(s, fallback=None):
     return fallback
 
 
-def kandidaten(text, fallback_art=None):
+RECHT = re.compile(r"\bEN DROIT\b|\bE N D R O I T\b|Considérant en droit|considérant en droit|\bEn droit\s*:|\bErwägungen\s*:?|\bErwägung(?:en)?\b\s+\d|Das Obergericht zieht in Erwägung|in Erwägung, dass|Considerando in diritto|in diritto\s*:|\bDiritto\b")
+NAH = re.compile(r"Entschädigung|indemnit|indennit|Pönale|Strafzahlung|pénalité|337c (?:al\.|Abs\.|cpv\.) 3|336a|LEg|GlG|LPar", re.I)
+
+
+GERICHT_SUBJ = re.compile(r"\b(?:Tribunal|tribunal|premiers? juges?|première juge|Cour|cour cantonale|Arbeitsgericht|Vorinstanz|Erstinstanz|Pretor[ae]?|Pretura|Zivilgericht|Bezirksgericht|Einzelgericht|Einzelrichter\w*|Gericht|giudice|Giudice)\b")
+
+
+def kandidaten(text, fallback_art=None, kantonal=False):
     out = []
+    grenze = 0
+    if kantonal:
+        m0 = RECHT.search(text)
+        if m0 and m0.start() < len(text) * 0.85:
+            grenze = len(saetze(text[:m0.start()]))
     ss = saetze(text)
     n = len(ss)
     for i, s in enumerate(ss):
@@ -64,10 +76,16 @@ def kandidaten(text, fallback_art=None):
         if PERSON.search(s) and not re.search(r"336a|337c al\. 3|337c Abs\. 3|LEg|GlG", s):
             continue
         gesetz = bool(GESETZ.search(s)) and not re.search(r"soit le maximum|au maximum légal|fixée au maximum|d\.h\. das Maximum|also das Maximum|ossia il massimo", s, re.I)
+        if i < grenze and not GERICHT_SUBJ.search(s):
+            continue  # Sachverhalt: nur Feststellungen von Gerichten, keine Parteistandpunkte
         antrag = bool(ANTRAG.search(re.sub(r"pouv\w+ (?:en outre |encore |donc |ainsi )?prétendre|peut prétendre|pouvait réclamer|a droit|avait droit|Anspruch hat|hatte Anspruch|ha diritto|aveva diritto", "", s)))
         pos = bool(POS.search(s))
+        if len(ms) > 1:  # mehrere Monatsangaben: die dem Entschädigungs-Stichwort nächste nehmen
+            kws = [k.start() for k in NAH.finditer(s)]
+            if kws:
+                ms = [min(ms, key=lambda mm: min(abs(mm.start() - k) for k in kws))]
         for m in ms:
-            v = zahl(m.group(1), bool(m.group(2)))
+            v = zahl(m.group(1), bool(m.group(2)) or bool(re.match(r"\s*(?:de salaire\s*)?et demi|\s*e mezzo", s[m.end():m.end() + 20])))
             if v is None or not (0 < v <= 6):
                 continue
             if gesetz and v == 6:
@@ -83,9 +101,9 @@ def kandidaten(text, fallback_art=None):
     return out
 
 
-def bestes(text, fallback_art=None):
+def bestes(text, fallback_art=None, kantonal=False):
     """Letzte Feststellung eines Gerichts (nicht Antrag, nicht Gesetzeszitat)."""
-    k = kandidaten(text, fallback_art)
+    k = kandidaten(text, fallback_art, kantonal)
     gut = [x for x in k if x["pos"] and not x["antrag"] and x["art"]]
     if not gut:
         return None, k
