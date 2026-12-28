@@ -1,7 +1,9 @@
 name: Urteils-Statistik Daten holen
 
 # Holt die arbeitsrechtlichen Bundesgerichtsurteile ab 2016 (entscheidsuche.ch) nach
-# data/urteilsstatistik/ und separat die kantonalen Urteile. Manuell oder monatlich am 3. um 03:37 UTC.
+# data/urteilsstatistik/ und separat die kantonalen Urteile, wertet sie aus (urteile.json, kantone.json).
+# Die Seiten urteile/statistik.html und rechner/entschaedigung.html entstehen beim nächsten build.py.
+# Manuell oder monatlich am 3. um 03:37 UTC.
 on:
   workflow_dispatch:
     inputs:
@@ -36,6 +38,10 @@ jobs:
           elif [ "$TEIL" = "kantone_voll" ]; then VOLL_AUS_BESTAND=1 python scripts/urteilsstatistik_kantone.py;
           elif [ "$TEIL" = "kantone" ]; then python scripts/urteilsstatistik_kantone.py;
           else python scripts/urteilsstatistik_holen.py && python scripts/urteilsstatistik_kantone.py; fi
+      - name: Auswerten
+        run: |
+          python scripts/urteilsstatistik_auswerten.py
+          python scripts/urteilsstatistik_kantone_auswerten.py
       - name: Speichern
         run: |
           rm -rf /tmp/us && cp -r data/urteilsstatistik /tmp/us
@@ -45,7 +51,7 @@ jobs:
             git fetch -q origin main
             git reset -q --hard origin/main
             mkdir -p data/urteilsstatistik
-            cp /tmp/us/*.gz /tmp/us/*_info.json data/urteilsstatistik/ 2>/dev/null || true
+            cp /tmp/us/*.gz /tmp/us/*.json data/urteilsstatistik/ 2>/dev/null || true
             if [ -z "$(git status --porcelain data/urteilsstatistik)" ]; then echo "Keine Änderung"; exit 0; fi
             git add data/urteilsstatistik
             git commit -q -m "Urteils-Statistik: Rohdaten aktualisiert"

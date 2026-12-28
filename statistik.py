@@ -1,0 +1,486 @@
+"""Urteils-Statistik Arbeitsrecht (urteile/statistik.html) und Entschädigungs-Schätzer (rechner/entschaedigung.html).
+
+Daten: data/urteilsstatistik/urteile.json (Bundesgericht) und kantone.json (kantonale Rechtsmittelinstanzen),
+erzeugt von scripts/urteilsstatistik_auswerten.py und scripts/urteilsstatistik_kantone_auswerten.py.
+Wird von build.py importiert: statistik.build(B).
+"""
+import csv, io, json, os, statistics as st
+from collections import Counter, defaultdict
+
+DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "urteilsstatistik")
+
+THEMEN_DE = {"fristlos": "Fristlose Kündigung", "missbraeuchlich": "Missbräuchliche Kündigung", "sperrfrist": "Kündigung zur Unzeit (Sperrfrist)",
+             "ueberstunden": "Überstunden und Überzeit", "konkurrenzverbot": "Konkurrenzverbot", "zeugnis": "Arbeitszeugnis",
+             "bonus": "Bonus, Gratifikation, Provision", "lohn": "Lohnforderungen", "lohnfortzahlung": "Lohnfortzahlung bei Krankheit",
+             "ferien": "Ferien und Ferienlohn", "persoenlichkeit": "Persönlichkeitsschutz, Mobbing", "gleichstellung": "Gleichstellung, Diskriminierung",
+             "massenentlassung": "Massenentlassung", "gav": "Gesamtarbeitsvertrag"}
+ART_DE = {"336a": "Missbräuchliche Kündigung (Art. 336a OR)", "337c": "Ungerechtfertigte fristlose Kündigung (Art. 337c Abs. 3 OR)",
+          "glg": "Diskriminierende Kündigung (Art. 5 GlG)"}
+KANTON_NAME = {"ZH": "Zürich", "BE": "Bern", "LU": "Luzern", "UR": "Uri", "SZ": "Schwyz", "OW": "Obwalden", "NW": "Nidwalden", "GL": "Glarus",
+               "ZG": "Zug", "FR": "Freiburg", "SO": "Solothurn", "BS": "Basel-Stadt", "BL": "Basel-Landschaft", "SH": "Schaffhausen",
+               "AR": "Appenzell Ausserrhoden", "AI": "Appenzell Innerrhoden", "SG": "St. Gallen", "GR": "Graubünden", "AG": "Aargau",
+               "TG": "Thurgau", "TI": "Tessin", "VD": "Waadt", "VS": "Wallis", "NE": "Neuenburg", "GE": "Genf", "JU": "Jura"}
+FAKTOR_DE = {"rache": "Rachekündigung (nach Geltendmachung von Ansprüchen)", "krankheit": "Krankheit oder Arbeitsunfähigkeit im Spiel",
+             "schwanger": "Schwangerschaft oder Mutterschaft", "gewerkschaft": "Gewerkschaft oder Personalvertretung",
+             "persoenlichkeit": "Persönlichkeitsverletzung, Mobbing, demütigende Art", "verdacht": "Unbewiesener Verdacht oder Vorwurf",
+             "anhoerung": "Ohne Anhörung oder Verwarnung, brüsk", "mitverschulden": "Mitverschulden der gekündigten Person"}
+
+
+def load():
+    def j(n):
+        p = os.path.join(DIR, n)
+        return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {"urteile": []}
+    return j("urteile.json"), j("kantone.json")
+
+
+def pct(a, b):
+    return round(100 * a / b) if b else 0
+
+
+def erfolg(L, key="ergebnis"):
+    n = len(L)
+    w = sum(1 for u in L if u[key] in ("gutgeheissen", "teilweise"))
+    return n, w, (100 * w / n if n else 0)
+
+
+def median(v):
+    return st.median(v) if v else None
+
+
+def q(v, p):
+    if not v:
+        return None
+    s = sorted(v)
+    k = (len(s) - 1) * p
+    f = int(k)
+    c = min(f + 1, len(s) - 1)
+    return s[f] + (s[c] - s[f]) * (k - f)
+
+
+def fmt(x, d=1):
+    if x is None:
+        return "–"
+    s = f"{x:.{d}f}".rstrip("0").rstrip(".") if d else f"{round(x)}"
+    return s.replace(".", ",")
+
+
+def chf(x):
+    return f"{int(round(x)):,}".replace(",", "’")
+
+
+# ---------- Diagramm-Bausteine (HTML/CSS, direkt beschriftet, mit Tabelle als Alternative) ----------
+def bars(rows, unit=" %", maxv=None, cls="", note=""):
+    """rows: (label, value, detail) – einfache waagrechte Balken in einer Farbe."""
+    maxv = maxv or max([r[1] for r in rows] + [1])
+    h = "".join(f'<div class="us-row" title="{lab}: {fmt(v)}{unit}{(" · " + det) if det else ""}"><span class="us-lab">{lab}</span>'
+                f'<span class="us-track"><span class="us-bar" style="width:{max(0.6, 100 * v / maxv):.1f}%"></span></span>'
+                f'<span class="us-val">{fmt(v)}{unit}{f"<small>{det}</small>" if det else ""}</span></div>' for lab, v, det in rows)
+    return f'<div class="us-bars {cls}">{h}</div>' + (f'<p class="us-note">{note}</p>' if note else "")
+
+
+def pair_bars(rows, maxv=100):
+    """rows: (label, an_value, an_n, ag_value, ag_n) – Arbeitnehmende vs. Arbeitgebende."""
+    h = ""
+    for lab, a, an, g, gn in rows:
+        def one(cls, v, n, who):
+            if v is None:
+                return f'<span class="us-pr {cls}"><span class="us-who">{who}</span><span class="us-track"></span><span class="us-val">–</span></span>'
+            return (f'<span class="us-pr {cls}"><span class="us-who">{who}</span>'
+                    f'<span class="us-track"><span class="us-bar" style="width:{max(0.8, 100 * v / maxv):.1f}%"></span></span>'
+                    f'<span class="us-val">{fmt(v, 0)} %<small> · n = {n}</small></span></span>')
+        h += f'<div class="us-pair"><span class="us-plab">{lab}</span>{one("an", a, an, "Arbeitnehmende")}{one("ag", g, gn, "Arbeitgebende")}</div>'
+    return f'<div class="us-pairs">{h}</div>'
+
+
+def histo(values, bins, labels):
+    cnt = [0] * len(labels)
+    for v in values:
+        for i, (lo, hi) in enumerate(bins):
+            if lo < v <= hi or (i == 0 and v == lo):
+                cnt[i] += 1
+                break
+    mx = max(cnt + [1])
+    cols = "".join(f'<div class="us-col" title="{lab} Monatslöhne: {c} Urteile"><span class="us-cval">{c}</span>'
+                   f'<span class="us-cbar" style="height:{max(2, 100 * c / mx):.0f}%"></span><span class="us-clab">{lab}</span></div>'
+                   for lab, c in zip(labels, cnt))
+    return f'<div class="us-histo">{cols}</div>', cnt
+
+
+def table(head, rows, cls="us-table"):
+    th = "".join(f"<th scope=\"col\">{h}</th>" for h in head)
+    tr = "".join("<tr>" + "".join((f'<th scope="row">{c}</th>' if i == 0 else f"<td>{c}</td>") for i, c in enumerate(r)) + "</tr>" for r in rows)
+    return f'<div class="us-tablewrap"><table class="{cls}"><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div>'
+
+
+def details_table(summary, head, rows):
+    return f'<details class="us-details"><summary>{summary}</summary>{table(head, rows)}</details>'
+
+
+# ---------- Auswertung ----------
+def auswerten():
+    bj, kj = load()
+    B = [u for u in bj["urteile"] if u["ergebnis"] != "unklar"]
+    K = kj["urteile"]
+    sub = [u for u in B if not u.get("verfahren") and u["ergebnis"] in ("abgewiesen", "gutgeheissen", "teilweise", "nicht_eingetreten")]
+    R = {"stand": bj.get("stand"), "n_bger": len(B), "n_kant": len(K), "n_sub": len(sub)}
+    R["jahre"] = (min(u["date"][:4] for u in B), max(u["date"][:4] for u in B)) if B else ("", "")
+    R["erfolg"] = erfolg(sub)
+    R["rolle"] = {k: erfolg([u for u in sub if u.get("beschwerde_von") == k]) for k in ("AN", "AG")}
+    oc = Counter(u["ergebnis"] for u in B)
+    R["ausgang"] = oc
+    th = defaultdict(list)
+    for u in sub:
+        for t in u["themen"]:
+            th[t].append(u)
+    R["themen"] = []
+    for t, L in sorted(th.items(), key=lambda x: -len(x[1])):
+        an = [u for u in L if u.get("beschwerde_von") == "AN"]
+        ag = [u for u in L if u.get("beschwerde_von") == "AG"]
+        R["themen"].append((t, erfolg(L), erfolg(an), erfolg(ag)))
+    yr = defaultdict(list)
+    for u in B:
+        yr[u["date"][:4]].append(u)
+    R["jahr"] = [(y, len(L), erfolg([u for u in L if u in sub])) for y, L in sorted(yr.items())]
+    dauer = [u["dauer_monate"] for u in B if u.get("dauer_monate")]
+    kosten = [u["kosten"] for u in B if u.get("kosten")]
+    R["dauer"] = dauer
+    R["kosten"] = kosten
+    R["kosten_sub"] = [u["kosten"] for u in sub if u.get("kosten")]
+    kt = defaultdict(list)
+    for u in sub:
+        if u.get("kanton"):
+            kt[u["kanton"]].append(u)
+    R["bger_kanton"] = sorted(((k, erfolg(L)) for k, L in kt.items()), key=lambda x: -x[1][0])
+    # Entschädigungen: BGer (bestätigt/festgesetzt) + kantonal rechtskräftig bzw. vom BGer bestätigt
+    E = []
+    for u in B:
+        e = u.get("entsch")
+        if e and e.get("mt") is not None and u["ergebnis"] in ("abgewiesen", "nicht_eingetreten", "kreuz", "teilweise", "gutgeheissen"):
+            E.append({"q": "BGer", "ref": u["ref"], "date": u["date"], "art": e["art"], "mt": e["mt"], "kt": u.get("kanton"),
+                      "m": u.get("merkmale") or {}, "lang": u["lang"]})
+    bger_refs = {x["ref"] for x in E}
+    for u in K:
+        e = u.get("entsch")
+        if not e or e.get("mt") is None:
+            continue
+        if u.get("bger") and u["bger"] in bger_refs:
+            continue  # derselbe Fall ist schon über das Bundesgericht drin
+        E.append({"q": u["gericht"], "ref": u["ref"], "id": u["id"], "url": u.get("url"), "date": u["date"], "art": e["art"], "mt": e["mt"], "kt": u["kanton"],
+                  "m": u.get("merkmale") or {}, "lang": u["lang"], "bger": u.get("bger_status")})
+    R["entsch"] = E
+    # kantonale Rechtsmittel
+    kg = defaultdict(list)
+    for u in K:
+        kg[u["gericht"]].append(u)
+    R["kant_gericht"] = sorted(kg.items(), key=lambda x: -len(x[1]))
+    R["kant_erfolg"] = erfolg([u for u in K if u["ergebnis"] in ("abgewiesen", "gutgeheissen", "teilweise")])
+    R["kant_rolle"] = {k: erfolg([u for u in K if u.get("berufung_von") == k and u["ergebnis"] in ("abgewiesen", "gutgeheissen", "teilweise")]) for k in ("AN", "AG")}
+    R["kant_bestaetigt"] = sum(1 for u in K if u.get("bger_status") == "bestaetigt")
+    R["kant_ausgeschlossen"] = kj.get("ausgeschlossen", {})
+    R["kant_themen"] = Counter(t for u in K for t in u["themen"])
+    return R, B, K
+
+
+def bger_link(ref):
+    import urteile
+    return urteile.bger_url(ref)
+
+
+def kant_link(u):
+    return u.get("url") or "https://entscheidsuche.ch/"
+
+
+# ---------- Seite: Urteils-Statistik ----------
+def build_page(B_, R, BG, K):
+    e, up = B_.e, "../"
+    n_s, w_s, p_s = R["erfolg"]
+    an, ag = R["rolle"]["AN"], R["rolle"]["AG"]
+    E = R["entsch"]
+    e336 = [x["mt"] for x in E if x["art"] == "336a" and x["mt"] > 0]
+    e337 = [x["mt"] for x in E if x["art"] == "337c" and x["mt"] > 0]
+    eglg = [x["mt"] for x in E if x["art"] == "glg" and x["mt"] > 0]
+    dauer, kosten = R["dauer"], R["kosten_sub"]
+    j0, j1 = R["jahre"]
+    ntot = f"{R['n_bger'] + R['n_kant']:,}".replace(",", "’")
+    kpis = f"""<div class="us-kpis">
+  <div class="us-kpi"><b>{ntot}</b><span>Urteile ausgewertet</span><small>{R['n_bger']} vom Bundesgericht, {R['n_kant']} von kantonalen Gerichten</small></div>
+  <div class="us-kpi"><b>{fmt(p_s, 0)} %</b><span>der Beschwerden ans Bundesgericht erfolgreich</span><small>ganz oder teilweise, bei {n_s} Entscheiden in der Sache</small></div>
+  <div class="us-kpi"><b>{fmt(median(e336))}</b><span>Monatslöhne bei missbräuchlicher Kündigung</span><small>Median der Entschädigung aus {len(e336)} Urteilen</small></div>
+  <div class="us-kpi"><b>{fmt(median(e337))}</b><span>Monatslöhne bei ungerechtfertigter fristloser Kündigung</span><small>Median der Entschädigung aus {len(e337)} Urteilen</small></div>
+  <div class="us-kpi"><b>{fmt(median(dauer), 0)}</b><span>Monate dauert das Verfahren vor Bundesgericht</span><small>Median; die Hälfte der Fälle zwischen {fmt(q(dauer, .25), 0)} und {fmt(q(dauer, .75), 0)} Monaten</small></div>
+  <div class="us-kpi"><b>{chf(median(kosten))}</b><span>Franken Gerichtskosten am Bundesgericht</span><small>Median bei Entscheiden in der Sache, ohne Anwaltskosten</small></div>
+</div>"""
+    # Ausgang
+    oc = R["ausgang"]
+    tot = sum(oc.values())
+    AUS = [("abgewiesen", "Abgewiesen"), ("nicht_eingetreten", "Nicht eingetreten"), ("gutgeheissen", "Gutgeheissen"), ("teilweise", "Teilweise gutgeheissen"),
+           ("abgeschrieben", "Abgeschrieben (Rückzug, Vergleich)"), ("kreuz", "Beide Parteien mit Beschwerde")]
+    aus_rows = [(lab, 100 * oc.get(k, 0) / tot, f"{oc.get(k, 0)} Urteile") for k, lab in AUS if oc.get(k)]
+    # Themen
+    trows = [(THEMEN_DE[t], (a[2] if a[0] >= 5 else None), a[0], (g[2] if g[0] >= 5 else None), g[0]) for t, all_, a, g in R["themen"] if all_[0] >= 10 and t in THEMEN_DE]
+    tmax = max([x for r in trows for x in (r[1], r[3]) if x is not None] + [10])
+    tmax = min(100, (int(tmax / 10) + 1) * 10)
+    t_table = details_table("Tabelle: Erfolgsquote nach Thema", ["Thema", "Entscheide", "erfolgreich", "Beschwerde Arbeitnehmende", "Beschwerde Arbeitgebende"],
+                            [(THEMEN_DE[t], al[0], f"{fmt(al[2], 0)} %", f"{fmt(a[2], 0)} % (n = {a[0]})" if a[0] else "–", f"{fmt(g[2], 0)} % (n = {g[0]})" if g[0] else "–")
+                             for t, al, a, g in R["themen"] if t in THEMEN_DE])
+    # Entschädigungen
+    BINS = [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6)]
+    LABS = ["bis 1", "1–2", "2–3", "3–4", "4–5", "5–6"]
+    h336, c336 = histo(e336, BINS, LABS)
+    h337, c337 = histo(e337, BINS, LABS)
+    null337 = sum(1 for x in E if x["art"] == "337c" and x["mt"] == 0)
+    def ent_box(title, vals, h):
+        return f"""<div class="us-ent"><h3>{title}</h3>{h}
+<p class="us-ent-sum"><b>Median {fmt(median(vals))} Monatslöhne</b> · die mittlere Hälfte der Urteile liegt zwischen {fmt(q(vals, .25))} und {fmt(q(vals, .75))} Monatslöhnen · {len(vals)} Urteile · {sum(1 for v in vals if v >= 6)}× das Maximum von 6 Monatslöhnen</p></div>"""
+    ent_html = ent_box("Missbräuchliche Kündigung (Art. 336a OR)", e336, h336) + ent_box("Ungerechtfertigte fristlose Kündigung (Art. 337c Abs. 3 OR)", e337, h337)
+    ent_tab = details_table("Tabelle: Verteilung der Entschädigungen", ["Monatslöhne", "Missbräuchliche Kündigung", "Fristlose Kündigung"],
+                            [(l, a, b) for l, a, b in zip(LABS, c336, c337)])
+    # Kantone (BGer nach Vorinstanz)
+    bk = [(f"{KANTON_NAME.get(k, k)}", fmt(v[2], 0) + " %", v[0]) for k, v in R["bger_kanton"] if v[0] >= 10]
+    kant_rows = []
+    for g, L in R["kant_gericht"]:
+        if len(L) < 15:
+            continue
+        sub = [u for u in L if u["ergebnis"] in ("abgewiesen", "gutgeheissen", "teilweise")]
+        n, w, p = erfolg(sub)
+        ent = [u["entsch"]["mt"] for u in L if u.get("entsch") and u["entsch"]["mt"] and u["entsch"]["art"] in ("336a", "337c")]
+        kant_rows.append((GERICHTE_DE.get(g, g), len(L), f"{fmt(p, 0)} %" if n >= 10 else "–", fmt(median(ent)) if len(ent) >= 5 else "–"))
+    kn, kw, kp = R["kant_erfolg"]
+    kan, kag = R["kant_rolle"]["AN"], R["kant_rolle"]["AG"]
+    # Jahre
+    jrows = [(y, n, f"{fmt(s[2], 0)} %" if s[0] else "–") for y, n, s in R["jahr"]]
+    jbars = bars([(y, n, "") for y, n, s in R["jahr"]], unit="", cls="us-years")
+    # Kosten
+    kost_tab = [("Gerichtskosten am Bundesgericht", f"im Median CHF {chf(median(kosten))}, die mittlere Hälfte zwischen CHF {chf(q(kosten, .25))} und {chf(q(kosten, .75))} (Entscheide in der Sache)"),
+                ("Streitwert bis CHF 30’000", "vor den kantonalen Gerichten keine Gerichtskosten (Art. 114 ZPO), am Bundesgericht eine reduzierte Gebühr (Art. 65 BGG)"),
+                ("Wer verliert", "trägt die Gerichtskosten und zahlt der Gegenseite in der Regel eine Parteientschädigung; die eigenen Anwaltskosten kommen dazu")]
+    csv_name = "urteilsstatistik-arbeitsrecht.csv"
+    upd = B_.d_short(R["stand"]) if R.get("stand") else ""
+    faq = [("Wie gross sind die Chancen einer Beschwerde ans Bundesgericht im Arbeitsrecht?",
+            f"Gering: Von {n_s} Beschwerden, über die das Bundesgericht seit {j0} in der Sache entschieden hat, waren {fmt(p_s, 0)} % ganz oder teilweise erfolgreich. Arbeitgebende hatten mit {fmt(ag[2], 0)} % etwas bessere Chancen als Arbeitnehmende mit {fmt(an[2], 0)} %. Das Bundesgericht prüft den Sachverhalt nur auf Willkür und greift beim Ermessen der kantonalen Gerichte (etwa bei der Höhe einer Entschädigung) nur zurückhaltend ein."),
+           ("Wie hoch ist die Entschädigung bei missbräuchlicher Kündigung?",
+            f"Das Gesetz erlaubt bis zu sechs Monatslöhne (Art. 336a OR). In den ausgewerteten Urteilen lag die Entschädigung im Median bei {fmt(median(e336))} Monatslöhnen, die mittlere Hälfte zwischen {fmt(q(e336, .25))} und {fmt(q(e336, .75))} Monatslöhnen. Massgebend sind vor allem die Schwere des Fehlverhaltens, die Dienstjahre, das Alter, die wirtschaftlichen Folgen für die gekündigte Person und ein allfälliges Mitverschulden."),
+           ("Und bei einer ungerechtfertigten fristlosen Kündigung?",
+            f"Zusätzlich zum Lohn bis zum Ende der ordentlichen Kündigungsfrist kann das Gericht eine Entschädigung von bis zu sechs Monatslöhnen zusprechen (Art. 337c Abs. 3 OR). Im Median waren es {fmt(median(e337))} Monatslöhne. Nur ausnahmsweise, etwa bei schwerem Mitverschulden, sprechen Gerichte gar nichts zu."),
+           ("Wie lange dauert ein arbeitsrechtliches Verfahren?",
+            f"Allein das Verfahren vor Bundesgericht dauert im Median {fmt(median(dauer), 0)} Monate ab dem kantonalen Urteil. Dazu kommen Schlichtung, erste Instanz und Berufung, sodass ein Fall durch alle Instanzen oft zwei bis vier Jahre beansprucht."),
+           ("Was kostet ein Verfahren vor Bundesgericht?",
+            f"Die Gerichtskosten betrugen im Median CHF {chf(median(kosten))}. Wer verliert, trägt sie und muss der Gegenpartei in der Regel eine Parteientschädigung zahlen. Dazu kommen die eigenen Anwaltskosten."),
+           ("Woher stammen die Daten?",
+            "Aus den veröffentlichten Entscheiden des Bundesgerichts und der kantonalen Gerichte, wie sie entscheidsuche.ch frei zugänglich sammelt. Die Auswertung erfolgt automatisch und wird monatlich aktualisiert; Entschädigungen am Bundesgericht wurden zusätzlich von Hand geprüft.")]
+    faq_html = "".join(f'<details class="faq-item"><summary>{e(qq)}</summary><p>{e(a)}</p></details>' for qq, a in faq)
+    body = f"""<section class="cat-hero" style="{B_.cat_style('arbeitsrecht')}"><div class="wrap">
+  <span class="cat-big" aria-hidden="true">{B_.ICONS['arbeitsrecht']}</span>
+  <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="index.html">Urteile</a> › Statistik</div><span class="hand">Datenanalyse</span>
+  <h1>Urteils-Statistik Arbeitsrecht</h1>
+  <p class="lead">Wer gewinnt vor Gericht, wie hoch sind Entschädigungen und wie lange dauert es? Ausgewertet aus allen veröffentlichten arbeitsrechtlichen Urteilen des Bundesgerichts seit {j0} und der kantonalen Rechtsmittelinstanzen.</p></div>
+</div></section>
+<div class="narrow page us-page">
+{kpis}
+<p class="us-cta"><a class="btn" href="{up}rechner/entschaedigung.html">Entschädigung für deinen Fall schätzen →</a></p>
+
+<h2 id="ausgang">Wie Beschwerden am Bundesgericht ausgehen</h2>
+<p>Das Bundesgericht ist die letzte Instanz. Es prüft nur Rechtsfragen und greift in die Beweiswürdigung und das Ermessen der Kantone nur ein, wenn diese offensichtlich falsch sind. Entsprechend selten hat eine Beschwerde Erfolg. {fmt(100 * oc.get("nicht_eingetreten", 0) / tot, 0)} % scheitern schon an formellen Hürden, etwa am Mindeststreitwert von CHF 15’000 oder an einer ungenügenden Begründung.</p>
+{bars(aus_rows, note=f"Anteil an {tot} arbeitsrechtlichen Urteilen des Bundesgerichts {j0} bis {j1}.")}
+
+<h2 id="wer">Arbeitnehmende oder Arbeitgebende: Wer hat die besseren Chancen?</h2>
+<p>Insgesamt hatten Beschwerden von <b>Arbeitgebenden</b> in {fmt(ag[2], 0)} % der Fälle Erfolg (n = {ag[0]}), solche von <b>Arbeitnehmenden</b> in {fmt(an[2], 0)} % (n = {an[0]}). Die Unterschiede nach Thema:</p>
+<div class="us-legend"><span class="us-li"><span class="us-key an"></span>Beschwerde von Arbeitnehmenden</span><span class="us-li"><span class="us-key ag"></span>Beschwerde von Arbeitgebenden</span></div>
+{pair_bars(trows, tmax)}
+<p class="us-note">Anteil ganz oder teilweise gutgeheissener Beschwerden, nur Entscheide in der Sache. Themen mit mindestens 10 Entscheiden; ein Urteil kann mehrere Themen betreffen. Bei weniger als 5 Beschwerden einer Seite wird kein Wert gezeigt.</p>
+{t_table}
+
+<h2 id="entschaedigung">Wie hoch Entschädigungen ausfallen</h2>
+<p>Bei einer missbräuchlichen Kündigung und bei einer ungerechtfertigten fristlosen Kündigung kann das Gericht eine Entschädigung von bis zu <b>sechs Monatslöhnen</b> zusprechen. Sie ist Strafe und Genugtuung zugleich. Ausgewertet sind {len(e336) + len(e337) + len(eglg)} Urteile mit bezifferter Entschädigung: vom Bundesgericht bestätigte oder festgesetzte Beträge und rechtskräftige kantonale Urteile.</p>
+<div class="us-ents">{ent_html}</div>
+<p class="us-note">Anzahl Urteile nach zugesprochener Entschädigung in Monatslöhnen; «1–2» heisst mehr als 1 bis und mit 2 Monatslöhne.</p>
+{ent_tab}
+<p>Was die Höhe bestimmt, hat das Bundesgericht immer wieder festgehalten: die Schwere des Fehlverhaltens der kündigenden Partei, die Art, wie gekündigt wurde, die Dauer des Arbeitsverhältnisses, das Alter und die Chancen auf dem Arbeitsmarkt, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden. Genau diese Merkmale kannst du im <a href="{up}rechner/entschaedigung.html">Entschädigungs-Schätzer</a> eingeben.</p>
+
+<h2 id="kantone">Kantonale Gerichte</h2>
+<p>Die meisten Arbeitsstreitigkeiten enden vor den kantonalen Gerichten. Ausgewertet sind {R['n_kant']} veröffentlichte Urteile der kantonalen Rechtsmittelinstanzen (Berufung und Beschwerde) zum privaten Arbeitsrecht. <b>Urteile, die das Bundesgericht später aufgehoben, geändert oder zurückgewiesen hat, sind nicht enthalten</b>; {R['kant_bestaetigt']} vom Bundesgericht bestätigte Urteile sind markiert. Ein Rechtsmittel hatte in {fmt(kp, 0)} % der Fälle ganz oder teilweise Erfolg{f" (Arbeitnehmende {fmt(kan[2], 0)} %, Arbeitgebende {fmt(kag[2], 0)} %)" if kan[0] >= 20 and kag[0] >= 20 else ""}.</p>
+{table(["Gericht", "Urteile", "Rechtsmittel erfolgreich", "Entschädigung"], kant_rows)}
+<p class="us-note">Rechtsmittel erfolgreich: ganz oder teilweise gutgeheissene Berufungen und Beschwerden (ab 10 Entscheiden). Entschädigung: Median in Monatslöhnen bei missbräuchlicher oder fristloser Kündigung (ab 5 Urteilen).</p>
+<p class="us-note">Die Kantone veröffentlichen sehr unterschiedlich viele Entscheide: Genf und Waadt fast alle, andere nur ausgewählte. Die Zahlen zeigen deshalb nicht, wie oft in einem Kanton gestritten wird, und sind für kleine Kantone wenig aussagekräftig.</p>
+<h3>Bundesgericht: Erfolgsquote nach Herkunftskanton</h3>
+{table(["Kanton der Vorinstanz", "Beschwerde erfolgreich", "Entscheide"], bk)}
+
+<h2 id="dauer">Dauer und Kosten</h2>
+<p>Vom kantonalen Urteil bis zum Entscheid des Bundesgerichts vergehen im Median <b>{fmt(median(dauer), 0)} Monate</b>; ein Viertel der Fälle ist nach {fmt(q(dauer, .25), 0)} Monaten erledigt, ein Viertel braucht länger als {fmt(q(dauer, .75), 0)} Monate. Nichteintretensentscheide kommen oft innert weniger Wochen.</p>
+<ul class="us-facts">{"".join(f"<li><b>{a}:</b> {b}</li>" for a, b in kost_tab)}</ul>
+<h3>Arbeitsrechtliche Urteile des Bundesgerichts pro Jahr</h3>
+{jbars}
+{details_table("Tabelle: Urteile und Erfolgsquote pro Jahr", ["Jahr", "Urteile", "Beschwerde erfolgreich"], jrows)}
+
+<h2 id="methodik">So ist die Statistik entstanden</h2>
+<div class="us-method">
+<p><b>Datengrundlage:</b> alle auf entscheidsuche.ch veröffentlichten Urteile der I. zivilrechtlichen Abteilung des Bundesgerichts zum Arbeitsvertrag (Dossiers 4A und 4D) seit {j0} sowie die veröffentlichten arbeitsrechtlichen Urteile der kantonalen Zivil-Rechtsmittelinstanzen. Öffentliches Personalrecht (Staatsangestellte) und Sozialversicherungen sind nicht enthalten.</p>
+<p><b>Auswertung:</b> Ausgang, Thema, Rolle der Parteien, Dauer, Kosten und Entschädigung werden automatisch aus dem Urteilstext gelesen. Eine Stichprobe wurde von Hand geprüft; die Entschädigungen in Bundesgerichtsurteilen wurden einzeln kontrolliert. Einzelne Fehlzuordnungen sind trotzdem möglich.</p>
+<p><b>Abgleich:</b> Kantonale Urteile werden über Kanton, Datum und Inhalt mit den Bundesgerichtsurteilen verknüpft. Hat das Bundesgericht eine Beschwerde gutgeheissen oder die Sache zurückgewiesen, fällt das kantonale Urteil aus der Statistik.</p>
+<p><b>Grenzen:</b> Ans Bundesgericht gelangen nur strittige Fälle mit genügendem Streitwert; die meisten Streitigkeiten enden mit einem Vergleich und erscheinen in keiner Statistik. Die Erfolgsquote am Bundesgericht sagt deshalb nichts über die Chancen vor der ersten Instanz. Die Statistik ersetzt keine Beratung im Einzelfall.</p>
+<p><b>Download:</b> <a href="{csv_name}" download>alle ausgewerteten Urteile als CSV</a> (Aktenzeichen, Datum, Gericht, Ausgang, Thema, Entschädigung). Stand: {upd}. Die Daten werden monatlich aktualisiert.</p>
+</div>
+
+<h2>Häufige Fragen</h2>
+<div class="faq">{faq_html}</div>
+<p class="theme-note">Statistische Auswertung, keine Rechtsberatung. Massgebend sind die einzelnen Urteile. Mehr: <a href="index.html">Wichtige Urteile zum Arbeitsrecht</a> · <a href="{up}thema/kuendigung.html">Kündigung</a> · <a href="{up}rechner/kuendigung.html">Kündigungsfrist-Rechner</a></p>
+{B_.nl_inline(up, "Neue Urteile jeden Dienstag", "Die neuen Urteile und Gesetzesänderungen für HR, kurz eingeordnet. Kostenlos und jederzeit abbestellbar.", narrow=True)}
+</div>"""
+    ld = [{"@context": "https://schema.org", "@type": "Dataset", "name": "Urteils-Statistik Arbeitsrecht Schweiz",
+           "description": f"Statistische Auswertung von {R['n_bger']} arbeitsrechtlichen Urteilen des Bundesgerichts ({j0}–{j1}) und {R['n_kant']} Urteilen kantonaler Rechtsmittelinstanzen: Erfolgsquoten, Entschädigungen nach Art. 336a und 337c OR, Verfahrensdauer und Kosten.",
+           "url": B_.SITE_URL + "urteile/statistik.html", "inLanguage": "de-CH", "dateModified": R.get("stand"), "creator": B_.PUBLISHER_LD,
+           "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
+           "temporalCoverage": f"{j0}/{j1}", "spatialCoverage": "Schweiz",
+           "keywords": ["Arbeitsrecht", "Bundesgericht", "missbräuchliche Kündigung", "fristlose Kündigung", "Entschädigung", "Statistik"],
+           "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": B_.SITE_URL + "urteile/" + csv_name}]},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": qq, "acceptedAnswer": {"@type": "Answer", "text": a}} for qq, a in faq]},
+          B_.breadcrumb([("Home", B_.SITE_URL), ("Urteile", B_.SITE_URL + "urteile/"), ("Statistik", B_.SITE_URL + "urteile/statistik.html")])]
+    B_.write("urteile/statistik.html", B_.layout("Urteils-Statistik Arbeitsrecht: Wer gewinnt vor Gericht?", body, 1, active="urteile", ld=ld, cat="arbeitsrecht",
+             desc=f"Statistik zu {R['n_bger'] + R['n_kant']} Urteilen im Arbeitsrecht: Erfolgsquoten am Bundesgericht, Entschädigung bei missbräuchlicher und fristloser Kündigung in Monatslöhnen, Dauer und Kosten."))
+    # CSV (nur Deutsch, einmal)
+    if not B_.TR:
+        buf = io.StringIO()
+        w = csv.writer(buf, delimiter=";")
+        w.writerow(["gericht", "aktenzeichen", "datum", "sprache", "kanton", "ausgang", "rechtsmittel_von", "themen", "entschaedigung_art", "entschaedigung_monatsloehne", "bger_abgleich"])
+        for u in BG:
+            en = u.get("entsch") or {}
+            w.writerow(["Bundesgericht", u["ref"], u["date"], u["lang"], u.get("kanton") or "", u["ergebnis"], u.get("beschwerde_von") or "", "|".join(u["themen"]), en.get("art") or "", en.get("mt") if en else "", ""])
+        for u in K:
+            en = u.get("entsch") or {}
+            w.writerow([GERICHTE_DE.get(u["gericht"], u["gericht"]), u["ref"], u["date"], u["lang"], u["kanton"], u["ergebnis"], u.get("berufung_von") or "", "|".join(u["themen"]), en.get("art") or "", en.get("mt") if en else "", u.get("bger_status") or ""])
+        os.makedirs(os.path.join(B_.ROOT, "urteile"), exist_ok=True)
+        open(os.path.join(B_.ROOT, "urteile", csv_name), "w", encoding="utf-8").write(buf.getvalue())
+
+
+GERICHTE_DE = {
+    "GE_CJ": "Cour de justice Genf", "VD_TC": "Kantonsgericht Waadt", "ZH_OG": "Obergericht Zürich", "ZH_HG": "Handelsgericht Zürich",
+    "BS_APG": "Appellationsgericht Basel-Stadt", "BE_OG": "Obergericht Bern", "TI_TRAC": "Appellationsgericht Tessin", "FR_TC": "Kantonsgericht Freiburg",
+    "BL_KG": "Kantonsgericht Basel-Landschaft", "AG_OG": "Obergericht Aargau", "SO_OG": "Obergericht Solothurn", "GR_KG": "Kantonsgericht Graubünden",
+    "NE_TC": "Kantonsgericht Neuenburg", "SZ_KG": "Kantonsgericht Schwyz", "ZG_OG": "Obergericht Zug", "AR_OG": "Obergericht Appenzell Ausserrhoden",
+    "SG_KG": "Kantonsgericht St. Gallen", "LU_KG": "Kantonsgericht Luzern", "TG_OG": "Obergericht Thurgau", "SH_OG": "Obergericht Schaffhausen",
+    "NW_OG": "Obergericht Nidwalden", "UR_OG": "Obergericht Uri", "GL_OG": "Obergericht Glarus", "JU_TC": "Kantonsgericht Jura",
+    "VS_BZG": "Kantonsgericht Wallis", "VS_TC": "Kantonsgericht Wallis", "OW_OG": "Obergericht Obwalden", "AI_KG": "Kantonsgericht Appenzell Innerrhoden"}
+
+
+# ---------- Entschädigungs-Schätzer ----------
+def rechner_daten(R, K):
+    kid = {u["ref"]: u for u in K}
+    out = []
+    for x in R["entsch"]:
+        m = x.get("m") or {}
+        if x["art"] not in ("336a", "337c", "glg"):
+            continue
+        if x["q"] == "BGer":
+            link, gname = bger_link(x["ref"]), "Bundesgericht"
+        else:
+            link, gname = kant_link(x), GERICHTE_DE.get(x["q"], x["q"])
+        out.append({"a": x["art"], "m": x["mt"], "d": m.get("dienstjahre"), "al": m.get("alter"),
+                    "f": [f for f in m.get("faktoren", []) if f in FAKTOR_DE], "r": x["ref"], "g": gname, "y": x["date"][:4], "u": link,
+                    "b": 1 if x.get("bger") == "bestaetigt" else 0, "z": 1 if x["q"] == "BGer" else 0})
+    return out
+
+
+RECHNER_JS = r"""
+(function(){var D=window.US_DATA||[];var f=document.getElementById('es-form');if(!f)return;
+var L={bis:'bis',ml:'Monatslöhne',ml1:'Monatslohn',oft:'Am häufigsten: rund',etwa:'etwa',spanne:'Spanne',max:'6 Monatslöhne (Maximum)',
+grund1:'Grundlage: die',grund2:'ähnlichsten von',grund3:'Urteilen mit bezifferter Entschädigung, gewichtet nach Ähnlichkeit.',
+aehnlich:'Die ähnlichsten Urteile',dj:'Dienstjahr(e)',alt:'Jahre alt',wenig:'Zu wenig vergleichbare Urteile.',bger:'vom Bundesgericht bestätigt'};
+var out=document.getElementById('es-out');
+function num(id){var v=parseFloat((document.getElementById(id).value||'').replace(/[’' ]/g,'').replace(',','.'));return isNaN(v)?null:v;}
+function wq(arr,p){var s=arr.slice().sort(function(a,b){return a.v-b.v;});var tot=0;s.forEach(function(x){tot+=x.w;});var acc=0;for(var i=0;i<s.length;i++){acc+=s[i].w;if(acc>=tot*p)return s[i].v;}return s.length?s[s.length-1].v:null;}
+function fm(x){return (Math.round(x*2)/2).toString().replace('.',',');}
+function mlw(x){return Math.round(x*2)/2===1?L.ml1:L.ml;}
+function chf(x){return 'CHF '+(Math.round(x/100)*100).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'’');}
+function run(ev){if(ev)ev.preventDefault();
+var art=f.querySelector('input[name=art]:checked').value;
+var dj=num('es-dj'),al=num('es-alter'),lohn=num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
+var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
+var pool=D.filter(function(c){return c.a===art||(art==='glg'&&c.a==='336a');});
+pool.forEach(function(c){var d=0;
+ if(art==='glg'&&c.a!=='glg')d+=0.8;
+ if(dj!==null){d+=(c.d!==null&&c.d!==undefined)?Math.min(2,Math.abs(Math.log((dj+1)/(c.d+1)))*1.1):0.45;}
+ if(al!==null){d+=(c.al!==null&&c.al!==undefined)?Math.min(1.5,Math.abs(al-c.al)/12):0.35;}
+ fac.forEach(function(k){if(c.f.indexOf(k)<0)d+=0.55;});
+ c.f.forEach(function(k){if(fac.indexOf(k)<0&&(k==='mitverschulden'||k==='rache'||k==='schwanger'||k==='gewerkschaft'))d+=0.35;});
+ c._d=d;});
+pool.sort(function(a,b){return a._d-b._d;});
+var k=Math.min(pool.length,Math.max(15,Math.round(pool.length*0.2)));var nb=pool.slice(0,k);
+var arr=nb.map(function(c){return {v:c.m,w:1/(0.35+c._d)};});
+if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
+var med=wq(arr,0.5),lo=wq(arr,0.25),hi=wq(arr,0.75);
+var pos=Math.max(0,Math.min(100,med/6*100)),pl=lo/6*100,ph=hi/6*100;
+var h='<div class="es-result"><p class="es-big">'+(lo===hi?fm(lo):fm(lo)+' '+L.bis+' '+fm(hi))+' <span>'+mlw(hi)+'</span></p>';
+h+='<p class="es-med">'+L.oft+' <b>'+fm(med)+' '+mlw(med)+'</b>'+(lohn?' ('+L.etwa+' <b>'+chf(med*lohn*fak13)+'</b>, '+L.spanne+' '+chf(lo*lohn*fak13)+' '+L.bis+' '+chf(hi*lohn*fak13)+')':'')+'</p>';
+h+='<div class="es-scale" aria-hidden="true"><span class="es-range" style="left:'+pl+'%;width:'+Math.max(2,ph-pl)+'%"></span><span class="es-dot" style="left:'+pos+'%"></span><span class="es-t0">0</span><span class="es-t6">'+L.max+'</span></div>';
+h+='<p class="es-basis">'+L.grund1+' '+k+' '+L.grund2+' '+pool.length+' '+L.grund3+'</p></div>';
+h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
+nb.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)info.push(fm(c.d)+' '+L.dj);if(c.al)info.push(c.al+' '+L.alt);if(c.b)info.push(L.bger);
+ h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+'</span>'+(info.length?'<small>'+info.join(' · ')+'</small>':'')+'</li>';});
+h+='</ol>';
+out.innerHTML=h;out.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
+f.addEventListener('submit',run);
+})();
+"""
+
+
+def build_rechner(B_, R, K):
+    e, up = B_.e, "../"
+    data = rechner_daten(R, K)
+    n = len(data)
+    n336 = sum(1 for d in data if d["a"] == "336a")
+    n337 = sum(1 for d in data if d["a"] == "337c")
+    fak = "".join(f'<label class="es-chk"><input type="checkbox" name="fak" value="{k}"> {e(v)}</label>' for k, v in FAKTOR_DE.items())
+    form = f"""<form id="es-form" class="calc es-form" novalidate>
+<fieldset><legend>Um welche Kündigung geht es?</legend>
+<label class="es-radio"><input type="radio" name="art" value="336a" checked> <span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>
+<label class="es-radio"><input type="radio" name="art" value="337c"> <span><b>Ungerechtfertigte fristlose Kündigung</b><small>ohne wichtigen Grund (Art. 337c OR)</small></span></label>
+<label class="es-radio"><input type="radio" name="art" value="glg"> <span><b>Diskriminierende Kündigung</b><small>wegen des Geschlechts, z.B. Schwangerschaft (Art. 5 GlG)</small></span></label>
+</fieldset>
+<div class="calc-grid">
+<div class="field"><label for="es-dj">Dienstjahre</label><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="z.B. 6"></div>
+<div class="field"><label for="es-alter">Alter bei der Kündigung</label><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="z.B. 48"></div>
+<div class="field"><label for="es-lohn">Monatslohn brutto in CHF</label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="z.B. 7500"><small>freiwillig, für den Betrag in Franken</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13. Monatslohn vereinbart</label></div>
+</div>
+<fieldset><legend>Was trifft auf den Fall zu?</legend><div class="es-chks">{fak}</div></fieldset>
+<button class="btn" type="submit">Entschädigung schätzen</button>
+</form>
+<div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>"""
+    body = f"""<section class="cat-hero" style="{B_.cat_style('arbeitsrecht')}"><div class="wrap">
+  <span class="cat-big" aria-hidden="true">{B_.ICONS['arbeitsrecht']}</span>
+  <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="{up}tools.html">Tools</a> › <a href="index.html">Rechner</a></div><span class="hand">Neu</span>
+  <h1>Entschädigungs-Schätzer bei Kündigung</h1>
+  <p class="lead">Wie viele Monatslöhne sprechen Gerichte bei einer missbräuchlichen oder ungerechtfertigten fristlosen Kündigung zu? Gib die Eckdaten deines Falls ein: Der Schätzer sucht die ähnlichsten von {n} Urteilen und zeigt dir die übliche Spanne.</p></div>
+</div></section>
+<div class="narrow page calc-page" style="{B_.cat_style('arbeitsrecht')}">
+{form}
+<div class="calc-note"><p><b>Wichtig:</b> Die Schätzung beruht auf veröffentlichten Urteilen ({n336} zu missbräuchlichen, {n337} zu fristlosen Kündigungen) und zeigt, was Gerichte in ähnlichen Fällen zugesprochen haben. Jeder Fall ist anders, und die meisten Streitigkeiten enden mit einem Vergleich. Keine Rechtsberatung: Für deinen Fall lohnt sich eine Beratung, etwa bei einer Fachperson für Arbeitsrecht, deinem Verband oder der Gewerkschaft.</p>
+<p class="refs-label">Rechtsgrundlagen</p><div class="refs"><span class="ref">Art. 336 OR</span><span class="ref">Art. 336a OR</span><span class="ref">Art. 336b OR</span><span class="ref">Art. 337c OR</span><span class="ref">Art. 5 GlG</span></div></div>
+<h2>So funktioniert der Schätzer</h2>
+<p>Das Gesetz erlaubt bei missbräuchlicher und bei ungerechtfertigter fristloser Kündigung eine Entschädigung von <b>höchstens sechs Monatslöhnen</b>. Innerhalb dieses Rahmens entscheidet das Gericht nach Ermessen. Massgebend sind gemäss Bundesgericht vor allem die Schwere des Fehlverhaltens, die Art der Kündigung, die Dauer des Arbeitsverhältnisses, das Alter, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden.</p>
+<p>Der Schätzer vergleicht deine Angaben mit allen ausgewerteten Urteilen, in denen eine Entschädigung beziffert ist, und gewichtet die ähnlichsten am stärksten. Gezeigt wird die mittlere Hälfte der zugesprochenen Beträge. Kantonale Urteile, die das Bundesgericht später geändert hat, sind nicht enthalten. Die Merkmale der Urteile werden automatisch aus dem Text gelesen und können im Einzelfall unvollständig sein; prüfe die verlinkten Urteile selbst.</p>
+<h2>Wichtig zu wissen</h2>
+<ul>
+<li><b>Frist:</b> Wer eine Entschädigung wegen missbräuchlicher Kündigung will, muss bis zum Ende der Kündigungsfrist schriftlich Einsprache erheben und innert 180 Tagen nach Ende des Arbeitsverhältnisses klagen (Art. 336b OR). Sonst ist der Anspruch verwirkt.</li>
+<li><b>Fristlose Kündigung:</b> Zusätzlich zur Entschädigung schuldet die Arbeitgeberin den Lohn bis zum Ende der ordentlichen Kündigungsfrist (Art. 337c Abs. 1 OR), abzüglich dessen, was die gekündigte Person anderweitig verdient.</li>
+<li><b>Kosten:</b> Bis zu einem Streitwert von CHF 30’000 sind arbeitsrechtliche Verfahren vor den kantonalen Gerichten kostenlos (Art. 114 ZPO); Anwaltskosten trägt man aber in der Regel selbst.</li>
+<li><b>Lohnbasis:</b> Gerechnet wird mit dem Bruttolohn, inklusive regelmässiger Lohnbestandteile wie dem anteiligen 13. Monatslohn.</li>
+</ul>
+<p>Alle Zahlen und die Methode findest du in der <a href="{up}urteile/statistik.html">Urteils-Statistik Arbeitsrecht</a>.</p>
+<h2>Weitere Rechner</h2><div class="tool-chips">{''.join(f'<a class="tool-chip" href="{kk}.html" style="{B_.cat_style(cc)}">{B_.ICONS[cc]}{e(tt)}</a>' for kk, tt, _, cc in B_.tools.RECHNER)}</div>
+</div>
+<script>window.US_DATA={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>
+<script>{RECHNER_JS}</script>"""
+    ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Entschädigungs-Schätzer bei Kündigung", "applicationCategory": "BusinessApplication",
+           "operatingSystem": "Web", "url": B_.SITE_URL + "rechner/entschaedigung.html", "inLanguage": "de-CH", "isAccessibleForFree": True,
+           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF"}, "publisher": B_.PUBLISHER_LD},
+          B_.breadcrumb([("Home", B_.SITE_URL), ("Tools", B_.SITE_URL + "tools.html"), ("Rechner", B_.SITE_URL + "rechner/"), ("Entschädigungs-Schätzer", B_.SITE_URL + "rechner/entschaedigung.html")])]
+    B_.write("rechner/entschaedigung.html", B_.layout("Entschädigung bei Kündigung schätzen: Schätzer nach Urteilen", body, 1, active="rechner", ld=ld,
+             desc=f"Wie hoch ist die Entschädigung bei missbräuchlicher oder fristloser Kündigung? Schätzung in Monatslöhnen anhand von {n} Schweizer Urteilen, mit den ähnlichsten Fällen."))
+
+
+def build(B_):
+    R, BG, K = auswerten()
+    if not BG:
+        return
+    build_page(B_, R, BG, K)
+    build_rechner(B_, R, K)

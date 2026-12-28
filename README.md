@@ -230,3 +230,15 @@ In Brevo (einmalig, von Hand):
 3. Im Duplikat Double-Opt-in-Vorlage auf Französisch: HTML aus `newsletter/vorlagen/bestaetigung-fr.html` als neue Vorlage einfügen; Weiterleitungen auf https://hr-radar.ch/fr/newsletter-danke.html und https://hr-radar.ch/fr/newsletter-bestaetigt.html; Formulartexte (Erfolg/Fehler) französisch.
 4. Segment «HR Radar Flashs FR»: Liste FR UND EILMELDUNG ist wahr (ID notieren).
 5. Formular-Action-URL (…sibforms.com/serve/…) in data/articles.json unter `site.newsletter_form_action_fr` eintragen, IDs der FR-Liste und des FR-Segments als `site.brevo_list_id_fr` und `site.brevo_alert_segment_id_fr` eintragen (Claude kann sie über die Brevo-Verbindung auslesen; alternativ Repo-Variablen `BREVO_LIST_ID_FR`/`BREVO_ALERT_SEGMENT_ID_FR`, die Vorrang haben).
+
+## Urteils-Statistik und Entschädigungs-Schätzer
+
+- Seiten: `urteile/statistik.html` und `rechner/entschaedigung.html`, erzeugt von `statistik.py` (aus `build.py`).
+- Daten: `data/urteilsstatistik/`. Der Workflow «Urteils-Statistik Daten holen» (monatlich am 3.) holt die
+  Bundesgerichtsurteile 4A/4D ab 2016 und die kantonalen Arbeitsrechtsurteile von entscheidsuche.ch
+  (`scripts/urteilsstatistik_holen.py`, `scripts/urteilsstatistik_kantone.py`) und wertet sie aus
+  (`scripts/urteilsstatistik_auswerten.py`, `scripts/urteilsstatistik_kantone_auswerten.py`,
+  Entschädigungserkennung in `scripts/urteilsstatistik_entsch.py`).
+- Kantonale Urteile, die das Bundesgericht gutgeheissen oder zurückgewiesen hat, fallen weg (Abgleich über Kanton, Datum, Inhalt).
+- Manuelle Korrekturen: `korrekturen.json` (Bundesgericht, Schlüssel = Aktenzeichen) und
+  `korrekturen_kantone.json` (kantonal, Schlüssel = entscheidsuche-ID; `{"ausschliessen": true}` entfernt ein Urteil).

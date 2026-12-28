@@ -1539,7 +1539,8 @@ def build_tools_hub():
     sw = "".join(card(f"software/{slug}.html", "digital", name, intro[:150].rsplit(" ", 1)[0] + " …" if len(intro) > 150 else intro, "Tools vergleichen")
                  for _, slug, name, _, intro, _ in software.CATS)
     ref = card("feiertage.html", "praxis", "Feiertage nach Kanton", "Alle gesetzlichen und kantonalen Feiertage mit Arbeitstagen pro Monat.", "Feiertage ansehen") + \
-        card("familienzulagen.html", "lohn", "Familienzulagen nach Kanton", "Kinder- und Ausbildungszulagen aller Kantone im Überblick.", "Zulagen ansehen")
+        card("familienzulagen.html", "lohn", "Familienzulagen nach Kanton", "Kinder- und Ausbildungszulagen aller Kantone im Überblick.", "Zulagen ansehen") + \
+        card("urteile/statistik.html", "arbeitsrecht", "Urteils-Statistik Arbeitsrecht", "Wer gewinnt vor Gericht? Erfolgsquoten, Entschädigungen in Monatslöhnen, Dauer und Kosten aus allen veröffentlichten Urteilen.", "Statistik ansehen")
     sec = lambda id_, h, p, cards, link: f'<section class="block tools-sec" id="{id_}"><div class="wrap"><div class="block-head"><div><h2>{h}</h2><p class="np-sub">{p}</p></div>{link}</div><div class="tool-grid">{cards}</div></div></section>'
     body = f"""<section class="cat-hero chg-hero"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{ICONS['digital']}</span>
@@ -1561,6 +1562,9 @@ def build_calculators():
     up = "../"
     cards = ""
     for k, title, desc, c in tools.RECHNER:
+        if k not in tools.CALCS:  # eigene Seite (z.B. Entschädigungs-Schätzer aus statistik.py)
+            cards += f'<a class="tool-card" href="{k}.html" style="{cat_style(c)}"><span class="mini-ico" aria-hidden="true">{ICONS[c]}</span><h3>{e(title)}</h3><p>{e(desc)}</p><span class="more">Rechner öffnen</span></a>'
+            continue
         form, js, refs = tools.CALCS[k]
         others = "".join(f'<a class="tool-chip" href="{kk}.html" style="{cat_style(cc)}">{ICONS[cc]}{e(tt)}</a>' for kk, tt, _, cc in tools.RECHNER if kk != k)
         related = [t for t in THEMEN if k in t.get("tools", [])]
@@ -2429,6 +2433,8 @@ def build_sitemap():
              f"- [Arbeitsrecht Schweiz: Überblick für Arbeitgeber und HR]({SITE_URL}thema/arbeitsrecht-schweiz.html): Rechtsquellen, Arbeitsvertrag, Lohn, Arbeitszeit, Krankheit, Kündigung",
              f"- [HR-News Schweiz]({SITE_URL}news.html): neueste Beiträge",
              f"- [Bundesgerichtsurteile Arbeitsrecht]({SITE_URL}urteile/index.html): Urteilssammlung, monatlich geordnet",
+             f"- [Urteils-Statistik Arbeitsrecht]({SITE_URL}urteile/statistik.html): Erfolgsquoten am Bundesgericht, Entschädigungen in Monatslöhnen (Art. 336a, 337c OR), Dauer und Kosten, ausgewertet aus allen veröffentlichten Urteilen",
+             f"- [Entschädigungs-Schätzer]({SITE_URL}rechner/entschaedigung.html): Entschädigung bei missbräuchlicher oder fristloser Kündigung anhand ähnlicher Urteile schätzen",
              f"- [Das ändert sich]({SITE_URL}aenderungen.html): Inkrafttreten und Fristen",
              f"- [Tools für HR]({SITE_URL}tools.html): Rechner, Vorlagen, HR-Software",
              f"- [Praxisfragen]({SITE_URL}praxis/index.html): kurze Antworten auf häufige HR-Fragen",
@@ -2493,12 +2499,16 @@ def main():
     wissen.build_all(sys.modules[__name__])
     import urteile
     urteile.build(sys.modules[__name__])
+    import statistik
+    statistik.build(sys.modules[__name__])
     import software
     software.build(sys.modules[__name__])
     build_tools_hub()
     build_404()
     build_sitemap()
     if TR:
+        if os.environ.get("DUMP_MISSING"):
+            json.dump(sorted(i18n.MISSING), open(os.environ["DUMP_MISSING"], "w", encoding="utf-8"), ensure_ascii=False, indent=0)
         print(f"{LANG.upper()}: {len(DATA['articles'])} Artikel, {len(THEMEN)} Themenseiten, {len(i18n.MISSING)} Oberflächentexte ohne Übersetzung")
         _ui = i18n._load("ui.json", {}).get("exact", {})
         _tags = sorted({t for a in DATA["articles"] for t in a.get("tags", []) if t not in _ui})

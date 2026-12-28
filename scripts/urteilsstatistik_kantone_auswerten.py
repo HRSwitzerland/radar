@@ -208,7 +208,8 @@ def main():
         rec = {"id": r["id"], "ref": r["ref"], "date": r["date"][:10], "lang": r["lang"], "gericht": g, "kanton": kt,
                "ergebnis": e, "berufung_von": berufung_von(t), "themen": th, "bger": bref, "bger_status": bstatus,
                "entsch": {"art": bst["art"], "mt": bst["v"], "quelle": "auto"} if bst else None,
-               "merkmale": ENT.merkmale(t), "laenge": r.get("laenge")}
+               "merkmale": ENT.merkmale(t), "laenge": r.get("laenge"),
+               "url": (r.get("meta") or {}).get("att_content_url")}
         rec.update(korr.get(r["id"], {}))
         if rec.get("ausschliessen"):
             raus["manuell"] += 1

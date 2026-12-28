@@ -240,6 +240,7 @@ def build(B):
 </div></section>
 <div class="narrow page ur-list">
   <label class="sr-only" for="ur-q">Urteile durchsuchen</label>
+  <a class="ur-stat" href="statistik.html"><b>Urteils-Statistik:</b> Wer gewinnt vor Gericht, wie hoch sind Entschädigungen? Alle arbeitsrechtlichen Urteile ausgewertet →</a>
   <input type="search" id="ur-q" class="ur-search" placeholder="Suchen, z.B. Sperrfrist, Bonus, 4A_445/2025">
   {months_box}
   <div class="chips" role="group" aria-label="Nach Thema filtern">{chips}</div>
