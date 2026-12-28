@@ -21,6 +21,84 @@
   "updated": "2026-12-28",
   "articles": [
     {
+      "id": "sozialplan-abstimmung-einigungsstelle-just-eat",
+      "published": "2026-12-28",
+      "date": "2026-12-23",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Sozialplan",
+        "Massenentlassung",
+        "Stellenabbau",
+        "Gewerkschaften",
+        "Personalverleih"
+      ],
+      "title": "Sozialplan per Abstimmung: Was der Streit bei Just Eat über Verhandlungspartner und Einigungsstelle zeigt",
+      "seo_title": "Sozialplan-Abstimmung: Was der Fall Just Eat zeigt",
+      "teaser": "Just Eat hat den Sozialplan für 373 Stellen von der Belegschaft annehmen lassen; laut der Gewerkschaft Syndicom zählten nicht abgegebene Stimmen als Ja. Syndicom bestreitet das Ergebnis und hat die Eidgenössische Einigungsstelle angerufen. Was das Gesetz zu Verhandlungspartnern, Abstimmungen und Vermittlung sagt.",
+      "summary": "Am 21. Dezember gab Just Eat bekannt, dass für den Abbau von 373 Stellen ein Sozialplan mit Abfindungen, Härtefallfonds, Kinderzulagen und Massnahmen für über 55-Jährige steht; Beträge nannte das Unternehmen nicht. Laut Syndicom wurden bei Just Eat und beim Personalverleiher Randstad nicht abgegebene Stimmen als Zustimmung gezählt, die Gewerkschaft hat deshalb die Eidgenössische Einigungsstelle angerufen. Das Obligationenrecht legt fest, mit wem verhandelt wird, regelt aber nicht, wie eine Belegschaft über einen Sozialplan abstimmt. Für HR heisst das: Wer direkt mit den Mitarbeitenden verhandelt, sollte das Verfahren so gestalten, dass das Ergebnis einer Prüfung standhält.",
+      "sections": [
+        {
+          "h": "Was seit Anfang Dezember geschah",
+          "p": "Just Eat stellt sein Liefermodell in der Deutschschweiz auf selbständige Kuriere um; betroffen sind 373 Stellen, rund die Hälfte davon bei externen Personaldienstleistern. Nach wiederholten Streiks und dem Abschluss des Konsultationsverfahrens kündigte das Unternehmen den Kurieren und stellte am 21. Dezember den Sozialplan vor: Abfindungen, ein Härtefallfonds, Kinderzulagen, besondere Massnahmen für Mitarbeitende über 55 sowie bezahlte Sprachkurse und Weiterbildungen. Die Höhe der Abfindungen und des Fonds hat Just Eat nicht veröffentlicht. Syndicom hatte Ende November sechs Monatslöhne Abfindung und einen Fonds von einer Million Franken gefordert und bezeichnet die Leistungen als deutlich bescheidener als bei anderen Essenslieferanten. Eine Stellungnahme von Just Eat zur Kritik an der Abstimmung lag in den Agenturberichten nicht vor."
+        },
+        {
+          "h": "Mit wem ein Sozialplan verhandelt werden muss",
+          "p": "Die Pflicht, einen Sozialplan zu verhandeln, gilt für Arbeitgeber mit üblicherweise mindestens 250 Beschäftigten, die innert 30 Tagen mindestens 30 Kündigungen aus betrieblichen Gründen aussprechen wollen (Art. 335i Abs. 1 OR). Art. 335i Abs. 3 OR legt eine Reihenfolge fest: Ist der Arbeitgeber Partei eines Gesamtarbeitsvertrags, verhandelt er mit den beteiligten Arbeitnehmerverbänden; sonst mit der Arbeitnehmervertretung; gibt es keine, direkt mit den Arbeitnehmenden. Aus dem Wortlaut ergibt sich für eine Gewerkschaft ohne GAV mit dem Arbeitgeber kein Anspruch, selbst Verhandlungspartei zu sein. Die Belegschaft kann aber Sachverständige beiziehen (Art. 335i Abs. 4 OR); wie weit eine Gewerkschaft als Beauftragte der Betroffenen auftreten kann, ist genau einer der Streitpunkte im Fall Just Eat. Beim Personalverleih ist der Verleiher Arbeitgeber und damit selbst für seinen Sozialplan zuständig, deshalb gab es hier zwei Verfahren."
+        },
+        {
+          "h": "Abstimmung über den Sozialplan: Das Gesetz schweigt",
+          "p": "Wie eine Belegschaft ohne Vertretung einem Sozialplan zustimmt, regelt das OR nicht: Es verlangt nur, dass der Sozialplan eine Vereinbarung zwischen Arbeitgeber und Arbeitnehmenden ist (Art. 335h Abs. 1 OR). Kommt keine Einigung zustande, muss ein Schiedsgericht bestellt werden, das den Sozialplan verbindlich festlegt (Art. 335j OR). Ob eine Zustimmung gültig ist, bei der Schweigen als Ja gilt und Nichtbetroffene mitstimmen, hängt deshalb vom Einzelfall ab; eine gefestigte Rechtsprechung dazu fehlt. Zum Vergleich: Für die Frage, ob eine Arbeitnehmervertretung gebildet wird, schreibt das Mitwirkungsgesetz eine geheime Abstimmung vor, bei der die Mehrheit der Stimmenden entscheidet, und zwar auf Verlangen eines Fünftels der Belegschaft (Art. 5 Mitwirkungsgesetz). Betriebe mit mindestens 50 Mitarbeitenden müssen eine solche Vertretung zulassen (Art. 3 Mitwirkungsgesetz)."
+        },
+        {
+          "h": "Was die Eidgenössische Einigungsstelle tun kann",
+          "p": "Die Eidgenössische Einigungsstelle vermittelt bei kollektiven Arbeitsstreitigkeiten, die über einen Kanton hinausreichen; das WBF setzt sie von Fall zu Fall ein. Voraussetzung ist ein Gesuch von Beteiligten, das Scheitern direkter Verhandlungen und das Fehlen einer vertraglichen paritätischen Schlichtungsstelle (Art. 1 des Bundesgesetzes über die eidgenössische Einigungsstelle). Die Stelle sucht zuerst eine Verständigung und macht sonst einen Vermittlungsvorschlag, den die Parteien annehmen oder ablehnen können; ein Urteil fällt sie nicht (Art. 4). Scheitert die Vermittlung, informiert sie in der Regel die Öffentlichkeit. Ob das WBF im Fall Just Eat eine Einigungsstelle einsetzt, war bis Redaktionsschluss nicht bekannt."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Vor einem Abbau klären, wer nach Art. 335i Abs. 3 OR Verhandlungspartner ist (GAV-Verbände, Arbeitnehmervertretung oder Belegschaft), und das schriftlich festhalten, auch beim Personalverleiher.",
+        "Verhandelst du direkt mit der Belegschaft, das Abstimmungsverfahren transparent festlegen: wer stimmberechtigt ist (nur Betroffene), wie Enthaltungen zählen, wer auszählt und wie das Ergebnis mitgeteilt wird.",
+        "Mit einem bestrittenen Ergebnis rechnen: Gilt der Sozialplan als nicht vereinbart, kann ein Schiedsgericht nach Art. 335j OR ihn verbindlich festlegen, was Zeit und Planungssicherheit kostet.",
+        "Bei einem Stellenabbau über mehrere Kantone ist eine Vermittlung durch die Eidgenössische Einigungsstelle möglich; sie ist freiwillig im Ergebnis, kann aber öffentlich über den Streit informieren."
+      ],
+      "refs": [
+        "Art. 335h OR",
+        "Art. 335i OR",
+        "Art. 335j OR",
+        "Art. 3 und 5 Mitwirkungsgesetz",
+        "SR 821.42"
+      ],
+      "see_also": [
+        "streik-sozialplan-stellenabbau-just-eat",
+        "scheinselbstaendigkeit-plattformen-just-eat"
+      ],
+      "sources": [
+        {
+          "label": "Nau.ch / Keystone-SDA: Gewerkschaft Syndicom kritisiert Sozialplan-Abstimmung bei Just Eat (23.12.2026)",
+          "url": "https://www.nau.ch/news/schweiz/gewerkschaft-syndicom-kritisiert-sozialplan-abstimmung-bei-just-eat-67218773"
+        },
+        {
+          "label": "plattformj: Stellenabbau bei Just Eat (23.12.2026)",
+          "url": "https://www.plattformj.ch/artikel/249763/"
+        },
+        {
+          "label": "Blick: Sozialplan für 373 entlassene Kuriere steht (21.12.2026)",
+          "url": "https://www.blick.ch/wirtschaft/just-eat-schweiz-sozialplan-fuer-373-entlassene-kuriere-steht/g4c5076"
+        },
+        {
+          "label": "Fedlex: Obligationenrecht, Art. 335h–335j",
+          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_335i"
+        },
+        {
+          "label": "Fedlex: Bundesgesetz über die eidgenössische Einigungsstelle (SR 821.42)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1949/1298_1398_1122/de"
+        },
+        {
+          "label": "Fedlex: Mitwirkungsgesetz (SR 822.14)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1994/1037_1037_1037/de"
+        }
+      ]
+    },
+    {
       "id": "konkurrenzverbot-arbeitsvertrag-arbeitgeber-bger-praxis",
       "type": "hintergrund",
       "published": "2026-12-28",
@@ -7383,7 +7461,8 @@
         }
       ],
       "see_also": [
-        "gav-ohne-nachfolger-swiss-piloten-friedenspflicht-2027"
+        "gav-ohne-nachfolger-swiss-piloten-friedenspflicht-2027",
+        "sozialplan-abstimmung-einigungsstelle-just-eat"
       ]
     },
     {

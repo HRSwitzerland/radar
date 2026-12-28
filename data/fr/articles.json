@@ -5255,6 +5255,37 @@
     }
    ],
    "_src": "f4fdb680703b"
+  },
+  "sozialplan-abstimmung-einigungsstelle-just-eat": {
+   "title": "Plan social soumis au vote : ce que le litige chez Just Eat montre sur les partenaires de négociation et l’Office de conciliation",
+   "seo_title": "Vote sur le plan social : ce que montre le cas Just Eat",
+   "teaser": "Just Eat a fait approuver par le personnel le plan social portant sur 373 postes ; selon le syndicat syndicom, les voix non exprimées ont été comptées comme des oui. Syndicom conteste le résultat et a saisi l’Office fédéral de conciliation. Ce que dit la loi sur les partenaires de négociation, les votes et la médiation.",
+   "summary": "Le 21 décembre, Just Eat a annoncé qu’un plan social était établi pour la suppression de 373 postes, avec des indemnités de départ, un fonds pour les cas de rigueur, des allocations pour enfants et des mesures pour les plus de 55 ans ; l’entreprise n’a pas indiqué de montants. Selon syndicom, chez Just Eat et chez le bailleur de services Randstad, les voix non exprimées ont été comptées comme approbation ; le syndicat a donc saisi l’Office fédéral de conciliation. Le Code des obligations fixe avec qui il faut négocier, mais ne règle pas la manière dont le personnel vote sur un plan social. Pour les RH, cela signifie : qui négocie directement avec les collaborateurs devrait organiser la procédure de façon à ce que le résultat résiste à un examen.",
+   "takeaways": [
+    "Ce que cela signifie pour les RH : avant une suppression de postes, clarifier qui est le partenaire de négociation selon l’art. 335i al. 3 CO (associations parties à la CCT, représentation du personnel ou personnel) et le consigner par écrit, y compris chez le bailleur de services.",
+    "Si tu négocies directement avec le personnel, fixe la procédure de vote de manière transparente : qui a le droit de vote (seulement les personnes concernées), comment comptent les abstentions, qui dépouille et comment le résultat est communiqué.",
+    "S’attendre à un résultat contesté : si le plan social est considéré comme non conclu, un tribunal arbitral peut l’établir de manière contraignante selon l’art. 335j CO, ce qui coûte du temps et de la sécurité de planification.",
+    "Lors d’une suppression de postes touchant plusieurs cantons, une médiation par l’Office fédéral de conciliation est possible ; son résultat n’est pas contraignant, mais l’Office peut informer le public du litige."
+   ],
+   "sections": [
+    {
+     "h": "Ce qui s’est passé depuis début décembre",
+     "p": "Just Eat convertit son modèle de livraison en Suisse alémanique à des coursiers indépendants ; 373 postes sont concernés, dont environ la moitié auprès de prestataires de personnel externes. Après plusieurs grèves et la fin de la procédure de consultation, l’entreprise a licencié les coursiers et présenté le plan social le 21 décembre : indemnités de départ, fonds pour les cas de rigueur, allocations pour enfants, mesures particulières pour les collaborateurs de plus de 55 ans ainsi que cours de langue et formations continues payés. Just Eat n’a publié ni le montant des indemnités ni celui du fonds. Fin novembre, syndicom avait demandé six salaires mensuels d’indemnité et un fonds d’un million de francs ; le syndicat qualifie les prestations de nettement plus modestes que chez d’autres livreurs de repas. Les dépêches d’agence ne contenaient pas de prise de position de Just Eat sur les critiques relatives au vote."
+    },
+    {
+     "h": "Avec qui un plan social doit être négocié",
+     "p": "L’obligation de négocier un plan social s’applique aux employeurs occupant habituellement au moins 250 travailleurs qui entendent prononcer au moins 30 licenciements pour des motifs économiques dans un délai de 30 jours (art. 335i al. 1 CO). L’art. 335i al. 3 CO fixe un ordre : si l’employeur est partie à une convention collective de travail, il négocie avec les associations de travailleurs parties à la convention ; sinon avec la représentation des travailleurs ; à défaut, directement avec les travailleurs. Le texte ne donne à un syndicat sans CCT avec l’employeur aucun droit d’être lui-même partie aux négociations. Le personnel peut toutefois faire appel à des experts (art. 335i al. 4 CO) ; savoir dans quelle mesure un syndicat peut intervenir comme mandataire des personnes concernées est précisément l’un des points litigieux dans le cas Just Eat. En location de services, le bailleur est l’employeur et donc lui-même responsable de son plan social, d’où deux procédures distinctes ici."
+    },
+    {
+     "h": "Vote sur le plan social : la loi est muette",
+     "p": "Le CO ne règle pas la manière dont un personnel sans représentation approuve un plan social : il exige seulement que le plan social soit une convention entre l’employeur et les travailleurs (art. 335h al. 1 CO). À défaut d’accord, un tribunal arbitral doit être constitué et établit le plan social de manière contraignante (art. 335j CO). La validité d’une approbation où le silence vaut oui et où des personnes non concernées votent dépend donc du cas d’espèce ; il n’existe pas de jurisprudence établie à ce sujet. À titre de comparaison : pour décider si une représentation des travailleurs est constituée, la loi sur la participation prévoit un vote à bulletin secret où la majorité des votants décide, à la demande d’un cinquième du personnel (art. 5 loi sur la participation). Les entreprises d’au moins 50 collaborateurs doivent admettre une telle représentation (art. 3 loi sur la participation)."
+    },
+    {
+     "h": "Ce que peut faire l’Office fédéral de conciliation",
+     "p": "L’Office fédéral de conciliation intervient comme médiateur dans les conflits collectifs de travail qui dépassent les frontières d’un canton ; le DEFR l’institue de cas en cas. Il faut une requête des parties concernées, l’échec des négociations directes et l’absence d’un organe paritaire contractuel de conciliation (art. 1 de la loi fédérale sur l’Office fédéral de conciliation). L’Office cherche d’abord une entente et, à défaut, formule une proposition de conciliation que les parties peuvent accepter ou refuser ; il ne rend pas de jugement (art. 4). Si la médiation échoue, il informe en règle générale le public. On ignorait à la clôture de la rédaction si le DEFR instituera un Office de conciliation dans le cas Just Eat."
+    }
+   ],
+   "_src": "a31c22de9517"
   }
  },
  "termine": {
