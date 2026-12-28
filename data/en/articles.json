@@ -5122,6 +5122,68 @@
     "Review contracts with regular freelancers against the guidance note and document why there is no employment relationship; where there is subordination and fixed assignments, back claims for wages and social security contributions are possible."
    ],
    "_src": "4b3cd0b961c1"
+  },
+  "bvger-b-7039-2025-kurzarbeit-homeoffice-pauschal-rueckforderung-verwirkung": {
+   "title": "Short-time work: CHF 8.5m to repay over flat-rate home-office hours (FAC B-7039/2025)",
+   "seo_title": "Short-time work repaid: flat-rate home-office hours (FAC)",
+   "teaser": "Two companies must repay more than CHF 8.5 million in total in short-time work compensation from the pandemic spring of 2020. The HR department had entered home-office hours on a flat-rate basis. The claim is not time-barred, even though the unemployment fund has had the statements since 2020. The rulings are not yet final.",
+   "summary": "On 3 December 2026 the Federal Administrative Court upheld two repayment claims by SECO of CHF 1,424,400.25 and CHF 7,113,475.10. The companies had claimed short-time work for April to August 2020 without staff recording their working time daily and in real time. The three-year period for the repayment claim only began with SECO's inspection in May 2024, not when the fund received the statements. An appeal to the Federal Supreme Court is possible.",
+   "sections": [
+    {
+     "h": "The case: timesheets filled in by a set percentage",
+     "p": "Two companies that had drawn short-time work compensation in spring 2020 because of the pandemic were inspected on site by SECO on 6 and 7 May 2024. It turned out that hours worked from home were recorded centrally by the HR department and that timesheets were filled in on a flat-rate basis according to the loss of work set by the company. For some staff, holidays, public holidays, sickness absences and some hours actually worked were not reflected. SECO considered it highly unlikely that a large share of staff had worked exactly the same number of hours every month, while the same people recorded varying hours in the office. In January 2025 it reclaimed the entire compensation for April to August 2020: CHF 1,424,400.25 from one company and CHF 7,113,475.10 from the other."
+    },
+    {
+     "h": "Only the time limit was still in dispute",
+     "p": "Before the Federal Administrative Court, the companies no longer disputed that their time recording was inadequate. They argued only that the repayment claim was time-barred. Under Art. 25 para. 2 ATSG (General Part of Social Insurance Law Act), the claim expires three years after the insurer became aware of the facts, but no later than five years after payment. The companies argued that the unemployment fund had received the statements back in 2020 and should have spotted the flat-rate method, so the period had expired by autumn 2023 at the latest. The court rejected this in both rulings on the same grounds."
+    },
+    {
+     "h": "Why the period only ran from the inspection",
+     "p": "What matters is the point at which the authority, exercising reasonable care, has all the facts on the principle, the addressee and the amount of the repayment. The decisive issue here was not the calculation method shown on the forms, but the lack of daily, continuous and simultaneous recording of hours actually worked. That can only be established from the company's internal records, in other words during an on-site inspection. Before paying out, the fund does not have to check every employer's time-recording system, and the cantonal authority only carries out a summary review so that compensation flows quickly. Even a possible error by the fund would not have triggered the period; that requires a second occasion, such as the inspection. The period therefore only began in May 2024, and the decision of January 2025 came in time. The court refers to Federal Supreme Court ruling 8C_367/2026 of 30 June 2026, which had already decided the same way in an earlier case."
+    },
+    {
+     "h": "What the rulings mean for current short-time work",
+     "p": "The court stresses that employers cannot infer anything in their favour from payment made without reservation: the fund and the cantonal authority are not obliged to tell them that their statements are insufficient. Anyone who cannot prove that the loss of work is verifiable must as a rule repay the entire disputed sum, not just part of it. Records must be kept for five years (Art. 46b para. 2 AVIV, Unemployment Insurance Ordinance). Whether the companies obtain a waiver of repayment on grounds of good faith and serious hardship is a separate question, which the cantonal authority only decides once the ruling is final; court costs amounted to CHF 11,000 and CHF 36,000. Both rulings can be appealed to the Federal Supreme Court within 30 days of notification."
+    }
+   ],
+   "takeaways": [
+    "Have staff on short-time work record their own working time, including when working from home, daily and in real time. Flat-rate entries based on the planned loss percentage or lists drawn up after the fact are not enough.",
+    "Keep time records for five years and have them ready for an inspection. SECO can check years after payment, and the three-year period often only starts with the inspection; the limit is five years from payment.",
+    "Do not rely on the fund paying your statements without questions. That is no confirmation that your system meets the requirements.",
+    "If you are currently drawing short-time work compensation, check now that holidays, public holidays, sickness and hours actually worked are properly recorded per person and per day. If in doubt, put specific questions to the cantonal authority."
+   ],
+   "_src": "33b3020d6105"
+  },
+  "zivildienst-2027-einsatzbetriebe-it-hr-marketing-abgabe": {
+   "title": "Civilian service 2027: no more assignments in IT, HR and marketing, levy rises",
+   "seo_title": "Civilian service 2027: no more IT, HR, marketing assignments",
+   "teaser": "From 1 January 2027, people doing civilian service may no longer be assigned to IT, human resources, communications, marketing or catering. At the same time, their assignments will cost more. What hospitals, care homes, schools and organisations hosting civilian service workers should plan now.",
+   "summary": "On 19 June 2026 the Federal Council amended the Civilian Service Ordinance; most of the changes apply from 1 January 2027. Host organisations pay a 7.5 per cent higher levy per service day on the base rate, and five fields of activity are dropped. The amendments to the Civilian Service Act approved in the June 2026 popular vote will follow later, probably in mid-2027.",
+   "sections": [
+    {
+     "h": "Five fields of activity are dropped",
+     "p": "From 2027, people doing civilian service may no longer be assigned to work in IT, human resources, communications, marketing or catering. One exception remains: civilian service workers who did not organise their assignment themselves in time and are therefore called up by the Federal Office for Civilian Service (CIVI). The press release does not say how assignments already agreed in these fields are to be handled. Host organisations concerned are best advised to clarify this directly with CIVI."
+    },
+    {
+     "h": "Dearer assignments, recognition easier to lose",
+     "p": "The levy that host organisations pay the Confederation per service day rises by 7.5 per cent on the base rate. The Federal Council justifies this with nominal wage growth from 2016 to 2024: a civilian service worker should not cost a host less than a regular employee (labour-market neutrality). The levy is adjusted whenever nominal wages have risen by 5 per cent since the last adjustment. In addition, CIVI can more easily revoke the recognition of host organisations that used an average of fewer than 26 service days over the past three years. Rules on occupational safety and health protection are clarified and partly tightened; the new training concept for civilian service workers only applies from 1 January 2028."
+    },
+    {
+     "h": "What comes next: civil protection and the Civilian Service Act",
+     "p": "Also from 1 January 2027, people liable for civilian service can be required to perform part of their service in civil protection if a shortfall cannot be balanced between the cantons; this is laid down in the revised Civil Protection Act. Separately, on 14 June 2026 voters approved an amendment to the Civilian Service Act with 52.46 per cent in favour. Among other things, it introduces at least 150 days of civilian service for everyone admitted and an annual assignment obligation from the year after the first assignment. The Federal Council sets the date of entry into force; CIVI expects mid-2027."
+    },
+    {
+     "h": "Two perspectives for HR",
+     "p": "On the one hand, host organisations are affected, for example hospitals, care homes, schools, municipalities and non-profit organisations: where civilian service workers have so far helped in administration, IT support, communications or the kitchen, this support will disappear from 2027, and the remaining assignments will cost more. On the other hand, employers whose staff do civilian service are affected. With the annual assignment obligation under the new act and possible assignments to civil protection, absences will become more regular. During service, the rules on continued payment of wages and on income compensation (EO) continue to apply."
+    }
+   ],
+   "takeaways": [
+    "As a host organisation, check your job descriptions: assignments in IT, human resources, communications, marketing and catering are in principle no longer possible from 1 January 2027. Clarify assignments already agreed with CIVI.",
+    "Budget for a 7.5 per cent higher levy per service day on the base rate in 2027.",
+    "If your organisation only rarely uses civilian service workers, keep an eye on the threshold of an average of 26 service days over three years to avoid having your recognition revoked.",
+    "If you employ people liable for civilian service, plan for annual assignments from mid-2027 and set out the rules on continued pay and EO for these absences in your staff regulations."
+   ],
+   "_src": "b99771949a89"
   }
  },
  "termine": {

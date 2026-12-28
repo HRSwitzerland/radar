@@ -5144,6 +5144,68 @@
     "Examine les contrats avec les pigistes réguliers à l'aide de l'aide-mémoire et documente pourquoi il n'y a pas de contrat de travail ; en cas de lien de subordination et d'engagements fixes, des rappels de salaire et de cotisations sociales sont possibles."
    ],
    "_src": "4b3cd0b961c1"
+  },
+  "bvger-b-7039-2025-kurzarbeit-homeoffice-pauschal-rueckforderung-verwirkung": {
+   "title": "RHT : CHF 8,5 millions à rembourser pour des heures de télétravail saisies forfaitairement (TAF B-7039/2025)",
+   "seo_title": "RHT à rembourser : télétravail saisi au forfait (TAF)",
+   "teaser": "Deux sociétés doivent rembourser plus de CHF 8,5 millions au total d'indemnités en cas de réduction de l'horaire de travail (RHT) du printemps 2020, en pleine pandémie. Les heures de télétravail avaient été saisies forfaitairement par le service du personnel. La créance n'est pas périmée, bien que la caisse de chômage dispose des décomptes depuis 2020. Les arrêts ne sont pas encore définitifs.",
+   "summary": "Le 3 décembre 2026, le Tribunal administratif fédéral a confirmé deux demandes de restitution du SECO de CHF 1'424'400.25 et CHF 7'113'475.10. Les sociétés avaient décompté des RHT pour avril à août 2020 sans que les collaborateurs enregistrent leur temps de travail chaque jour et en temps réel. Le délai de trois ans pour la restitution n'a commencé à courir qu'avec le contrôle du SECO en mai 2024, et non à la réception des décomptes par la caisse. Un recours au Tribunal fédéral est possible.",
+   "sections": [
+    {
+     "h": "Les faits : des timesheets remplis selon un pourcentage prédéfini",
+     "p": "Deux sociétés qui avaient touché des indemnités RHT au printemps 2020 en raison de la pandémie ont été contrôlées sur place par le SECO les 6 et 7 mai 2024. Il est apparu que les heures effectuées en télétravail étaient saisies de manière centralisée par le service du personnel et que les timesheets étaient remplis forfaitairement selon la perte de travail fixée par l'entreprise. Vacances, jours fériés, absences pour maladie et certaines heures effectivement travaillées n'y figuraient pas pour une partie du personnel. Le SECO a jugé très improbable qu'une grande partie des collaborateurs ait travaillé exactement le même nombre d'heures chaque mois, alors que les mêmes personnes enregistraient des horaires différents au bureau. En janvier 2025, il a exigé la restitution de l'intégralité des indemnités d'avril à août 2020 : CHF 1'424'400.25 pour l'une et CHF 7'113'475.10 pour l'autre société."
+    },
+    {
+     "h": "Seul le délai restait litigieux",
+     "p": "Devant le Tribunal administratif fédéral, les sociétés ne contestaient plus que leur contrôle du temps de travail était insuffisant. Elles soutenaient seulement que la demande de restitution était périmée. Selon l'art. 25 al. 2 LPGA, le droit s'éteint trois ans après le moment où l'institution d'assurance a eu connaissance du fait, mais au plus tard cinq ans après le versement. Les sociétés faisaient valoir que la caisse de chômage avait reçu les décomptes dès 2020 et aurait dû remarquer la méthode forfaitaire ; le délai aurait donc expiré au plus tard à l'automne 2023. Le tribunal a rejeté cet argument dans les deux arrêts, avec la même motivation."
+    },
+    {
+     "h": "Pourquoi le délai n'a couru qu'à partir du contrôle",
+     "p": "Est déterminant le moment où l'autorité, en faisant preuve de l'attention raisonnablement exigible, dispose de tous les éléments sur le principe, le destinataire et le montant de la restitution. Ce qui comptait ici n'était pas la méthode de calcul figurant dans les formulaires, mais l'absence d'un enregistrement quotidien, continu et simultané des heures effectivement travaillées. Cela ne peut être établi qu'à partir des documents internes de l'entreprise, donc lors d'un contrôle sur place. Avant le paiement, la caisse n'a pas à vérifier chaque système de contrôle du temps de travail, et l'autorité cantonale ne procède qu'à un examen sommaire, afin que l'indemnité soit versée rapidement. Même une éventuelle erreur de la caisse n'aurait pas déclenché le délai ; il faut pour cela un second motif, précisément le contrôle. Le délai n'a donc commencé qu'en mai 2024, et la décision de janvier 2025 est intervenue à temps. Le tribunal renvoie à l'arrêt du Tribunal fédéral 8C_367/2026 du 30 juin 2026, qui avait déjà tranché dans ce sens dans une affaire antérieure."
+    },
+    {
+     "h": "Ce que ces arrêts signifient pour les RHT en cours",
+     "p": "Le tribunal souligne que l'employeur ne peut rien déduire en sa faveur du versement sans réserve : la caisse et l'autorité cantonale ne sont pas non plus tenues de lui signaler que ses décomptes sont insuffisants. Celui qui ne peut pas prouver que la perte de travail est contrôlable doit en règle générale rembourser toute la somme contestée, et pas seulement une partie. Les documents doivent être conservés cinq ans (art. 46b al. 2 OACI). La question d'une remise de l'obligation de restituer pour bonne foi et situation difficile est distincte : l'autorité cantonale ne la tranche qu'une fois la décision entrée en force ; les frais de justice se sont élevés à CHF 11'000 et CHF 36'000. Les deux arrêts peuvent faire l'objet d'un recours au Tribunal fédéral dans les 30 jours suivant leur notification."
+    }
+   ],
+   "takeaways": [
+    "Fais enregistrer par les collaborateurs en RHT eux-mêmes leur temps de travail, y compris en télétravail, chaque jour et en temps réel. Des saisies forfaitaires selon le pourcentage de perte prévu ou des listes établies après coup ne suffisent pas.",
+    "Conserve le contrôle du temps de travail pendant cinq ans et tiens-le prêt pour un contrôle. Le SECO peut vérifier des années après le versement, et le délai de trois ans ne court souvent qu'à partir du contrôle ; la limite est de cinq ans dès le versement.",
+    "Ne te fie pas au fait que la caisse paie tes décomptes sans poser de questions. Ce n'est pas une confirmation que ton système répond aux exigences.",
+    "Si tu perçois actuellement des RHT, vérifie maintenant que vacances, jours fériés, maladie et heures effectivement travaillées sont correctement enregistrés par personne et par jour. En cas de doute, adresse des questions concrètes à l'autorité cantonale."
+   ],
+   "_src": "33b3020d6105"
+  },
+  "zivildienst-2027-einsatzbetriebe-it-hr-marketing-abgabe": {
+   "title": "Service civil 2027 : plus d'affectations en informatique, RH et marketing, la contribution augmente",
+   "seo_title": "Service civil 2027 : fin des affectations IT, RH, marketing",
+   "teaser": "Dès le 1er janvier 2027, les civilistes ne pourront plus être affectés à l'informatique, aux ressources humaines, à la communication, au marketing et à la restauration. Dans le même temps, leur engagement coûtera plus cher. Ce que les hôpitaux, homes, écoles et organisations qui accueillent des civilistes devraient planifier dès maintenant.",
+   "summary": "Le 19 juin 2026, le Conseil fédéral a modifié l'ordonnance sur le service civil ; la plupart des nouveautés s'appliquent dès le 1er janvier 2027. Les établissements d'affectation paient 7,5 % de contribution en plus par jour de service sur le tarif de base, et cinq domaines d'activité disparaissent. Suivront plus tard les modifications de la loi sur le service civil issues de la votation populaire de juin 2026, probablement à la mi-2027.",
+   "sections": [
+    {
+     "h": "Cinq domaines d'activité disparaissent",
+     "p": "Dès 2027, les civilistes ne pourront plus être affectés à des travaux en informatique, ressources humaines, communication, marketing et restauration. Une exception subsiste : les civilistes qui n'ont pas organisé eux-mêmes leur affectation à temps et sont donc convoqués d'office par l'Office fédéral du service civil (CIVI). Le communiqué ne précise pas comment traiter les affectations déjà convenues dans ces domaines. Les établissements concernés ont intérêt à clarifier ce point directement avec le CIVI."
+    },
+    {
+     "h": "Des affectations plus chères, une reconnaissance plus fragile",
+     "p": "La contribution que les établissements d'affectation versent à la Confédération par jour de service augmente de 7,5 % sur le tarif de base. Le Conseil fédéral la justifie par la croissance des salaires nominaux de 2016 à 2024 : un civiliste ne doit pas coûter moins cher à l'établissement qu'un travailleur ordinaire (neutralité sur le marché du travail). L'adaptation intervient chaque fois que les salaires nominaux ont augmenté de 5 % depuis la dernière adaptation. Par ailleurs, le CIVI pourra plus facilement révoquer la reconnaissance des établissements qui ont utilisé en moyenne moins de 26 jours de service au cours des trois dernières années. Les règles en matière de sécurité au travail et de protection de la santé sont précisées et en partie renforcées ; le nouveau concept de formation des civilistes ne s'appliquera qu'à partir du 1er janvier 2028."
+    },
+    {
+     "h": "La suite : protection civile et loi sur le service civil",
+     "p": "Dès le 1er janvier 2027 également, les personnes astreintes au service civil peuvent être tenues d'accomplir une partie de leur service dans la protection civile lorsqu'un sous-effectif ne peut pas être compensé entre les cantons ; c'est ce que prévoit la loi révisée sur la protection de la population et sur la protection civile. Indépendamment de cela, le peuple a accepté le 14 juin 2026, avec 52,46 % de oui, une modification de la loi sur le service civil. Elle prévoit notamment au moins 150 jours de service civil pour toutes les personnes admises et une obligation d'affectation annuelle dès l'année suivant la première affectation. Le Conseil fédéral fixe la date d'entrée en vigueur ; le CIVI table sur la mi-2027."
+    },
+    {
+     "h": "Deux perspectives pour les RH",
+     "p": "Sont concernés d'une part les établissements d'affectation, par exemple les hôpitaux, homes, écoles, communes et organisations d'utilité publique : là où des civilistes travaillaient jusqu'ici dans l'administration, le support informatique, la communication ou la cuisine, ce soutien disparaîtra dès 2027, et les affectations restantes coûteront plus cher. D'autre part, cela concerne les employeurs dont des collaborateurs accomplissent du service civil. Avec l'obligation d'affectation annuelle prévue par la nouvelle loi et d'éventuelles attributions à la protection civile, les absences deviendront plus régulières. Pendant le service, les règles sur le maintien du salaire et sur les allocations pour perte de gain (APG) continuent de s'appliquer."
+    }
+   ],
+   "takeaways": [
+    "En tant qu'établissement d'affectation, vérifie tes cahiers des charges : les affectations en informatique, ressources humaines, communication, marketing et restauration ne sont en principe plus possibles dès le 1er janvier 2027. Clarifie les affectations déjà convenues avec le CIVI.",
+    "Prévois dans le budget 2027 une contribution par jour de service supérieure de 7,5 % sur le tarif de base.",
+    "Si ton établissement ne fait que rarement appel à des civilistes, surveille le seuil de 26 jours de service en moyenne sur trois ans pour éviter une révocation de la reconnaissance.",
+    "Si tu emploies des personnes astreintes au service civil, prévois des affectations annuelles dès la mi-2027 et fixe dans ton règlement les règles sur le maintien du salaire et les APG pour ces absences."
+   ],
+   "_src": "b99771949a89"
   }
  },
  "termine": {

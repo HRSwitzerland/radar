@@ -18,8 +18,146 @@
     "brevo_list_id_en": 8,
     "brevo_alert_segment_id_en": 4
   },
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "articles": [
+    {
+      "id": "bvger-b-7039-2025-kurzarbeit-homeoffice-pauschal-rueckforderung-verwirkung",
+      "published": "2026-12-28",
+      "date": "2026-12-03",
+      "category": "arbeitsrecht",
+      "featured": true,
+      "tags": [
+        "Kurzarbeit",
+        "Arbeitszeiterfassung",
+        "Homeoffice",
+        "Rückforderung",
+        "Bundesverwaltungsgericht"
+      ],
+      "title": "Kurzarbeit: CHF 8,5 Mio. zurück wegen pauschaler Homeoffice-Stunden (BVGer B-7039/2025)",
+      "seo_title": "Kurzarbeit zurück: Homeoffice pauschal erfasst (BVGer)",
+      "teaser": "Zwei Gesellschaften müssen Kurzarbeitsentschädigung aus dem Corona-Frühling 2020 von zusammen über CHF 8,5 Millionen zurückzahlen. Die Homeoffice-Stunden hatte die Personalabteilung pauschal eingetragen. Verjährt ist die Forderung nicht, obwohl die Arbeitslosenkasse die Abrechnungen seit 2020 hatte. Die Urteile sind noch nicht rechtskräftig.",
+      "summary": "Das Bundesverwaltungsgericht hat am 3. Dezember 2026 zwei Rückforderungen des SECO von CHF 1'424'400.25 und CHF 7'113'475.10 bestätigt. Die Firmen hatten für April bis August 2020 Kurzarbeit abgerechnet, ohne dass die Mitarbeitenden ihre Arbeitszeit täglich und zeitgleich erfasst hatten. Die dreijährige Frist für die Rückforderung lief erst ab der SECO-Kontrolle im Mai 2024, nicht ab dem Eingang der Abrechnungen bei der Kasse. Ein Weiterzug ans Bundesgericht ist möglich.",
+      "sections": [
+        {
+          "h": "Der Fall: Timesheets nach vorgegebenem Prozentsatz",
+          "p": "Zwei Gesellschaften, die im Frühling 2020 wegen der Pandemie Kurzarbeit bezogen hatten, wurden am 6. und 7. Mai 2024 vom SECO vor Ort kontrolliert. Dabei zeigte sich: Die im Homeoffice geleisteten Stunden wurden zentral von der Personalabteilung erfasst, und die Timesheets wurden pauschal nach dem vom Unternehmen festgelegten Arbeitsausfall ausgefüllt. Ferien, Feiertage, Krankheitsabsenzen und einzelne tatsächlich geleistete Stunden flossen bei einem Teil der Mitarbeitenden nicht ein. Das SECO hielt es für sehr unwahrscheinlich, dass ein grosser Teil des Personals jeden Monat exakt gleich viele Stunden gearbeitet hatte, während dieselben Leute im Büro jeweils unterschiedliche Zeiten erfassten. Es forderte im Januar 2025 die gesamte Entschädigung für April bis August 2020 zurück: CHF 1'424'400.25 von der einen und CHF 7'113'475.10 von der anderen Gesellschaft."
+        },
+        {
+          "h": "Streitpunkt war nur noch die Frist",
+          "p": "Vor dem Bundesverwaltungsgericht bestritten die Firmen nicht mehr, dass ihre Zeiterfassung ungenügend war. Sie machten nur geltend, die Rückforderung sei verwirkt. Nach Art. 25 Abs. 2 ATSG erlischt der Anspruch drei Jahre, nachdem die Versicherung davon Kenntnis erhalten hat, spätestens aber fünf Jahre nach der Auszahlung. Die Firmen argumentierten, die Arbeitslosenkasse habe die Abrechnungen schon 2020 erhalten und hätte das pauschale Vorgehen erkennen müssen; die Frist sei deshalb spätestens im Herbst 2023 abgelaufen. Das Gericht verwarf das in beiden Urteilen mit der gleichen Begründung."
+        },
+        {
+          "h": "Warum die Frist erst mit der Kontrolle lief",
+          "p": "Massgebend ist der Zeitpunkt, in dem die Behörde bei zumutbarer Sorgfalt alle Elemente für Grundsatz, Adressat und Höhe der Rückforderung kennt. Entscheidend war hier nicht die Rechenmethode in den Formularen, sondern dass eine tägliche, fortlaufende und zeitgleiche Erfassung der tatsächlich geleisteten Stunden fehlte. Das lässt sich nur anhand der internen Unterlagen des Betriebs feststellen, also bei einer Kontrolle vor Ort. Die Kasse muss vor der Auszahlung nicht jede betriebliche Zeiterfassung prüfen, und auch die kantonale Amtsstelle prüft nur summarisch, damit die Entschädigung rasch fliesst. Selbst ein allfälliger Fehler der Kasse hätte die Frist nicht ausgelöst; dafür braucht es einen zweiten Anlass wie eben die Kontrolle. Die Frist begann deshalb erst im Mai 2024, und die Verfügung vom Januar 2025 kam rechtzeitig. Das Gericht verweist dabei auf das Bundesgerichtsurteil 8C_367/2026 vom 30. Juni 2026, das in einem früheren Fall bereits so entschieden hatte."
+        },
+        {
+          "h": "Was die Urteile für laufende Kurzarbeit bedeuten",
+          "p": "Das Gericht betont, dass der Arbeitgeber aus der vorbehaltlosen Auszahlung nichts zu seinen Gunsten ableiten kann: Kasse und Amtsstelle müssen ihn auch nicht darauf hinweisen, dass seine Abrechnungen nicht genügen. Wer die Kontrollierbarkeit des Arbeitsausfalls nicht nachweisen kann, muss in der Regel die ganze bestrittene Summe zurückzahlen, nicht nur einen Teil. Die Unterlagen sind fünf Jahre aufzubewahren (Art. 46b Abs. 2 AVIV). Ob die Firmen die Rückzahlung wegen guten Glaubens und grosser Härte erlassen bekommen, ist eine eigene Frage, über die die kantonale Behörde erst nach Rechtskraft entscheidet; die Gerichtskosten betrugen CHF 11'000 bzw. CHF 36'000. Gegen beide Urteile kann innert 30 Tagen nach Zustellung Beschwerde beim Bundesgericht erhoben werden."
+        }
+      ],
+      "takeaways": [
+        "Lass Mitarbeitende in Kurzarbeit ihre Arbeitszeit auch im Homeoffice selbst, täglich und zeitgleich erfassen. Pauschale Einträge nach dem geplanten Ausfallprozentsatz oder nachträglich erstellte Listen genügen nicht.",
+        "Bewahre die Zeiterfassung fünf Jahre auf und halte sie für eine Kontrolle bereit. Das SECO kann noch Jahre nach dem Bezug prüfen, und die dreijährige Frist läuft oft erst ab der Kontrolle; Grenze sind fünf Jahre ab Auszahlung.",
+        "Verlass dich nicht darauf, dass die Kasse deine Abrechnungen ohne Rückfrage auszahlt. Das ist keine Bestätigung, dass dein System den Anforderungen genügt.",
+        "Beziehst du aktuell Kurzarbeit, prüfe jetzt, ob Ferien, Feiertage, Krankheit und tatsächlich geleistete Stunden pro Person und Tag sauber abgebildet sind. Bei Unsicherheit frag die kantonale Amtsstelle mit konkreten Fragen."
+      ],
+      "refs": [
+        "BVGer B-7039/2025",
+        "BVGer B-7025/2025",
+        "BGer 8C_367/2026",
+        "Art. 31 Abs. 3 lit. a AVIG",
+        "Art. 46b AVIV",
+        "Art. 25 Abs. 2 ATSG",
+        "Art. 53 Abs. 2 ATSG"
+      ],
+      "see_also": [
+        "8c-264-2026-kurzarbeit-zeiterfassung-unauffindbar-rueckforderung"
+      ],
+      "sources": [
+        {
+          "label": "Bundesverwaltungsgericht, Urteil B-7039/2025 vom 3.12.2026 (italienisch)",
+          "url": "https://bvger.weblaw.ch/cache?id=f15be723-cb36-4a84-ae8c-c66d1c60daad&guiLanguage=it"
+        },
+        {
+          "label": "Bundesverwaltungsgericht, Urteil B-7025/2025 vom 3.12.2026 (italienisch)",
+          "url": "https://bvger.weblaw.ch/cache?id=0ab98cd9-53d9-4726-b166-2bbc1d2c760f&guiLanguage=it"
+        },
+        {
+          "label": "SECO, Weisung AVIG-Praxis KAE (Publikationen Arbeitsmarkt/Arbeitslosenversicherung)",
+          "url": "https://www.arbeit.swiss/it/centro-dinformazione/pubblicazioni"
+        }
+      ]
+    },
+    {
+      "id": "zivildienst-2027-einsatzbetriebe-it-hr-marketing-abgabe",
+      "published": "2026-12-28",
+      "date": "2026-06-19",
+      "category": "gesetze",
+      "tags": [
+        "Zivildienst",
+        "Jahreswechsel",
+        "Neuerungen",
+        "Personalplanung"
+      ],
+      "title": "Zivildienst 2027: Keine Einsätze mehr in IT, HR und Marketing, Abgabe steigt",
+      "seo_title": "Zivildienst 2027: Kein Einsatz mehr in IT, HR, Marketing",
+      "teaser": "Ab 1. Januar 2027 dürfen Zivildienstleistende nicht mehr in Informatik, Personalwesen, Kommunikation, Marketing und Gastronomie eingesetzt werden. Gleichzeitig wird ihr Einsatz teurer. Was Spitäler, Heime, Schulen und Organisationen mit Zivis jetzt planen sollten.",
+      "summary": "Der Bundesrat hat am 19. Juni 2026 die Zivildienstverordnung geändert; die meisten Neuerungen gelten ab 1. Januar 2027. Einsatzbetriebe zahlen pro Diensttag 7,5 Prozent mehr Abgabe auf dem Grundtarif, und fünf Tätigkeitsbereiche fallen weg. Später folgen die Änderungen des Zivildienstgesetzes aus der Volksabstimmung vom Juni 2026, voraussichtlich Mitte 2027.",
+      "sections": [
+        {
+          "h": "Fünf Tätigkeitsbereiche fallen weg",
+          "p": "Zivildienstleistende dürfen ab 2027 nicht mehr für Arbeiten in Informatik, Personalwesen, Kommunikation, Marketing und Gastronomie eingesetzt werden. Eine Ausnahme gibt es: Zivildienstleistende, die ihren Einsatz nicht rechtzeitig selbst organisiert haben und deshalb vom Bundesamt für Zivildienst (ZIVI) aufgeboten werden. Wie mit bereits vereinbarten Einsätzen in diesen Bereichen umzugehen ist, sagt die Medienmitteilung nicht. Betriebe mit solchen Pflichtenheften klären das am besten direkt mit dem ZIVI."
+        },
+        {
+          "h": "Einsätze werden teurer, Anerkennung wackelt schneller",
+          "p": "Die Abgabe, die Einsatzbetriebe dem Bund pro Diensttag zahlen, steigt auf dem Grundtarif um 7,5 Prozent. Der Bundesrat begründet das mit dem Nominallohnwachstum von 2016 bis 2024: Ein Zivi soll für den Betrieb nicht billiger werden als eine reguläre Arbeitskraft (Arbeitsmarktneutralität). Angepasst wird jeweils, wenn die Nominallöhne seit der letzten Anpassung um 5 Prozent gestiegen sind. Neu kann das ZIVI zudem die Anerkennung von Einsatzbetrieben leichter widerrufen, die in den letzten drei Jahren durchschnittlich weniger als 26 Diensttage beansprucht haben. Die Regeln zur Arbeitssicherheit und zum Gesundheitsschutz werden präzisiert und teilweise verschärft; das neue Ausbildungskonzept für Zivis gilt erst ab 1. Januar 2028."
+        },
+        {
+          "h": "Was danach kommt: Zivilschutz und Zivildienstgesetz",
+          "p": "Ebenfalls ab 1. Januar 2027 können Zivildienstpflichtige verpflichtet werden, einen Teil ihres Dienstes im Zivilschutz zu leisten, wenn ein Unterbestand nicht zwischen den Kantonen ausgeglichen werden kann; das regelt das revidierte Bevölkerungs- und Zivilschutzgesetz. Separat davon hat das Stimmvolk am 14. Juni 2026 mit 52,46 Prozent Ja eine Änderung des Zivildienstgesetzes angenommen. Sie bringt unter anderem mindestens 150 Zivildiensttage für alle Zugelassenen und eine jährliche Einsatzpflicht ab dem Jahr nach dem ersten Einsatz. Den Zeitpunkt des Inkrafttretens bestimmt der Bundesrat; das ZIVI rechnet mit Mitte 2027."
+        },
+        {
+          "h": "Zwei Perspektiven für HR",
+          "p": "Betroffen sind zum einen die Einsatzbetriebe, etwa Spitäler, Heime, Schulen, Gemeinden und gemeinnützige Organisationen: Wo Zivis bisher in der Administration, im IT-Support, in der Kommunikation oder in der Küche mitarbeiteten, fehlt ab 2027 diese Unterstützung, und die verbleibenden Einsätze kosten mehr. Zum anderen betrifft es Arbeitgeber, deren Mitarbeitende Zivildienst leisten. Mit der jährlichen Einsatzpflicht nach dem neuen Gesetz und möglichen Zuweisungen in den Zivilschutz werden Abwesenheiten regelmässiger. Für die Dauer des Dienstes gelten weiterhin die Regeln zur Lohnfortzahlung und zur Erwerbsersatzordnung."
+        }
+      ],
+      "takeaways": [
+        "Prüfe als Einsatzbetrieb deine Pflichtenhefte: Einsätze in IT, Personalwesen, Kommunikation, Marketing und Gastronomie sind ab 1. Januar 2027 grundsätzlich nicht mehr möglich. Kläre bereits vereinbarte Einsätze mit dem ZIVI.",
+        "Rechne im Budget 2027 mit einer um 7,5 Prozent höheren Abgabe pro Diensttag auf dem Grundtarif.",
+        "Nutzt dein Betrieb Zivis nur selten, achte auf die Schwelle von durchschnittlich 26 Diensttagen in drei Jahren, damit die Anerkennung nicht widerrufen wird.",
+        "Beschäftigst du Zivildienstleistende, plane ab Mitte 2027 mit jährlichen Einsätzen und halte die Regeln zu Lohnfortzahlung und EO für diese Abwesenheiten im Reglement fest."
+      ],
+      "refs": [
+        "Art. 4 Abs. 2ter–3 ZDV",
+        "Art. 87a ZDV",
+        "Art. 92 Abs. 3 ZDV",
+        "Art. 46 Abs. 1 ZDG",
+        "Anhang 2a ZDV"
+      ],
+      "effective": "2027-01-01",
+      "sources": [
+        {
+          "label": "Bundesamt für Zivildienst, Medienmitteilung zur Änderung der Zivildienstverordnung, 19.06.2026",
+          "url": "https://www.zivi.admin.ch/de/newnsb/b3zEPTpNYHZZlPHuE4o4F"
+        },
+        {
+          "label": "Fedlex, AS 2026 390: Änderung der Zivildienstverordnung",
+          "url": "https://www.fedlex.admin.ch/eli/oc/2026/390/de"
+        },
+        {
+          "label": "Bundesamt für Zivildienst, Abstimmung zur Änderung des Zivildienstgesetzes",
+          "url": "https://www.zivi.admin.ch/de/abstimmung-zur-aenderung-des-zivildienstgesetzes"
+        },
+        {
+          "label": "BABS, Verbesserung der Zivilschutzbestände: Inkraftsetzung per 2027, 21.10.2026",
+          "url": "https://www.babs.admin.ch/de/newnsb/qen4OeBmUdK4"
+        },
+        {
+          "label": "watson, Das ändert sich am 1. Januar 2027 in der Schweiz, 14.12.2026",
+          "url": "https://www.watson.ch/schweiz/armee/874139048-autopruefung-und-serafe-das-aendert-sich-ab-januar-2027-in-der-schweiz"
+        }
+      ]
+    },
     {
       "id": "mindestlohn-medien-2027-branchenvereinbarung-journalisten",
       "published": "2026-12-26",
@@ -347,7 +485,6 @@
       "published": "2026-12-25",
       "date": "2026-10-01",
       "category": "praxis",
-      "featured": true,
       "tags": [
         "Mitarbeitergespräch",
         "Personaldossier",
