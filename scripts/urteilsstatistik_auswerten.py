@@ -4,7 +4,8 @@ Entschädigung, Dauer, Kosten). Manuelle Korrekturen: data/urteilsstatistik/korr
 
 Aufruf: python3 scripts/urteilsstatistik_auswerten.py
 """
-import gzip, json, os, re, sys
+import gzip
+import urteilsstatistik_entsch as ENT, json, os, re, sys
 from datetime import date
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -35,27 +36,41 @@ DISP = re.compile(r"(?:Demnach (?:erkennt|verfügt|beschliesst) (?:das Bundesger
                   r"Per questi motivi,? (?:il Tribunale federale|la Presidente|il Presidente|il Giudice presidente) (?:pronuncia|decide|dispone|ordina))\s*:?", re.I)
 
 
+DISP2 = re.compile(r"(?:erkennt|verfügt|beschliesst|beschließt|prononce|d[ée]cide|ordonne|pronuncia|decide|dispone|ordina)[^:\n.]{0,80}:\s*(?=\s*1\.)", re.I)
+
+
 def dispositiv(rec):
     t = rec.get("_text", "")
     ms = list(DISP.finditer(t))
+    if ms:
+        return re.sub(r"\s+", " ", t[ms[-1].end():ms[-1].end() + 900]).strip()
+    tail_start = int(len(t) * 0.5)
+    ms = list(DISP2.finditer(t, tail_start))
     if ms:
         return re.sub(r"\s+", " ", t[ms[-1].end():ms[-1].end() + 900]).strip()
     return rec.get("dispositiv", "")
 
 
 def ergebnis(disp):
+    MON_RX = r"(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember|janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre|gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)"
     d = disp[:600].lower()
-    teile = re.split(r"(?:^|\s)\d\.\s", " " + d)
-    teile = [x for x in teile if x.strip()]
-    d1 = teile[0] if teile else d
-    if re.search(r"vereinigt|jointes|riunit|joint", d1) and len(teile) > 1:
-        d1 = teile[1]
-    if re.search(r"abgeschrieben|rayée? du rôle|stralciat|gegenstandslos|sans objet|privo di oggetto", d1):
+    teile = [x.lower() for x in re.split(r"(?:^|\s)\d{1,2}\.\s+(?!" + MON_RX + r")(?=[A-ZÀ-ÜÉ])", " " + disp[:600])]
+    teile = [x for x in teile if x.strip()][:5]
+    rel = [x for x in teile if re.search(r"beschwerde|recours|ricorso|retrait|rückzug|abgeschrieben|rayée|stralciat", x)
+           and not re.search(r"unentgeltlich|assistance judiciaire|assistenza giudiziaria|gesuch um|requête|domanda di", x)]
+    rel = [x for x in rel if not re.search(r"vereinigt|jointes|riunit", x)]
+    haupt = [x for x in rel if not re.search(r"subsidiäre verfassungsbeschwerde|recours constitutionnel subsidiaire|ricorso sussidiario", x)]
+    VERB = r"gutgeheissen|abgewiesen|nicht eingetreten|\badmis|rejet|irrecevable|accolt|respint|inammissibil"
+    ergeb = [x for x in haupt if re.search(VERB, x)]
+    if len(ergeb) >= 2:
+        return "kreuz"
+    d1 = (haupt or rel or teile or [d])[0]
+    if re.search(r"abgeschrieben|rayée? du rôle|stralciat|gegenstandslos|sans objet|privo di oggetto|retrait du recours|Rückzug", d1):
         return "abgeschrieben"
     teil = re.search(r"teilweise gutgeheissen|partiellement admis|parzialmente accolt|teilweise gutgeheißen", d1)
-    gut = re.search(r"gutgeheissen|gutgeheißen|\badmis\b|\badmise\b|accolt", d1)
-    ab = re.search(r"abgewiesen|rejet[ée]|respint", d1)
-    nicht = re.search(r"nicht eingetreten|irrecevable|inammissibil|non entr", d1)
+    gut = re.search(r"gutgeheissen|gutgeheißen|\badmis\b|\badmise\b|\badmet\b|accolt", d1)
+    ab = re.search(r"abgewiesen|rejet[ée]|rejette|respint", d1)
+    nicht = re.search(r"nicht eingetreten|irrecevable|inammissibil|non entr|n'entre pas en mati[èe]re|pas entr[ée] en mati[èe]re", d1)
     # mehrere Beschwerden (z.B. beide Parteien): Mischform
     mehrere = len(re.findall(r"beschwerde\s+(?:im verfahren\s+)?\d[a-z]_|recours\s+\d[a-z]_|ricorso\s+\d[a-z]_", d)) >= 2
     if mehrere and (gut or teil) and (ab or nicht):
@@ -76,7 +91,7 @@ ROLLE = re.compile(r"\b([A-Z]{1,2})\.?_{3,}[^()]{0,120}?\((?:[^()]{0,40}?)(?:nac
                    r"(?:die|der|das|l'|la|le|il|lo|la\s)?\s*([A-Za-zÀ-ÿ]+)", re.S)
 AG_W = re.compile(r"^(arbeitgeber\w*|employeu?r\w*|employeuse|datore|datrice|arbeitgeberin|unternehm\w*|firma|gesellschaft|soci[ée]t[ée]|societ[àa]|bank|banque|klinik|spital|h[ôo]pital|schule|école|stiftung|fondation|fondazione|beklagte|défenderesse|convenuta)$", re.I)
 AN_W = re.compile(r"^(arbeitnehmer\w*|employ[ée]e?|travailleu\w+|travailleur|lavorat\w+|dipendente|angestellte\w*|mitarbeiter\w*|collaborat\w+|kläger\w*|demandeu\w+|attore|attrice|lehrling|apprenti\w*|handelsreisende\w*)$", re.I)
-FORM = re.compile(r"_{3,}\s*(?:[A-Za-zÀ-ÿ&.\-]+\s){0,3}(AG|SA|S\.A\.|GmbH|Sàrl|S\.à r\.l\.|Sagl|SAGL|Ltd|Inc|LLC|KG|Stiftung|Fondation|Fondazione|Verein|Association|Associazione|Genossenschaft|Coopérative|Cooperativa|Holding|AG\.|SE)\b|"
+FORM = re.compile(r"(?:Banque|Bank|Banca|Hôpital|Spital|Ospedale|Clinique|Klinik|Clinica|Hotel|Hôtel|Restaurant)\s+[A-Z]{1,2}\.?_{3,}|_{3,}\s*,?\s*(?:[A-Za-zÀ-ÿ&.\-]+\s){0,3}(Ltd\.?|AG|SA|S\.A\.|GmbH|Sàrl|S\.à r\.l\.|Sagl|SAGL|Ltd|Inc|LLC|KG|Stiftung|Fondation|Fondazione|Verein|Association|Associazione|Genossenschaft|Coopérative|Cooperativa|Holding|AG\.|SE)\b|"
                   r"\b(Kanton|Canton|Cantone|Gemeinde|Commune|Comune|Stadt|Ville|Città|République|Repubblica|Etat de|État de|Staat)\b")
 
 
@@ -104,6 +119,24 @@ def rollen(rec):
             rolle.setdefault(b, "AG")
         elif AN_W.match(w):
             rolle.setdefault(b, "AN")
+    L = r"([A-Z]{1,2})\.?_{3,}"
+    for rx, (r1, r2) in (
+            (L + r"[^.]{0,80}?\b(?:arbeitete|war|ist|wurde)\b[^.]{0,90}?\b(?:bei|für|von)\b\s+(?:der|dem|die|den|einer|einem)?\s*(?:[A-ZÄÖÜ][\wäöü-]*\s){0,3}" + L, ("AN", "AG")),
+            (L + r"[^.]{0,60}?\bstellte\b[^.]{0,60}?" + L, ("AG", "AN")),
+            (L + r"[^.]{0,60}?\b(?:a été|avait été|fut|est) (?:engagée?|employée?|embauchée?|recrutée?)\b[^.]{0,80}?\b(?:par|chez|auprès de)\b\s+(?:la|le|l'|les)?\s*(?:[A-Z][\wéè-]*\s){0,3}" + L, ("AN", "AG")),
+            (L + r"[^.]{0,60}?\b(?:a engagé|a employé|a embauché|engage|emploie)\b[^.]{0,40}?" + L, ("AG", "AN")),
+            (L + r"[^.]{0,60}?\b(?:a travaillé|travaillait|était employée?)\b[^.]{0,90}?\b(?:pour|chez|auprès de|au service de|pour le compte de|à|au sein de)\b\s+(?:la|le|l'|les)?\s*(?:[A-Z][\wéè-]*\s){0,3}" + L, ("AN", "AG")),
+            (L + r"[^.]{0,60}?\b(?:è stat[oa] assunt[oa]|lavorava|ha lavorato|era impiegat[oa])\b[^.]{0,90}?\b(?:da|per|presso|alle dipendenze di)\b\s+(?:la|il|lo|l')?\s*(?:[A-Z][\wàè-]*\s){0,3}" + L, ("AN", "AG")),
+            (L + r"[^.]{0,60}?\bha assunto\b[^.]{0,40}?" + L, ("AG", "AN"))):
+        for m in re.finditer(rx, text[:12000]):
+            if m.group(1) != m.group(2):
+                rolle.setdefault(m.group(1), r1)
+                rolle.setdefault(m.group(2), r2)
+            break
+    for rx, rr in ((r"\b(?:Arbeitgeberin|Arbeitgeber|Arbeitgeberfirma|employeuse|employeur|datrice di lavoro|datore di lavoro)\s+(?:\w+\s)?" + L, "AG"),
+                   (r"\b(?:Arbeitnehmerin|Arbeitnehmer|Angestellte|Angestellter|employée|employé|travailleuse|travailleur|lavoratrice|lavoratore|dipendente)\s+" + L, "AN")):
+        for m in re.finditer(rx, text[:12000]):
+            rolle.setdefault(m.group(1), rr)
     # Mehrere Beschwerdeführende (z.B. A und B gegen C) sind selten; massgebend ist der erste Buchstabe
     b_bf, b_bg = buchst(bf), buchst(bg)
     r_bf = rolle.get(b_bf)
@@ -117,6 +150,9 @@ def rollen(rec):
         r_bg = "AN" if r_bf == "AG" else "AG"
     if r_bg and not r_bf:
         r_bf = "AN" if r_bg == "AG" else "AG"
+    if not r_bf and re.search(r"Sindacat|Gewerkschaft|Syndicat|Erben des|hoirs de|eredi", bf):
+        r_bf = "AN"
+        r_bg = r_bg or "AG"
     if r_bf == r_bg:
         r_bf = None
     # beide Parteien haben Beschwerde geführt (Rubrum mit zwei Verfahren)
@@ -132,7 +168,7 @@ THEMEN = [
     ("ueberstunden", r"Überstunden|Überzeit|heures supplémentaires|travail supplémentaire|ore supplementari|lavoro straordinario", ["321c"]),
     ("konkurrenzverbot", r"Konkurrenzverbot|prohibition de concurrence|divieto di concorrenza|clause de non-concurrence", ["340", "340a", "340b", "340c"]),
     ("zeugnis", r"Arbeitszeugnis|certificat de travail|certificato di lavoro", ["330a"]),
-    ("bonus", r"Bonus|Gratifikation|gratification|tredicesima|13\. Monatslohn|13e salaire|Provision|commission", ["322a", "322b", "322c", "322d"]),
+    ("bonus", r"Bonus|Gratifikation|gratification|tredicesima|13\. Monatslohn|13e salaire|Provision\b|commission sur", ["322a", "322b", "322c", "322d"]),
     ("lohn", r"Lohnforderung|Lohn\b|salaire|salario|Mindestlohn|salaire minimum", ["322", "323", "323b"]),
     ("lohnfortzahlung", r"Lohnfortzahlung|Krankheit|maladie|malattia|incapacité de travail|Arbeitsunfähigkeit|perte de gain|Taggeld", ["324a", "324b"]),
     ("ferien", r"Ferien|vacances|vacanze", ["329a", "329c", "329d"]),
@@ -142,16 +178,47 @@ THEMEN = [
 ]
 
 
+TEXT_RX = {  # spezifische Begriffe, die im Volltext gezählt werden (generische wie «Lohn» nicht)
+    "fristlos": r"fristlos|licenciement imm[ée]diat|avec effet imm[ée]diat|licenziamento immediato|con effetto immediato",
+    "missbraeuchlich": r"missbräuchlich|licenciement abusif|congé abusif|résiliation abusive|licenziamento abusivo|disdetta abusiva",
+    "sperrfrist": r"Sperrfrist|temps inopportun|tempo inopportuno",
+    "ueberstunden": r"Überstunden|Überzeit|heures supplémentaires|ore supplementari|lavoro straordinario",
+    "konkurrenzverbot": r"Konkurrenzverbot|prohibition de concurrence|non-concurrence|divieto di concorrenza",
+    "zeugnis": r"Arbeitszeugnis|certificat de travail|certificato di lavoro",
+    "bonus": r"\bBonus|Gratifikation|gratification|tredicesima|13e salaire|13\. Monatslohn",
+    "lohnfortzahlung": r"Lohnfortzahlung|Krankentaggeld|incapacité de travail|Arbeitsunfähigkeit|incapacità lavorativa",
+    "ferien": r"Ferienlohn|Ferienanspruch|Ferientage|droit aux vacances|indemnité de vacances|vacances non prises|giorni di vacanza",
+    "persoenlichkeit": r"Mobbing|harcèlement|molestie|sexuelle Belästigung|atteinte à la personnalité|Persönlichkeitsverletzung",
+    "gleichstellung": r"Gleichstellungsgesetz|\bGlG\b|\bLEg\b|\bLPar\b|Lohngleichheit|discrimination salariale",
+    "massenentlassung": r"Massenentlassung|licenciement collectif|licenziamento collettivo",
+    "gav": r"Gesamtarbeitsvertrag|\bGAV\b|convention collective|\bCCT\b|contratto collettivo|\bCCL\b",
+}
+
+
 def themen(rec):
     g = rec.get("gegenstand", "")
     arts = rec.get("art", {})
+    t = rec.get("_text", "")
     out = []
     for key, rx, artlist in THEMEN:
-        if re.search(rx, g, re.I) or sum(arts.get(a, 0) for a in artlist) >= 3:
+        n_txt = len(re.findall(TEXT_RX[key], t, re.I)) if key in TEXT_RX else 0
+        if re.search(rx, g, re.I) or sum(arts.get(a, 0) for a in artlist) >= 3 or n_txt >= 5:
             out.append(key)
+    if re.search(r"Gesamtarbeitsvertrag|convention collective|contratto collettivo|GAV|CCT|CCL", g) or len(re.findall(TEXT_RX["gav"], t)) >= 6:
+        out.append("gav")
     if "sperrfrist" in out and "missbraeuchlich" in out and not re.search(r"missbräuchlich|abusi", g, re.I):
         out.remove("missbraeuchlich")
     return out
+
+
+def verfahrensfall(rec, erg):
+    """Rein prozessuale Erledigung (Kostenvorschuss, Rückzug, Frist, Streitwert, Begründungsmangel)."""
+    g = rec.get("gegenstand", "")
+    if erg == "abgeschrieben":
+        return True
+    if re.search(r"Kostenvorschuss|avance de frais|anticipo|Rückzug|retrait|ritiro|verspätet|tardi|unentgeltliche Rechtspflege|assistance judiciaire|Fristwiederherstellung|restitution", g, re.I):
+        return True
+    return erg == "nicht_eingetreten" and len(rec.get("_text", "")) < 9000
 
 
 # ---------- Dauer, Kosten ----------
@@ -218,6 +285,22 @@ def entschaedigung(rec):
     return kand
 
 
+MITT = re.compile(r"(?:wird den Parteien|est communiqué(?:e)? aux (?:parties|mandataires des parties)|Communique le présent arrêt aux (?:parties|mandataires des parties)|è comunicat[ao] (?:alle parti|ai patrocinatori delle parti))(?:,)?\s*(?:und|et|e)\s*(?:dem|der|à la|au|aux|al|alla|all')?\s*([^\n]{5,220}?)(?:\s+schriftlich mitgeteilt|\.\s|\s*\(|,\s*(?:dem|der|à|au|al)\s+(?:Bundesamt|Office|Ufficio))", re.I)
+VI_TXT = re.compile(r"(?:Beschwerde gegen|Beschwerden gegen|recours contre|recours en matière civile contre|ricorso contro|ricorsi contro)\s[^\n]{10,300}", re.I)
+
+
+def vi_fallback(r):
+    t = r.get("_text", "")
+    vi = r.get("vorinstanz", "") or ""
+    if len(vi) < 20 or not re.search(r"\d{4}", vi[:260]):
+        m = VI_TXT.search(t[:6000])
+        if m:
+            vi = m.group(0)
+    m = MITT.search(re.sub(r"\s+", " ", t[-2500:]))
+    gericht = m.group(1).strip() if m else ""
+    return vi, gericht
+
+
 def main():
     rows = lade("roh.jsonl.gz")
     texte = {r["ref"]: r["text"] for r in lade("texte.jsonl.gz")}
@@ -227,19 +310,34 @@ def main():
         korr = json.load(open(kp, encoding="utf-8"))
     out = []
     for r in rows:
+        if re.search(r"Werklohn|Mäkler|courtage|rente de veuve|contrat d'entreprise|Werkvertrag", r.get("gegenstand", ""), re.I):
+            continue
         r["_text"] = texte.get(r["ref"], "")
         r["dispositiv"] = dispositiv(r)
         e = ergebnis(r["dispositiv"])
+        if e == "unklar":
+            tail = re.sub(r"\s+", " ", r["_text"][-1600:])
+            m = re.search(r"(?:^|\s)1\.\s", tail)
+            if m:
+                e = ergebnis(tail[m.start():])
         ro = rollen(r)
-        vi_d = vorinstanz_datum(r.get("vorinstanz", ""))
+        vi_txt, gericht = vi_fallback(r)
+        vi_d = vorinstanz_datum(vi_txt)
         rec = {"ref": r["ref"], "date": r["date"], "lang": r["lang"], "gegenstand": r.get("gegenstand", ""),
                "ergebnis": e, "beschwerde_von": ro["beschwerde_von"], "beide": ro["beide"], "themen": themen(r),
-               "kanton": gericht_vi(r.get("vorinstanz", "")), "vorinstanz_datum": vi_d,
-               "dauer_monate": None, "kosten": kosten(r.get("dispositiv", "")), "entsch_kand": entschaedigung(r)}
+               "kanton": gericht_vi(gericht) or gericht_vi(vi_txt), "vorinstanz": gericht[:160], "vi_text": re.sub(r"\s+", " ", vi_txt)[:320], "vorinstanz_datum": vi_d,
+               "dauer_monate": None, "kosten": kosten(r.get("dispositiv", "")), "entsch_kand": entschaedigung(r),
+               "verfahren": verfahrensfall(r, e), "laenge": len(r["_text"])}
         if vi_d and r["date"]:
             d0, d1 = date.fromisoformat(vi_d), date.fromisoformat(r["date"])
             m = (d1 - d0).days / 30.44
             rec["dauer_monate"] = round(m, 1) if 0 < m < 60 else None
+        th = rec["themen"]
+        fb = "337c" if "fristlos" in th else "336a" if ("missbraeuchlich" in th or "sperrfrist" in th) else "glg" if "gleichstellung" in th else None
+        b, _ = ENT.bestes(r["_text"], fb) if (fb or re.search(r"336a|337c", r["_text"])) else (None, [])
+        rec["entsch"] = {"art": b["art"], "mt": b["v"], "quelle": "auto"} if b else None
+        rec["merkmale"] = ENT.merkmale(r["_text"])
+        rec.pop("entsch_kand", None)
         rec.update(korr.get(r["ref"], {}))
         out.append(rec)
     json.dump({"stand": date.today().isoformat(), "urteile": out}, open(os.path.join(D, "urteile.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
@@ -249,9 +347,11 @@ def main():
     print("Ergebnis:", Counter(x["ergebnis"] for x in out))
     print("Beschwerde von:", Counter(x["beschwerde_von"] for x in out))
     print("Themen:", Counter(t for x in out for t in x["themen"]))
+    print("Verfahrensfälle:", sum(1 for x in out if x["verfahren"]), Counter(x["ergebnis"] for x in out if x["verfahren"]))
     print("ohne Thema:", sum(1 for x in out if not x["themen"]))
     print("Kanton:", Counter(x["kanton"] for x in out).most_common(30))
-    print("mit Dauer:", sum(1 for x in out if x["dauer_monate"]), "mit Kosten:", sum(1 for x in out if x["kosten"]), "mit Entsch.-Kandidaten:", sum(1 for x in out if x["entsch_kand"]))
+    print("Entschädigung:", Counter((x["entsch"] or {}).get("art") for x in out if x.get("entsch")), sum(1 for x in out if x.get("entsch")))
+    print("mit Dauer:", sum(1 for x in out if x["dauer_monate"]), "mit Kosten:", sum(1 for x in out if x["kosten"]))
 
 
 if __name__ == "__main__":

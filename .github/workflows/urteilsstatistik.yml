@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       teil:
-        description: "bger, kantone oder kantone_uebersicht"
+        description: "bger, kantone, kantone_voll oder kantone_uebersicht (Zeitplan: beides)"
         default: "bger"
   schedule:
     - cron: "37 3 3 * *"
@@ -29,11 +29,13 @@ jobs:
           python-version: "3.12"
       - name: Urteile holen
         env:
-          TEIL: ${{ github.event.inputs.teil || 'bger' }}
+          TEIL: ${{ github.event.inputs.teil || 'alles' }}
         run: |
           if [ "$TEIL" = "bger" ]; then python scripts/urteilsstatistik_holen.py;
           elif [ "$TEIL" = "kantone_uebersicht" ]; then NUR_UEBERSICHT=1 python scripts/urteilsstatistik_kantone.py;
-          else python scripts/urteilsstatistik_kantone.py; fi
+          elif [ "$TEIL" = "kantone_voll" ]; then VOLL_AUS_BESTAND=1 python scripts/urteilsstatistik_kantone.py;
+          elif [ "$TEIL" = "kantone" ]; then python scripts/urteilsstatistik_kantone.py;
+          else python scripts/urteilsstatistik_holen.py && python scripts/urteilsstatistik_kantone.py; fi
       - name: Speichern
         run: |
           rm -rf /tmp/us && cp -r data/urteilsstatistik /tmp/us

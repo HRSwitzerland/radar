@@ -62,6 +62,33 @@ def kuerzen(t):
     return t[:4000] + "\n[…]\n" + mitte + "\n[…]\n" + t[-3500:]
 
 
+def arbeitsrechtlich(t):
+    """Grobfilter auf den Kopf des Urteils: privates Arbeitsrecht, keine Sozialversicherung/Verwaltung/Miete."""
+    sys.path.insert(0, os.path.dirname(__file__))
+    from urteilsstatistik_kantone_auswerten import KOPF_POS, KOPF_NEG, PRIVAT
+    kopf = t[:2500]
+    return bool(KOPF_POS.search(kopf)) and not KOPF_NEG.search(kopf) and len(PRIVAT.findall(t)) >= 2
+
+
+def volltexte(rows):
+    """Für die arbeitsrechtlichen Urteile den ganzen Text holen (Begründung mit Entschädigung steht oft in der Mitte)."""
+    keep = [r for r in rows if arbeitsrechtlich(r["text"])]
+    print(f"Arbeitsrechtlich: {len(keep)} von {len(rows)}; hole Volltexte", flush=True)
+    by = {r["id"]: r for r in keep}
+    ids = list(by)
+    for i in range(0, len(ids), 40):
+        chunk = ids[i:i + 40]
+        hits = post({"size": 40, "query": {"ids": {"values": chunk}}, "_source": ["attachment.content"]})["hits"]["hits"]
+        for h in hits:
+            t = text_bereinigen(((h.get("_source") or {}).get("attachment") or {}).get("content", ""))
+            if t:
+                by[h["_id"]]["laenge"] = len(t)
+                by[h["_id"]]["text"] = t if len(t) <= 90000 else t[:30000] + "\n[…]\n" + t[-60000:]
+        if i % 400 == 0:
+            print(f"  Volltexte {i}/{len(ids)}", flush=True)
+    return keep
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     info = {"stand": date.today().isoformat(), "ab": START}
@@ -73,6 +100,17 @@ def main():
     except SystemExit:
         info["gerichte"] = {}
     print("Treffer gesamt:", info.get("total_hits"), "Gerichte:", len(info.get("gerichte", {})), flush=True)
+    if os.environ.get("VOLL_AUS_BESTAND"):
+        rows = [json.loads(l) for l in gzip.open(os.path.join(OUT, "kantone_texte.jsonl.gz"), "rt", encoding="utf-8")]
+        rows = volltexte(rows)
+        with gzip.open(os.path.join(OUT, "kantone_texte.jsonl.gz"), "wt", encoding="utf-8") as f:
+            for r in rows:
+                f.write(json.dumps(r, ensure_ascii=False) + "\n")
+        info = json.load(open(os.path.join(OUT, "kantone_info.json"), encoding="utf-8"))
+        info["urteile_arbeitsrecht"] = len(rows)
+        json.dump(info, open(os.path.join(OUT, "kantone_info.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("Fertig:", len(rows))
+        return
     if os.environ.get("NUR_UEBERSICHT"):
         json.dump(info, open(os.path.join(OUT, "kantone_info.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         return
@@ -113,6 +151,7 @@ def main():
                         break
                     start += 100
         print(f"{j}: bisher {len(rows)} Urteile", flush=True)
+    rows = volltexte(rows)
     rows.sort(key=lambda r: (r["date"], r["id"]))
     with gzip.open(os.path.join(OUT, "kantone_texte.jsonl.gz"), "wt", encoding="utf-8") as f:
         for r in rows:

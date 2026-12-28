@@ -1,0 +1,150 @@
+"""Automatische Erkennung der zugesprochenen Entschädigung (in Monatslöhnen) nach Art. 336a OR,
+Art. 337c Abs. 3 OR und Art. 5 GlG aus dem Urteilstext. Wird von urteilsstatistik_auswerten.py genutzt."""
+import re
+
+WORT = {"un": 1, "une": 1, "ein": 1, "einen": 1, "einem": 1, "uno": 1, "una": 1, "un'": 1,
+        "deux": 2, "zwei": 2, "due": 2, "trois": 3, "drei": 3, "tre": 3, "quatre": 4, "vier": 4, "quattro": 4,
+        "cinq": 5, "fünf": 5, "cinque": 5, "six": 6, "sechs": 6, "sei": 6,
+        "demi": 0.5, "halben": 0.5, "mezzo": 0.5, "anderthalb": 1.5, "eineinhalb": 1.5, "zweieinhalb": 2.5, "dreieinhalb": 3.5,
+        "viereinhalb": 4.5, "fünfeinhalb": 5.5}
+NUM = r"(\d(?:[.,]\d{1,2})?|" + "|".join(sorted(WORT, key=len, reverse=True)).replace("'", "'") + r")"
+MON = re.compile(r"(?<![\w])" + NUM + r"(\s+et\s+demi|\s+e\s+mezzo)?\s*(?:mois(?:\s+(?:de|du)\s+(?:son\s+|leur\s+)?salaire)?|Monatsl[öo]hne?n?|Monatsgeh[äa]lt(?:er|ern)?|Monatssal[äa]r(?:e|en)?|mensilit[àa]|salari\s+mensili|mesi\s+di\s+salario)", re.I)
+KW = re.compile(r"336a|337c|art\.\s*5\s*(?:al\.|Abs\.|cpv\.)?\s*\d?\s*(?:LEg|GlG|LPar)|Entschädigung|indemnit|indennit|pénalité|Pönale|Strafzahlung", re.I)
+VERWEIS = re.compile(r"arrêts? \d|\barrêt [A-Z0-9]|sentenz|Urteile? \d|Urteil [0-9]|\bBGE\b|\bATF\b|casuistique|précédent|Kasuistik|jurisprudence|Rechtsprechung|giurisprudenza|témoin|Zeug(?:e|in)|testimon|plus d'un mois|mehr als (?:einen|ein) Monat|le plus souvent|in der Regel|d'ordinaire", re.I)
+GESETZ = re.compile(r"au maximum|ne peut (?:toutefois )?(?:pas )?(?:dépasser|excéder)|sans (?:toutefois )?(?:dépasser|excéder)|n'excéd|au plus\b|maximum (?:de|légal)|nicht übersteigen|höchstens|maximal|bis zu sechs|bis maximal|non può (?:superare|eccedere)|al massimo|fino a sei|pouvant atteindre|jusqu'à six|plafon", re.I)
+ANTRAG = re.compile(r"tendant|de l'avis de|revêtirait|ouvrirait|\bserait\b|wäre\b|würde|sarebbe|\\w+rebbe\\b|pourrait|könnte|potrebbe|conclu(?:ait|ant|t|ent|aient|sions)|réclam|requiert|requis|requérai|demandai|a demandé|demande que|demandant|prétend|soutient|fait valoir|estime|selon (?:elle|lui|la recourante|le recourant)|devrait|aurait dû|reproche|critique|sollicit|verlangt|beantragt|zuzusprechen|geltend|fordert|rügt|macht .{0,40} geltend|chiesto|chiede|domand|postul|pretend|sostiene|propos|offert|offr", re.I)
+POS = re.compile(r"correspond|équival|représent|abouti|entsprechend|corrispondent|calcul|portant|allou|fix(?:é|e|ant|ait|er)|arrêt[ée]|confirm|accord|octroy|condamn|retenu|réduit|ramen|port[ée] (?:l'indemnité|à)|astreint|due?\b|justifi|approprié|équitable|zugesprochen|festgesetzt|festgelegt|bestätigt|verpflichtet|herabgesetzt|reduziert|angemessen|sprach|gewährt|bemessen|riconosc|fissat|concess|accordat|confermat|condannat|ridott|stabilit|attribuit", re.I)
+PERSON = re.compile(r"\b(?:par année|pro Dienstjahr|pro Jahr|per anno|concurrence|Konkurrenz|concorrenza|peine conventionnelle|Konventionalstrafe|pena convenzionale|Gesamtarbeitsvertrag|CCT|CCL|GAV|indemnité de départ|Abgangsentschädigung|severance|Ferien|vacances|vacanze|délai de congé|Kündigungsfrist|337c al\. 1|337c Abs\. 1|al\. 1 CO\)|art\. 49|Genugtuung|tort moral|torto morale)", re.I)
+
+
+def zahl(s, halb=False):
+    s = s.lower()
+    v = WORT.get(s)
+    if v is None:
+        try:
+            v = float(s.replace(",", "."))
+        except ValueError:
+            return None
+    return v + (0.5 if halb else 0)
+
+
+def saetze(t):
+    t = re.sub(r"\s+", " ", t)
+    t = re.sub(r"\b(art|Art|al|Abs|cpv|let|lit|ch|Ziff|n|no|consid|E|ATF|BGE|p|S|cf|vgl|resp|bzw|Fr|fr|Me|Dr|ss|ff|s|act|op|cit|lett|cons|Mio|Prof|lic|iur|sel|Nr|bzw|ca|env|etc)\.", r"\1§", t)
+    t = re.sub(r"(\d)\.(\d)", r"\1§\2", t)
+    return [x.replace("§", ".") for x in re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-ÜÉ«\"(])", t)]
+
+
+def art_aus(s, fallback=None):
+    if re.search(r"337c", s):
+        return "337c"
+    if re.search(r"336a", s):
+        return "336a"
+    if re.search(r"LEg|GlG|LPar|discrimin|Diskrimin", s, re.I):
+        return "glg"
+    if re.search(r"injustifi|immédiat|fristlos|immediat|ungerechtfertigt", s, re.I):
+        return "337c"
+    if re.search(r"abusi|missbräuch", s, re.I):
+        return "336a"
+    return fallback
+
+
+def kandidaten(text, fallback_art=None):
+    out = []
+    ss = saetze(text)
+    n = len(ss)
+    for i, s in enumerate(ss):
+        if len(s) > 900 or not KW.search(s):
+            continue
+        ms = list(MON.finditer(s))
+        if not ms:
+            continue
+        if VERWEIS.search(s):
+            continue
+        if PERSON.search(s) and not re.search(r"336a|337c al\. 3|337c Abs\. 3|LEg|GlG", s):
+            continue
+        gesetz = bool(GESETZ.search(s)) and not re.search(r"soit le maximum|au maximum légal|fixée au maximum|d\.h\. das Maximum|also das Maximum|ossia il massimo", s, re.I)
+        antrag = bool(ANTRAG.search(re.sub(r"pouv\w+ (?:en outre |encore |donc |ainsi )?prétendre|peut prétendre|pouvait réclamer|a droit|avait droit|Anspruch hat|hatte Anspruch|ha diritto|aveva diritto", "", s)))
+        pos = bool(POS.search(s))
+        for m in ms:
+            v = zahl(m.group(1), bool(m.group(2)))
+            if v is None or not (0 < v <= 6):
+                continue
+            if gesetz and v == 6:
+                continue
+            # «un peu plus d'un mois» / «environ» -> Näherung
+            vor = s[max(0, m.start() - 30):m.start()].lower()
+            if re.search(r"un peu plus d|knapp über|etwas mehr als|poco più d", vor):
+                v += 0.1
+            if re.search(r"un peu moins d|knapp|etwas weniger als|poco meno d|presque|quasi|près de", vor):
+                v -= 0.2
+            out.append({"i": i, "rel": i / max(n, 1), "v": round(v, 1), "antrag": antrag, "pos": pos,
+                        "art": art_aus(s, fallback_art), "satz": s[:400]})
+    return out
+
+
+def bestes(text, fallback_art=None):
+    """Letzte Feststellung eines Gerichts (nicht Antrag, nicht Gesetzeszitat)."""
+    k = kandidaten(text, fallback_art)
+    gut = [x for x in k if x["pos"] and not x["antrag"] and x["art"]]
+    if not gut:
+        return None, k
+    return gut[-1], k
+
+
+# ---------- Fallmerkmale für den Entschädigungs-Schätzer ----------
+JAHR = r"((?:19[5-9]\d|20[0-2]\d))"
+START = re.compile(r"(?:engag[ée]+|embauch[ée]+|employ[ée]+|au service|angestellt|eingestellt|beschäftigt|tätig|in die Dienste|arbeitete|assunt[oa]|alle dipendenze|lavora(?:va|to))[^.]{0,90}?(?:depuis|dès|à partir|le|du|seit|ab|per|am|vom|im|dal|il|nel)\s[^.]{0,25}?" + JAHR, re.I)
+ENDE = re.compile(r"(?:licenci|résili|congé|kündig|Kündigung|entlass|licenzi|disdett)[^.]{0,120}?" + JAHR, re.I)
+ALTER = re.compile(r"(?:âgée? de|im Alter von|age de|di anni|all'età di|età di)\s*(\d{2})\s*(?:ans|Jahren|anni)|(\d{2})[- ]?jährig|(\d{2}) ans(?:,| au moment| lors)", re.I)
+GEB = re.compile(r"(?:née?|geboren|Jahrgang|nat[oa])\s[^.]{0,20}?" + JAHR, re.I)
+ANC = re.compile(r"(\d{1,2}(?:[.,]5)?)\s*(?:ans|années|Jahre|Dienstjahre|anni)\s*(?:de service|d'ancienneté|d'activité|de travail|Dienst|im Betrieb|Betriebszugehörigkeit|di servizio|di attività|di lavoro)", re.I)
+LOHN = re.compile(r"(?:salaire mensuel(?: brut| net)?|Monatslohn|Monatsgehalt|monatliche[nr]? (?:Brutto|Netto)?lohn|salario mensile(?: lordo| netto)?)[^.\d]{0,40}?(\d{1,3}(?:['’ ]\d{3})+|\d{4,6})", re.I)
+
+FAKTOREN = {
+    "rache": r"représailles|Rachekündigung|congé-représailles|ritorsiv|Vergeltung|336 al\. 1 let\. d|336 Abs\. 1 lit\. d",
+    "krankheit": r"incapacité de travail|Arbeitsunfähigkeit|maladie|Krankheit|incapacità lavorativa|malattia|burn-?out|dépression|Depression",
+    "schwanger": r"grossesse|Schwangerschaft|gravidanza|maternité|Mutterschaft",
+    "gewerkschaft": r"syndica|Gewerkschaft|représentant du personnel|Personalvertret|sindaca|commission du personnel",
+    "persoenlichkeit": r"harcèlement|Mobbing|atteinte à la personnalité|Persönlichkeitsverletzung|molestie|humili|demütig|blâm",
+    "mitverschulden": r"faute concomitante|Mitverschulden|colpa concomitante|Selbstverschulden|faute de l.employée?\\b|faute du travailleur",
+    "verdacht": r"soupçon|Verdacht|sospett|accusation|Vorwurf|vol\b|Diebstahl|furto",
+    "anhoerung": r"sans (?:l'|avoir )?entendu|sans avertissement|ohne Anhörung|ohne Verwarnung|keine Verwarnung|senza (?:essere )?sentit|senza avvertimento|brutal|brusque|abrupt|brüsk",
+}
+
+
+def merkmale(text):
+    t = re.sub(r"\s+", " ", text)
+    kopf = t[:int(len(t) * 0.6)] if len(t) > 6000 else t
+    out = {}
+    m = START.search(kopf)
+    s_j = int(m.group(1)) if m else None
+    e_j = None
+    if m:
+        for m2 in ENDE.finditer(kopf, m.end()):
+            j = int(m2.group(1))
+            if s_j <= j <= s_j + 45:
+                e_j = j
+                break
+    m = ANC.search(kopf)
+    if m:
+        out["dienstjahre"] = float(m.group(1).replace(",", "."))
+    elif s_j and e_j:
+        out["dienstjahre"] = float(e_j - s_j)
+    m = ALTER.search(kopf)
+    if m:
+        a = int(next(g for g in m.groups() if g))
+        if 16 <= a <= 70:
+            out["alter"] = a
+    elif e_j:
+        m = GEB.search(kopf)
+        if m and 16 <= e_j - int(m.group(1)) <= 70:
+            out["alter"] = e_j - int(m.group(1))
+    m = LOHN.search(kopf)
+    if m:
+        v = int(re.sub(r"\D", "", m.group(1)))
+        if 1500 <= v <= 60000:
+            out["lohn"] = v
+    out["jahr_kuendigung"] = e_j
+    out["faktoren"] = [k for k, rx in FAKTOREN.items() if len(re.findall(rx, t, re.I)) >= (2 if k in ("krankheit", "verdacht") else 1)]
+    return out
