@@ -35,11 +35,31 @@ KOPF_POS = re.compile(r"prud.?hom|Arbeitsgericht|arbeitsrechtlich|Arbeitsvertrag
 KOPF_NEG = re.compile(r"assurances? sociales|Sozialversicherung|IV-Stelle|Invalidenversicherung|Office cantonal de l.emploi|chômage|Arbeitslosenkasse|Arbeitslosenversicherung|"
                       r"droit administratif|Verwaltungsrecht|SPOP|Service de la population|Unfallversicherung|assurance-invalidité|Ausgleichskasse|caisse de compensation|"
                       r"Strafkammer|pénal|Steuer|fiscal|Personalrecht|LPAC|statut du personnel|Kindes- und Erwachsenen|Migrationsamt|\bbail\b|Miet|locazione|locataire|"
-                      r"assicurazion|Krankenversicher|Schuldbetreibung|poursuite|Konkurs|faillite|Ehe|divorce|divorzio", re.I)
+                      r"assicurazion|Krankenversicher|Schuldbetreibung|poursuite|Konkurs|faillite|\bEhe|divorce|divorzio|CHAMBRE ADMINISTRATIVE|Chambre administrative|"
+                      r"Rechtsöffnung|mainlevée|rigetto dell.opposizione|SchKG|\bLP\b|\bLEF\b|LAFam|FamZG|allocations? familiales|bourses|police du commerce|"
+                      r"Verwaltungsgericht|Tribunale cantonale amministrativo|droit public", re.I)
+STARK = re.compile(r"prud.?hom|Arbeitsgericht|arbeitsrechtlich|Forderung aus Arbeits|Pretura.{0,60}lavoro|diritto del lavoro|contratto di lavoro|"
+                   r"Geschäfts-Nr\.:\s*LA\d|droit du travail|contrat de travail|Arbeitsvertrag|Lohnforderung", re.I)
+STARK_NEG = re.compile(r"Scheidung|divorce|divorzio|Eheschutz|assurances? sociales|Sozialversicherung|Invalidenversicherung|assurance-invalidité|"
+                       r"chômage|Arbeitslosen|CHAMBRE ADMINISTRATIVE|Chambre administrative|Verwaltungsgericht|Rechtsöffnung|mainlevée", re.I)
+
+
+def ist_arbeitsrecht(t):
+    kopf = t[:2500]
+    kns = re.sub(r"\s", "", kopf).lower()
+    if re.search(r"assurancessociales|droitadministratif|verwaltungsgericht|sozialversicherung|assicurazionisociali|chambreadministrative", kns):
+        return False
+    if STARK.search(kopf) and not STARK_NEG.search(kopf):
+        return True
+    return bool(KOPF_POS.search(kopf)) and not KOPF_NEG.search(kopf) and len(PRIVAT.findall(t)) >= 2
+
+
 ZAHL = re.compile(r"\b\d{1,3}(?:['’]\d{3})+(?:[.,]\d{2})?\b")
 
 
 def gericht(hier):
+    if "GE_CJ" in hier and "GE_CJ_003" not in hier:
+        return None  # Genf: nur die Chambre des prud'hommes der Cour de justice
     for k in GERICHTE:
         if k in hier:
             return k
@@ -61,9 +81,9 @@ def ergebnis(d):
     x = d[:1500].lower()
     if re.search(r"abgeschrieben|rayée? du rôle|stralciat|gegenstandslos|sans objet|privo d'oggetto|retrait de l'appel|rückzug", x[:400]):
         return "abgeschrieben"
-    teil = re.search(r"teilweise gutgeheissen|teilweise gutgeheißen|partiellement admis|parzialmente accolt|admet partiellement|réforme partiellement", x)
-    gut = re.search(r"(?:berufung|beschwerde|appel|recours|appello|ricorso)[^.]{0,80}(?:gutgeheissen|gutgeheißen|admis|accolt)|(?:admet|accoglie) l[ae'] ?(?:appel|recours|appello|ricorso)|\bannule\b|\bréforme\b|aufgehoben|annullat|riformat", x)
-    ab = re.search(r"(?:berufung|beschwerde|appel|recours|appello|ricorso)[^.]{0,80}(?:abgewiesen|rejet|respint)|rejette l'appel|rejette le recours|\bconfirme\b|bestätigt|confermat|respinge", x)
+    teil = re.search(r"teilweise gutgeheissen|teilweise gutgeheißen|partiellement admis|parzialmente accolt|admet partiellement|l'admet partiellement|réforme partiellement|in parte", x)
+    gut = re.search(r"(?:berufung|beschwerde|appel|recours|appello|ricorso)[^.]{0,80}(?:gutgeheissen|gutgeheißen|admis|accolt)|(?:admet|accoglie) l[ae'] ?(?:appel|recours|appello|ricorso)|\bannule\b|\bréforme\b|l'admet|les admet|renvoie la cause|zurückgewiesen|aufgehoben|annullat|riformat", x)
+    ab = re.search(r"(?:berufung|beschwerde|appel|recours|appello|ricorso)[^.]{0,80}(?:abgewiesen|rejet|respint)|rejette l'appel|rejette le recours|\b(?:le|la|les) rejette\b|rejette ledit|rejette (?:cet|ces) |\bconfirme\b|bestätigt|confermat|respinge", x)
     nicht = re.search(r"nicht eingetreten|irrecevable|inammissibil|n'entre pas en matière", x)
     if teil or (gut and ab):
         return "teilweise"
@@ -123,10 +143,11 @@ def main():
             continue
         arts = Counter(ART_RX.findall(t))
         kopf = t[:2500]
-        if not KOPF_POS.search(kopf) or KOPF_NEG.search(kopf) or len(PRIVAT.findall(t)) < 2:
+        if not ist_arbeitsrecht(t):
             raus["kein_arbeitsrecht"] += 1
             continue
-        if len(OEFFENTLICH.findall(t)) >= 2:
+        arbeitsgericht = re.search(r"prud.?hom|Arbeitsgericht|Pretura|arbeitsrechtliche Forderung|Forderung aus Arbeitsvertrag", kopf, re.I)
+        if not arbeitsgericht and len(OEFFENTLICH.findall(t)) >= 2:
             raus["oeffentlich"] += 1
             continue
         kt = g[:2]

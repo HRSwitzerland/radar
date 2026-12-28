@@ -65,9 +65,8 @@ def kuerzen(t):
 def arbeitsrechtlich(t):
     """Grobfilter auf den Kopf des Urteils: privates Arbeitsrecht, keine Sozialversicherung/Verwaltung/Miete."""
     sys.path.insert(0, os.path.dirname(__file__))
-    from urteilsstatistik_kantone_auswerten import KOPF_POS, KOPF_NEG, PRIVAT
-    kopf = t[:2500]
-    return bool(KOPF_POS.search(kopf)) and not KOPF_NEG.search(kopf) and len(PRIVAT.findall(t)) >= 2
+    from urteilsstatistik_kantone_auswerten import ist_arbeitsrecht
+    return ist_arbeitsrecht(t)
 
 
 def volltexte(rows):
