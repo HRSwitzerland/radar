@@ -1702,7 +1702,9 @@
   "Verpflegung": "Vitto",
   "Verrechnungssteuer": "Imposta preventiva",
   "Bundesverwaltungsgericht": "Tribunale amministrativo federale",
-  "Zivildienst": "Servizio civile"
+  "Zivildienst": "Servizio civile",
+  "Karenzentschädigung": "Indennità di carenza",
+  "Konventionalstrafe": "Pena convenzionale"
  },
  "sub": {
   "Ereignis vom ": "Evento del ",

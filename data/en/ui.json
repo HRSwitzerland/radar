@@ -1702,7 +1702,9 @@
   "Verpflegung": "Meals",
   "Verrechnungssteuer": "Withholding tax (Verrechnungssteuer)",
   "Bundesverwaltungsgericht": "Federal Administrative Court",
-  "Zivildienst": "Civilian service"
+  "Zivildienst": "Civilian service",
+  "Karenzentschädigung": "Non-compete compensation",
+  "Konventionalstrafe": "Contractual penalty"
  },
  "sub": {
   "Ereignis vom ": "Event of ",
