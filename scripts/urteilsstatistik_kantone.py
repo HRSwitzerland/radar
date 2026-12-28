@@ -68,6 +68,9 @@ def main():
     except SystemExit:
         info["gerichte"] = {}
     print("Treffer gesamt:", info.get("total_hits"), "Gerichte:", len(info.get("gerichte", {})), flush=True)
+    if os.environ.get("NUR_UEBERSICHT"):
+        json.dump(info, open(os.path.join(OUT, "kantone_info.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        return
     # 2) Volltexte holen, Jahr für Jahr in Halbmonaten (Seitenlimit der Suche)
     rows = []
     gesehen = set()
