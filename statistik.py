@@ -142,6 +142,13 @@ def table(head, rows, cls="us-table"):
     return f'<div class="us-tablewrap"><table class="{cls}"><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div>'
 
 
+def kosten_table(head, rows):
+    """Tabelle, die auf schmalen Bildschirmen zu Karten wird (Spaltentitel als data-label)."""
+    th = "".join(f'<th scope="col">{h}</th>' for h in head)
+    tr = "".join("<tr>" + f'<th scope="row">{r[0]}</th>' + "".join(f'<td data-label="{head[k + 1]}">{c}</td>' for k, c in enumerate(r[1:])) + "</tr>" for r in rows)
+    return f'<div class="us-tablewrap"><table class="us-table es-cost"><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div>'
+
+
 def details_table(summary, head, rows):
     return f'<details class="us-details"><summary>{summary}</summary>{table(head, rows)}</details>'
 
@@ -562,6 +569,26 @@ def build_rechner(B_, R, K):
     n = len(data)
     n336 = sum(1 for d in data if d["a"] == "336a")
     n337 = sum(1 for d in data if d["a"] == "337c")
+    E = R["entsch"]
+    w = {a: [(x["mt"], gw(x["date"])) for x in E if x["art"] == a and x["mt"] > 0] for a in ("336a", "337c")}
+    st = {a: (fmt(median(v)), fmt(q(v, 0.25)), fmt(q(v, 0.75)), round(100 * sum(1 for x in v if x[0] >= 6) / max(1, len(v)))) for a, v in w.items()}
+    (m6, l6, h6, x6), (m7, l7, h7, x7) = st["336a"], st["337c"]
+    bsp_lo, bsp_hi = 24000 + 8000 * q(w["337c"], 0.25), 24000 + 8000 * q(w["337c"], 0.75)
+    faq = [
+        ("Was kostet eine missbräuchliche Kündigung den Arbeitgeber?",
+         f"Das Gericht kann eine Entschädigung von höchstens sechs Monatslöhnen zusprechen (Art. 336a OR). In den ausgewerteten Urteilen lag sie meist bei {l6} bis {h6} Monatslöhnen, im Mittel bei {m6}. Das Maximum gab es nur in rund {x6} Prozent der Fälle. Die Kündigung bleibt gültig; dazu kommen allenfalls Anwaltskosten."),
+        ("Was kostet eine ungerechtfertigte fristlose Kündigung?",
+         f"Die Arbeitgeberin schuldet den Lohn bis zum Ende der ordentlichen Kündigungsfrist, abzüglich dessen, was die Person anderweitig verdient (Art. 337c Abs. 1 und 2 OR). Dazu kommt eine Entschädigung von höchstens sechs Monatslöhnen. Gerichte sprachen meist {l7} bis {h7} Monatslöhne zu, im Mittel {m7}."),
+        ("Wie hoch ist die Entschädigung bei missbräuchlicher Kündigung im Durchschnitt?",
+         f"Im Mittel {m6} Monatslöhne, die mittlere Hälfte der Urteile liegt zwischen {l6} und {h6} Monatslöhnen. Grundlage sind {n336} Schweizer Urteile mit bezifferter Entschädigung, neuere Urteile zählen stärker."),
+        ("Wovon hängt die Höhe der Entschädigung ab?",
+         "Massgebend sind die Schwere des Fehlverhaltens der kündigenden Partei, die Dauer des Arbeitsverhältnisses, das Alter, die wirtschaftlichen Folgen für die gekündigte Person und ein allfälliges Mitverschulden. Langjährige und ältere Mitarbeitende erhalten in den Urteilen deutlich mehr, ein Mitverschulden senkt die Entschädigung."),
+        ("Wie gross ist das Risiko bei der Kündigung älterer Mitarbeitender?",
+         "Bei älteren Mitarbeitenden mit vielen Dienstjahren verlangt das Bundesgericht eine erhöhte Fürsorgepflicht: Sie müssen vor der Kündigung angehört werden, und es ist nach milderen Lösungen zu suchen. Fehlt das, kann die Kündigung missbräuchlich sein, und die Entschädigung fällt wegen Alter und Dienstjahren höher aus."),
+        ("Wie senkt der Arbeitgeber das Kostenrisiko einer Kündigung?",
+         "Kündigungsgrund sauber dokumentieren, vorher anhören und bei Leistungsmängeln schriftlich verwarnen, Sperrfristen prüfen und nicht kurz nach einer berechtigten Forderung kündigen. Fristlos nur bei schwerer Verfehlung und innert weniger Arbeitstage. Im Streitfall ist ein Vergleich oft günstiger als ein Urteil; die geschätzte Spanne hilft als Verhandlungsbasis."),
+    ]
+    faq_html = "".join(f'<details class="faq-item"><summary>{e(qq)}</summary><p>{e(a)}</p></details>' for qq, a in faq)
     fak = "".join(f'<label class="es-chk"><input type="checkbox" name="fak" value="{k}"> {e(v)}</label>' for k, v in FAKTOR_DE.items() if k != "mitverschulden")
     mvw = "".join(f'<label class="es-seg"><input type="radio" name="mv" value="{v}"{" checked" if v == "0" else ""}> <span>{e(t)}</span></label>'
                   for v, t in (("0", "keines"), ("0.2", "leicht (−20 %)"), ("0.4", "erheblich (−40 %)"), ("0.6", "schwer (−60 %)")))
@@ -584,13 +611,30 @@ def build_rechner(B_, R, K):
     body = f"""<section class="cat-hero" style="{B_.cat_style('arbeitsrecht')}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{B_.ICONS['arbeitsrecht']}</span>
   <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="{up}tools.html">Tools</a> › <a href="index.html">Rechner</a></div><span class="hand">Neu</span>
-  <h1>Entschädigungs-Schätzer bei Kündigung</h1>
-  <p class="lead">Wie viele Monatslöhne sprechen Gerichte bei einer missbräuchlichen oder ungerechtfertigten fristlosen Kündigung zu? Gib die Eckdaten deines Falls ein: Der Schätzer sucht die ähnlichsten von {n} Urteilen und zeigt dir die übliche Spanne.</p></div>
+  <h1>Was kostet eine Kündigung? Entschädigungs-Schätzer</h1>
+  <p class="lead">Wie hoch ist das Kostenrisiko bei einer missbräuchlichen oder ungerechtfertigten fristlosen Kündigung? Gib die Eckdaten deines Falls ein: Der Schätzer sucht die ähnlichsten von {n} Schweizer Urteilen und zeigt dir die übliche Entschädigung.</p>
+  <p class="es-kurz">Kurz gesagt: Gerichte sprechen bei missbräuchlicher Kündigung meist {l6} bis {h6} Monatslöhne zu, bei ungerechtfertigter fristloser Kündigung {l7} bis {h7}. Das Maximum von sechs Monatslöhnen ist selten.</p></div>
 </div></section>
 <div class="narrow page calc-page" style="{B_.cat_style('arbeitsrecht')}">
 {form}
 <div class="calc-note"><p><b>Wichtig:</b> Die Schätzung beruht auf veröffentlichten Urteilen ({n336} zu missbräuchlichen, {n337} zu fristlosen Kündigungen) und zeigt, was Gerichte in ähnlichen Fällen zugesprochen haben. Jeder Fall ist anders, und die meisten Streitigkeiten enden mit einem Vergleich. Keine Rechtsberatung: Für deinen Fall lohnt sich eine Beratung, etwa bei einer Fachperson für Arbeitsrecht, deinem Verband oder der Gewerkschaft.</p>
 <p class="refs-label">Rechtsgrundlagen</p><div class="refs"><span class="ref">Art. 336 OR</span><span class="ref">Art. 336a OR</span><span class="ref">Art. 336b OR</span><span class="ref">Art. 337c OR</span><span class="ref">Art. 5 GlG</span></div></div>
+<h2 id="kosten">Was kostet eine Kündigung den Arbeitgeber?</h2>
+<p>Eine Kündigung bleibt in der Schweiz auch dann gültig, wenn sie missbräuchlich oder die fristlose Entlassung ungerechtfertigt war. Das Risiko ist finanziell: Diese Posten kommen auf die Arbeitgeberin zu, wenn sie vor Gericht verliert.</p>
+{kosten_table(["Kostenposten", "Missbräuchliche Kündigung", "Ungerechtfertigte fristlose Kündigung"], [
+        ("Entschädigung", f"höchstens 6 Monatslöhne, meist {l6} bis {h6} (Mittel {m6})", f"höchstens 6 Monatslöhne, meist {l7} bis {h7} (Mittel {m7})"),
+        ("Lohn", "läuft bis zum Ende der Kündigungsfrist ohnehin weiter", "Lohn bis zum Ende der ordentlichen Kündigungsfrist, abzüglich anderweitigem Verdienst"),
+        ("Gerichtskosten", "keine bis CHF 30’000 Streitwert", "keine bis CHF 30’000 Streitwert"),
+        ("Anwalt", "eigene Kosten; wer verliert, zahlt unter Umständen der Gegenseite eine Parteientschädigung", "eigene Kosten; wer verliert, zahlt unter Umständen der Gegenseite eine Parteientschädigung")])}
+<p><b>Beispiel:</b> Monatslohn CHF 8’000, fristlose Entlassung ohne genügenden Grund, Kündigungsfrist drei Monate. Lohn für die Kündigungsfrist CHF 24’000, dazu eine Entschädigung von meist {l7} bis {h7} Monatslöhnen. Das ergibt rund CHF {chf(bsp_lo)} bis {chf(bsp_hi)}, ohne Anwaltskosten und Sozialversicherungsbeiträge auf dem Lohn.</p>
+<h2 id="risiko">So senkst du das Risiko</h2>
+<ul>
+<li><b>Grund dokumentieren:</b> Leistungsmängel in Gesprächen festhalten und schriftlich verwarnen, bevor du kündigst (<a href="{up}vorlagen/verwarnung.html">Vorlage Verwarnung</a>).</li>
+<li><b>Anhören:</b> Vor allem ältere und langjährige Mitarbeitende vor der Kündigung anhören und mildere Lösungen prüfen (<a href="{up}thema/kuendigung-aeltere-mitarbeitende.html">Kündigung älterer Mitarbeitender</a>).</li>
+<li><b>Timing prüfen:</b> Nicht kurz nach einer berechtigten Forderung kündigen (Rachekündigung). Beachte die <a href="kuendigung.html">Sperrfristen bei Krankheit und Unfall</a>.</li>
+<li><b>Fristlos nur ausnahmsweise:</b> Nur bei schwerer Verfehlung und innert weniger Arbeitstage. Im Zweifel ordentlich kündigen und freistellen (<a href="{up}thema/fristlose-kuendigung.html">fristlose Kündigung</a>).</li>
+<li><b>Vergleich prüfen:</b> Ein Vergleich ist oft günstiger als ein Urteil. Die geschätzte Spanne hilft dir als Verhandlungsbasis (<a href="{up}thema/aufhebungsvertrag.html">Aufhebungsvertrag</a>).</li>
+</ul>
 <h2>So funktioniert der Schätzer</h2>
 <p>Das Gesetz erlaubt bei missbräuchlicher und bei ungerechtfertigter fristloser Kündigung eine Entschädigung von <b>höchstens sechs Monatslöhnen</b>. Innerhalb dieses Rahmens entscheidet das Gericht nach Ermessen. Massgebend sind gemäss Bundesgericht vor allem die Schwere des Fehlverhaltens, die Art der Kündigung, die Dauer des Arbeitsverhältnisses, das Alter, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden.</p>
 <p>Der Schätzer vergleicht deine Angaben mit allen ausgewerteten Urteilen, in denen eine Entschädigung beziffert ist. Je genauer ein Urteil zu deinem Fall passt, desto mehr Einfluss hat es: Verglichen werden Art der Kündigung, Dienstjahre, Alter und die angekreuzten Umstände; sehr ähnliche Urteile zählen ein Vielfaches von entfernt ähnlichen. Neuere Urteile zählen zudem stärker: Ein zehn Jahre altes Urteil hat halb so viel Gewicht wie ein aktuelles. Zusätzlich werden Dienstjahre und Alter eingerechnet: Wie stark sie die Entschädigung erhöhen, ist aus den Urteilen geschätzt; ein Urteil mit weniger Dienstjahren als in deinem Fall wird deshalb hochgerechnet, eines mit mehr heruntergerechnet. Gezeigt wird die mittlere Hälfte der zugesprochenen Beträge. Kantonale Urteile, die das Bundesgericht später geändert hat, sind nicht enthalten. Die Merkmale der Urteile werden automatisch aus dem Text gelesen und können im Einzelfall unvollständig sein; prüfe die verlinkten Urteile selbst.</p>
@@ -602,6 +646,8 @@ def build_rechner(B_, R, K):
 <li><b>Kosten:</b> Bis zu einem Streitwert von CHF 30’000 sind arbeitsrechtliche Verfahren vor den kantonalen Gerichten kostenlos (Art. 114 ZPO); Anwaltskosten trägt man aber in der Regel selbst.</li>
 <li><b>Lohnbasis:</b> Gerechnet wird mit dem Bruttolohn, inklusive regelmässiger Lohnbestandteile wie dem anteiligen 13. Monatslohn.</li>
 </ul>
+<h2 id="faq">Häufige Fragen</h2>
+<div class="faq">{faq_html}</div>
 <p>Alle Zahlen und die Methode findest du in der <a href="{up}urteile/statistik.html">Urteils-Statistik Arbeitsrecht</a>.</p>
 <h2>Weitere Rechner</h2><div class="tool-chips">{''.join(f'<a class="tool-chip" href="{kk}.html" style="{B_.cat_style(cc)}">{B_.ICONS[cc]}{e(tt)}</a>' for kk, tt, _, cc in B_.tools.RECHNER)}</div>
 </div>
@@ -609,10 +655,13 @@ def build_rechner(B_, R, K):
 <script>{RECHNER_JS}</script>"""
     ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Entschädigungs-Schätzer bei Kündigung", "applicationCategory": "BusinessApplication",
            "operatingSystem": "Web", "url": B_.SITE_URL + "rechner/entschaedigung.html", "inLanguage": "de-CH", "isAccessibleForFree": True,
-           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF"}, "publisher": B_.PUBLISHER_LD},
+           "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF"}, "publisher": B_.PUBLISHER_LD,
+           "description": f"Schätzt die Entschädigung bei missbräuchlicher und ungerechtfertigter fristloser Kündigung in der Schweiz anhand von {n} Gerichtsurteilen.",
+           "isBasedOn": B_.SITE_URL + "urteile/statistik.html", "dateModified": (R.get("stand") or "")[:10] or None},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": qq, "acceptedAnswer": {"@type": "Answer", "text": a}} for qq, a in faq]},
           B_.breadcrumb([("Home", B_.SITE_URL), ("Tools", B_.SITE_URL + "tools.html"), ("Rechner", B_.SITE_URL + "rechner/"), ("Entschädigungs-Schätzer", B_.SITE_URL + "rechner/entschaedigung.html")])]
-    B_.write("rechner/entschaedigung.html", B_.layout("Entschädigung bei Kündigung schätzen: Schätzer nach Urteilen", body, 1, active="rechner", ld=ld,
-             desc=f"Wie hoch ist die Entschädigung bei missbräuchlicher oder fristloser Kündigung? Schätzung in Monatslöhnen anhand von {n} Schweizer Urteilen, mit den ähnlichsten Fällen."))
+    B_.write("rechner/entschaedigung.html", B_.layout("Missbräuchliche Kündigung: Entschädigung und Kosten schätzen", body, 1, active="rechner", ld=ld,
+             desc=f"Was kostet eine Kündigung? Bei missbräuchlicher Kündigung sprechen Gerichte meist {l6} bis {h6} Monatslöhne zu, bei fristloser {l7} bis {h7}. Schätzer nach {n} Urteilen."))
 
 
 def build(B_):
