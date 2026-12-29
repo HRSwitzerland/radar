@@ -1314,3 +1314,4 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
   .es-cost th[scope="row"] { font-size: 1rem; }
   .es-cost td::before { content: attr(data-label); display: block; font-size: .75rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .02em; }
 }
+.es-nl .nl-box-narrow { margin-top: 18px; }

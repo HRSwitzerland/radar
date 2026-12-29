@@ -36,7 +36,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=334b463d">
+<link rel="stylesheet" href="../../assets/style.css?v=d92543d3">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -85,6 +85,17 @@
 <button class="btn" type="submit">Estimer l'indemnité</button>
 </form>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
+<div id="es-nl" class="es-nl" hidden><div class="nl-box nl-box-narrow" id="newsletter">
+  <div><span class="hand">Newsletter · chaque mardi</span><h2>Nouveaux jugements sur le licenciement et l'indemnité</h2><p>Chaque mardi, les nouvelles décisions sur les licenciements, brièvement commentées du point de vue de l'employeur, et les principales actualités RH de la semaine. Gratuit et résiliable à tout moment.</p></div>
+  <form class="nl-inline" action="https://80169828.sibforms.com/serve/MUIFAF8TTzP9ZXL1hW2MtGJaVTUKH7lgRhNkb48Yt8alo_YicBhoCyFIAA3_EpL7A_JHF5kOEOO92yG8O4F9uFJUOWVIFH-I5mVr0H8mI8EK1w2ieV4QrDu9NHHc83WF10Xz96yNpTWu3TBKiKehPHJEJZyFb5Iy6KSdi2b4dbwymLODs3S6tom_AorYGFowgI0utqVEqtA0itCmtA==" method="post">
+    <div class="nl-row"><label class="sr-only" for="nl-email-inline">Adresse e-mail</label><input type="email" id="nl-email-inline" name="EMAIL" required autocomplete="email" placeholder="nom@entreprise.ch"><button class="btn" type="submit">S'abonner</button></div>
+    <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required><span>J'accepte que mon adresse e-mail soit enregistrée pour la newsletter et traitée par le service d'envoi Brevo. Désinscription possible en tout temps. <a href='../datenschutz.html'>Protection des données</a></span></label>
+    <input type="hidden" name="THEMA_ARBEITSRECHT" value="1"><input type="hidden" name="THEMA_GESETZE" value="1"><input type="hidden" name="THEMA_LOHN" value="1"><input type="hidden" name="THEMA_ARBEITSMARKT" value="1"><input type="hidden" name="THEMA_GESUNDHEIT" value="1"><input type="hidden" name="THEMA_DIGITAL" value="1"><input type="hidden" name="THEMA_PRAXIS" value="1"><input type="hidden" name="THEMA_LEGAL" value="1"><input type="hidden" name="EILMELDUNG" value="1">
+    <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+    <input type="hidden" name="locale" value="fr"><input type="hidden" name="html_type" value="simple">
+    <p class="nl-small">Tu reçois toutes les rubriques et de rares flashs info. <a href="../newsletter.html#anmelden">Choisir ses thèmes</a></p>
+  </form>
+</div></div>
 <div class="calc-note"><p><b>Important :</b> L'estimation repose sur des jugements publiés (164 sur des licenciements abusifs, 187 sur des licenciements immédiats) et montre ce que les tribunaux ont alloué dans des cas semblables. Chaque cas est différent, et la plupart des litiges se terminent par une transaction. Pas de conseil juridique : pour ton cas, un conseil vaut la peine, par exemple auprès d'un ou d'une spécialiste du droit du travail, de ton association ou du syndicat.</p>
 <p class="refs-label">Bases légales</p><div class="refs"><span class="ref">art. 336 CO</span><span class="ref">art. 336a CO</span><span class="ref">art. 336b CO</span><span class="ref">art. 337c CO</span><span class="ref">art. 5 LEg</span></div></div>
 <h2 id="kosten">Combien un licenciement coûte-t-il à l'employeur ?</h2>
@@ -171,7 +182,7 @@ pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)i
  var q=c._w/wmax,lab=q>0.66?L.s1:(q>0.33?L.s2:L.s3),cls=q>0.66?'s1':(q>0.33?'s2':'s3');
  h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+(Math.abs(c._v-c.m)>=0.25?' <small class="es-adj">('+L.fuerdich+' '+fm(c._v)+')</small>':'')+'</span><span class="es-sim '+cls+'">'+lab+'</span>'+(info.length?'<small>'+info.join(' · ')+'</small>':'')+'</li>';});
 h+='</ol>';
-out.innerHTML=h;out.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
+out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 f.addEventListener('submit',run);
 })();
 </script>

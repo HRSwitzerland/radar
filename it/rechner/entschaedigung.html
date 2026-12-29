@@ -36,7 +36,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=334b463d">
+<link rel="stylesheet" href="../../assets/style.css?v=d92543d3">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -85,6 +85,17 @@
 <button class="btn" type="submit">Stima l'indennità</button>
 </form>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
+<div id="es-nl" class="es-nl" hidden><div class="nl-box nl-box-narrow" id="newsletter">
+  <div><span class="hand">Newsletter · ogni martedì</span><h2>Nuove sentenze su disdetta e indennità</h2><p>Ogni martedì le nuove decisioni sulle disdette, brevemente commentate dal punto di vista del datore di lavoro, e le principali notizie HR della settimana. Gratuito e disdicibile in qualsiasi momento.</p></div>
+  <form class="nl-inline" action="https://80169828.sibforms.com/serve/MUIFAMqZooWAUzLeW-CBfCWgJ9T3T5t3nfnOB2CxuuFRuY8cWPvjC16MMGamZyvvDS68TNMaT4_vDVGoyf5rZ8tJe43mHLYVrVGaGGKh3Amj6CNNm1pq1URSE0JkTLhKJYjIAK0Nt0ofe46S8MIJkkMirKF-viu5GrzKC0wNof0E2jIKyzaT3wKioHvHkcCQIK1ieoXcld7NovmnmA==" method="post">
+    <div class="nl-row"><label class="sr-only" for="nl-email-inline">Indirizzo e-mail</label><input type="email" id="nl-email-inline" name="EMAIL" required autocomplete="email" placeholder="nome@azienda.ch"><button class="btn" type="submit">Abbonati</button></div>
+    <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required><span>Acconsento che il mio indirizzo e-mail venga salvato per la newsletter e trattato dal servizio d'invio Brevo. La disiscrizione è possibile in qualsiasi momento. <a href='../datenschutz.html'>Protezione dei dati</a></span></label>
+    <input type="hidden" name="THEMA_ARBEITSRECHT" value="1"><input type="hidden" name="THEMA_GESETZE" value="1"><input type="hidden" name="THEMA_LOHN" value="1"><input type="hidden" name="THEMA_ARBEITSMARKT" value="1"><input type="hidden" name="THEMA_GESUNDHEIT" value="1"><input type="hidden" name="THEMA_DIGITAL" value="1"><input type="hidden" name="THEMA_PRAXIS" value="1"><input type="hidden" name="THEMA_LEGAL" value="1"><input type="hidden" name="EILMELDUNG" value="1">
+    <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+    <input type="hidden" name="locale" value="it"><input type="hidden" name="html_type" value="simple">
+    <p class="nl-small">Ricevi tutte le rubriche e rare notizie flash. <a href="../newsletter.html#anmelden">Scegli tu i temi</a></p>
+  </form>
+</div></div>
 <div class="calc-note"><p><b>Importante:</b> La stima si basa su sentenze pubblicate (164 su licenziamenti abusivi, 187 su licenziamenti immediati) e mostra cosa hanno riconosciuto i tribunali in casi simili. Ogni caso è diverso e la maggior parte delle controversie si conclude con una transazione. Nessuna consulenza legale: per il tuo caso conviene una consulenza, ad esempio presso un o una specialista in diritto del lavoro, la tua associazione o il sindacato.</p>
 <p class="refs-label">Basi legali</p><div class="refs"><span class="ref">art. 336 CO</span><span class="ref">art. 336a CO</span><span class="ref">art. 336b CO</span><span class="ref">art. 337c CO</span><span class="ref">art. 5 LPar</span></div></div>
 <h2 id="kosten">Quanto costa un licenziamento al datore di lavoro?</h2>
@@ -171,7 +182,7 @@ pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)i
  var q=c._w/wmax,lab=q>0.66?L.s1:(q>0.33?L.s2:L.s3),cls=q>0.66?'s1':(q>0.33?'s2':'s3');
  h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+(Math.abs(c._v-c.m)>=0.25?' <small class="es-adj">('+L.fuerdich+' '+fm(c._v)+')</small>':'')+'</span><span class="es-sim '+cls+'">'+lab+'</span>'+(info.length?'<small>'+info.join(' · ')+'</small>':'')+'</li>';});
 h+='</ol>';
-out.innerHTML=h;out.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
+out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 f.addEventListener('submit',run);
 })();
 </script>

@@ -556,7 +556,7 @@ pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)i
  var q=c._w/wmax,lab=q>0.66?L.s1:(q>0.33?L.s2:L.s3),cls=q>0.66?'s1':(q>0.33?'s2':'s3');
  h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+(Math.abs(c._v-c.m)>=0.25?' <small class="es-adj">('+L.fuerdich+' '+fm(c._v)+')</small>':'')+'</span><span class="es-sim '+cls+'">'+lab+'</span>'+(info.length?'<small>'+info.join(' · ')+'</small>':'')+'</li>';});
 h+='</ol>';
-out.innerHTML=h;out.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
+out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 f.addEventListener('submit',run);
 })();
 """
@@ -607,7 +607,8 @@ def build_rechner(B_, R, K):
 <fieldset><legend>Mitverschulden der gekündigten Person</legend><div class="es-segs">{mvw}</div><small class="es-hint">Hat die gekündigte Person die Kündigung mitverursacht, etwa durch eigenes Fehlverhalten? Dann senken Gerichte die Entschädigung.</small></fieldset>
 <button class="btn" type="submit">Entschädigung schätzen</button>
 </form>
-<div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>"""
+<div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
+<div id="es-nl" class="es-nl" hidden>{B_.nl_inline(up, "Neue Urteile zu Kündigung und Entschädigung", "Jeden Dienstag die neuen Entscheide zu Kündigungen, kurz eingeordnet aus Arbeitgebersicht, dazu die wichtigsten HR-News der Woche. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>"""
     body = f"""<section class="cat-hero" style="{B_.cat_style('arbeitsrecht')}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{B_.ICONS['arbeitsrecht']}</span>
   <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="{up}tools.html">Tools</a> › <a href="index.html">Rechner</a></div><span class="hand">Neu</span>
