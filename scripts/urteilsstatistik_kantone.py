@@ -1,4 +1,4 @@
-"""Holt veröffentlichte arbeitsrechtliche Urteile kantonaler Gerichte ab 2006 von entscheidsuche.ch
+"""Holt veröffentlichte arbeitsrechtliche Urteile kantonaler Gerichte ab 1996 von entscheidsuche.ch
 für die Urteils-Statistik (zweiter Teil neben dem Bundesgericht).
 
 Läuft in .github/workflows/urteilsstatistik.yml nach dem Bundesgerichtsteil.
@@ -11,7 +11,7 @@ from datetime import date
 API = "https://entscheidsuche.ch/_search.php"
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "urteilsstatistik")
 UA = {"User-Agent": "HR-Radar-Urteilsstatistik (+https://hr-radar.ch)", "Content-Type": "application/json"}
-START = "2006-01-01"
+START = "1996-01-01"
 SUCHE = ('"Arbeitsvertrag" OR "Arbeitsverhältnis" OR "missbräuchliche Kündigung" OR "fristlose Kündigung" OR '
          '"contrat de travail" OR "licenciement abusif" OR "licenciement immédiat" OR '
          '"contratto di lavoro" OR "licenziamento abusivo" OR "licenziamento immediato"')

@@ -1,5 +1,5 @@
 """Holt arbeitsrechtliche Bundesgerichtsurteile (private Arbeitsverträge, Abteilungen 4A/4D)
-ab 2006 von entscheidsuche.ch (bis 2007: Dossiers 4C/4P nach altem OG) und speichert kompakte Auszüge für die Urteils-Statistik.
+ab 1996 von entscheidsuche.ch (bis 2007: Dossiers 4C/4P nach altem OG) und speichert kompakte Auszüge für die Urteils-Statistik.
 
 Läuft als GitHub Action (.github/workflows/urteilsstatistik.yml, manuell oder monatlich).
 Ergebnis: data/urteilsstatistik/roh.jsonl.gz (ein Urteil pro Zeile). Die Auswertung macht
@@ -11,7 +11,7 @@ from datetime import date
 API = "https://entscheidsuche.ch/_search.php"
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "urteilsstatistik")
 UA = {"User-Agent": "HR-Radar-Urteilsstatistik (+https://hr-radar.ch)", "Content-Type": "application/json"}
-START_JAHR = 2006
+START_JAHR = 1996
 ABT = ("4A", "4D", "4C", "4P")
 ARBEIT = re.compile(r"Arbeitsvertrag|Arbeitsverhältnis|Arbeitsrecht|Arbeitgeber|Arbeitnehmer|contrat de travail|droit du travail|"
                     r"contratto di lavoro|diritto del lavoro|Kündigung|licenciement|licenziamento|Lohn|salaire|salario|Konkurrenzverbot|"
