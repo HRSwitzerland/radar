@@ -2,6 +2,6249 @@
 "stand": "2026-12-29",
 "urteile": [
 {
+"ref": "4C-322/2002",
+"date": "2003-02-18",
+"lang": "it",
+"gegenstand": "contratto di lavoro; licenziamento immediato",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "TI",
+"vorinstanz": "",
+"vi_text": "emanata il 28 agosto 2002 dalla II Camera civile del Tribunale d'appello del Cantone Ticino. Fatti: A. Assunto per un periodo di sei mesi a partire dal 1° maggio 2000, A.________ ha lavorato alle dipendenze della X.________S.A. - quale capocuoco presso l'Albergo Y.________ - sino al 2 luglio 2000, quando è stato l",
+"vorinstanz_datum": "2002-08-28",
+"dauer_monate": 5.7,
+"kosten": null,
+"verfahren": false,
+"laenge": 16873,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 1.0,
+"jahr_kuendigung": 2001,
+"faktoren": []
+}
+},
+{
+"ref": "4C-5/2003",
+"date": "2003-03-11",
+"lang": "fr",
+"gegenstand": "prohibition de concurrence; peine conventionnelle",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"konkurrenzverbot"
+],
+"kanton": "VS",
+"vorinstanz": "",
+"vi_text": "du 19 novembre 2002 de la Cour civile II du Tribunal cantonal du canton du Valais) Faits: A. Depuis près de cinquante ans, la famille A.________ exploite à H.________ une entreprise de transport de choses, qui a revêtu la forme de diverses sociétés de personnes jusqu'au 31 décembre 1986. Le 13 janvier 1987, B.A.___",
+"vorinstanz_datum": "2002-11-19",
+"dauer_monate": 3.7,
+"kosten": 2500,
+"verfahren": false,
+"laenge": 24863,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-391/2002",
+"date": "2003-03-12",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation immédiate.",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"fristlos",
+"lohnfortzahlung"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 11 septembre 2002. Faits: A. Dès le mois de septembre 1998, les défendeurs, exploitants d'une boulangerie pâtisserie et tea-room, ont engagé la demanderesse pour un salaire mensuel net de 2'824,10 fr. a) Le 14 janvier 2000, la demanderesse ne s'es",
+"vorinstanz_datum": "2002-09-11",
+"dauer_monate": 6.0,
+"kosten": 3000,
+"verfahren": false,
+"laenge": 32225,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 0.0,
+"lohn": 2824,
+"jahr_kuendigung": 2000,
+"faktoren": [
+"krankheit",
+"schwanger",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-245/2002",
+"date": "2003-03-14",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Zeugnisänderung; Arbeitsbestätigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "ZH",
+"vorinstanz": "Obergericht des Kantons Zürich, I",
+"vi_text": "Beschluss des Obergerichts des Kantons Zürich, I. Zivilkammer, vom 31. Mai 2002. Sachverhalt: A. In einem von A.________ (Kläger) gegen die \"Y.________\" am 9. Oktober 2001 eingeleiteten Verfahren gab der Einzelrichter des Arbeitsgerichts Zürich dem Kläger unter Androhung des Nichteintretens bei Säumnis auf, die bek",
+"vorinstanz_datum": "2002-05-31",
+"dauer_monate": 9.4,
+"kosten": null,
+"verfahren": false,
+"laenge": 5810,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-2/2003",
+"date": "2003-03-25",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation immédiate; indemnisation des vacances; participation au résultat",
+"ergebnis": "teilweise",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos",
+"lohn",
+"ferien"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal vaudois du 19 décembre 2001). Faits: A. X.________ est l'un des fondateurs de la société B.________ S.A., créée en 1992 et dont il était l'administrateur et le seul actionnaire. A la suite d'une restructuration survenue en automne 1994, la société a changé sa raison sociale e",
+"vorinstanz_datum": "2001-12-19",
+"dauer_monate": 15.1,
+"kosten": 5000,
+"verfahren": false,
+"laenge": 38318,
+"entsch": null,
+"merkmale": {
+"lohn": 5500,
+"jahr_kuendigung": null,
+"faktoren": [
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-143/2002",
+"date": "2003-03-31",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "ZH",
+"vorinstanz": "Obergericht des Kantons Zürich, II",
+"vi_text": "Beschluss des Obergerichts des Kantons Zürich, II. Zivilkammer, vom 25. März 2002. Sachverhalt: A. A.________ (Kläger) arbeitete seit dem 15. Juni 1999 für die X.________ AG (Beklagte) zu einem Stundenlohn von brutto Fr. 18.--, inklusive 8,33% Ferienanteil. Dem Kläger war eine wöchentliche Arbeitszeit von 45 Stunde",
+"vorinstanz_datum": "2002-03-25",
+"dauer_monate": 12.2,
+"kosten": null,
+"verfahren": false,
+"laenge": 8542,
+"entsch": {
+"art": "337c",
+"mt": 2,
+"quelle": "auto"
+},
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-384/2002",
+"date": "2003-03-31",
+"lang": "fr",
+"gegenstand": "contrat de travail, commissions",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"bonus"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 29 octobre 2002. Faits: A. Par contrat écrit du 5 mars 1997, A.________, qui exploitait à l'époque une entreprise individuelle sous la dénomination \"Les Promotions G.________\" (ci-après: PG), a engagé B.________ en qualité d'assistant de d",
+"vorinstanz_datum": "2002-10-29",
+"dauer_monate": 5.0,
+"kosten": 5500,
+"verfahren": false,
+"laenge": 13433,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-357/2002",
+"date": "2003-04-04",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Entlassung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos",
+"missbraeuchlich"
+],
+"kanton": "SZ",
+"vorinstanz": "Kantonsgericht des Kantons Schwyz, Zivilkammer,",
+"vi_text": "Urteile des Kantonsgerichts des Kantons Schwyz, Zivilkammer, vom 13. Juni 2000 und 17. September 2002. Sachverhalt: A. Die X.________ Ltd. (Beklagte) stellte A.________ (Kläger) mit Arbeitsvertrag vom 22. November 1996 für einen Einsatz in Peking an, wobei eine Kündigungsfrist von zwölf Monaten vereinbart wurde. Am",
+"vorinstanz_datum": "2000-06-13",
+"dauer_monate": 33.7,
+"kosten": 5000,
+"verfahren": false,
+"laenge": 16626,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"rache",
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-379/2002",
+"date": "2003-04-22",
+"lang": "fr",
+"gegenstand": "protection de la personnalité du travailleur; responsabilité de l'employeur pour des faux renseignements",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"persoenlichkeit"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 9 octobre 2002 Faits: A. X.________ & Cie SA exploite le magasin «Z.________», à Genève. Dès le 12 juillet 1995, A.________ a travaillé dans ce commerce en qualité de vendeuse en parfumerie au stand W.________. Elle percevait un salaire men",
+"vorinstanz_datum": "2002-10-09",
+"dauer_monate": 6.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 17374,
+"entsch": null,
+"merkmale": {
+"lohn": 3700,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft",
+"mitverschulden"
+]
+}
+},
+{
+"ref": "4C-6/2003",
+"date": "2003-04-24",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Bonuszahlung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"bonus"
+],
+"kanton": "AG",
+"vorinstanz": "Obergericht des Kantons Aargau, 2",
+"vi_text": "Urteil des Obergerichts des Kantons Aargau, 2. Zivilkammer, vom 14. November 2002. Sachverhalt: A. A.________ (Kläger) arbeitete seit dem 1. Juli 1998 als Leiter Financial Planing/Allfinanz bei der Bank X.________ (Beklagte). Mit Schreiben vom 8. September 2000 bestätigte er gegenüber der Beklagten den gegenseitig",
+"vorinstanz_datum": "2002-11-14",
+"dauer_monate": 5.3,
+"kosten": null,
+"verfahren": false,
+"laenge": 17823,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-67/2003",
+"date": "2003-05-05",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung",
+"ergebnis": "teilweise",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos",
+"ferien"
+],
+"kanton": "ZH",
+"vorinstanz": "Obergericht des Kantons Zürich, II",
+"vi_text": "Beschluss des Obergerichts des Kantons Zürich II. Zivilkammer vom 10. Januar 2003. Sachverhalt: A. Bei der X.________ AG (Beklagte) handelt es sich um eine Ein-Frau-AG, die ein Treuhandbüro betreibt. Einzige Aktionärin und Verwaltungsrätin ist B.________, die auch die Geschäfte führt. A.________ (Klägerin) war seit",
+"vorinstanz_datum": "2003-01-10",
+"dauer_monate": 3.8,
+"kosten": null,
+"verfahren": false,
+"laenge": 21305,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit",
+"mitverschulden"
+]
+}
+},
+{
+"ref": "4C-62/2003",
+"date": "2003-05-21",
+"lang": "fr",
+"gegenstand": "contrat de travail; modification du contrat; réduction de salaire",
+"ergebnis": "teilweise",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"lohn"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 17 décembre 2002). Faits: A. Le 1er octobre 1994, X.________, une association de droit suisse active dans le domaine du tourisme, a engagé A.________ à partir du 1er janvier 1995 comme secrétaire général. Le salaire convenu s'élevait à 6'50",
+"vorinstanz_datum": "2002-12-17",
+"dauer_monate": 5.1,
+"kosten": 8000,
+"verfahren": false,
+"laenge": 16681,
+"entsch": null,
+"merkmale": {
+"lohn": 10800,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-76/2003",
+"date": "2003-06-02",
+"lang": "fr",
+"gegenstand": "contrat de travail; applicabilité d'une CCT",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"gav"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 5 février 2003. Faits: A. Par contrat de travail du 10 octobre 1996, A.________ a engagé B.________ en qualité d'ouvrier boulanger pour une durée indéterminée à compter du 21 octobre 1996. En dernier lieu, le salaire mensuel brut atteignait 3 650 f",
+"vorinstanz_datum": "2003-02-05",
+"dauer_monate": 3.8,
+"kosten": null,
+"verfahren": false,
+"laenge": 11789,
+"entsch": null,
+"merkmale": {
+"lohn": 3650,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-92/2003",
+"date": "2003-06-12",
+"lang": "fr",
+"gegenstand": "art. 68 ss OJ; contrat de travail; recevabilité",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": null,
+"vorinstanz": "",
+"vi_text": "",
+"vorinstanz_datum": null,
+"dauer_monate": null,
+"kosten": 10000,
+"verfahren": true,
+"laenge": 8621,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-136/2002",
+"date": "2003-06-20",
+"lang": "fr",
+"gegenstand": "contrat de travail; salaire",
+"ergebnis": "teilweise",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"lohn"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal vaudois du 9 mai 2001). Faits: A. A.a Du 21 août 1989 jusqu'au 31 mai 1990, A.________ a travaillé pour le compte de X.________ S.A., une société dont le but est la fourniture de produits et de services dans le domaine de l'organisation, en particulier informatique. L'activité",
+"vorinstanz_datum": "2001-05-09",
+"dauer_monate": 25.4,
+"kosten": 5000,
+"verfahren": false,
+"laenge": 25882,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-16/2003",
+"date": "2003-06-24",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag",
+"ergebnis": "abgeschrieben",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "TG",
+"vorinstanz": "Obergericht des Kantons Thurgau",
+"vi_text": "Urteil des Obergerichts des Kantons Thurgau vom 15. August 2002. Sachverhalt: A. A.________ (nachfolgend: der Beklagte) war in der Zeitspanne vom 15. Oktober 1992 bis 31. März 2000 bei der X.________ AG (nachfolgend: die Klägerin) tätig. Zu seinen Aufgaben gehörte die Mitarbeit bei der technischen Entwicklung von P",
+"vorinstanz_datum": "2002-08-15",
+"dauer_monate": 10.3,
+"kosten": null,
+"verfahren": true,
+"laenge": 12505,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"mitverschulden"
+]
+}
+},
+{
+"ref": "4C-349/2002",
+"date": "2003-06-25",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "ZH",
+"vorinstanz": "Obergericht des Kantons Zürich, I",
+"vi_text": "Urteil des Obergerichts des Kantons Zürich, I. Zivilkammer, vom 24. September 2002. Sachverhalt: A. A.________ war bei der X.________ AG als \"Logistic Engineer\" angestellt. Am 17. August 1999 wurde er fristlos entlassen mit der Begründung, er habe innert 24 Arbeitstagen während 49,75 Stunden pornographische Darstel",
+"vorinstanz_datum": "2002-09-24",
+"dauer_monate": 9.0,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 11536,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-72/2003",
+"date": "2003-06-25",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"missbraeuchlich",
+"ferien"
+],
+"kanton": "SZ",
+"vorinstanz": "Kantonsgericht des Kantons Schwyz, Zivilkammer,",
+"vi_text": "Urteil des Kantonsgerichts des Kantons Schwyz, Zivilkammer, vom 17. September 2002. Sachverhalt: A. A________ (Kläger) arbeitete seit dem 1. Oktober 1977 als Fassadenisoleur bei der X________ AG (Beklagte). Er war teilweise im Stunden- und teilweise im Leistungslohn angestellt. Ursprünglich beruhte das Arbeitsverhä",
+"vorinstanz_datum": "2002-09-17",
+"dauer_monate": 9.2,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 17632,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-90/2003",
+"date": "2003-07-07",
+"lang": "fr",
+"gegenstand": "contrat de travail; salaire afférent aux vacances",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"lohn",
+"ferien"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal vaudois, rendu le 23 août 2002. Faits: A. La Fondation X.________ a pour but \"d'organiser la psychiatrie publique dans le secteur et dispenser les soins qui en découlent\". Elle a son siège à la clinique de X.________, sise à Y.________. Par contrat des 11 juillet et 19 septem",
+"vorinstanz_datum": "2002-08-23",
+"dauer_monate": 10.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 15006,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 15.0,
+"jahr_kuendigung": 1998,
+"faktoren": []
+}
+},
+{
+"ref": "4C-126/2003",
+"date": "2003-07-18",
+"lang": "fr",
+"gegenstand": "contrat de travail, art. 9 OLE",
+"ergebnis": "kreuz",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal vaudois du 1er avril 2003). Faits: A. Y.________ exploite un domaine agricole à A.________ et a recours à des travailleurs saisonniers. Son domaine ne nécessite pas plus de neuf mois de présence pour un ouvrier agricole. A l'époque où son père exploitait encore le dom",
+"vorinstanz_datum": "2003-04-01",
+"dauer_monate": 3.5,
+"kosten": null,
+"verfahren": false,
+"laenge": 25393,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 0.0,
+"lohn": 2920,
+"jahr_kuendigung": 2000,
+"faktoren": [
+"krankheit"
+]
+}
+},
+{
+"ref": "4C-142/2003",
+"date": "2003-07-28",
+"lang": "it",
+"gegenstand": "contratto di lavoro, lavoro straordinario;",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"ueberstunden"
+],
+"kanton": "TI",
+"vorinstanz": "",
+"vi_text": "emanata il 2 aprile 2003 dalla II Camera civile del Tribunale d'appello del Cantone Ticino. Ritenuto in fatto e considerando in diritto: 1. Dal 21 aprile 1997 al 31 luglio 1998 A.________ ha lavorato alle dipendenze di X.________ SA in qualità di architetto. Chiedendo la remunerazione di 502 ore di lavoro supplem",
+"vorinstanz_datum": "2003-04-02",
+"dauer_monate": 3.8,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 9052,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-109/2003",
+"date": "2003-07-30",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Entlassung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos",
+"persoenlichkeit"
+],
+"kanton": "BE",
+"vorinstanz": "",
+"vi_text": "Urteil des Appellationshofs des Kantons Bern, I. Zivilkammer, vom 11. Februar 2003. Sachverhalt: A. P.________ (Kläger) schloss am 29. Mai 2000 mit der A.________ AG einen Arbeitsvertrag als Mitarbeiter User Services/ Call Center ab. Der Arbeitsbeginn wurde auf den 1. Juli 2000 festgesetzt. Später wurde die A._____",
+"vorinstanz_datum": "2003-02-11",
+"dauer_monate": 5.6,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 18713,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-128/2003",
+"date": "2003-07-30",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"bonus"
+],
+"kanton": "VS",
+"vorinstanz": "",
+"vi_text": "de la Cour civile II du Tribunal cantonal du canton du Valais du 21 mars 2003. Faits: A. M.________, de nationalité yougoslave, a résidé en Suisse de 1986 à 1991 avec le statut de saisonnier (permis A). Le 25 octobre 1991, il a obtenu un permis B. M.________ a été engagé en 1986 par l'entreprise de peinture R.___",
+"vorinstanz_datum": "2003-03-21",
+"dauer_monate": 4.3,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 20224,
+"entsch": {
+"art": "337c",
+"mt": 2.8,
+"quelle": "auto"
+},
+"merkmale": {
+"dienstjahre": 3.0,
+"jahr_kuendigung": 1992,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-181/2003",
+"date": "2003-08-18",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation; certificat de travail",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"zeugnis"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 30 avril 2003. Le Tribunal fédéral considère en fait et en droit: 1. 1.1 A.________ a été engagé, avec effet au 1er septembre 1998, comme représentant commercial, par X.________ SA. Son salaire mensuel brut, versé 13 fois l'an, était de 7'",
+"vorinstanz_datum": "2003-04-30",
+"dauer_monate": 3.6,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 10860,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-151/2003",
+"date": "2003-08-26",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "FR",
+"vorinstanz": "",
+"vi_text": "de la IIe Cour d'appel du Tribunal cantonal fribourgeois du 16 avril 2003). Faits: A. En 1998 et en 1999, A.________, membre du comité de X.________, a été salarié de cette association. Sa rémunération s'élevait à 7'000 fr. bruts par mois, plus les allocations familiales et une part correspondant au 13ème salaire.",
+"vorinstanz_datum": "2003-04-16",
+"dauer_monate": 4.3,
+"kosten": null,
+"verfahren": false,
+"laenge": 17968,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-146/2003",
+"date": "2003-08-28",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"ueberstunden",
+"ferien"
+],
+"kanton": "TG",
+"vorinstanz": "Obergericht des Kantons Thurgau",
+"vi_text": "Urteil des Obergerichts des Kantons Thurgau vom 17. Oktober 2002. Sachverhalt: A. A.________ (Kläger) trat am 1. Juli 1997 bei B.________ (Beklagter) eine Stelle als Lastwagenchauffeur an. Mündlich vereinbarten die Parteien einen Nettolohn von Fr. 4'500.-- pro Monat. Der Kläger kündigte das Arbeitsverhältnis auf de",
+"vorinstanz_datum": "2002-10-17",
+"dauer_monate": 10.3,
+"kosten": null,
+"verfahren": false,
+"laenge": 21469,
+"entsch": null,
+"merkmale": {
+"lohn": 2000,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-222/2003",
+"date": "2003-09-02",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "BL",
+"vorinstanz": "Kantonsgericht Basel-Landschaft, Abteilung Zivil- und Strafrecht,",
+"vi_text": "Urteil des Kantonsgerichts Basel-Landschaft, Abteilung Zivil- und Strafrecht, vom 27. Mai 2003. Sachverhalt: A. Z.________ (Klägerin) stand seit dem 1. Januar 2001 als Krankenschwester in einem Arbeitsverhältnis mit der X.________ (Beklagte), vorerst mit einem Beschäftigungsgrad von 60%, später von 80%. Auf ihr Beg",
+"vorinstanz_datum": "2003-05-27",
+"dauer_monate": 3.2,
+"kosten": null,
+"verfahren": false,
+"laenge": 14942,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"schwanger"
+]
+}
+},
+{
+"ref": "4C-129/2003",
+"date": "2003-09-05",
+"lang": "fr",
+"gegenstand": "contrat de travail; interprétation d'un plan social",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"missbraeuchlich",
+"zeugnis",
+"persoenlichkeit",
+"massenentlassung"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 12 novembre 2002. Faits: A. A.________ est entrée au service de la banque Y.________ SA (ci-après: Y.________) dès le 1er octobre 1985, en qualité d'assistante sociale rattachée à la région de Genève. Elle avait le titre de mandataire comme",
+"vorinstanz_datum": "2002-11-12",
+"dauer_monate": 9.8,
+"kosten": 6000,
+"verfahren": false,
+"laenge": 37239,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 15.0,
+"alter": 55,
+"jahr_kuendigung": 2000,
+"faktoren": [
+"rache",
+"krankheit",
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-78/2003",
+"date": "2003-09-05",
+"lang": "fr",
+"gegenstand": "contrat de travail; salaire afférent aux vacances",
+"ergebnis": "kreuz",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"lohn",
+"ferien"
+],
+"kanton": null,
+"vorinstanz": "",
+"vi_text": "",
+"vorinstanz_datum": null,
+"dauer_monate": null,
+"kosten": 7500,
+"verfahren": false,
+"laenge": 39897,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-189/2003",
+"date": "2003-09-23",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement abusif",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"missbraeuchlich",
+"persoenlichkeit"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal vaudois du 29 janvier 2003). Faits: A. En août 1979, A.________ a été engagée en qualité d'aide-infirmière par l'Hôpital du district de Y.________. En 1995, des procédures d'évaluation du personnel ont été introduites dans l'hôpital. Le rapport relatif à l'entretien d",
+"vorinstanz_datum": "2003-01-29",
+"dauer_monate": 7.8,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 23567,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-74/2003",
+"date": "2003-10-02",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag",
+"ergebnis": "teilweise",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"ueberstunden",
+"lohn",
+"ferien",
+"gav"
+],
+"kanton": null,
+"vorinstanz": "Obergericht von Appenzell A.Rh., 2",
+"vi_text": "Urteil des Obergerichts von Appenzell A.Rh., 2. Abteilung, vom 26. November 2002. Sachverhalt: A. B.________ (Klägerin) war vom 1. Januar 1995 bis zum 30. September 1999 bei A.________ (Beklagter) im Landgasthof X._______ als Küchenhilfe und \"Frau für Alles\" angestellt. Am 4. Februar 1999 ersuchte sie den Beklagten",
+"vorinstanz_datum": "2002-11-26",
+"dauer_monate": 10.2,
+"kosten": 3000,
+"verfahren": false,
+"laenge": 29683,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-168/2003",
+"date": "2003-10-17",
+"lang": "it",
+"gegenstand": "contratto di lavoro; piano sociale",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"gav"
+],
+"kanton": "TI",
+"vorinstanz": "",
+"vi_text": "emanata il 7 maggio 2003 dalla II Camera civile del Tribunale d'appello del Cantone Ticino. Fatti: A. Il 6 ottobre 1977 A.________ ha iniziato a lavorare per la B.________ S.A. quale stampatore nel reparto forgiatura. Nel 1998, a seguito di una ristrutturazione aziendale, questo reparto ha cessato la produzione e",
+"vorinstanz_datum": "2003-05-07",
+"dauer_monate": 5.4,
+"kosten": null,
+"verfahren": false,
+"laenge": 19076,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-173/2003",
+"date": "2003-10-21",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement immédiat",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 6 novembre 2002. Faits: A. A.a X.________ SA est une société oeuvrant dans le domaine des télécommunications. Désirant étendre ses activités au Caire, elle a engagé le dénommé A.________, ressortissant égyptien, dès le 9 janvier 2000, sur l",
+"vorinstanz_datum": "2002-11-06",
+"dauer_monate": 11.5,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 23723,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 0.0,
+"lohn": 5500,
+"jahr_kuendigung": 2001,
+"faktoren": [
+"gewerkschaft",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-177/2003",
+"date": "2003-10-21",
+"lang": "fr",
+"gegenstand": "contrat de travail; congé abusif; tort moral",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"missbraeuchlich",
+"persoenlichkeit"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 5 mai 2003). Faits: A. X.________ AG est une entreprise spécialisée dans l'organisation de transports internationaux de marchandises. Elle a été fondée en 1955 par B.________, qui a présidé le conseil d'administration et dirigé la société j",
+"vorinstanz_datum": "2003-05-05",
+"dauer_monate": 5.6,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 29243,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"rache",
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-223/2003",
+"date": "2003-10-21",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation immédiate",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal vaudois du 5 novembre 2002). Faits: A. A.________ S.A. (antérieurement L.________ S.A.), dont le siège est à W.________, est une société commerciale qui offre du matériel divers et des prestations de service dans le domaine de l'industrie graphique. Elle dispose de bureaux et",
+"vorinstanz_datum": "2002-11-05",
+"dauer_monate": 11.5,
+"kosten": 5000,
+"verfahren": false,
+"laenge": 24640,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"persoenlichkeit",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-174/2003",
+"date": "2003-10-27",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation immédiate; responsabilité du travailleur",
+"ergebnis": "teilweise",
+"beschwerde_von": null,
+"beide": true,
+"themen": [
+"fristlos",
+"ueberstunden",
+"ferien"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal vaudois du 8 octobre 2002. Faits: A. A.a Le 30 novembre 1995, A.________ (la demanderesse), psychologue diplômée FSP (Fédération suisse des psychologues), a été engagée par B.________ (le défendeur), qui est spécialiste FMH en psychiatrie et psychothérapie. Le contrat, conclu",
+"vorinstanz_datum": "2002-10-08",
+"dauer_monate": 12.6,
+"kosten": 4000,
+"verfahren": false,
+"laenge": 48964,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit",
+"mitverschulden",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-220/2003",
+"date": "2003-10-28",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag/Auftrag",
+"ergebnis": "kreuz",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "AG",
+"vorinstanz": "Obergericht des Kantons Aargau, 2",
+"vi_text": "Urteil des Obergerichts des Kantons Aargau, 2. Zivilkammer, vom 28. Mai 2003. Sachverhalt: A. Y.________ (Kläger) ist im Hauptberuf selbständiger Landwirt. Vom 14. Juni 1999 bis zum 31. Januar 2001 führte er im Nebenerwerb mit einem Lastwagen der X.________ Transporte AG (Beklagte) Transporte für die Z.________ AG",
+"vorinstanz_datum": "2003-05-28",
+"dauer_monate": 5.0,
+"kosten": null,
+"verfahren": false,
+"laenge": 12957,
+"entsch": {
+"art": "337c",
+"mt": 1.5,
+"quelle": "auto"
+},
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-262/2003",
+"date": "2003-11-04",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement abusif; conversion du recours",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"missbraeuchlich"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal vaudois du 15 juillet 2003). Faits: A. A partir du 1er décembre 1999, A.________ a été engagé par X.________ AG (ci-après: X.________), une société active notamment dans le domaine de l'informatique, en qualité de collaborateur pour le département d'aide à la clientèle",
+"vorinstanz_datum": "2003-07-15",
+"dauer_monate": 3.7,
+"kosten": null,
+"verfahren": false,
+"laenge": 16679,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"rache"
+]
+}
+},
+{
+"ref": "4C-206/2003",
+"date": "2003-11-05",
+"lang": "fr",
+"gegenstand": "contrat de travail; formation; salaire",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"lohn",
+"gav"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 5 juin 2003. Faits: A. A.________ exploite une entreprise d'aménagements extérieurs et de terrassements. Dans le courant de l'année 1994 et à la suite d'une mission temporaire, il a engagé B.________ en tant qu'aide-paysagiste sur la base d'un tari",
+"vorinstanz_datum": "2003-06-05",
+"dauer_monate": 5.0,
+"kosten": null,
+"verfahren": false,
+"laenge": 14646,
+"entsch": null,
+"merkmale": {
+"lohn": 4000,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-242/2003",
+"date": "2003-11-05",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Entlassung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GR",
+"vorinstanz": "Kantonsgericht von Graubünden, Zivilkammer,",
+"vi_text": "Urteil des Kantonsgerichts von Graubünden, Zivilkammer, vom 17. März 2003. Sachverhalt: A. Die Weinhandlung A.________ AG (nachstehend: Arbeitgeberin) stellte B.________ (nachstehend: Arbeitnehmer) auf den 1. Juni 2002 als Administrations- und Lagermitarbeiter an. Am 15. August 2002 hat die Arbeitgeberin dem Arbeit",
+"vorinstanz_datum": "2003-03-17",
+"dauer_monate": 7.7,
+"kosten": null,
+"verfahren": false,
+"laenge": 12988,
+"entsch": {
+"art": "337c",
+"mt": 2,
+"quelle": "auto"
+},
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit",
+"mitverschulden"
+]
+}
+},
+{
+"ref": "4C-278/2003",
+"date": "2003-11-05",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung",
+"ergebnis": "teilweise",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "BL",
+"vorinstanz": "Kantonsgericht Basel-Landschaft, Abteilung Zivil- und Strafrecht,",
+"vi_text": "Urteil des Kantonsgerichts Basel-Landschaft, Abteilung Zivil- und Strafrecht, vom 22. Juli 2003. Sachverhalt: A. Am 28. November 2001 schlossen B.________ (Beklagter) und A.________ (Kläger) eine schriftliche Vereinbarung. Der Beklagte wurde als \"Auftraggeber\", der Kläger als \"Auftragnehmer\" bezeichnet. Der Kläger",
+"vorinstanz_datum": "2003-07-22",
+"dauer_monate": 3.5,
+"kosten": null,
+"verfahren": false,
+"laenge": 18432,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-82/2003",
+"date": "2003-11-25",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Lohn",
+"ergebnis": "teilweise",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"lohn",
+"lohnfortzahlung",
+"ferien",
+"gav"
+],
+"kanton": "LU",
+"vorinstanz": "Obergericht des Kantons Luzern, I",
+"vi_text": "Urteil des Obergerichts des Kantons Luzern, I. Kammer als Appellationsinstanz, vom 11. Februar 2003. Sachverhalt: A. A.________ (nachfolgend: die Klägerin) war seit dem 1. Februar 1995 bei der B.________ AG (nachfolgend: die Beklagte) tätig. Sie war teilzeitlich beschäftigt und konnte ihre Arbeitszeit flexibel eint",
+"vorinstanz_datum": "2003-02-11",
+"dauer_monate": 9.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 18380,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"schwanger",
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-240/2003",
+"date": "2003-12-03",
+"lang": "de",
+"gegenstand": "Forderung aus Arbeitsvertrag",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "SH",
+"vorinstanz": "Obergericht des Kantons Schaffhausen",
+"vi_text": "Urteil des Obergerichts des Kantons Schaffhausen vom 20. Juni 2003. Sachverhalt: A. Mit Arbeitsvertrag vom 30. Mai/7. Juni 1995 stellte die Beklagte C.________ als Controller ein. In Ziffer 6 des Vertrages vereinbarten die Parteien unter dem Titel \"Social, Insurance and Pension Benefits\": \" 6.1. The Employee (rect",
+"vorinstanz_datum": "2003-06-20",
+"dauer_monate": 5.5,
+"kosten": 4000,
+"verfahren": false,
+"laenge": 14934,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-284/2003",
+"date": "2003-12-09",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": null,
+"vorinstanz": "Obergerichtspräsidenten des Kantons Appenzell A.Rh",
+"vi_text": "Entscheid des Obergerichtspräsidenten des Kantons Appenzell A.Rh. vom 21. August 2003. Sachverhalt: A. A.________ (Kläger) und B.________ (Beklagter) nahmen im Jahre 2001 geschäftlichen Kontakt auf. Sie wollten zusammen im Bereich von Werbeschriften tätig werden. Am 21. September 2001 liess sich B.________ als Inha",
+"vorinstanz_datum": "2003-08-21",
+"dauer_monate": 3.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 11506,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-283/2003",
+"date": "2003-12-12",
+"lang": "fr",
+"gegenstand": "contrat de travail; primes; interprétation",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal vaudois du 16 septembre 2003). Faits: A. Le 1er février 2001, A.________ a été engagé par X.________ S.A. (ci-après: X.________) en qualité de \"vendeur flottes\", pour un salaire mensuel brut total de 6'500 fr., plus une prime de vente progressive, qui s'élevait à 20'00",
+"vorinstanz_datum": "2003-09-16",
+"dauer_monate": 2.9,
+"kosten": null,
+"verfahren": false,
+"laenge": 15089,
+"entsch": null,
+"merkmale": {
+"lohn": 6500,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-383/2002",
+"date": "2003-12-22",
+"lang": "fr",
+"gegenstand": "contrat de travail; égalité entre femmes et hommes",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"bonus",
+"gleichstellung"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal vaudois du 22 novembre 2001. Faits: A. A.a A.________ (la demanderesse), née le 1er octobre 1950 (art. 64 al. 2 OJ), licenciée en sciences politiques et en droit, est titulaire du brevet d'avocat genevois depuis 1982. Après avoir pratiqué le barreau dans deux études d'affaires",
+"vorinstanz_datum": "2001-11-22",
+"dauer_monate": 25.0,
+"kosten": null,
+"verfahren": false,
+"laenge": 61746,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 2.0,
+"alter": 45,
+"lohn": 9320,
+"jahr_kuendigung": 1995,
+"faktoren": [
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-249/2003",
+"date": "2003-12-23",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement immédiat",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 29 juillet 2003. Faits: A. X.________ SA est une société active dans les services informatiques, en particulier dans le développement de logiciels de gestion. A un moment donné, B.________, fondateur et administrateur de X.________ SA, a jugé néces",
+"vorinstanz_datum": "2003-07-29",
+"dauer_monate": 4.8,
+"kosten": null,
+"verfahren": false,
+"laenge": 17018,
+"entsch": null,
+"merkmale": {
+"lohn": 6500,
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-258/2003",
+"date": "2004-01-09",
+"lang": "de",
+"gegenstand": "Organhaftung/Arbeitsvertrag; fristlose Entlassung",
+"ergebnis": "teilweise",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "ZG",
+"vorinstanz": "Obergericht des Kantons Zug, Zivilrechtliche Abteilung,",
+"vi_text": "Urteil des Obergerichts des Kantons Zug, Zivilrechtliche Abteilung, vom 15. Juli 2003. Sachverhalt: A. Die B.________ (Klägerin) bezweckt den Handel mit sowie Import und Export von Holz und Holzprodukten jeglicher Provenienz. Sie gehört zur so genannten C.________-Gruppe und ist eine hundertprozentige Tochter der D",
+"vorinstanz_datum": "2003-07-15",
+"dauer_monate": 5.8,
+"kosten": 5000,
+"verfahren": false,
+"laenge": 24639,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-281/2003",
+"date": "2004-01-15",
+"lang": "fr",
+"gegenstand": "contrat de travail; notion de cadre subalterne au sens des CCNT 1992 et 1998",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 3 février 2003. Faits: A. Par contrat de travail du 7 juin 1990, X.________ SA a engagé A.________ en qualité de commis de bar. Le travailleur a exercé son activité dans les différents bars de l'hôtel X.________, essentiellement le soir. Au",
+"vorinstanz_datum": "2003-02-03",
+"dauer_monate": 11.4,
+"kosten": null,
+"verfahren": false,
+"laenge": 13686,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-321/2003",
+"date": "2004-01-15",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "FR",
+"vorinstanz": "Kantonsgericht Freiburg, II",
+"vi_text": "Entscheid des Kantonsgerichts Freiburg, II. Appellationshof, vom 14. Oktober 2003. Das Bundesgericht zieht in Erwägung: 1. 1.1 Y.________ (Kläger) arbeitete seit August 1991 als Chauffeur/Lagermitarbeiter bei der X.________ AG (Beklagte). Am 18. Februar 2002 kündigte die Beklagte das Arbeitsverhältnis unter Einhal",
+"vorinstanz_datum": "2003-10-14",
+"dauer_monate": 3.1,
+"kosten": null,
+"verfahren": true,
+"laenge": 5551,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-217/2003",
+"date": "2004-01-29",
+"lang": "fr",
+"gegenstand": "résiliation d'un contrat de travail; échéance",
+"ergebnis": "teilweise",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"ferien"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 31 octobre 2002. Faits: A. A.a Le 21 décembre 1994 A.________ & Cie (ci-après: la banque) a engagé X.________ (ci-après: le demandeur) en qualité d'économiste dans son département de gérance privée et d'études financières, afin qu'il s'occu",
+"vorinstanz_datum": "2002-10-31",
+"dauer_monate": 14.9,
+"kosten": 16000,
+"verfahren": false,
+"laenge": 36648,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-339/2003",
+"date": "2004-02-19",
+"lang": "fr",
+"gegenstand": "contrat de travail; délai de résiliation",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 5 novembre 2003. Faits: A. X.________ SA a engagé le 9 juillet 2001 A.________ en qualité de courtier immobilier, dès le 20 juillet 2001 pour une durée indéterminée. Il était prévu une période d'essai de trois mois avec préavis de résiliation d'un",
+"vorinstanz_datum": "2003-11-05",
+"dauer_monate": 3.5,
+"kosten": null,
+"verfahren": false,
+"laenge": 11785,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 0.0,
+"lohn": 7000,
+"jahr_kuendigung": 2001,
+"faktoren": []
+}
+},
+{
+"ref": "4C-276/2003",
+"date": "2004-02-20",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Konkurrenzverbot",
+"ergebnis": "teilweise",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos",
+"konkurrenzverbot"
+],
+"kanton": "ZH",
+"vorinstanz": "Obergericht des Kantons Zürich, I",
+"vi_text": "Beschluss des Obergerichts des Kantons Zürich, I. Zivilkammer, vom 18. August 2003. Sachverhalt: A. Die A.________ AG (Beklagte) betreibt unter anderem in Zürich die Arbeitsvermittlung und den Personalverleih, vor allem im Bereich Bau und Industrie. B.________ (Kläger) trat am 1. Januar 2001 bei der Beklagten eine",
+"vorinstanz_datum": "2003-08-18",
+"dauer_monate": 6.1,
+"kosten": null,
+"verfahren": false,
+"laenge": 29978,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-324/2003",
+"date": "2004-02-24",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement immédiat; prescription",
+"ergebnis": "gutgeheissen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Chambre civile de la Cour de justice du canton de Genève du 10 octobre 2003. Faits: A. A.a Par contrat de travail conclu le 1er juillet 1991 pour une durée indéterminée, la banque X.________ SA (ci-après: la banque) a engagé A.________ comme directeur général. Soupçonnant son nouveau directeur général d'avoi",
+"vorinstanz_datum": "2003-10-10",
+"dauer_monate": 4.5,
+"kosten": 6500,
+"verfahren": false,
+"laenge": 30289,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-226/2003",
+"date": "2004-02-25",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement avec effet immédiat; salaire",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos",
+"lohn"
+],
+"kanton": null,
+"vorinstanz": "",
+"vi_text": "",
+"vorinstanz_datum": null,
+"dauer_monate": null,
+"kosten": 5000,
+"verfahren": false,
+"laenge": 26059,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit",
+"mitverschulden",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-7/2004",
+"date": "2004-03-08",
+"lang": "fr",
+"gegenstand": "contrat de travail; heures supplémentaires",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"ueberstunden"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal vaudois du 25 novembre 2003. Faits: A. La société X.________ SA a engagé A.________ dès le 3 septembre 1991 en qualité de sommelière. Les parties ont signé le 15 juillet 1994 un contrat de travail de durée indéterminée, prévoyant que l'employée avait droit à un salair",
+"vorinstanz_datum": "2003-11-25",
+"dauer_monate": 3.4,
+"kosten": null,
+"verfahren": false,
+"laenge": 14769,
+"entsch": null,
+"merkmale": {
+"lohn": 2600,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-123/2003",
+"date": "2004-03-09",
+"lang": "fr",
+"gegenstand": "Contrat de travail; compensation",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 13 février 2003. Faits: A. B.________, née en 1938, veuve depuis 1976 et vivant seule, a travaillé en qualité de secrétaire chez X.________ SA jusqu'en 1987. Le 1er octobre 1987, Y.________ SA, gérée et administrée par A.________, qui en é",
+"vorinstanz_datum": "2003-02-13",
+"dauer_monate": 12.8,
+"kosten": 6000,
+"verfahren": false,
+"laenge": 10351,
+"entsch": null,
+"merkmale": {
+"lohn": 4000,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-328/2003",
+"date": "2004-03-23",
+"lang": "fr",
+"gegenstand": "Contrat de travail; licenciement abusif.",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"missbraeuchlich"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal du canton de Vaud du 4 juillet 2003. Faits: A. A.a A.________ a accompli un apprentissage d'horloger micro-électronicien chez Y.________SA de 1992 à 1995. Par la suite, il a exercé le métier d'horloger qualifié, et suivi une formation pour les complications. En 1996, il a pris",
+"vorinstanz_datum": "2003-07-04",
+"dauer_monate": 8.6,
+"kosten": 5000,
+"verfahren": false,
+"laenge": 11077,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-27/2004",
+"date": "2004-03-24",
+"lang": "fr",
+"gegenstand": "contrat de travail; autorisation de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 27 novembre 2003. Faits: A. Y.________ a été engagé le 25 septembre 2001 en qualité de serveur par A.________ SA à Genève. Par contrat du 5 juillet 2002, cette société, représentée par son administrateur B.________, a cédé son établissement",
+"vorinstanz_datum": "2003-11-27",
+"dauer_monate": 3.9,
+"kosten": null,
+"verfahren": false,
+"laenge": 8051,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-45/2004",
+"date": "2004-03-31",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Kündigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"sperrfrist"
+],
+"kanton": "GR",
+"vorinstanz": "Kantonsgericht von Graubünden, Zivilkammer,",
+"vi_text": "Urteil des Kantonsgerichts von Graubünden, Zivilkammer, vom 15. September 2003. Sachverhalt: A. Mit Arbeitsvertrag vom 8. Juni 2001 stellte D.________ (Beklagter) H.________ (Kläger) als Bauingenieur an. Der monatliche Bruttolohn betrug Fr. 5'400.- zuzüglich eines 13. Monatslohnes pro rata. Der Stellenantritt erfol",
+"vorinstanz_datum": "2003-09-15",
+"dauer_monate": 6.5,
+"kosten": null,
+"verfahren": false,
+"laenge": 15816,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-259/2003",
+"date": "2004-04-02",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation; grossesse",
+"ergebnis": "teilweise",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"lohnfortzahlung"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 3 avril 2003. Faits: A. Le 7 mars 1999, A.________ SA (ci-après: A.________) a engagé B.________ en qualité de secrétaire pour un salaire mensuel brut de 3500 fr. Par lettre du 6 mars 2001 confirmant un entretien du même jour, A.________ a",
+"vorinstanz_datum": "2003-04-03",
+"dauer_monate": 12.0,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 19465,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 1.0,
+"lohn": 3500,
+"jahr_kuendigung": 2002,
+"faktoren": [
+"krankheit",
+"schwanger",
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4P-15/2004",
+"date": "2004-04-02",
+"lang": "fr",
+"gegenstand": "art. 9 Cst. (contrat de travail; évaluation)",
+"ergebnis": "gutgeheissen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 3 décembre 2003. Faits: A. A.________ a été l'employé de B.________ Sàrl depuis 1972 avec une courte interruption en 1977/78. En septembre 1997, il a accédé au poste d'\"ingénieur service\". Un montant intitulé \"ICP\" (Incentive Compensation",
+"vorinstanz_datum": "2003-12-03",
+"dauer_monate": 4.0,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 17018,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-12/2004",
+"date": "2004-04-08",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "SO",
+"vorinstanz": "Obergericht des Kantons Solothurn, Zivilkammer,",
+"vi_text": "Urteil des Obergerichts des Kantons Solothurn, Zivilkammer, vom 19. November 2003. Sachverhalt: A. B.________ arbeitete seit dem 1. Juni 1999 für die D.________ GmbH zu einem monatlichen Bruttolohn von Fr. 4'200.--. Nach dem Konkurs seiner Arbeitgeberin am 4. September 2001 wurde das Arbeitsverhältnis zu den gleich",
+"vorinstanz_datum": "2003-11-19",
+"dauer_monate": 4.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 9432,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-36/2004",
+"date": "2004-04-08",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung; Arbeitszeugnis",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos",
+"zeugnis"
+],
+"kanton": "SG",
+"vorinstanz": "Kantonsgericht St",
+"vi_text": "Entscheid des Kantonsgerichts St. Gallen, III. Zivilkammer, vom 28. November 2003. Sachverhalt: A. A.________ (Klägerin) war ab Dezember 1998 als Rechtsanwältin im Anwaltsbüro von B.________ (Beklagter) tätig. Mit Schreiben vom 9. August 2000 löste sie das Arbeitsverhältnis fristlos auf. Zuvor hatte ihr der Beklagt",
+"vorinstanz_datum": "2003-11-28",
+"dauer_monate": 4.3,
+"kosten": null,
+"verfahren": false,
+"laenge": 13345,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-39/2004",
+"date": "2004-04-08",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; missbräuchliche Kündigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"missbraeuchlich"
+],
+"kanton": "TG",
+"vorinstanz": "Obergericht des Kantons Thurgau",
+"vi_text": "Urteil des Obergerichts des Kantons Thurgau vom 21. August 2003. Sachverhalt: A. Mit Arbeitsvertrag vom 13. März 2001 stellte die B.________ AG (nachstehend: Beklagte) A.________ (nachstehend: Kläger) ab dem 2. Mai 2001 als Mitarbeiter an. Er arbeitete im Bereich der Qualitätssicherung in einem Team von drei Person",
+"vorinstanz_datum": "2003-08-21",
+"dauer_monate": 7.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 12647,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4P-35/2004",
+"date": "2004-04-20",
+"lang": "de",
+"gegenstand": "Art. 8 und 9 BV (Arbeitsvertrag; Überstunden)",
+"ergebnis": "unklar",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"ueberstunden"
+],
+"kanton": "LU",
+"vorinstanz": "Obergericht des Kantons Luzern, I",
+"vi_text": "Urteil des Obergerichts des Kantons Luzern, I. Kammer als Appellationsinstanz, vom 22. Dezember 2003. Sachverhalt: A. B.________ (Beschwerdegegner) arbeitete seit dem 17. August 1998 bei der A.________ AG (Beschwerdeführerin) als Lieferwagen-Chauffeur und Automonteur. Er kündigte das Arbeitsverhältnis mit Schreiben",
+"vorinstanz_datum": "2003-12-22",
+"dauer_monate": 3.9,
+"kosten": null,
+"verfahren": false,
+"laenge": 10344,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-22/2004",
+"date": "2004-04-21",
+"lang": "it",
+"gegenstand": "contratto di lavoro",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "TI",
+"vorinstanz": "",
+"vi_text": "emanata il 15 dicembre 2003 dalla II Camera civile del Tribunale d'appello del Cantone Ticino. Fatti: A. Il 20 dicembre 2002 B.________ ha convenuto dinanzi al Pretore del Distretto di Bellinzona la A.________ S.A., per la quale aveva lavorato dal 23 aprile 1992 al 31 agosto 2002, onde ottenere il pagamento di fr.",
+"vorinstanz_datum": "2003-12-15",
+"dauer_monate": 4.2,
+"kosten": null,
+"verfahren": false,
+"laenge": 14689,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 3.0,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-46/2004",
+"date": "2004-04-21",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag/Auftrag",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "SZ",
+"vorinstanz": "Kantonsgericht des Kantons Schwyz, Zivilkammer,",
+"vi_text": "Urteil des Kantonsgerichts des Kantons Schwyz, Zivilkammer, vom 25. November 2003. Sachverhalt: A. S.________ (Klägerin) war bei der T.________ AG (Beklagte) in den Jahren 1996 und 1997 als freie Mitarbeiterin tätig. Nach Auffassung der Klägerin wandelten die Parteien das Auftragsverhältnis per 1. Januar 1998 in e",
+"vorinstanz_datum": "2003-11-25",
+"dauer_monate": 4.9,
+"kosten": null,
+"verfahren": false,
+"laenge": 10865,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-94/2003",
+"date": "2004-04-23",
+"lang": "fr",
+"gegenstand": "contrat de travail; tort moral",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"persoenlichkeit"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal vaudois du 22 juillet 2002). Faits: A. En été 1993, les époux A.________, un couple de ressortissants portugais domicilié dans le canton de Vaud, ont fait la connaissance au Portugal de B.________, née le 21 juin 1977, et lui ont proposé de venir en Suisse s'occuper de leurs d",
+"vorinstanz_datum": "2002-07-22",
+"dauer_monate": 21.1,
+"kosten": null,
+"verfahren": false,
+"laenge": 22595,
+"entsch": null,
+"merkmale": {
+"alter": 16,
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4P-32/2004",
+"date": "2004-04-23",
+"lang": "fr",
+"gegenstand": "arbitraire; procédure civile; contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal vaudois du 26 mai 2003). Faits: A. En été 1993, les époux A.________, un couple de ressortissants portugais domicilié dans le canton de Vaud, ont fait la connaissance au Portugal de B.________, née le 21 juin 1977, et lui ont proposé de venir en Suisse s'occuper de leu",
+"vorinstanz_datum": "2003-05-26",
+"dauer_monate": 10.9,
+"kosten": null,
+"verfahren": false,
+"laenge": 20279,
+"entsch": null,
+"merkmale": {
+"alter": 16,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-10/2004",
+"date": "2004-04-29",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation immédiate",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal du canton de Vaud du 14 mai 2003 Faits: A. A.a A.________ SA est active dans le domaine du développement et de la maintenance de logiciels informatiques, notamment pour des établissements bancaires et financiers. Le 5 juin 1984, elle a engagé X.________ en qualité de directeur",
+"vorinstanz_datum": "2003-05-14",
+"dauer_monate": 11.5,
+"kosten": 8000,
+"verfahren": false,
+"laenge": 31570,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 7.0,
+"lohn": 12550,
+"jahr_kuendigung": 1995,
+"faktoren": [
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-83/2004",
+"date": "2004-04-29",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement immédiat",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 13 août 2003. Faits: A. Par contrat du 4 février 2002, A.________ a engagé B.________ comme bijoutier-joaillier, pour un salaire mensuel brut de 4'600 fr. payable treize fois l'an, avec quatre semaines de vacances. Le contrat pouvait être r",
+"vorinstanz_datum": "2003-08-13",
+"dauer_monate": 8.5,
+"kosten": null,
+"verfahren": false,
+"laenge": 12831,
+"entsch": null,
+"merkmale": {
+"lohn": 4600,
+"jahr_kuendigung": null,
+"faktoren": [
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-70/2004",
+"date": "2004-05-13",
+"lang": "fr",
+"gegenstand": "contrat de travail; interprétation",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"lohnfortzahlung"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 6 janvier 2004. Faits: A. Par contrat de durée indéterminée prévu pour entrer en vigueur le 1er mars 2001, A.________ a été engagée par X.________ en qualité d'\"executive assistant\", pour un salaire mensuel brut de 7'000 fr. versé douze foi",
+"vorinstanz_datum": "2004-01-06",
+"dauer_monate": 4.2,
+"kosten": 5000,
+"verfahren": false,
+"laenge": 17421,
+"entsch": null,
+"merkmale": {
+"lohn": 7000,
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit"
+]
+}
+},
+{
+"ref": "4C-135/2004",
+"date": "2004-06-02",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Kündigung; Entschädigung",
+"ergebnis": "teilweise",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"missbraeuchlich"
+],
+"kanton": "BE",
+"vorinstanz": "Appellationshof des Kantons Bern, I",
+"vi_text": "Urteil des Appellationshofs des Kantons Bern, I. Zivilkammer, vom 19. Februar 2004. Sachverhalt: A. Seit 1989 war X.________ (Kläger) als Maschinist bei der Y.________ AG (Beklagte) beschäftigt. Am 7. Juni 2002 sprach die Beklagte per 30. September 2002 die Kündigung aus. Mit Schreiben vom 19. September 2002 erhob",
+"vorinstanz_datum": "2004-02-19",
+"dauer_monate": 3.4,
+"kosten": null,
+"verfahren": false,
+"laenge": 15907,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"rache",
+"mitverschulden"
+]
+}
+},
+{
+"ref": "4C-185/2004",
+"date": "2004-06-02",
+"lang": "fr",
+"gegenstand": "contrat de travail; autorisation de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": null,
+"vorinstanz": "",
+"vi_text": "",
+"vorinstanz_datum": null,
+"dauer_monate": null,
+"kosten": null,
+"verfahren": false,
+"laenge": 7216,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-78/2004",
+"date": "2004-06-02",
+"lang": "it",
+"gegenstand": "contratto di lavoro; indennità in caso di licenziamento; interpretazione del contratto",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "TI",
+"vorinstanz": "",
+"vi_text": "emanata il 13 gennaio 2004 dalla II Camera civile del Tribunale d'appello del Cantone Ticino. Ritenuto in fatto e considerando in diritto: 1. Il 1° giugno 1998 A.________ ha iniziato a lavorare presso la succursale luganese di C.________ S.A. in veste di direttore di vendita e marketing nell'ortopedia internazional",
+"vorinstanz_datum": "2004-01-13",
+"dauer_monate": 4.6,
+"kosten": 8000,
+"verfahren": false,
+"laenge": 11239,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4P-112/2004",
+"date": "2004-06-04",
+"lang": "fr",
+"gegenstand": "art. 9 Cst.; contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 8 avril 2004. Faits: A. A.________ a travaillé pour le compte de X.________ SA (ci-après: X.________) dès le 15 février 2001. Le contrat signé par les prénommés réglait comme il suit la fin des rapports de travail: \"chacune des parties au présent",
+"vorinstanz_datum": "2004-04-08",
+"dauer_monate": 1.9,
+"kosten": null,
+"verfahren": false,
+"laenge": 14234,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 0.0,
+"jahr_kuendigung": 2003,
+"faktoren": []
+}
+},
+{
+"ref": "4C-128/2004",
+"date": "2004-06-10",
+"lang": "fr",
+"gegenstand": "contrat de travail; salaire",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"lohn"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 23 février 2004. Faits: A. A.________ a été engagée le 19 novembre 1999 par l'Association X.________(ci-après: X.________) en tant qu'\"infirmière B en soins généraux\". Le salaire était fixé par renvoi aux classes de salaire 14-16 de l'échelle de tr",
+"vorinstanz_datum": "2004-02-23",
+"dauer_monate": 3.5,
+"kosten": null,
+"verfahren": false,
+"laenge": 13741,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-120/2004",
+"date": "2004-06-14",
+"lang": "it",
+"gegenstand": "contratto di lavoro; licenziamento immediato per abbandono ingiustificato dell'impiego",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "TI",
+"vorinstanz": "",
+"vi_text": "emanata il 13 febbraio 2004 dalla II Camera civile del Tribunale d'appello del Cantone Ticino. Fatti: A. Il 12 ottobre 2001 B.________ ha notificato alla società A.________ AG - presso la quale lavorava quale autista dal giugno 2000 - la disdetta del contratto di lavoro con effetto al 31 dicembre. Sabato 3 novembr",
+"vorinstanz_datum": "2004-02-13",
+"dauer_monate": 4.0,
+"kosten": null,
+"verfahren": false,
+"laenge": 11071,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 2.0,
+"jahr_kuendigung": 2002,
+"faktoren": []
+}
+},
+{
+"ref": "4C-87/2004",
+"date": "2004-06-14",
+"lang": "fr",
+"gegenstand": "contrat de travail; retraite; primes d'assurance-maladie",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"lohnfortzahlung"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 15 août 2003. Faits: A. Centre administratif pour l'Europe d'une entreprise américaine, X.________ SA (ci-après: X.________) a pour but la fourniture de services, de conseils et l'assistance de toute nature aux sociétés opérationnelles du groupe.",
+"vorinstanz_datum": "2003-08-15",
+"dauer_monate": 10.0,
+"kosten": 5500,
+"verfahren": true,
+"laenge": 19052,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit"
+]
+}
+},
+{
+"ref": "4C-44/2004",
+"date": "2004-06-17",
+"lang": "it",
+"gegenstand": "contratto di lavoro; azione creditoria",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "TI",
+"vorinstanz": "",
+"vi_text": "emanata il 29 dicembre 2003 dalla II Camera civile del Tribunale d'appello del Cantone Ticino. Fatti: A. A.________ ha lavorato alle dipendenze della B.________ dal 1° settembre 1987 all'estate 1998, prima come direttore e successivamente, dal 1991, in qualità di direttore amministrativo; il 1° dicembre 1992 è dive",
+"vorinstanz_datum": "2003-12-29",
+"dauer_monate": 5.6,
+"kosten": 5000,
+"verfahren": false,
+"laenge": 12889,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-100/2004",
+"date": "2004-06-24",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement immédiat",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal vaudois du 29 janvier 2004). Faits: A. X.________ S.A. (ci-après: la Société) s'occupe notamment de l'exploitation de magasins destinés à la vente des produits Z.________ en Suisse. Dès le 25 octobre 2001 (recte: le 1er juillet 1996), la Société a engagé Y.________ en",
+"vorinstanz_datum": "2004-01-29",
+"dauer_monate": 4.8,
+"kosten": null,
+"verfahren": false,
+"laenge": 19780,
+"entsch": {
+"art": "337c",
+"mt": 2,
+"quelle": "auto"
+},
+"merkmale": {
+"alter": 17,
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit",
+"mitverschulden",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-95/2004",
+"date": "2004-06-28",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung",
+"ergebnis": "unklar",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "ZH",
+"vorinstanz": "Obergericht des Kantons Zürich, I",
+"vi_text": "Urteil des Obergerichts des Kantons Zürich, I. Zivilkammer,vom 15. Januar 2004. Sachverhalt: A. A.a A.________ wurde mit Vertrag vom 5. September 1991 per 1. Januar 1992 als Leiter der Konzernfinanzen der X.________-Gruppe angestellt. Sein Arbeitsort befand sich in Palm Beach in Florida, wo er auch wohnte. Die X",
+"vorinstanz_datum": "2004-01-15",
+"dauer_monate": 5.4,
+"kosten": 5500,
+"verfahren": false,
+"laenge": 27300,
+"entsch": {
+"art": "337c",
+"mt": 3,
+"quelle": "auto"
+},
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-109/2004",
+"date": "2004-06-29",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement immédiat",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 13 novembre 2003. Faits: A. X.________ SA fabrique et commercialise des articles de bijouterie, des montres et des pierres précieuses. Comptant sept collaborateurs, elle exploite un magasin et possède un local de vente ainsi qu'un atelier à",
+"vorinstanz_datum": "2003-11-13",
+"dauer_monate": 7.5,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 18209,
+"entsch": null,
+"merkmale": {
+"lohn": 7500,
+"jahr_kuendigung": null,
+"faktoren": [
+"verdacht",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-187/2004",
+"date": "2004-07-05",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung",
+"ergebnis": "unklar",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "BE",
+"vorinstanz": "Appellationshof des Kantons Bern, 1",
+"vi_text": "Entscheid des Appellationshofs des Kantons Bern, 1. Zivilkammer, vom 2. März 2004. Sachverhalt: A. Mit Arbeitsvertrag vom 27. Juni 1997 stellte die X.________ AG A.________ auf den 15. Juli 1997 als Personal- und Kundenberaterin ein. Ab dem 1. Oktober 1997 war sie in dieser Funktion zu 100 % tätig. In Ziffer 3 des",
+"vorinstanz_datum": "2004-03-02",
+"dauer_monate": 4.1,
+"kosten": null,
+"verfahren": false,
+"laenge": 20285,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-201/2004",
+"date": "2004-07-22",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Entlassung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "BL",
+"vorinstanz": "Kantonsgericht Basel-Landschaft, Abteilung Zivil- und Strafrecht,",
+"vi_text": "Urteil des Kantonsgerichts Basel-Landschaft, Abteilung Zivil- und Strafrecht, vom 11. November 2003. Sachverhalt: A. A.________ (Kläger) war seit 1. August 1998 bei der B.________ AG (Beklagte) angestellt. Am 8. November 2002 beantragte er mittels Ferienformular den Bezug von Ferien für den 23., 24. (Halbtag) und 2",
+"vorinstanz_datum": "2003-11-11",
+"dauer_monate": 8.3,
+"kosten": null,
+"verfahren": false,
+"laenge": 17703,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-221/2004",
+"date": "2004-07-26",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Treuepflicht; fristlose Entlassung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "AG",
+"vorinstanz": "Obergericht des Kantons Aargau, 1",
+"vi_text": "Urteil des Obergerichts des Kantons Aargau, 1. Zivilkammer, vom 6. April 2004. Sachverhalt: A. A.________ (Kläger) arbeitete seit 8. August 2001 bei der B.________ AG (Beklagte) als Vorarbeiter. Noch während der Probezeit wurde er zum Abteilungsleiter der Sparte \"Tagesgeschäft\" mit Wirkung ab 1. Januar 2002 beförde",
+"vorinstanz_datum": "2004-04-06",
+"dauer_monate": 3.6,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 15729,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-193/2004",
+"date": "2004-07-30",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Übergang des Arbeitsverhältnisses im Sinne von Art. 333 OR",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "SG",
+"vorinstanz": "III. Zivilkammer des Kantonsgerichts St",
+"vi_text": "Entscheid der III. Zivilkammer des Kantonsgerichts St. Gallen vom 5. April 2004. Sachverhalt: A. Der Kläger schloss mit der \"B.________ AG\" am 18. Juni 2001 einen Arbeitsvertrag ab. Gestützt darauf sollte er ab dem 1. August 2001 unter anderem die Leitung des Finanz- und Rechnungswesens der Unternehmensgruppe \"B.__",
+"vorinstanz_datum": "2004-04-05",
+"dauer_monate": 3.8,
+"kosten": null,
+"verfahren": false,
+"laenge": 18002,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-174/2004",
+"date": "2004-08-05",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; missbräuchliche Kündigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"missbraeuchlich"
+],
+"kanton": "BS",
+"vorinstanz": "Appellationsgericht des Kantons Basel-Stadt, Ausschuss,",
+"vi_text": "Urteil des Appellationsgerichts des Kantons Basel-Stadt, Ausschuss, vom 13. Januar 2004. Sachverhalt: A. A.________ (Kläger) war seit dem 1. Januar 1993 als Filialleiter der B.________ AG (Beklagte) im C.________-Shopping angestellt, wo Videos, DVDs und Computerspiele zum Kauf angeboten wurden. Er wurde an seinen f",
+"vorinstanz_datum": "2004-01-13",
+"dauer_monate": 6.7,
+"kosten": null,
+"verfahren": false,
+"laenge": 16376,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"persoenlichkeit",
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-190/2004",
+"date": "2004-08-11",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; negative Feststellungsklage",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "ZH",
+"vorinstanz": "Obergericht des Kantons Zürich, I",
+"vi_text": "Beschluss des Obergerichts des Kantons Zürich, I. Zivilkammer, vom 31. März 2004. Sachverhalt: A. Die A.________ AG (Klägerin) war Arbeitgeberin von B.________ (Beklagter). Der Beklagte schied im Oktober 1999 unter turbulenten Umständen aus dem Betrieb aus. Am 22. Oktober 2002 leitete er eine Betreibung gegen die K",
+"vorinstanz_datum": "2004-03-31",
+"dauer_monate": 4.4,
+"kosten": 6000,
+"verfahren": false,
+"laenge": 18431,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-192/2004",
+"date": "2004-08-11",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; negative Feststellungsklage",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "ZH",
+"vorinstanz": "Obergericht des Kantons Zürich, I",
+"vi_text": "Beschluss des Obergerichts des Kantons Zürich, I. Zivilkammer, vom 31. März 2004. Sachverhalt: A. Die A.________ AG (Klägerin) war Arbeitgeberin von B.________ (Beklagte). Diese kündigte am 18. Oktober 1999 das Arbeitsverhältnis fristlos. Am 22. Oktober 2002 leitete sie eine Betreibung gegen die Klägerin für eine F",
+"vorinstanz_datum": "2004-03-31",
+"dauer_monate": 4.4,
+"kosten": 4000,
+"verfahren": false,
+"laenge": 18199,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-92/2004",
+"date": "2004-08-13",
+"lang": "fr",
+"gegenstand": "contrat de travail; heures supplémentaires",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"ueberstunden"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal du canton de Vaud du 23 juin 2003. Faits: A. X.________ est une société coopérative qui gère un fichier d'adresses et organise la distribution d'imprimés. Le 1er juin 1993, ladite société a engagé A.________ comme chauffeur-livreur. Le 1er juin 1999, elle l'a nommé responsable",
+"vorinstanz_datum": "2003-06-23",
+"dauer_monate": 13.7,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 19176,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 0.0,
+"jahr_kuendigung": 1999,
+"faktoren": []
+}
+},
+{
+"ref": "4C-180/2004",
+"date": "2004-08-16",
+"lang": "fr",
+"gegenstand": "Contrat de travail; résiliation immédiate",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 26 février 2004. Faits: A. Le 1er juin 2000, X.________ SA a engagé A.________ en qualité de graphiste pour un salaire mensuel brut de 4'500 fr. Vu l'investissement réalisé pour ce poste, l'employée s'est engagée à travailler pendant une",
+"vorinstanz_datum": "2004-02-26",
+"dauer_monate": 5.7,
+"kosten": 5000,
+"verfahren": false,
+"laenge": 20614,
+"entsch": null,
+"merkmale": {
+"lohn": 4500,
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-208/2004",
+"date": "2004-08-24",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation immédiate",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 1er mars 2004. Faits: A. A.a Banque X.________ SA (ci-après: la Banque) est un établissement bancaire genevois. Dans le courant de l'année 2000, la Banque, souhaitant développer ses activités dans le domaine de la gestion de fortunes, a app",
+"vorinstanz_datum": "2004-03-01",
+"dauer_monate": 5.8,
+"kosten": 7500,
+"verfahren": false,
+"laenge": 25399,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-210/2004",
+"date": "2004-08-24",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation immédiate",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 1er mars 2004. Faits: A. A.a Banque X.________ SA (ci-après: la Banque) est un établissement bancaire genevois. Dans le courant de l'année 2000, la Banque, souhaitant développer ses activités dans le domaine de la gestion de fortunes, a ap",
+"vorinstanz_datum": "2004-03-01",
+"dauer_monate": 5.8,
+"kosten": 6500,
+"verfahren": false,
+"laenge": 25271,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-348/2003",
+"date": "2004-08-24",
+"lang": "fr",
+"gegenstand": "Contrat de travail; résiliation avec effet immédiat.",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal du canton de Vaud du 15 novembre 2002. Faits: A. A.a X.________ AG est une entreprise active dans la fabrication de techniques d'installations sanitaires, de supportage et d'acheminement de câbles. Elle a son siège en Suisse allemande. Sa maison mère est en Allemagne. A._____",
+"vorinstanz_datum": "2002-11-15",
+"dauer_monate": 21.3,
+"kosten": 2500,
+"verfahren": false,
+"laenge": 17892,
+"entsch": null,
+"merkmale": {
+"lohn": 8000,
+"jahr_kuendigung": null,
+"faktoren": [
+"verdacht",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-175/2004",
+"date": "2004-08-31",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"lohnfortzahlung"
+],
+"kanton": "BL",
+"vorinstanz": "Kantonsgericht Basel-Landschaft, Abteilung Zivil- und Strafrecht,",
+"vi_text": "Urteil des Kantonsgerichts Basel-Landschaft, Abteilung Zivil- und Strafrecht, vom 6. Januar 2004. Sachverhalt: A. T.X.________ schloss als Inhaberin der Einzelfirma X.________ Unternehmen am 24./27. Juni 1996 mit S.________ einen Arbeitsvertrag. Darin wurde unter Ziffer 4b festgehalten: \"Bei Krankheit ist ab Kra",
+"vorinstanz_datum": "2004-01-06",
+"dauer_monate": 7.8,
+"kosten": 3500,
+"verfahren": false,
+"laenge": 15484,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit"
+]
+}
+},
+{
+"ref": "4C-116/2004",
+"date": "2004-09-07",
+"lang": "fr",
+"gegenstand": "contrat de travail; congé abusif, tort moral",
+"ergebnis": "kreuz",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"missbraeuchlich",
+"persoenlichkeit"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 9 février 2004. Faits: A. X.________ est une association syndicale dont B.________, député du parti socialiste au Grand Conseil, a assumé les fonctions de secrétaire général jusqu'à son élection au Conseil d'Etat le 2 mars 2003. A.________",
+"vorinstanz_datum": "2004-02-09",
+"dauer_monate": 6.9,
+"kosten": 1400,
+"verfahren": false,
+"laenge": 35849,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"gewerkschaft",
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-173/2004",
+"date": "2004-09-07",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "teilweise",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"lohnfortzahlung",
+"ferien",
+"persoenlichkeit"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 26 février 2004. Faits: A. Le 1er janvier 1969, A.________, né en 1942, a été engagé par Y.________ SA en tant que réceptionnaire. A compter du mois d'août 1996, il a été transféré au sein de l'entreprise au département des véhicules d'occ",
+"vorinstanz_datum": "2004-02-26",
+"dauer_monate": 6.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 34595,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit"
+]
+}
+},
+{
+"ref": "4C-195/2004",
+"date": "2004-09-07",
+"lang": "it",
+"gegenstand": "responsabilità del lavoratore; incapacità di discernimento; risarcimento del danno",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "TI",
+"vorinstanz": "",
+"vi_text": "emanata l'8 aprile 2004 dalla II Camera civile del Tribunale d'appello del Cantone Ticino. Fatti: A. A.________ ha lavorato alle dipendenze della B.________ S.A. quale assistente di volo - incaricato della preparazione al suolo degli elicotteri - dalla primavera 1988 al 12 giugno 1989, quando è stato licenziato in",
+"vorinstanz_datum": "2004-04-08",
+"dauer_monate": 5.0,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 21775,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-179/2004",
+"date": "2004-09-14",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Kündigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"missbraeuchlich",
+"ferien",
+"persoenlichkeit"
+],
+"kanton": null,
+"vorinstanz": "Obergericht von Appenzell A.Rh., 1",
+"vi_text": "Urteil des Obergerichts von Appenzell A.Rh., 1. Abteilung, vom 18. November 2003. Sachverhalt: A. Dr. med. A.________ (Kläger) war seit Mai 1996 als Oberarzt und seit 1997 als leitender Arzt bei der Klinik B.________ AG (Beklagte) bzw. bei deren Rechtsvorgängerin tätig. Auf den 1. Januar 1998 stellte die Beklagte D",
+"vorinstanz_datum": "2003-11-18",
+"dauer_monate": 9.9,
+"kosten": 7000,
+"verfahren": false,
+"laenge": 22406,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-237/2004",
+"date": "2004-10-01",
+"lang": "de",
+"gegenstand": "Forderung aus Arbeitsvertrag",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"lohn"
+],
+"kanton": "LU",
+"vorinstanz": "Obergericht des Kantons Luzern, I",
+"vi_text": "Urteil des Obergerichts des Kantons Luzern, I. Kammer als Appellationsinstanz, vom 3. März 2004. Sachverhalt: A. B.________ (Kläger) arbeitete seit 1. Mai 1996 bei der A.________ AG (Beklagte). Im Arbeitsvertrag vom 5. Februar 1996 wurde seine Funktion als \"Gruppen-Controller der A.________-Gruppe\" umschrieben. Der",
+"vorinstanz_datum": "2004-03-03",
+"dauer_monate": 7.0,
+"kosten": null,
+"verfahren": false,
+"laenge": 19344,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-239/2004",
+"date": "2004-10-01",
+"lang": "de",
+"gegenstand": "Forderung aus Arbeitsvertrag",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"lohn"
+],
+"kanton": "LU",
+"vorinstanz": "Obergericht des Kantons Luzern, I",
+"vi_text": "Urteil des Obergerichts des Kantons Luzern, I. Kammer als Appellationsinstanz, vom 3. März 2004. Sachverhalt: A. B.________ (Kläger) arbeitete seit 1. April 1991 bei der A.________ AG (Beklagte). Im Arbeitsvertrag vom 22. Januar 1991 wurde seine Funktion als \"Chef Finanzen und Controlling der A.________-Gruppe\" ums",
+"vorinstanz_datum": "2004-03-03",
+"dauer_monate": 7.0,
+"kosten": null,
+"verfahren": false,
+"laenge": 19606,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-265/2004",
+"date": "2004-10-01",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation immédiate",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal vaudois du 28 mai 2004). Faits: A. A partir du 1er octobre 1999, A.________ a été engagé en qualité de directeur de la Coopérative X.________ (ci-après: la Coopérative). En 2001, des dissensions sont survenues au sein de la coopérative, particulièrement durant le seco",
+"vorinstanz_datum": "2004-05-28",
+"dauer_monate": 4.1,
+"kosten": null,
+"verfahren": false,
+"laenge": 21328,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit"
+]
+}
+},
+{
+"ref": "4C-246/2004",
+"date": "2004-10-05",
+"lang": "fr",
+"gegenstand": "contrat de travail; congé abusif",
+"ergebnis": "gutgeheissen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"missbraeuchlich",
+"ueberstunden"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 18 novembre 2003). Faits: A. Le 11 février 1997, A.________ a été engagé par le Groupement X.________ (ci-après: le Groupement), à Genève, en qualité de concierge chargé des travaux de nettoyage d'un centre commercial. Le salaire a été fix",
+"vorinstanz_datum": "2003-11-18",
+"dauer_monate": 10.6,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 18016,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"rache"
+]
+}
+},
+{
+"ref": "4C-276/2004",
+"date": "2004-10-12",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement abusif; harcèlement psychologique ou sexuel; mobbing",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"missbraeuchlich",
+"persoenlichkeit",
+"gleichstellung",
+"gav"
+],
+"kanton": "ZH",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 2 octobre 2003). Faits: A. X.________ AG (ci-après: X.________) est une société dont le siège est à Zurich et qui exploite une agence de presse à Genève. Elle a été créée en 1960, notamment par B.________, un journaliste sportif réputé, co",
+"vorinstanz_datum": "2003-10-02",
+"dauer_monate": 12.4,
+"kosten": null,
+"verfahren": false,
+"laenge": 28291,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 10.0,
+"alter": 65,
+"jahr_kuendigung": 2001,
+"faktoren": [
+"krankheit",
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-343/2003",
+"date": "2004-10-13",
+"lang": "fr",
+"gegenstand": "contrat de travail; harcèlement psychologique; mobbing",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"missbraeuchlich",
+"persoenlichkeit"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal vaudois du 4 avril 2003. Faits: A. Le 26 février 1981, la Commune X.________ (ci-après: la Commune) a engagé A.________, née le 3 mars 1943, sous contrat de droit privé, en qualité d'employée d'administration à mi-temps au secrétariat de l'Office Y.________, devenu l'Office Z.",
+"vorinstanz_datum": "2003-04-04",
+"dauer_monate": 18.3,
+"kosten": 6000,
+"verfahren": false,
+"laenge": 44206,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"rache",
+"krankheit",
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-212/2004",
+"date": "2004-10-25",
+"lang": "fr",
+"gegenstand": "contrat de travail; bonus",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"bonus"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 18 septembre 2003. Faits: A. Par lettre du 23 avril 1992, qui tient lieu de contrat, A.________ a été engagé par la banque X.________ SA (ci-après: la banque) en tant que directeur adjoint, à compter du 1er juillet 1993. Le salaire mensuel",
+"vorinstanz_datum": "2003-09-18",
+"dauer_monate": 13.2,
+"kosten": 6500,
+"verfahren": false,
+"laenge": 14692,
+"entsch": null,
+"merkmale": {
+"lohn": 17693,
+"jahr_kuendigung": null,
+"faktoren": [
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-219/2004",
+"date": "2004-10-25",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Überstundenregelung",
+"ergebnis": "teilweise",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"ueberstunden"
+],
+"kanton": "ZH",
+"vorinstanz": "Obergericht des Kantons Zürich, I",
+"vi_text": "Beschluss des Obergerichts des Kantons Zürich, I. Zivilkammer, vom 23. April 2004. Sachverhalt: A. A.________ (Kläger) war vom 1. Februar 1994 bis zum 31. August 1999 bei der B.________ AG (Beklagte) als Elektriker/Elektromechaniker im Innen- und Aussendienst tätig. Als Arbeitszeit hatten die Parteien im von diesen",
+"vorinstanz_datum": "2004-04-23",
+"dauer_monate": 6.1,
+"kosten": null,
+"verfahren": false,
+"laenge": 19325,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-244/2004",
+"date": "2004-10-25",
+"lang": "fr",
+"gegenstand": "contrat de travail; bonus ou gratification",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"bonus"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 29 septembre 2003. Faits: A. Par contrat de travail du 1er juillet 1994, A.________ a été engagé par la banque X.________ SA (ci-après: la banque) en qualité de gestionnaire de fortune pour l'Amérique Latine avec le rang de sous-directeur",
+"vorinstanz_datum": "2003-09-29",
+"dauer_monate": 12.9,
+"kosten": 6000,
+"verfahren": false,
+"laenge": 18093,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-290/2004",
+"date": "2004-10-27",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"bonus",
+"lohnfortzahlung",
+"gav"
+],
+"kanton": "AG",
+"vorinstanz": "Obergericht des Kantons Aargau, 1",
+"vi_text": "Urteil des Obergerichts des Kantons Aargau, 1. Zivilkammer, vom 8. Juni 2004. Sachverhalt: A. A.________ (Kläger) war gemäss Arbeitsvertrag vom 1. April 1996 ab dem 1. Mai 1996 als Oberflächen-Fachmann bei der B.________ & Co. AG (Beklagte) angestellt. Das Arbeitsverhältnis unterstand dem allgemein verbindlich erkl",
+"vorinstanz_datum": "2004-06-08",
+"dauer_monate": 4.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 12016,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit"
+]
+}
+},
+{
+"ref": "4C-261/2004",
+"date": "2004-11-03",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement",
+"ergebnis": "teilweise",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal vaudois du 2 juin 2004. Faits: A. Par contrat du 29 mars 1989 X.________ SA (défenderesse) a engagé A.________ (demandeur), dès le 1er avril 1989, en qualité d'ouvrier d'atelier. Son dernier salaire mensuel brut s'élevait à 6'060 fr. Le demandeur travaillait souvent en",
+"vorinstanz_datum": "2004-06-02",
+"dauer_monate": 5.1,
+"kosten": null,
+"verfahren": false,
+"laenge": 17274,
+"entsch": null,
+"merkmale": {
+"lohn": 6060,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft",
+"persoenlichkeit",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-341/2004",
+"date": "2004-11-04",
+"lang": "fr",
+"gegenstand": "contrat de travail; augmentation de salaire",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"lohn"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 21 juillet 2004. Faits: A. A.a La Fondation X.________ (défenderesse) est une personne morale de droit privé dont le but est de venir en aide aux alcooliques. Ses ressources dépendent de subventions et, dans une moindre mesure, de dons. Les subven",
+"vorinstanz_datum": "2004-07-21",
+"dauer_monate": 3.5,
+"kosten": null,
+"verfahren": false,
+"laenge": 17311,
+"entsch": null,
+"merkmale": {
+"lohn": 7519,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-337/2004",
+"date": "2004-11-05",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos",
+"zeugnis"
+],
+"kanton": "SO",
+"vorinstanz": "",
+"vi_text": "Urteil des Obergerichts, Zivilkammer, des Kantons Solothurn vom 29. Juli 2004. Sachverhalt und Erwägungen: 1. B.________ (Klägerin) war bei der A.________ AG (Beklagte) in deren Boutique X.________ als Verkäuferin angestellt. Im Jahre 2003 kam es zu Auseinandersetzungen zwischen der Klägerin und einer weiteren Ange",
+"vorinstanz_datum": "2004-07-29",
+"dauer_monate": 3.3,
+"kosten": null,
+"verfahren": false,
+"laenge": 9129,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit"
+]
+}
+},
+{
+"ref": "4C-309/2004",
+"date": "2004-11-10",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "SO",
+"vorinstanz": "Obergericht des Kantons Solothurn, Zivilkammer,",
+"vi_text": "Urteil des Obergerichts des Kantons Solothurn, Zivilkammer, vom 22. Juli 2004. Sachverhalt: A. Y.________ (Klägerin) arbeitete seit dem 17. April 1991 als kaufmännische Angestellte für die X.________ (Beklagte) gehörende Tanzschule. Im Dezember 2000 gab sie im Betrieb bekannt, dass sie schwanger sei. Von da an fühl",
+"vorinstanz_datum": "2004-07-22",
+"dauer_monate": 3.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 9834,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-259/2004",
+"date": "2004-11-11",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement",
+"ergebnis": "teilweise",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal vaudois du 2 juin 2004. Faits: A. Par contrat du 23 mai 1989 X.________ SA (défenderesse) a engagé A.________ (demandeur), dès le 1er juin 1989, en qualité d'ouvrier-perceur. Son dernier salaire mensuel brut s'élevait à 6'257 fr. Le demandeur travaillait souvent en équ",
+"vorinstanz_datum": "2004-06-02",
+"dauer_monate": 5.3,
+"kosten": null,
+"verfahren": false,
+"laenge": 17430,
+"entsch": null,
+"merkmale": {
+"lohn": 6257,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft",
+"persoenlichkeit",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-328/2004",
+"date": "2004-11-12",
+"lang": "fr",
+"gegenstand": "contrat de travail; salaire afférent aux vacances",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"lohn",
+"ferien"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal vaudois du 24 mars 2004). Faits: A. A.________ exploite, sous la raison individuelle \"A.________\", un commerce de représentation de vins. A partir de l'année 1973, B.________, un ressortissant français domicilié en France, a travaillé pour la maison A.________. Son activité c",
+"vorinstanz_datum": "2004-03-24",
+"dauer_monate": 7.7,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 12880,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4P-194/2004",
+"date": "2004-11-24",
+"lang": "fr",
+"gegenstand": "convention collective de travail; amende conventionnelle",
+"ergebnis": "gutgeheissen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"gav"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Chambre civile de la Cour de justice du canton de Genève du 11 juin 2004. Faits: A. Le matin du samedi 15 mars 2003, B.________, inspecteur du gros oeuvre, est intervenu devant la propriété des époux C.________ Selon le rapport de l'inspecteur, D.________, travailleur indépendant, était en train de «changer u",
+"vorinstanz_datum": "2004-06-11",
+"dauer_monate": 5.5,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 16948,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-266/2004",
+"date": "2004-11-30",
+"lang": "fr",
+"gegenstand": "contrat de travail; heures supplémentaires",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"ueberstunden",
+"gav"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 10 juin 2004. Faits: A. X.________ SA exploite plusieurs cafés-restaurants dans des magasins, en particulier dans des magasins d'ameublement Z.________. Par une lettre du 8 octobre 1999 que son destinataire a contresignée le 28 du même mois, elle",
+"vorinstanz_datum": "2004-06-10",
+"dauer_monate": 5.7,
+"kosten": null,
+"verfahren": false,
+"laenge": 14172,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-340/2004",
+"date": "2004-12-02",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"missbraeuchlich"
+],
+"kanton": "FR",
+"vorinstanz": "Kantonsgericht Freiburg, II",
+"vi_text": "Urteil des Kantonsgerichts Freiburg, II. Appellationshof, vom 27. Juli 2004. Sachverhalt: A. X.________ (Kläger) arbeitete seit dem 1. Januar 1987 bei der Y.________ AG (Beklagte). Nachdem er im Dezember 1996 einen Herzinfarkt erlitten hatte und in der Folge nur noch teilweise bzw. gar nicht mehr arbeitsfähig war,",
+"vorinstanz_datum": "2004-07-27",
+"dauer_monate": 4.2,
+"kosten": null,
+"verfahren": false,
+"laenge": 19178,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-310/2004",
+"date": "2004-12-07",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Aufhebungsvereinbarung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"lohnfortzahlung"
+],
+"kanton": "ZH",
+"vorinstanz": "Obergericht des Kantons Zürich, I",
+"vi_text": "Urteil des Obergerichts des Kantons Zürich, I. Zivilkammer, vom 8. Juni 2004. Sachverhalt: A. A.________ (nachstehend: Arbeitnehmerin) arbeitete seit dem 16. Mai 1966 bei der B.________ (nachstehend: Arbeitgeberin). Die Arbeitnehmerin begann ihre Tätigkeit im Radio-Studio X.________, wo sie bis 31. August 1968 ganz",
+"vorinstanz_datum": "2004-06-08",
+"dauer_monate": 6.0,
+"kosten": 6000,
+"verfahren": false,
+"laenge": 28004,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-356/2004",
+"date": "2004-12-07",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation en temps inopportun",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"sperrfrist"
+],
+"kanton": "NE",
+"vorinstanz": "",
+"vi_text": "de la Cour de cassation civile du Tribunal cantonal neuchâtelois du 18 août 2004). Faits: A. Le 21 novembre 2000, A.________ a conclu un contrat de travail avec l'agence de travail temporaire X.________ S.A. Il était prévu que A.________ devait se rendre, dès le 22 novembre 2000, auprès de l'entreprise Y.________ S",
+"vorinstanz_datum": "2004-08-18",
+"dauer_monate": 3.6,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 16275,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"schwanger"
+]
+}
+},
+{
+"ref": "4C-329/2004",
+"date": "2004-12-15",
+"lang": "fr",
+"gegenstand": "Contrat de travail; licenciement; obligation de travailler pendant le délai de congé",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 24 juillet 2004. Faits: A. X.________ a engagé A.________ dès le 2 septembre 2002 en qualité de gestionnaire de fortune, moyennant un salaire mensuel brut de 10'000 fr., assorti de primes ou gratifications. Le 9 janvier 2003, Z.________,",
+"vorinstanz_datum": "2004-07-24",
+"dauer_monate": 4.7,
+"kosten": null,
+"verfahren": false,
+"laenge": 13131,
+"entsch": null,
+"merkmale": {
+"lohn": 10000,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-398/2004",
+"date": "2004-12-20",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "VS",
+"vorinstanz": "",
+"vi_text": "de la Cour civile II du Tribunal cantonal valaisan du 27 septembre 2004. Le Tribunal fédéral considère en fait et en droit: 1. 1.1 Par demande du 7 janvier 1999, A.________ (le demandeur) a saisi le Tribunal du travail du canton du Valais d'une demande dirigée contre X.________ SA (la défenderesse), qui l'avait eng",
+"vorinstanz_datum": "2004-09-27",
+"dauer_monate": 2.8,
+"kosten": null,
+"verfahren": false,
+"laenge": 10281,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-370/2004",
+"date": "2004-12-23",
+"lang": "de",
+"gegenstand": "Lehrvertrag; Kündigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "BE",
+"vorinstanz": "Obergericht des Kantons Bern, Appellationshof, 1",
+"vi_text": "Urteil des Obergerichts des Kantons Bern, Appellationshof, 1. Zivilkammer, vom 4. August 2004. Sachverhalt: A. Am 14. Mai 2001 schloss A.________ (Beklagter) mit B.________ (Kläger) und dessen Mutter einen Lehrvertrag ab, gemäss welchem der Kläger während einer vierjährigen Lehrzeit vom 6. August 2001 bis zum 5.",
+"vorinstanz_datum": "2004-08-04",
+"dauer_monate": 4.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 17744,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-384/2004",
+"date": "2005-01-06",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"sperrfrist"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 23 août 2004. Faits: A. Dès le 20 octobre 1997, A.________ est entrée au service de la banque Z.________ AG à Genève. Après d'autres tâches, elle a assumé la fonction de responsable des relations avec la clientèle (client relationship manag",
+"vorinstanz_datum": "2004-08-23",
+"dauer_monate": 4.5,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 18220,
+"entsch": null,
+"merkmale": {
+"lohn": 7984,
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit"
+]
+}
+},
+{
+"ref": "4C-407/2004",
+"date": "2005-01-07",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung; Arbeitszeugnis",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos",
+"ueberstunden",
+"zeugnis"
+],
+"kanton": "SG",
+"vorinstanz": "Kantonsgericht St",
+"vi_text": "Entscheid des Kantonsgerichts St. Gallen, III. Zivilkammer, vom 27. September 2004. Sachverhalt: A. Seit dem 1. Januar 2001 arbeitete A.________ (Kläger) als Maschinist für die X.________ AG mit Sitz in Flums (Beklagte). Am 9. Mai 2003 löste die Beklagte das Arbeitsverhältnis \"nach tätlichem Angriff gegen Vorgesetz",
+"vorinstanz_datum": "2004-09-27",
+"dauer_monate": 3.4,
+"kosten": null,
+"verfahren": false,
+"laenge": 15584,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-371/2004",
+"date": "2005-01-10",
+"lang": "de",
+"gegenstand": "Auftrag; Arbeitsvertrag",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "SG",
+"vorinstanz": "Kantonsgericht St",
+"vi_text": "Entscheid des Kantonsgerichts St. Gallen, III. Zivilkammer, vom 2. September 2004. Das Bundesgericht zieht in Erwägung: 1. 1.1 Mit Kaufvertrag vom 31. August 2001 übertrugen A.________ (Kläger) und seine Ehefrau der C.________ SA ihre Beteiligungen von je 100 % an der B.________ AG (Beklagte), der D.________ AG und",
+"vorinstanz_datum": "2004-09-02",
+"dauer_monate": 4.3,
+"kosten": 2000,
+"verfahren": true,
+"laenge": 5891,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-360/2004",
+"date": "2005-01-19",
+"lang": "de",
+"gegenstand": "Konkurrenzverbot",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"konkurrenzverbot"
+],
+"kanton": "AG",
+"vorinstanz": "Obergericht des Kantons Aargau, 2",
+"vi_text": "Urteil des Obergerichts des Kantons Aargau, 2. Zivilkammer, vom 19. August 2004. Sachverhalt: A. A.________ (nachstehend: Kläger) ist Lastwagenchauffeur. Er kaufte von der B.________ AG mit Sitz in ________ (nachstehend: Beklagte) am 6. Juni 2000 einen Occasion-Lastwagen und schloss mit ihr am gleichen Tag folgende",
+"vorinstanz_datum": "2004-08-19",
+"dauer_monate": 5.0,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 25509,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-351/2004",
+"date": "2005-01-20",
+"lang": "fr",
+"gegenstand": "contrat d'apprentissage; licenciement",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "NE",
+"vorinstanz": "",
+"vi_text": "de la Cour de cassation civile du Tribunal cantonal neuchâtelois du 23 août 2004. Faits: A. A compter du 1er juillet 2000, B.________ a été engagée comme apprentie au cabinet dentaire de A.________. Le 26 novembre 2001, A.________ a licencié B.________ avec effet immédiat. Il a été retenu qu'il ne ressortait pas",
+"vorinstanz_datum": "2004-08-23",
+"dauer_monate": 4.9,
+"kosten": null,
+"verfahren": false,
+"laenge": 24914,
+"entsch": {
+"art": "337c",
+"mt": 1,
+"quelle": "auto"
+},
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit",
+"mitverschulden"
+]
+}
+},
+{
+"ref": "4C-414/2004",
+"date": "2005-01-31",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation",
+"ergebnis": "teilweise",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "NE",
+"vorinstanz": "Tribunal cantonal du canton de Neuchâtel",
+"vi_text": "rendu le 5 octobre 2004 par la IIe Cour civile du Tribunal cantonal du canton de Neuchâtel. Faits: A. Z.________ SA, une société active dans le domaine des prestations de service en matière d'informatique, a engagé X.________ en qualité d'expert en architecture de logiciels (software architect). Deux conventions fu",
+"vorinstanz_datum": "2004-10-05",
+"dauer_monate": 3.9,
+"kosten": 3000,
+"verfahren": false,
+"laenge": 18286,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 1.0,
+"jahr_kuendigung": 1999,
+"faktoren": [
+"mitverschulden",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-403/2004",
+"date": "2005-02-01",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 juillet 2004. Faits: A. Le 1er juin 2000, T.________ SA, active dans une branche annexe de l'horlogerie, a engagé P.________, né en 1979, comme sertisseur mécanique. Le contrat prévoyait notamment un délai de résiliation de deux mois de",
+"vorinstanz_datum": "2004-07-21",
+"dauer_monate": 6.4,
+"kosten": null,
+"verfahren": false,
+"laenge": 20926,
+"entsch": null,
+"merkmale": {
+"lohn": 11723,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4P-247/2004",
+"date": "2005-02-01",
+"lang": "fr",
+"gegenstand": "contrat de travail; appréciation des preuves",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 juillet 2004. Faits: A. Le 1er juin 2000, T.________ SA, active dans une branche annexe de l'horlogerie, a engagé P.________, né en 1979, comme sertisseur mécanique. Le contrat prévoyait notamment un délai de résiliation de deux mois de",
+"vorinstanz_datum": "2004-07-21",
+"dauer_monate": 6.4,
+"kosten": null,
+"verfahren": false,
+"laenge": 18971,
+"entsch": null,
+"merkmale": {
+"lohn": 11723,
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"gewerkschaft",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-435/2004",
+"date": "2005-02-02",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Entlassung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "BL",
+"vorinstanz": "Kantonsgericht Basel-Landschaft, Abteilung Zivil- und Strafrecht,",
+"vi_text": "Urteil des Kantonsgerichts Basel-Landschaft, Abteilung Zivil- und Strafrecht, vom 5. Oktober 2004. Sachverhalt: A. A.________ (Kläger) arbeitete seit dem 3. August 1998 als Maler-Vorarbeiter bei der Kollektivgesellschaft \"B.________\" (Beklagte). Am 25. Juli 2003 kündigte die Beklagte das Arbeitsverhältnis aus betr",
+"vorinstanz_datum": "2004-10-05",
+"dauer_monate": 3.9,
+"kosten": null,
+"verfahren": false,
+"laenge": 10191,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-322/2004",
+"date": "2005-02-11",
+"lang": "de",
+"gegenstand": "Pachtvertrag; Konkurrenzverbot",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"konkurrenzverbot"
+],
+"kanton": "AG",
+"vorinstanz": "Obergericht des Kantons Aargau, 2",
+"vi_text": "Urteil des Obergerichts des Kantons Aargau, 2. Zivilkammer, vom 24. Juni 2004. Sachverhalt: A. B.________, der während mehrerer Jahre im Gartenbaugeschäft von A.________ gearbeitet hatte, übernahm dieses 1993 als Pächter. In der Folge unterzeichneten die beiden einen vom 4. Januar 1994 datierten Pachtvertrag, in we",
+"vorinstanz_datum": "2004-06-24",
+"dauer_monate": 7.6,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 26225,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-400/2004",
+"date": "2005-02-14",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement immédiat",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal vaudois du 23 décembre 2003. Faits: A. Par contrat du 23 mars 1999, X.________ SA (défenderesse), société active dans la recherche et le développement, a engagé A.________ (demandeur), dès le 1er mai 1999 et pour une durée indéterminée, en tant que \"vice-président marketing\".",
+"vorinstanz_datum": "2003-12-23",
+"dauer_monate": 13.8,
+"kosten": 5500,
+"verfahren": false,
+"laenge": 14953,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-346/2004",
+"date": "2005-02-15",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation en temps inopportun",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"sperrfrist",
+"lohnfortzahlung"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 22 juin 2004. Faits: A. A compter du 1er novembre 2000, Y.________ SA, devenue par la suite X.________ SA (ci-après: la banque) a engagé A.________ en qualité de gestionnaire de fortune, membre de sa direction, pour un salaire mensuel brut",
+"vorinstanz_datum": "2004-06-22",
+"dauer_monate": 7.8,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 22851,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 1.0,
+"lohn": 15000,
+"jahr_kuendigung": 2002,
+"faktoren": [
+"krankheit",
+"mitverschulden"
+]
+}
+},
+{
+"ref": "4C-413/2004",
+"date": "2005-03-10",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation immédiate",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos",
+"sperrfrist",
+"lohnfortzahlung"
+],
+"kanton": "NE",
+"vorinstanz": "",
+"vi_text": "de la Cour de cassation civile du Tribunal cantonal neuchâtelois du 5 octobre 2004. Faits: A. A partir du 1er novembre 1995, O.________ a été engagée par la Fondation A.________ (ci-après: A.________) pour travailler dans un home médicalisé. Elle a d'abord exercé la fonction d'infirmière à 50 % puis, dès le 1er ja",
+"vorinstanz_datum": "2004-10-05",
+"dauer_monate": 5.1,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 19907,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"schwanger",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-397/2004",
+"date": "2005-03-15",
+"lang": "fr",
+"gegenstand": "contrat de travail; durée déterminée; fin du contrat par accord mutuel",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 8 septembre 2004). Faits: A. A.a En 1999, le groupe italien B.________, dont la maison-mère, C.________ SpA (ci-après : C.________), est basée à Turin, a décidé de constituer à Genève une banque spécialisée dans les activités de clientèle p",
+"vorinstanz_datum": "2004-09-08",
+"dauer_monate": 6.2,
+"kosten": 17000,
+"verfahren": false,
+"laenge": 23468,
+"entsch": null,
+"merkmale": {
+"lohn": 42390,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-467/2004",
+"date": "2005-04-01",
+"lang": "fr",
+"gegenstand": "contrat de travail; droit au bonus",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"bonus"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 4 novembre 2004. Faits: A. La Banque Z.________ SA, devenue par la suite la Banque X.________ SA, a engagé A.________ en qualité de gestionnaire de clientèle privée pour le Moyen-orient, auprès de son agence de Genève. La lettre d'engagem",
+"vorinstanz_datum": "2004-11-04",
+"dauer_monate": 4.9,
+"kosten": 2500,
+"verfahren": false,
+"laenge": 13461,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 5.0,
+"jahr_kuendigung": 2002,
+"faktoren": []
+}
+},
+{
+"ref": "4C-29/2005",
+"date": "2005-04-05",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"ueberstunden",
+"bonus"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 30 novembre 2004. Faits: A. A.________ GmbH (défenderesse) est active dans le domaine de l'informatique. Elle s'est engagée à fournir à la Banque B.________ (ci-après: B.________) un système informatique de gestion bancaire, intitulé \"Z.__",
+"vorinstanz_datum": "2004-11-30",
+"dauer_monate": 4.1,
+"kosten": 6500,
+"verfahren": false,
+"laenge": 22580,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"rache"
+]
+}
+},
+{
+"ref": "4C-473/2004",
+"date": "2005-04-06",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement; discrimination",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"zeugnis",
+"bonus",
+"persoenlichkeit",
+"gleichstellung"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 8 novembre 2004). Faits: A. Par contrat du 4 mai 1983, X.________ a été engagée par la société A.________ S.A. pour un salaire de 5'200 fr. brut par mois, plus un treizième salaire, soit 67'600 fr. par an. En ce qui concerne la fonction, l",
+"vorinstanz_datum": "2004-11-08",
+"dauer_monate": 4.9,
+"kosten": null,
+"verfahren": false,
+"laenge": 27442,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 17.0,
+"lohn": 7000,
+"jahr_kuendigung": 2000,
+"faktoren": [
+"krankheit",
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-112/2005",
+"date": "2005-04-12",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement immédiat",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 14 février 2005. Faits: A. A.a Par contrat de travail du 29 août 2003, X.________ (ci-après: la défenderesse) a engagé A.________ (ci-après: la demanderesse), en qualité d'opératrice de saisie, à compter du 1er octobre 2003. Le salaire annu",
+"vorinstanz_datum": "2005-02-14",
+"dauer_monate": 1.9,
+"kosten": null,
+"verfahren": false,
+"laenge": 16583,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 0.0,
+"jahr_kuendigung": 2004,
+"faktoren": [
+"mitverschulden"
+]
+}
+},
+{
+"ref": "4C-423/2004",
+"date": "2005-04-14",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "SZ",
+"vorinstanz": "Kantonsgericht des Kantons Schwyz, Zivilkammer,",
+"vi_text": "Urteil des Kantonsgerichts des Kantons Schwyz, Zivilkammer, vom 31. August 2004. Sachverhalt: A. Mit Arbeitsvertrag vom 20. April 2000 stellte die A.________ AG X.________ als Vertriebsdirektor an. Nachdem der Arbeitnehmer die Stelle vereinbarungsgemäss am 15. Mai 2000 angetreten hatte, fertigten die Parteien am 19",
+"vorinstanz_datum": "2004-08-31",
+"dauer_monate": 7.4,
+"kosten": 3000,
+"verfahren": false,
+"laenge": 14444,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4P-299/2004",
+"date": "2005-04-14",
+"lang": "de",
+"gegenstand": "Art. 9 und 29 BV (Zivilprozess; Arbeitsvertrag; Kündigung)",
+"ergebnis": "unklar",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "BS",
+"vorinstanz": "Appellationsgericht des Kantons Basel-Stadt, Ausschuss,",
+"vi_text": "Urteil des Appellationsgerichts des Kantons Basel-Stadt, Ausschuss, vom 26. August 2004. Sachverhalt: A. Am 29. Oktober 2003 kündigte die C.________ AG den Arbeitsvertrag mit A.________ (Beschwerdeführer) per 30. November 2003. Gemäss dem Wortlaut des Kündigungsschreibens erfolgte die Kündigung \"wegen der bevorsteh",
+"vorinstanz_datum": "2004-08-26",
+"dauer_monate": 7.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 10353,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit"
+]
+}
+},
+{
+"ref": "4C-462/2004",
+"date": "2005-04-20",
+"lang": "it",
+"gegenstand": "contratto di lavoro;",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "TI",
+"vorinstanz": "",
+"vi_text": "emanata il 22 ottobre 2004 dalla II Camera civile del Tribunale d'appello del Cantone Ticino. Fatti: A. Dal 29 maggio al 31 dicembre 2001 B.________ ha lavorato alle dipendenze della A.________SA, ad Ascona, quale consulente di vendita per automobili, con una retribuzione mensile fissa di fr. 3'000.-- lordi e una",
+"vorinstanz_datum": "2004-10-22",
+"dauer_monate": 5.9,
+"kosten": null,
+"verfahren": false,
+"laenge": 15508,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"verdacht"
+]
+}
+},
+{
+"ref": "4P-77/2005",
+"date": "2005-04-27",
+"lang": "de",
+"gegenstand": "Art. 9 BV (Zivilprozess; Willkür; Arbeitsvertrag)",
+"ergebnis": "unklar",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GR",
+"vorinstanz": "Kantonsgericht von Graubünden, Zivilkammer,",
+"vi_text": "Urteil des Kantonsgerichts von Graubünden, Zivilkammer, vom 25. Oktober 2004. Sachverhalt: A. X.________ (Kläger und Beschwerdegegner) war vom 31. Dezember 2000 bis 31. Januar 2003 als Schichtverkäufer bei der A.________ GmbH, Davos (Beklagte und Beschwerdeführerin), im 24-Stunden-Shop in St. Moritz angestellt. Am",
+"vorinstanz_datum": "2004-10-25",
+"dauer_monate": 6.0,
+"kosten": null,
+"verfahren": false,
+"laenge": 21759,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit"
+]
+}
+},
+{
+"ref": "4C-60/2005",
+"date": "2005-04-28",
+"lang": "de",
+"gegenstand": "Arbeitszeugnis",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"zeugnis"
+],
+"kanton": "AG",
+"vorinstanz": "Obergericht des Kantons Aargau, 1",
+"vi_text": "Urteil des Obergerichts des Kantons Aargau, 1. Zivilkammer, vom 14. Dezember 2004. Sachverhalt: A. X.________ (Kläger) war ab dem 3. Januar 2002 bis zum 31. Mai 2003 bei der Y.________ AG mit Sitz in A.________; Beklagte) angestellt. Nach Beendigung des Arbeitsverhältnisses entstand zwischen den Parteien Streit dar",
+"vorinstanz_datum": "2004-12-14",
+"dauer_monate": 4.4,
+"kosten": null,
+"verfahren": false,
+"laenge": 18534,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-68/2005",
+"date": "2005-04-29",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Entlassung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GL",
+"vorinstanz": "Obergericht des Kantons Glarus",
+"vi_text": "Urteil des Obergerichts des Kantons Glarus vom 7. Januar 2005. Sachverhalt: A. X.________ (Kläger) arbeitete seit dem 11. Juli 1988 für die Y.________ AG (Beklagte) als Korrektor. Seit Beginn der 90er Jahre fungierte er auch als \"Gruppenchef Korrektorat\". Nach innerbetrieblichen Differenzen mit seinem Vorgesetzten",
+"vorinstanz_datum": "2005-01-07",
+"dauer_monate": 3.7,
+"kosten": 3000,
+"verfahren": false,
+"laenge": 11872,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-32/2005",
+"date": "2005-05-02",
+"lang": "fr",
+"gegenstand": "contrat de travail; heures supplémentaires",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"ueberstunden"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 13 décembre 2004. Faits: A. C.________ et B.________ (défendeurs) exploitent un café-restaurant. Le 2 décembre 1998, ils ont conclu un contrat de travail de durée indéterminée avec A.________ (demandeur), qu'ils avaient engagé le 7 septembre 1998",
+"vorinstanz_datum": "2004-12-13",
+"dauer_monate": 4.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 14292,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 4.0,
+"lohn": 3000,
+"jahr_kuendigung": 2002,
+"faktoren": []
+}
+},
+{
+"ref": "4P-293/2004",
+"date": "2005-05-02",
+"lang": "fr",
+"gegenstand": "art. 9 Cst.; contrat de travail, mesures provisionnelles",
+"ergebnis": "gutgeheissen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"konkurrenzverbot"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la 1re Section de la Cour de justice du canton de Genève du 18 novembre 2004. Faits: A. X.________ SA est une société active dans la gestion, la formation et la sélection de ressources humaines, ainsi que dans la formation de cadres et le placement de personnel stable et temporaire. En juillet 2002, le Tribunal",
+"vorinstanz_datum": "2004-11-18",
+"dauer_monate": 5.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 31356,
+"entsch": null,
+"merkmale": {
+"lohn": 5500,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-17/2005",
+"date": "2005-05-04",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "SO",
+"vorinstanz": "Obergericht des Kantons Solothurn, Zivilkammer,",
+"vi_text": "Urteil des Obergerichts des Kantons Solothurn, Zivilkammer, vom 12./22. November 2004. Sachverhalt: A. Mit Vertrag vom 6. April 1995 stellte Y.________, Inhaber der Einzelfirma Y.________ Grafik, X.________ als Handelsreisenden an. Dessen Tätigkeit bestand in der Vermittlung und dem Abschluss von Kaufverträgen, die",
+"vorinstanz_datum": "2004-11-22",
+"dauer_monate": 5.4,
+"kosten": 4000,
+"verfahren": false,
+"laenge": 22470,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit"
+]
+}
+},
+{
+"ref": "4C-42/2005",
+"date": "2005-05-04",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Spesenentschädigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "TG",
+"vorinstanz": "Obergericht des Kantons Thurgau",
+"vi_text": "Urteil des Obergerichts des Kantons Thurgau vom 30. September 2004. Sachverhalt: A. Die X.________ AG (Klägerin) betreibt einen Grossvertrieb für Glückwunschkarten, in dem Y.________ (Beklagter) von September 2000 bis Ende August 2001 gestützt auf einen mündlichen Arbeitsvertrag als Aussendienstmitarbeiter für den",
+"vorinstanz_datum": "2004-09-30",
+"dauer_monate": 7.1,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 26136,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-67/2005",
+"date": "2005-05-04",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Überstundenentschädigung",
+"ergebnis": "unklar",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"ueberstunden",
+"gav"
+],
+"kanton": "AG",
+"vorinstanz": "Obergericht des Kantons Aargau, 1",
+"vi_text": "Urteil des Obergerichts des Kantons Aargau, 1. Zivilkammer, vom 14. Dezember 2004. Sachverhalt: A. Y.________ (Beklagter) betreibt ein Natur- und Kunststeinwerk in A.________. X.________ (Kläger) war vom 1. Mai 1996 bis 30. Juli 1999 bei ihm angestellt. Im Arbeitsvertrag vom 23. März 1996 haben die Parteien einen M",
+"vorinstanz_datum": "2004-12-14",
+"dauer_monate": 4.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 16823,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-137/2005",
+"date": "2005-05-10",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 22 février 2005. Le Tribunal fédéral considère en fait et en droit: 1. 1.1 Par arrêt du 22 février 2005, la Chambre des recours du Tribunal cantonal du canton de Vaud, admettant partiellement le recours interjeté par X.________ SA, défenderesse, a",
+"vorinstanz_datum": "2005-02-22",
+"dauer_monate": 2.5,
+"kosten": null,
+"verfahren": true,
+"laenge": 4137,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4P-297/2004",
+"date": "2005-05-12",
+"lang": "fr",
+"gegenstand": "art. 8 et 9 Cst. (procédure civile; contrat de travail;",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 5 novembre 2004. Faits: A. Du 5 août 1989 au 30 juin 1999, B.________, ressortissante marocaine, a travaillé à Genève en qualité d'employée de maison au service de A.________, alors fonctionnaire internationale auprès de X.________. B. L",
+"vorinstanz_datum": "2004-11-05",
+"dauer_monate": 6.2,
+"kosten": 2500,
+"verfahren": false,
+"laenge": 16958,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-117/2005",
+"date": "2005-05-19",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Entlassung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "TG",
+"vorinstanz": "Obergericht des Kantons Thurgau",
+"vi_text": "Urteil des Obergerichts des Kantons Thurgau vom 19. Oktober 2004. Sachverhalt: A. X.________ (Kläger) arbeitete seit dem 1. Juni 2001 im Restaurant von Y.________ (Beklagter) als Service-Angestellter. Am 19. Oktober 2002 entliess der Beklagte den Kläger fristlos, was er am 21. Oktober 2002 schriftlich bestätigte. E",
+"vorinstanz_datum": "2004-10-19",
+"dauer_monate": 7.0,
+"kosten": null,
+"verfahren": false,
+"laenge": 10765,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4P-80/2005",
+"date": "2005-05-20",
+"lang": "fr",
+"gegenstand": "art. 9 Cst.; contrat de travail; arbitraire",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"ueberstunden"
+],
+"kanton": "NE",
+"vorinstanz": "",
+"vi_text": "de la Cour de cassation civile du Tribunal cantonal neuchâtelois du 27 janvier 2005). Faits: A. A.________ a été engagé initialement par la société portugaise Y.________ Lda pour travailler dans deux restaurants se trouvant sur V.________ à Neuchâtel. En juillet 2002, son contrat de travail a été transféré, au se",
+"vorinstanz_datum": "2005-01-27",
+"dauer_monate": 3.7,
+"kosten": null,
+"verfahren": false,
+"laenge": 17836,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-91/2005",
+"date": "2005-05-23",
+"lang": "fr",
+"gegenstand": "contrat de travail; discrimination",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"zeugnis",
+"gleichstellung"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 28 janvier 2005. Faits: A. A.________ (demanderesse et recourante) a commencé à travailler le 14 septembre 1998 pour le Centre international de déminage humanitaire de Genève (défendeur et intimé) sur la base d'un contrat de placement temp",
+"vorinstanz_datum": "2005-01-28",
+"dauer_monate": 3.8,
+"kosten": null,
+"verfahren": false,
+"laenge": 20704,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-54/2005",
+"date": "2005-05-24",
+"lang": "fr",
+"gegenstand": "contrat de travail; salaire; art. 9 OLE",
+"ergebnis": "gutgeheissen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"lohn"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 15 décembre 2004. Faits: A. Par contrat de travail du 19 décembre 2001, X.________ SA a engagé A.________ comme coiffeur, pour son salon \"B.________ Coiffure\", dès le 7 mars 2002. Le contrat prévoyait un salaire mensuel de 3'500 fr. et pr",
+"vorinstanz_datum": "2004-12-15",
+"dauer_monate": 5.3,
+"kosten": null,
+"verfahren": false,
+"laenge": 16096,
+"entsch": null,
+"merkmale": {
+"lohn": 3500,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-31/2005",
+"date": "2005-05-27",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement collectif; plan social",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"massenentlassung"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 17 novembre 2004). Faits: A. A.a La société genevoise A.________ S.A. (ci-après: A.________) exploite l'Hôtel B.________ (ci-après: B.________), situé dans le canton de Genève. Né en 1940, X.________ a travaillé pour B.________ depuis sep",
+"vorinstanz_datum": "2004-11-17",
+"dauer_monate": 6.3,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 24607,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 1.0,
+"lohn": 4000,
+"jahr_kuendigung": 2002,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-475/2004",
+"date": "2005-05-30",
+"lang": "fr",
+"gegenstand": "contrat de travail; bonus",
+"ergebnis": "kreuz",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"bonus"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 4 novembre 2004. Faits: A. Le 19 janvier 1998, la banque X.________ SA (ci-après: la banque) a engagé A.________ (demandeur) en qualité de \"Relationship Manager Senior\". Selon le contrat de travail, le salaire initial s'élevait à 160'000",
+"vorinstanz_datum": "2004-11-04",
+"dauer_monate": 6.8,
+"kosten": 11500,
+"verfahren": false,
+"laenge": 20618,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 2.0,
+"jahr_kuendigung": 2003,
+"faktoren": [
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-109/2005",
+"date": "2005-05-31",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement, discrimination",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"ueberstunden",
+"persoenlichkeit",
+"gleichstellung"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 10 février 2005. Faits: A. Le 5 avril 1998, Y.________ SA a engagé A.________ en qualité de responsable des relations publiques et d'assistante de B.________, administrateur délégué de cette société. La lettre d'engagement prévoyait quaran",
+"vorinstanz_datum": "2005-02-10",
+"dauer_monate": 3.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 20087,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"rache",
+"krankheit",
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-103/2005",
+"date": "2005-06-01",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag",
+"ergebnis": "unklar",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "SG",
+"vorinstanz": "III. Zivilkammer des Kantonsgerichts St",
+"vi_text": "Entscheid der III. Zivilkammer des Kantonsgerichts St. Gallen vom 4. November 2004. Sachverhalt: A. X.________ (Beklagter) arbeitete seit dem 1. Mai 1999 bei der Genossenschaft Y.________ (Klägerin) als Betriebsleiter der sozial-therapeutischen Wohn- und Arbeitsgemeinschaft Z.________. Die Klägerin ist berechtigt,",
+"vorinstanz_datum": "2004-11-04",
+"dauer_monate": 6.9,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 23801,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"mitverschulden"
+]
+}
+},
+{
+"ref": "4C-477/2004",
+"date": "2005-06-01",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; arbeitsrechtliche Ansprüche",
+"ergebnis": "teilweise",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"bonus"
+],
+"kanton": "SG",
+"vorinstanz": "III. Zivilkammer des Kantonsgerichts St",
+"vi_text": "Entscheid der III. Zivilkammer des Kantonsgerichts St. Gallen vom 11. November 2004. Sachverhalt: A. A.________ war seit 1996 Arbeitnehmer bei der B.________ AG mit Sitz in Wil (nachstehend: Arbeitgeberin). Im Frühling 2001 trafen die Parteien eine mündliche Vereinbarung bezüglich der Honorierung, welche die Arbeit",
+"vorinstanz_datum": "2004-11-11",
+"dauer_monate": 6.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 12445,
+"entsch": null,
+"merkmale": {
+"lohn": 2003,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-53/2005",
+"date": "2005-06-06",
+"lang": "fr",
+"gegenstand": "contrat de travail; commissions; interprétation",
+"ergebnis": "gutgeheissen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 16 décembre 2004. Faits: A. A compter du 1er mars 2002, A.________ a été engagé par X.________ SA (ci-après: X.________), dont le but est le conseil et le courtage dans le domaine des assurances, en qualité de conseiller à la clientèle et",
+"vorinstanz_datum": "2004-12-16",
+"dauer_monate": 5.7,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 16095,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-39/2005",
+"date": "2005-06-08",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "VS",
+"vorinstanz": "",
+"vi_text": "de la Cour civile II du Tribunal cantonal valaisan du 20 décembre 2004. Faits: A. A ses débuts, le conseil d'administration de X.________ SA, société inscrite au registre du commerce le 10 juin 1999, se composait d'une présidente avec signature individuelle, d'un tiers et de A.________, ressortissant français. Ces",
+"vorinstanz_datum": "2004-12-20",
+"dauer_monate": 5.6,
+"kosten": 9000,
+"verfahren": false,
+"laenge": 17812,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-141/2005",
+"date": "2005-06-09",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Kündigung",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"sperrfrist"
+],
+"kanton": "BE",
+"vorinstanz": "Obergericht des Kantons Bern, Appellationshof, 1",
+"vi_text": "Urteil des Obergerichts des Kantons Bern, Appellationshof, 1. Zivilkammer, vom 28. Februar 2005. Sachverhalt: A. X.________ (Kläger) schloss am 7. Oktober 2002 mit der Y.________ AG (Beklagte) einen schriftlichen Arbeitsvertrag. Danach übernahm der Kläger ab 1. Februar 2003 die Stelle \"Leiter Finanzen und Adminis",
+"vorinstanz_datum": "2005-02-28",
+"dauer_monate": 3.3,
+"kosten": null,
+"verfahren": true,
+"laenge": 7389,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit"
+]
+}
+},
+{
+"ref": "4C-75/2005",
+"date": "2005-06-13",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "LU",
+"vorinstanz": "Obergericht des Kantons Luzern",
+"vi_text": "Urteil des Obergerichts des Kantons Luzern, I. Kammer als Appellationsinstanz, vom 22. Dezember 2004. Sachverhalt: A. Der im Jahre 1970 geborene X.________ ist gelernter Käser. Wegen gesundheitlicher Probleme konnte er seit 1993 nicht mehr in diesem Beruf tätig sein. Er wurde während dreier Jahre mit Hilfe von Leis",
+"vorinstanz_datum": "2004-12-22",
+"dauer_monate": 5.7,
+"kosten": 3500,
+"verfahren": false,
+"laenge": 9351,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-50/2005",
+"date": "2005-06-16",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement; tort moral",
+"ergebnis": "teilweise",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"missbraeuchlich",
+"ferien",
+"persoenlichkeit"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 17 décembre 2004). Faits: A. La société Z.________ S.A., devenue par la suite X.________ S.A. (ci-après : X.________), active dans le domaine de la gestion de fortune, a été créée en août 1998. C.________ était l'actionnaire majoritaire, v",
+"vorinstanz_datum": "2004-12-17",
+"dauer_monate": 5.9,
+"kosten": 3500,
+"verfahren": false,
+"laenge": 30711,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"rache",
+"krankheit",
+"persoenlichkeit",
+"mitverschulden"
+]
+}
+},
+{
+"ref": "4C-84/2005",
+"date": "2005-06-16",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement; tort moral",
+"ergebnis": "teilweise",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"missbraeuchlich",
+"ferien",
+"persoenlichkeit"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 17 décembre 2004). Faits: A. La société Z.________ S.A., devenue par la suite X.________ S.A. (ci-après : X.________), active dans le domaine de la gestion de fortune, a été créée en août 1998. C.________ était l'actionnaire majoritaire, v",
+"vorinstanz_datum": "2004-12-17",
+"dauer_monate": 5.9,
+"kosten": 6000,
+"verfahren": false,
+"laenge": 36247,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"rache",
+"krankheit",
+"persoenlichkeit",
+"mitverschulden"
+]
+}
+},
+{
+"ref": "4C-37/2005",
+"date": "2005-06-17",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation; convention de cessation des rapports de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"sperrfrist"
+],
+"kanton": "FR",
+"vorinstanz": "",
+"vi_text": "de la IIe Cour d'appel du Tribunal cantonal de l'État de Fribourg du 13 décembre 2004). Faits: A. Le 26 mars 2002, X.________ SA a engagé A.________ comme employée de commerce dès le 1er mai 2002 pour un salaire annuel de 60'500 fr. Conclu pour une durée indéterminée, le contrat pouvait être résilié trois mois à",
+"vorinstanz_datum": "2004-12-13",
+"dauer_monate": 6.1,
+"kosten": null,
+"verfahren": false,
+"laenge": 11239,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 0.0,
+"jahr_kuendigung": 2002,
+"faktoren": [
+"schwanger"
+]
+}
+},
+{
+"ref": "4C-364/2004",
+"date": "2005-07-01",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Entlassung; Bonuszahlung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos",
+"missbraeuchlich",
+"bonus",
+"lohn"
+],
+"kanton": "ZH",
+"vorinstanz": "Obergericht des Kantons Zürich, I",
+"vi_text": "Urteil des Obergerichts des Kantons Zürich, I. Zivilkammer, vom 26. August 2004. Sachverhalt: A. Die B.________ AG (nachstehend: Klägerin) mit Sitz in Zürich befasst sich mit der Suche und Vermittlung von Führungskräften des oberen und obersten Kaders. Mit Arbeitsvertrag vom 30. Oktober 1995 stellte die Klägerin A",
+"vorinstanz_datum": "2004-08-26",
+"dauer_monate": 10.2,
+"kosten": 5500,
+"verfahren": false,
+"laenge": 24627,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-122/2005",
+"date": "2005-07-04",
+"lang": "fr",
+"gegenstand": "contrat de travail; congé abusif",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos",
+"missbraeuchlich"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal vaudois du 16 février 2005. Faits: A. Par contrat de travail du 4 décembre 2000, X.________ SA a engagé A.________ en qualité de chef exécutif dans le département \"installations frigorifiques, commerciales et industrielles\", à compter du 1er février 2001. A la fin de l",
+"vorinstanz_datum": "2005-02-16",
+"dauer_monate": 4.5,
+"kosten": null,
+"verfahren": false,
+"laenge": 19401,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"mitverschulden"
+]
+}
+},
+{
+"ref": "4C-110/2005",
+"date": "2005-07-06",
+"lang": "fr",
+"gegenstand": "contrat de travail; indemnité de départ; congé abusif",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"missbraeuchlich"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 9 février 2005). Faits: A. A.a Dès janvier 1976, A.________ a travaillé pour la Banque X.________ (ci-après : X.________), une société de droit anglais qui possède plusieurs succursales en Suisse, dont une à Genève. Après avoir commencé",
+"vorinstanz_datum": "2005-02-09",
+"dauer_monate": 4.8,
+"kosten": 8500,
+"verfahren": false,
+"laenge": 25840,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 26.0,
+"alter": 56,
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit",
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-155/2005",
+"date": "2005-07-06",
+"lang": "fr",
+"gegenstand": "contrat de travail; extinction des rapports de travail",
+"ergebnis": "teilweise",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos",
+"missbraeuchlich",
+"persoenlichkeit"
+],
+"kanton": "VS",
+"vorinstanz": "",
+"vi_text": "rendu le 7 avril 2005 par la IIe Cour civile du Tribunal cantonal du canton du Valais. Faits: A. A.a A.________ (ci-après: la demanderesse) est née le 30 novembre 1952, en Inde. Elle y a fait des études universitaires achevées avec succès en 1978. En 1980, la demanderesse s'est établie en Suisse. Après avoir obtenu",
+"vorinstanz_datum": "2005-04-07",
+"dauer_monate": 3.0,
+"kosten": null,
+"verfahren": false,
+"laenge": 36766,
+"entsch": {
+"art": "337c",
+"mt": 3,
+"quelle": "auto"
+},
+"merkmale": {
+"lohn": 4700,
+"jahr_kuendigung": null,
+"faktoren": [
+"rache",
+"krankheit",
+"persoenlichkeit",
+"mitverschulden",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4P-127/2005",
+"date": "2005-07-06",
+"lang": "de",
+"gegenstand": "Art. 9 und 29 Abs. 2 BV sowie Art. 6 Ziff. 1 EMRK (Zivilprozess; Arbeitsvertrag)",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "TG",
+"vorinstanz": "Obergericht des Kantons Thurgau",
+"vi_text": "Urteil des Obergerichts des Kantons Thurgau vom 17. Februar 2005. Sachverhalt: A. R.M.________ (Beschwerdegegner) war seit dem 15. April 2002 als Plattenleger für die X.________ AG (Beschwerdeführerin) tätig. Am 21. Februar 2004 bescheinigte die Beschwerdegegnerin dem Beschwerdeführer in einem Zwischenzeugnis, di",
+"vorinstanz_datum": "2005-02-17",
+"dauer_monate": 4.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 12009,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-293/2004",
+"date": "2005-07-15",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation immédiate; justes motifs",
+"ergebnis": "kreuz",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos",
+"bonus",
+"lohnfortzahlung",
+"gav"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal vaudois du 31 octobre 2003. Faits: A. Le 27 octobre 1989, le Syndicat X.________ (ci-après:X.________) a engagé A.________ comme délégué syndical, notamment parce qu'il parlait couramment le français et l'espagnol et qu'il avait des notions de portugais et d'italien. Les rappo",
+"vorinstanz_datum": "2003-10-31",
+"dauer_monate": 20.5,
+"kosten": 3500,
+"verfahren": false,
+"laenge": 38007,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 1.0,
+"lohn": 5897,
+"jahr_kuendigung": 1999,
+"faktoren": [
+"krankheit",
+"gewerkschaft",
+"persoenlichkeit",
+"mitverschulden",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-100/2005",
+"date": "2005-07-27",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement immédiat",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 19 janvier 2005). Faits: A. A.a Créée au début des années 2000, X.________ S.A. (ci-après : X.________) est une société genevoise dont le but est la fourniture de services et de biens dans le domaine de l'information technologique, du soft",
+"vorinstanz_datum": "2005-01-19",
+"dauer_monate": 6.2,
+"kosten": 5000,
+"verfahren": false,
+"laenge": 19165,
+"entsch": null,
+"merkmale": {
+"lohn": 5450,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-102/2005",
+"date": "2005-07-27",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement immédiat",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 19 janvier 2005). Faits: A. A.a Créée au début des années 2000, X.________ S.A. (ci-après : X.________) est une société genevoise dont le but est la fourniture de services et de biens dans le domaine de l'information technologique, du soft",
+"vorinstanz_datum": "2005-01-19",
+"dauer_monate": 6.2,
+"kosten": 5500,
+"verfahren": false,
+"laenge": 19207,
+"entsch": null,
+"merkmale": {
+"lohn": 10500,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-104/2005",
+"date": "2005-07-27",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement immédiat",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 19 janvier 2005). Faits: A. A.a Créée au début des années 2000, X.________ S.A. (ci-après : X.________) est une société genevoise dont le but est la fourniture de services et de biens dans le domaine de l'information technologique, du soft",
+"vorinstanz_datum": "2005-01-19",
+"dauer_monate": 6.2,
+"kosten": 5000,
+"verfahren": false,
+"laenge": 18482,
+"entsch": null,
+"merkmale": {
+"lohn": 6650,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-98/2005",
+"date": "2005-07-27",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement immédiat",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 19 janvier 2005). Faits: A. A.a Créée au début des années 2000, X.________ S.A. (ci-après : X.________) est une société genevoise dont le but est la fourniture de services et de biens dans le domaine de l'information technologique, du soft",
+"vorinstanz_datum": "2005-01-19",
+"dauer_monate": 6.2,
+"kosten": 5000,
+"verfahren": false,
+"laenge": 19066,
+"entsch": null,
+"merkmale": {
+"lohn": 7700,
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-114/2005",
+"date": "2005-08-04",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Entlassung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos",
+"zeugnis"
+],
+"kanton": "UR",
+"vorinstanz": "Obergericht des Kantons Uri, Zivilrechtliche Abteilung,",
+"vi_text": "Entscheid des Obergerichts des Kantons Uri, Zivilrechtliche Abteilung, vom 22. November 2004. Sachverhalt: A. A.________ (nachstehend: Kläger) war seit dem 8. Juli 1997 bei der X.________ AG (nachstehend: Beklagte) angestellt. Er arbeitete als Schichtführer und war seit 1. Oktober 2000 gewählter Personalvertreter",
+"vorinstanz_datum": "2004-11-22",
+"dauer_monate": 8.4,
+"kosten": null,
+"verfahren": false,
+"laenge": 16301,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-432/2004",
+"date": "2005-08-05",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 septembre 2004. Faits: A. A.a En 1998, Swissair, Société Anonyme Suisse pour la Navigation Aérienne (ci-après: Swissair), a changé de raison sociale pour devenir SAirGroup. Dès le début des années 1990, Swissair, puis SAirGroup ont prog",
+"vorinstanz_datum": "2004-09-21",
+"dauer_monate": 10.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 47794,
+"entsch": null,
+"merkmale": {
+"lohn": 5680,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-434/2004",
+"date": "2005-08-05",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 septembre 2004. Faits: A. A.a En 1998, Swissair, Société Anonyme Suisse pour la Navigation Aérienne (ci-après: Swissair), a changé de raison sociale pour devenir SAirGroup. Dès le début des années 1990, Swissair, puis SAirGroup ont prog",
+"vorinstanz_datum": "2004-09-21",
+"dauer_monate": 10.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 49406,
+"entsch": null,
+"merkmale": {
+"lohn": 6956,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-436/2004",
+"date": "2005-08-05",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 septembre 2004. Faits: A. A.a En 1998, Swissair, Société Anonyme Suisse pour la Navigation Aérienne (ci-après: Swissair), a changé de raison sociale pour devenir SAirGroup. Dès le début des années 1990, Swissair, puis SAirGroup ont prog",
+"vorinstanz_datum": "2004-09-21",
+"dauer_monate": 10.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 27559,
+"entsch": null,
+"merkmale": {
+"lohn": 5255,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-438/2004",
+"date": "2005-08-05",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 septembre 2004. Faits: A. A.a En 1998, Swissair, Société Anonyme Suisse pour la Navigation Aérienne (ci-après: Swissair), a changé de raison sociale pour devenir SAirGroup. Dès le début des années 1990, Swissair, puis SAirGroup ont prog",
+"vorinstanz_datum": "2004-09-21",
+"dauer_monate": 10.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 27592,
+"entsch": null,
+"merkmale": {
+"lohn": 7088,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-440/2004",
+"date": "2005-08-05",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 septembre 2004. Faits: A. A.a En 1998, Swissair, Société Anonyme Suisse pour la Navigation Aérienne (ci-après: Swissair), a changé de raison sociale pour devenir SAirGroup. Dès le début des années 1990, Swissair, puis SAirGroup ont prog",
+"vorinstanz_datum": "2004-09-21",
+"dauer_monate": 10.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 25702,
+"entsch": null,
+"merkmale": {
+"alter": 63,
+"lohn": 5019,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-442/2004",
+"date": "2005-08-05",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 septembre 2004. Faits: A. A.a En 1998, Swissair, Société Anonyme Suisse pour la Navigation Aérienne (ci-après: Swissair), a changé de raison sociale pour devenir SAirGroup. Dès le début des années 1990, Swissair, puis SAirGroup, ont pro",
+"vorinstanz_datum": "2004-09-21",
+"dauer_monate": 10.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 26518,
+"entsch": null,
+"merkmale": {
+"lohn": 4882,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-444/2004",
+"date": "2005-08-05",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 septembre 2004. Faits: A. A.a En 1998, Swissair, Société Anonyme Suisse pour la Navigation Aérienne (ci-après: Swissair), a changé de raison sociale pour devenir SAirGroup. Dès le début des années 1990, Swissair, puis SAirGroup ont prog",
+"vorinstanz_datum": "2004-09-21",
+"dauer_monate": 10.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 27010,
+"entsch": null,
+"merkmale": {
+"alter": 62,
+"lohn": 8083,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-446/2004",
+"date": "2005-08-05",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 septembre 2004. Faits: A. A.a En 1998, Swissair, Société Anonyme Suisse pour la Navigation Aérienne (ci-après: Swissair), a changé de raison sociale pour devenir SAirGroup. Dès le début des années 1990, Swissair, puis SAirGroup ont prog",
+"vorinstanz_datum": "2004-09-21",
+"dauer_monate": 10.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 26418,
+"entsch": null,
+"merkmale": {
+"lohn": 4220,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-448/2004",
+"date": "2005-08-05",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 septembre 2004. Faits: A. A.a En 1998, Swissair, Société Anonyme Suisse pour la Navigation Aérienne (ci-après: Swissair), a changé de raison sociale pour devenir SAirGroup. Dès le début des années 1990, Swissair, puis SAirGroup ont pro",
+"vorinstanz_datum": "2004-09-21",
+"dauer_monate": 10.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 28769,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft",
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-450/2004",
+"date": "2005-08-05",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 septembre 2004. Faits: A. A.a En 1998, Swissair, Société Anonyme Suisse pour la Navigation Aérienne (ci-après: Swissair), a changé de raison sociale pour devenir SAirGroup. Dès le début des années 1990, Swissair, puis SAirGroup ont prog",
+"vorinstanz_datum": "2004-09-21",
+"dauer_monate": 10.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 27451,
+"entsch": null,
+"merkmale": {
+"lohn": 4396,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft",
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-452/2004",
+"date": "2005-08-05",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 septembre 2004. Faits: A. A.a En 1998, Swissair, Société Anonyme Suisse pour la Navigation Aérienne (ci-après: Swissair), a changé de raison sociale pour devenir SAirGroup. Dès le début des années 1990, Swissair, puis SAirGroup ont prog",
+"vorinstanz_datum": "2004-09-21",
+"dauer_monate": 10.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 25997,
+"entsch": null,
+"merkmale": {
+"lohn": 5966,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft",
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-454/2004",
+"date": "2005-08-05",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 septembre 2004. Faits: A. A.a En 1998, Swissair, Société Anonyme Suisse pour la Navigation Aérienne (ci-après: Swissair), a changé de raison sociale pour devenir SAirGroup. Dès le début des années 1990, Swissair, puis SAirGroup ont prog",
+"vorinstanz_datum": "2004-09-21",
+"dauer_monate": 10.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 28611,
+"entsch": null,
+"merkmale": {
+"alter": 63,
+"lohn": 3965,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-456/2004",
+"date": "2005-08-05",
+"lang": "fr",
+"gegenstand": "contrat de travail",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 21 septembre 2004. Faits: A. A.a En 1998, Swissair, Société Anonyme Suisse pour la Navigation Aérienne (ci-après: Swissair), a changé de raison sociale pour devenir SAirGroup. Dès le début des années 1990, Swissair, puis SAirGroup ont prog",
+"vorinstanz_datum": "2004-09-21",
+"dauer_monate": 10.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 30395,
+"entsch": null,
+"merkmale": {
+"lohn": 7185,
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft",
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-167/2005",
+"date": "2005-08-08",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"missbraeuchlich"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 14 avril 2005. Faits: A. Y.________ SA a engagé A.________ (demandeur) dès le 15 août 2000, en qualité de régleur dans le département production de Z.________ SA. Le 30 juin 2002, X.________ SA (défenderesse), a repris, dans le cadre d'une",
+"vorinstanz_datum": "2005-04-14",
+"dauer_monate": 3.8,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 13188,
+"entsch": null,
+"merkmale": {
+"lohn": 5971,
+"jahr_kuendigung": null,
+"faktoren": [
+"rache",
+"krankheit"
+]
+}
+},
+{
+"ref": "4P-182/2005",
+"date": "2005-08-18",
+"lang": "de",
+"gegenstand": "Art. 9 BV (Zivilprozess, klares Recht, Arbeitsvertrag)",
+"ergebnis": "unklar",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "SG",
+"vorinstanz": "Kantonsgericht St",
+"vi_text": "Entscheid des Kantonsgerichts St. Gallen, Einzelrichter für Rekurse im Obligationenrecht, vom 31. Mai 2005. Das Bundesgericht zieht in Erwägung: 1. Dr. med. A.________ (Beschwerdeführer) unterzeichnete am 10. Dezember 2002 einen Arbeitsvertrag mit der B.________ AG (Beschwerdegegnerin), wonach er per 1.1.2003 als v",
+"vorinstanz_datum": "2005-05-31",
+"dauer_monate": 2.6,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 16780,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-181/2005",
+"date": "2005-08-25",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "BL",
+"vorinstanz": "Kantonsgericht Basel-Landschaft, Abteilung Zivil- und Strafrecht,",
+"vi_text": "Urteil des Kantonsgerichts Basel-Landschaft, Abteilung Zivil- und Strafrecht, vom 15. März 2005. Sachverhalt: A. Am 16. August 2001 schloss A.________ (Kläger) mit der B.________ AG (Beklagte) einen Arbeitsvertrag, welcher einen früheren Vertrag vom 21. Februar 2000 ersetzte. Das monatliche Bruttosalär wurde auf F",
+"vorinstanz_datum": "2005-03-15",
+"dauer_monate": 5.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 13279,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-230/2005",
+"date": "2005-09-01",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Kündigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"sperrfrist"
+],
+"kanton": "SG",
+"vorinstanz": "Kantonsgericht St",
+"vi_text": "Entscheid des Kantonsgerichts St. Gallen, Präsidentin der III. Zivilkammer, vom 31. Mai 2005. Sachverhalt: A. B.________ (Kläger) war ab 22. Juli 2002 als Schreinermonteur für die A.________ AG (Beklagte) tätig. Der schriftliche Arbeitsvertrag sieht für das erste Dienstjahr eine Kündigungsfrist von 14 Tagen vor, o",
+"vorinstanz_datum": "2005-05-31",
+"dauer_monate": 3.1,
+"kosten": null,
+"verfahren": false,
+"laenge": 26954,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-199/2005",
+"date": "2005-09-20",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Konkurrenzverbot",
+"ergebnis": "abgeschrieben",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"konkurrenzverbot"
+],
+"kanton": "GR",
+"vorinstanz": "Kantonsgericht von Graubünden, Zivilkammer,",
+"vi_text": "Urteil des Kantonsgerichts von Graubünden, Zivilkammer, vom 16. November 2004. nach Einsicht in das Urteil des Kantonsgerichts von Graubünden, Zivilkammer, vom 16. November 2004, mit welchem die Berufung des Klägers gegen das Urteil des Bezirksgerichts Prättigau/Davos vom 3. Juni 2004, das den Kläger zur Zahlung ein",
+"vorinstanz_datum": "2004-11-16",
+"dauer_monate": 10.1,
+"kosten": null,
+"verfahren": true,
+"laenge": 2349,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-183/2005",
+"date": "2005-09-21",
+"lang": "fr",
+"gegenstand": "contrat de travail; plan d'intéressement du travailleur",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"bonus",
+"lohn"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "rendu le 20 avril 2005 par la Cour d'appel de la juridiction des prud'hommes du canton de Genève. Faits: A. Selon contrat daté du 19 novembre 1991, la Banque A.________, société anonyme genevoise, a engagé X.________ en qualité de cambiste. Par la suite, des fusions d'entreprises sont intervenues et les droits et o",
+"vorinstanz_datum": "2005-04-20",
+"dauer_monate": 5.1,
+"kosten": 6500,
+"verfahren": false,
+"laenge": 24835,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-147/2005",
+"date": "2005-09-26",
+"lang": "fr",
+"gegenstand": "contrat de travail; salaire afférent aux vacances",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"lohn",
+"ferien"
+],
+"kanton": "FR",
+"vorinstanz": "",
+"vi_text": "du Tribunal cantonal du canton de Fribourg, IIe Cour d'appel, du 14 mars 2005. Faits: A. La société fribourgeoise X.________ SA, active dans le commerce des véhicules, a engagé A.________ en qualité de vendeur de voitures. La collaboration de cet employé a commencé en octobre 1998 et elle a pris fin le 15 décembre",
+"vorinstanz_datum": "2005-03-14",
+"dauer_monate": 6.4,
+"kosten": null,
+"verfahren": false,
+"laenge": 13795,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-254/2005",
+"date": "2005-09-28",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Überzeit",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"ueberstunden"
+],
+"kanton": "TG",
+"vorinstanz": "Obergericht des Kantons Thurgau",
+"vi_text": "Urteil des Obergerichts des Kantons Thurgau vom 18. Januar 2005. Sachverhalt: A. A.________ (Kläger) arbeitete gemäss Vertrag vom 10. Juli 2000 ab dem 1. September 2000 als Chauffeur Kat. C/E für internationale Transporte für die B.________ AG (Beklagte) zu einem monatlichen Bruttogehalt von Fr. 4'300.-- nebst Fr.",
+"vorinstanz_datum": "2005-01-18",
+"dauer_monate": 8.3,
+"kosten": null,
+"verfahren": true,
+"laenge": 6136,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-193/2005",
+"date": "2005-09-30",
+"lang": "fr",
+"gegenstand": "contrat de travail, droit au salaire en cas d'empêchement non fautif de travailler",
+"ergebnis": "teilweise",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"lohn",
+"lohnfortzahlung",
+"ferien"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 28 avril 2005. Faits: A. A.a. Par contrat de travail de durée indéterminée du 1er novembre 2002, X.________ Sàrl (la défenderesse), entreprise spécialisée dans la fabrication, le commerce et la distribution de matières premières dans l'in",
+"vorinstanz_datum": "2005-04-28",
+"dauer_monate": 5.1,
+"kosten": null,
+"verfahren": false,
+"laenge": 35410,
+"entsch": null,
+"merkmale": {
+"lohn": 7000,
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"schwanger"
+]
+}
+},
+{
+"ref": "4C-246/2005",
+"date": "2005-10-12",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Entlassung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "LU",
+"vorinstanz": "",
+"vi_text": "Urteil des Obergerichts des Kantons Luzern, I. Kammer als Appellationsinstanz, vom 6. Juni 2005. Sachverhalt: A. Am 1. Februar 2002 schloss A.________ (Kläger) mit der X.________ AG (Beklagte) für die feste Dauer eines Jahres einen Arbeitsvertrag, der sich ohne Kündigung wiederum um die feste Dauer eines Jahres ver",
+"vorinstanz_datum": "2005-06-06",
+"dauer_monate": 4.2,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 22665,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-24/2005",
+"date": "2005-10-17",
+"lang": "fr",
+"gegenstand": "contrat de travail; frais professionnels",
+"ergebnis": "teilweise",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"persoenlichkeit"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Cour civile du Tribunal cantonal vaudois du 30 mars 2004. Faits: A. Le 26 février 1993, A.________ est entrée au service de X.________ SA en qualité de conseillère esthétique, selon un contrat de travail du 19 février 1993. Un nouveau contrat a été signé le 1er juin 1993. La rémunération prévue à l'art. 10a c",
+"vorinstanz_datum": "2004-03-30",
+"dauer_monate": 18.6,
+"kosten": 4000,
+"verfahren": false,
+"laenge": 34026,
+"entsch": null,
+"merkmale": {
+"dienstjahre": 5.0,
+"jahr_kuendigung": 1999,
+"faktoren": [
+"krankheit",
+"schwanger",
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-326/2005",
+"date": "2005-10-21",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 25 août 2005. Faits: A. Par contrat de travail du 19 novembre 2001, X.________ Sàrl a engagé A.________ comme chauffeur-déménageur. Le salaire mensuel, versé treize fois par an, a été fixé à 4'400 fr. brut. Il s'élevait, en réalité, à 5'400 fr., l",
+"vorinstanz_datum": "2005-08-25",
+"dauer_monate": 1.9,
+"kosten": null,
+"verfahren": false,
+"laenge": 13984,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit"
+]
+}
+},
+{
+"ref": "4C-258/2005",
+"date": "2005-10-24",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Entlassung",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "LU",
+"vorinstanz": "Obergericht des Kantons Luzern, I",
+"vi_text": "Urteil des Obergerichts des Kantons Luzern, I. Kammer als Appellationsinstanz, vom 27. Juni 2005. Sachverhalt: A. B.________ (Klägerin) arbeitete seit dem Jahre 2000 mit einem Pensum von rund 40 % als angestellte Fachärztin für Radiologie bei A.________ (Beklagtet), der zusammen mit zwei Kollegen in Luzern als Dr.",
+"vorinstanz_datum": "2005-06-27",
+"dauer_monate": 3.9,
+"kosten": null,
+"verfahren": true,
+"laenge": 8542,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-138/2005",
+"date": "2005-10-25",
+"lang": "it",
+"gegenstand": "contratto di lavoro; discriminazione fondata sul sesso",
+"ergebnis": "gutgeheissen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"gleichstellung"
+],
+"kanton": "TI",
+"vorinstanz": "",
+"vi_text": "emanata il 1° marzo 2005 dalla II Camera civile del Tribunale d'appello del Cantone Ticino. Fatti: A. A.________ si è laureata in storia e lettere a Friburgo nel 1973, dove ha pure assolto la scuola di giornalismo. Il 1° agosto 1976 è stata assunta dalla Radiotelevisione svizzera di lingua italiana (RTSI) come p",
+"vorinstanz_datum": "2005-03-01",
+"dauer_monate": 7.8,
+"kosten": null,
+"verfahren": false,
+"laenge": 36242,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"verdacht"
+]
+}
+},
+{
+"ref": "4C-157/2005",
+"date": "2005-10-25",
+"lang": "fr",
+"gegenstand": "contrat de travail; rétribution et indemnité dues au travailleur",
+"ergebnis": "kreuz",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"missbraeuchlich",
+"ueberstunden",
+"bonus"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "rendu le 21 mars 2005 par la Cour d'appel de la juridiction des prud'hommes du canton de Genève Faits: A. X.________ SA est une société genevoise active dans les services de télécommunication. Dès octobre 1998, elle s'est assurée les services de A.________, qui collabora d'abord en qualité d'agent indépendant. Par",
+"vorinstanz_datum": "2005-03-21",
+"dauer_monate": 7.2,
+"kosten": 6700,
+"verfahren": false,
+"laenge": 24056,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"rache"
+]
+}
+},
+{
+"ref": "4C-222/2005",
+"date": "2005-10-27",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung",
+"ergebnis": "teilweise",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos",
+"sperrfrist",
+"lohnfortzahlung",
+"ferien"
+],
+"kanton": "BE",
+"vorinstanz": "Appellationshof des Kantons Bern, 2",
+"vi_text": "Urteil des Appellationshofs des Kantons Bern, 2. Zivilkammer, vom 10. Mai 2005. Sachverhalt: A. A.________ (nachstehend: Klägerin) war seit dem 22. Juli 2002 als Aushilfe bei der B.________ GmbH mit Sitz in Bern (nachstehend: Beklagte) angestellt. Die Parteien schlossen einen mündlichen Arbeitsvertrag und vereinbar",
+"vorinstanz_datum": "2005-05-10",
+"dauer_monate": 5.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 35252,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"schwanger"
+]
+}
+},
+{
+"ref": "4C-237/2005",
+"date": "2005-10-27",
+"lang": "fr",
+"gegenstand": "contrat de travail; indemnité due au travailleur",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"missbraeuchlich"
+],
+"kanton": "NE",
+"vorinstanz": "",
+"vi_text": "rendu le 27 mai 2005 par la Cour de cassation civile du Tribunal cantonal du canton de Neuchâtel. Faits: A. Par contrat du 8 septembre 1998, X.________ SA a engagé Y.________ en qualité de mécanicien-monteur pour un salaire mensuel de 4'300 fr. Des primes au total de 200 fr. s'ajoutaient à ce salaire de base. A la",
+"vorinstanz_datum": "2005-05-27",
+"dauer_monate": 5.0,
+"kosten": null,
+"verfahren": false,
+"laenge": 14900,
+"entsch": {
+"art": "336a",
+"mt": 2,
+"quelle": "auto"
+},
+"merkmale": {
+"lohn": 4300,
+"jahr_kuendigung": null,
+"faktoren": [
+"rache",
+"mitverschulden"
+]
+}
+},
+{
+"ref": "4C-163/2005",
+"date": "2005-10-31",
+"lang": "fr",
+"gegenstand": "contrat de travail; rémunération due au travailleur",
+"ergebnis": "kreuz",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"gav"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "rendu le 13 janvier 2005 par la Cour civile du Tribunal cantonal du canton de Vaud. Faits: A. X.________ exerce la profession de photographe et il est membre actif de la Fédération suisse des journalistes. Depuis 1971, il est inscrit en qualité de « photographe de presse libre RP » au registre professionnel paritai",
+"vorinstanz_datum": "2005-01-13",
+"dauer_monate": 9.6,
+"kosten": 3000,
+"verfahren": false,
+"laenge": 15613,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-127/2005",
+"date": "2005-11-02",
+"lang": "fr",
+"gegenstand": "contrat de travail; grossesse; résiliation",
+"ergebnis": "teilweise",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"sperrfrist"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 15 mars 2005. Faits: A. Le 27 janvier 2003, Y.A.________ et Z.A.________ ont engagé X.________ en qualité d'employée de maison. Aucun contrat de travail écrit n'a été établi. Née en 1972, la travailleuse, de nationalité étrangère, ne dispo",
+"vorinstanz_datum": "2005-03-15",
+"dauer_monate": 7.6,
+"kosten": 1500,
+"verfahren": false,
+"laenge": 19263,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"schwanger",
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-242/2005",
+"date": "2005-11-09",
+"lang": "fr",
+"gegenstand": "contrat de travail, réduction de salaire",
+"ergebnis": "gutgeheissen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"lohn"
+],
+"kanton": "NE",
+"vorinstanz": "",
+"vi_text": "de la Cour de cassation civile du Tribunal cantonal du canton de Neuchâtel du 1er juin 2005. Faits: A. Par contrat du 20 février 2001, la société X.________ SA (la défenderesse) a engagé A.________ (le demandeur) du 1er juillet 2001 au 30 avril 2002 en qualité d'entraîneur et chef de la première équipe évoluant en",
+"vorinstanz_datum": "2005-06-01",
+"dauer_monate": 5.3,
+"kosten": null,
+"verfahren": false,
+"laenge": 19800,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-274/2005",
+"date": "2005-11-10",
+"lang": "it",
+"gegenstand": "contratto di lavoro, licenziamento immediato",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "TI",
+"vorinstanz": "",
+"vi_text": "emanata il 22 giugno 2005 dalla II Camera civile del Tribunale d'appello del Cantone Ticino. Ritenuto in fatto e considerando in diritto: 1. B.________ ha lavorato alle dipendenze della A.________SA tipografia offset di X.________ dal 1° aprile al 4 luglio 2003, quando, in seguito a un acceso scontro verbale con C",
+"vorinstanz_datum": "2005-06-22",
+"dauer_monate": 4.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 13649,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-239/2005",
+"date": "2005-11-16",
+"lang": "fr",
+"gegenstand": "contrat de travail; assurance perte de gain en cas de maladie; interprétation",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"lohnfortzahlung",
+"gav"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "de la Cour d'appel de la juridiction des prud'hommes du canton de Genève du 25 mai 2005). Faits: A. Y.________ S.A. est une société dont le siège se trouve à Lausanne et qui a notamment pour but le placement de personnel fixe et temporaire. Le 16 janvier 2002, la succursale genevoise de Y.________ S.A. a engagé",
+"vorinstanz_datum": "2005-05-25",
+"dauer_monate": 5.7,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 22020,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"krankheit",
+"gewerkschaft"
+]
+}
+},
+{
+"ref": "4C-253/2005",
+"date": "2005-11-16",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; fristlose Kündigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos",
+"persoenlichkeit"
+],
+"kanton": "TG",
+"vorinstanz": "Obergericht des Kantons Thurgau",
+"vi_text": "Urteil des Obergerichts des Kantons Thurgau vom 25. November 2004. Sachverhalt: A. B.________ (Kläger) war ab Januar 1994 in leitender Stellung bei der A.________ AG (Beklagte) tätig. Ab 1998 war er gemäss Ziff. 2 des am 26. Februar 1998 erneuerten Vertrages für die Gesamtleitung aller technischen Bereiche des Tex",
+"vorinstanz_datum": "2004-11-25",
+"dauer_monate": 11.7,
+"kosten": 5500,
+"verfahren": false,
+"laenge": 19075,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit",
+"mitverschulden",
+"verdacht",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-189/2005",
+"date": "2005-11-17",
+"lang": "fr",
+"gegenstand": "contrat de travail; grossesse; résiliation; demeure de l'employeur",
+"ergebnis": "gutgeheissen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 3 mai 2005. Faits: A. Par contrat de travail du 8 décembre 2000, X.________, médecin, a engagé, pour son cabinet de A.________, Y.________, domiciliée à B.________, en qualité d'assistante médicale à plein temps dès le 1er janvier 2001. Enceinte d",
+"vorinstanz_datum": "2005-05-03",
+"dauer_monate": 6.5,
+"kosten": null,
+"verfahren": false,
+"laenge": 23665,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"schwanger"
+]
+}
+},
+{
+"ref": "4C-247/2005",
+"date": "2005-11-17",
+"lang": "fr",
+"gegenstand": "contrat de travail; responsabilité précontractuelle",
+"ergebnis": "gutgeheissen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 14 juin 2005. Faits: A. Le 1er mai 2003, X.________ SA (défenderesse) a fait paraître une annonce concernant un poste de responsable marketing, avec expérience en marketing et formation médicale. A.________ (demanderesse), laborantine au bénéfice",
+"vorinstanz_datum": "2005-06-14",
+"dauer_monate": 5.1,
+"kosten": null,
+"verfahren": false,
+"laenge": 13977,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-325/2005",
+"date": "2005-11-23",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Kündigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"zeugnis"
+],
+"kanton": "AG",
+"vorinstanz": "Obergericht des Kantons Aargau, 1",
+"vi_text": "Urteil des Obergerichts des Kantons Aargau, 1. Zivilkammer, vom 30. Juni 2005. Sachverhalt: A. A.C.________ (Kläger) arbeitete zunächst von 1976 bis 1986 für die Einzelfirma A.C.________ und anschliessend bis zum 31. März 2001 für die Nachfolgefirma C.________ AG, wo er über 30 Mitarbeiter leitete und unter andere",
+"vorinstanz_datum": "2005-06-30",
+"dauer_monate": 4.8,
+"kosten": null,
+"verfahren": false,
+"laenge": 27433,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-380/2005",
+"date": "2005-11-28",
+"lang": "fr",
+"gegenstand": "contrat de travail; autorité de la chose jugée",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"zeugnis"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "rendu le 23 septembre 2005 par la Présidente de la Cour d'appel des prud'hommes du canton de Genève. Le Tribunal fédéral considère en fait et en droit: 1. Banque X.________ SA (ci-après: la Banque) est un établissement bancaire genevois. Par contrats du 4 septembre 2000, elle a engagé cinq personnes provenant d'un",
+"vorinstanz_datum": "2005-09-23",
+"dauer_monate": 2.2,
+"kosten": 9000,
+"verfahren": false,
+"laenge": 10096,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-382/2005",
+"date": "2005-11-28",
+"lang": "fr",
+"gegenstand": "contrat de travail; autorité de la chose jugée",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"zeugnis"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "rendu le 23 septembre 2005 par la Présidente de la Cour d'appel des prud'hommes du canton de Genève. Le Tribunal fédéral considère en fait et en droit: 1. Banque X.________ SA (ci-après: la Banque) est un établissement bancaire genevois. Par contrats du 4 septembre 2000, elle a engagé cinq personnes provenant d'un",
+"vorinstanz_datum": "2005-09-23",
+"dauer_monate": 2.2,
+"kosten": 7500,
+"verfahren": false,
+"laenge": 10090,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-336/2005",
+"date": "2005-11-29",
+"lang": "de",
+"gegenstand": "Vertrag über Personalverleih; sachliche Zuständigkeit",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "ZH",
+"vorinstanz": "Handelsgericht des Kantons Zürich",
+"vi_text": "Beschluss des Handelsgerichts des Kantons Zürich vom 12. August 2005. Sachverhalt: A. Im Rahmen einer rechtlichen Auseinandersetzung zwischen der A.________ AG (Klägerin) und der B.________ GmbH (Beklagte) gelangte die Klägerin am 20. Juli 2005 an das Handelsgericht des Kantons Zürich und verlangte von der Beklagt",
+"vorinstanz_datum": "2005-08-12",
+"dauer_monate": 3.6,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 12731,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-346/2005",
+"date": "2005-11-29",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; Kündigung",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [],
+"kanton": "ZH",
+"vorinstanz": "Obergericht des Kantons Zürich, II",
+"vi_text": "Beschluss des Obergerichts des Kantons Zürich, II. Zivilkammer, vom 1. September 2005. Sachverhalt: A. A.________ (nachstehend: Kläger) arbeitete vom 1. August 1998 bis zum 30. Juni 2002 als Abteilungsleiter im Bereich Telematik für die B.________ gehörende Einzelfirma Elektro B.________. Nachdem diese von der Elek",
+"vorinstanz_datum": "2005-09-01",
+"dauer_monate": 2.9,
+"kosten": null,
+"verfahren": false,
+"laenge": 10871,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-303/2005",
+"date": "2005-12-01",
+"lang": "fr",
+"gegenstand": "contrat de travail; licenciement immédiat",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal vaudois du 15 juillet 2005. Faits: A. Par contrat de travail du 8 avril 2002, X.________ Sàrl a engagé A.________ en qualité d'aide-coffreur, avant qu'elle ne le désigne coffreur puis finalement chef d'équipe. Celui-ci donnait satisfaction dans l'exécution pratique de",
+"vorinstanz_datum": "2005-07-15",
+"dauer_monate": 4.6,
+"kosten": null,
+"verfahren": false,
+"laenge": 21892,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-313/2005",
+"date": "2005-12-05",
+"lang": "fr",
+"gegenstand": "contrat de travail; salaire afférent aux vacances",
+"ergebnis": "abgewiesen",
+"beschwerde_von": null,
+"beide": false,
+"themen": [
+"lohn",
+"ferien"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal vaudois du 15 juillet 2005). Faits: A. A.________, B.________, L.________, C.________, M.________, N.________, O.________, P.________, D.________, E.________, F.________, G.________, H.________, I.________, J.________, K.________, Q.________, R.________ et S.________ (",
+"vorinstanz_datum": "2005-07-15",
+"dauer_monate": 4.7,
+"kosten": null,
+"verfahren": false,
+"laenge": 20389,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C-291/2005",
+"date": "2005-12-13",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation immédiate",
+"ergebnis": "gutgeheissen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "NE",
+"vorinstanz": "",
+"vi_text": "de la Cour de cassation civile du Tribunal cantonal du canton de Neuchâtel du 5 juillet 2005. Faits: A. Par contrat de travail du 2 septembre 1993, X.________ SA (la défenderesse), société affiliée à Y.________ SA, a engagé A.________ (le demandeur) en qualité d'employé de commerce. Le 1er février 1996, le travail",
+"vorinstanz_datum": "2005-07-05",
+"dauer_monate": 5.3,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 26449,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit",
+"mitverschulden",
+"verdacht",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-331/2005",
+"date": "2005-12-16",
+"lang": "fr",
+"gegenstand": "contrat de travail, licenciement immédiat",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"fristlos"
+],
+"kanton": "VD",
+"vorinstanz": "",
+"vi_text": "de la Chambre des recours du Tribunal cantonal du canton de Vaud du 11 avril 2005. Faits: A. A.________ a été engagé par X.________ S.A., de siège social à Puidoux, le 30 octobre 1990, en qualité d'ouvrier de la construction, au bénéfice, dès le 28 mai 1994, d'un permis de conducteur de machines de chantiers. Son",
+"vorinstanz_datum": "2005-04-11",
+"dauer_monate": 8.2,
+"kosten": null,
+"verfahren": false,
+"laenge": 23268,
+"entsch": null,
+"merkmale": {
+"lohn": 4943,
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit",
+"mitverschulden",
+"anhoerung"
+]
+}
+},
+{
+"ref": "4C-215/2005",
+"date": "2005-12-20",
+"lang": "de",
+"gegenstand": "Arbeitsvertrag; missbräuchliche Kündigung",
+"ergebnis": "unklar",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"missbraeuchlich",
+"persoenlichkeit"
+],
+"kanton": "BE",
+"vorinstanz": "Appellationshof des Kantons Bern, 2",
+"vi_text": "Urteil des Appellationshofs des Kantons Bern, 2. Zivilkammer, vom 18. März 2005. Sachverhalt: A. X.________ (Kläger) ist Heizungsmonteur. Er arbeitete seit 1958 ununterbrochen bei der A.________ AG (Beklagte). Kurz vor dem Ende seines 44. Dienstjahres wurde ihm mit Schreiben vom 25. April 2002 per 31. Juli 2002 unt",
+"vorinstanz_datum": "2005-03-18",
+"dauer_monate": 9.1,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 25463,
+"entsch": null,
+"merkmale": {
+"alter": 63,
+"jahr_kuendigung": null,
+"faktoren": [
+"rache",
+"persoenlichkeit"
+]
+}
+},
+{
+"ref": "4C-294/2005",
+"date": "2005-12-21",
+"lang": "fr",
+"gegenstand": "contrat de travail; résiliation immédiate",
+"ergebnis": "gutgeheissen",
+"beschwerde_von": "AN",
+"beide": false,
+"themen": [
+"fristlos",
+"zeugnis"
+],
+"kanton": "GE",
+"vorinstanz": "",
+"vi_text": "rendu le 7 juillet 2005 par la Cour d'appel de la juridiction des prud'hommes du canton de Genève. Faits: A. X.________ SA est une société active dans le conseil en matière économique, commerciale et fiscale. Dès le 1er août 2003, elle a engagé A.________ au sein de son service juridique et fiscal. Le salaire fut d",
+"vorinstanz_datum": "2005-07-07",
+"dauer_monate": 5.5,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 14529,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"persoenlichkeit",
+"anhoerung"
+]
+}
+},
+{
 "ref": "4C-298/2005",
 "date": "2006-01-03",
 "lang": "fr",
