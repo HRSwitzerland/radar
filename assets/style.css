@@ -1315,3 +1315,27 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
   .es-cost td::before { content: attr(data-label); display: block; font-size: .75rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .02em; }
 }
 .es-nl .nl-box-narrow { margin-top: 18px; }
+/* Untermenüs der Hauptnavigation */
+.nav-item { position: relative; display: inline-flex; align-items: center; }
+.nav-caret, .nav-sub { display: none; }
+@media (min-width: 900px) {
+  .nav-item > a { padding-right: 4px !important; }
+  .nav-caret { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 30px; margin-left: -2px; margin-right: 4px; padding: 0; border: 0; background: none; color: var(--muted); cursor: pointer; border-radius: 8px; }
+  .nav-caret:hover, .nav-item.open .nav-caret { color: var(--ink); background: var(--lilac); }
+  .nav-caret svg { transition: transform .15s; }
+  .nav-item.open .nav-caret svg { transform: rotate(180deg); }
+  .nav-sub { position: absolute; top: calc(100% + 8px); left: 0; z-index: 50; gap: 6px 28px; padding: 18px 22px 14px; min-width: 240px;
+    background: var(--paper); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 14px 40px rgba(20, 16, 40, .14); }
+  .nav-sub::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; }
+  .nav-item.open > .nav-sub { display: flex; }
+  .nav-col { min-width: 170px; }
+  .nav-col-h { margin: 0 0 6px; font-size: .72rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .nav-col ul { list-style: none; margin: 0; padding: 0; }
+  nav.main .nav-col a { display: block; padding: 6px 8px; margin: 0 -8px; border-radius: 10px; font-weight: 600; font-size: .92rem; white-space: nowrap; min-height: 0; }
+  nav.main .nav-col a:hover { background: var(--lilac); }
+  .nav-new { display: inline-block; margin-left: 4px; padding: 1px 7px; border-radius: 999px; font-size: .68rem; font-weight: 800; background: var(--sun-soft); color: var(--ink); vertical-align: 1px; }
+  .nav-item:nth-last-of-type(-n+2) > .nav-sub { left: auto; right: 0; }
+}
+@media (min-width: 900px) and (hover: hover) {
+  .nav-item:hover > .nav-sub, .nav-item:focus-within > .nav-sub { display: flex; }
+}

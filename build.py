@@ -504,14 +504,44 @@ if TR:  # Vorlagen gibt es nur auf Deutsch
     FOOT_LINKS = [x for x in FOOT_LINKS if not x[0].startswith("vorlagen/")]
 
 
+def nav_menus(up):
+    """Untermenüs der Hauptnavigation (Desktop: beim Überfahren oder Klick auf den Pfeil)."""
+    neu = ' <span class="nav-new">Neu</span>'
+    th = {t["slug"] for t in THEMEN}
+    jahr = neuerungen_year()
+    def col(title, links):
+        items = "".join(f'<li><a href="{up}{h}">{l}</a></li>' for h, l in links if h)
+        return f'<div class="nav-col"><p class="nav-col-h">{title}</p><ul>{items}</ul></div>'
+    news = col("Aktuell", [("news.html", "Alle News"), ("woche/index.html", "Wochenrückblick"), ("hintergrund.html", "Hintergrund"), ("archiv.html", "Archiv")]) + \
+        col("Rubriken", [(f"rubrik/{k}.html", e(CATS[k][1])) for k in ORDER]) + \
+        col("Wissen", [("thema/index.html", "Themen A–Z"), ("thema/arbeitsrecht-schweiz.html", "Arbeitsrecht Schweiz"), ("praxis/index.html", "Praxisfragen")])
+    aend = col("Fristen und Werte", [("aenderungen.html", "Fristenkalender"), (f"thema/neuerungen-{jahr}.html", f"Neuerungen {jahr}"),
+                                     (f"thema/jahreswechsel-checkliste-{jahr}.html" if f"jahreswechsel-checkliste-{jahr}" in th else "", f"Jahreswechsel-Checkliste {jahr}"),
+                                     ("thema/sozialversicherungen-lohn.html" if "sozialversicherungen-lohn" in th else "", "Sozialversicherungen: Werte"),
+                                     ("familienzulagen.html", "Familienzulagen"), ("feiertage.html", "Feiertage")])
+    tools_ = col("Rechner", [(f"rechner/{k}.html", ("Entschädigung schätzen" + neu) if k == "entschaedigung" else e(t)) for k, t, _, _ in tools.RECHNER]) + \
+        col("Mehr", [("" if TR else "vorlagen/index.html", "Vorlagen"), ("praxis/index.html", "Praxisfragen"), ("software/index.html", "HR-Software"), ("tools.html", "Alle Tools")])
+    urt = col("Urteile", [("urteile/statistik.html", "Urteils-Statistik" + neu), ("rechner/entschaedigung.html", "Entschädigung schätzen"),
+                          ("leitentscheide.html", "Leitentscheide"), ("urteile/index.html", "Alle Urteile"), ("arbeitsrecht-newsletter.html", "Arbeitsrecht-Newsletter")])
+    kar = col("Karriere", [("karriere.html", "Karriere im HR"), ("stellen.html" if JOBS_ON else "", "HR-Jobs"),
+                           ("weiterbildung.html", "HR-Weiterbildung"), ("ausbildung.html", "HR-Ausbildung und Studium")])
+    return {"news": news, "aenderungen": aend, "tools": tools_, "urteile": urt, "karriere": kar}
+
+
 def layout(title, body, depth=0, desc="", active="", article=False, noindex=False, ld=None, og_type="website", cat=None, extra_head="", show_cats=None, og=None):
     up = "../" * depth
     if show_cats is None:
         show_cats = active not in NO_CATS_BAR
+    menus = nav_menus(up)
     def nav(href, label, key, cls=""):
         cur = ' aria-current="page"' if key == active or (key == "tools" and active in TOOLS_GROUP) else ""
         c = f' class="{cls}"' if cls else ""
-        return f'<a href="{up}{href}"{cur}{c}>{label}</a>'
+        a = f'<a href="{up}{href}"{cur}{c}>{label}</a>'
+        if key not in menus:
+            return a
+        return (f'<div class="nav-item">{a}<button type="button" class="nav-caret" aria-expanded="false" aria-controls="sub-{key}" aria-label="Untermenü {label}">'
+                f'<svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>'
+                f'<div class="nav-sub" id="sub-{key}">{menus[key]}</div></div>')
     if title == SITE_NAME:
         full_title = f"{SITE_NAME}: Wissen, News und Werkzeuge für HR in der Schweiz"
     elif len(title) + len(SITE_NAME) + 3 <= 65:
@@ -623,6 +653,21 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
   window.addEventListener('scroll', function () {{ if (!ticking) {{ ticking = true; requestAnimationFrame(upd); }} }}, {{ passive: true }});
   window.addEventListener('resize', upd); upd();
 }})();
+document.querySelectorAll('.nav-caret').forEach(function (b) {{
+  var item = b.parentNode;
+  b.addEventListener('click', function (ev) {{
+    ev.stopPropagation();
+    var open = !item.classList.contains('open');
+    document.querySelectorAll('.nav-item.open').forEach(function (x) {{ x.classList.remove('open'); x.querySelector('.nav-caret').setAttribute('aria-expanded', 'false'); }});
+    item.classList.toggle('open', open); b.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }});
+}});
+document.addEventListener('click', function (ev) {{
+  if (!ev.target.closest('.nav-item')) document.querySelectorAll('.nav-item.open').forEach(function (x) {{ x.classList.remove('open'); x.querySelector('.nav-caret').setAttribute('aria-expanded', 'false'); }});
+}});
+document.addEventListener('keydown', function (ev) {{
+  if (ev.key === 'Escape') document.querySelectorAll('.nav-item.open').forEach(function (x) {{ x.classList.remove('open'); var c = x.querySelector('.nav-caret'); c.setAttribute('aria-expanded', 'false'); c.focus(); }});
+}});
 var tt = document.getElementById('theme-toggle');
 if (tt) {{
   tt.addEventListener('click', function () {{
