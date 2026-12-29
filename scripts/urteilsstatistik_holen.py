@@ -75,6 +75,10 @@ def abschnitt(t, muster, laenge):
 
 def gegenstand(t):
     m = re.search(r"\n(?:Gegenstand|Objet|Oggetto)\s*\n(.+?)(?:\n\s*\n|Beschwerde gegen|Recours contre|Ricorso contro|Recours en matière)", t, re.S)
+    if m:
+        return re.sub(r"\s+", " ", m.group(1)).strip(" ,")[:250]
+    # ältere Urteile (bis ca. 2003): «betreffend Arbeitsvertrag» / «concernant contrat de travail»
+    m = re.search(r"\b(?:betreffend|concernant|concernente|en matière de|Gegenstand:?|Objet:?)\s+(.{4,220}?)(?:\n\s*\n|\(|Berufung|Recours|Ricorso|staatsrechtliche|Sachverhalt|Faits|Fatti|$)", t[:4000], re.S)
     return re.sub(r"\s+", " ", m.group(1)).strip(" ,")[:250] if m else ""
 
 
