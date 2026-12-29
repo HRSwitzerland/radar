@@ -21,6 +21,79 @@
   "updated": "2026-12-29",
   "articles": [
     {
+      "id": "urteils-statistik-arbeitsrecht-entschaedigung-kuendigung",
+      "published": "2026-12-29",
+      "date": "2026-12-29",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Bundesgericht",
+        "Kündigung",
+        "Missbräuchliche Kündigung",
+        "Fristlose Kündigung",
+        "Statistik"
+      ],
+      "title": "6587 Arbeitsrechtsurteile ausgewertet: Wer vor Gericht gewinnt und was eine Kündigung kostet",
+      "seo_title": "Urteils-Statistik Arbeitsrecht: Chancen und Entschädigungen",
+      "teaser": "HR Radar hat alle veröffentlichten Arbeitsrechtsurteile des Bundesgerichts seit 2000 und der kantonalen Rechtsmittelinstanzen seit 1996 ausgewertet. Ergebnis: Beschwerden in Lausanne haben selten Erfolg, Arbeitgebende etwas öfter. Bei einer missbräuchlichen Kündigung liegt die typische Entschädigung bei drei Monatslöhnen. Ein neuer Schätzer rechnet das für deinen Fall durch.",
+      "summary": "Für die neue Urteils-Statistik hat HR Radar 6587 Urteile ausgewertet: 2009 arbeitsrechtliche Urteile des Bundesgerichts (2000 bis 2026) und 4578 Urteile kantonaler Rechtsmittelinstanzen (seit 1996). Kantonale Urteile, die das Bundesgericht später aufgehoben oder zurückgewiesen hat, sind nicht enthalten. Neuere Urteile zählen stärker: Ein zehn Jahre altes Urteil hat halb so viel Gewicht wie ein aktuelles. Am Bundesgericht hatten 13 % der Beschwerden ganz oder teilweise Erfolg, Arbeitgebende mit 15 % häufiger als Arbeitnehmende mit 10 %. Die Entschädigung bei missbräuchlicher Kündigung liegt im Median bei drei Monatslöhnen, bei ungerechtfertigter fristloser Kündigung bei zwei. Ein Verfahren in Lausanne dauert im Median sechs Monate und kostet rund CHF 2000 Gerichtsgebühr.",
+      "sections": [
+        {
+          "h": "Die Datengrundlage: über 6500 Urteile, neuere zählen mehr",
+          "p": "Ausgewertet wurden alle auf entscheidsuche.ch veröffentlichten Urteile der I. zivilrechtlichen Abteilung des Bundesgerichts zum Arbeitsvertrag seit 2000 sowie die veröffentlichten arbeitsrechtlichen Urteile der kantonalen Rechtsmittelinstanzen seit 1996, vor allem aus Genf, der Waadt, dem Tessin und Zürich. Öffentliches Personalrecht und Sozialversicherungen sind nicht enthalten. Kantonale Urteile wurden mit den Bundesgerichtsurteilen abgeglichen: 91 Urteile, die das Bundesgericht ganz oder teilweise aufgehoben oder zurückgewiesen hat, fallen weg, 593 vom Bundesgericht bestätigte sind markiert. Weil sich Rechtsprechung, Lohnniveau und Verfahrensrecht weiterentwickeln, sind alle Quoten, Mediane und Spannen nach Aktualität gewichtet; die Anzahlen bleiben ungewichtet."
+        },
+        {
+          "h": "Am Bundesgericht scheitern fast neun von zehn Beschwerden",
+          "p": "Von 1482 Beschwerden, über die das Bundesgericht in der Sache entschieden hat, waren 13 % ganz oder teilweise erfolgreich. Gut ein Viertel aller Beschwerden scheitert schon vorher an formellen Hürden, etwa am Mindeststreitwert von CHF 15’000 oder an einer ungenügenden Begründung. Beschwerden von Arbeitgebenden hatten mit 15 % etwas häufiger Erfolg als solche von Arbeitnehmenden mit 10 %. Am deutlichsten ist der Unterschied bei der missbräuchlichen Kündigung: Wer als gekündigte Person nach Lausanne geht, kommt nur in 6 % der Fälle durch, Arbeitgebende in 22 %. Der Grund ist vor allem prozessual: Das Bundesgericht prüft die Beweiswürdigung nur auf Willkür und greift ins Ermessen der kantonalen Gerichte, etwa bei der Höhe einer Entschädigung, nur zurückhaltend ein."
+        },
+        {
+          "h": "Entschädigung: meist zwei bis vier Monatslöhne",
+          "p": "Das Gesetz erlaubt bei missbräuchlicher und bei ungerechtfertigter fristloser Kündigung eine Entschädigung von höchstens sechs Monatslöhnen (Art. 336a und Art. 337c Abs. 3 OR). In 164 Urteilen mit bezifferter Entschädigung wegen missbräuchlicher Kündigung lag sie im Median bei drei Monatslöhnen, die mittlere Hälfte zwischen zwei und vier. Bei der ungerechtfertigten fristlosen Kündigung waren es in 186 Urteilen im Median zwei Monatslöhne, die mittlere Hälfte zwischen einem und drei; dazu kommt der Lohn bis zum Ende der ordentlichen Kündigungsfrist (Art. 337c Abs. 1 OR). Das Maximum von sechs Monatslöhnen sprechen Gerichte selten zu, bei der missbräuchlichen Kündigung in jedem sechsten Fall, bei der fristlosen in weniger als jedem zehnten. Entscheidend sind die Schwere des Fehlverhaltens, die Art der Kündigung, Dienstjahre, Alter, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden."
+        },
+        {
+          "h": "Kantone: grosse Unterschiede bei den Rechtsmitteln",
+          "p": "Vor den kantonalen Rechtsmittelinstanzen hatte eine Berufung oder Beschwerde in 39 % der Fälle ganz oder teilweise Erfolg, ohne nennenswerten Unterschied zwischen Arbeitgebenden und Arbeitnehmenden. Die Kantone unterscheiden sich stark: In Genf war fast jedes zweite Rechtsmittel erfolgreich, am Obergericht Zürich jedes fünfte. Diese Zahlen sind mit Vorsicht zu lesen, denn die Kantone veröffentlichen ihre Entscheide sehr unterschiedlich vollständig, und die meisten Streitigkeiten enden ohnehin mit einem Vergleich vor der Schlichtungsbehörde oder dem Arbeitsgericht. Vor Bundesgericht dauert ein Verfahren ab dem kantonalen Urteil im Median sechs Monate; die Gerichtskosten lagen im Median bei CHF 2000, dazu kommen Parteientschädigung und eigene Anwaltskosten."
+        },
+        {
+          "h": "Neu: Entschädigung für den eigenen Fall schätzen",
+          "p": "Mit dem Entschädigungs-Schätzer auf HR Radar lässt sich abschätzen, wie viele Monatslöhne Gerichte in vergleichbaren Fällen zugesprochen haben. Eingegeben werden die Art der Kündigung, Dienstjahre, Alter, auf Wunsch der Monatslohn und Umstände wie eine Rachekündigung, Krankheit, Schwangerschaft, ein unbewiesener Verdacht oder ein Mitverschulden. Der Schätzer sucht unter 363 Urteilen mit bezifferter Entschädigung die ähnlichsten, gewichtet sie nach Ähnlichkeit und Aktualität und zeigt die übliche Spanne in Monatslöhnen und Franken, zusammen mit Links auf die ähnlichsten Urteile. Er läuft im Browser, speichert keine Angaben und ersetzt keine Beratung im Einzelfall."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Eine Kündigung, die vor Gericht als missbräuchlich gilt, kostet typischerweise zwei bis vier Monatslöhne zusätzlich zu den Anwalts- und Verfahrenskosten. Rechne bei heiklen Kündigungen mit diesem Risiko und dokumentiere die sachlichen Gründe sorgfältig.",
+        "Bei einer fristlosen Kündigung ist das Risiko höher als die Entschädigung allein: Ist sie ungerechtfertigt, schuldest du zusätzlich den Lohn bis zum Ende der ordentlichen Kündigungsfrist. Im Zweifel ist eine ordentliche Kündigung mit Freistellung oft günstiger.",
+        "Ein Weiterzug ans Bundesgericht lohnt sich selten, wenn es um Ermessensfragen wie die Höhe einer Entschädigung geht. Prüfe die Chancen nüchtern, bevor du nach einem verlorenen kantonalen Verfahren weiterziehst.",
+        "Nutze den Entschädigungs-Schätzer für eine erste Einschätzung bei Vergleichsverhandlungen, etwa vor der Schlichtungsbehörde, und prüfe die verlinkten Urteile selbst."
+      ],
+      "refs": [
+        "Art. 336 OR",
+        "Art. 336a OR",
+        "Art. 336b OR",
+        "Art. 337c OR",
+        "Art. 5 GlG",
+        "Art. 114 ZPO",
+        "Art. 74 BGG"
+      ],
+      "sources": [
+        {
+          "label": "HR Radar: Urteils-Statistik Arbeitsrecht (Methodik, alle Zahlen, CSV)",
+          "url": "https://hr-radar.ch/urteile/statistik.html"
+        },
+        {
+          "label": "HR Radar: Entschädigungs-Schätzer bei Kündigung",
+          "url": "https://hr-radar.ch/rechner/entschaedigung.html"
+        },
+        {
+          "label": "entscheidsuche.ch: Schweizer Gerichtsentscheide (Datengrundlage)",
+          "url": "https://entscheidsuche.ch/"
+        },
+        {
+          "label": "Fedlex: Obligationenrecht, Art. 336 ff. OR",
+          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
+        }
+      ],
+      "featured": true
+    },
+    {
       "id": "9c-330-2025-lebenspartnerrente-pensionskasse-reglementsaenderung-zustellung",
       "published": "2026-12-29",
       "date": "2026-12-04",
@@ -83,7 +156,7 @@
           "url": "https://www.fedlex.admin.ch/eli/cc/1983/797_797_797/de"
         }
       ],
-      "featured": true,
+      "featured": false,
       "themen": [
         "sozialversicherungen-lohn"
       ]
