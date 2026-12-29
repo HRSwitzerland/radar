@@ -14,6 +14,38 @@ import os
 import shutil
 import sys
 import urllib.request
+from datetime import datetime, timedelta, timezone
+
+try:
+    from zoneinfo import ZoneInfo
+    ZURICH = ZoneInfo("Europe/Zurich")
+except Exception:  # ohne Zeitzonendaten: Mitteleuropäische Zeit mit einfacher Sommerzeitregel
+    ZURICH = None
+
+# Wöchentliche Ausgaben (type "issue") gehen am Ausgabetag um 08:45 Uhr Zürcher Zeit raus, in allen Sprachen
+# (von Marc am 29.12.2026 so festgelegt). Liegt der Auftrag vorher bereit, wird die Kampagne bei Brevo auf
+# diese Zeit geplant; ist es schon später, wird sofort versendet. Eilmeldungen und Tests gehen immer sofort.
+ISSUE_SEND_TIME = (8, 45)
+
+
+def zurich_offset(d):
+    if ZURICH is not None:
+        return datetime(d.year, d.month, d.day, 12, tzinfo=ZURICH).utcoffset()
+    # Sommerzeit: letzter Sonntag im März bis letzter Sonntag im Oktober
+    def last_sunday(month):
+        x = datetime(d.year, month, 31)
+        return (x - timedelta(days=(x.weekday() + 1) % 7)).date()
+    return timedelta(hours=2 if last_sunday(3) <= d < last_sunday(10) else 1)
+
+
+def issue_send_time(job):
+    """Geplanter Versandzeitpunkt (aware datetime) einer Ausgabe oder None."""
+    try:
+        d = datetime.strptime(job.get("date", ""), "%Y-%m-%d").date()
+    except ValueError:
+        return None
+    off = zurich_offset(d)
+    return datetime(d.year, d.month, d.day, *ISSUE_SEND_TIME, tzinfo=timezone(off))
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUTBOX = os.path.join(ROOT, "newsletter", "outbox")
@@ -81,18 +113,31 @@ def main():
             recipients = {"listIds": [int(lid)]}
         body = {"name": job["id"], "subject": job["subject"], "previewText": job.get("preheader", ""),
                 "sender": sender, "replyTo": sender["email"], "htmlContent": job["html"], "recipients": recipients, "inlineImageActivation": False}
+        when = issue_send_time(job) if job["type"] == "issue" else None
+        if when is not None and when <= datetime.now(timezone.utc) + timedelta(minutes=5):
+            when = None  # Versandzeit erreicht oder vorbei: sofort versenden
+        if when is not None:
+            body["scheduledAt"] = when.isoformat()
         try:
             created = call("POST", "/emailCampaigns", key, body)
             cid = created["id"]
             if job["type"] == "test":
                 call("POST", f"/emailCampaigns/{cid}/sendTest", key, {"emailTo": job["test_to"]})
+            elif when is not None:
+                # Mit scheduledAt angelegte Kampagnen plant Brevo selbst ein; falls sie doch als Entwurf bleibt, einplanen
+                status = call("GET", f"/emailCampaigns/{cid}", key).get("status", "")
+                if status == "draft":
+                    call("PUT", f"/emailCampaigns/{cid}/status", key, {"status": "queued"})
+                job["scheduled_at"] = when.isoformat()
             else:
                 call("POST", f"/emailCampaigns/{cid}/sendNow", key)
             job["brevo_campaign_id"] = cid
             with open(os.path.join(SENT, name), "w", encoding="utf-8") as f:
                 json.dump({k: v for k, v in job.items() if k != "html"}, f, ensure_ascii=False, indent=1)
             os.remove(path)
-            print(f"{name}: {'Test verschickt an ' + ', '.join(job['test_to']) if job['type'] == 'test' else 'versendet'} (Kampagne {cid}).")
+            what = ('Test verschickt an ' + ', '.join(job['test_to'])) if job['type'] == 'test' else (
+                f"geplant für {job['scheduled_at']}" if job.get('scheduled_at') else 'versendet')
+            print(f"{name}: {what} (Kampagne {cid}).")
         except Exception as exc:  # Fehler melden, aber andere Aufträge weiter versuchen
             detail = ""
             if hasattr(exc, "read"):
