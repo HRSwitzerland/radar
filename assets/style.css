@@ -1291,3 +1291,5 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 :root[data-theme="dark"] .np-stat .hand, :root[data-theme="dark"] .np-stat span:last-child { color: #a596ff; }
 @media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .np-stat .hand, :root:where(:not([data-theme="light"])) .np-stat span:last-child { color: #a596ff; } }
 @media (max-width: 760px) { .np-hero .np-asides { margin-left: 0; width: 100%; } }
+.body a.inline-tool, .practice a.inline-tool { font-weight: 700; color: #5a46d6; text-decoration: underline; text-underline-offset: 3px; }
+:root[data-theme="dark"] .body a.inline-tool, :root[data-theme="dark"] .practice a.inline-tool { color: #a596ff; }

@@ -47,7 +47,7 @@
         },
         {
           "h": "Entschädigung: meist zwei bis vier Monatslöhne",
-          "p": "Das Gesetz erlaubt bei missbräuchlicher und bei ungerechtfertigter fristloser Kündigung eine Entschädigung von höchstens sechs Monatslöhnen (Art. 336a und Art. 337c Abs. 3 OR). In 164 Urteilen mit bezifferter Entschädigung wegen missbräuchlicher Kündigung lag sie im Median bei drei Monatslöhnen, die mittlere Hälfte zwischen zwei und vier. Bei der ungerechtfertigten fristlosen Kündigung waren es in 186 Urteilen im Median zwei Monatslöhne, die mittlere Hälfte zwischen einem und drei; dazu kommt der Lohn bis zum Ende der ordentlichen Kündigungsfrist (Art. 337c Abs. 1 OR). Das Maximum von sechs Monatslöhnen sprechen Gerichte selten zu, bei der missbräuchlichen Kündigung in jedem sechsten Fall, bei der fristlosen in weniger als jedem zehnten. Entscheidend sind die Schwere des Fehlverhaltens, die Art der Kündigung, Dienstjahre, Alter, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden."
+          "p": "Das Gesetz erlaubt bei missbräuchlicher und bei ungerechtfertigter fristloser Kündigung eine Entschädigung von höchstens sechs Monatslöhnen (Art. 336a und Art. 337c Abs. 3 OR). In 164 Urteilen mit bezifferter Entschädigung wegen missbräuchlicher Kündigung lag sie im Median bei drei Monatslöhnen, die mittlere Hälfte zwischen zwei und vier. Bei der ungerechtfertigten fristlosen Kündigung waren es in 186 Urteilen im Median zwei Monatslöhne, die mittlere Hälfte zwischen einem und drei; dazu kommt der Lohn bis zum Ende der ordentlichen Kündigungsfrist (Art. 337c Abs. 1 OR). Das Maximum von sechs Monatslöhnen sprechen Gerichte selten zu, bei der missbräuchlichen Kündigung in jedem sechsten Fall, bei der fristlosen in weniger als jedem zehnten. Entscheidend sind die Schwere des Fehlverhaltens, die Art der Kündigung, Dienstjahre, Alter, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden. Wie viel es in deinem Fall sein könnte, zeigt der Entschädigungs-Schätzer."
         },
         {
           "h": "Kantone: grosse Unterschiede bei den Rechtsmitteln",
@@ -91,7 +91,27 @@
           "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
         }
       ],
-      "featured": true
+      "featured": true,
+      "links": [
+        {
+          "href": "rechner/entschaedigung.html",
+          "text": [
+            "Entschädigungs-Schätzer",
+            "estimateur d'indemnité",
+            "stimatore dell'indennità",
+            "compensation estimator"
+          ]
+        },
+        {
+          "href": "urteile/statistik.html",
+          "text": [
+            "neue Urteils-Statistik",
+            "nouvelle statistique des jugements",
+            "nuova statistica delle sentenze",
+            "new case statistics"
+          ]
+        }
+      ]
     },
     {
       "id": "9c-330-2025-lebenspartnerrente-pensionskasse-reglementsaenderung-zustellung",

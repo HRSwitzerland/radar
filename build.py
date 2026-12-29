@@ -1222,6 +1222,18 @@ def link_themes_inline(paragraphs, up, limit=3):
     return out
 
 
+def article_links(html_text, a, up):
+    """Interne Links aus a["links"]: [{"href": "...", "text": [Wortlaut je Sprache]}]; erste Fundstelle pro Absatz wird verlinkt."""
+    for l in a.get("links", []):
+        for t in l["text"]:
+            et = e(t)
+            i = html_text.find(et)
+            if i >= 0 and '<a ' not in html_text[max(0, i - 80):i]:
+                html_text = html_text[:i] + f'<a class="inline-tool" href="{up}{l["href"]}">{et}</a>' + html_text[i + len(et):]
+                break
+    return html_text
+
+
 def build_article(a, draft=False):
     if not draft and len(a["title"]) > 60 and not a.get("seo_title"):
         print(f"Hinweis: {a['id']} hat einen Titel über 60 Zeichen ohne seo_title")
@@ -1229,10 +1241,11 @@ def build_article(a, draft=False):
     k = a["category"]
     _sl = a.get("sections", [])
     _paras = link_themes_inline([e(s['p']) for s in _sl], up)
+    _paras = [article_links(x, a, up) for x in _paras]
     secs = "".join(f"<h2 id=\"abschnitt-{i + 1}\">{e(s['h'])}</h2><p>{_paras[i]}</p>" + (nl_nudge(up, "#newsletter") if not draft and i == 1 and len(_sl) >= 3 else "") for i, s in enumerate(_sl))
     tldr = f'<div class="tldr"><span class="hand">In 30 Sekunden</span><p>{e(a["summary"])}</p></div>' if a.get("sections") else f'<div class="body"><p>{e(a["summary"])}</p></div>'
     _tk = [re.sub(r"^\s*Das heisst für (HR|Legal|HR und Legal|Arbeitgeber)\s*[:–-]\s*", "", t) for t in a.get("takeaways", [])]
-    takeaways = "".join(f"<li>{e(t[:1].upper() + t[1:])}</li>" for t in _tk)
+    takeaways = "".join(f"<li>{article_links(e(t[:1].upper() + t[1:]), a, up)}</li>" for t in _tk)
     _uidx = urteile.page_index(sys.modules[__name__])
     def _ref(r):
         d = _uidx.get(urteile.az_key(r))
