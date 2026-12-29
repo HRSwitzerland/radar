@@ -213,6 +213,7 @@ def auswerten():
     R["kant_bestaetigt"] = sum(1 for u in K if u.get("bger_status") == "bestaetigt")
     R["kant_ausgeschlossen"] = kj.get("ausgeschlossen", {})
     R["kant_themen"] = Counter(t for u in K for t in u["themen"])
+    R["kant_j0"] = min((u["date"][:4] for u in K), default="")
     return R, B, K
 
 
@@ -335,7 +336,7 @@ def build_page(B_, R, BG, K):
 <p>Was die Höhe bestimmt, hat das Bundesgericht immer wieder festgehalten: die Schwere des Fehlverhaltens der kündigenden Partei, die Art, wie gekündigt wurde, die Dauer des Arbeitsverhältnisses, das Alter und die Chancen auf dem Arbeitsmarkt, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden. Genau diese Merkmale kannst du im <a href="{up}rechner/entschaedigung.html">Entschädigungs-Schätzer</a> eingeben.</p>
 
 <h2 id="kantone">Kantonale Gerichte</h2>
-<p>Die meisten Arbeitsstreitigkeiten enden vor den kantonalen Gerichten. Ausgewertet sind {chf(R['n_kant'])} veröffentlichte Urteile der kantonalen Rechtsmittelinstanzen (Berufung und Beschwerde) zum privaten Arbeitsrecht. <b>Urteile, die das Bundesgericht später aufgehoben, geändert oder zurückgewiesen hat, sind nicht enthalten</b>; {R['kant_bestaetigt']} vom Bundesgericht bestätigte Urteile sind markiert. Ein Rechtsmittel hatte in {fmt(kp, 0)} % der Fälle ganz oder teilweise Erfolg{f" (Arbeitnehmende {fmt(kan[2], 0)} %, Arbeitgebende {fmt(kag[2], 0)} %)" if kan[0] >= 20 and kag[0] >= 20 else ""}.</p>
+<p>Die meisten Arbeitsstreitigkeiten enden vor den kantonalen Gerichten. Ausgewertet sind {chf(R['n_kant'])} veröffentlichte Urteile der kantonalen Rechtsmittelinstanzen seit {R['kant_j0']} (Berufung und Beschwerde) zum privaten Arbeitsrecht. <b>Urteile, die das Bundesgericht später aufgehoben, geändert oder zurückgewiesen hat, sind nicht enthalten</b>; {R['kant_bestaetigt']} vom Bundesgericht bestätigte Urteile sind markiert. Ein Rechtsmittel hatte in {fmt(kp, 0)} % der Fälle ganz oder teilweise Erfolg{f" (Arbeitnehmende {fmt(kan[2], 0)} %, Arbeitgebende {fmt(kag[2], 0)} %)" if kan[0] >= 20 and kag[0] >= 20 else ""}.</p>
 {table(["Gericht", "Urteile", "Rechtsmittel erfolgreich", "Entschädigung"], kant_rows)}
 <p class="us-note">Rechtsmittel erfolgreich: ganz oder teilweise gutgeheissene Berufungen und Beschwerden (ab 10 Entscheiden). Entschädigung: Median in Monatslöhnen bei missbräuchlicher oder fristloser Kündigung (ab 5 Urteilen).</p>
 <p class="us-note">Die Kantone veröffentlichen sehr unterschiedlich viele Entscheide: Genf und Waadt fast alle, andere nur ausgewählte. Die Zahlen zeigen deshalb nicht, wie oft in einem Kanton gestritten wird, und sind für kleine Kantone wenig aussagekräftig.</p>
