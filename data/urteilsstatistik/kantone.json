@@ -61,8 +61,8 @@
 "fristlos",
 "gav"
 ],
-"bger": null,
-"bger_status": null,
+"bger": "4C-59/2006",
+"bger_status": "bestaetigt",
 "entsch": {
 "art": "337c",
 "mt": 2,
@@ -92,8 +92,8 @@
 "themen": [
 "ueberstunden"
 ],
-"bger": null,
-"bger_status": null,
+"bger": "4C-61/2006",
+"bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
@@ -101,38 +101,6 @@
 },
 "laenge": 21243,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-15176-2004_2006-01-10.pdf"
-},
-{
-"id": "GE_CJ_003_C-9791-2004_2006-01-10",
-"ref": "C/9791/2004",
-"date": "2006-01-10",
-"lang": "fr",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AG",
-"themen": [
-"persoenlichkeit",
-"gleichstellung"
-],
-"bger": null,
-"bger_status": null,
-"entsch": {
-"art": "glg",
-"mt": 6,
-"quelle": "auto"
-},
-"merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2004,
-"faktoren": [
-"rache",
-"krankheit",
-"persoenlichkeit"
-]
-},
-"laenge": 26527,
-"url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-9791-2004_2006-01-10.pdf"
 },
 {
 "id": "GE_CJ_003_C-12716-2003_2006-01-12",
@@ -376,8 +344,8 @@
 "ergebnis": "unklar",
 "berufung_von": null,
 "themen": [],
-"bger": null,
-"bger_status": null,
+"bger": "4P-63/2006",
+"bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
@@ -549,8 +517,8 @@
 "lohnfortzahlung",
 "gav"
 ],
-"bger": null,
-"bger_status": null,
+"bger": "4C-112/2006",
+"bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
 "dienstjahre": 13.0,
@@ -576,8 +544,8 @@
 "ueberstunden",
 "persoenlichkeit"
 ],
-"bger": null,
-"bger_status": null,
+"bger": "4C-186/2006",
+"bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
@@ -604,8 +572,8 @@
 "zeugnis",
 "bonus"
 ],
-"bger": null,
-"bger_status": null,
+"bger": "4C-186/2006",
+"bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
 "dienstjahre": 30.0,
@@ -1110,8 +1078,8 @@
 "ergebnis": "gutgeheissen",
 "berufung_von": null,
 "themen": [],
-"bger": null,
-"bger_status": null,
+"bger": "4C-239/2006",
+"bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
@@ -1201,8 +1169,8 @@
 "themen": [
 "fristlos"
 ],
-"bger": null,
-"bger_status": null,
+"bger": "4C-245/2006",
+"bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
@@ -1229,8 +1197,8 @@
 "zeugnis",
 "lohnfortzahlung"
 ],
-"bger": null,
-"bger_status": null,
+"bger": "4C-245/2006",
+"bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
 "dienstjahre": 5.0,
@@ -1257,8 +1225,8 @@
 "zeugnis",
 "persoenlichkeit"
 ],
-"bger": null,
-"bger_status": null,
+"bger": "4C-237/2006",
+"bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
 "dienstjahre": 9.0,
@@ -1401,8 +1369,8 @@
 "zeugnis",
 "persoenlichkeit"
 ],
-"bger": null,
-"bger_status": null,
+"bger": "4C-289/2006",
+"bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
 "dienstjahre": 1.0,
@@ -1590,8 +1558,8 @@
 "themen": [
 "fristlos"
 ],
-"bger": null,
-"bger_status": null,
+"bger": "4C-312/2006",
+"bger_status": "bestaetigt",
 "entsch": {
 "art": "337c",
 "mt": 4,
@@ -2143,8 +2111,8 @@
 "lohn",
 "persoenlichkeit"
 ],
-"bger": null,
-"bger_status": null,
+"bger": "4C-435/2006",
+"bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
 "dienstjahre": 1.0,
@@ -2260,8 +2228,8 @@
 "themen": [
 "ueberstunden"
 ],
-"bger": null,
-"bger_status": null,
+"bger": "4C-20/2007",
+"bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
@@ -2396,8 +2364,8 @@
 "ergebnis": "abgewiesen",
 "berufung_von": null,
 "themen": [],
-"bger": null,
-"bger_status": null,
+"bger": "4C-16/2007",
+"bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
@@ -90583,9 +90551,9 @@
 }
 ],
 "ausgeschlossen": {
+"vom_bger_geaendert": 85,
 "strafrecht": 201,
 "oeffentlich": 244,
-"vom_bger_geaendert": 84,
 "gericht": 237
 }
 }
