@@ -423,8 +423,10 @@ def rechner_daten(R, K):
 RECHNER_JS = r"""
 (function(){var D=window.US_DATA||[];var f=document.getElementById('es-form');if(!f)return;
 var L={bis:'bis',ml:'Monatslöhne',ml1:'Monatslohn',oft:'Am häufigsten: rund',etwa:'etwa',spanne:'Spanne',max:'6 Monatslöhne (Maximum)',
-grund1:'Grundlage: die',grund2:'ähnlichsten von',grund3:'Urteilen mit bezifferter Entschädigung, gewichtet nach Ähnlichkeit und Aktualität.',
-aehnlich:'Die ähnlichsten Urteile',dj:'Dienstjahr(e)',alt:'Jahre alt',wenig:'Zu wenig vergleichbare Urteile.',bger:'vom Bundesgericht bestätigt'};
+g1:'Grundlage:',g2:'Urteile mit bezifferter Entschädigung. Am stärksten zählen die rund',g3:'ähnlichsten: Je näher ein Urteil bei Dienstjahren, Alter und Umständen liegt und je neuer es ist, desto mehr Gewicht hat es.',
+s1:'sehr ähnlich',s2:'ähnlich',s3:'entfernt ähnlich',
+fk:{rache:'Rachekündigung',krankheit:'Krankheit',schwanger:'Schwangerschaft',gewerkschaft:'Gewerkschaft',persoenlichkeit:'Persönlichkeitsverletzung',verdacht:'Verdacht',anhoerung:'ohne Anhörung',mitverschulden:'Mitverschulden'},
+aehnlich:'Die ähnlichsten Urteile',dj:'Jahre im Betrieb',dj1:'Jahr im Betrieb',alt:'Jahre alt',wenig:'Zu wenig vergleichbare Urteile.',bger:'vom Bundesgericht bestätigt'};
 var out=document.getElementById('es-out');
 function num(id){var v=parseFloat((document.getElementById(id).value||'').replace(/[’' ]/g,'').replace(',','.'));return isNaN(v)?null:v;}
 function wq(arr,p){var s=arr.slice().sort(function(a,b){return a.v-b.v;});var tot=0;s.forEach(function(x){tot+=x.w;});var acc=0;for(var i=0;i<s.length;i++){acc+=s[i].w;if(acc>=tot*p)return s[i].v;}return s.length?s[s.length-1].v:null;}
@@ -436,28 +438,34 @@ var art=f.querySelector('input[name=art]:checked').value;
 var dj=num('es-dj'),al=num('es-alter'),lohn=num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
 var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
 var pool=D.filter(function(c){return c.a===art||(art==='glg'&&c.a==='336a');});
-pool.forEach(function(c){var d=0;
- if(art==='glg'&&c.a!=='glg')d+=0.8;
- if(dj!==null){d+=(c.d!==null&&c.d!==undefined)?Math.min(2,Math.abs(Math.log((dj+1)/(c.d+1)))*1.1):0.45;}
- if(al!==null){d+=(c.al!==null&&c.al!==undefined)?Math.min(1.5,Math.abs(al-c.al)/12):0.35;}
- fac.forEach(function(k){if(c.f.indexOf(k)<0)d+=0.55;});
- c.f.forEach(function(k){if(fac.indexOf(k)<0&&(k==='mitverschulden'||k==='rache'||k==='schwanger'||k==='gewerkschaft'))d+=0.35;});
- c._d=d;});
-pool.forEach(function(c){var Y=window.US_JAHR||new Date().getFullYear();c._d+=Math.max(0,Y-(+c.y))/25;});
-pool.sort(function(a,b){return a._d-b._d;});
-var k=Math.min(pool.length,Math.max(15,Math.round(pool.length*0.2)));var nb=pool.slice(0,k);
 var Y=window.US_JAHR||new Date().getFullYear();
-var arr=nb.map(function(c){return {v:c.m,w:Math.pow(0.5,Math.max(0,Y-(+c.y))/10)/(0.35+c._d)};});
+var KEY=['mitverschulden','rache','schwanger','gewerkschaft','verdacht'];
+pool.forEach(function(c){var d=0,treffer=[];
+ if(art==='glg'&&c.a!=='glg')d+=0.8;
+ if(dj!==null){d+=(c.d!==null&&c.d!==undefined)?Math.min(2,Math.abs(Math.log((dj+1)/(c.d+1)))*1.3):0.5;}
+ if(al!==null){d+=(c.al!==null&&c.al!==undefined)?Math.min(1.6,Math.abs(al-c.al)/9):0.45;}
+ fac.forEach(function(k){if(c.f.indexOf(k)<0)d+=0.8;else treffer.push(k);});
+ c.f.forEach(function(k){if(fac.indexOf(k)<0&&KEY.indexOf(k)>=0)d+=0.45;});
+ c._d=d;c._t=treffer;c._r=Math.pow(0.5,Math.max(0,Y-(+c.y))/10);});
+function gewichte(sig){pool.forEach(function(c){c._w=Math.exp(-Math.pow(c._d/sig,2))*c._r;});
+ var sw=0,sw2=0;pool.forEach(function(c){sw+=c._w;sw2+=c._w*c._w;});return sw2?sw*sw/sw2:0;}
+var sig=0.9,eff=gewichte(sig);
+while(eff<8&&sig<4){sig*=1.35;eff=gewichte(sig);}
+pool.sort(function(a,b){return b._w-a._w;});
+var arr=pool.filter(function(c){return c._w>1e-4;}).map(function(c){return {v:c.m,w:c._w};});
 if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
 var med=wq(arr,0.5),lo=wq(arr,0.25),hi=wq(arr,0.75);
 var pos=Math.max(0,Math.min(100,med/6*100)),pl=lo/6*100,ph=hi/6*100;
 var h='<div class="es-result"><p class="es-big">'+(lo===hi?fm(lo):fm(lo)+' '+L.bis+' '+fm(hi))+' <span>'+mlw(hi)+'</span></p>';
 h+='<p class="es-med">'+L.oft+' <b>'+fm(med)+' '+mlw(med)+'</b>'+(lohn?' ('+L.etwa+' <b>'+chf(med*lohn*fak13)+'</b>, '+L.spanne+' '+chf(lo*lohn*fak13)+' '+L.bis+' '+chf(hi*lohn*fak13)+')':'')+'</p>';
 h+='<div class="es-scale" aria-hidden="true"><span class="es-range" style="left:'+pl+'%;width:'+Math.max(2,ph-pl)+'%"></span><span class="es-dot" style="left:'+pos+'%"></span><span class="es-t0">0</span><span class="es-t6">'+L.max+'</span></div>';
-h+='<p class="es-basis">'+L.grund1+' '+k+' '+L.grund2+' '+pool.length+' '+L.grund3+'</p></div>';
+h+='<p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+'</p></div>';
 h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
-nb.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)info.push(fm(c.d)+' '+L.dj);if(c.al)info.push(c.al+' '+L.alt);if(c.b)info.push(L.bger);
- h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+'</span>'+(info.length?'<small>'+info.join(' · ')+'</small>':'')+'</li>';});
+var wmax=pool.length?pool[0]._w:1;
+pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)info.push(fm(c.d)+' '+(c.d===1?L.dj1:L.dj));if(c.al)info.push(c.al+' '+L.alt);
+ c._t.forEach(function(k){info.push('✓ '+(L.fk[k]||k));});if(c.b)info.push(L.bger);
+ var q=c._w/wmax,lab=q>0.66?L.s1:(q>0.33?L.s2:L.s3),cls=q>0.66?'s1':(q>0.33?'s2':'s3');
+ h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+'</span><span class="es-sim '+cls+'">'+lab+'</span>'+(info.length?'<small>'+info.join(' · ')+'</small>':'')+'</li>';});
 h+='</ol>';
 out.innerHTML=h;out.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 f.addEventListener('submit',run);
@@ -499,7 +507,7 @@ def build_rechner(B_, R, K):
 <p class="refs-label">Rechtsgrundlagen</p><div class="refs"><span class="ref">Art. 336 OR</span><span class="ref">Art. 336a OR</span><span class="ref">Art. 336b OR</span><span class="ref">Art. 337c OR</span><span class="ref">Art. 5 GlG</span></div></div>
 <h2>So funktioniert der Schätzer</h2>
 <p>Das Gesetz erlaubt bei missbräuchlicher und bei ungerechtfertigter fristloser Kündigung eine Entschädigung von <b>höchstens sechs Monatslöhnen</b>. Innerhalb dieses Rahmens entscheidet das Gericht nach Ermessen. Massgebend sind gemäss Bundesgericht vor allem die Schwere des Fehlverhaltens, die Art der Kündigung, die Dauer des Arbeitsverhältnisses, das Alter, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden.</p>
-<p>Der Schätzer vergleicht deine Angaben mit allen ausgewerteten Urteilen, in denen eine Entschädigung beziffert ist, und gewichtet die ähnlichsten am stärksten. Neuere Urteile zählen stärker: Ein zehn Jahre altes Urteil hat halb so viel Gewicht wie ein aktuelles. Gezeigt wird die mittlere Hälfte der zugesprochenen Beträge. Kantonale Urteile, die das Bundesgericht später geändert hat, sind nicht enthalten. Die Merkmale der Urteile werden automatisch aus dem Text gelesen und können im Einzelfall unvollständig sein; prüfe die verlinkten Urteile selbst.</p>
+<p>Der Schätzer vergleicht deine Angaben mit allen ausgewerteten Urteilen, in denen eine Entschädigung beziffert ist. Je genauer ein Urteil zu deinem Fall passt, desto mehr Einfluss hat es: Verglichen werden Art der Kündigung, Dienstjahre, Alter und die angekreuzten Umstände; sehr ähnliche Urteile zählen ein Vielfaches von entfernt ähnlichen. Neuere Urteile zählen zudem stärker: Ein zehn Jahre altes Urteil hat halb so viel Gewicht wie ein aktuelles. Gezeigt wird die mittlere Hälfte der zugesprochenen Beträge. Kantonale Urteile, die das Bundesgericht später geändert hat, sind nicht enthalten. Die Merkmale der Urteile werden automatisch aus dem Text gelesen und können im Einzelfall unvollständig sein; prüfe die verlinkten Urteile selbst.</p>
 <h2>Wichtig zu wissen</h2>
 <ul>
 <li><b>Frist:</b> Wer eine Entschädigung wegen missbräuchlicher Kündigung will, muss bis zum Ende der Kündigungsfrist schriftlich Einsprache erheben und innert 180 Tagen nach Ende des Arbeitsverhältnisses klagen (Art. 336b OR). Sonst ist der Anspruch verwirkt.</li>

@@ -1957,7 +1957,21 @@
   "Urteils-Statistik: Erfolgsquoten und Entschädigungen": "Statistique des jugements : taux de succès et indemnités",
   "Neu: {n} Urteile ausgewertet": "Nouveau : {n} jugements analysés",
   "Was kostet eine Kündigung vor Gericht?": "Combien coûte un licenciement devant le tribunal ?",
-  "Statistik und Entschädigungs-Schätzer →": "Statistique et estimateur d'indemnité →"
+  "Statistik und Entschädigungs-Schätzer →": "Statistique et estimateur d'indemnité →",
+  "Grundlage:": "Base :",
+  "Urteile mit bezifferter Entschädigung. Am stärksten zählen die rund": "jugements avec une indemnité chiffrée. Les plus déterminants sont les quelque",
+  "ähnlichsten: Je näher ein Urteil bei Dienstjahren, Alter und Umständen liegt und je neuer es ist, desto mehr Gewicht hat es.": "plus semblables : plus un jugement est proche par les années de service, l'âge et les circonstances, et plus il est récent, plus il pèse.",
+  "sehr ähnlich": "très semblable",
+  "ähnlich": "semblable",
+  "entfernt ähnlich": "peu semblable",
+  "Schwangerschaft": "Grossesse",
+  "Persönlichkeitsverletzung": "Atteinte à la personnalité",
+  "Verdacht": "Soupçon",
+  "ohne Anhörung": "sans audition",
+  "Mitverschulden": "Faute concomitante",
+  "Der Schätzer vergleicht deine Angaben mit allen ausgewerteten Urteilen, in denen eine Entschädigung beziffert ist. Je genauer ein Urteil zu deinem Fall passt, desto mehr Einfluss hat es: Verglichen werden Art der Kündigung, Dienstjahre, Alter und die angekreuzten Umstände; sehr ähnliche Urteile zählen ein Vielfaches von entfernt ähnlichen. Neuere Urteile zählen zudem stärker: Ein zehn Jahre altes Urteil hat halb so viel Gewicht wie ein aktuelles. Gezeigt wird die mittlere Hälfte der zugesprochenen Beträge. Kantonale Urteile, die das Bundesgericht später geändert hat, sind nicht enthalten. Die Merkmale der Urteile werden automatisch aus dem Text gelesen und können im Einzelfall unvollständig sein; prüfe die verlinkten Urteile selbst.": "L'estimateur compare tes données avec tous les jugements analysés dans lesquels une indemnité est chiffrée. Plus un jugement correspond à ton cas, plus il a d'influence : sont comparés le type de licenciement, les années de service, l'âge et les circonstances cochées ; les jugements très semblables comptent plusieurs fois plus que ceux qui le sont peu. Les jugements récents comptent en outre davantage : un jugement de dix ans pèse moitié moins qu'un jugement actuel. Il affiche la moitié centrale des montants alloués. Les jugements cantonaux modifiés ensuite par le Tribunal fédéral ne sont pas inclus. Les caractéristiques des jugements sont extraites automatiquement du texte et peuvent être incomplètes ; vérifie toi-même les jugements liés.",
+  "Jahre im Betrieb": "années de service",
+  "Jahr im Betrieb": "année de service"
  },
  "sub": {
   "Ereignis vom ": "Événement du ",

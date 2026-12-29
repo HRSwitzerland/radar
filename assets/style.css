@@ -1293,3 +1293,6 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 @media (max-width: 760px) { .np-hero .np-asides { margin-left: 0; width: 100%; } }
 .body a.inline-tool, .practice a.inline-tool { font-weight: 700; color: #5a46d6; text-decoration: underline; text-underline-offset: 3px; }
 :root[data-theme="dark"] .body a.inline-tool, :root[data-theme="dark"] .practice a.inline-tool { color: #a596ff; }
+.es-sim { display: inline-block; margin-left: 8px; font-size: .72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; vertical-align: 1px; }
+.es-sim.s1 { background: #5a46d6; color: #fff; } .es-sim.s2 { background: rgba(90,70,214,.16); color: #4a38c0; } .es-sim.s3 { background: var(--us-track, #f1eef7); color: var(--muted); }
+:root[data-theme="dark"] .es-sim.s2 { color: #c9c0ff; }
