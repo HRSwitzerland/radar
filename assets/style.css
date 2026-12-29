@@ -1282,3 +1282,12 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 :root[data-theme="dark"] .stat-strip .sb-ico, :root[data-theme="dark"] .stat-strip .ss-more { color: #a596ff; }
 @media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .stat-strip .sb-ico, :root:where(:not([data-theme="light"])) .stat-strip .ss-more { color: #a596ff; } }
 @media (max-width: 620px) { .stat-box .sb-kpis { grid-template-columns: 1fr; } .stat-box .sb-kpis li { grid-template-columns: auto 1fr; align-items: center; gap: 12px; } .stat-strip { flex-wrap: wrap; } .stat-strip .ss-more { margin-left: 0; } }
+.np-hero .np-asides { margin-left: auto; align-self: center; flex: 0 0 auto; display: grid; gap: 10px; }
+.np-hero .np-asides .np-week { margin-left: 0; }
+.np-stat .hand { display: flex; align-items: center; gap: 6px; color: #5a46d6; }
+.np-stat .nps-ico svg { width: 15px; height: 15px; }
+.np-stat span:last-child { color: #5a46d6; }
+.np-stat:hover { border-color: #5a46d6; }
+:root[data-theme="dark"] .np-stat .hand, :root[data-theme="dark"] .np-stat span:last-child { color: #a596ff; }
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .np-stat .hand, :root:where(:not([data-theme="light"])) .np-stat span:last-child { color: #a596ff; } }
+@media (max-width: 760px) { .np-hero .np-asides { margin-left: 0; width: 100%; } }

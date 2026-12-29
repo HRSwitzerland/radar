@@ -588,7 +588,7 @@ _REL = __import__("re").compile(r"Kündigung|kündig|Entlassung|entlass|Freistel
 def artikel_variante(a):
     """Passt die Infobox zum Artikel? Gibt die Variante zurück oder None."""
     if a.get("id", "").startswith("urteils-statistik"):
-        return None
+        return "gericht"
     tags = " ".join(a.get("tags", []))
     txt = a["title"] + " " + a.get("teaser", "") + " " + tags
     if a.get("category") not in ("arbeitsrecht", "praxis", "legal", "gesetze") and not _REL.search(tags):
@@ -596,3 +596,13 @@ def artikel_variante(a):
     if not _REL.search(txt):
         return "gericht" if (a.get("category") == "arbeitsrecht" and "Bundesgericht" in tags) else None
     return "fristlos" if __import__("re").search(r"fristlos|Fristlos", txt) else "kuendigung"
+
+
+def news_card(up):
+    """Kleine Karte im Kopf der News-Seite, im Stil der Wochenrückblick-Karte."""
+    k = kpis()
+    if not k.get("ok"):
+        return ""
+    n = f"{k['n']:,}".replace(",", "’")
+    return (f'<a class="np-week np-stat" href="{up}urteile/statistik.html"><span class="hand"><span class="nps-ico">{CHART_ICO}</span>Neu: {n} Urteile ausgewertet</span>'
+            f'<b>Was kostet eine Kündigung vor Gericht?</b><span>Statistik und Entschädigungs-Schätzer →</span></a>')

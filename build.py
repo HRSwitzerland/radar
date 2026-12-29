@@ -839,13 +839,12 @@ def build_news():
     body = f"""<section class="cat-hero np-hero" style="{cat_style("legal")}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{NEWSPAPER}</span>
   <div><span class="hand">Neu auf dem Radar</span><h1>HR-News Schweiz</h1><p class="lead">Jeden Werktag die wichtigsten Neuigkeiten zu Arbeitsrecht, Lohn, Sozialversicherungen und Arbeitsmarkt, kurz eingeordnet und immer mit Quellen.</p><p class="count">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div>
-  {week_link()}
+  <div class="np-asides">{week_link()}{statistik.news_card("")}</div>
 </div></section>
 <section class="news-page"><div class="wrap">
   <a class="np-top" href="artikel/{lead['id']}.html" style="{cat_style(lead['category'])}">
     <span class="nd-cat"><span class="hn-pill">Top-Thema</span><i aria-hidden="true"></i>{e(CATS[lead['category']][1])} · {d_short(lead['published'])}</span>
     <b>{e(lead['title'])}</b><span class="nd-teaser">{e(lt)}</span><span class="more">Weiterlesen →</span></a>
-  {statistik.strip("")}
   <div class="np-filter">{chips('.nd-row', {x['category'] for x in rest_all})}</div>
   <div class="np-days is-collapsed" id="newsdays">{days_html}</div>
   <p class="np-more"><button type="button" class="btn ghost" id="news-more">Ältere Beiträge anzeigen</button> <a class="more-link" href="archiv.html">Zum Archiv →</a></p>
@@ -1271,10 +1270,11 @@ def build_article(a, draft=False):
   </div></div>
   <div class="narrow">
     {tldr}
+    {statistik.box(up, "gericht") if a["id"].startswith("urteils-statistik") and not draft else ""}
     {toc}
     <div class="body">{secs}</div>
     <div class="practice" id="praxis"><span class="icon">{BULB}</span><h2>{practice_h}</h2><ul>{takeaways}</ul></div>
-    {"" if draft or not statistik.artikel_variante(a) else statistik.box(up, statistik.artikel_variante(a))}
+    {"" if draft or not statistik.artikel_variante(a) or a["id"].startswith("urteils-statistik") else statistik.box(up, statistik.artikel_variante(a))}
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Quellen</h2><!--notr--><ol>{srcs}</ol><!--/notr-->{refs_block}</section>
     <div class="post-foot"><div class="topics">{themes_html}{tags_html}</div><button class="btn ghost" id="copy-link" type="button">{LINK}<span>Link kopieren</span></button></div>
     {"" if draft else nl_inline(up, f"Neues zu {CATS[k][0]} jeden Dienstag im Postfach", "Die wichtigsten Urteile, Gesetzesänderungen und Fristen der Woche, kompakt und mit Quellen. Kostenlos und jederzeit abbestellbar.", narrow=True)}

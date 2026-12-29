@@ -1954,7 +1954,10 @@
   "Urteils-Statistik Arbeitsrecht:": "Statistique des jugements en droit du travail :",
   "Wer gewinnt vor Gericht und wie hoch sind Entschädigungen? Ausgewertet aus allen veröffentlichten Urteilen, mit Schätzer für deinen Fall.": "Qui gagne devant le tribunal et à combien s'élèvent les indemnités ? Analyse de tous les jugements publiés, avec un estimateur pour ton cas.",
   "Ansehen →": "Voir →",
-  "Urteils-Statistik: Erfolgsquoten und Entschädigungen": "Statistique des jugements : taux de succès et indemnités"
+  "Urteils-Statistik: Erfolgsquoten und Entschädigungen": "Statistique des jugements : taux de succès et indemnités",
+  "Neu: {n} Urteile ausgewertet": "Nouveau : {n} jugements analysés",
+  "Was kostet eine Kündigung vor Gericht?": "Combien coûte un licenciement devant le tribunal ?",
+  "Statistik und Entschädigungs-Schätzer →": "Statistique et estimateur d'indemnité →"
  },
  "sub": {
   "Ereignis vom ": "Événement du ",
