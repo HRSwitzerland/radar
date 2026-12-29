@@ -5414,6 +5414,37 @@
     "Utilise l'estimateur d'indemnité pour une première évaluation lors de négociations transactionnelles, par exemple devant l'autorité de conciliation, et vérifie toi-même les jugements liés."
    ],
    "_src": "e3f65b3486f1"
+  },
+  "ki-am-arbeitsplatz-umfrage-schatten-ki-vertrauliche-daten-2026": {
+   "title": "IA au travail : 14 % saisissent des données confidentielles dans des outils d'IA privés",
+   "seo_title": "IA au travail : sondage sur l'IA fantôme et l'emploi",
+   "teaser": "Plus de la moitié des personnes actives utilisent l'IA générative chaque jour, plus d'un tiers craignent pour leur emploi. Un grand sondage montre aussi l'ampleur de l'IA fantôme et pourquoi les RH ont besoin de règles claires dès maintenant.",
+   "summary": "Un sondage en ligne de watson et DemoSCOPE portant sur 6'534 réponses montre que 52 % des personnes actives utilisent l'IA générative au moins une fois par jour et que 37 % des utilisatrices et utilisateurs professionnels craignent que l'IA menace leur poste. 14 % ont saisi des informations confidentielles, comme des données personnelles ou des secrets d'affaires, dans des applications d'IA privées ou non autorisées. Pour les RH, cela signifie que des règles sur l'IA, des outils autorisés et des formations doivent figurer à l'agenda 2027.",
+   "sections": [
+    {
+     "h": "Ce que mesure le sondage",
+     "p": "Le sondage s'est déroulé du 23 novembre au 3 décembre 2026 sur watson.ch, en allemand et en français, en collaboration avec l'institut DemoSCOPE. 6'534 réponses ont été analysées, pondérées selon l'âge, le sexe, la région, la formation et le statut professionnel pour la Suisse alémanique et la Suisse romande ; les branches n'ont pas été pondérées séparément. Il s'agit donc d'un sondage en ligne pondéré et non d'un échantillon aléatoire ; les valeurs par branche sont à lire avec prudence. Les résultats ont été publiés le 28 décembre 2026 et repris par l'agence de presse Keystone-ATS."
+    },
+    {
+     "h": "Utilisée chaque jour, mais de manière inégale",
+     "p": "52 % des personnes actives utilisent l'IA générative au moins une fois par jour, 41 % même plusieurs fois par jour. Elle sert surtout à rechercher et résumer des informations, à rédiger et retravailler des textes, à traduire et à écrire des e-mails. Les écarts sont importants : les hommes l'utilisent nettement plus souvent plusieurs fois par jour que les femmes, les diplômés d'une haute école plus souvent que les autres, et le secteur informatique bien plus que la santé et le social. Les agents d'IA, qui exécutent des tâches de manière autonome, sont utilisés par 16 % des utilisateurs d'IA, et par 40 % dans l'informatique. La moitié déclare avoir besoin de moins de temps grâce à l'IA, mais près d'un quart doit consacrer du temps supplémentaire à vérifier et corriger les résultats."
+    },
+    {
+     "h": "Craintes pour l'emploi et pression",
+     "p": "37 % des utilisateurs professionnels de l'IA craignent qu'elle menace leur poste ; chez les utilisateurs quotidiens, ils sont 41 %. L'inquiétude est la plus forte dans les médias, la communication et le marketing (59 %), dans la finance et l'assurance (56 %) ainsi que dans l'informatique (50 %). 31 % ont envisagé une reconversion, mais seuls 6 % ont entrepris des démarches concrètes. 17 % se sentent sous pression pour utiliser l'IA. Cela rejoint d'autres données : une étude du KOF a récemment attribué à l'IA générative un peu plus de la moitié de la récente hausse du chômage, et dans le « Baromètre Conditions de travail », plus de la moitié des employés se disaient inquiets pour leur emploi. Ces enquêtes mesurent des choses différentes, mais montrent ensemble que l'incertitude est un sujet pour la direction et les RH."
+    },
+    {
+     "h": "IA fantôme : le risque pour la protection des données",
+     "p": "Point particulièrement délicat pour les employeurs : 14 % ont saisi des informations confidentielles, comme des données personnelles ou des secrets d'affaires, dans des applications d'IA privées ou non autorisées, et 26 % dans le conseil. Près d'une personne sur huit a utilisé l'IA tout en soupçonnant ou en sachant que ce n'était pas permis, plus souvent chez les plus jeunes que chez les plus âgés. Le Préposé fédéral à la protection des données et à la transparence (PFPDT) rappelle que la loi sur la protection des données en vigueur s'applique directement à l'IA et avertit qu'en saisissant des données personnelles dans des outils d'IA, on en divulgue souvent plus qu'on ne le pense. L'employeur reste responsable de la sécurité des données, même lorsque des collaborateurs utilisent des outils de leur propre chef ; pour les données du personnel s'ajoutent les limites de l'art. 328b CO."
+    }
+   ],
+   "takeaways": [
+    "Édicte une directive écrite sur l'IA qui précise quels outils sont autorisés, quelles données (données personnelles, secrets de clients et d'affaires) ne doivent jamais être saisies dans des outils d'IA externes et qui autorise les exceptions.",
+    "Mets à disposition des outils d'IA autorisés avec des conditions de protection des données vérifiées ; sans alternative, tu favorises l'IA fantôme.",
+    "Forme les collaborateurs et les cadres de manière concrète, y compris à la vérification des résultats de l'IA, et en cas d'infraction, vérifie d'abord si les règles étaient connues et compréhensibles.",
+    "Prends les craintes pour l'emploi au sérieux : communique ouvertement sur l'usage de l'IA dans ton entreprise et associe-le à des offres de formation plutôt qu'à une pression à l'utiliser."
+   ],
+   "_src": "7c7aaa3290f9"
   }
  },
  "termine": {

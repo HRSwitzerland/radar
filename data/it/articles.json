@@ -5392,6 +5392,37 @@
     "Usa lo stimatore dell'indennità per una prima valutazione nelle trattative transattive, ad esempio davanti all'autorità di conciliazione, e verifica tu stesso le sentenze collegate."
    ],
    "_src": "e3f65b3486f1"
+  },
+  "ki-am-arbeitsplatz-umfrage-schatten-ki-vertrauliche-daten-2026": {
+   "title": "IA sul lavoro: il 14 % inserisce dati riservati in strumenti di IA privati",
+   "seo_title": "IA sul lavoro: sondaggio su IA ombra e timori per il posto",
+   "teaser": "Più della metà delle persone occupate usa l'IA generativa ogni giorno, oltre un terzo teme per il proprio posto. Un grande sondaggio mostra anche quanto sia diffusa l'IA ombra e perché le risorse umane hanno bisogno subito di regole chiare.",
+   "summary": "Un sondaggio online di watson e DemoSCOPE con 6'534 risposte mostra che il 52 % delle persone occupate usa l'IA generativa almeno una volta al giorno e che il 37 % degli utenti professionali teme che l'IA possa mettere a rischio il proprio posto. Il 14 % ha inserito informazioni riservate, come dati personali o segreti aziendali, in applicazioni di IA private o non autorizzate. Per le risorse umane significa che regole sull'IA, strumenti autorizzati e formazione vanno messi in agenda per il 2027.",
+   "sections": [
+    {
+     "h": "Che cosa misura il sondaggio",
+     "p": "Il sondaggio si è svolto dal 23 novembre al 3 dicembre 2026 su watson.ch, in tedesco e francese, in collaborazione con l'istituto DemoSCOPE. Sono state analizzate 6'534 risposte, ponderate per età, sesso, regione, formazione e situazione professionale per la Svizzera tedesca e la Svizzera romanda; i settori non sono stati ponderati separatamente. Si tratta quindi di un sondaggio online ponderato e non di un campione casuale; i valori per settore vanno letti con cautela. I risultati sono stati pubblicati il 28 dicembre 2026 e ripresi dall'agenzia di stampa Keystone-ATS."
+    },
+    {
+     "h": "Usata ogni giorno, ma in modo diseguale",
+     "p": "Il 52 % delle persone occupate usa l'IA generativa almeno una volta al giorno, il 41 % addirittura più volte al giorno. Serve soprattutto a cercare e riassumere informazioni, scrivere e rielaborare testi, tradurre e redigere e-mail. Le differenze sono marcate: gli uomini la usano più volte al giorno molto più spesso delle donne, chi ha un titolo universitario più spesso di chi non ce l'ha, e l'informatica molto più del settore sanitario e sociale. Gli agenti di IA, che svolgono compiti in modo autonomo, sono usati dal 16 % degli utenti di IA, nell'informatica dal 40 %. La metà afferma di impiegare meno tempo grazie all'IA, ma quasi un quarto deve dedicare tempo supplementare a verificare e correggere i risultati."
+    },
+    {
+     "h": "Timori per il posto e pressione",
+     "p": "Il 37 % degli utenti professionali di IA teme che l'IA possa mettere a rischio il proprio posto; tra chi la usa ogni giorno la quota sale al 41 %. La preoccupazione è maggiore nei media, nella comunicazione e nel marketing (59 %), nel settore finanziario e assicurativo (56 %) e nell'informatica (50 %). Il 31 % ha pensato di cambiare professione, ma solo il 6 % ha intrapreso passi concreti. Il 17 % si sente sotto pressione a usare l'IA. Ciò concorda con altri dati: uno studio del KOF ha di recente attribuito all'IA generativa poco più della metà del recente aumento della disoccupazione, e nel «Barometro Buon lavoro» oltre la metà dei dipendenti si è detta preoccupata per il proprio posto. Le indagini misurano aspetti diversi, ma insieme mostrano che l'incertezza è un tema per i quadri e le risorse umane."
+    },
+    {
+     "h": "IA ombra: il rischio per la protezione dei dati",
+     "p": "Particolarmente delicato per i datori di lavoro: il 14 % ha inserito informazioni riservate, come dati personali o segreti aziendali, in applicazioni di IA private o non autorizzate, nella consulenza il 26 %. Quasi una persona su otto ha usato l'IA pur sospettando o sapendo che non era consentito, più spesso tra i giovani che tra i più anziani. L'Incaricato federale della protezione dei dati e della trasparenza (IFPDT) ricorda che la legge sulla protezione dei dati in vigore si applica direttamente all'IA e avverte che inserendo dati personali in strumenti di IA spesso si rivela più di quanto si pensi. Il datore di lavoro resta responsabile della sicurezza dei dati anche quando i collaboratori usano strumenti di propria iniziativa; per i dati del personale valgono inoltre i limiti dell'art. 328b CO."
+    }
+   ],
+   "takeaways": [
+    "Emana una direttiva scritta sull'IA che stabilisca quali strumenti sono consentiti, quali dati (dati personali, segreti di clienti e aziendali) non vanno mai inseriti in strumenti di IA esterni e chi autorizza le eccezioni.",
+    "Metti a disposizione strumenti di IA autorizzati con condizioni di protezione dei dati verificate; chi non offre alternative favorisce l'IA ombra.",
+    "Forma collaboratori e quadri in modo pratico, anche nella verifica dei risultati dell'IA, e in caso di violazioni chiarisci prima se le regole erano note e comprensibili.",
+    "Prendi sul serio i timori per il posto: comunica apertamente come viene usata l'IA nella tua azienda e abbinala a offerte di formazione invece che a pressioni a usarla."
+   ],
+   "_src": "7c7aaa3290f9"
   }
  },
  "termine": {

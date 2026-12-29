@@ -21,6 +21,77 @@
   "updated": "2026-12-29",
   "articles": [
     {
+      "id": "ki-am-arbeitsplatz-umfrage-schatten-ki-vertrauliche-daten-2026",
+      "published": "2026-12-29",
+      "date": "2026-12-28",
+      "category": "digital",
+      "tags": [
+        "KI",
+        "Datenschutz",
+        "DSG",
+        "Weiterbildung"
+      ],
+      "title": "KI am Arbeitsplatz: 14 Prozent tippen vertrauliche Daten in private KI-Tools",
+      "teaser": "Gut die Hälfte der Erwerbstätigen nutzt generative KI täglich, über ein Drittel fürchtet um den Job. Eine grosse Umfrage zeigt auch, wie verbreitet Schatten-KI ist und warum HR jetzt klare Regeln braucht.",
+      "summary": "Eine Online-Umfrage von watson und DemoSCOPE mit 6'534 Antworten zeigt: 52 Prozent der Erwerbstätigen nutzen generative KI mindestens täglich, 37 Prozent der beruflichen Nutzerinnen und Nutzer befürchten, dass KI ihre Stelle gefährden könnte. 14 Prozent haben vertrauliche Informationen wie Personendaten oder Firmengeheimnisse in private oder nicht freigegebene KI-Anwendungen eingegeben. Für HR heisst das: KI-Regeln, freigegebene Werkzeuge und Schulung gehören auf die Agenda 2027.",
+      "sections": [
+        {
+          "h": "Was die Umfrage misst",
+          "p": "Die Umfrage lief vom 23. November bis 3. Dezember 2026 auf watson.ch, auf Deutsch und Französisch, in Zusammenarbeit mit dem Institut DemoSCOPE. Ausgewertet wurden 6'534 Antworten, gewichtet nach Alter, Geschlecht, Region, Bildung und Erwerbsstatus für die Deutsch- und die Westschweiz; die Branchen wurden nicht separat gewichtet. Es handelt sich also um eine gewichtete Online-Befragung und nicht um eine Zufallsstichprobe, Branchenwerte sind deshalb mit Vorsicht zu lesen. Die Ergebnisse wurden am 28. Dezember 2026 veröffentlicht und von der Nachrichtenagentur Keystone-SDA aufgegriffen."
+        },
+        {
+          "h": "Täglich im Einsatz, aber ungleich verteilt",
+          "p": "52 Prozent der Erwerbstätigen nutzen generative KI mindestens einmal täglich, 41 Prozent sogar mehrmals täglich. Am häufigsten geht es um das Suchen und Zusammenfassen von Informationen, das Schreiben und Überarbeiten von Texten, Übersetzungen sowie E-Mails. Die Unterschiede sind gross: Männer nutzen KI deutlich häufiger mehrmals täglich als Frauen, Personen mit Hochschulabschluss häufiger als solche ohne, und in der Informatik viel öfter als im Gesundheits- und Sozialwesen. KI-Agenten, die Aufgaben selbständig ausführen, setzen 16 Prozent der KI-Nutzenden ein, in der Informatik 40 Prozent. Die Hälfte gibt an, dank KI weniger Zeit für Aufgaben zu brauchen, knapp ein Viertel muss aber zusätzlich Zeit für das Prüfen und Korrigieren der Resultate aufwenden."
+        },
+        {
+          "h": "Jobsorgen und Druck",
+          "p": "37 Prozent der beruflichen KI-Nutzenden befürchten, dass KI ihre Stelle gefährden könnte; bei täglicher Nutzung sind es 41 Prozent. Am grössten ist die Sorge in Medien, Kommunikation und Marketing (59 Prozent), im Finanz- und Versicherungswesen (56 Prozent) sowie in der Informatik (50 Prozent). 31 Prozent haben über einen Berufswechsel nachgedacht, konkrete Schritte haben allerdings erst 6 Prozent unternommen. 17 Prozent fühlen sich unter Druck gesetzt, KI zu nutzen. Das passt zu anderen Daten: Eine KOF-Studie schrieb kürzlich gut die Hälfte des jüngsten Anstiegs der Arbeitslosigkeit der generativen KI zu, und im «Barometer Gute Arbeit» äusserte mehr als die Hälfte der Angestellten Sorgen um den Arbeitsplatz. Die Erhebungen messen Unterschiedliches, zeigen aber zusammen, dass Verunsicherung ein Thema für Führung und HR ist."
+        },
+        {
+          "h": "Schatten-KI: das Datenschutzrisiko",
+          "p": "Besonders heikel für Arbeitgeber: 14 Prozent haben vertrauliche Informationen wie Personendaten oder Firmengeheimnisse in private oder nicht freigegebene KI-Anwendungen eingegeben, in der Beratung 26 Prozent. Fast jede achte Person hat KI genutzt, obwohl sie vermutete oder wusste, dass dies nicht erlaubt war, bei den Jüngsten häufiger als bei den Älteren. Der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB) hält fest, dass das geltende Datenschutzgesetz direkt auf KI anwendbar ist, und warnt, dass bei der Eingabe von Personendaten in KI-Tools oft mehr preisgegeben wird, als man denkt. Arbeitgeber bleiben für die Datensicherheit verantwortlich, auch wenn Mitarbeitende eigenmächtig Werkzeuge nutzen; bei Personaldaten gelten zusätzlich die Schranken von Art. 328b OR."
+        }
+      ],
+      "takeaways": [
+        "Erlasse eine schriftliche KI-Weisung, die festhält, welche Werkzeuge erlaubt sind, welche Daten (Personendaten, Kunden- und Geschäftsgeheimnisse) nie in externe KI-Tools gehören und wer Ausnahmen bewilligt.",
+        "Stelle freigegebene KI-Werkzeuge mit geprüften Datenschutzbedingungen zur Verfügung; wer keine Alternative bietet, fördert Schatten-KI.",
+        "Schule Mitarbeitende und Führungskräfte praxisnah, auch im Prüfen von KI-Resultaten, und kläre bei Verstössen zuerst, ob die Regeln bekannt und verständlich waren.",
+        "Nimm Jobsorgen ernst: Kommuniziere offen, wie KI in deinem Betrieb eingesetzt wird, und verbinde das mit Weiterbildungsangeboten statt mit Druck zur Nutzung."
+      ],
+      "refs": [
+        "Art. 321d OR",
+        "Art. 328b OR",
+        "Art. 8 DSG"
+      ],
+      "sources": [
+        {
+          "label": "watson: Grosse watson-Umfrage – So verändert KI den Arbeitsalltag in der Schweiz, 28.12.2026",
+          "url": "https://www.watson.ch/wirtschaft/schweiz/483183044-watson-umfrage-zeigt-so-viele-menschen-nutzen-ki-bei-der-arbeit"
+        },
+        {
+          "label": "Nau.ch (Keystone-SDA): Jeder dritte Schweizer KI-Nutzer fürchtet um seinen Job, 28.12.2026",
+          "url": "https://www.nau.ch/news/wirtschaft/umfrage-jeder-dritte-schweizer-ki-nutzer-furchtet-um-seinen-job-67219776"
+        },
+        {
+          "label": "swissinfo.ch: Nearly one in three AI users considering a career change, 28.12.2026",
+          "url": "https://www.swissinfo.ch/eng/workplace/survey-almost-one-in-three-ai-users-is-considering-a-career-change/92603790"
+        },
+        {
+          "label": "EDÖB: Geltendes Datenschutzgesetz ist auf KI direkt anwendbar",
+          "url": "https://www.edoeb.admin.ch/de/update-geltendes-datenschutzgesetz-ist-auf-ki-direkt-anwendbar"
+        },
+        {
+          "label": "EDÖB: Generative KI am Arbeitsplatz – Datenschutzherausforderungen, 16.10.2026",
+          "url": "https://www.edoeb.admin.ch/de/csm-generative-ki-arbeitsplatz-datenschutzherausforderungen"
+        }
+      ],
+      "seo_title": "KI am Arbeitsplatz: Umfrage zu Schatten-KI und Jobsorgen",
+      "see_also": [
+        "ki-arbeitslosigkeit-schweiz-studie-kof-prognose-2027",
+        "barometer-gute-arbeit-2026"
+      ]
+    },
+    {
       "id": "urteils-statistik-arbeitsrecht-entschaedigung-kuendigung",
       "published": "2026-12-29",
       "date": "2026-12-29",

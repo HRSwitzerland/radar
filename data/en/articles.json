@@ -5392,6 +5392,37 @@
     "Use the compensation estimator for an initial assessment in settlement negotiations, for example before the conciliation authority, and check the linked judgments yourself."
    ],
    "_src": "e3f65b3486f1"
+  },
+  "ki-am-arbeitsplatz-umfrage-schatten-ki-vertrauliche-daten-2026": {
+   "title": "AI at work: 14 per cent type confidential data into private AI tools",
+   "seo_title": "AI at work: survey on shadow AI and job worries",
+   "teaser": "More than half of employed people use generative AI every day, and over a third fear for their jobs. A large survey also shows how widespread shadow AI is and why HR needs clear rules now.",
+   "summary": "An online survey by watson and DemoSCOPE with 6,534 responses shows that 52 per cent of employed people use generative AI at least once a day, and 37 per cent of professional users fear that AI could put their job at risk. 14 per cent have entered confidential information such as personal data or trade secrets into private or unapproved AI applications. For HR, this means AI rules, approved tools and training belong on the 2027 agenda.",
+   "sections": [
+    {
+     "h": "What the survey measures",
+     "p": "The survey ran from 23 November to 3 December 2026 on watson.ch, in German and French, in cooperation with the DemoSCOPE institute. 6,534 responses were analysed, weighted by age, gender, region, education and employment status for German- and French-speaking Switzerland; sectors were not weighted separately. It is therefore a weighted online survey rather than a random sample, and sector figures should be read with caution. The results were published on 28 December 2026 and picked up by the Keystone-SDA news agency."
+    },
+    {
+     "h": "Used daily, but unevenly",
+     "p": "52 per cent of employed people use generative AI at least once a day, and 41 per cent several times a day. It is mainly used to search for and summarise information, write and edit texts, translate and draft e-mails. The differences are large: men use it several times a day much more often than women, people with a university degree more often than those without, and IT far more than health and social care. AI agents, which carry out tasks on their own, are used by 16 per cent of AI users, and by 40 per cent in IT. Half say AI means they need less time for tasks, but just under a quarter have to spend extra time checking and correcting the results."
+    },
+    {
+     "h": "Job worries and pressure",
+     "p": "37 per cent of professional AI users fear that AI could put their job at risk; among daily users the figure is 41 per cent. Concern is highest in media, communications and marketing (59 per cent), finance and insurance (56 per cent) and IT (50 per cent). 31 per cent have considered a career change, but only 6 per cent have taken concrete steps. 17 per cent feel under pressure to use AI. This fits other data: a KOF study recently attributed just over half of the recent rise in unemployment to generative AI, and in the 'Barometer Gute Arbeit' more than half of employees said they were worried about their jobs. The surveys measure different things, but together they show that uncertainty is an issue for management and HR."
+    },
+    {
+     "h": "Shadow AI: the data protection risk",
+     "p": "Particularly sensitive for employers: 14 per cent have entered confidential information such as personal data or trade secrets into private or unapproved AI applications, and 26 per cent in consulting. Almost one in eight has used AI while suspecting or knowing that this was not allowed, more often among the youngest than the oldest. The Federal Data Protection and Information Commissioner (FDPIC) states that the current Data Protection Act applies directly to AI and warns that entering personal data into AI tools often discloses more than people think. Employers remain responsible for data security even when employees use tools on their own initiative; for personnel data, the limits of Art. 328b CO also apply."
+    }
+   ],
+   "takeaways": [
+    "Issue a written AI policy setting out which tools are permitted, which data (personal data, customer and trade secrets) must never be entered into external AI tools, and who approves exceptions.",
+    "Provide approved AI tools with vetted data protection terms; if you offer no alternative, you encourage shadow AI.",
+    "Train employees and managers in a practical way, including in checking AI output, and in the event of breaches first clarify whether the rules were known and understandable.",
+    "Take job worries seriously: communicate openly about how AI is used in your organisation and pair this with training opportunities rather than pressure to use it."
+   ],
+   "_src": "7c7aaa3290f9"
   }
  },
  "termine": {
