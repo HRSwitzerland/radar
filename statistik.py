@@ -489,7 +489,7 @@ def rechner_daten(R, K):
         else:
             link, gname = kant_link(x), GERICHTE_DE.get(x["q"], x["q"])
         out.append({"a": x["art"], "m": x["mt"], "d": m.get("dienstjahre"), "al": m.get("alter"),
-                    "f": [f for f in m.get("faktoren", []) if f in FAKTOR_DE], "r": x["ref"], "g": gname, "y": x["date"][:4], "u": link,
+                    "f": [f for f in m.get("faktoren", []) if f in FAKTOR_DE and f != "mitverschulden"], "r": x["ref"], "g": gname, "y": x["date"][:4], "u": link,
                     "b": 1 if x.get("bger") == "bestaetigt" else 0, "z": 1 if x["q"] == "BGer" else 0})
     return out
 
@@ -498,8 +498,8 @@ RECHNER_JS = r"""
 (function(){var D=window.US_DATA||[];var f=document.getElementById('es-form');if(!f)return;
 var L={bis:'bis',ml:'Monatslöhne',ml1:'Monatslohn',oft:'Am häufigsten: rund',etwa:'etwa',spanne:'Spanne',max:'6 Monatslöhne (Maximum)',
 g1:'Grundlage:',g2:'Urteile mit bezifferter Entschädigung. Am stärksten zählen die rund',g3:'ähnlichsten: Je näher ein Urteil bei Dienstjahren, Alter und Umständen liegt und je neuer es ist, desto mehr Gewicht hat es.',
-angepasst:'Dienstjahre und Alter sind eingerechnet: Urteile mit weniger Dienstjahren oder jüngeren Personen als in deinem Fall werden hochgerechnet, solche mit mehr heruntergerechnet.',fuerdich:'auf deinen Fall umgerechnet:',
-s1:'sehr ähnlich',s2:'ähnlich',s3:'entfernt ähnlich',
+angepasst:'Dienstjahre und Alter sind eingerechnet: Urteile mit weniger Dienstjahren oder jüngeren Personen als in deinem Fall werden hochgerechnet, solche mit mehr heruntergerechnet.',fuerdich:'auf deinen Fall umgerechnet:',mv1:'Mitverschulden berücksichtigt: Spanne',mv2:'Das ist ein Erfahrungswert, nicht aus den Urteilen berechnet.',
+s1:'sehr ähnlich',s2:'recht ähnlich',s3:'entfernt ähnlich',
 fk:{rache:'Rachekündigung',krankheit:'Krankheit',schwanger:'Schwangerschaft',gewerkschaft:'Gewerkschaft',persoenlichkeit:'Persönlichkeitsverletzung',verdacht:'Verdacht',anhoerung:'ohne Anhörung',mitverschulden:'Mitverschulden'},
 aehnlich:'Die ähnlichsten Urteile',dj:'Jahre im Betrieb',dj1:'Jahr im Betrieb',alt:'Jahre alt',wenig:'Zu wenig vergleichbare Urteile.',bger:'vom Bundesgericht bestätigt'};
 var out=document.getElementById('es-out');
@@ -512,9 +512,10 @@ function run(ev){if(ev)ev.preventDefault();
 var art=f.querySelector('input[name=art]:checked').value;
 var dj=num('es-dj'),al=num('es-alter'),lohn=num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
 var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
+var mvEl=f.querySelector('input[name=mv]:checked'),mv=mvEl?parseFloat(mvEl.value):0;
 var pool=D.filter(function(c){return c.a===art||(art==='glg'&&c.a==='336a');});
 var Y=window.US_JAHR||new Date().getFullYear();
-var KEY=['mitverschulden','rache','schwanger','gewerkschaft','verdacht'];
+var KEY=['rache','schwanger','gewerkschaft','verdacht'];
 pool.forEach(function(c){var d=0,treffer=[];
  if(art==='glg'&&c.a!=='glg')d+=0.8;
  if(dj!==null){d+=(c.d!==null&&c.d!==undefined)?Math.min(2,Math.abs(Math.log((dj+1)/(c.d+1)))*1.3):0.5;}
@@ -535,12 +536,12 @@ pool.forEach(function(c){var v=c.m;
  c._v=Math.max(0.5,Math.min(6,Math.round(v*4)/4));});
 var arr=pool.filter(function(c){return c._w>1e-4;}).map(function(c){return {v:c._v,w:c._w};});
 if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
-var med=wq(arr,0.5),lo=wq(arr,0.25),hi=wq(arr,0.75);
+var med=wq(arr,0.5)*(1-mv),lo=wq(arr,0.25)*(1-mv),hi=wq(arr,0.75)*(1-mv);
 var pos=Math.max(0,Math.min(100,med/6*100)),pl=lo/6*100,ph=hi/6*100;
-var h='<div class="es-result"><p class="es-big">'+(lo===hi?fm(lo):fm(lo)+' '+L.bis+' '+fm(hi))+' <span>'+mlw(hi)+'</span></p>';
-h+='<p class="es-med">'+L.oft+' <b>'+fm(med)+' '+mlw(med)+'</b>'+(lohn?' ('+L.etwa+' <b>'+chf(med*lohn*fak13)+'</b>, '+L.spanne+' '+chf(lo*lohn*fak13)+' '+L.bis+' '+chf(hi*lohn*fak13)+')':'')+'</p>';
+var h='<div class="es-result"><p class="es-big">'+(lo===hi?fm(lo):fm(lo)+'–'+fm(hi))+' <span>'+mlw(hi)+'</span></p>';
+h+='<p class="es-med">'+L.oft+' <b>'+fm(med)+' '+mlw(med)+'</b>'+(lohn?' (≈ <b>'+chf(med*lohn*fak13)+'</b>, '+L.spanne+' '+chf(lo*lohn*fak13)+' – '+chf(hi*lohn*fak13)+')':'')+'</p>';
 h+='<div class="es-scale" aria-hidden="true"><span class="es-range" style="left:'+pl+'%;width:'+Math.max(2,ph-pl)+'%"></span><span class="es-dot" style="left:'+pos+'%"></span><span class="es-t0">0</span><span class="es-t6">'+L.max+'</span></div>';
-h+='<p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+'</p></div>';
+h+='<p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+'</p>'+(mv?'<p class="es-mv">'+L.mv1+' −'+Math.round(mv*100)+' %. '+L.mv2+'</p>':'')+'</div>';
 h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
 var wmax=pool.length?pool[0]._w:1;
 pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)info.push(fm(c.d)+' '+(c.d===1?L.dj1:L.dj));if(c.al)info.push(c.al+' '+L.alt);
@@ -561,7 +562,9 @@ def build_rechner(B_, R, K):
     n = len(data)
     n336 = sum(1 for d in data if d["a"] == "336a")
     n337 = sum(1 for d in data if d["a"] == "337c")
-    fak = "".join(f'<label class="es-chk"><input type="checkbox" name="fak" value="{k}"> {e(v)}</label>' for k, v in FAKTOR_DE.items())
+    fak = "".join(f'<label class="es-chk"><input type="checkbox" name="fak" value="{k}"> {e(v)}</label>' for k, v in FAKTOR_DE.items() if k != "mitverschulden")
+    mvw = "".join(f'<label class="es-seg"><input type="radio" name="mv" value="{v}"{" checked" if v == "0" else ""}> <span>{e(t)}</span></label>'
+                  for v, t in (("0", "keines"), ("0.2", "leicht (−20 %)"), ("0.4", "erheblich (−40 %)"), ("0.6", "schwer (−60 %)")))
     form = f"""<form id="es-form" class="calc es-form" novalidate>
 <fieldset><legend>Um welche Kündigung geht es?</legend>
 <label class="es-radio"><input type="radio" name="art" value="336a" checked> <span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>
@@ -574,6 +577,7 @@ def build_rechner(B_, R, K):
 <div class="field"><label for="es-lohn">Monatslohn brutto in CHF</label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="z.B. 7500"><small>freiwillig, für den Betrag in Franken</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13. Monatslohn vereinbart</label></div>
 </div>
 <fieldset><legend>Was trifft auf den Fall zu?</legend><div class="es-chks">{fak}</div></fieldset>
+<fieldset><legend>Mitverschulden der gekündigten Person</legend><div class="es-segs">{mvw}</div><small class="es-hint">Hat die gekündigte Person die Kündigung mitverursacht, etwa durch eigenes Fehlverhalten? Dann senken Gerichte die Entschädigung.</small></fieldset>
 <button class="btn" type="submit">Entschädigung schätzen</button>
 </form>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>"""
@@ -590,6 +594,7 @@ def build_rechner(B_, R, K):
 <h2>So funktioniert der Schätzer</h2>
 <p>Das Gesetz erlaubt bei missbräuchlicher und bei ungerechtfertigter fristloser Kündigung eine Entschädigung von <b>höchstens sechs Monatslöhnen</b>. Innerhalb dieses Rahmens entscheidet das Gericht nach Ermessen. Massgebend sind gemäss Bundesgericht vor allem die Schwere des Fehlverhaltens, die Art der Kündigung, die Dauer des Arbeitsverhältnisses, das Alter, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden.</p>
 <p>Der Schätzer vergleicht deine Angaben mit allen ausgewerteten Urteilen, in denen eine Entschädigung beziffert ist. Je genauer ein Urteil zu deinem Fall passt, desto mehr Einfluss hat es: Verglichen werden Art der Kündigung, Dienstjahre, Alter und die angekreuzten Umstände; sehr ähnliche Urteile zählen ein Vielfaches von entfernt ähnlichen. Neuere Urteile zählen zudem stärker: Ein zehn Jahre altes Urteil hat halb so viel Gewicht wie ein aktuelles. Zusätzlich werden Dienstjahre und Alter eingerechnet: Wie stark sie die Entschädigung erhöhen, ist aus den Urteilen geschätzt; ein Urteil mit weniger Dienstjahren als in deinem Fall wird deshalb hochgerechnet, eines mit mehr heruntergerechnet. Gezeigt wird die mittlere Hälfte der zugesprochenen Beträge. Kantonale Urteile, die das Bundesgericht später geändert hat, sind nicht enthalten. Die Merkmale der Urteile werden automatisch aus dem Text gelesen und können im Einzelfall unvollständig sein; prüfe die verlinkten Urteile selbst.</p>
+<p>Ein Mitverschulden der gekündigten Person senkt die Entschädigung. Weil es sich aus den Urteilstexten nicht zuverlässig herauslesen lässt, rechnet der Schätzer dafür mit einem festen Abzug: 20 Prozent bei leichtem, 40 Prozent bei erheblichem und 60 Prozent bei schwerem Mitverschulden. Das ist ein Erfahrungswert, nicht aus den Urteilen berechnet.</p>
 <h2>Wichtig zu wissen</h2>
 <ul>
 <li><b>Frist:</b> Wer eine Entschädigung wegen missbräuchlicher Kündigung will, muss bis zum Ende der Kündigungsfrist schriftlich Einsprache erheben und innert 180 Tagen nach Ende des Arbeitsverhältnisses klagen (Art. 336b OR). Sonst ist der Anspruch verwirkt.</li>
