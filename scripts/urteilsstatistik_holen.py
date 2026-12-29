@@ -120,7 +120,7 @@ def main():
             ref = next((r for r in refs if re.match(r"\s*4[ADCP][._ -]\s?\d+/\d{4}", r or "")), refs[0] if refs else "")
             if len(bsp) < 3 and ref and ref[:1] == "4":
                 bsp.append(ref)
-            m = re.match(r"\s*(4[ADCP])[._ ]\s?(\d+/\d{4})", ref or "")
+            m = re.match(r"\s*(4[ADCP])[._ -]\s?(\d+/\d{4})", ref or "")
             if m:
                 sep = "." if m.group(1) in ("4C", "4P") else "_"
                 ids.append((h["_id"], m.group(1) + sep + m.group(2)))
