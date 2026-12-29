@@ -5445,6 +5445,37 @@
     "Prends les craintes pour l'emploi au sérieux : communique ouvertement sur l'usage de l'IA dans ton entreprise et associe-le à des offres de formation plutôt qu'à une pression à l'utiliser."
    ],
    "_src": "7c7aaa3290f9"
+  },
+  "8c-329-2026-long-covid-berufskrankheit-spital-uvg": {
+   "title": "TF 8C_329/2026 : le Covid long reconnu comme maladie professionnelle – l'assureur-accidents doit payer pour une médecin hospitalière",
+   "seo_title": "TF 8C_329/2026 : Covid long et maladie professionnelle",
+   "teaser": "Une interniste s'est vraisemblablement infectée au printemps 2020 aux soins intensifs auprès d'un patient atteint du Covid ; tous les tests effectués à l'époque étaient négatifs. Le Tribunal fédéral reconnaît pourtant son Covid long comme maladie professionnelle : une détection ultérieure d'anticorps et une anamnèse concordante ont suffi.",
+   "summary": "Par arrêt 8C_329/2026 du 9 décembre 2026, le Tribunal fédéral a rejeté le recours d'un assureur-accidents. Une médecin qui avait soigné le 29 avril 2020, sans masque FFP2, un patient gravement malade testé positif par la suite est tombée malade quelques jours plus tard et a développé un Covid long. Bien que les tests PCR de l'époque aient été négatifs, un test d'anticorps anti-Spike positif des années plus tard chez cette femme non vaccinée et une anamnèse concordante ont suffi à prouver l'infection. Pour les infections lors de travaux dans les hôpitaux, l'annexe 1 OLAA fonde une présomption de maladie professionnelle lorsque l'activité comportait un risque spécifique de contagion.",
+   "takeaways": [
+    "Annonce les maladies survenues après un événement de contagion professionnel établi (p. ex. contact avec des patients infectieux) à l'assureur LAA comme maladie professionnelle possible, et pas seulement à l'assurance d'indemnités journalières maladie.",
+    "Dans les hôpitaux, les soins et les laboratoires, consigne qui a eu, quand et avec quelles mesures de protection, un contact avec des personnes infectieuses ; ces informations décident plus tard de la compétence de l'assureur.",
+    "Pour le Covid long et d'autres séquelles tardives, attends-toi à ce qu'un cas soit requalifié des années plus tard et conserve en conséquence les documents relatifs aux absences et aux affectations.",
+    "Vérifie avec la sécurité au travail et l'hygiène hospitalière que l'équipement de protection et les consignes correspondent à l'état actuel de la prévention ; l'employeur doit réduire autant que possible le risque de contagion."
+   ],
+   "sections": [
+    {
+     "h": "Le cas : contact aux soins intensifs, tests négatifs",
+     "p": "La médecin a travaillé d'octobre 2019 à novembre 2022 comme interniste dans un hôpital et a été affectée aux soins intensifs au printemps 2020. Le 29 avril 2020, elle a soigné à plusieurs reprises et de près un patient gravement malade, testé positif au coronavirus après la fin de son service. Conformément aux consignes de l'employeur de l'époque, elle ne portait qu'un masque chirurgical, ni masque FFP2 ni autre vêtement de protection. Début mai sont apparus de la fièvre, de la toux, des douleurs dans les membres ainsi qu'une perte de l'odorat et du goût ; les tests PCR de mai et juin 2020 étaient négatifs, de même qu'un test d'anticorps de décembre 2021. Dès la mi-mai 2020, elle était en incapacité de travail, temporairement partielle puis de nouveau totale dès août 2022, avec fatigue, intolérance à l'effort et troubles cardiaques. L'employeur a annoncé le cas à l'assureur en juin 2020 comme maladie ; la médecin n'a demandé la reconnaissance d'une maladie professionnelle qu'en 2023, ce que l'assureur-accidents a refusé."
+    },
+    {
+     "h": "Présomption pour les infections à l'hôpital – mais seulement en cas de risque réel",
+     "p": "Selon l'art. 9 al. 1 LAA, sont réputées maladies professionnelles les maladies dues exclusivement ou de manière prépondérante, dans l'exercice de l'activité professionnelle, à certaines substances ou à certains travaux ; la liste figure à l'annexe 1 de l'ordonnance sur l'assurance-accidents (OLAA). Pour les maladies infectieuses lors de travaux dans les hôpitaux, les laboratoires et les instituts de recherche, le Tribunal fédéral applique la présomption naturelle d'une origine professionnelle, tant qu'aucune contre-preuve concluante n'est apportée. Cette présomption ne vaut toutefois que si l'activité comporte le risque spécifique de contagion du poste de travail hospitalier : dans l'ATF 150 V 460, le Tribunal avait nié l'obligation de prester pour une psychologue qui ne soignait pas de patients atteints de Covid en phase aiguë. Ici, il était incontesté que la médecin avait été exposée précisément à ce risque en soignant le patient infecté. Le Tribunal a pris en compte la recommandation de la Commission ad hoc sinistres LAA, qui exige une exposition professionnelle, tout en soulignant qu'elle ne lie pas les tribunaux."
+    },
+    {
+     "h": "La preuve : anticorps anti-Spike et anamnèse concordante",
+     "p": "Le litige portait surtout sur la question de savoir si l'infection était établie au degré de la vraisemblance prépondérante. L'assureur se fondait sur les tests négatifs de 2020 et 2021. Le Tribunal fédéral a suivi l'instance précédente : des tests négatifs effectués peu après n'excluent pas une infection. Chez la médecin non vaccinée, des analyses de laboratoire ont détecté en mars 2025 des anticorps contre la protéine Spike, qui n'apparaissent qu'après une vaccination ou une infection. L'absence d'anticorps contre la nucléocapside ne lui a pas nui, car selon les recommandations de Swiss Insurance Medicine (SIM), ce test n'est très fiable que durant la première année après la maladie et, après deux ans, seule la moitié environ des personnes concernées sont encore positives. Les recommandations SIM admettent comme preuve une sérologie anti-Spike positive associée à une maladie aiguë concordante pendant la pandémie ; les médecins avaient unanimement admis ce lien. Faute de contre-preuve de l'assureur, celui-ci doit fournir les prestations pour maladie professionnelle et supporter les frais de procédure."
+    },
+    {
+     "h": "Ce que cela signifie pour les employeurs",
+     "p": "L'arrêt concerne surtout les hôpitaux, les EMS, les laboratoires et les autres entreprises dont le personnel est en contact avec des patients infectieux. Pour les employeurs, il est sensiblement différent qu'une affection soit qualifiée de maladie ou de maladie professionnelle : selon l'art. 9 al. 3 LAA, une maladie professionnelle est assimilée à un accident professionnel, l'assureur LAA prend en charge le traitement médical, les indemnités journalières et, le cas échéant, les rentes, et le maintien du salaire se détermine selon ces prestations plutôt que selon la solution d'indemnités journalières maladie. Le cas montre aussi l'importance de la documentation : l'exposition n'était incontestée ici que parce que la date, le contact avec le patient et l'équipement de protection étaient clairement établis. En outre, une incapacité de travail d'abord annoncée comme maladie peut être qualifiée de maladie professionnelle des années plus tard. Qui emploie du personnel exposé à un risque d'infection professionnel devrait planifier les mesures de protection selon l'état de la prévention, tel que le décrit par exemple la Suva pour le secteur de la santé."
+    }
+   ],
+   "_src": "4d98020e3820"
   }
  },
  "termine": {

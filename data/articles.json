@@ -21,6 +21,74 @@
   "updated": "2026-12-29",
   "articles": [
     {
+      "id": "8c-329-2026-long-covid-berufskrankheit-spital-uvg",
+      "published": "2026-12-29",
+      "date": "2026-12-09",
+      "category": "gesundheit",
+      "tags": [
+        "Bundesgericht",
+        "UVG",
+        "Unfall",
+        "Berufskrankheit",
+        "Long Covid"
+      ],
+      "title": "BGer 8C_329/2026: Long Covid als Berufskrankheit – Unfallversicherer muss für Spitalärztin zahlen",
+      "seo_title": "BGer 8C_329/2026: Long Covid als Berufskrankheit",
+      "teaser": "Eine Internistin steckte sich im Frühling 2020 auf der Intensivstation mutmasslich bei einem Covid-Patienten an, alle zeitnahen Tests waren negativ. Das Bundesgericht anerkennt ihre Long-Covid-Erkrankung trotzdem als Berufskrankheit: Ein späterer Antikörpernachweis und die passende Krankengeschichte genügten.",
+      "summary": "Mit Urteil 8C_329/2026 vom 9. Dezember 2026 hat das Bundesgericht die Beschwerde eines Unfallversicherers abgewiesen. Eine Ärztin, die am 29. April 2020 ohne FFP2-Maske einen schwerkranken, später positiv getesteten Patienten betreut hatte, erkrankte wenige Tage danach und entwickelte Long Covid. Obwohl die damaligen PCR-Tests negativ ausfielen, genügten ein Jahre später positiver Spike-Antikörpertest bei der ungeimpften Frau und die passende Krankengeschichte für den Nachweis der Infektion. Für Infektionen bei Arbeiten im Spital gilt nach Anhang 1 UVV die Vermutung einer Berufskrankheit, wenn die Tätigkeit ein spezifisches Ansteckungsrisiko mit sich brachte.",
+      "sections": [
+        {
+          "h": "Der Fall: Kontakt auf der Intensivstation, negative Tests",
+          "p": "Die Ärztin arbeitete von Oktober 2019 bis November 2022 als Internistin in einem Spital und war im Frühling 2020 auf der Intensivstation eingesetzt. Am 29. April 2020 betreute sie mehrfach und eng einen schwerkranken Patienten, der nach ihrem Dienstschluss positiv auf das Coronavirus getestet wurde. Nach den damaligen Vorgaben des Arbeitgebers trug sie nur eine chirurgische Maske, keine FFP2-Maske und keine weitere Schutzkleidung. Anfang Mai traten Fieber, Husten, Gliederschmerzen sowie Geruchs- und Geschmacksverlust auf; die PCR-Tests vom Mai und Juni 2020 waren negativ, ebenso ein Antikörpertest von Dezember 2021. Ab Mitte Mai 2020 war sie arbeitsunfähig, zeitweise teilweise und ab August 2022 wieder vollständig, mit Fatigue, Belastungsintoleranz und Herzbeschwerden. Der Arbeitgeber meldete den Fall dem Versicherer im Juni 2020 als Krankheit; die Anerkennung als Berufskrankheit verlangte die Ärztin erst 2023, der Unfallversicherer lehnte ab."
+        },
+        {
+          "h": "Vermutung für Infektionen im Spital – aber nur bei echtem Risiko",
+          "p": "Als Berufskrankheit gelten nach Art. 9 Abs. 1 UVG Krankheiten, die bei der beruflichen Tätigkeit ausschliesslich oder vorwiegend durch bestimmte Stoffe oder Arbeiten verursacht werden; die Liste steht in Anhang 1 der Verordnung über die Unfallversicherung (UVV). Für Infektionskrankheiten bei Arbeiten in Spitälern, Laboratorien und Versuchsanstalten gilt laut Bundesgericht die natürliche Vermutung, dass die Krankheit beruflich verursacht ist, solange kein schlüssiger Gegenbeweis vorliegt. Diese Vermutung greift aber nur, wenn die Tätigkeit das spezifische Ansteckungsrisiko des Spitalarbeitsplatzes mit sich bringt: In BGE 150 V 460 hatte das Gericht die Leistungspflicht für eine Psychologin verneint, die keine akut an Covid erkrankten Patienten betreute. Hier war unbestritten, dass die Ärztin bei der Betreuung des infizierten Patienten genau diesem Risiko ausgesetzt war. Die Empfehlung der Ad-hoc-Kommission Schaden UVG, die eine berufsbedingte Exposition verlangt, zog das Gericht bei, betonte aber, dass sie für die Gerichte nicht verbindlich ist."
+        },
+        {
+          "h": "Der Nachweis: Spike-Antikörper plus passende Krankengeschichte",
+          "p": "Strittig war vor allem, ob die Infektion überhaupt mit überwiegender Wahrscheinlichkeit bewiesen ist. Der Versicherer stützte sich auf die negativen Tests von 2020 und 2021. Das Bundesgericht folgte der Vorinstanz: Negative zeitnahe Tests schliessen eine Infektion nicht aus. Bei der ungeimpften Ärztin wiesen Laboruntersuchungen im März 2025 Antikörper gegen das Spike-Protein nach, die nur nach Impfung oder Infektion entstehen. Dass Antikörper gegen das Nukleokapsid fehlten, schadete nicht, weil dieser Test nach den Empfehlungen der Versicherungsmedizin Schweiz (SIM) nur im ersten Jahr nach der Erkrankung sehr zuverlässig ist und nach zwei Jahren nur noch etwa die Hälfte der Betroffenen positiv testet. Die SIM-Empfehlungen lassen eine positive Spike-Serologie zusammen mit einer passenden akuten Erkrankung während der Pandemie als Nachweis zu; die Ärzte hatten diesen Zusammenhang übereinstimmend bejaht. Weil der Versicherer keinen Gegenbeweis erbrachte, muss er die Leistungen für die Berufskrankheit erbringen und die Verfahrenskosten tragen."
+        },
+        {
+          "h": "Was das für Arbeitgeber bedeutet",
+          "p": "Das Urteil betrifft vor allem Spitäler, Heime, Labors und andere Betriebe mit infektiösem Patientenkontakt. Für Arbeitgeber macht es einen spürbaren Unterschied, ob eine Erkrankung als Krankheit oder als Berufskrankheit gilt: Eine Berufskrankheit ist nach Art. 9 Abs. 3 UVG einem Berufsunfall gleichgestellt, der UVG-Versicherer übernimmt Heilbehandlung, Taggeld und allenfalls Renten, und die Lohnfortzahlung richtet sich nach diesen Leistungen statt nach der Krankentaggeldlösung. Der Fall zeigt auch, wie wichtig die Dokumentation ist: Unbestritten war die Exposition hier nur, weil Datum, Patientenkontakt und Schutzausrüstung nachvollziehbar feststanden. Zudem kann eine zunächst als Krankheit gemeldete Arbeitsunfähigkeit Jahre später als Berufskrankheit beurteilt werden. Wer Mitarbeitende mit beruflichem Infektionsrisiko beschäftigt, sollte Schutzmassnahmen nach dem Stand der Prävention planen, wie sie etwa die Suva für das Gesundheitswesen beschreibt."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Melde Erkrankungen nach einem belegten beruflichen Ansteckungsereignis (z. B. Kontakt mit infektiösen Patienten) dem UVG-Versicherer als mögliche Berufskrankheit und nicht nur der Krankentaggeldversicherung.",
+        "Halte in Spital, Pflege und Labor fest, wer wann mit welchen Schutzmassnahmen Kontakt zu infektiösen Personen hatte; solche Angaben entscheiden später über die Zuständigkeit des Versicherers.",
+        "Rechne bei Long Covid und anderen Spätfolgen damit, dass ein Fall Jahre später neu eingeordnet wird, und bewahre Absenzen- und Einsatzunterlagen entsprechend auf.",
+        "Prüfe mit Arbeitssicherheit und Spitalhygiene, ob Schutzausrüstung und Vorgaben dem aktuellen Präventionsstand entsprechen; der Arbeitgeber muss das Ansteckungsrisiko so weit wie möglich senken."
+      ],
+      "refs": [
+        "BGer 8C_329/2026 vom 9.12.2026",
+        "BGE 150 V 460",
+        "Art. 9 Abs. 1 und 3 UVG",
+        "Anhang 1 Ziff. 2 lit. b UVV"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 8C_329/2026 vom 9. Dezember 2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F09-12-2026-8C_329-2026"
+        },
+        {
+          "label": "opencaselaw: BGer 8C_329/2026 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bger_8C_329_2026"
+        },
+        {
+          "label": "Koordination.ch: Listenerkrankungen nach Art. 9 Abs. 1 UVG",
+          "url": "https://www.koordination.ch/de/online-handbuch/uvg/berufskrankheit/listenerkrankungen/"
+        },
+        {
+          "label": "Suva: Biostoffe – Ansteckung im Gesundheitswesen vermeiden",
+          "url": "https://www.suva.ch/de-ch/praevention/nach-branchen/berufskrankheiten-im-gesundheitswesen-verhueten/biostoffe-gesundheitswesen-ansteckung-vermeiden"
+        }
+      ],
+      "themen": [
+        "unfall-uvg"
+      ]
+    },
+    {
       "id": "ki-am-arbeitsplatz-umfrage-schatten-ki-vertrauliche-daten-2026",
       "published": "2026-12-29",
       "date": "2026-12-28",

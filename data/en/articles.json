@@ -5423,6 +5423,37 @@
     "Take job worries seriously: communicate openly about how AI is used in your organisation and pair this with training opportunities rather than pressure to use it."
    ],
    "_src": "7c7aaa3290f9"
+  },
+  "8c-329-2026-long-covid-berufskrankheit-spital-uvg": {
+   "title": "FSC 8C_329/2026: Long Covid as an occupational disease – accident insurer must pay for hospital doctor",
+   "seo_title": "FSC 8C_329/2026: Long Covid as occupational disease",
+   "teaser": "An internist was probably infected by a Covid patient in intensive care in spring 2020, yet all tests at the time were negative. The Federal Supreme Court nevertheless recognises her long Covid as an occupational disease: a later antibody finding and a consistent medical history were enough.",
+   "summary": "In judgment 8C_329/2026 of 9 December 2026, the Federal Supreme Court dismissed an accident insurer's appeal. A doctor who on 29 April 2020 had treated a seriously ill patient, later tested positive, without an FFP2 mask fell ill a few days later and developed long Covid. Although the PCR tests at the time were negative, a positive spike antibody test years later in the unvaccinated woman and a consistent medical history were sufficient to prove the infection. For infections during work in hospitals, Annex 1 of the Accident Insurance Ordinance (UVV) creates a presumption of occupational disease where the activity involved a specific risk of infection.",
+   "takeaways": [
+    "Report illnesses following an established occupational exposure (e.g. contact with infectious patients) to the accident insurer under the UVG (Accident Insurance Act) as a possible occupational disease, not only to the daily sickness allowance insurer.",
+    "In hospitals, care settings and laboratories, record who had contact with infectious persons, when and with what protective measures; this information later decides which insurer is responsible.",
+    "With long Covid and other late effects, expect that a case may be reclassified years later, and keep absence and deployment records accordingly.",
+    "Check with occupational safety and hospital hygiene that protective equipment and instructions reflect the current state of prevention; the employer must reduce the risk of infection as far as possible."
+   ],
+   "sections": [
+    {
+     "h": "The case: contact in intensive care, negative tests",
+     "p": "The doctor worked as an internist in a hospital from October 2019 to November 2022 and was deployed in intensive care in spring 2020. On 29 April 2020 she repeatedly and closely treated a seriously ill patient who tested positive for the coronavirus after the end of her shift. In line with the employer's instructions at the time, she wore only a surgical mask, no FFP2 mask and no other protective clothing. At the beginning of May she developed fever, cough, aching limbs and loss of smell and taste; the PCR tests of May and June 2020 were negative, as was an antibody test in December 2021. From mid-May 2020 she was unable to work, at times partially and from August 2022 fully again, with fatigue, exercise intolerance and heart problems. The employer reported the case to the insurer in June 2020 as an illness; the doctor only requested recognition as an occupational disease in 2023, which the accident insurer refused."
+    },
+    {
+     "h": "A presumption for infections in hospital – but only where the risk is real",
+     "p": "Under Art. 9 para. 1 UVG, occupational diseases are diseases caused exclusively or predominantly by certain substances or work in the course of occupational activity; the list is set out in Annex 1 to the Accident Insurance Ordinance (UVV). For infectious diseases contracted during work in hospitals, laboratories and research institutes, the Federal Supreme Court applies a natural presumption of occupational causation unless conclusive evidence to the contrary is provided. However, this presumption applies only where the activity involves the specific risk of infection of a hospital workplace: in BGE 150 V 460 the Court denied benefits to a psychologist who did not treat acutely ill Covid patients. Here it was undisputed that the doctor was exposed to precisely this risk while treating the infected patient. The Court took into account the recommendation of the UVG ad hoc claims commission, which requires occupational exposure, but stressed that it is not binding on the courts."
+    },
+    {
+     "h": "The proof: spike antibodies plus a consistent medical history",
+     "p": "The main issue was whether the infection had been proven on the balance of probabilities. The insurer relied on the negative tests from 2020 and 2021. The Federal Supreme Court followed the lower court: negative tests taken shortly afterwards do not rule out an infection. In the unvaccinated doctor, laboratory tests in March 2025 detected antibodies against the spike protein, which only develop after vaccination or infection. The absence of nucleocapsid antibodies did not count against her because, according to the recommendations of Swiss Insurance Medicine (SIM), this test is highly reliable only in the first year after the illness, and after two years only about half of those affected still test positive. The SIM recommendations accept positive spike serology together with a matching acute illness during the pandemic as proof; the doctors had unanimously confirmed this link. As the insurer provided no evidence to the contrary, it must provide the benefits for the occupational disease and bear the costs of the proceedings."
+    },
+    {
+     "h": "What this means for employers",
+     "p": "The judgment mainly concerns hospitals, care homes, laboratories and other businesses with infectious patient contact. For employers it makes a noticeable difference whether an illness is treated as an ordinary illness or an occupational disease: under Art. 9 para. 3 UVG an occupational disease is treated like an occupational accident, the UVG insurer covers medical treatment, daily allowances and, where applicable, pensions, and continued pay is determined by these benefits rather than by the daily sickness allowance arrangement. The case also shows the importance of documentation: the exposure was undisputed here only because the date, the patient contact and the protective equipment were clearly established. Moreover, incapacity for work initially reported as illness may be assessed as an occupational disease years later. Anyone employing staff with an occupational risk of infection should plan protective measures in line with the state of prevention, as described for example by Suva for the healthcare sector."
+    }
+   ],
+   "_src": "4d98020e3820"
   }
  },
  "termine": {
