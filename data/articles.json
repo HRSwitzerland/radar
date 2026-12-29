@@ -18,8 +18,76 @@
     "brevo_list_id_en": 8,
     "brevo_alert_segment_id_en": 4
   },
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "articles": [
+    {
+      "id": "9c-330-2025-lebenspartnerrente-pensionskasse-reglementsaenderung-zustellung",
+      "published": "2026-12-29",
+      "date": "2026-12-04",
+      "category": "lohn",
+      "tags": [
+        "Bundesgericht",
+        "BVG",
+        "Pensionskasse",
+        "Lebenspartnerrente",
+        "Sozialversicherungen"
+      ],
+      "title": "BGer 9C_330/2025: Lebenspartnerrente – wann eine Pensionskasse an die alte Reglementsfassung gebunden bleibt",
+      "seo_title": "BGer 9C_330/2025: Lebenspartnerrente trotz neuem Reglement",
+      "teaser": "Eine Pensionskasse verschärfte 2016 die Voraussetzungen für die Lebenspartnerrente und verlangte neu einen gemeinsamen amtlichen Wohnsitz. Weil sie nicht belegen konnte, dass sie das neue Reglement dem Rentner zugestellt hatte, muss sie die Rente nach der alten Fassung zahlen – rückwirkend ab 2017.",
+      "summary": "Mit Urteil 9C_330/2025 vom 4. Dezember 2026 hat das Bundesgericht eine Personalvorsorgestiftung verpflichtet, dem überlebenden Lebenspartner eines Altersrentners rückwirkend ab 1. Januar 2017 eine Lebenspartnerrente samt Verzugszins zu zahlen. Die Stiftung trägt die Beweislast dafür, dass sie Reglementsänderungen mitgeteilt hat; die pauschale Behauptung eines jährlichen Postversands genügte nicht. Weil das Paar im Vertrauen auf das alte Reglement auf eine andere Absicherung verzichtet hatte, galt die alte Fassung. Diese verlangte nur einen gemeinsamen festen Wohnsitz, keinen gemeinsamen amtlichen Wohnsitz.",
+      "sections": [
+        {
+          "h": "Der Fall: Unterstützungsvertrag 2002, neues Reglement 2016",
+          "p": "Ein Versicherter und sein Lebenspartner reichten 2002 bei ihrer Personalvorsorgestiftung einen Unterstützungsvertrag ein; die Stiftung bestätigte den Eingang. Der Versicherte bezog ab Juli 2011 eine Altersrente und starb am 1. Dezember 2016. Die Stiftung lehnte die Lebenspartnerrente ab, weil die beiden keinen gemeinsamen amtlichen Wohnsitz hatten. Diese Voraussetzung stand erst im Reglement, das ab 1. Januar 2016 galt; das Reglement 2013 verlangte das Zusammenleben «an einem festen Wohnsitz», ohne den amtlichen Wohnsitz zu nennen. Das Sozialversicherungsgericht Basel-Stadt wies die Klage zweimal ab, beim zweiten Mal nach einer ersten Rückweisung durch das Bundesgericht."
+        },
+        {
+          "h": "Reglementsänderungen müssen nachweisbar ankommen",
+          "p": "Nach Art. 86b Abs. 1 BVG, der auch im überobligatorischen Bereich gilt, muss die Vorsorgeeinrichtung ihre Versicherten jährlich informieren; daraus leitet die Rechtsprechung ab, dass Reglementsänderungen unaufgefordert und rechtzeitig mitzuteilen sind. Die Stiftung machte geltend, sie verschicke das Reglement jedes Jahr per Post an alle Rentner und habe im Kurzbericht auf die Änderung hingewiesen. Das Bundesgericht hielt fest, dass die Vorsorgeeinrichtung die Beweislast für die Zustellung trägt. Ohne Zustellverzeichnis, Versandnachweis, Begleitschreiben oder einen anderen konkreten Beleg zählt bei bestrittenem Empfang die Darstellung des Empfängers. Eingeschriebene Post ist nicht vorgeschrieben, aber wer gewöhnlich verschickt, trägt dieses Beweisrisiko. Auch die Klausel im Unterstützungsvertrag, wonach das Reglement im Zeitpunkt des Todes gilt, bedeutete keinen Verzicht auf diese Information."
+        },
+        {
+          "h": "Vertrauensschutz nur bei konkreten Folgen",
+          "p": "Eine fehlende Information macht das neue Reglement nicht automatisch unverbindlich. Die versicherte Person wird nur geschützt, wenn sie wegen der fehlenden Information Vorkehren unterlassen oder getroffen hat, die sie nicht ohne Nachteil nachholen kann, und das muss sie belegen; eine bloss hypothetische Behauptung genügt nicht. Hier hielt das Bundesgericht für nachvollziehbar, dass das Paar wegen des Unterstützungsvertrags keine private Absicherung für den Partner prüfte und die amtlichen Wohnsitze nicht zusammenlegte, was einfach möglich gewesen wäre. Deshalb galt das Reglement 2013. Dessen Begriff «fester Wohnsitz» legte das Gericht nach dem Vertrauensprinzip als tatsächlichen Lebensmittelpunkt aus. Bestätigungen der Gemeinde, eines Nachbarn und des Rettungsdienstes sowie Wasserrechnungen belegten, dass das Paar seit 1996 zusammenlebte, obwohl der Versicherte seit 2007 an einem anderen Ort angemeldet war."
+        },
+        {
+          "h": "Was offen bleibt und was für Arbeitgeber zählt",
+          "p": "Das Gericht bestätigte, dass Vorsorgeeinrichtungen die Lebenspartnerrente im überobligatorischen Bereich enger fassen dürfen als Art. 20a BVG, etwa mit einem gemeinsamen Haushalt als Voraussetzung. Ob bei einer solchen Verschärfung eine Übergangsfrist nötig gewesen wäre, musste es nicht entscheiden. Der Verzugszins entspricht hier gemäss Reglement dem BVG-Mindestzins und läuft ab Einreichung der Klage, analog zu Art. 105 Abs. 1 OR. Für Arbeitgeber mit eigener Personalvorsorgestiftung, deren Stiftungsrat paritätisch besetzt ist, zeigt der Fall ein konkretes Kostenrisiko: Wie Reglementsänderungen verteilt und dokumentiert werden, kann über Jahre später über eine Rente entscheiden. Das Urteil betrifft einen Altersrentner, dem die Stiftung das Reglement per Post geschickt haben wollte; zur Information aktiver Versicherter, die laut Stiftung «via Internet» erfolgte, äusserte sich das Gericht nicht."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Wenn deine Firma eine eigene Personalvorsorgestiftung hat, kläre mit dem Stiftungsrat, wie Reglementsänderungen verschickt und belegt werden (Versandliste, Begleitschreiben, Empfangsnachweis bei elektronischem Versand).",
+        "Hebe bei wichtigen Änderungen, etwa bei Hinterlassenenleistungen oder Begünstigung, die geänderten Voraussetzungen ausdrücklich hervor; ein neues Reglement ohne klaren Hinweis reicht laut Rechtsprechung unter Umständen nicht.",
+        "Weise Mitarbeitende bei Fragen zur Partnerabsicherung darauf hin, das aktuelle Vorsorgereglement und die Formulare der Pensionskasse zu prüfen, ohne selbst eine Rechtsauskunft zu geben.",
+        "Denke an Rentnerinnen und Rentner: Sie sind für Reglementsänderungen genauso zu informieren wie aktive Versicherte, meist auf dem Postweg."
+      ],
+      "refs": [
+        "BGer 9C_330/2025 vom 4.12.2026",
+        "BGer 9C_437/2023 vom 13.2.2024",
+        "Art. 20a BVG",
+        "Art. 86b Abs. 1 BVG",
+        "Art. 23 ZGB",
+        "Art. 105 Abs. 1 OR",
+        "BGE 136 V 331"
+      ],
+      "sources": [
+        {
+          "label": "Bundesgericht: Urteil 9C_330/2025 vom 4. Dezember 2026",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F04-12-2026-9C_330-2025"
+        },
+        {
+          "label": "opencaselaw: BGer 9C_330/2025 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bger_9C_330_2025"
+        },
+        {
+          "label": "Fedlex: Bundesgesetz über die berufliche Vorsorge (BVG)",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1983/797_797_797/de"
+        }
+      ],
+      "featured": true,
+      "themen": [
+        "sozialversicherungen-lohn"
+      ]
+    },
     {
       "id": "9c-66-2026-schwarzarbeit-ahv-nachzahlung-lohnsumme-schaetzung",
       "published": "2026-12-28",
@@ -354,7 +422,6 @@
       "published": "2026-12-28",
       "date": "2026-12-03",
       "category": "arbeitsrecht",
-      "featured": true,
       "tags": [
         "Kurzarbeit",
         "Arbeitszeiterfassung",
@@ -12449,6 +12516,15 @@
       "intro": "Kurz vor dem Jahreswechsel stehen die Regeln für 2027 fest: Bei der Kurzarbeit gelten ab 1. Februar höchstens 18 statt 24 Monate, und alle 26 Kantone haben ihre Quellensteuertarife veröffentlicht. Das Parlament hat die Wintersession mit den Schlussabstimmungen abgeschlossen, der Nationalrat sagte Ja zum Paket Schweiz-EU, und der Bundesrat schickt die Betreuungszulage in die Vernehmlassung. Bei der Swiss ist ab Januar ein Pilotenstreik möglich. Das Bundesgericht bestätigt in zwei Urteilen strenge Anforderungen an die Zeiterfassung bei Kurzarbeit, und das FIFA-Urteil zu CHF 23 Millionen Boni zeigt, worauf Vergütungsausschüsse achten müssen.",
       "lead": "kurzarbeit-hoechstbezugsdauer-18-monate-februar-2027",
       "aufhaenger": "Kurz vor Weihnachten hat das Parlament noch einmal aufgeräumt wie andere ihren Schreibtisch: zwölf Sonntagsverkäufe abgelehnt, die sechste Ferienwoche für Lernende mit einer einzigen Stimme versenkt und die Zuwanderungsabgabe mitten in der Nacht gestrichen. Die Swiss-Piloten drohen derweil mit Streik ab Januar, was immerhin beweist, dass auch im Cockpit jemand das Ende der Friedenspflicht im Kalender eingetragen hat. Und die FIFA hat gelernt, dass sich 23 Millionen Bonus leichter verteilen als zurückholen lassen. Für dich heisst das vor allem: Kurzarbeit nachrechnen, Quellensteuertarife einspielen und dann mit gutem Gewissen in die Festtage."
+    },
+    {
+      "id": "2026-53",
+      "label": "KW 53/2026",
+      "date": "2026-12-29",
+      "title": "Krankentaggeld, Kurzarbeit-Rückforderung und Mindestlohn-Urteil",
+      "intro": "Die letzte Woche des Jahres war vor allem eine Woche der Gerichte: Das Bundesgericht hat in drei Urteilen geklärt, wann das Krankentaggeld endet, wann ein Versicherungsgutachten mehr zählt als das Arztzeugnis und wann eine Firmeninhaberin Taggelder zurückzahlen muss. Ein 30-Prozent-Vertrag bei Vollzeitarbeit ist nichtig, und das Bundesverwaltungsgericht bestätigt Rückforderungen von über CHF 8,5 Millionen Kurzarbeitsentschädigung wegen pauschal eingetragener Homeoffice-Stunden. Ab 1. Januar 2027 gibt es zudem keine Zivildiensteinsätze mehr in IT, HR und Marketing. Und zwei neue Urteile betreffen die Pensionskasse: bei Invalidität nach einem Stellenwechsel und bei der Lebenspartnerrente nach einer Reglementsänderung.",
+      "aufhaenger": "Während halb Helvetien zwischen Guetzli und Steuererklärung pendelte, hat das Bundesgericht offenbar durchgearbeitet: drei Urteile zum Krankentaggeld, eines zur Mittagszulage, bei der pauschale Monatsbeträge nicht reichen, und eines, wonach ein 30-Prozent-Vertrag bei Vollzeitarbeit nichtig ist. Das Bundesverwaltungsgericht lieferte die Pointe dazu: Homeoffice-Stunden, pauschal eingetragen, können noch Jahre später Millionen kosten. Und wer gehofft hatte, die Personalabteilung 2027 mit Zivis zu verstärken, muss umplanen. Für dich heisst das: Stunden echt erfassen, Belege aufbewahren und das neue Jahr mit sauberen Zeitkonten beginnen.",
+      "lead": "4a-161-2026-mindestlohn-scheinteilzeit-einarbeitung"
     }
   ]
 }

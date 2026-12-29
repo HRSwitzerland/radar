@@ -5326,6 +5326,37 @@
     "Segnalare ai collaboratori la cui incapacità al lavoro è iniziata prima dell'entrata in servizio che le pretese possono essere fatte valere anche presso la precedente cassa pensione."
    ],
    "_src": "a5d38bbe41ec"
+  },
+  "9c-330-2025-lebenspartnerrente-pensionskasse-reglementsaenderung-zustellung": {
+   "title": "TF 9C_330/2025: rendita per il partner – quando una cassa pensioni resta vincolata alla vecchia versione del regolamento",
+   "seo_title": "TF 9C_330/2025: rendita per il partner malgrado il nuovo regolamento",
+   "teaser": "Nel 2016 una cassa pensioni ha inasprito le condizioni per la rendita per il partner, esigendo ora un domicilio ufficiale comune. Non potendo provare di aver recapitato il nuovo regolamento al beneficiario di rendita, deve versare la rendita secondo la vecchia versione – retroattivamente dal 2017.",
+   "summary": "Con la sentenza 9C_330/2025 del 4 dicembre 2026 il Tribunale federale ha obbligato una fondazione di previdenza del personale a versare al partner superstite di un beneficiario di rendita di vecchiaia una rendita per il partner retroattivamente dal 1° gennaio 2017, oltre agli interessi di mora. La fondazione sopporta l'onere della prova di aver comunicato le modifiche del regolamento; l'affermazione generica di un invio postale annuale non bastava. Poiché la coppia, confidando nel vecchio regolamento, aveva rinunciato a un'altra copertura, si applicava la vecchia versione. Questa richiedeva soltanto un domicilio fisso comune, non un domicilio ufficiale comune.",
+   "sections": [
+    {
+     "h": "Il caso: contratto di sostegno nel 2002, nuovo regolamento nel 2016",
+     "p": "Nel 2002 un assicurato e il suo partner hanno inoltrato alla loro fondazione di previdenza del personale un contratto di sostegno; la fondazione ne ha confermato la ricezione. L'assicurato ha percepito una rendita di vecchiaia da luglio 2011 ed è deceduto il 1° dicembre 2016. La fondazione ha negato la rendita per il partner perché i due non avevano un domicilio ufficiale comune. Questa condizione figurava solo nel regolamento in vigore dal 1° gennaio 2016; il regolamento 2013 richiedeva la convivenza «in un domicilio fisso», senza menzionare il domicilio ufficiale. Il tribunale delle assicurazioni sociali di Basilea Città ha respinto l'azione due volte, la seconda dopo un primo rinvio da parte del Tribunale federale."
+    },
+    {
+     "h": "Le modifiche del regolamento devono arrivare in modo dimostrabile",
+     "p": "Secondo l'art. 86b cpv. 1 LPP, che vale anche nel settore sovraobbligatorio, l'istituto di previdenza deve informare ogni anno i propri assicurati; la giurisprudenza ne deduce che le modifiche del regolamento vanno comunicate spontaneamente e tempestivamente. La fondazione sosteneva di inviare ogni anno il regolamento per posta a tutti i beneficiari di rendita e di aver segnalato la modifica nel suo rapporto sintetico. Il Tribunale federale ha stabilito che l'istituto di previdenza sopporta l'onere della prova della notifica. Senza elenco di spedizione, prova d'invio, lettera d'accompagnamento o altro documento concreto, se la ricezione è contestata conta la versione del destinatario. La raccomandata non è obbligatoria, ma chi spedisce per posta ordinaria si assume questo rischio probatorio. Nemmeno la clausola del contratto di sostegno secondo cui si applica il regolamento in vigore al momento del decesso valeva come rinuncia a questa informazione."
+    },
+    {
+     "h": "Tutela della buona fede solo in caso di conseguenze concrete",
+     "p": "Una mancata informazione non rende automaticamente inapplicabile il nuovo regolamento. La persona assicurata è tutelata solo se, a causa dell'informazione mancante, ha omesso o preso disposizioni che non può recuperare senza pregiudizio, e deve provarlo; una semplice affermazione ipotetica non basta. In questo caso il Tribunale federale ha ritenuto plausibile che la coppia, a causa del contratto di sostegno, non abbia valutato una copertura privata per il partner e non abbia unificato i domicili ufficiali, cosa che sarebbe stata semplice. Si applicava quindi il regolamento 2013. Il tribunale ha interpretato la sua nozione di «domicilio fisso» secondo il principio dell'affidamento come centro effettivo della vita. Attestazioni del comune, di un vicino e del servizio di soccorso nonché fatture dell'acqua hanno dimostrato che la coppia viveva insieme dal 1996, benché l'assicurato fosse annunciato dal 2007 in un'altra località."
+    },
+    {
+     "h": "Che cosa resta aperto e che cosa conta per i datori di lavoro",
+     "p": "Il tribunale ha confermato che nel settore sovraobbligatorio gli istituti di previdenza possono definire la rendita per il partner in modo più restrittivo dell'art. 20a LPP, ad esempio esigendo un'economia domestica comune. Non ha dovuto decidere se un tale inasprimento avrebbe richiesto un periodo transitorio. Gli interessi di mora corrispondono qui, secondo il regolamento, al tasso minimo LPP e decorrono dal deposito dell'azione, per analogia con l'art. 105 cpv. 1 CO. Per i datori di lavoro con una propria fondazione di previdenza del personale, il cui consiglio di fondazione è paritetico, il caso mostra un rischio finanziario concreto: il modo in cui le modifiche del regolamento vengono distribuite e documentate può decidere di una rendita anche anni dopo. La sentenza riguarda un beneficiario di rendita di vecchiaia al quale la fondazione affermava di aver inviato il regolamento per posta; il tribunale non si è pronunciato sull'informazione degli assicurati attivi, che secondo la fondazione avveniva «via internet»."
+    }
+   ],
+   "takeaways": [
+    "Se la tua azienda ha una propria fondazione di previdenza del personale, chiarisci con il consiglio di fondazione come vengono inviate e documentate le modifiche del regolamento (elenco di spedizione, lettera d'accompagnamento, conferma di ricezione in caso di invio elettronico).",
+    "In caso di modifiche importanti, ad esempio delle prestazioni per i superstiti o della clausola beneficiaria, evidenzia espressamente le condizioni modificate; secondo la giurisprudenza un nuovo regolamento senza un'indicazione chiara può non bastare.",
+    "Quando i collaboratori chiedono come tutelare il partner, invitali a verificare il regolamento di previdenza attuale e i moduli della cassa pensioni, senza dare tu stesso una consulenza giuridica.",
+    "Pensa ai beneficiari di rendita: vanno informati delle modifiche del regolamento come gli assicurati attivi, di solito per posta."
+   ],
+   "_src": "fba0c6ab434c"
   }
  },
  "termine": {
@@ -5415,6 +5446,13 @@
    "title": "No all'AVS, salario minimo 2027, registro per la trasparenza e due sentenze del TF",
    "intro": "Le votazioni del 29 novembre segnano la settimana: il no all'IVA per la 13a rendita AVS riporta in primo piano i contributi salariali, l'imposizione individuale arriva nel 2032 e il salario minimo parte nella città di Zurigo nel 2027, mentre il Vallese lo respinge di misura. Per il legal il tempo stringe con il registro per la trasparenza, dove per molte società anonime il primo termine di notifica scade il 1° gennaio 2027, e l'ordinanza sugli imballaggi porta nuovi obblighi dal 2027. Due nuove sentenze del Tribunale federale mostrano quando un licenziamento dopo segnalazioni sulla sicurezza è ammissibile e fin dove deve spingersi la reintegrazione in caso di lunga malattia. Inoltre: aiuti pratici su licenziamento collettivo, saldi di ore supplementari a fine anno e certificati medici dubbi.",
    "_src": "6250acd3c4a2"
+  },
+  "2026-53": {
+   "label": "Sett. 53/2026",
+   "title": "Indennità di malattia, rimborso del lavoro ridotto e sentenza sul salario minimo",
+   "intro": "L'ultima settimana dell'anno è stata soprattutto una settimana dei tribunali: in tre sentenze il Tribunale federale ha chiarito quando finisce l'indennità giornaliera di malattia, quando la perizia dell'assicuratore conta più del certificato medico e quando una titolare d'azienda deve restituire le indennità. Un contratto al 30 per cento per un lavoro a tempo pieno è nullo, e il Tribunale amministrativo federale conferma richieste di restituzione di oltre CHF 8,5 milioni di indennità per lavoro ridotto a causa di ore di telelavoro registrate in modo forfettario. Dal 1° gennaio 2027 non ci saranno inoltre più impieghi di civilisti nell'informatica, nelle risorse umane e nel marketing. E due nuove sentenze riguardano la cassa pensioni: in caso di invalidità dopo un cambiamento d'impiego e per la rendita per il partner dopo una modifica del regolamento.",
+   "aufhaenger": "Mentre mezza Elvezia faceva la spola tra biscotti natalizi e dichiarazione d'imposta, il Tribunale federale ha evidentemente fatto gli straordinari: tre sentenze sull'indennità giornaliera di malattia, una sull'indennità per il pranzo, per la quale non bastano importi mensili forfettari, e una secondo cui un contratto al 30 per cento per un tempo pieno è nullo. Il Tribunale amministrativo federale ha servito la battuta finale: ore di telelavoro registrate a forfait possono costare milioni anche anni dopo. E chi sperava di rafforzare l'ufficio del personale con dei civilisti nel 2027 dovrà rivedere i piani. Per te significa: registrare le ore effettive, conservare i giustificativi e iniziare l'anno con saldi orari in ordine.",
+   "_src": "af466b2157d8"
   }
  }
 }

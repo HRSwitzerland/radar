@@ -5326,6 +5326,37 @@
     "Point out to employees whose incapacity for work began before they joined that claims can also be made against the former pension fund."
    ],
    "_src": "a5d38bbe41ec"
+  },
+  "9c-330-2025-lebenspartnerrente-pensionskasse-reglementsaenderung-zustellung": {
+   "title": "FSC 9C_330/2025: Partner's pension – when a pension fund remains bound by the old version of its regulations",
+   "seo_title": "FSC 9C_330/2025: Partner's pension despite new regulations",
+   "teaser": "In 2016 a pension fund tightened the conditions for a partner's pension and began requiring a shared official domicile. Because it could not prove that it had sent the new regulations to the pensioner, it must pay the pension under the old version – retroactively from 2017.",
+   "summary": "In judgment 9C_330/2025 of 4 December 2026, the Federal Supreme Court ordered an occupational pension foundation to pay the surviving partner of a retirement pensioner a partner's pension retroactively from 1 January 2017, plus default interest. The foundation bears the burden of proving that it communicated amendments to its regulations; a general claim that it sent them by post every year was not enough. Because the couple had relied on the old regulations and forgone other cover, the old version applied. It only required a shared fixed residence, not a shared official domicile.",
+   "sections": [
+    {
+     "h": "The case: support agreement in 2002, new regulations in 2016",
+     "p": "In 2002 an insured person and his partner submitted a support agreement to their occupational pension foundation; the foundation confirmed receipt. The insured person drew a retirement pension from July 2011 and died on 1 December 2016. The foundation refused the partner's pension because the two did not have a shared official domicile. That condition only appeared in the regulations in force from 1 January 2016; the 2013 regulations required living together “at a fixed residence” without mentioning the official domicile. The social insurance court of Basel-Stadt dismissed the claim twice, the second time after a first referral back by the Federal Supreme Court."
+    },
+    {
+     "h": "Amendments to the regulations must demonstrably arrive",
+     "p": "Under Art. 86b para. 1 BVG (Occupational Pensions Act), which also applies to extra-mandatory cover, the pension fund must inform its insured persons every year; case law infers from this that amendments to the regulations must be communicated unprompted and in good time. The foundation argued that it sent the regulations by post to all pensioners every year and had pointed out the change in its summary report. The Federal Supreme Court held that the pension fund bears the burden of proving delivery. Without a mailing list, proof of dispatch, a covering letter or some other concrete evidence, the recipient's account prevails if receipt is disputed. Registered post is not required, but anyone sending by ordinary post bears this evidential risk. Nor did the clause in the support agreement stating that the regulations in force at the time of death would apply amount to a waiver of this information."
+    },
+    {
+     "h": "Protection of legitimate expectations only where there are concrete consequences",
+     "p": "A failure to inform does not automatically make the new regulations unenforceable. The insured person is only protected if, because of the missing information, they failed to take or took steps that cannot be made up for or reversed without disadvantage, and they must prove this; a merely hypothetical claim is not enough. Here the Federal Supreme Court found it understandable that, because of the support agreement, the couple had not considered private cover for the partner and had not merged their official domiciles, which would have been easy. The 2013 regulations therefore applied. The court interpreted their term “fixed residence” according to the principle of good faith as the actual centre of life. Confirmations from the municipality, a neighbour and the emergency services, together with water bills, showed that the couple had lived together since 1996, even though the insured person had been registered in another place since 2007."
+    },
+    {
+     "h": "What remains open and what matters for employers",
+     "p": "The court confirmed that pension funds may define the partner's pension more narrowly than Art. 20a BVG in the extra-mandatory area, for example by requiring a shared household. It did not have to decide whether such a tightening would have required a transitional period. Default interest here corresponds, under the regulations, to the BVG minimum interest rate and runs from the date the claim was filed, by analogy with Art. 105 para. 1 CO. For employers with their own occupational pension foundation, whose board of trustees has equal employer and employee representation, the case shows a concrete cost risk: how amendments to the regulations are distributed and documented can decide a pension years later. The judgment concerns a retirement pensioner to whom the foundation claimed to have sent the regulations by post; the court did not address how active insured persons were informed, which according to the foundation was done “via the internet”."
+    }
+   ],
+   "takeaways": [
+    "If your company has its own occupational pension foundation, clarify with the board of trustees how amendments to the regulations are sent and documented (mailing list, covering letter, proof of receipt for electronic delivery).",
+    "For important changes, such as to survivors' benefits or beneficiary rules, expressly highlight the amended conditions; according to case law, new regulations without a clear notice may not be enough.",
+    "When employees ask about covering their partner, point them to the current pension regulations and the pension fund's forms, without giving legal advice yourself.",
+    "Remember pensioners: they must be informed of amendments to the regulations just like active insured persons, usually by post."
+   ],
+   "_src": "fba0c6ab434c"
   }
  },
  "termine": {
@@ -5415,6 +5446,13 @@
    "title": "AHV No, minimum wage 2027, transparency register and two FSC judgments",
    "intro": "The votes of 29 November dominate the week: the rejection of VAT for the 13th AHV pension puts payroll contributions back in focus, individual taxation is coming in 2032, and the minimum wage starts in the city of Zurich in 2027, while Valais narrowly rejected it. For legal, time is running out on the transparency register, where the first reporting deadline for many companies limited by shares ends on 1 January 2027, and the Packaging Ordinance brings new obligations from 2027. Two new Federal Supreme Court judgments show when a dismissal after safety warnings is permissible and how far reintegration must go in the case of long illness. Plus practical guides on mass redundancies, overtime balances at year-end and dubious medical certificates.",
    "_src": "6250acd3c4a2"
+  },
+  "2026-53": {
+   "label": "Week 53/2026",
+   "title": "Sickness benefits, short-time work repayments and a minimum wage ruling",
+   "intro": "The last week of the year belonged above all to the courts: in three judgments, the Federal Supreme Court clarified when daily sickness benefits end, when an insurer's expert report counts for more than a medical certificate, and when a business owner must repay benefits. A 30 per cent contract for full-time work is void, and the Federal Administrative Court upholds claims for repayment of more than CHF 8.5 million in short-time work compensation because working-from-home hours were entered as flat amounts. From 1 January 2027, civilian service assignments in IT, HR and marketing will also no longer be possible. And two new judgments concern pension funds: invalidity after a change of job, and the partner's pension after an amendment to the regulations.",
+   "aufhaenger": "While half of Switzerland shuttled between Christmas biscuits and tax returns, the Federal Supreme Court apparently worked straight through: three judgments on daily sickness benefits, one on the lunch allowance, where flat monthly amounts are not enough, and one holding that a 30 per cent contract for full-time work is void. The Federal Administrative Court supplied the punchline: working-from-home hours entered as a flat figure can cost millions years later. And anyone hoping to bolster their HR team with civilian service staff in 2027 will have to rethink. For you, that means: record actual hours, keep the paperwork and start the new year with clean time balances.",
+   "_src": "af466b2157d8"
   }
  }
 }

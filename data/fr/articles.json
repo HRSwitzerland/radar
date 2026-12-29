@@ -5348,6 +5348,37 @@
     "Signaler aux collaborateurs dont l'incapacité de travail a commencé avant l'entrée en fonction que des prétentions peuvent aussi être invoquées auprès de l'ancienne caisse de pension."
    ],
    "_src": "a5d38bbe41ec"
+  },
+  "9c-330-2025-lebenspartnerrente-pensionskasse-reglementsaenderung-zustellung": {
+   "title": "TF 9C_330/2025 : rente de partenaire – quand une caisse de pension reste liée à l'ancienne version du règlement",
+   "seo_title": "TF 9C_330/2025 : rente de partenaire malgré le nouveau règlement",
+   "teaser": "Une caisse de pension a durci en 2016 les conditions de la rente de partenaire en exigeant désormais un domicile officiel commun. Faute de pouvoir prouver qu'elle avait remis le nouveau règlement au rentier, elle doit verser la rente selon l'ancienne version – rétroactivement dès 2017.",
+   "summary": "Par arrêt 9C_330/2025 du 4 décembre 2026, le Tribunal fédéral a condamné une fondation de prévoyance en faveur du personnel à verser au partenaire survivant d'un bénéficiaire de rente de vieillesse une rente de partenaire rétroactivement dès le 1er janvier 2017, intérêts moratoires en sus. La fondation supporte le fardeau de la preuve de la communication des modifications du règlement ; l'affirmation générale d'un envoi postal annuel ne suffisait pas. Comme le couple avait renoncé à une autre couverture en se fiant à l'ancien règlement, c'est l'ancienne version qui s'appliquait. Celle-ci exigeait seulement un domicile fixe commun, et non un domicile officiel commun.",
+   "sections": [
+    {
+     "h": "Le cas : contrat de soutien en 2002, nouveau règlement en 2016",
+     "p": "En 2002, un assuré et son partenaire ont remis à leur fondation de prévoyance en faveur du personnel un contrat de soutien ; la fondation en a confirmé la réception. L'assuré a perçu une rente de vieillesse dès juillet 2011 et il est décédé le 1er décembre 2016. La fondation a refusé la rente de partenaire au motif que les deux hommes n'avaient pas de domicile officiel commun. Cette condition ne figurait que dans le règlement en vigueur dès le 1er janvier 2016 ; le règlement 2013 exigeait la vie commune « dans un domicile fixe », sans mentionner le domicile officiel. Le tribunal des assurances sociales de Bâle-Ville a rejeté l'action à deux reprises, la seconde fois après un premier renvoi par le Tribunal fédéral."
+    },
+    {
+     "h": "Les modifications du règlement doivent parvenir de manière prouvée",
+     "p": "Selon l'art. 86b al. 1 LPP, applicable aussi dans le domaine surobligatoire, l'institution de prévoyance doit informer chaque année ses assurés ; la jurisprudence en déduit que les modifications du règlement doivent être communiquées spontanément et à temps. La fondation faisait valoir qu'elle envoyait chaque année le règlement par la poste à tous les rentiers et qu'elle avait signalé la modification dans son rapport succinct. Le Tribunal fédéral a retenu que l'institution de prévoyance supporte le fardeau de la preuve de la notification. Sans liste d'envoi, preuve d'expédition, lettre d'accompagnement ou autre pièce concrète, c'est la version du destinataire qui compte lorsque la réception est contestée. Le courrier recommandé n'est pas obligatoire, mais celui qui envoie par courrier ordinaire en supporte le risque de preuve. La clause du contrat de soutien selon laquelle le règlement en vigueur au moment du décès s'applique ne valait pas non plus renonciation à cette information."
+    },
+    {
+     "h": "Protection de la confiance seulement en cas de conséquences concrètes",
+     "p": "Un défaut d'information ne rend pas automatiquement le nouveau règlement inopposable. La personne assurée n'est protégée que si, en raison de l'information manquante, elle a omis ou pris des dispositions qu'elle ne peut pas rattraper sans préjudice, et elle doit le prouver ; une simple allégation hypothétique ne suffit pas. En l'espèce, le Tribunal fédéral a jugé compréhensible que le couple, en raison du contrat de soutien, n'ait pas examiné de couverture privée pour le partenaire et n'ait pas réuni ses domiciles officiels, ce qui aurait été simple. Le règlement 2013 s'appliquait donc. Le tribunal a interprété sa notion de « domicile fixe » selon le principe de la confiance comme le centre effectif de la vie. Des attestations de la commune, d'un voisin et du service de secours ainsi que des factures d'eau ont établi que le couple vivait ensemble depuis 1996, bien que l'assuré fût inscrit depuis 2007 dans une autre localité."
+    },
+    {
+     "h": "Ce qui reste ouvert et ce qui compte pour les employeurs",
+     "p": "Le tribunal a confirmé que les institutions de prévoyance peuvent, dans le domaine surobligatoire, définir la rente de partenaire plus étroitement que l'art. 20a LPP, par exemple en exigeant un ménage commun. Il n'a pas eu à trancher si un tel durcissement aurait nécessité un délai transitoire. Les intérêts moratoires correspondent ici, selon le règlement, au taux minimal LPP et courent dès le dépôt de l'action, par analogie avec l'art. 105 al. 1 CO. Pour les employeurs qui ont leur propre fondation de prévoyance en faveur du personnel, dont le conseil de fondation est paritaire, le cas montre un risque financier concret : la manière dont les modifications du règlement sont distribuées et documentées peut décider d'une rente des années plus tard. L'arrêt concerne un bénéficiaire de rente de vieillesse auquel la fondation affirmait avoir envoyé le règlement par la poste ; le tribunal ne s'est pas prononcé sur l'information des assurés actifs, qui se faisait selon la fondation « via internet »."
+    }
+   ],
+   "takeaways": [
+    "Si ton entreprise a sa propre fondation de prévoyance en faveur du personnel, clarifie avec le conseil de fondation comment les modifications du règlement sont envoyées et documentées (liste d'envoi, lettre d'accompagnement, accusé de réception en cas d'envoi électronique).",
+    "Lors de modifications importantes, par exemple des prestations pour survivants ou de la clause bénéficiaire, mets expressément en évidence les conditions modifiées ; selon la jurisprudence, un nouveau règlement sans indication claire peut ne pas suffire.",
+    "Lorsque des collaborateurs posent des questions sur la couverture de leur partenaire, invite-les à vérifier le règlement de prévoyance actuel et les formulaires de la caisse de pension, sans donner toi-même de conseil juridique.",
+    "Pense aux rentières et rentiers : ils doivent être informés des modifications du règlement au même titre que les assurés actifs, le plus souvent par la poste."
+   ],
+   "_src": "fba0c6ab434c"
   }
  },
  "termine": {
@@ -5440,6 +5471,13 @@
    "intro": "Peu avant le changement d'année, les règles pour 2027 sont fixées: pour le chômage partiel, la durée maximale est de 18 mois au lieu de 24 dès le 1er février, et les 26 cantons ont publié leurs barèmes de l'impôt à la source. Le Parlement a clos la session d'hiver avec les votations finales, le Conseil national a dit oui au paquet Suisse-UE, et le Conseil fédéral met l'allocation de prise en charge en consultation. Chez Swiss, une grève des pilotes est possible dès janvier. Le Tribunal fédéral confirme dans deux arrêts des exigences strictes pour l'enregistrement du temps de travail en cas de chômage partiel, et le jugement FIFA sur CHF 23 millions de bonus montre ce à quoi les comités de rémunération doivent veiller.",
    "_src": "6db2985d69f3",
    "aufhaenger": "Juste avant Noël, le Parlement a fait le ménage comme d'autres rangent leur bureau: douze dimanches d'ouverture refusés, la sixième semaine de vacances des apprentis coulée à une voix près et la taxe d'immigration biffée en pleine nuit. Les pilotes de Swiss menacent de faire grève dès janvier, preuve qu'au cockpit aussi, quelqu'un a noté la fin de la paix du travail dans l'agenda. Et la FIFA a appris qu'il est plus facile de distribuer 23 millions de bonus que de les récupérer. Pour toi, cela signifie surtout: recalculer le chômage partiel, charger les barèmes de l'impôt à la source, puis partir en fêtes l'esprit tranquille."
+  },
+  "2026-53": {
+   "label": "Semaine 53/2026",
+   "title": "Indemnités maladie, remboursement RHT et arrêt sur le salaire minimum",
+   "intro": "La dernière semaine de l'année a surtout été celle des tribunaux : dans trois arrêts, le Tribunal fédéral a précisé quand les indemnités journalières maladie prennent fin, quand l'expertise de l'assureur pèse plus lourd que le certificat médical et quand une propriétaire d'entreprise doit rembourser des indemnités. Un contrat à 30 % pour un travail à plein temps est nul, et le Tribunal administratif fédéral confirme des demandes de remboursement de plus de CHF 8,5 millions d'indemnités en cas de réduction de l'horaire de travail en raison d'heures de télétravail saisies de manière forfaitaire. Dès le 1er janvier 2027, il n'y aura en outre plus d'affectations de civilistes dans l'informatique, les RH et le marketing. Et deux nouveaux arrêts concernent la caisse de pension : en cas d'invalidité après un changement d'emploi et pour la rente de partenaire après une modification du règlement.",
+   "aufhaenger": "Pendant que la moitié de l'Helvétie oscillait entre biscuits de Noël et déclaration d'impôts, le Tribunal fédéral a visiblement fait des heures sup : trois arrêts sur les indemnités journalières maladie, un sur l'indemnité de repas, pour laquelle des montants mensuels forfaitaires ne suffisent pas, et un autre selon lequel un contrat à 30 % pour un plein temps est nul. Le Tribunal administratif fédéral a fourni la chute : des heures de télétravail saisies au forfait peuvent coûter des millions des années plus tard. Et qui espérait renforcer son service RH avec des civilistes en 2027 devra revoir ses plans. Pour toi, cela signifie : saisir les heures réellement travaillées, conserver les justificatifs et commencer l'année avec des soldes d'heures propres.",
+   "_src": "af466b2157d8"
   }
  }
 }
