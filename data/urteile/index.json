@@ -4,6 +4,19 @@
   "hinweis": "Automatisch erzeugt von scripts/urteile_feed.py. 'erfasst' = Tag, an dem das Urteil hier erstmals auftauchte.",
   "urteile": [
     {
+      "ref": "1C_168/2026",
+      "date": "2026-11-24",
+      "abteilung": "1C",
+      "sprache": "de",
+      "titel": "Bundesgericht I. Öffentlich-rechtliche Abteilung 24.11.2026 1C_168/2026",
+      "gegenstand": "Öffentliches Personalrecht; Auflösung des Arbeitsverhältnisses während der Probezeit",
+      "ergebnis": "1. Die Beschwerde wird abgewiesen, soweit darauf einzutreten ist. 2. Die Gerichtskosten von Fr. 3'000.-- werden der Beschwerdeführerin auferlegt. 3. Dieses Urteil wird den Parteien und dem Bundesstrafgericht, Beschwerdekammer, schriftlich mitgeteilt. Lausanne, 24. November 2026 Im Namen der I. öffen",
+      "volltext": "data/urteile/1C_168-2026.txt",
+      "quelle": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-168-2026_2026-11-24.html",
+      "bger_url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F24-11-2026-1C_168-2026",
+      "erfasst": "2026-12-29"
+    },
+    {
       "ref": "8C_760/2026",
       "date": "2026-11-16",
       "abteilung": "8C",
