@@ -40,6 +40,12 @@ def _rubric_head(title, color, soft):
     return f'<span style="display:inline-block;background:{soft};color:{color};font-family:{SANS};font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:999px;">{e(title)}</span>'
 
 
+def kurz(t, n=120):
+    """Vorschautext für das Postfach: höchstens n Zeichen, an einer Wortgrenze gekürzt."""
+    t = (t or "").strip()
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(",;:–-") + " …"
+
+
 def _shell(site_name, site_url, preheader, inner, footer_extra="", unsubscribe=True, footer_text="Die Beiträge fassen öffentlich zugängliche Quellen zusammen und ersetzen keine Rechtsberatung."):
     logo = f"{site_url}assets/og/logo.png"
     links = " &nbsp;·&nbsp; ".join(
@@ -218,14 +224,14 @@ def build_issue_html(issue, articles, cats, palette, order, site_name, site_url,
 {sections}
 <p style="margin:30px 0 0;text-align:center;">{_btn(site_url, 'Alle Beiträge auf HR Radar')}</p>
 {_support_box()}"""
-    return _shell(site_name, site_url, intro[:120], inner,
+    return _shell(site_name, site_url, kurz(intro), inner,
                   footer_extra=" Du erhältst nur die Rubriken, die du gewählt hast.")
 
 
 def _support_box():
     if not SUPPORT_URL:
         return ""
-    return f'<p style="margin:18px 0 0;text-align:center;font-size:13px;color:{MUTED};">HR Radar ist kostenlos und werbefrei. <a href="{SUPPORT_URL}" style="color:{CORAL};font-weight:800;text-decoration:none;">Einen Kaffee spendieren &#9749;</a></p>'
+    return f'<p style="margin:18px 0 0;text-align:center;font-size:13px;color:{MUTED};">HR Radar ist kostenlos und werbefrei. <a href="{SUPPORT_URL}" style="color:{CORAL};font-weight:800;text-decoration:none;"><span>Einen Kaffee spendieren</span> &#9749;</a></p>'
 
 
 def build_alert_html(a, cats, palette, site_name, site_url):
@@ -240,7 +246,7 @@ def build_alert_html(a, cats, palette, site_name, site_url):
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{SUN_SOFT};border-radius:20px;margin:0 0 24px;"><tr><td style="padding:18px 22px;">
 <div style="font-family:{SERIF};font-size:19px;font-weight:700;color:{CORAL};margin-bottom:8px;">{practice}</div><ul style="margin:0;padding-left:18px;">{takeaways}</ul></td></tr></table>
 <p style="margin:0;text-align:center;">{_btn(url, 'Ganzen Beitrag lesen', CORAL)}</p>"""
-    return _shell(site_name, site_url, a["teaser"][:120], inner, " Du erhältst Eilmeldungen, weil du diese Option gewählt hast.")
+    return _shell(site_name, site_url, kurz(a["teaser"]), inner, " Du erhältst Eilmeldungen, weil du diese Option gewählt hast.")
 
 
 def build_doi_html(site_name, site_url):
@@ -270,12 +276,12 @@ def write_outbox(root, data, articles, cats, palette, order, site_name, site_url
     for issue in data.get("newsletters", []):
         jobs.append(("ausgabe-" + issue["id"], issue["date"], lambda i=issue: {
             "type": "issue", "subject": f"HR Radar {i['label']}: {i.get('title') or {'de': 'Die wichtigsten HR-News', 'fr': 'L’essentiel de l’actualité RH', 'it': 'L’essenziale delle notizie HR', 'en': 'The key HR news'}.get(lang, 'Die wichtigsten HR-News')}",
-            "preheader": i.get("intro", "")[:120], "date": i["date"],
+            "preheader": kurz(i.get("intro", "")), "date": i["date"],
             "html": build_issue_html(i, articles, cats, palette, order, site_name, site_url, upcoming)}))
     for a in articles:
         if a.get("alert"):
             jobs.append(("eilmeldung-" + a["id"], a["published"], lambda x=a: {
-                "type": "alert", "subject": f"{ {'de': 'Eilmeldung HR Radar', 'fr': 'Flash HR Radar', 'it': 'Notizia flash HR Radar', 'en': 'HR Radar breaking news'}.get(lang, 'Eilmeldung HR Radar') }: {x['title']}", "preheader": x["teaser"][:120],
+                "type": "alert", "subject": f"{ {'de': 'Eilmeldung HR Radar', 'fr': 'Flash HR Radar', 'it': 'Notizia flash HR Radar', 'en': 'HR Radar breaking news'}.get(lang, 'Eilmeldung HR Radar') }: {x['title']}", "preheader": kurz(x["teaser"]),
                 "date": x["published"], "html": build_alert_html(x, cats, palette, site_name, site_url)}))
     sfx = "" if lang == "de" else "-" + lang
     for job_id, d, make in jobs:
