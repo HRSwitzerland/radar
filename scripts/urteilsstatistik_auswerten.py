@@ -237,7 +237,7 @@ def vorinstanz_datum(vi):
 
 
 def kosten(disp):
-    m = re.search(r"(?:Gerichtskosten|frais judiciaires|spese giudiziarie)[^.]{0,80}?(?:Fr\.|CHF)?\s*([\d'’ ]{3,9})\s*(?:\.--|\.–|fr\.|Fr\.|franchi|francs)?", disp, re.I)
+    m = re.search(r"(?:Gerichtskosten|Gerichtsgebühr|frais judiciaires|émolument judiciaire|spese giudiziarie|tassa di giustizia)[^.]{0,80}?(?:Fr\.|CHF)?\s*([\d'’ ]{3,9})\s*(?:\.--|\.–|fr\.|Fr\.|franchi|francs)?", disp, re.I)
     if not m:
         return None
     try:

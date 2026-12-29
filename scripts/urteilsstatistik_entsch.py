@@ -10,9 +10,9 @@ WORT = {"un": 1, "une": 1, "ein": 1, "einen": 1, "einem": 1, "uno": 1, "una": 1,
 NUM = r"(\d(?:[.,]\d{1,2})?|" + "|".join(sorted(WORT, key=len, reverse=True)).replace("'", "'") + r")"
 MON = re.compile(r"(?<![\w])" + NUM + r"(\s+et\s+demi|\s+e\s+mezzo)?\s*(?:mois(?:\s+(?:de|du)\s+(?:son\s+|leur\s+)?salaire)?|Monatsl[öo]hne?n?|Monatsgeh[äa]lt(?:er|ern)?|Monatssal[äa]r(?:e|en)?|mensilit[àa]|salari\s+mensili|mesi\s+di\s+salario)", re.I)
 KW = re.compile(r"336a|337c|art\.\s*5\s*(?:al\.|Abs\.|cpv\.)?\s*\d?\s*(?:LEg|GlG|LPar)|Entschädigung|indemnit|indennit|pénalité|Pönale|Strafzahlung", re.I)
-VERWEIS = re.compile(r"arrêts? \d|\barrêt [A-Z0-9]|sentenz|Urteile? \d|Urteil [0-9]|\bBGE\b|\bATF\b|casuistique|précédent|Kasuistik|jurisprudence|Rechtsprechung|giurisprudenza|témoin|Zeug(?:e|in)|testimon|plus d'un mois|mehr als (?:einen|ein) Monat|le plus souvent|in der Regel|d'ordinaire", re.I)
-GESETZ = re.compile(r"au maximum|überschreiten|nicht übersteig|ne peut (?:toutefois )?(?:pas )?(?:dépasser|excéder)|sans (?:toutefois )?(?:dépasser|excéder)|n'excéd|au plus\b|maximum (?:de|légal)|nicht übersteigen|höchstens|maximal|bis zu sechs|bis maximal|non può (?:superare|eccedere)|al massimo|fino a sei|pouvant atteindre|jusqu'à six|plafon", re.I)
-ANTRAG = re.compile(r"acte déposé|a assigné|ouvert action|saisi le Tribunal|a introduit|Klage (?:ein|erhob)|erhob .{0,40}Klage|reichte .{0,60}Klage|rivendicat|reclamat|chiest[oa]|convenuto in giudizio|petizione|Klagebegehren|Rechtsbegehren|Berufungsanträge|tendant|de l'avis de|revêtirait|ouvrirait|\bserait\b|wäre\b|würde|sarebbe|\\w+rebbe\\b|pourrait|könnte|potrebbe|conclu(?:ait|ant|t|ent|aient|sions)|réclam|requiert|requis|requérai|demandai|a demandé|demande que|demandant|prétend|soutient|fait valoir|estime|selon (?:elle|lui|la recourante|le recourant)|devrait|aurait dû|reproche|critique|sollicit|verlangt|beantragt|zuzusprechen|geltend|fordert|rügt|macht .{0,40} geltend|chiesto|chiede|domand|postul|pretend|sostiene|propos|offert|offr", re.I)
+VERWEIS = re.compile(r"fixera librement|peut (?:condamner|allouer|accorder)|le juge peut|kann (?:das Gericht |der Richter )?.{0,40}zusprechen|large pouvoir d.appréciation|pouvoir d.appréciation|Ermessen (?:des|der) |può (?:riconoscere|assegnare)|arrêts? \d|\barrêt [A-Z0-9]|sentenz|Urteile? \d|Urteil [0-9]|\bBGE\b|\bATF\b|casuistique|précédent|Kasuistik|jurisprudence|Rechtsprechung|giurisprudenza|témoin|Zeug(?:e|in)|testimon|plus d'un mois|mehr als (?:einen|ein) Monat|le plus souvent|in der Regel|d'ordinaire", re.I)
+GESETZ = re.compile(r"maximum correspondant|un maximum|Sont réservés|En cas de congé abusif au sens|doit faire opposition|au maximum|überschreiten|nicht übersteig|ne peut (?:toutefois )?(?:pas )?(?:dépasser|excéder)|sans (?:toutefois )?(?:dépasser|excéder)|n'excéd|au plus\b|maximum (?:de|légal)|nicht übersteigen|höchstens|maximal|bis zu sechs|bis maximal|non può (?:superare|eccedere)|al massimo|fino a sei|pouvant atteindre|jusqu'à six|plafon", re.I)
+ANTRAG = re.compile(r"^\s*(?:Paiement|Zahlung|Pagamento)\b|»|envisager|^\s*«|«\s*Condamner|\bCondamner [A-Z]|conclu\b|justifierait|rechtfertigen würde|giustificherebbe|acte déposé|a assigné|ouvert action|saisi le Tribunal|a introduit|Klage (?:ein|erhob)|erhob .{0,40}Klage|reichte .{0,60}Klage|rivendicat|reclamat|chiest[oa]|convenuto in giudizio|petizione|Klagebegehren|Rechtsbegehren|Berufungsanträge|tendant|de l'avis de|revêtirait|ouvrirait|\bserait\b|wäre\b|würde|sarebbe|\\w+rebbe\\b|pourrait|könnte|potrebbe|conclu(?:ait|ant|t|ent|aient|sions)|réclam|requiert|requis|requérai|demandai|a demandé|demande que|demandant|prétend|soutient|fait valoir|estime|selon (?:elle|lui|la recourante|le recourant)|devrait|aurait dû|reproche|critique|sollicit|verlangt|beantragt|zuzusprechen|geltend|fordert|rügt|macht .{0,40} geltend|chiesto|chiede|domand|postul|pretend|sostiene|propos|offert|offr", re.I)
 POS = re.compile(r"correspond|équival|représent|abouti|entsprechend|corrispondent|calcul|portant|allou|fix(?:é|e|ant|ait|er)|arrêt[ée]|confirm|accord|octroy|condamn|retenu|réduit|ramen|port[ée] (?:l'indemnité|à)|astreint|due?\b|justifi|approprié|équitable|zugesprochen|festgesetzt|festgelegt|bestätigt|verpflichtet|herabgesetzt|reduziert|angemessen|sprach|gewährt|bemessen|riconosc|fissat|concess|accordat|confermat|condannat|ridott|stabilit|attribuit", re.I)
 PERSON = re.compile(r"\b(?:par année|pro Dienstjahr|pro Jahr|per anno|concurrence|Konkurrenz|concorrenza|peine conventionnelle|Konventionalstrafe|pena convenzionale|Gesamtarbeitsvertrag|CCT|CCL|GAV|indemnité de départ|Abgangsentschädigung|severance|Ferien|vacances|vacanze|délai de congé|Kündigungsfrist|337c al\. 1|337c Abs\. 1|al\. 1 CO\)|art\. 49|Genugtuung|tort moral|torto morale)", re.I)
 
@@ -66,7 +66,7 @@ def kandidaten(text, fallback_art=None, kantonal=False):
     ss = saetze(text)
     n = len(ss)
     for i, s in enumerate(ss):
-        if len(s) > 900 or not KW.search(s):
+        if len(s) > (600 if kantonal else 900) or not KW.search(s):
             continue
         ms = list(MON.finditer(s))
         if not ms:
@@ -74,6 +74,8 @@ def kandidaten(text, fallback_art=None, kantonal=False):
         if VERWEIS.search(s):
             continue
         if PERSON.search(s) and not re.search(r"336a|337c al\. 3|337c Abs\. 3|LEg|GlG", s):
+            continue
+        if GESETZ.search(s) and not re.search(r"fix[ée]e?s? à|allou|arrêt[ée]|zugesprochen|festgesetzt|riconosciut|fissat|confirm|bestätigt", s, re.I):
             continue
         gesetz = bool(GESETZ.search(s)) and not re.search(r"soit le maximum|au maximum légal|fixée au maximum|d\.h\. das Maximum|also das Maximum|ossia il massimo", s, re.I)
         if i < grenze and not GERICHT_SUBJ.search(s):
@@ -90,6 +92,10 @@ def kandidaten(text, fallback_art=None, kantonal=False):
                 continue
             if gesetz and v == 6:
                 continue
+            if re.match(r"\s*(?:d['’]|de (?!salaire|son salaire)|du (?!salaire)|d'absence|di (?!salario))", s[m.end():m.end() + 25]) and not re.search(r"salaire|Monatsl|salari|mensilit|Monatsgeh", m.group(0), re.I):
+                continue  # «six mois d'absence», «deux mois de délai»: keine Monatslöhne
+            if re.match(r"\s*(?:brut|net|brutto|netto)?\s*(?:von|de|di|à|a)\s*(?:CHF|Fr\.|fr\.|francs)", s[m.end():m.end() + 25]):
+                continue  # «einem Monatslohn von Fr. …» ist ein Lohnbetrag, keine Anzahl
             # «un peu plus d'un mois» / «environ» -> Näherung
             vor = s[max(0, m.start() - 30):m.start()].lower()
             if re.search(r"un peu plus d|knapp über|etwas mehr als|poco più d", vor):

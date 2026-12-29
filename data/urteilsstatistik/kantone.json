@@ -1562,7 +1562,7 @@
 "bger_status": "bestaetigt",
 "entsch": {
 "art": "337c",
-"mt": 4,
+"mt": 1,
 "quelle": "auto"
 },
 "merkmale": {
@@ -4069,11 +4069,7 @@
 ],
 "bger": "4A_203/2007",
 "bger_status": "bestaetigt",
-"entsch": {
-"art": "336a",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 2.0,
 "lohn": 15757,
@@ -6954,7 +6950,7 @@
 "bger_status": "bestaetigt",
 "entsch": {
 "art": "336a",
-"mt": 2.0,
+"mt": 6,
 "quelle": "auto"
 },
 "merkmale": {
@@ -10747,11 +10743,7 @@
 ],
 "bger": "4A_167/2009",
 "bger_status": "bestaetigt",
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 4.0,
 "alter": 30,
@@ -12786,11 +12778,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 0.0,
 "jahr_kuendigung": 2008,
@@ -14257,11 +14245,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -16279,11 +16263,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 9.0,
 "jahr_kuendigung": 2009,
@@ -16501,11 +16481,7 @@
 ],
 "bger": "4A_635/2010",
 "bger_status": "bestaetigt",
-"entsch": {
-"art": "336a",
-"mt": 6.0,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 6638,
 "jahr_kuendigung": null,
@@ -17776,11 +17752,7 @@
 ],
 "bger": "4A_33/2011",
 "bger_status": "bestaetigt",
-"entsch": {
-"art": "336a",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -19174,11 +19146,7 @@
 ],
 "bger": "4A_173/2011",
 "bger_status": "bestaetigt",
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -19299,7 +19267,7 @@
 "bger_status": null,
 "entsch": {
 "art": "336a",
-"mt": 2,
+"mt": 1.5,
 "quelle": "auto"
 },
 "merkmale": {
@@ -20575,11 +20543,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -25117,11 +25081,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 3,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 2.0,
 "jahr_kuendigung": 2011,
@@ -32968,11 +32928,7 @@
 ],
 "bger": "4A_53/2015",
 "bger_status": "offen",
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -34976,11 +34932,7 @@
 ],
 "bger": "4A_288/2015",
 "bger_status": "bestaetigt",
-"entsch": {
-"art": "336a",
-"mt": 5,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 33139,
 "jahr_kuendigung": null,
@@ -36762,11 +36714,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 29.0,
 "alter": 29,
@@ -36828,11 +36776,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 5664,
 "jahr_kuendigung": null,
@@ -38182,11 +38126,7 @@
 ],
 "bger": "4A_107/2016",
 "bger_status": "bestaetigt",
-"entsch": {
-"art": "337c",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -38622,7 +38562,7 @@
 "bger_status": null,
 "entsch": {
 "art": "336a",
-"mt": 2,
+"mt": 3,
 "quelle": "auto"
 },
 "merkmale": {
@@ -39015,11 +38955,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 3,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 2.0,
 "alter": 46,
@@ -39515,11 +39451,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 1.0,
 "alter": 50,
@@ -41567,11 +41499,7 @@
 ],
 "bger": "4A_559/2016",
 "bger_status": "bestaetigt",
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -43226,11 +43154,7 @@
 ],
 "bger": "4A_72/2017",
 "bger_status": "offen",
-"entsch": {
-"art": "glg",
-"mt": 3,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -47264,11 +47188,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 4500,
 "jahr_kuendigung": null,
@@ -47767,11 +47687,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 6000,
 "jahr_kuendigung": null,
@@ -47886,11 +47802,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 2.0,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "alter": 30,
 "lohn": 8000,
@@ -49057,11 +48969,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 5.8,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 4800,
 "jahr_kuendigung": null,
@@ -49357,11 +49265,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 2.0,
 "lohn": 4200,
@@ -52992,11 +52896,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -54822,11 +54722,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 1.0,
 "lohn": 7000,
@@ -55655,11 +55551,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -56161,11 +56053,7 @@
 "themen": [],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 4,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -56802,11 +56690,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 0.0,
 "jahr_kuendigung": 2017,
@@ -56962,11 +56846,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 3500,
 "jahr_kuendigung": null,
@@ -57258,11 +57138,7 @@
 ],
 "bger": "4A_57/2020",
 "bger_status": "bestaetigt",
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 2.0,
 "jahr_kuendigung": 2015,
@@ -57885,11 +57761,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 6800,
 "jahr_kuendigung": null,
@@ -58168,11 +58040,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 3,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 2.0,
 "jahr_kuendigung": 2017,
@@ -58722,11 +58590,7 @@
 ],
 "bger": "4A_266/2020",
 "bger_status": "bestaetigt",
-"entsch": {
-"art": "336a",
-"mt": 4.5,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 2.0,
 "lohn": 6255,
@@ -61156,11 +61020,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 3,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 2.0,
 "alter": 61,
@@ -61437,11 +61297,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 4,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -69170,11 +69026,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 16.0,
 "jahr_kuendigung": 2019,
@@ -72971,11 +72823,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "glg",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -77443,11 +77291,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 8.0,
 "lohn": 4302,
@@ -77751,11 +77595,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -77846,11 +77686,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 3,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 0.0,
 "jahr_kuendigung": 2023,
@@ -80582,11 +80418,7 @@
 ],
 "bger": "4A_21/2025",
 "bger_status": "bestaetigt",
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 9.0,
 "lohn": 27204,
@@ -80643,11 +80475,7 @@
 ],
 "bger": "4A_21/2025",
 "bger_status": "bestaetigt",
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 4.0,
 "jahr_kuendigung": 2020,
@@ -80875,11 +80703,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 3,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 7.0,
 "jahr_kuendigung": 2018,
@@ -82676,11 +82500,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 4,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 5400,
 "jahr_kuendigung": null,
@@ -85053,11 +84873,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 2.1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 4700,
 "jahr_kuendigung": null,
@@ -86184,11 +86000,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 6.0,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 0.0,
 "lohn": 4380,

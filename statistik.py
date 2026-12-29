@@ -203,8 +203,8 @@ def build_page(B_, R, BG, K):
     j0, j1 = R["jahre"]
     ntot = f"{R['n_bger'] + R['n_kant']:,}".replace(",", "’")
     kpis = f"""<div class="us-kpis">
-  <div class="us-kpi"><b>{ntot}</b><span>Urteile ausgewertet</span><small>{R['n_bger']} vom Bundesgericht, {R['n_kant']} von kantonalen Gerichten</small></div>
-  <div class="us-kpi"><b>{fmt(p_s, 0)} %</b><span>der Beschwerden ans Bundesgericht erfolgreich</span><small>ganz oder teilweise, bei {n_s} Entscheiden in der Sache</small></div>
+  <div class="us-kpi"><b>{ntot}</b><span>Urteile ausgewertet</span><small>{chf(R['n_bger'])} vom Bundesgericht, {chf(R['n_kant'])} von kantonalen Gerichten</small></div>
+  <div class="us-kpi"><b>{fmt(p_s, 0)} %</b><span>der Beschwerden ans Bundesgericht erfolgreich</span><small>ganz oder teilweise, bei {chf(n_s)} Entscheiden in der Sache</small></div>
   <div class="us-kpi"><b>{fmt(median(e336))}</b><span>Monatslöhne bei missbräuchlicher Kündigung</span><small>Median der Entschädigung aus {len(e336)} Urteilen</small></div>
   <div class="us-kpi"><b>{fmt(median(e337))}</b><span>Monatslöhne bei ungerechtfertigter fristloser Kündigung</span><small>Median der Entschädigung aus {len(e337)} Urteilen</small></div>
   <div class="us-kpi"><b>{fmt(median(dauer), 0)}</b><span>Monate dauert das Verfahren vor Bundesgericht</span><small>Median; die Hälfte der Fälle zwischen {fmt(q(dauer, .25), 0)} und {fmt(q(dauer, .75), 0)} Monaten</small></div>
@@ -257,7 +257,7 @@ def build_page(B_, R, BG, K):
     csv_name = "urteilsstatistik-arbeitsrecht.csv"
     upd = B_.d_short(R["stand"]) if R.get("stand") else ""
     faq = [("Wie gross sind die Chancen einer Beschwerde ans Bundesgericht im Arbeitsrecht?",
-            f"Gering: Von {n_s} Beschwerden, über die das Bundesgericht seit {j0} in der Sache entschieden hat, waren {fmt(p_s, 0)} % ganz oder teilweise erfolgreich. Arbeitgebende hatten mit {fmt(ag[2], 0)} % etwas bessere Chancen als Arbeitnehmende mit {fmt(an[2], 0)} %. Das Bundesgericht prüft den Sachverhalt nur auf Willkür und greift beim Ermessen der kantonalen Gerichte (etwa bei der Höhe einer Entschädigung) nur zurückhaltend ein."),
+            f"Gering: Von {chf(n_s)} Beschwerden, über die das Bundesgericht seit {j0} in der Sache entschieden hat, waren {fmt(p_s, 0)} % ganz oder teilweise erfolgreich. Arbeitgebende hatten mit {fmt(ag[2], 0)} % etwas bessere Chancen als Arbeitnehmende mit {fmt(an[2], 0)} %. Das Bundesgericht prüft den Sachverhalt nur auf Willkür und greift beim Ermessen der kantonalen Gerichte (etwa bei der Höhe einer Entschädigung) nur zurückhaltend ein."),
            ("Wie hoch ist die Entschädigung bei missbräuchlicher Kündigung?",
             f"Das Gesetz erlaubt bis zu sechs Monatslöhne (Art. 336a OR). In den ausgewerteten Urteilen lag die Entschädigung im Median bei {fmt(median(e336))} Monatslöhnen, die mittlere Hälfte zwischen {fmt(q(e336, .25))} und {fmt(q(e336, .75))} Monatslöhnen. Massgebend sind vor allem die Schwere des Fehlverhaltens, die Dienstjahre, das Alter, die wirtschaftlichen Folgen für die gekündigte Person und ein allfälliges Mitverschulden."),
            ("Und bei einer ungerechtfertigten fristlosen Kündigung?",
@@ -281,7 +281,7 @@ def build_page(B_, R, BG, K):
 
 <h2 id="ausgang">Wie Beschwerden am Bundesgericht ausgehen</h2>
 <p>Das Bundesgericht ist die letzte Instanz. Es prüft nur Rechtsfragen und greift in die Beweiswürdigung und das Ermessen der Kantone nur ein, wenn diese offensichtlich falsch sind. Entsprechend selten hat eine Beschwerde Erfolg. {fmt(100 * oc.get("nicht_eingetreten", 0) / tot, 0)} % scheitern schon an formellen Hürden, etwa am Mindeststreitwert von CHF 15’000 oder an einer ungenügenden Begründung.</p>
-{bars(aus_rows, note=f"Anteil an {tot} arbeitsrechtlichen Urteilen des Bundesgerichts {j0} bis {j1}.")}
+{bars(aus_rows, note=f"Anteil an {chf(tot)} arbeitsrechtlichen Urteilen des Bundesgerichts {j0} bis {j1}.")}
 
 <h2 id="wer">Arbeitnehmende oder Arbeitgebende: Wer hat die besseren Chancen?</h2>
 <p>Insgesamt hatten Beschwerden von <b>Arbeitgebenden</b> in {fmt(ag[2], 0)} % der Fälle Erfolg (n = {ag[0]}), solche von <b>Arbeitnehmenden</b> in {fmt(an[2], 0)} % (n = {an[0]}). Die Unterschiede nach Thema:</p>
@@ -298,7 +298,7 @@ def build_page(B_, R, BG, K):
 <p>Was die Höhe bestimmt, hat das Bundesgericht immer wieder festgehalten: die Schwere des Fehlverhaltens der kündigenden Partei, die Art, wie gekündigt wurde, die Dauer des Arbeitsverhältnisses, das Alter und die Chancen auf dem Arbeitsmarkt, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden. Genau diese Merkmale kannst du im <a href="{up}rechner/entschaedigung.html">Entschädigungs-Schätzer</a> eingeben.</p>
 
 <h2 id="kantone">Kantonale Gerichte</h2>
-<p>Die meisten Arbeitsstreitigkeiten enden vor den kantonalen Gerichten. Ausgewertet sind {R['n_kant']} veröffentlichte Urteile der kantonalen Rechtsmittelinstanzen (Berufung und Beschwerde) zum privaten Arbeitsrecht. <b>Urteile, die das Bundesgericht später aufgehoben, geändert oder zurückgewiesen hat, sind nicht enthalten</b>; {R['kant_bestaetigt']} vom Bundesgericht bestätigte Urteile sind markiert. Ein Rechtsmittel hatte in {fmt(kp, 0)} % der Fälle ganz oder teilweise Erfolg{f" (Arbeitnehmende {fmt(kan[2], 0)} %, Arbeitgebende {fmt(kag[2], 0)} %)" if kan[0] >= 20 and kag[0] >= 20 else ""}.</p>
+<p>Die meisten Arbeitsstreitigkeiten enden vor den kantonalen Gerichten. Ausgewertet sind {chf(R['n_kant'])} veröffentlichte Urteile der kantonalen Rechtsmittelinstanzen (Berufung und Beschwerde) zum privaten Arbeitsrecht. <b>Urteile, die das Bundesgericht später aufgehoben, geändert oder zurückgewiesen hat, sind nicht enthalten</b>; {R['kant_bestaetigt']} vom Bundesgericht bestätigte Urteile sind markiert. Ein Rechtsmittel hatte in {fmt(kp, 0)} % der Fälle ganz oder teilweise Erfolg{f" (Arbeitnehmende {fmt(kan[2], 0)} %, Arbeitgebende {fmt(kag[2], 0)} %)" if kan[0] >= 20 and kag[0] >= 20 else ""}.</p>
 {table(["Gericht", "Urteile", "Rechtsmittel erfolgreich", "Entschädigung"], kant_rows)}
 <p class="us-note">Rechtsmittel erfolgreich: ganz oder teilweise gutgeheissene Berufungen und Beschwerden (ab 10 Entscheiden). Entschädigung: Median in Monatslöhnen bei missbräuchlicher oder fristloser Kündigung (ab 5 Urteilen).</p>
 <p class="us-note">Die Kantone veröffentlichen sehr unterschiedlich viele Entscheide: Genf und Waadt fast alle, andere nur ausgewählte. Die Zahlen zeigen deshalb nicht, wie oft in einem Kanton gestritten wird, und sind für kleine Kantone wenig aussagekräftig.</p>
