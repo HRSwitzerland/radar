@@ -272,6 +272,20 @@ def build_page(B_, R, BG, K):
     ent_html = ent_box("Missbräuchliche Kündigung (Art. 336a OR)", e336, h336) + ent_box("Ungerechtfertigte fristlose Kündigung (Art. 337c Abs. 3 OR)", e337, h337)
     ent_tab = details_table("Tabelle: Verteilung der Entschädigungen", ["Monatslöhne", "Missbräuchliche Kündigung", "Fristlose Kündigung"],
                             [(l, a, b) for l, a, b in zip(LABS, c336, c337)])
+    # Dienstjahre und Alter
+    ko = koeffizienten(R)
+    import math
+    def bucket(key, lo, hi, art):
+        v = [(x["mt"], gw(x["date"])) for x in E if x["art"] == art and x["mt"] > 0 and (x.get("m") or {}).get(key) is not None and lo <= x["m"][key] < hi]
+        return f"{fmt(median(v))} ({len(v)})" if len(v) >= 4 else "–"
+    dj_rows = [(lab, bucket("dienstjahre", lo, hi, "336a"), bucket("dienstjahre", lo, hi, "337c"))
+               for lab, lo, hi in (("unter 2 Jahre", 0, 2), ("2 bis 4 Jahre", 2, 5), ("5 bis 9 Jahre", 5, 10), ("10 bis 19 Jahre", 10, 20), ("20 Jahre und mehr", 20, 99))]
+    al_rows = [(lab, bucket("alter", lo, hi, "336a"), bucket("alter", lo, hi, "337c"))
+               for lab, lo, hi in (("unter 35 Jahre", 0, 35), ("35 bis 49 Jahre", 35, 50), ("50 bis 57 Jahre", 50, 58), ("58 Jahre und älter", 58, 99))]
+    plus20 = ko["dj"] * (math.log(21) - math.log(3))
+    dj_bsp = (f"20 statt 2 Jahre im Betrieb war, erhielt bei sonst gleichen Umständen rund {fmt(plus20)} Monatslöhne mehr. "
+              f"Das Alter wirkt zusätzlich, aber schwächer, weil ältere Personen meist auch mehr Dienstjahre haben: rund {fmt(ko['al'], 2)} Monatslöhne pro zehn Jahre über 45. "
+              f"Diese Werte rechnet der Entschädigungs-Schätzer in jede Schätzung ein.")
     # Kantone (BGer nach Vorinstanz)
     bk = [(f"{KANTON_NAME.get(k, k)}", fmt(v[2], 0) + " %", v[0]) for k, v in R["bger_kanton"] if v[0] >= 10]
     kant_rows = []
@@ -335,6 +349,12 @@ def build_page(B_, R, BG, K):
 {ent_tab}
 <p>Was die Höhe bestimmt, hat das Bundesgericht immer wieder festgehalten: die Schwere des Fehlverhaltens der kündigenden Partei, die Art, wie gekündigt wurde, die Dauer des Arbeitsverhältnisses, das Alter und die Chancen auf dem Arbeitsmarkt, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden. Genau diese Merkmale kannst du im <a href="{up}rechner/entschaedigung.html">Entschädigungs-Schätzer</a> eingeben.</p>
 
+<h2 id="dienstjahre">Was Dienstjahre und Alter ausmachen</h2>
+<p>Je länger jemand im Betrieb war und je älter die Person ist, desto höher fällt die Entschädigung aus. Das Bundesgericht nennt beides ausdrücklich als Kriterien, und die Urteile zeigen es deutlich: Wer {dj_bsp}</p>
+{table(["Dienstjahre", "Missbräuchliche Kündigung", "Fristlose Kündigung"], dj_rows)}
+{table(["Alter bei der Kündigung", "Missbräuchliche Kündigung", "Fristlose Kündigung"], al_rows)}
+<p class="us-note">Median der Entschädigung in Monatslöhnen (nach Aktualität gewichtet), in Klammern die Anzahl Urteile; «–» bei weniger als 4 Urteilen. Dienstjahre und Alter sind nicht in allen Urteilen erwähnt.</p>
+
 <h2 id="kantone">Kantonale Gerichte</h2>
 <p>Die meisten Arbeitsstreitigkeiten enden vor den kantonalen Gerichten. Ausgewertet sind {chf(R['n_kant'])} veröffentlichte Urteile der kantonalen Rechtsmittelinstanzen seit {R['kant_j0']} (Berufung und Beschwerde) zum privaten Arbeitsrecht. <b>Urteile, die das Bundesgericht später aufgehoben, geändert oder zurückgewiesen hat, sind nicht enthalten</b>; {R['kant_bestaetigt']} vom Bundesgericht bestätigte Urteile sind markiert. Ein Rechtsmittel hatte in {fmt(kp, 0)} % der Fälle ganz oder teilweise Erfolg{f" (Arbeitnehmende {fmt(kan[2], 0)} %, Arbeitgebende {fmt(kag[2], 0)} %)" if kan[0] >= 20 and kag[0] >= 20 else ""}.</p>
 {table(["Gericht", "Urteile", "Rechtsmittel erfolgreich", "Entschädigung"], kant_rows)}
@@ -356,6 +376,7 @@ def build_page(B_, R, BG, K):
 <p><b>Verfahrensrecht im Wandel:</b> Bis Ende 2006 galt das alte Bundesrechtspflegegesetz mit Berufung und staatsrechtlicher Beschwerde (Dossiers 4C und 4P), seit 2007 das Bundesgerichtsgesetz mit Beschwerde in Zivilsachen und subsidiärer Verfassungsbeschwerde (4A und 4D). Seit 2011 gilt zudem die eidgenössische Zivilprozessordnung statt der kantonalen Prozessordnungen. Die Regeln zur Entschädigung (Art. 336a und 337c OR) sind im ganzen Zeitraum gleich geblieben.</p>
 <p><b>Auswertung:</b> Ausgang, Thema, Rolle der Parteien, Dauer, Kosten und Entschädigung werden automatisch aus dem Urteilstext gelesen. Eine Stichprobe wurde von Hand geprüft; die Entschädigungen in Bundesgerichtsurteilen wurden einzeln kontrolliert. Einzelne Fehlzuordnungen sind trotzdem möglich.</p>
 <p><b>Gewichtung nach Aktualität:</b> Jedes Urteil erhält ein Gewicht, das sich alle zehn Jahre halbiert (Halbwertszeit 10 Jahre ab Datenstand). Erfolgsquoten, Mediane und Spannen sind gewichtet; Anzahlen und Verteilungsgrafiken zeigen die tatsächliche Zahl der Urteile. Rechtsprechung, Lohnniveau und Verfahrensrecht entwickeln sich weiter, und aktuelle Urteile sagen mehr über heutige Fälle.</p>
+<p><b>Dienstjahre und Alter:</b> Aus den Urteilen mit bekannten Dienstjahren beziehungsweise bekanntem Alter wird per gewichteter Regression geschätzt, wie stark beides die Entschädigung erhöht (Dienstjahre logarithmisch, Alter ab 45 Jahren). Weil Alter und Dienstjahre eng zusammenhängen, wird der Alterseffekt nur zur Hälfte angerechnet.</p>
 <p><b>Abgleich:</b> Kantonale Urteile werden über Kanton, Datum und Inhalt mit den Bundesgerichtsurteilen verknüpft. Hat das Bundesgericht eine Beschwerde gutgeheissen oder die Sache zurückgewiesen, fällt das kantonale Urteil aus der Statistik.</p>
 <p><b>Grenzen:</b> Ans Bundesgericht gelangen nur strittige Fälle mit genügendem Streitwert; die meisten Streitigkeiten enden mit einem Vergleich und erscheinen in keiner Statistik. Die Erfolgsquote am Bundesgericht sagt deshalb nichts über die Chancen vor der ersten Instanz. Die Statistik ersetzt keine Beratung im Einzelfall.</p>
 <p><b>Download:</b> <a href="{csv_name}" download>alle ausgewerteten Urteile als CSV</a> (Aktenzeichen, Datum, Gericht, Ausgang, Thema, Entschädigung). Stand: {upd}. Die Daten werden monatlich aktualisiert.</p>
@@ -403,6 +424,59 @@ GERICHTE_DE = {
 
 
 # ---------- Entschädigungs-Schätzer ----------
+def _alter_g(a):
+    return max(0, a - 45) / 10
+
+
+def _wls(rows):
+    """Gewichtete kleinste Quadrate ohne numpy: rows = (x-Liste, y, w). Gibt Koeffizienten und Standardfehler."""
+    k = len(rows[0][0])
+    A = [[0.0] * k for _ in range(k)]
+    bvec = [0.0] * k
+    for x, y, w in rows:
+        for i in range(k):
+            bvec[i] += w * x[i] * y
+            for j in range(k):
+                A[i][j] += w * x[i] * x[j]
+    # Inverse per Gauss-Jordan
+    M = [A[i][:] + [1.0 if i == j else 0.0 for j in range(k)] for i in range(k)]
+    for c in range(k):
+        piv = max(range(c, k), key=lambda r: abs(M[r][c]))
+        M[c], M[piv] = M[piv], M[c]
+        pv = M[c][c] or 1e-12
+        M[c] = [v / pv for v in M[c]]
+        for r in range(k):
+            if r != c:
+                f = M[r][c]
+                M[r] = [M[r][j] - f * M[c][j] for j in range(2 * k)]
+    inv = [row[k:] for row in M]
+    beta = [sum(inv[i][j] * bvec[j] for j in range(k)) for i in range(k)]
+    sw = sum(w for _, _, w in rows)
+    rss = sum(w * (y - sum(beta[i] * x[i] for i in range(k))) ** 2 for x, y, w in rows)
+    s2 = rss / max(1e-9, sw - k)
+    se = [(s2 * inv[i][i]) ** 0.5 for i in range(k)]
+    return beta, se
+
+
+def koeffizienten(R):
+    """Wie stark erhöhen Dienstjahre und Alter die Entschädigung? Aus den Urteilen geschätzt (336a und 337c gemeinsam)."""
+    import math
+    E = [x for x in R["entsch"] if x["art"] in ("336a", "337c") and x["mt"] > 0]
+    rd = [([1.0, 1.0 if x["art"] == "336a" else 0.0, math.log1p(x["m"]["dienstjahre"])], x["mt"], gw(x["date"]))
+          for x in E if (x.get("m") or {}).get("dienstjahre") is not None]
+    ra = [([1.0, 1.0 if x["art"] == "336a" else 0.0, _alter_g(x["m"]["alter"])], x["mt"], gw(x["date"]))
+          for x in E if (x.get("m") or {}).get("alter")]
+    out = {"dj": 0.45, "al": 0.15, "n_dj": len(rd), "n_al": len(ra), "se_dj": None, "se_al": None}
+    if len(rd) >= 30:
+        b, se = _wls(rd)
+        out["dj"], out["se_dj"] = max(0.0, min(0.8, b[2])), se[2]
+    if len(ra) >= 30:
+        b, se = _wls(ra)
+        # Alter und Dienstjahre hängen eng zusammen: nur die Hälfte des Alterseffekts zusätzlich anrechnen
+        out["al"], out["se_al"] = max(0.0, min(0.4, 0.5 * b[2])), se[2]
+    return out
+
+
 def rechner_daten(R, K):
     kid = {u["ref"]: u for u in K}
     out = []
@@ -424,6 +498,7 @@ RECHNER_JS = r"""
 (function(){var D=window.US_DATA||[];var f=document.getElementById('es-form');if(!f)return;
 var L={bis:'bis',ml:'Monatslöhne',ml1:'Monatslohn',oft:'Am häufigsten: rund',etwa:'etwa',spanne:'Spanne',max:'6 Monatslöhne (Maximum)',
 g1:'Grundlage:',g2:'Urteile mit bezifferter Entschädigung. Am stärksten zählen die rund',g3:'ähnlichsten: Je näher ein Urteil bei Dienstjahren, Alter und Umständen liegt und je neuer es ist, desto mehr Gewicht hat es.',
+angepasst:'Dienstjahre und Alter sind eingerechnet: Urteile mit weniger Dienstjahren oder jüngeren Personen als in deinem Fall werden hochgerechnet, solche mit mehr heruntergerechnet.',fuerdich:'auf deinen Fall umgerechnet:',
 s1:'sehr ähnlich',s2:'ähnlich',s3:'entfernt ähnlich',
 fk:{rache:'Rachekündigung',krankheit:'Krankheit',schwanger:'Schwangerschaft',gewerkschaft:'Gewerkschaft',persoenlichkeit:'Persönlichkeitsverletzung',verdacht:'Verdacht',anhoerung:'ohne Anhörung',mitverschulden:'Mitverschulden'},
 aehnlich:'Die ähnlichsten Urteile',dj:'Jahre im Betrieb',dj1:'Jahr im Betrieb',alt:'Jahre alt',wenig:'Zu wenig vergleichbare Urteile.',bger:'vom Bundesgericht bestätigt'};
@@ -452,20 +527,26 @@ function gewichte(sig){pool.forEach(function(c){c._w=Math.exp(-Math.pow(c._d/sig
 var sig=0.9,eff=gewichte(sig);
 while(eff<8&&sig<4){sig*=1.35;eff=gewichte(sig);}
 pool.sort(function(a,b){return b._w-a._w;});
-var arr=pool.filter(function(c){return c._w>1e-4;}).map(function(c){return {v:c.m,w:c._w};});
+var KO=window.US_KOEF||{dj:0.45,al:0.15};
+function ga(a){return Math.max(0,a-45)/10;}
+pool.forEach(function(c){var v=c.m;
+ if(dj!==null&&c.d!==null&&c.d!==undefined)v+=KO.dj*(Math.log(1+dj)-Math.log(1+c.d));
+ if(al!==null&&c.al)v+=KO.al*(ga(al)-ga(c.al));
+ c._v=Math.max(0.5,Math.min(6,Math.round(v*4)/4));});
+var arr=pool.filter(function(c){return c._w>1e-4;}).map(function(c){return {v:c._v,w:c._w};});
 if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
 var med=wq(arr,0.5),lo=wq(arr,0.25),hi=wq(arr,0.75);
 var pos=Math.max(0,Math.min(100,med/6*100)),pl=lo/6*100,ph=hi/6*100;
 var h='<div class="es-result"><p class="es-big">'+(lo===hi?fm(lo):fm(lo)+' '+L.bis+' '+fm(hi))+' <span>'+mlw(hi)+'</span></p>';
 h+='<p class="es-med">'+L.oft+' <b>'+fm(med)+' '+mlw(med)+'</b>'+(lohn?' ('+L.etwa+' <b>'+chf(med*lohn*fak13)+'</b>, '+L.spanne+' '+chf(lo*lohn*fak13)+' '+L.bis+' '+chf(hi*lohn*fak13)+')':'')+'</p>';
 h+='<div class="es-scale" aria-hidden="true"><span class="es-range" style="left:'+pl+'%;width:'+Math.max(2,ph-pl)+'%"></span><span class="es-dot" style="left:'+pos+'%"></span><span class="es-t0">0</span><span class="es-t6">'+L.max+'</span></div>';
-h+='<p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+'</p></div>';
+h+='<p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+'</p></div>';
 h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
 var wmax=pool.length?pool[0]._w:1;
 pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)info.push(fm(c.d)+' '+(c.d===1?L.dj1:L.dj));if(c.al)info.push(c.al+' '+L.alt);
  c._t.forEach(function(k){info.push('✓ '+(L.fk[k]||k));});if(c.b)info.push(L.bger);
  var q=c._w/wmax,lab=q>0.66?L.s1:(q>0.33?L.s2:L.s3),cls=q>0.66?'s1':(q>0.33?'s2':'s3');
- h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+'</span><span class="es-sim '+cls+'">'+lab+'</span>'+(info.length?'<small>'+info.join(' · ')+'</small>':'')+'</li>';});
+ h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+(Math.abs(c._v-c.m)>=0.25?' <small class="es-adj">('+L.fuerdich+' '+fm(c._v)+')</small>':'')+'</span><span class="es-sim '+cls+'">'+lab+'</span>'+(info.length?'<small>'+info.join(' · ')+'</small>':'')+'</li>';});
 h+='</ol>';
 out.innerHTML=h;out.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 f.addEventListener('submit',run);
@@ -476,6 +557,7 @@ f.addEventListener('submit',run);
 def build_rechner(B_, R, K):
     e, up = B_.e, "../"
     data = rechner_daten(R, K)
+    ko = koeffizienten(R)
     n = len(data)
     n336 = sum(1 for d in data if d["a"] == "336a")
     n337 = sum(1 for d in data if d["a"] == "337c")
@@ -507,7 +589,7 @@ def build_rechner(B_, R, K):
 <p class="refs-label">Rechtsgrundlagen</p><div class="refs"><span class="ref">Art. 336 OR</span><span class="ref">Art. 336a OR</span><span class="ref">Art. 336b OR</span><span class="ref">Art. 337c OR</span><span class="ref">Art. 5 GlG</span></div></div>
 <h2>So funktioniert der Schätzer</h2>
 <p>Das Gesetz erlaubt bei missbräuchlicher und bei ungerechtfertigter fristloser Kündigung eine Entschädigung von <b>höchstens sechs Monatslöhnen</b>. Innerhalb dieses Rahmens entscheidet das Gericht nach Ermessen. Massgebend sind gemäss Bundesgericht vor allem die Schwere des Fehlverhaltens, die Art der Kündigung, die Dauer des Arbeitsverhältnisses, das Alter, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden.</p>
-<p>Der Schätzer vergleicht deine Angaben mit allen ausgewerteten Urteilen, in denen eine Entschädigung beziffert ist. Je genauer ein Urteil zu deinem Fall passt, desto mehr Einfluss hat es: Verglichen werden Art der Kündigung, Dienstjahre, Alter und die angekreuzten Umstände; sehr ähnliche Urteile zählen ein Vielfaches von entfernt ähnlichen. Neuere Urteile zählen zudem stärker: Ein zehn Jahre altes Urteil hat halb so viel Gewicht wie ein aktuelles. Gezeigt wird die mittlere Hälfte der zugesprochenen Beträge. Kantonale Urteile, die das Bundesgericht später geändert hat, sind nicht enthalten. Die Merkmale der Urteile werden automatisch aus dem Text gelesen und können im Einzelfall unvollständig sein; prüfe die verlinkten Urteile selbst.</p>
+<p>Der Schätzer vergleicht deine Angaben mit allen ausgewerteten Urteilen, in denen eine Entschädigung beziffert ist. Je genauer ein Urteil zu deinem Fall passt, desto mehr Einfluss hat es: Verglichen werden Art der Kündigung, Dienstjahre, Alter und die angekreuzten Umstände; sehr ähnliche Urteile zählen ein Vielfaches von entfernt ähnlichen. Neuere Urteile zählen zudem stärker: Ein zehn Jahre altes Urteil hat halb so viel Gewicht wie ein aktuelles. Zusätzlich werden Dienstjahre und Alter eingerechnet: Wie stark sie die Entschädigung erhöhen, ist aus den Urteilen geschätzt; ein Urteil mit weniger Dienstjahren als in deinem Fall wird deshalb hochgerechnet, eines mit mehr heruntergerechnet. Gezeigt wird die mittlere Hälfte der zugesprochenen Beträge. Kantonale Urteile, die das Bundesgericht später geändert hat, sind nicht enthalten. Die Merkmale der Urteile werden automatisch aus dem Text gelesen und können im Einzelfall unvollständig sein; prüfe die verlinkten Urteile selbst.</p>
 <h2>Wichtig zu wissen</h2>
 <ul>
 <li><b>Frist:</b> Wer eine Entschädigung wegen missbräuchlicher Kündigung will, muss bis zum Ende der Kündigungsfrist schriftlich Einsprache erheben und innert 180 Tagen nach Ende des Arbeitsverhältnisses klagen (Art. 336b OR). Sonst ist der Anspruch verwirkt.</li>
@@ -518,7 +600,7 @@ def build_rechner(B_, R, K):
 <p>Alle Zahlen und die Methode findest du in der <a href="{up}urteile/statistik.html">Urteils-Statistik Arbeitsrecht</a>.</p>
 <h2>Weitere Rechner</h2><div class="tool-chips">{''.join(f'<a class="tool-chip" href="{kk}.html" style="{B_.cat_style(cc)}">{B_.ICONS[cc]}{e(tt)}</a>' for kk, tt, _, cc in B_.tools.RECHNER)}</div>
 </div>
-<script>window.US_JAHR={(R.get("stand") or "2026")[:4]};window.US_DATA={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>
+<script>window.US_KOEF={json.dumps({k: round(v, 3) for k, v in ko.items() if k in ("dj", "al")})};window.US_JAHR={(R.get("stand") or "2026")[:4]};window.US_DATA={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>
 <script>{RECHNER_JS}</script>"""
     ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Entschädigungs-Schätzer bei Kündigung", "applicationCategory": "BusinessApplication",
            "operatingSystem": "Web", "url": B_.SITE_URL + "rechner/entschaedigung.html", "inLanguage": "de-CH", "isAccessibleForFree": True,

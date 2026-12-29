@@ -1296,3 +1296,4 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 .es-sim { display: inline-block; margin-left: 8px; font-size: .72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; vertical-align: 1px; }
 .es-sim.s1 { background: #5a46d6; color: #fff; } .es-sim.s2 { background: rgba(90,70,214,.16); color: #4a38c0; } .es-sim.s3 { background: var(--us-track, #f1eef7); color: var(--muted); }
 :root[data-theme="dark"] .es-sim.s2 { color: #c9c0ff; }
+.es-adj { color: var(--muted); font-weight: 400; }

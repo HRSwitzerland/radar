@@ -118,7 +118,9 @@ def bestes(text, fallback_art=None, kantonal=False):
 
 # ---------- Fallmerkmale für den Entschädigungs-Schätzer ----------
 JAHR = r"((?:19[5-9]\d|20[0-2]\d))"
-START = re.compile(r"(?:engag[ée]+|embauch[ée]+|employ[ée]+|au service|angestellt|eingestellt|beschäftigt|tätig|in die Dienste|arbeitete|assunt[oa]|alle dipendenze|lavora(?:va|to))[^.]{0,90}?(?:depuis|dès|à partir|le|du|seit|ab|per|am|vom|im|dal|il|nel)\s[^.]{0,25}?" + JAHR, re.I)
+START = re.compile(r"(?:engag[ée]+|embauch[ée]+|angestellt|eingestellt|in die Dienste|entr[ée]+ (?:au|à son) service|a commencé (?:à travailler|son activité)|"
+                   r"(?:hat|ist) .{0,40}?(?:Stelle|Arbeit) angetreten|arbeitete (?:seit|ab)|assunt[oa]|alle (?:sue )?dipendenze (?:di .{0,40}?)?(?:dal|dall')|"
+                   r"travaill(?:e|ait) (?:depuis|dès)|lavora(?:va)? (?:dal|dall'))[^.]{0,90}?(?:depuis|dès|à partir|le|du|seit|ab|per|am|vom|im|dal|il|nel|l')\s[^.]{0,25}?" + JAHR, re.I)
 ENDE = re.compile(r"(?:licenci|résili|congé|kündig|Kündigung|entlass|licenzi|disdett)[^.]{0,120}?" + JAHR, re.I)
 ALTER = re.compile(r"(?:âgée? de|im Alter von|age de|di anni|all'età di|età di)\s*(\d{2})\s*(?:ans|Jahren|anni)|(\d{2})[- ]?jährig|(\d{2}) ans(?:,| au moment| lors)", re.I)
 GEB = re.compile(r"(?:née?|geboren|Jahrgang|nat[oa])\s[^.]{0,20}?" + JAHR, re.I)
@@ -164,6 +166,8 @@ def merkmale(text):
         m = GEB.search(kopf)
         if m and 16 <= e_j - int(m.group(1)) <= 70:
             out["alter"] = e_j - int(m.group(1))
+    if "alter" in out and out.get("dienstjahre") is not None and out["dienstjahre"] > out["alter"] - 14:
+        out.pop("dienstjahre")  # unplausibel (mehr Dienstjahre als möglich)
     m = LOHN.search(kopf)
     if m:
         v = int(re.sub(r"\D", "", m.group(1)))

@@ -262,8 +262,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 7.0,
-"jahr_kuendigung": 1993,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 6932,
@@ -671,8 +670,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 15.0,
-"jahr_kuendigung": 1992,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 9872,
@@ -744,8 +742,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 1994,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "persoenlichkeit"
@@ -836,8 +833,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 1995,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -1375,8 +1371,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 1991,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -1567,8 +1562,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 16.0,
-"jahr_kuendigung": 1992,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 15964,
@@ -2025,8 +2019,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 1996,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 8043,
@@ -2150,8 +2143,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 1997,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 4572,
@@ -2351,8 +2343,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 1996,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -2396,8 +2387,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 1997,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -2421,8 +2411,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 1997,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 11232,
@@ -3130,8 +3119,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 5.0,
-"jahr_kuendigung": 1997,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 12307,
@@ -3477,8 +3465,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 1997,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -3955,8 +3942,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 7.0,
-"jahr_kuendigung": 1998,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 21715,
@@ -4023,8 +4009,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 1995,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -4118,8 +4103,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 5.0,
-"jahr_kuendigung": 1997,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 10661,
@@ -4338,8 +4322,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 1997,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 14778,
@@ -4406,8 +4389,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 4.0,
-"jahr_kuendigung": 1997,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 9211,
@@ -4515,8 +4497,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 6.0,
-"jahr_kuendigung": 1998,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 7053,
@@ -4536,8 +4517,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 4.0,
-"jahr_kuendigung": 1996,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 17238,
@@ -4776,8 +4756,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 8.0,
-"jahr_kuendigung": 1992,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 13575,
@@ -5935,8 +5914,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 1995,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 8801,
@@ -6701,8 +6679,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 10.0,
-"jahr_kuendigung": 1997,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 10289,
@@ -7199,8 +7176,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 21.0,
-"jahr_kuendigung": 1998,
+"jahr_kuendigung": null,
 "faktoren": [
 "verdacht"
 ]
@@ -8033,8 +8009,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 7.0,
-"jahr_kuendigung": 1999,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -8101,8 +8076,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2000,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 8326,
@@ -8314,8 +8288,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 8.0,
-"jahr_kuendigung": 1998,
+"jahr_kuendigung": null,
 "faktoren": [
 "schwanger"
 ]
@@ -8445,8 +8418,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2000,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 6516,
@@ -8526,7 +8498,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 1.0,
 "jahr_kuendigung": 1994,
 "faktoren": []
 },
@@ -8731,9 +8703,9 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"alter": 26,
-"jahr_kuendigung": 2000,
+"dienstjahre": 1.0,
+"alter": 27,
+"jahr_kuendigung": 2001,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -8778,8 +8750,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2000,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 23208,
@@ -9196,8 +9167,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2001,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 5090,
@@ -9393,8 +9363,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2001,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -9886,8 +9855,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2001,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -10020,8 +9988,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2000,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 14780,
@@ -10170,8 +10137,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2001,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft",
 "anhoerung"
@@ -10350,8 +10316,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 1998,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 14157,
@@ -10418,7 +10383,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 1.0,
 "jahr_kuendigung": 2001,
 "faktoren": [
 "anhoerung"
@@ -10521,8 +10486,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 1999,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -10692,8 +10656,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2001,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -11611,8 +11574,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 10.0,
-"jahr_kuendigung": 2001,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 11133,
@@ -11772,8 +11734,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 12.0,
-"jahr_kuendigung": 2000,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 15923,
@@ -11849,8 +11810,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2001,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -11876,8 +11836,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2002,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 13191,
@@ -12360,7 +12319,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"jahr_kuendigung": null,
+"dienstjahre": 11.0,
+"jahr_kuendigung": 1998,
 "faktoren": []
 },
 "laenge": 38378,
@@ -12674,9 +12634,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"alter": 36,
-"jahr_kuendigung": 2002,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -13116,8 +13074,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -13323,7 +13280,6 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 23.0,
 "alter": 23,
 "lohn": 2350,
 "jahr_kuendigung": 2001,
@@ -13472,9 +13428,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"alter": 25,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 24817,
@@ -13658,8 +13612,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 34.0,
-"jahr_kuendigung": 1994,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 9028,
@@ -13799,8 +13752,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 18246,
@@ -14125,7 +14077,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 0.0,
 "jahr_kuendigung": 2001,
 "faktoren": [
 "anhoerung"
@@ -15015,8 +14967,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -15040,8 +14991,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 10.0,
-"jahr_kuendigung": 2002,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 7571,
@@ -15538,8 +15488,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -15754,7 +15703,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"jahr_kuendigung": null,
+"dienstjahre": 4.0,
+"jahr_kuendigung": 2002,
 "faktoren": [
 "schwanger",
 "persoenlichkeit"
@@ -15900,9 +15850,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 10000,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 13761,
@@ -15984,7 +15933,6 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 26.0,
 "alter": 26,
 "jahr_kuendigung": 2004,
 "faktoren": [
@@ -16031,9 +15979,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 6500,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit"
 ]
@@ -16367,8 +16314,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2002,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 17292,
@@ -16703,8 +16649,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 21138,
@@ -16878,8 +16823,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 6.0,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 11773,
@@ -17039,9 +16983,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
 "lohn": 4400,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -17108,8 +17051,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2004,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -17640,9 +17582,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 2000,
-"jahr_kuendigung": 2002,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 9516,
@@ -17787,8 +17728,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2002,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 29267,
@@ -17857,8 +17797,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": [
 "anhoerung"
 ]
@@ -17906,7 +17845,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 21.0,
+"dienstjahre": 0.0,
 "jahr_kuendigung": 2002,
 "faktoren": [
 "rache",
@@ -18057,7 +17996,6 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 30.0,
 "alter": 25,
 "jahr_kuendigung": 2003,
 "faktoren": []
@@ -18474,7 +18412,7 @@
 "merkmale": {
 "dienstjahre": 20.0,
 "lohn": 18163,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit",
 "verdacht",
@@ -18500,7 +18438,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 1.0,
 "jahr_kuendigung": 2003,
 "faktoren": []
 },
@@ -18646,8 +18584,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "anhoerung"
@@ -18851,9 +18788,9 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 2.0,
 "lohn": 4000,
-"jahr_kuendigung": 2004,
+"jahr_kuendigung": 2003,
 "faktoren": [
 "krankheit",
 "anhoerung"
@@ -19179,9 +19116,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4000,
-"jahr_kuendigung": 2001,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft",
 "persoenlichkeit"
@@ -19227,8 +19163,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -19930,8 +19865,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 1997,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -20316,9 +20250,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"alter": 46,
-"jahr_kuendigung": 2004,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -20398,9 +20330,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
 "lohn": 4200,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 12834,
@@ -20586,7 +20517,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
+"dienstjahre": 12.0,
 "alter": 64,
 "jahr_kuendigung": 2002,
 "faktoren": [
@@ -21388,8 +21319,9 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
+"dienstjahre": 3.0,
 "lohn": 7500,
-"jahr_kuendigung": null,
+"jahr_kuendigung": 2004,
 "faktoren": []
 },
 "laenge": 26898,
@@ -21617,8 +21549,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 5.0,
-"jahr_kuendigung": 2005,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "verdacht"
@@ -22041,8 +21972,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2005,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -22149,7 +22079,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 0.0,
 "alter": 20,
 "jahr_kuendigung": 2004,
 "faktoren": [
@@ -22373,7 +22303,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 1.0,
 "jahr_kuendigung": 2006,
 "faktoren": [
 "gewerkschaft"
@@ -22398,9 +22328,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 6.0,
 "lohn": 1700,
-"jahr_kuendigung": 2005,
+"jahr_kuendigung": null,
 "faktoren": [
 "anhoerung"
 ]
@@ -22744,8 +22673,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 16.0,
-"jahr_kuendigung": 2004,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 45227,
@@ -22949,9 +22877,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "alter": 56,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit"
 ]
@@ -23205,7 +23132,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 4.0,
+"dienstjahre": 14.0,
 "alter": 53,
 "jahr_kuendigung": 2005,
 "faktoren": [
@@ -23797,8 +23724,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2005,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -23868,8 +23794,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 21.0,
-"jahr_kuendigung": 2001,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 17696,
@@ -23891,8 +23816,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 6.0,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -23916,8 +23840,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 6.0,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -24037,9 +23960,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3920,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit"
 ]
@@ -24230,9 +24152,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3200,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": [
 "schwanger",
 "persoenlichkeit",
@@ -24256,8 +24177,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2004,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -24409,8 +24329,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 13886,
@@ -25485,8 +25404,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -25816,7 +25734,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 1.0,
 "lohn": 5000,
 "jahr_kuendigung": 2006,
 "faktoren": [
@@ -26055,8 +25973,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -26571,8 +26488,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2007,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -26665,8 +26581,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2005,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 25412,
@@ -27184,8 +27099,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 70041,
@@ -27440,8 +27354,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit"
 ]
@@ -27522,8 +27435,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -28100,8 +28012,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 34780,
@@ -28123,8 +28034,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 34625,
@@ -28146,9 +28056,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3900,
-"jahr_kuendigung": 2007,
+"jahr_kuendigung": null,
 "faktoren": [
 "schwanger",
 "anhoerung"
@@ -28269,7 +28178,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 5.0,
 "jahr_kuendigung": 2007,
 "faktoren": [
 "krankheit",
@@ -28618,9 +28527,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
 "lohn": 10000,
-"jahr_kuendigung": 2007,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache"
 ]
@@ -28650,8 +28558,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2007,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "persoenlichkeit"
@@ -28909,7 +28816,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 1.0,
 "jahr_kuendigung": 2007,
 "faktoren": [
 "krankheit",
@@ -29040,8 +28947,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2004,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "verdacht",
@@ -29133,7 +29039,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 1.0,
 "jahr_kuendigung": 2007,
 "faktoren": [
 "gewerkschaft"
@@ -29472,9 +29378,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 19.0,
 "lohn": 4240,
-"jahr_kuendigung": 2007,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache"
 ]
@@ -29499,9 +29404,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 18.0,
 "lohn": 5350,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache"
 ]
@@ -29560,7 +29464,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 5.0,
 "lohn": 4925,
 "jahr_kuendigung": 2007,
 "faktoren": [
@@ -29638,7 +29542,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
+"dienstjahre": 2.0,
 "jahr_kuendigung": 2005,
 "faktoren": []
 },
@@ -30305,8 +30209,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2007,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "mitverschulden"
@@ -30537,7 +30440,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 12.0,
+"dienstjahre": 0.0,
 "jahr_kuendigung": 2008,
 "faktoren": []
 },
@@ -30826,9 +30729,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
 "lohn": 12000,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
@@ -30854,9 +30756,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
 "lohn": 12000,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
@@ -30908,7 +30809,6 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 21.0,
 "alter": 21,
 "jahr_kuendigung": 2008,
 "faktoren": [
@@ -32017,8 +31917,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -32336,9 +32235,9 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
+"dienstjahre": 10.0,
 "alter": 64,
-"jahr_kuendigung": 2003,
+"jahr_kuendigung": 2000,
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
@@ -32364,9 +32263,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 8000,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -32497,9 +32395,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3650,
-"jahr_kuendigung": 2007,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -32576,8 +32473,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2005,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -32651,8 +32547,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "mitverschulden",
@@ -32913,9 +32808,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4050,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -33131,8 +33025,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 8.0,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -33665,9 +33558,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3300,
-"jahr_kuendigung": 2007,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -33691,8 +33583,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger"
@@ -33839,8 +33730,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
-"jahr_kuendigung": 2010,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 4038,
@@ -34051,9 +33941,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
 "lohn": 3264,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -34204,9 +34093,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
 "alter": 62,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit"
 ]
@@ -34336,9 +34224,10 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
+"dienstjahre": 4.0,
 "alter": 40,
 "lohn": 8400,
-"jahr_kuendigung": null,
+"jahr_kuendigung": 2007,
 "faktoren": [
 "rache",
 "krankheit",
@@ -34528,9 +34417,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 3400,
-"jahr_kuendigung": 2009,
+"jahr_kuendigung": null,
 "faktoren": [
 "schwanger"
 ]
@@ -34555,9 +34443,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 2012,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -34748,7 +34635,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 4.0,
+"dienstjahre": 5.0,
 "jahr_kuendigung": 2008,
 "faktoren": [
 "gewerkschaft"
@@ -35047,8 +34934,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 9.0,
-"jahr_kuendigung": 2009,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 25028,
@@ -35118,8 +35004,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2009,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit"
@@ -35144,8 +35029,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 10.0,
-"jahr_kuendigung": 2009,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -35366,8 +35250,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2005,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -36266,8 +36149,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -36759,8 +36641,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2009,
+"jahr_kuendigung": null,
 "faktoren": [
 "verdacht",
 "anhoerung"
@@ -36786,8 +36667,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2009,
+"jahr_kuendigung": null,
 "faktoren": [
 "verdacht",
 "anhoerung"
@@ -36891,8 +36771,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2009,
+"jahr_kuendigung": null,
 "faktoren": [
 "verdacht",
 "anhoerung"
@@ -37071,9 +36950,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"alter": 42,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -37649,8 +37526,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2009,
+"jahr_kuendigung": null,
 "faktoren": [
 "verdacht"
 ]
@@ -37973,9 +37849,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 4750,
-"jahr_kuendigung": 2010,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -38327,9 +38202,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
 "lohn": 4900,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -38553,9 +38427,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 6200,
-"jahr_kuendigung": 2010,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -38588,10 +38461,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
-"alter": 38,
 "lohn": 4000,
-"jahr_kuendigung": 1998,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -39068,7 +38939,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 2.0,
+"dienstjahre": 0.0,
 "lohn": 7000,
 "jahr_kuendigung": 2009,
 "faktoren": [
@@ -39302,8 +39173,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": [
 "anhoerung"
 ]
@@ -39456,8 +39326,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "schwanger",
 "gewerkschaft",
@@ -39673,8 +39542,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2009,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -39959,8 +39827,9 @@
 "quelle": "auto"
 },
 "merkmale": {
+"dienstjahre": 2.0,
 "lohn": 3000,
-"jahr_kuendigung": null,
+"jahr_kuendigung": 2010,
 "faktoren": [
 "krankheit",
 "mitverschulden",
@@ -40640,8 +40509,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 8.0,
-"jahr_kuendigung": 2007,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -40667,7 +40535,7 @@
 "entsch": null,
 "merkmale": {
 "dienstjahre": 7.0,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -40758,8 +40626,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2009,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 31901,
@@ -40939,8 +40806,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2010,
+"jahr_kuendigung": null,
 "faktoren": [
 "verdacht"
 ]
@@ -41058,8 +40924,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
-"jahr_kuendigung": 2009,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 23459,
@@ -41240,9 +41105,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 5500,
-"jahr_kuendigung": 2010,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -41311,8 +41175,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 10492,
@@ -42044,9 +41907,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 44.0,
 "lohn": 3000,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -43782,8 +43644,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2010,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -44128,9 +43989,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4600,
-"jahr_kuendigung": 2011,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 23506,
@@ -44511,8 +44371,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 29969,
@@ -45486,7 +45345,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"jahr_kuendigung": null,
+"dienstjahre": 2.0,
+"jahr_kuendigung": 2011,
 "faktoren": []
 },
 "laenge": 17933,
@@ -45644,8 +45504,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2011,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 21268,
@@ -46030,8 +45889,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -46368,7 +46226,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"jahr_kuendigung": null,
+"dienstjahre": 0.0,
+"jahr_kuendigung": 2011,
 "faktoren": []
 },
 "laenge": 16732,
@@ -46436,7 +46295,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
+"dienstjahre": 1.0,
 "jahr_kuendigung": 2011,
 "faktoren": []
 },
@@ -47947,7 +47806,6 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 36.0,
 "alter": 36,
 "lohn": 4000,
 "jahr_kuendigung": 2011,
@@ -48508,8 +48366,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "verdacht"
@@ -48535,9 +48392,9 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 13.0,
 "lohn": 5200,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": 2011,
 "faktoren": [
 "rache",
 "gewerkschaft"
@@ -48605,7 +48462,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 7.0,
+"dienstjahre": 8.0,
 "lohn": 1500,
 "jahr_kuendigung": 2010,
 "faktoren": []
@@ -48845,7 +48702,7 @@
 "merkmale": {
 "dienstjahre": 0.0,
 "lohn": 2535,
-"jahr_kuendigung": 2011,
+"jahr_kuendigung": 2012,
 "faktoren": [
 "gewerkschaft",
 "anhoerung"
@@ -49361,9 +49218,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 6000,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit",
 "mitverschulden",
@@ -49410,7 +49266,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
+"dienstjahre": 0.0,
 "lohn": 4550,
 "jahr_kuendigung": 2011,
 "faktoren": [
@@ -49557,10 +49413,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"alter": 39,
 "lohn": 5500,
-"jahr_kuendigung": 2011,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -49724,7 +49578,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"jahr_kuendigung": null,
+"dienstjahre": 0.0,
+"jahr_kuendigung": 2012,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -49919,9 +49774,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 6732,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 24243,
@@ -50441,8 +50295,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -50464,8 +50317,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -50529,8 +50381,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit",
 "mitverschulden",
@@ -50709,8 +50560,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "anhoerung"
@@ -50865,8 +50715,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 25.0,
-"jahr_kuendigung": 2006,
+"jahr_kuendigung": null,
 "faktoren": [
 "verdacht"
 ]
@@ -50985,8 +50834,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2008,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
@@ -51011,8 +50859,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2011,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 19928,
@@ -51063,9 +50910,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 4000,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit",
 "anhoerung"
@@ -51118,9 +50964,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "alter": 19,
-"jahr_kuendigung": 2009,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger",
@@ -51252,7 +51097,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"jahr_kuendigung": null,
+"dienstjahre": 4.0,
+"jahr_kuendigung": 2012,
 "faktoren": []
 },
 "laenge": 18767,
@@ -51346,8 +51192,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2011,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "mitverschulden",
@@ -51737,9 +51582,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3661,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -52199,9 +52043,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3901,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -52358,8 +52201,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "anhoerung"
 ]
@@ -52727,8 +52569,9 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
+"dienstjahre": 10.0,
 "lohn": 4134,
-"jahr_kuendigung": null,
+"jahr_kuendigung": 2012,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -52778,8 +52621,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2011,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft",
 "anhoerung"
@@ -52870,9 +52712,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4720,
-"jahr_kuendigung": 2011,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger"
@@ -53007,8 +52848,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 15.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 26761,
@@ -53221,8 +53061,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -53269,9 +53108,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 5800,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit"
 ]
@@ -53359,8 +53197,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -53531,8 +53368,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2011,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -54343,9 +54179,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"alter": 32,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -54598,8 +54432,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 14182,
@@ -54777,8 +54610,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -54912,9 +54744,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3800,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": [
 "schwanger",
 "gewerkschaft"
@@ -55393,8 +55224,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 15278,
@@ -55498,7 +55328,6 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 29.0,
 "alter": 29,
 "lohn": 3349,
 "jahr_kuendigung": 2013,
@@ -55794,8 +55623,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -55933,7 +55761,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
+"dienstjahre": 0.0,
 "jahr_kuendigung": 2012,
 "faktoren": [
 "persoenlichkeit"
@@ -55980,9 +55808,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 1650,
-"jahr_kuendigung": 2014,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 34466,
@@ -56046,8 +55873,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2014,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -56072,8 +55898,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -56261,8 +56086,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -56856,9 +56680,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 4872,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -56992,9 +56815,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 5447,
-"jahr_kuendigung": 2011,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -57021,9 +56843,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 1600,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -57070,8 +56891,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -57713,9 +57533,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 4000,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 22570,
@@ -57739,7 +57558,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
+"dienstjahre": 1.0,
 "alter": 46,
 "jahr_kuendigung": 2012,
 "faktoren": [
@@ -57903,8 +57722,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2010,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -58085,8 +57903,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -58235,10 +58052,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"alter": 50,
 "lohn": 10000,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "persoenlichkeit",
@@ -58317,9 +58132,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 22.0,
 "lohn": 12330,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
@@ -58418,9 +58232,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 2.0,
 "alter": 70,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger",
@@ -58447,9 +58260,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3400,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 26416,
@@ -58600,8 +58412,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2010,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -58745,8 +58556,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache"
 ]
@@ -58855,9 +58665,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3400,
-"jahr_kuendigung": 2009,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -59087,9 +58896,9 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
+"dienstjahre": 1.0,
 "alter": 25,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": 2011,
 "faktoren": [
 "rache",
 "krankheit",
@@ -59230,8 +59039,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 6.0,
-"jahr_kuendigung": 2014,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 26119,
@@ -59353,8 +59161,9 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
+"dienstjahre": 12.0,
 "lohn": 10000,
-"jahr_kuendigung": null,
+"jahr_kuendigung": 2014,
 "faktoren": [
 "anhoerung"
 ]
@@ -59666,9 +59475,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
 "lohn": 1700,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -59953,8 +59761,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2014,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 32739,
@@ -59976,8 +59783,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2014,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 33034,
@@ -60621,8 +60427,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 17998,
@@ -60642,8 +60447,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 17998,
@@ -60723,9 +60527,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 8073,
-"jahr_kuendigung": 2010,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -60750,9 +60553,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 2095,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -61090,8 +60892,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 33.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -61178,9 +60979,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 6000,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -61599,7 +61399,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 25.0,
 "alter": 60,
 "lohn": 4600,
 "jahr_kuendigung": 2013,
@@ -61652,8 +61452,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2014,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -62008,9 +61807,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 2900,
-"jahr_kuendigung": 2014,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -62263,7 +62061,7 @@
 "entsch": null,
 "merkmale": {
 "dienstjahre": 25.0,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -62446,7 +62244,7 @@
 },
 "merkmale": {
 "dienstjahre": 14.0,
-"jahr_kuendigung": 2011,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache"
 ]
@@ -62750,9 +62548,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 2600,
-"jahr_kuendigung": 2010,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -63129,9 +62926,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"alter": 49,
-"jahr_kuendigung": 2014,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -63352,8 +63147,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit",
 "verdacht"
@@ -63421,8 +63215,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -64147,7 +63940,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 8.0,
 "jahr_kuendigung": 2017,
 "faktoren": []
 },
@@ -64225,9 +64018,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3700,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -65199,9 +64991,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4944,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "persoenlichkeit"
@@ -65327,9 +65118,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4200,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -65427,9 +65217,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 5500,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -65477,8 +65266,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 18.0,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 28846,
@@ -65501,10 +65289,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 15.0,
-"alter": 41,
 "lohn": 4000,
-"jahr_kuendigung": 2014,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit"
@@ -65756,9 +65542,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 15.0,
 "lohn": 12310,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -66258,8 +66043,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -66665,8 +66449,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -66908,9 +66691,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 2500,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 24327,
@@ -67484,9 +67266,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4000,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -68049,7 +67830,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
+"dienstjahre": 3.0,
 "lohn": 4200,
 "jahr_kuendigung": 2016,
 "faktoren": [
@@ -68124,8 +67905,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 4.0,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -68246,10 +68026,9 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
 "alter": 16,
 "lohn": 5639,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger",
@@ -68370,8 +68149,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 16.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 70889,
@@ -68394,9 +68172,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 1914,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 72184,
@@ -68621,8 +68398,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "schwanger",
 "gewerkschaft"
@@ -68872,9 +68648,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
 "alter": 62,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger",
@@ -69166,9 +68941,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 4.0,
 "lohn": 13300,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -70097,8 +69871,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -70391,9 +70164,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 5000,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "verdacht"
@@ -70423,9 +70195,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 5000,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -70559,7 +70330,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 3.0,
+"dienstjahre": 1.0,
 "jahr_kuendigung": 2015,
 "faktoren": []
 },
@@ -70810,8 +70581,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -71017,8 +70787,9 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
+"dienstjahre": 2.0,
 "lohn": 2000,
-"jahr_kuendigung": null,
+"jahr_kuendigung": 2015,
 "faktoren": []
 },
 "laenge": 31724,
@@ -71138,7 +70909,6 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 17.0,
 "alter": 18,
 "lohn": 6000,
 "jahr_kuendigung": 2015,
@@ -71345,9 +71115,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3818,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "anhoerung"
@@ -71375,7 +71144,9 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"jahr_kuendigung": null,
+"dienstjahre": 15.0,
+"alter": 60,
+"jahr_kuendigung": 2016,
 "faktoren": [
 "krankheit"
 ]
@@ -71472,9 +71243,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3700,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 23710,
@@ -71729,9 +71499,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 5800,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -71776,8 +71545,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 7.0,
-"jahr_kuendigung": 2013,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit",
 "verdacht"
@@ -72084,9 +71852,9 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"alter": 41,
-"jahr_kuendigung": 2012,
+"dienstjahre": 0.0,
+"alter": 35,
+"jahr_kuendigung": 2006,
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
@@ -72328,9 +72096,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
 "lohn": 3200,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -72352,8 +72119,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 6772,
@@ -72478,9 +72244,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 4320,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft",
 "persoenlichkeit"
@@ -72835,7 +72600,9 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"jahr_kuendigung": null,
+"dienstjahre": 2.0,
+"alter": 48,
+"jahr_kuendigung": 2015,
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
@@ -72886,8 +72653,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -73056,7 +72822,6 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 17.0,
 "alter": 17,
 "lohn": 4000,
 "jahr_kuendigung": 2016,
@@ -73122,7 +72887,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 2.0,
+"dienstjahre": 0.0,
 "alter": 32,
 "lohn": 1650,
 "jahr_kuendigung": 2016,
@@ -73151,8 +72916,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 5.0,
-"jahr_kuendigung": 2014,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 46051,
@@ -73266,7 +73030,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 1.0,
 "jahr_kuendigung": 2015,
 "faktoren": [
 "rache",
@@ -73668,8 +73432,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -73925,9 +73688,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 8300,
-"jahr_kuendigung": 2014,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "mitverschulden",
@@ -73995,8 +73757,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 7949,
@@ -74399,8 +74160,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -74424,9 +74184,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 38000,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 48782,
@@ -74625,9 +74384,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3800,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -75229,9 +74987,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3650,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -75474,8 +75231,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "gewerkschaft",
@@ -75500,8 +75256,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger"
@@ -75524,8 +75279,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 5.0,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "verdacht"
 ]
@@ -75573,9 +75327,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4500,
-"jahr_kuendigung": 2010,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit"
@@ -75699,9 +75452,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4279,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -75828,10 +75580,9 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 5.0,
 "alter": 20,
 "lohn": 4189,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -75971,9 +75722,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 6292,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 70961,
@@ -76596,9 +76346,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 5.0,
 "lohn": 3179,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -76743,9 +76492,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3439,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "mitverschulden"
@@ -76907,9 +76655,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
 "lohn": 3383,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -76937,10 +76684,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
-"alter": 55,
 "lohn": 4050,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -76967,9 +76712,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 18.0,
 "lohn": 2015,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -77127,9 +76871,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
 "lohn": 6000,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "verdacht"
 ]
@@ -77175,8 +76918,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 8.0,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 62838,
@@ -77548,8 +77290,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 41722,
@@ -77803,8 +77544,7 @@
 "entsch": null,
 "merkmale": {
 "dienstjahre": 10.0,
-"alter": 55,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "gewerkschaft",
@@ -77927,8 +77667,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger",
@@ -77977,8 +77716,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2014,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 12313,
@@ -78585,8 +78323,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 9.0,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 12363,
@@ -78628,8 +78365,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "verdacht"
 ]
@@ -78891,8 +78627,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -79552,9 +79287,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
 "lohn": 9000,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger",
@@ -79834,7 +79568,7 @@
 "dienstjahre": 28.0,
 "alter": 55,
 "lohn": 4675,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -80202,7 +79936,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
+"dienstjahre": 0.0,
 "jahr_kuendigung": 2018,
 "faktoren": [
 "rache",
@@ -80230,9 +79964,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 8000,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -80300,8 +80033,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 38760,
@@ -80417,9 +80149,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
 "lohn": 7125,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache"
 ]
@@ -80445,7 +80176,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 8.0,
+"dienstjahre": 1.0,
 "alter": 48,
 "jahr_kuendigung": 2016,
 "faktoren": [
@@ -80492,8 +80223,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 18943,
@@ -81549,8 +81279,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 30.0,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger"
@@ -81576,8 +81305,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 4.0,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "anhoerung"
@@ -81818,9 +81546,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 8700,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 36962,
@@ -82118,8 +81845,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 38891,
@@ -82141,9 +81867,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 6500,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 29657,
@@ -82271,9 +81996,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4400,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -82517,8 +82241,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2020,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -82546,9 +82269,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 5500,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "anhoerung"
 ]
@@ -82593,9 +82315,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 1874,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 21222,
@@ -82637,9 +82358,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 7200,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "anhoerung"
 ]
@@ -83071,8 +82791,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -83219,8 +82938,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -83307,9 +83025,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 11.0,
 "lohn": 5769,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger"
@@ -83874,8 +83591,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": [
 "verdacht"
 ]
@@ -83996,9 +83712,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 13.0,
 "lohn": 2020,
-"jahr_kuendigung": 2020,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -84178,9 +83893,9 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 0.0,
 "lohn": 3200,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": 2017,
 "faktoren": [
 "krankheit",
 "schwanger"
@@ -84228,8 +83943,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 18.0,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
@@ -84255,9 +83969,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 4000,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -84445,8 +84158,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "anhoerung"
@@ -84493,8 +84205,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -84546,8 +84257,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 21787,
@@ -85253,9 +84963,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3487,
-"jahr_kuendigung": 2020,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -85298,7 +85007,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"jahr_kuendigung": null,
+"dienstjahre": 19.0,
+"jahr_kuendigung": 2020,
 "faktoren": [
 "persoenlichkeit",
 "verdacht"
@@ -85387,7 +85097,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 1.0,
 "lohn": 3493,
 "jahr_kuendigung": 2020,
 "faktoren": [
@@ -85411,9 +85121,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3384,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "anhoerung"
@@ -85460,8 +85169,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 5.0,
-"jahr_kuendigung": 2012,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 21888,
@@ -85565,9 +85273,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 5.0,
 "alter": 63,
-"jahr_kuendigung": 2005,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -85589,7 +85296,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 4.0,
+"dienstjahre": 1.0,
 "alter": 64,
 "jahr_kuendigung": 2018,
 "faktoren": [
@@ -85798,7 +85505,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 7.0,
+"dienstjahre": 5.0,
 "jahr_kuendigung": 2021,
 "faktoren": []
 },
@@ -85843,8 +85550,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -86287,9 +85993,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 2700,
-"jahr_kuendigung": 2015,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -86836,7 +86541,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"jahr_kuendigung": null,
+"dienstjahre": 6.0,
+"jahr_kuendigung": 2018,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -86994,7 +86700,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 1.0,
 "lohn": 10900,
 "jahr_kuendigung": 2019,
 "faktoren": [
@@ -87045,8 +86751,9 @@
 "bger_status": "offen",
 "entsch": null,
 "merkmale": {
+"dienstjahre": 0.0,
 "lohn": 5385,
-"jahr_kuendigung": null,
+"jahr_kuendigung": 2020,
 "faktoren": [
 "rache",
 "krankheit",
@@ -87099,8 +86806,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -87125,8 +86831,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -87151,8 +86856,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -87178,7 +86882,7 @@
 "entsch": null,
 "merkmale": {
 "dienstjahre": 0.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": 2021,
 "faktoren": [
 "gewerkschaft",
 "anhoerung"
@@ -87204,8 +86908,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -87362,7 +87065,7 @@
 "dienstjahre": 1.0,
 "alter": 20,
 "lohn": 4000,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": 2014,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -87480,8 +87183,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 13946,
@@ -87534,7 +87236,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 14.0,
+"dienstjahre": 3.0,
 "jahr_kuendigung": 2017,
 "faktoren": [
 "krankheit",
@@ -87558,8 +87260,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 20807,
@@ -87810,8 +87511,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 16.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit"
 ]
@@ -87923,7 +87623,7 @@
 "dienstjahre": 39.0,
 "alter": 62,
 "lohn": 40000,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": 2013,
 "faktoren": [
 "krankheit",
 "mitverschulden",
@@ -88039,8 +87739,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 26.0,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -88208,7 +87907,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 6.0,
+"dienstjahre": 3.0,
 "jahr_kuendigung": 2018,
 "faktoren": []
 },
@@ -88299,8 +87998,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 26760,
@@ -88905,8 +88603,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 4.0,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 72470,
@@ -89764,8 +89461,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit"
@@ -89962,8 +89658,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "verdacht",
 "anhoerung"
@@ -91065,8 +90760,9 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
+"dienstjahre": 8.0,
 "lohn": 2106,
-"jahr_kuendigung": null,
+"jahr_kuendigung": 2022,
 "faktoren": [
 "krankheit"
 ]
@@ -91233,7 +90929,6 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 18.0,
 "alter": 17,
 "lohn": 4700,
 "jahr_kuendigung": 2020,
@@ -91445,8 +91140,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -91500,9 +91194,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 5000,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -91659,7 +91352,6 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 36.0,
 "alter": 36,
 "jahr_kuendigung": 2018,
 "faktoren": [
@@ -92249,8 +91941,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
@@ -92307,8 +91998,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 5.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -92425,9 +92115,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4000,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -92491,9 +92180,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 9.0,
 "lohn": 3100,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -92543,8 +92231,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -92653,8 +92340,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 4.0,
-"jahr_kuendigung": 2020,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger",
@@ -93028,8 +92714,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 7.0,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 7836,
@@ -93049,8 +92734,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2020,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -93408,7 +93092,6 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 30.0,
 "alter": 31,
 "lohn": 6500,
 "jahr_kuendigung": 2018,
@@ -93504,8 +93187,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "anhoerung"
@@ -94125,8 +93807,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -94257,9 +93938,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 6200,
-"jahr_kuendigung": 2020,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "gewerkschaft",
@@ -94749,8 +94429,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2021,
+"dienstjahre": 7.0,
+"jahr_kuendigung": 2020,
 "faktoren": [
 "krankheit",
 "schwanger",
@@ -94847,9 +94527,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4600,
-"jahr_kuendigung": 2022,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 27706,
@@ -95095,8 +94774,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2022,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 19105,
@@ -95418,9 +95096,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 1800,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "anhoerung"
 ]
@@ -96158,9 +95835,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 7300,
-"jahr_kuendigung": 2020,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -96470,8 +96146,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2023,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -96758,8 +96433,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 8.0,
-"jahr_kuendigung": 2020,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft",
 "anhoerung"
@@ -97060,7 +96734,7 @@
 "merkmale": {
 "dienstjahre": 25.0,
 "lohn": 9500,
-"jahr_kuendigung": 2014,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -98112,8 +97786,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2023,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit"
 ]
@@ -98290,8 +97963,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2019,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -98479,7 +98151,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 2.0,
 "lohn": 3700,
 "jahr_kuendigung": 2021,
 "faktoren": [
@@ -98533,9 +98205,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4000,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft"
@@ -98563,8 +98234,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2020,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -98802,9 +98472,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 5500,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "persoenlichkeit",
@@ -99051,9 +98720,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
-"alter": 50,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "mitverschulden"
@@ -99149,8 +98816,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 7.0,
-"jahr_kuendigung": 2014,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "persoenlichkeit"
@@ -99259,8 +98925,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 4.0,
-"jahr_kuendigung": 2020,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "mitverschulden",
@@ -99569,9 +99234,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4800,
-"jahr_kuendigung": 2022,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -99605,8 +99269,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2022,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger",
@@ -99890,8 +99553,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2017,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "gewerkschaft",
@@ -100039,9 +99701,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 3600,
-"jahr_kuendigung": 2020,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -100097,8 +99758,7 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -100129,10 +99789,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
-"alter": 61,
 "lohn": 15385,
-"jahr_kuendigung": 2018,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger",
@@ -100183,8 +99841,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 9.0,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
@@ -100265,7 +99922,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 1.0,
 "lohn": 3000,
 "jahr_kuendigung": 2022,
 "faktoren": [
@@ -100629,9 +100286,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
 "lohn": 2785,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -100655,7 +100311,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 7.0,
+"dienstjahre": 5.0,
 "jahr_kuendigung": 2021,
 "faktoren": []
 },
@@ -100778,9 +100434,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4000,
-"jahr_kuendigung": 2020,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "persoenlichkeit",
@@ -101016,7 +100671,7 @@
 "entsch": null,
 "merkmale": {
 "dienstjahre": 0.0,
-"jahr_kuendigung": 2024,
+"jahr_kuendigung": 2023,
 "faktoren": []
 },
 "laenge": 32082,
@@ -101949,9 +101604,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3560,
-"jahr_kuendigung": 2022,
+"jahr_kuendigung": null,
 "faktoren": [
 "mitverschulden",
 "verdacht"
@@ -101974,8 +101628,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2024,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit"
 ]
@@ -101997,8 +101650,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -102068,9 +101720,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 9500,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 94313,
@@ -102220,7 +101871,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 0.0,
 "lohn": 8420,
 "jahr_kuendigung": 2021,
 "faktoren": [
@@ -102246,9 +101897,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4300,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "verdacht"
@@ -102411,10 +102061,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"alter": 34,
 "lohn": 6416,
-"jahr_kuendigung": 2023,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit",
@@ -102614,7 +102262,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"jahr_kuendigung": null,
+"dienstjahre": 15.0,
+"jahr_kuendigung": 2021,
 "faktoren": [
 "verdacht"
 ]
@@ -102936,9 +102585,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 6.0,
-"alter": 48,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -103012,9 +102659,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 2.0,
 "lohn": 3550,
-"jahr_kuendigung": 2022,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit"
@@ -103123,8 +102769,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 6.0,
-"jahr_kuendigung": 2016,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -103346,7 +102991,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 31.0,
+"dienstjahre": 2.0,
 "alter": 55,
 "jahr_kuendigung": 2020,
 "faktoren": [
@@ -103605,7 +103250,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 2.0,
 "jahr_kuendigung": 2023,
 "faktoren": []
 },
@@ -103711,8 +103356,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2022,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit"
@@ -103937,7 +103581,6 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 18.0,
 "alter": 18,
 "lohn": 6400,
 "jahr_kuendigung": 2024,
@@ -104037,9 +103680,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 26.0,
 "alter": 58,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit"
 ]
@@ -104084,8 +103726,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2020,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
@@ -104464,9 +104105,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 10.0,
 "lohn": 6600,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
@@ -104735,8 +104375,9 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
+"dienstjahre": 1.0,
 "alter": 30,
-"jahr_kuendigung": null,
+"jahr_kuendigung": 2024,
 "faktoren": []
 },
 "laenge": 53778,
@@ -104969,8 +104610,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 34.0,
-"jahr_kuendigung": 2022,
+"jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
@@ -105049,7 +104689,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 4.0,
+"dienstjahre": 0.0,
 "lohn": 2500,
 "jahr_kuendigung": 2019,
 "faktoren": [
@@ -105364,9 +105004,8 @@
 "bger_status": "bestaetigt",
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4600,
-"jahr_kuendigung": 2023,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
 ]
@@ -105575,8 +105214,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger",
@@ -105641,9 +105279,9 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 0.0,
 "lohn": 5366,
-"jahr_kuendigung": 2021,
+"jahr_kuendigung": 2019,
 "faktoren": [
 "rache",
 "krankheit",
@@ -105771,9 +105409,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 1.0,
-"alter": 40,
-"jahr_kuendigung": 2022,
+"jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit"
 ]
@@ -106547,9 +106183,9 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 5.0,
+"dienstjahre": 1.0,
 "lohn": 2100,
-"jahr_kuendigung": 2024,
+"jahr_kuendigung": 2020,
 "faktoren": [
 "rache",
 "krankheit",
@@ -107484,8 +107120,9 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
+"dienstjahre": 1.0,
 "lohn": 3500,
-"jahr_kuendigung": null,
+"jahr_kuendigung": 2022,
 "faktoren": []
 },
 "laenge": 57031,
@@ -107753,9 +107390,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 3740,
-"jahr_kuendigung": 2022,
+"jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
 ]
@@ -107875,9 +107511,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 4719,
-"jahr_kuendigung": 2023,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger",
@@ -107925,8 +107560,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 3.0,
-"jahr_kuendigung": 2022,
+"jahr_kuendigung": null,
 "faktoren": [
 "verdacht"
 ]
@@ -108002,7 +107636,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 1.0,
 "lohn": 2037,
 "jahr_kuendigung": 2023,
 "faktoren": [
@@ -108027,9 +107661,8 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
 "lohn": 5500,
-"jahr_kuendigung": 2024,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "schwanger",
@@ -108543,8 +108176,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 6.0,
-"jahr_kuendigung": 2022,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 83604,
@@ -108567,8 +108199,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 8.0,
-"jahr_kuendigung": 2022,
+"jahr_kuendigung": null,
 "faktoren": []
 },
 "laenge": 94140,
@@ -109084,8 +108715,7 @@
 "bger_status": null,
 "entsch": null,
 "merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2024,
+"jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
 "anhoerung"
