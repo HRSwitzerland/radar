@@ -117,7 +117,7 @@ def main():
         for h in hits:
             refs = ((h.get("_source") or {}).get("reference") or [""])
             refs = refs if isinstance(refs, list) else [refs]
-            ref = next((r for r in refs if re.match(r"\s*4[ADCP][._ ]\s?\d+/\d{4}", r or "")), refs[0] if refs else "")
+            ref = next((r for r in refs if re.match(r"\s*4[ADCP][._ -]\s?\d+/\d{4}", r or "")), refs[0] if refs else "")
             if len(bsp) < 3 and ref and ref[:1] == "4":
                 bsp.append(ref)
             m = re.match(r"\s*(4[ADCP])[._ ]\s?(\d+/\d{4})", ref or "")
