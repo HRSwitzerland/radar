@@ -526,3 +526,73 @@ def build(B_):
         return
     build_page(B_, R, BG, K)
     build_rechner(B_, R, K)
+
+
+# ---------- Infoboxen für andere Seiten ----------
+_KPI = {}
+
+
+def kpis():
+    """Kennzahlen für die Infoboxen (einmal berechnet)."""
+    if not _KPI:
+        R, B, K = auswerten()
+        E = R["entsch"]
+        e336 = [(x["mt"], gw(x["date"])) for x in E if x["art"] == "336a" and x["mt"] > 0]
+        e337 = [(x["mt"], gw(x["date"])) for x in E if x["art"] == "337c" and x["mt"] > 0]
+        _KPI.update({"n": R["n_bger"] + R["n_kant"], "m336": median(e336), "m337": median(e337), "erfolg": R["erfolg"][2],
+                     "ok": bool(B)})
+    return _KPI
+
+
+CHART_ICO = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>'
+
+BOX_TITEL = {
+    "kuendigung": "Was kostet eine missbräuchliche Kündigung vor Gericht?",
+    "fristlos": "Was kostet eine ungerechtfertigte fristlose Kündigung?",
+    "gericht": "Wer gewinnt vor Gericht im Arbeitsrecht?",
+}
+
+
+def box(up, variante="kuendigung"):
+    """Auffällige Infobox mit drei Kennzahlen und Links auf Schätzer und Statistik."""
+    k = kpis()
+    if not k.get("ok"):
+        return ""
+    n = f"{k['n']:,}".replace(",", "’")
+    return f"""<aside class="stat-box" aria-label="Urteils-Statistik Arbeitsrecht">
+<div class="sb-head"><span class="sb-ico">{CHART_ICO}</span><div><span class="sb-kicker">Neu auf HR Radar · {n} Urteile ausgewertet</span><h3 class="sb-h">{BOX_TITEL.get(variante, BOX_TITEL["kuendigung"])}</h3></div></div>
+<ul class="sb-kpis"><li><b>{fmt(k['m336'])}</b><span>Monatslöhne Entschädigung bei missbräuchlicher Kündigung</span></li><li><b>{fmt(k['m337'])}</b><span>Monatslöhne bei ungerechtfertigter fristloser Kündigung</span></li><li><b>{fmt(k['erfolg'], 0)} %</b><span>der Beschwerden ans Bundesgericht erfolgreich</span></li></ul>
+<div class="sb-actions"><a class="btn sb-btn" href="{up}rechner/entschaedigung.html">Entschädigung für deinen Fall schätzen</a><a class="sb-link" href="{up}urteile/statistik.html">Zur Urteils-Statistik →</a></div>
+</aside>"""
+
+
+def strip(up):
+    """Schmale Hinweiszeile für Übersichtsseiten."""
+    k = kpis()
+    if not k.get("ok"):
+        return ""
+    return f"""<a class="stat-strip" href="{up}urteile/statistik.html"><span class="sb-ico">{CHART_ICO}</span><span><b>Urteils-Statistik Arbeitsrecht:</b> Wer gewinnt vor Gericht und wie hoch sind Entschädigungen? Ausgewertet aus allen veröffentlichten Urteilen, mit Schätzer für deinen Fall.</span><span class="ss-more">Ansehen →</span></a>"""
+
+
+STAT_THEMEN = {"kuendigung": "kuendigung", "kuendigungsgespraech": "kuendigung", "sperrfristen": "kuendigung", "fristlose-kuendigung": "fristlos",
+               "missbraeuchliche-kuendigung": "kuendigung", "freistellung": "kuendigung", "aenderungskuendigung": "kuendigung",
+               "aufhebungsvertrag": "kuendigung", "kuendigung-aeltere-mitarbeitende": "kuendigung", "mobbing-sexuelle-belaestigung": "gericht",
+               "arbeitsrecht-schweiz": "gericht", "massenentlassung": "kuendigung", "probezeit": "kuendigung", "arbeitsvertrag": "gericht",
+               "unterschied-ordentliche-fristlose-kuendigung": "fristlos", "unterschied-missbraeuchliche-ungerechtfertigte-kuendigung": "kuendigung",
+               "unterschied-kuendigung-aufhebungsvertrag": "kuendigung", "unterschied-sperrfrist-kuendigungsfrist": "kuendigung",
+               "lohngleichheit": "gericht", "konkurrenzverbot": "gericht", "ueberstunden-ueberzeit": "gericht", "arbeitszeugnis": "gericht"}
+
+_REL = __import__("re").compile(r"Kündigung|kündig|Entlassung|entlass|Freistellung|Aufhebungsvertrag|Sperrfrist|Mobbing|Diskriminierung|Arbeitsgericht|Schlichtung", __import__("re").I)
+
+
+def artikel_variante(a):
+    """Passt die Infobox zum Artikel? Gibt die Variante zurück oder None."""
+    if a.get("id", "").startswith("urteils-statistik"):
+        return None
+    tags = " ".join(a.get("tags", []))
+    txt = a["title"] + " " + a.get("teaser", "") + " " + tags
+    if a.get("category") not in ("arbeitsrecht", "praxis", "legal", "gesetze") and not _REL.search(tags):
+        return None
+    if not _REL.search(txt):
+        return "gericht" if (a.get("category") == "arbeitsrecht" and "Bundesgericht" in tags) else None
+    return "fristlos" if __import__("re").search(r"fristlos|Fristlos", txt) else "kuendigung"

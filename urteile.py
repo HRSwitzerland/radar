@@ -127,7 +127,7 @@ def theme_block(B, slug, up):
         return ""
     items.sort(key=lambda d: d.get("date", ""), reverse=True)
     lis = "".join(f'<li><a href="{up}{d["href"]}"><b>{B.e(d["az"])}</b> {B.e(d["titel"])}</a></li>' for d in items[:8])
-    return f'<h2>Urteile zum Thema</h2><ul class="ur-theme">{lis}</ul><p class="theme-note"><a href="{up}urteile/index.html">Alle Urteile zum Arbeitsrecht</a></p>'
+    return f'<h2>Urteile zum Thema</h2><ul class="ur-theme">{lis}</ul><p class="theme-note"><a href="{up}urteile/index.html">Alle Urteile zum Arbeitsrecht</a> · <a href="{up}urteile/statistik.html">Urteils-Statistik: Erfolgsquoten und Entschädigungen</a></p>'
 
 
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
@@ -160,6 +160,7 @@ def build_months(B, items):
   <p class="lead">{len(ds)} {"Urteil" if len(ds) == 1 else "Urteile"} des Bundesgerichts, die HR Radar im {lab} für HR eingeordnet hat: worum es ging, wie entschieden wurde und was das für die Praxis heisst.</p></div>
 </div></section>
 <div class="narrow page ur-list">
+  {__import__("statistik").strip(up)}
   {rows}
   <p class="theme-note">Weitere Monate: {nav(m)}</p>
   <p class="theme-note"><a href="index.html">Alle wichtigen Urteile nach Thema</a>. Vereinfachte Zusammenfassungen, keine Rechtsberatung; massgebend sind die Originalentscheide.</p>

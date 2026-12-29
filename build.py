@@ -19,6 +19,7 @@ from email.utils import format_datetime
 
 import tools
 import urteile
+import statistik
 import newsletter as nl
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -844,6 +845,7 @@ def build_news():
   <a class="np-top" href="artikel/{lead['id']}.html" style="{cat_style(lead['category'])}">
     <span class="nd-cat"><span class="hn-pill">Top-Thema</span><i aria-hidden="true"></i>{e(CATS[lead['category']][1])} · {d_short(lead['published'])}</span>
     <b>{e(lead['title'])}</b><span class="nd-teaser">{e(lt)}</span><span class="more">Weiterlesen →</span></a>
+  {statistik.strip("")}
   <div class="np-filter">{chips('.nd-row', {x['category'] for x in rest_all})}</div>
   <div class="np-days is-collapsed" id="newsdays">{days_html}</div>
   <p class="np-more"><button type="button" class="btn ghost" id="news-more">Ältere Beiträge anzeigen</button> <a class="more-link" href="archiv.html">Zum Archiv →</a></p>
@@ -974,6 +976,7 @@ def build_home():
   <div class="block-head"><div><span class="hand">Neu auf dem Radar</span><h2>Die neusten News</h2><p class="hn-sub">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div><a class="more-link" href="news.html">Alle News →</a></div>
   <div class="hn-grid">{news_html}</div>
 </div></section>
+<section class="home-stat"><div class="wrap">{statistik.box("", "gericht")}</div></section>
 <section class="home-features"><div class="wrap">
   <div class="block-head"><div><span class="hand">Mehr auf HR Radar</span><h2>Alles für den HR-Alltag</h2></div></div>
   <div class="hf-grid">{tiles}</div>
@@ -1271,6 +1274,7 @@ def build_article(a, draft=False):
     {toc}
     <div class="body">{secs}</div>
     <div class="practice" id="praxis"><span class="icon">{BULB}</span><h2>{practice_h}</h2><ul>{takeaways}</ul></div>
+    {"" if draft or not statistik.artikel_variante(a) else statistik.box(up, statistik.artikel_variante(a))}
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Quellen</h2><!--notr--><ol>{srcs}</ol><!--/notr-->{refs_block}</section>
     <div class="post-foot"><div class="topics">{themes_html}{tags_html}</div><button class="btn ghost" id="copy-link" type="button">{LINK}<span>Link kopieren</span></button></div>
     {"" if draft else nl_inline(up, f"Neues zu {CATS[k][0]} jeden Dienstag im Postfach", "Die wichtigsten Urteile, Gesetzesänderungen und Fristen der Woche, kompakt und mit Quellen. Kostenlos und jederzeit abbestellbar.", narrow=True)}
@@ -1305,7 +1309,7 @@ def build_category(k):
   <span class="cat-big" aria-hidden="true">{ICONS[k]}</span>
   <div><span class="hand">Rubrik {e(CATS[k][1])}</span><h1>{e(RUBRIK_SEO.get(k, (0, CATS[k][0]))[1])}</h1><p class="lead">{e(CATS[k][2])}</p>{'<p class="lead"><a href="../thema/arbeitsrecht-schweiz.html">Arbeitsrecht Schweiz im Überblick</a>: Rechtsquellen, Arbeitsvertrag, Lohn, Arbeitszeit, Krankheit und Kündigung auf einer Seite.</p>' if k == "arbeitsrecht" else ""}<p class="count">{len(items)} Beiträge</p></div>
 </div></section>
-<section class="block"><div class="wrap"><h2 class="sr-only">Alle Beiträge der Rubrik</h2><div class="grid">{"".join(card(a, up) + (f'<div class="grid-span">{nl_inline(up, "Willst du auf dem Laufenden bleiben?", f"Neues zu {CATS[k][0]} und den anderen HR-Themen jeden Dienstag kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>' if i == 5 and len(items) > 8 else "") for i, a in enumerate(items)) or '<p class="empty">Noch keine Beiträge in dieser Rubrik. Schau bald wieder vorbei.</p>'}</div></div></section>"""
+<section class="block"><div class="wrap">{statistik.strip(up) if k == "arbeitsrecht" else ""}<h2 class="sr-only">Alle Beiträge der Rubrik</h2><div class="grid">{"".join(card(a, up) + (f'<div class="grid-span">{nl_inline(up, "Willst du auf dem Laufenden bleiben?", f"Neues zu {CATS[k][0]} und den anderen HR-Themen jeden Dienstag kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>' if i == 5 and len(items) > 8 else "") for i, a in enumerate(items)) or '<p class="empty">Noch keine Beiträge in dieser Rubrik. Schau bald wieder vorbei.</p>'}</div></div></section>"""
     url = f"{SITE_URL}rubrik/{k}.html"
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": CATS[k][0], "description": CATS[k][2], "url": url, "inLanguage": "de-CH",
            "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE_URL}artikel/{a['id']}.html"} for i, a in enumerate(items[:20])]}},
@@ -1577,6 +1581,7 @@ def build_calculators():
 {form}
 <div class="calc-note"><p><b>Wichtig:</b> Der Rechner bildet die gesetzliche Grundregel ab und dient der ersten Orientierung. Vertrag, Reglement, GAV und Einzelfall können zu anderen Ergebnissen führen. Keine Rechtsberatung.</p>
 <p class="refs-label">Rechtsgrundlagen</p><div class="refs">{"".join(f'<span class="ref">{e(r)}</span>' for r in refs)}</div></div>
+{statistik.box(up, "kuendigung") if k == "kuendigung" else ""}
 {related_html}
 <h2>Weitere Rechner</h2><div class="tool-chips">{others}</div>
 </div>
@@ -2243,6 +2248,7 @@ def build_themes():
   <div class="body">{secs}</div>
   {f'<p class="refs-label">Rechtsgrundlagen</p><div class="refs">{refs}</div>' if refs else ''}
   {f'<h2>Häufige Fragen</h2><div class="faq">{faq}</div>' if faq else ''}
+  {statistik.box(up, statistik.STAT_THEMEN[t["slug"]]) if (t["slug"] in statistik.STAT_THEMEN and not root) else ''}
   {f'<h2>Passender Rechner</h2><div class="tool-grid">{tools_html}</div>' if tools_html else ''}
   {theme_tool_links(t["slug"], "" if root else up)}
   {urteile.theme_block(sys.modules[__name__], t["slug"], "" if root else up)}
@@ -2371,6 +2377,7 @@ def build_praxis():
 <div class="body">{secs}</div>
 {f'<div class="pf-box pf-do"><h2>Was HR jetzt tun sollte</h2><ul>{chk}</ul></div>' if chk else ''}
 {f'<div class="pf-box pf-dont"><h2>Typische Fehler</h2><ul>{err}</ul></div>' if err else ''}
+{statistik.box(up, next((statistik.STAT_THEMEN[s] for s in f.get("themen", []) if s in statistik.STAT_THEMEN), "kuendigung")) if (any(s in statistik.STAT_THEMEN for s in f.get("themen", [])) or statistik._REL.search(f["title"])) else ""}
 {f'<p class="refs-label">Rechtsgrundlagen</p><div class="refs">{refs}</div>' if refs else ''}
 {f'<h2>Mehr zum Thema</h2><div class="tool-chips">{themes}{tl}</div>' if (themes or tl) else ''}
 <p class="theme-note">Allgemeine Information, keine Rechtsberatung. Massgebend sind Gesetz, Vertrag, GAV und die Umstände des Einzelfalls.</p>

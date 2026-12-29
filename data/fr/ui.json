@@ -1943,7 +1943,18 @@
   "Urteilen mit bezifferter Entschädigung, gewichtet nach Ähnlichkeit und Aktualität.": "jugements avec une indemnité chiffrée, pondérés selon la similitude et l'actualité.",
   "Der Schätzer vergleicht deine Angaben mit allen ausgewerteten Urteilen, in denen eine Entschädigung beziffert ist, und gewichtet die ähnlichsten am stärksten. Neuere Urteile zählen stärker: Ein zehn Jahre altes Urteil hat halb so viel Gewicht wie ein aktuelles. Gezeigt wird die mittlere Hälfte der zugesprochenen Beträge. Kantonale Urteile, die das Bundesgericht später geändert hat, sind nicht enthalten. Die Merkmale der Urteile werden automatisch aus dem Text gelesen und können im Einzelfall unvollständig sein; prüfe die verlinkten Urteile selbst.": "L'estimateur compare tes données avec tous les jugements analysés dans lesquels une indemnité est chiffrée et pondère le plus fortement les plus semblables. Les jugements récents comptent davantage : un jugement de dix ans pèse moitié moins qu'un jugement actuel. Il affiche la moitié centrale des montants alloués. Les jugements cantonaux modifiés ensuite par le Tribunal fédéral ne sont pas inclus. Les caractéristiques des jugements sont extraites automatiquement du texte et peuvent être incomplètes ; vérifie toi-même les jugements liés.",
   "Die meisten Arbeitsstreitigkeiten enden vor den kantonalen Gerichten. Ausgewertet sind {n} veröffentlichte Urteile der kantonalen Rechtsmittelinstanzen seit {n} (Berufung und Beschwerde) zum privaten Arbeitsrecht.": "La plupart des litiges du travail se terminent devant les tribunaux cantonaux. Sont analysés {n} jugements publiés des instances cantonales de recours depuis {n} (appel et recours) en droit privé du travail.",
-  "Lebenspartnerrente": "Rente de partenaire"
+  "Lebenspartnerrente": "Rente de partenaire",
+  "Neu auf HR Radar · {n} Urteile ausgewertet": "Nouveau sur HR Radar · {n} jugements analysés",
+  "Was kostet eine missbräuchliche Kündigung vor Gericht?": "Combien coûte un licenciement abusif devant le tribunal ?",
+  "Was kostet eine ungerechtfertigte fristlose Kündigung?": "Combien coûte un licenciement immédiat injustifié ?",
+  "Wer gewinnt vor Gericht im Arbeitsrecht?": "Qui gagne devant le tribunal en droit du travail ?",
+  "Monatslöhne Entschädigung bei missbräuchlicher Kündigung": "mois de salaire d'indemnité en cas de licenciement abusif",
+  "Entschädigung für deinen Fall schätzen": "Estimer l'indemnité pour ton cas",
+  "Zur Urteils-Statistik →": "Vers la statistique des jugements →",
+  "Urteils-Statistik Arbeitsrecht:": "Statistique des jugements en droit du travail :",
+  "Wer gewinnt vor Gericht und wie hoch sind Entschädigungen? Ausgewertet aus allen veröffentlichten Urteilen, mit Schätzer für deinen Fall.": "Qui gagne devant le tribunal et à combien s'élèvent les indemnités ? Analyse de tous les jugements publiés, avec un estimateur pour ton cas.",
+  "Ansehen →": "Voir →",
+  "Urteils-Statistik: Erfolgsquoten und Entschädigungen": "Statistique des jugements : taux de succès et indemnités"
  },
  "sub": {
   "Ereignis vom ": "Événement du ",

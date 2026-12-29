@@ -1944,7 +1944,18 @@
   "Urteilen mit bezifferter Entschädigung, gewichtet nach Ähnlichkeit und Aktualität.": "sentenze con un'indennità quantificata, ponderate secondo la somiglianza e l'attualità.",
   "Der Schätzer vergleicht deine Angaben mit allen ausgewerteten Urteilen, in denen eine Entschädigung beziffert ist, und gewichtet die ähnlichsten am stärksten. Neuere Urteile zählen stärker: Ein zehn Jahre altes Urteil hat halb so viel Gewicht wie ein aktuelles. Gezeigt wird die mittlere Hälfte der zugesprochenen Beträge. Kantonale Urteile, die das Bundesgericht später geändert hat, sind nicht enthalten. Die Merkmale der Urteile werden automatisch aus dem Text gelesen und können im Einzelfall unvollständig sein; prüfe die verlinkten Urteile selbst.": "Lo stimatore confronta i tuoi dati con tutte le sentenze analizzate in cui un'indennità è quantificata e dà più peso alle più simili. Le sentenze recenti contano di più: una sentenza di dieci anni pesa la metà di una attuale. Viene mostrata la metà centrale degli importi riconosciuti. Le sentenze cantonali poi modificate dal Tribunale federale non sono incluse. Le caratteristiche delle sentenze sono estratte automaticamente dal testo e possono essere incomplete; verifica tu stesso le sentenze collegate.",
   "Die meisten Arbeitsstreitigkeiten enden vor den kantonalen Gerichten. Ausgewertet sind {n} veröffentlichte Urteile der kantonalen Rechtsmittelinstanzen seit {n} (Berufung und Beschwerde) zum privaten Arbeitsrecht.": "La maggior parte delle controversie di lavoro si conclude davanti ai tribunali cantonali. Sono analizzate {n} sentenze pubblicate delle istanze cantonali di ricorso dal {n} (appello e reclamo) in diritto privato del lavoro.",
-  "Lebenspartnerrente": "Rendita per il partner"
+  "Lebenspartnerrente": "Rendita per il partner",
+  "Neu auf HR Radar · {n} Urteile ausgewertet": "Novità su HR Radar · {n} sentenze analizzate",
+  "Was kostet eine missbräuchliche Kündigung vor Gericht?": "Quanto costa un licenziamento abusivo in tribunale?",
+  "Was kostet eine ungerechtfertigte fristlose Kündigung?": "Quanto costa un licenziamento immediato ingiustificato?",
+  "Wer gewinnt vor Gericht im Arbeitsrecht?": "Chi vince in tribunale nel diritto del lavoro?",
+  "Monatslöhne Entschädigung bei missbräuchlicher Kündigung": "mensilità di indennità in caso di licenziamento abusivo",
+  "Entschädigung für deinen Fall schätzen": "Stima l'indennità per il tuo caso",
+  "Zur Urteils-Statistik →": "Alla statistica delle sentenze →",
+  "Urteils-Statistik Arbeitsrecht:": "Statistica delle sentenze in diritto del lavoro:",
+  "Wer gewinnt vor Gericht und wie hoch sind Entschädigungen? Ausgewertet aus allen veröffentlichten Urteilen, mit Schätzer für deinen Fall.": "Chi vince in tribunale e a quanto ammontano le indennità? Analisi di tutte le sentenze pubblicate, con uno stimatore per il tuo caso.",
+  "Ansehen →": "Vedi →",
+  "Urteils-Statistik: Erfolgsquoten und Entschädigungen": "Statistica delle sentenze: tassi di successo e indennità"
  },
  "sub": {
   "Ereignis vom ": "Evento del ",

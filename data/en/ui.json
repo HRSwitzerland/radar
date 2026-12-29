@@ -1944,7 +1944,18 @@
   "Urteilen mit bezifferter Entschädigung, gewichtet nach Ähnlichkeit und Aktualität.": "judgments with quantified compensation, weighted by similarity and recency.",
   "Der Schätzer vergleicht deine Angaben mit allen ausgewerteten Urteilen, in denen eine Entschädigung beziffert ist, und gewichtet die ähnlichsten am stärksten. Neuere Urteile zählen stärker: Ein zehn Jahre altes Urteil hat halb so viel Gewicht wie ein aktuelles. Gezeigt wird die mittlere Hälfte der zugesprochenen Beträge. Kantonale Urteile, die das Bundesgericht später geändert hat, sind nicht enthalten. Die Merkmale der Urteile werden automatisch aus dem Text gelesen und können im Einzelfall unvollständig sein; prüfe die verlinkten Urteile selbst.": "The estimator compares your details with all analysed judgments that quantify compensation and gives the most similar ones the greatest weight. Newer judgments count more: a ten-year-old judgment carries half the weight of a current one. It shows the middle half of the amounts awarded. Cantonal judgments later changed by the Federal Supreme Court are not included. Case features are read automatically from the text and may be incomplete in individual cases; check the linked judgments yourself.",
   "Die meisten Arbeitsstreitigkeiten enden vor den kantonalen Gerichten. Ausgewertet sind {n} veröffentlichte Urteile der kantonalen Rechtsmittelinstanzen seit {n} (Berufung und Beschwerde) zum privaten Arbeitsrecht.": "Most employment disputes end before the cantonal courts. We analysed {n} published judgments of the cantonal appeal courts since {n} (appeals and complaints) in private employment law.",
-  "Lebenspartnerrente": "Partner's pension"
+  "Lebenspartnerrente": "Partner's pension",
+  "Neu auf HR Radar · {n} Urteile ausgewertet": "New on HR Radar · {n} judgments analysed",
+  "Was kostet eine missbräuchliche Kündigung vor Gericht?": "What does an abusive dismissal cost in court?",
+  "Was kostet eine ungerechtfertigte fristlose Kündigung?": "What does an unjustified summary dismissal cost?",
+  "Wer gewinnt vor Gericht im Arbeitsrecht?": "Who wins in court in employment law?",
+  "Monatslöhne Entschädigung bei missbräuchlicher Kündigung": "months' salary compensation for abusive dismissal",
+  "Entschädigung für deinen Fall schätzen": "Estimate compensation for your case",
+  "Zur Urteils-Statistik →": "To the case statistics →",
+  "Urteils-Statistik Arbeitsrecht:": "Employment law case statistics:",
+  "Wer gewinnt vor Gericht und wie hoch sind Entschädigungen? Ausgewertet aus allen veröffentlichten Urteilen, mit Schätzer für deinen Fall.": "Who wins in court and how high is compensation? Based on all published judgments, with an estimator for your case.",
+  "Ansehen →": "View →",
+  "Urteils-Statistik: Erfolgsquoten und Entschädigungen": "Case statistics: success rates and compensation"
  },
  "sub": {
   "Ereignis vom ": "Event of ",
