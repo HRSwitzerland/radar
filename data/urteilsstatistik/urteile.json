@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-28",
+"stand": "2026-12-29",
 "urteile": [
 {
 "ref": "4D_2/2007",
@@ -4943,6 +4943,31 @@
 "kosten": 800,
 "verfahren": true,
 "laenge": 6639,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": []
+}
+},
+{
+"ref": "4C_1/2008",
+"date": "2009-03-09",
+"lang": "de",
+"gegenstand": "Allgemeinverbindlicherklärung eines Gesamtarbeitsvertrages",
+"ergebnis": "nicht_eingetreten",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"gav"
+],
+"kanton": "VS",
+"vorinstanz": "",
+"vi_text": "Beschluss des Staatsrates des Kantons Wallis vom 27. August 2008. Sachverhalt: A. Die X.________ AG (Beschwerdeführerin), Treuhand und Informatik, mit Sitz in A.________ befasst sich mit der Beratung und Betreuung von Personalverleihbetrieben, die dem Bundesgesetz über die Arbeitsvermittlung und den Personalverlei",
+"vorinstanz_datum": "2008-08-27",
+"dauer_monate": 6.4,
+"kosten": 2000,
+"verfahren": false,
+"laenge": 11113,
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
@@ -26724,6 +26749,34 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
+]
+}
+},
+{
+"ref": "4C_1/2019",
+"date": "2019-05-06",
+"lang": "fr",
+"gegenstand": "contrat-type de travail; salaires minimaux",
+"ergebnis": "abgewiesen",
+"beschwerde_von": "AG",
+"beide": false,
+"themen": [
+"lohn",
+"gav"
+],
+"kanton": null,
+"vorinstanz": "",
+"vi_text": "",
+"vorinstanz_datum": null,
+"dauer_monate": null,
+"kosten": 5000,
+"verfahren": false,
+"laenge": 45526,
+"entsch": null,
+"merkmale": {
+"jahr_kuendigung": null,
+"faktoren": [
+"gewerkschaft"
 ]
 }
 },
