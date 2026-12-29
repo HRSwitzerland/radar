@@ -1,0 +1,483 @@
+{
+ "stand": "2026-12-29",
+ "hinweis": "Von Hand geprüfte Urteile mit Entscheid über eine Genugtuung (Art. 49 i.V.m. Art. 328 OR) im Arbeitsverhältnis. betrag 0 = Genugtuung abgewiesen.",
+ "urteile": [
+  {
+   "ref": "4C.94/2003",
+   "date": "2004-04-23",
+   "q": "BGer",
+   "kanton": "VD",
+   "url": null,
+   "betrag": 12000,
+   "kat": "mobbing"
+  },
+  {
+   "ref": "C/23209/2002",
+   "date": "2004-05-25",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-23209-2002_2004-05-25.pdf",
+   "betrag": 7500,
+   "kat": "mobbing"
+  },
+  {
+   "ref": "4C.116/2004",
+   "date": "2004-09-07",
+   "q": "BGer",
+   "kanton": "GE",
+   "url": null,
+   "betrag": 10000,
+   "kat": "ruf"
+  },
+  {
+   "ref": "C/6648/2003",
+   "date": "2004-09-16",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-6648-2003_2004-09-16.pdf",
+   "betrag": 7500,
+   "kat": "andere"
+  },
+  {
+   "ref": "4C.343/2003",
+   "date": "2004-10-13",
+   "q": "BGer",
+   "kanton": "VD",
+   "url": null,
+   "betrag": 25000,
+   "kat": "mobbing"
+  },
+  {
+   "ref": "4C.50/2005",
+   "date": "2005-06-16",
+   "q": "BGer",
+   "kanton": "GE",
+   "url": null,
+   "betrag": 10000,
+   "kat": "mobbing"
+  },
+  {
+   "ref": "4C.84/2005",
+   "date": "2005-06-16",
+   "q": "BGer",
+   "kanton": "GE",
+   "url": null,
+   "betrag": 10000,
+   "kat": "mobbing"
+  },
+  {
+   "ref": "4C.24/2005",
+   "date": "2005-10-17",
+   "q": "BGer",
+   "kanton": "VD",
+   "url": null,
+   "betrag": 10000,
+   "kat": "andere"
+  },
+  {
+   "ref": "4A_123/2007",
+   "date": "2007-08-31",
+   "q": "BGer",
+   "kanton": null,
+   "url": null,
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "4C.74/2007",
+   "date": "2008-01-22",
+   "q": "BGer",
+   "kanton": "VD",
+   "url": null,
+   "betrag": 8000,
+   "kat": "mobbing"
+  },
+  {
+   "ref": "4A_279/2008",
+   "date": "2008-09-12",
+   "q": "BGer",
+   "kanton": "VS",
+   "url": null,
+   "betrag": 5000,
+   "kat": "andere"
+  },
+  {
+   "ref": "C/4321/2007",
+   "date": "2008-09-18",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-4321-2007_2008-09-18.pdf",
+   "betrag": 3000,
+   "kat": "diskrim"
+  },
+  {
+   "ref": "4A_495/2007",
+   "date": "2009-01-12",
+   "q": "BGer",
+   "kanton": null,
+   "url": null,
+   "betrag": 3000,
+   "kat": "diskrim"
+  },
+  {
+   "ref": "4A_227/2009",
+   "date": "2009-07-28",
+   "q": "BGer",
+   "kanton": "GE",
+   "url": null,
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "4A_346/2009",
+   "date": "2009-10-20",
+   "q": "BGer",
+   "kanton": "GE",
+   "url": null,
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "4A_82/2010",
+   "date": "2010-04-01",
+   "q": "BGer",
+   "kanton": "VD",
+   "url": null,
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "4A_665/2010",
+   "date": "2011-03-01",
+   "q": "BGer",
+   "kanton": "GE",
+   "url": null,
+   "betrag": 5000,
+   "kat": "andere"
+  },
+  {
+   "ref": "CCC.2010.186",
+   "date": "2011-03-17",
+   "q": "NE_TC",
+   "kanton": "NE",
+   "url": "https://entscheidsuche.ch/docs/NE_Omni/NE_TC_005_CCC-2010-186_2011-03-17.html",
+   "betrag": 2500,
+   "kat": "andere"
+  },
+  {
+   "ref": "CACI 21 décembre 2012/593",
+   "date": "2012-12-21",
+   "q": "VD_TC",
+   "kanton": "VD",
+   "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_89a3d181-e31f-4639-bd59-9f0b91bebd79.pdf",
+   "betrag": 7500,
+   "kat": "ruf"
+  },
+  {
+   "ref": "C/16103/2011",
+   "date": "2013-03-13",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-16103-2011_2013-03-13.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C/20646/2011",
+   "date": "2013-03-28",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-20646-2011_2013-03-28.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C/3987/2012",
+   "date": "2015-01-09",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-3987-2012_2015-01-09.pdf",
+   "betrag": 3000,
+   "kat": "ruf"
+  },
+  {
+   "ref": "C/11922/2013",
+   "date": "2016-12-02",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-11922-2013_2016-12-02.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "4A_92/2017",
+   "date": "2017-06-26",
+   "q": "BGer",
+   "kanton": "GE",
+   "url": null,
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C/3912/2015",
+   "date": "2017-09-21",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-3912-2015_2017-09-21.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C/7584/2015",
+   "date": "2018-02-27",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-7584-2015_2018-02-27.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "4D_72/2017",
+   "date": "2018-03-19",
+   "q": "BGer",
+   "kanton": "NE",
+   "url": null,
+   "betrag": 6000,
+   "kat": "mobbing"
+  },
+  {
+   "ref": "4A_482/2017",
+   "date": "2018-07-17",
+   "q": "BGer",
+   "kanton": "GE",
+   "url": null,
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C/18279/2016",
+   "date": "2018-11-19",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-18279-2016_2018-11-19.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C/15947/2016",
+   "date": "2019-02-15",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-15947-2016_2019-02-15.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C/30263/2017",
+   "date": "2020-05-19",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-30263-2017_2020-05-19.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "CACI 4 novembre 2020/478",
+   "date": "2020-11-04",
+   "q": "VD_TC",
+   "kanton": "VD",
+   "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_5fa5b072-7910-4643-9d70-05fcc4d7b646.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C/4214/2018",
+   "date": "2021-02-04",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-4214-2018_2021-02-04.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C/4215/2018",
+   "date": "2021-02-04",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-4215-2018_2021-02-04.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C/654/2018",
+   "date": "2021-05-16",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-654-2018_2021-05-16.pdf",
+   "betrag": 10000,
+   "kat": "ruf"
+  },
+  {
+   "ref": "4A_518/2020",
+   "date": "2021-08-25",
+   "q": "BGer",
+   "kanton": null,
+   "url": null,
+   "betrag": 5000,
+   "kat": "ruf"
+  },
+  {
+   "ref": "CACI 13 septembre 2021/442",
+   "date": "2021-09-13",
+   "q": "VD_TC",
+   "kanton": "VD",
+   "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_823b2f34-0a66-4542-b8a3-53d59141cc61.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C/15159/2019",
+   "date": "2021-09-19",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-15159-2019_2021-09-19.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "4A_225/2021",
+   "date": "2021-11-02",
+   "q": "BGer",
+   "kanton": "GE",
+   "url": null,
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "CACI 29 novembre 2022/612",
+   "date": "2022-11-29",
+   "q": "VD_TC",
+   "kanton": "VD",
+   "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_ff7da2a9-b78f-4a46-b56f-fb63093653a1.pdf",
+   "betrag": 10000,
+   "kat": "ruf"
+  },
+  {
+   "ref": "Z1 2022 12",
+   "date": "2023-07-07",
+   "q": "ZG_OG",
+   "kanton": "ZG",
+   "url": "https://entscheidsuche.ch/docs/ZG_Obergericht/ZG_OG_001_Z1-2022-12_2023-07-07.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C/1215/2020",
+   "date": "2023-09-04",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-1215-2020_2023-09-04.pdf",
+   "betrag": 2500,
+   "kat": "diskrim"
+  },
+  {
+   "ref": "C/13509/2021",
+   "date": "2023-12-05",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-13509-2021_2023-12-05.pdf",
+   "betrag": 3000,
+   "kat": "diskrim"
+  },
+  {
+   "ref": "C/25408/2021",
+   "date": "2024-03-19",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-25408-2021_2024-03-19.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C1 22 61",
+   "date": "2024-06-07",
+   "q": "VS_BZG",
+   "kanton": "VS",
+   "url": "https://entscheidsuche.ch/docs/VS_Gerichte/VS_BZG_999_C1-22-61_2024-06-07.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C3 23 49",
+   "date": "2024-06-20",
+   "q": "VS_BZG",
+   "kanton": "VS",
+   "url": "https://entscheidsuche.ch/docs/VS_Gerichte/VS_BZG_999_C3-23-49_2024-06-20.pdf",
+   "betrag": 1000,
+   "kat": "andere"
+  },
+  {
+   "ref": "TPRAC 7 octobre 2024/5",
+   "date": "2024-10-07",
+   "q": "VD_TC",
+   "kanton": "VD",
+   "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_84ef6e0d-e376-4a6a-8717-14e5d979eec5.pdf",
+   "betrag": 10000,
+   "kat": "ruf"
+  },
+  {
+   "ref": "CACI 15 janvier 2025/21",
+   "date": "2025-01-15",
+   "q": "VD_TC",
+   "kanton": "VD",
+   "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_a690a8eb-33f9-4d6b-86c9-b2d42bf6681a.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "102 2025 6",
+   "date": "2025-07-15",
+   "q": "FR_TC",
+   "kanton": "FR",
+   "url": "https://entscheidsuche.ch/docs/FR_Gerichte/FR_TC_001_102-2025-6_2025-07-15.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "C/497/2023",
+   "date": "2025-10-24",
+   "q": "GE_CJ",
+   "kanton": "GE",
+   "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-497-2023_2025-10-24.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "AH250049",
+   "date": "2025-11-13",
+   "q": "ZH_OG",
+   "kanton": "ZH",
+   "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_999_AH250049_2025-11-13.pdf",
+   "betrag": 0,
+   "kat": null
+  },
+  {
+   "ref": "CC 2025 78",
+   "date": "2026-03-24",
+   "q": "JU_TC",
+   "kanton": "JU",
+   "url": "https://entscheidsuche.ch/docs/JU_Gerichte/JU_TC_002_CC-2025-78_2026-03-24.pdf",
+   "betrag": 2000,
+   "kat": "andere"
+  },
+  {
+   "ref": "CC 2025 79",
+   "date": "2026-03-24",
+   "q": "JU_TC",
+   "kanton": "JU",
+   "url": "https://entscheidsuche.ch/docs/JU_Gerichte/JU_TC_002_CC-2025-79_2026-03-24.pdf",
+   "betrag": 0,
+   "kat": null
+  }
+ ]
+}

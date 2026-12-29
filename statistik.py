@@ -501,12 +501,54 @@ def rechner_daten(R, K):
     return out
 
 
+GT_KAT = {"mobbing": "Mobbing oder sexuelle Belästigung", "ruf": "Rufschädigung oder ungerechtfertigter Verdacht",
+          "diskrim": "Diskriminierung, z.B. wegen Schwangerschaft", "andere": "Verletzende Kündigung oder andere Verletzung der Fürsorgepflicht"}
+
+
+def genugtuung():
+    """Von Hand geprüfte Urteile zur Genugtuung (data/urteilsstatistik/genugtuung.json)."""
+    try:
+        G = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "urteilsstatistik", "genugtuung.json"), encoding="utf-8"))["urteile"]
+    except Exception:
+        return [], {}
+    out = []
+    for x in G:
+        if x["q"] == "BGer":
+            link, gname = bger_link(x["ref"]), "Bundesgericht"
+        else:
+            link, gname = x.get("url") or "https://entscheidsuche.ch/", GERICHTE_DE.get(x["q"], x["q"])
+        out.append({"b": x["betrag"], "k": x.get("kat"), "r": x["ref"], "g": gname, "y": x["date"][:4], "u": link, "z": 1 if x["q"] == "BGer" else 0, "date": x["date"]})
+    pos = [(x["b"], gw(x["date"])) for x in out if x["b"] > 0]
+    st = {"n": len(out), "n_pos": len(pos), "n_null": sum(1 for x in out if x["b"] == 0),
+          "bger": sum(1 for x in out if x["z"]), "kant": sum(1 for x in out if not x["z"]),
+          "med": median(pos) if pos else 0, "lo": q(pos, 0.25) if pos else 0, "hi": q(pos, 0.75) if pos else 0,
+          "max": max((x["b"] for x in out), default=0),
+          "kat": {k: (sum(1 for x in out if x["k"] == k), median([(x["b"], gw(x["date"])) for x in out if x["k"] == k]) if any(x["k"] == k for x in out) else 0) for k in GT_KAT}}
+    return out, st
+
+
+def alt_stats(R):
+    """Entschädigung bei missbräuchlicher Kündigung: Personen ab 55 im Vergleich zu allen."""
+    E = [x for x in R["entsch"] if x["art"] == "336a" and x["mt"] > 0]
+    alle = [(x["mt"], gw(x["date"])) for x in E]
+    alt = [(x["mt"], gw(x["date"])) for x in E if (x.get("m") or {}).get("alter") and x["m"]["alter"] >= 55]
+    return {"n": len(alt), "med": median(alt) if alt else 0, "lo": q(alt, 0.25) if alt else 0, "hi": q(alt, 0.75) if alt else 0,
+            "med_alle": median(alle) if alle else 0, "lo_alle": q(alle, 0.25) if alle else 0, "hi_alle": q(alle, 0.75) if alle else 0}
+
+
 RECHNER_JS = r"""
 (function(){var D=window.US_DATA||[];var f=document.getElementById('es-form');if(!f)return;
 var L={bis:'bis',ml:'Monatslöhne',ml1:'Monatslohn',oft:'Am häufigsten: rund',etwa:'etwa',spanne:'Spanne',max:'6 Monatslöhne (Maximum)',
 g1:'Grundlage:',g2:'Urteile mit bezifferter Entschädigung. Am stärksten zählen die rund',g3:'ähnlichsten: Je näher ein Urteil bei Dienstjahren, Alter und Umständen liegt und je neuer es ist, desto mehr Gewicht hat es.',
 angepasst:'Dienstjahre und Alter sind eingerechnet: Urteile mit weniger Dienstjahren oder jüngeren Personen als in deinem Fall werden hochgerechnet, solche mit mehr heruntergerechnet.',fuerdich:'auf deinen Fall umgerechnet:',mv1:'Mitverschulden berücksichtigt: Spanne',mv2:'Das ist ein Erfahrungswert, nicht aus den Urteilen berechnet.',
 s1:'sehr ähnlich',s2:'recht ähnlich',s3:'entfernt ähnlich',
+gt1:'Grundlage:',gt2:'Urteile mit zugesprochener Genugtuung, vom Bundesgericht und von kantonalen Gerichten, von Hand geprüft.',gt3:'Am stärksten zählen die',gt4:'Urteile zur gleichen Art der Verletzung.',gt5:'In weiteren',gt6:'Urteilen wiesen die Gerichte die Genugtuung ganz ab, meist weil die Verletzung nicht schwer genug war oder die Entschädigung für die Kündigung sie schon abgalt.',
+gtmax:'Höchster Betrag in den Urteilen:',
+gk:{mobbing:'Mobbing oder sexuelle Belästigung',ruf:'Rufschädigung oder ungerechtfertigter Verdacht',diskrim:'Diskriminierung, z.B. wegen Schwangerschaft',andere:'Verletzende Kündigung oder andere Verletzung der Fürsorgepflicht'},
+ph1:'Zusätzliche Genugtuung:',ph2:'Nur bei einer schweren Verletzung der Persönlichkeit, die über die Kündigung hinausgeht. In den ausgewerteten Urteilen meist',ph3:'Wähle oben «Persönlichkeitsverletzung oder Mobbing», um sie für deinen Fall zu schätzen.',
+al1:'Ältere Mitarbeitende:',al2:'Bei Personen ab 55 sprachen die Gerichte im Mittel',al3:'Monatslöhne zu (mittlere Hälfte',al4:'über alle Altersgruppen',al5:'Für ältere Mitarbeitende mit langer Dienstzeit gilt eine erhöhte Fürsorgepflicht: vor der Kündigung anhören und mildere Lösungen prüfen. Das Alter allein macht eine Kündigung aber nicht missbräuchlich, massgebend sind alle Umstände.',
+ab1:'Abgangsentschädigung prüfen:',ab2:'Endet das Arbeitsverhältnis ab 50 Jahren und nach 20 oder mehr Dienstjahren, schuldet der Arbeitgeber eine Abgangsentschädigung, auch wenn die Kündigung nicht missbräuchlich ist (Art. 339b OR). Vertraglich kann sie festgelegt werden, aber nicht unter 2 Monatslöhnen; sonst setzt sie das Gericht fest, höchstens auf 8 Monatslöhne (Art. 339c OR). Leistungen der Pensionskasse, die der Arbeitgeber finanziert hat, dürfen abgezogen werden (Art. 339d OR). Deshalb fällt sie in der Praxis oft ganz oder teilweise weg.',ab3:'Bei deinem Lohn entsprechen 2 bis 8 Monatslöhne',
+
 fk:{rache:'Rachekündigung',krankheit:'Krankheit',schwanger:'Schwangerschaft',gewerkschaft:'Gewerkschaft',persoenlichkeit:'Persönlichkeitsverletzung',verdacht:'Verdacht',anhoerung:'ohne Anhörung',mitverschulden:'Mitverschulden'},
 aehnlich:'Die ähnlichsten Urteile',dj:'Jahre im Betrieb',dj1:'Jahr im Betrieb',alt:'Jahre alt',wenig:'Zu wenig vergleichbare Urteile.',bger:'vom Bundesgericht bestätigt'};
 var out=document.getElementById('es-out');
@@ -515,8 +557,30 @@ function wq(arr,p){var s=arr.slice().sort(function(a,b){return a.v-b.v;});var to
 function fm(x){return (Math.round(x*2)/2).toString().replace('.',',');}
 function mlw(x){return Math.round(x*2)/2===1?L.ml1:L.ml;}
 function chf(x){return 'CHF '+(Math.round(x/100)*100).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'’');}
+var G=window.US_GT||[],GS=window.US_GTS||{},AS=window.US_ALT||{};
+function chf0(x){return 'CHF '+(Math.round(x/500)*500).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'’');}
+function toggle(){var gt=f.querySelector('input[name=art]:checked').value==='gt';
+ [].forEach.call(f.querySelectorAll('.es-kd'),function(x){x.hidden=gt;});var g=document.getElementById('es-gt');if(g)g.hidden=!gt;}
+[].forEach.call(f.querySelectorAll('input[name=art]'),function(r){r.addEventListener('change',toggle);});toggle();
+function runGt(mv){
+ var kEl=f.querySelector('input[name=gtk]:checked'),k=kEl?kEl.value:'',Y=window.US_JAHR||new Date().getFullYear();
+ var pos=G.filter(function(c){return c.b>0;});
+ pos.forEach(function(c){c._w=(k&&c.k!==k?0.25:1)*Math.pow(0.5,Math.max(0,Y-(+c.y))/10);});
+ var arr=pos.map(function(c){return {v:c.b,w:c._w};});
+ if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
+ var med=wq(arr,0.5)*(1-mv),lo=wq(arr,0.25)*(1-mv),hi=wq(arr,0.75)*(1-mv),nk=pos.filter(function(c){return c.k===k;}).length;
+ var h='<div class="es-result"><p class="es-big">'+(lo===hi?chf0(lo):chf0(lo)+' – '+chf0(hi))+'</p>';
+ h+='<p class="es-med">'+L.oft+' <b>'+chf0(med)+'</b> · '+L.gtmax+' '+chf0(GS.max||0)+'</p>';
+ h+='<p class="es-basis">'+L.gt1+' '+pos.length+' '+L.gt2+(k?' '+L.gt3+' '+nk+' '+L.gt4:'')+' '+L.gt5+' '+(G.length-pos.length)+' '+L.gt6+'</p>'+(mv?'<p class="es-mv">'+L.mv1+' −'+Math.round(mv*100)+' %. '+L.mv2+'</p>':'')+'</div>';
+ pos.sort(function(a,b){return b._w-a._w||(+b.y)-(+a.y);});
+ h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
+ pos.slice(0,8).forEach(function(c){var same=c.k===k;
+  h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+chf0(c.b)+'</span><span class="es-sim '+(same?'s1':'s3')+'">'+(L.gk[c.k]||'')+'</span>'+(c.z?'':'')+'</li>';});
+ h+='</ol>';
+ out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 function run(ev){if(ev)ev.preventDefault();
 var art=f.querySelector('input[name=art]:checked').value;
+if(art==='gt'){var mvG=f.querySelector('input[name=mv]:checked');runGt(mvG?parseFloat(mvG.value):0);return;}
 var dj=num('es-dj'),al=num('es-alter'),lohn=num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
 var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
 var mvEl=f.querySelector('input[name=mv]:checked'),mv=mvEl?parseFloat(mvEl.value):0;
@@ -556,6 +620,11 @@ pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)i
  var q=c._w/wmax,lab=q>0.66?L.s1:(q>0.33?L.s2:L.s3),cls=q>0.66?'s1':(q>0.33?'s2':'s3');
  h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+(Math.abs(c._v-c.m)>=0.25?' <small class="es-adj">('+L.fuerdich+' '+fm(c._v)+')</small>':'')+'</span><span class="es-sim '+cls+'">'+lab+'</span>'+(info.length?'<small>'+info.join(' · ')+'</small>':'')+'</li>';});
 h+='</ol>';
+var ex='';
+if(fac.indexOf('persoenlichkeit')>=0&&GS.n_pos)ex+='<p><b>'+L.ph1+'</b> '+L.ph2+' '+chf0(GS.lo)+' – '+chf0(GS.hi)+'. '+L.ph3+'</p>';
+if(al!==null&&al>=55&&AS.n&&art!=='337c')ex+='<p><b>'+L.al1+'</b> '+L.al2+' '+fm(AS.med)+' '+L.al3+' '+fm(AS.lo)+'–'+fm(AS.hi)+', '+L.al4+' '+fm(AS.med_alle)+'). '+L.al5+'</p>';
+if(al!==null&&dj!==null&&al>=50&&dj>=20)ex+='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?' '+L.ab3+' '+chf(2*lohn*fak13)+' – '+chf(8*lohn*fak13)+'.':'')+'</p>';
+if(ex)h=h.replace('<h3>','<div class="es-extra">'+ex+'</div><h3>');
 out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 f.addEventListener('submit',run);
 })();
@@ -566,6 +635,8 @@ def build_rechner(B_, R, K):
     e, up = B_.e, "../"
     data = rechner_daten(R, K)
     ko = koeffizienten(R)
+    gtd, gts = genugtuung()
+    alts = alt_stats(R)
     n = len(data)
     n336 = sum(1 for d in data if d["a"] == "336a")
     n337 = sum(1 for d in data if d["a"] == "337c")
@@ -585,11 +656,16 @@ def build_rechner(B_, R, K):
          "Massgebend sind die Schwere des Fehlverhaltens der kündigenden Partei, die Dauer des Arbeitsverhältnisses, das Alter, die wirtschaftlichen Folgen für die gekündigte Person und ein allfälliges Mitverschulden. Langjährige und ältere Mitarbeitende erhalten in den Urteilen deutlich mehr, ein Mitverschulden senkt die Entschädigung."),
         ("Wie gross ist das Risiko bei der Kündigung älterer Mitarbeitender?",
          "Bei älteren Mitarbeitenden mit vielen Dienstjahren verlangt das Bundesgericht eine erhöhte Fürsorgepflicht: Sie müssen vor der Kündigung angehört werden, und es ist nach milderen Lösungen zu suchen. Fehlt das, kann die Kündigung missbräuchlich sein, und die Entschädigung fällt wegen Alter und Dienstjahren höher aus."),
+        ("Wie hoch ist die Genugtuung bei Mobbing?",
+         f"Bei schwerer Verletzung der Persönlichkeit, etwa durch Mobbing, sexuelle Belästigung oder Rufschädigung, sprachen Gerichte meist CHF {chf(gts.get('lo', 0))} bis {chf(gts.get('hi', 0))} zu (Art. 328 und 49 OR). Der höchste Betrag in den ausgewerteten Urteilen waren CHF {chf(gts.get('max', 0))}. In rund der Hälfte der Fälle wiesen die Gerichte die Genugtuung ganz ab, oft weil die Verletzung nicht schwer genug war."),
+        ("Muss der Arbeitgeber ab 50 eine Abgangsentschädigung zahlen?",
+         "Ja, wenn das Arbeitsverhältnis ab 50 Jahren und nach mindestens 20 Dienstjahren endet (Art. 339b OR). Das Gericht setzt sie auf höchstens 8 Monatslöhne fest; vertraglich vereinbarte Beträge dürfen nicht unter 2 Monatslöhnen liegen (Art. 339c OR). Vom Arbeitgeber finanzierte Pensionskassenleistungen dürfen abgezogen werden (Art. 339d OR), weshalb sie in der Praxis oft wegfällt."),
         ("Wie senkt der Arbeitgeber das Kostenrisiko einer Kündigung?",
          "Kündigungsgrund sauber dokumentieren, vorher anhören und bei Leistungsmängeln schriftlich verwarnen, Sperrfristen prüfen und nicht kurz nach einer berechtigten Forderung kündigen. Fristlos nur bei schwerer Verfehlung und innert weniger Arbeitstage. Im Streitfall ist ein Vergleich oft günstiger als ein Urteil; die geschätzte Spanne hilft als Verhandlungsbasis."),
     ]
     faq_html = "".join(f'<details class="faq-item"><summary>{e(qq)}</summary><p>{e(a)}</p></details>' for qq, a in faq)
     fak = "".join(f'<label class="es-chk"><input type="checkbox" name="fak" value="{k}"> {e(v)}</label>' for k, v in FAKTOR_DE.items() if k != "mitverschulden")
+    gtw = "".join(f'<label class="es-seg"><input type="radio" name="gtk" value="{k}"{" checked" if k == "mobbing" else ""}> <span>{e(v)}</span></label>' for k, v in GT_KAT.items())
     mvw = "".join(f'<label class="es-seg"><input type="radio" name="mv" value="{v}"{" checked" if v == "0" else ""}> <span>{e(t)}</span></label>'
                   for v, t in (("0", "keines"), ("0.2", "leicht (−20 %)"), ("0.4", "erheblich (−40 %)"), ("0.6", "schwer (−60 %)")))
     form = f"""<form id="es-form" class="calc es-form" novalidate>
@@ -597,13 +673,15 @@ def build_rechner(B_, R, K):
 <label class="es-radio"><input type="radio" name="art" value="336a" checked> <span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>
 <label class="es-radio"><input type="radio" name="art" value="337c"> <span><b>Ungerechtfertigte fristlose Kündigung</b><small>ohne wichtigen Grund (Art. 337c OR)</small></span></label>
 <label class="es-radio"><input type="radio" name="art" value="glg"> <span><b>Diskriminierende Kündigung</b><small>wegen des Geschlechts, z.B. Schwangerschaft (Art. 5 GlG)</small></span></label>
+<label class="es-radio"><input type="radio" name="art" value="gt"> <span><b>Persönlichkeitsverletzung oder Mobbing</b><small>Genugtuung in Franken (Art. 328 und 49 OR), auch zusätzlich zur Kündigung</small></span></label>
 </fieldset>
-<div class="calc-grid">
+<fieldset id="es-gt" hidden><legend>Was ist passiert?</legend><div class="es-segs es-segs-col">{gtw}</div><small class="es-hint">Eine Genugtuung gibt es nur bei einer schweren Verletzung der Persönlichkeit. Wenn auch die Kündigung missbräuchlich war, gilt die Entschädigung dafür einen Teil schon ab.</small></fieldset>
+<div class="calc-grid es-kd">
 <div class="field"><label for="es-dj">Dienstjahre</label><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="z.B. 6"></div>
 <div class="field"><label for="es-alter">Alter bei der Kündigung</label><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="z.B. 48"></div>
 <div class="field"><label for="es-lohn">Monatslohn brutto in CHF</label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="z.B. 7500"><small>freiwillig, für den Betrag in Franken</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13. Monatslohn vereinbart</label></div>
 </div>
-<fieldset><legend>Was trifft auf den Fall zu?</legend><div class="es-chks">{fak}</div></fieldset>
+<fieldset class="es-kd"><legend>Was trifft auf den Fall zu?</legend><div class="es-chks">{fak}</div></fieldset>
 <fieldset><legend>Mitverschulden der gekündigten Person</legend><div class="es-segs">{mvw}</div><small class="es-hint">Hat die gekündigte Person die Kündigung mitverursacht, etwa durch eigenes Fehlverhalten? Dann senken Gerichte die Entschädigung.</small></fieldset>
 <button class="btn" type="submit">Entschädigung schätzen</button>
 </form>
@@ -628,6 +706,13 @@ def build_rechner(B_, R, K):
         ("Gerichtskosten", "keine bis CHF 30’000 Streitwert", "keine bis CHF 30’000 Streitwert"),
         ("Anwalt", "eigene Kosten; wer verliert, zahlt unter Umständen der Gegenseite eine Parteientschädigung", "eigene Kosten; wer verliert, zahlt unter Umständen der Gegenseite eine Parteientschädigung")])}
 <p><b>Beispiel:</b> Monatslohn CHF 8’000, fristlose Entlassung ohne genügenden Grund, Kündigungsfrist drei Monate. Lohn für die Kündigungsfrist CHF 24’000, dazu eine Entschädigung von meist {l7} bis {h7} Monatslöhnen. Das ergibt rund CHF {chf(bsp_lo)} bis {chf(bsp_hi)}, ohne Anwaltskosten und Sozialversicherungsbeiträge auf dem Lohn.</p>
+<h2 id="genugtuung">Genugtuung bei Mobbing und Persönlichkeitsverletzung</h2>
+<p>Verletzt der Arbeitgeber die Persönlichkeit einer Mitarbeiterin oder eines Mitarbeiters schwer, kann das Gericht eine Genugtuung zusprechen (Art. 328 und 49 OR). Sie wird in Franken bemessen, nicht in Monatslöhnen, und hat kein gesetzliches Maximum. In den ausgewerteten Urteilen lag sie meist bei CHF {chf(gts.get("lo", 0))} bis {chf(gts.get("hi", 0))}, im Mittel bei CHF {chf(gts.get("med", 0))}; der höchste Betrag waren CHF {chf(gts.get("max", 0))}. In {gts.get("n_null", 0)} von {gts.get("n", 0)} Urteilen gab es gar keine Genugtuung.</p>
+{table(["Art der Verletzung", "Urteile mit Genugtuung", "Betrag im Mittel"], [(e(v), str(gts["kat"][k][0]), "CHF " + chf(gts["kat"][k][1]) if gts["kat"][k][0] else "–") for k, v in GT_KAT.items()]) if gts else ""}
+<p>Wichtig für Arbeitgeber: Wer schon eine Entschädigung wegen missbräuchlicher oder fristloser Kündigung erhält, bekommt nur dann zusätzlich eine Genugtuung, wenn die Verletzung deutlich über die Kündigung hinausgeht, etwa bei Mobbing, sexueller Belästigung oder einer öffentlichen Blossstellung. Die {gts.get("n", 0)} Urteile ({gts.get("bger", 0)} vom Bundesgericht, {gts.get("kant", 0)} von kantonalen Gerichten) sind von Hand geprüft. Die meisten stammen aus der Romandie, weil die dortigen Gerichte ihre Entscheide vollständig veröffentlichen.</p>
+<h2 id="aeltere">Kündigung älterer Mitarbeitender: Was kostet sie?</h2>
+<p>Für ältere Mitarbeitende mit langer Dienstzeit gilt eine erhöhte Fürsorgepflicht. Wer nach vielen Jahren ohne Anhörung und ohne nach milderen Lösungen zu suchen kündigt, riskiert eine missbräuchliche Kündigung (BGE 132 III 115, BGer 4A_384/2014). Das Alter allein reicht dafür aber nicht, massgebend sind alle Umstände (BGer 4A_44/2021). Wird die Kündigung als missbräuchlich beurteilt, fällt die Entschädigung höher aus: Bei Personen ab 55 sprachen die Gerichte im Mittel {fmt(alts["med"])} Monatslöhne zu (mittlere Hälfte {fmt(alts["lo"])} bis {fmt(alts["hi"])}, {alts["n"]} Urteile), über alle Altersgruppen {fmt(alts["med_alle"])}.</p>
+<p><b>Abgangsentschädigung ab 50:</b> Endet das Arbeitsverhältnis ab 50 Jahren und nach 20 oder mehr Dienstjahren, schuldet der Arbeitgeber eine Abgangsentschädigung, auch wenn die Kündigung korrekt war (Art. 339b OR). Vertraglich kann sie festgelegt werden, aber nicht unter 2 Monatslöhnen; sonst setzt sie das Gericht fest, höchstens auf 8 Monatslöhne (Art. 339c OR). Leistungen der Pensionskasse, die der Arbeitgeber finanziert hat, dürfen abgezogen werden (Art. 339d OR). Deshalb fällt die gesetzliche Abgangsentschädigung heute meist weg, und Urteile dazu sind selten: In den ausgewerteten Fällen ging es fast immer um Abgangsentschädigungen, die im Vertrag oder im Sozialplan vereinbart waren. Der Schätzer weist dich darauf hin, wenn Alter und Dienstjahre die Schwelle erreichen.</p>
 <h2 id="risiko">So senkst du das Risiko</h2>
 <ul>
 <li><b>Grund dokumentieren:</b> Leistungsmängel in Gesprächen festhalten und schriftlich verwarnen, bevor du kündigst (<a href="{up}vorlagen/verwarnung.html">Vorlage Verwarnung</a>).</li>
@@ -652,7 +737,7 @@ def build_rechner(B_, R, K):
 <p>Alle Zahlen und die Methode findest du in der <a href="{up}urteile/statistik.html">Urteils-Statistik Arbeitsrecht</a>.</p>
 <h2>Weitere Rechner</h2><div class="tool-chips">{''.join(f'<a class="tool-chip" href="{kk}.html" style="{B_.cat_style(cc)}">{B_.ICONS[cc]}{e(tt)}</a>' for kk, tt, _, cc in B_.tools.RECHNER)}</div>
 </div>
-<script>window.US_KOEF={json.dumps({k: round(v, 3) for k, v in ko.items() if k in ("dj", "al")})};window.US_JAHR={(R.get("stand") or "2026")[:4]};window.US_DATA={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>
+<script>window.US_GT={json.dumps([{k: v for k, v in x.items() if k != "date"} for x in gtd], ensure_ascii=False, separators=(",", ":"))};window.US_GTS={json.dumps({k: (round(v) if isinstance(v, float) else v) for k, v in gts.items() if k != "kat"})};window.US_ALT={json.dumps({k: round(v, 2) for k, v in alts.items()})};window.US_KOEF={json.dumps({k: round(v, 3) for k, v in ko.items() if k in ("dj", "al")})};window.US_JAHR={(R.get("stand") or "2026")[:4]};window.US_DATA={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>
 <script>{RECHNER_JS}</script>"""
     ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Entschädigungs-Schätzer bei Kündigung", "applicationCategory": "BusinessApplication",
            "operatingSystem": "Web", "url": B_.SITE_URL + "rechner/entschaedigung.html", "inLanguage": "de-CH", "isAccessibleForFree": True,

@@ -243,3 +243,8 @@ In Brevo (einmalig, von Hand):
 - Kantonale Urteile, die das Bundesgericht gutgeheissen oder zurückgewiesen hat, fallen weg (Abgleich über Kanton, Datum, Inhalt).
 - Manuelle Korrekturen: `korrekturen.json` (Bundesgericht, Schlüssel = Aktenzeichen) und
   `korrekturen_kantone.json` (kantonal, Schlüssel = entscheidsuche-ID; `{"ausschliessen": true}` entfernt ein Urteil).
+- Genugtuung (Fallart «Persönlichkeitsverletzung oder Mobbing»): `genugtuung.json`, von Hand geprüfte Urteile
+  (Bundesgericht und kantonal) mit zugesprochenem Betrag in CHF oder 0 = abgewiesen und Kategorie
+  (mobbing, ruf, diskrim, andere). Wird nicht automatisch nachgeführt; neue Urteile von Hand ergänzen.
+- Abgangsentschädigung (Art. 339b–339d OR) und Hinweis für ältere Mitarbeitende (ab 55) erscheinen im Schätzer als
+  Regeln; die Zahlen für ältere Mitarbeitende kommen aus den Urteilen zur missbräuchlichen Kündigung.
