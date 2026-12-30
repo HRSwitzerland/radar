@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-29",
+  "stand": "2026-12-30",
   "quelle": "entscheidsuche.ch (offene Daten, Volltexte des Bundesgerichts)",
   "hinweis": "Automatisch erzeugt von scripts/urteile_feed.py. 'erfasst' = Tag, an dem das Urteil hier erstmals auftauchte.",
   "urteile": [
@@ -339,32 +339,6 @@
       "volltext": "data/urteile/8C_351-2026.txt",
       "quelle": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-351-2026_2026-11-05.html",
       "bger_url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F05-11-2026-8C_351-2026",
-      "erfasst": "2026-12-14"
-    },
-    {
-      "ref": "8C_306/2026",
-      "date": "2026-10-30",
-      "abteilung": "8C",
-      "sprache": "de",
-      "titel": "Bundesgericht III. Öffentlich-rechtliche Abteilung (I. Sozialrechtliche Abteilung) 30.10.2026 8C_306/2026",
-      "gegenstand": "Unfallversicherung (Kausalzusammenhang)",
-      "ergebnis": "1. Die Beschwerde wird abgewiesen. 2. Die Gerichtskosten von Fr. 800.- werden der Beschwerdeführerin auferlegt. 3. Dieses Urteil wird den Parteien, dem Versicherungsgericht des Kantons Solothurn und dem Bundesamt für Gesundheit schriftlich mitgeteilt. Luzern, 30. Oktober 2026 Im Namen der IV. öffent",
-      "volltext": "data/urteile/8C_306-2026.txt",
-      "quelle": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-306-2026_2026-10-30.html",
-      "bger_url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F30-10-2026-8C_306-2026",
-      "erfasst": "2026-12-14"
-    },
-    {
-      "ref": "8C_641/2025",
-      "date": "2026-10-30",
-      "abteilung": "8C",
-      "sprache": "de",
-      "titel": "Bundesgericht III. Öffentlich-rechtliche Abteilung (I. Sozialrechtliche Abteilung) 30.10.2026 8C_641/2025",
-      "gegenstand": "Unfallversicherung",
-      "ergebnis": "1. Die Beschwerde wird abgewiesen. 2. Das Gesuch um unentgeltliche Rechtspflege wird abgewiesen. 3. Die Gerichtskosten von Fr. 800.- werden dem Beschwerdeführer auferlegt. 4. Dieses Urteil wird den Parteien, dem Bundesamt für Gesundheit und der Schweizerischen Unfallversicherungsanstalt (Suva) schri",
-      "volltext": "data/urteile/8C_641-2025.txt",
-      "quelle": "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-641-2025_2026-10-30.html",
-      "bger_url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza%3A%2F%2F30-10-2026-8C_641-2025",
       "erfasst": "2026-12-14"
     },
     {
