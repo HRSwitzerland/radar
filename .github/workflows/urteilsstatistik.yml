@@ -42,6 +42,7 @@ jobs:
         run: |
           python scripts/urteilsstatistik_auswerten.py
           python scripts/urteilsstatistik_kantone_auswerten.py
+          python scripts/urteilsstatistik_ausgang.py
       - name: Speichern
         run: |
           rm -rf /tmp/us && cp -r data/urteilsstatistik /tmp/us

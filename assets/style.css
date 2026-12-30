@@ -1343,3 +1343,4 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 .es-extra { margin: 14px 0 4px; padding: 12px 16px; border-radius: 14px; background: var(--sun-soft); font-size: .92rem; }
 .es-extra p { margin: 6px 0; }
 .es-form [hidden] { display: none !important; }
+.es-risk { margin: 12px 0 4px; padding: 10px 14px; border-radius: 12px; background: var(--lilac); font-size: .93rem; }

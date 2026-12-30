@@ -527,6 +527,81 @@ def genugtuung():
     return out, st
 
 
+def ausgang_stats():
+    """Wie oft ging die Klage leer aus? Aus data/urteilsstatistik/ausgang.json (scripts/urteilsstatistik_ausgang.py)."""
+    try:
+        A = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "urteilsstatistik", "ausgang.json"), encoding="utf-8"))["urteile"]
+    except Exception:
+        return {}
+    out = {}
+    for art in ("336a", "337c"):
+        ja = sum(gw(x["date"]) for x in A if x["art"] == art and x["ausgang"] == "ja")
+        ni = sum(gw(x["date"]) for x in A if x["art"] == art and x["ausgang"] == "nichts")
+        n = sum(1 for x in A if x["art"] == art)
+        if n >= 50:
+            out[art] = {"n": n, "nichts": int(round(100 * ni / (ja + ni) / 5) * 5)}
+    return out
+
+
+def treffsicherheit(data, ko, jahr):
+    """Rechnet den Schätzer für jedes Urteil ohne dieses Urteil nach (wie im Browser) und prüft, ob der
+    tatsächliche Betrag in der angezeigten Spanne liegt."""
+    import math
+    KEY = ["rache", "schwanger", "gewerkschaft", "verdacht"]
+    def wq(arr, p):
+        srt = sorted(arr); tot = sum(w for _, w in srt); acc = 0
+        for v, w in srt:
+            acc += w
+            if acc >= tot * p:
+                return v
+        return srt[-1][0]
+    ga = lambda a: max(0, a - 45) / 10
+    r2 = lambda x: round(x * 2) / 2
+    out = {}
+    for art in ("336a", "337c"):
+        cases = [c for c in data if c["a"] == art]
+        if len(cases) < 30:
+            continue
+        inr = err = 0
+        for i, c0 in enumerate(cases):
+            dj, al, fac = c0["d"], c0["al"], list(c0["f"])
+            P = []
+            for j, c in enumerate(cases):
+                if j == i:
+                    continue
+                d = 0
+                if dj is not None:
+                    d += min(2, abs(math.log((dj + 1) / (c["d"] + 1))) * 1.3) if c["d"] is not None else 0.5
+                if al is not None:
+                    d += min(1.6, abs(al - c["al"]) / 9) if c["al"] else 0.45
+                d += sum(0.8 for k in fac if k not in c["f"]) + sum(0.45 for k in c["f"] if k not in fac and k in KEY)
+                P.append((c, d, 0.5 ** (max(0, jahr - int(c["y"])) / 10)))
+            def gew(sig):
+                ws = [math.exp(-(d / sig) ** 2) * r for _, d, r in P]
+                sw, sw2 = sum(ws), sum(w * w for w in ws)
+                return ws, (sw * sw / sw2 if sw2 else 0)
+            sig = 0.9
+            ws, eff = gew(sig)
+            while eff < 8 and sig < 4:
+                sig *= 1.35
+                ws, eff = gew(sig)
+            arr = []
+            for (c, d, r), w in zip(P, ws):
+                if w <= 1e-4:
+                    continue
+                v = c["m"]
+                if dj is not None and c["d"] is not None:
+                    v += ko["dj"] * (math.log(1 + dj) - math.log(1 + c["d"]))
+                if al is not None and c["al"]:
+                    v += ko["al"] * (ga(al) - ga(c["al"]))
+                arr.append((max(0.5, min(6, round(v * 4) / 4)), w))
+            lo, med, hi = r2(wq(arr, .25)), r2(wq(arr, .5)), r2(wq(arr, .75))
+            inr += lo <= c0["m"] <= hi
+            err += abs(c0["m"] - med)
+        out[art] = {"n": len(cases), "spanne": round(100 * inr / len(cases)), "abw": round(err / len(cases), 1)}
+    return out
+
+
 def alt_stats(R):
     """Entschädigung bei missbräuchlicher Kündigung: Personen ab 55 im Vergleich zu allen."""
     E = [x for x in R["entsch"] if x["art"] == "336a" and x["mt"] > 0]
@@ -544,6 +619,8 @@ angepasst:'Dienstjahre und Alter sind eingerechnet: Urteile mit weniger Dienstja
 s1:'sehr ähnlich',s2:'recht ähnlich',s3:'entfernt ähnlich',
 gt1:'Grundlage:',gt2:'Urteile mit zugesprochener Genugtuung, vom Bundesgericht und von kantonalen Gerichten, von Hand geprüft.',gt3:'Am stärksten zählen die',gt4:'Urteile zur gleichen Art der Verletzung.',gt5:'In weiteren',gt6:'Urteilen wiesen die Gerichte die Genugtuung ganz ab, meist weil die Verletzung nicht schwer genug war oder die Entschädigung für die Kündigung sie schon abgalt.',
 gtmax:'Höchster Betrag in den Urteilen:',
+n0:'Wie oft gab es gar nichts?',n1:'In rund',n336:'% der ausgewerteten Urteile zur missbräuchlichen Kündigung gab es keine Entschädigung, weil das Gericht die Kündigung nicht als missbräuchlich beurteilte. Die Spanne oben gilt für den Fall, dass es sie als missbräuchlich beurteilt.',n337:'% der ausgewerteten Urteile zur fristlosen Kündigung beurteilte das Gericht sie als gerechtfertigt; dann gibt es weder Entschädigung noch Lohn bis zum Ende der Kündigungsfrist. Die Spanne oben gilt für den Fall, dass sie ungerechtfertigt war.',ev1:'Rechnet man dieses Risiko ein, entspricht die Entschädigung im Mittel rund',ev2:'eine Orientierung, etwa für einen Vergleich.',
+t1:'Treffsicherheit:',t2:'Rechnet man den Schätzer für jedes Urteil ohne dieses Urteil nach, lag der tatsächliche Betrag in',t3:'% der Fälle in der Spanne; der wahrscheinlichste Wert lag im Mittel',t4:'Monatslöhne daneben.',
 gk:{mobbing:'Mobbing oder sexuelle Belästigung',ruf:'Rufschädigung oder ungerechtfertigter Verdacht',diskrim:'Diskriminierung, z.B. wegen Schwangerschaft',andere:'Verletzende Kündigung oder andere Verletzung der Fürsorgepflicht'},
 ph1:'Zusätzliche Genugtuung:',ph2:'Nur bei einer schweren Verletzung der Persönlichkeit, die über die Kündigung hinausgeht. In den ausgewerteten Urteilen meist',ph3:'Wähle oben «Persönlichkeitsverletzung oder Mobbing», um sie für deinen Fall zu schätzen.',
 al1:'Ältere Mitarbeitende:',al2:'Bei Personen ab 55 sprachen die Gerichte im Mittel',al3:'Monatslöhne zu (mittlere Hälfte',al4:'über alle Altersgruppen',al5:'Für ältere Mitarbeitende mit langer Dienstzeit gilt eine erhöhte Fürsorgepflicht: vor der Kündigung anhören und mildere Lösungen prüfen. Das Alter allein macht eine Kündigung aber nicht missbräuchlich, massgebend sind alle Umstände.',
@@ -612,7 +689,9 @@ var pos=Math.max(0,Math.min(100,med/6*100)),pl=lo/6*100,ph=hi/6*100;
 var h='<div class="es-result"><p class="es-big">'+(lo===hi?fm(lo):fm(lo)+'–'+fm(hi))+' <span>'+mlw(hi)+'</span></p>';
 h+='<p class="es-med">'+L.oft+' <b>'+fm(med)+' '+mlw(med)+'</b>'+(lohn?' (≈ <b>'+chf(med*lohn*fak13)+'</b>, '+L.spanne+' '+chf(lo*lohn*fak13)+' – '+chf(hi*lohn*fak13)+')':'')+'</p>';
 h+='<div class="es-scale" aria-hidden="true"><span class="es-range" style="left:'+pl+'%;width:'+Math.max(2,ph-pl)+'%"></span><span class="es-dot" style="left:'+pos+'%"></span><span class="es-t0">0</span><span class="es-t6">'+L.max+'</span></div>';
-h+='<p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+'</p>'+(mv?'<p class="es-mv">'+L.mv1+' −'+Math.round(mv*100)+' %. '+L.mv2+'</p>':'')+'</div>';
+var AU=(window.US_AUS||{})[art],TR=(window.US_TREF||{})[art==='glg'?'336a':art];
+if(AU&&(art==='336a'||art==='337c')){var evm=med*(1-AU.nichts/100);h+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
+h+='<p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+String(TR.abw).replace('.',',')+' '+L.t4:'')+'</p>'+(mv?'<p class="es-mv">'+L.mv1+' −'+Math.round(mv*100)+' %. '+L.mv2+'</p>':'')+'</div>';
 h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
 var wmax=pool.length?pool[0]._w:1;
 pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)info.push(fm(c.d)+' '+(c.d===1?L.dj1:L.dj));if(c.al)info.push(c.al+' '+L.alt);
@@ -637,6 +716,15 @@ def build_rechner(B_, R, K):
     ko = koeffizienten(R)
     gtd, gts = genugtuung()
     alts = alt_stats(R)
+    aus = ausgang_stats()
+    tref = treffsicherheit(data, ko, int((R.get("stand") or "2026")[:4]))
+    kurz_aus = f" In rund {aus['336a']['nichts']} Prozent der Urteile zur missbräuchlichen Kündigung gab es aber gar nichts." if aus.get("336a") else ""
+    genau_html = ""
+    if aus and tref:
+        a6, a7, t6, t7 = aus.get("336a", {}), aus.get("337c", {}), tref.get("336a", {}), tref.get("337c", {})
+        genau_html = f"""<h2 id="genauigkeit">Wie oft gibt es nichts, und wie genau ist der Schätzer?</h2>
+<p><b>Oft gibt es gar nichts:</b> In rund {a6.get("nichts", 0)} Prozent der ausgewerteten Urteile zur missbräuchlichen Kündigung erhielt die gekündigte Person keine Entschädigung, weil das Gericht die Kündigung nicht als missbräuchlich beurteilte. Bei der fristlosen Kündigung war es rund {a7.get("nichts", 0)} Prozent: Dort hielt das Gericht die fristlose Kündigung für gerechtfertigt. Grundlage sind {a6.get("n", 0)} beziehungsweise {a7.get("n", 0)} Urteile des Bundesgerichts und kantonaler Gerichte. Der Ausgang wurde automatisch aus dem Urteilstext und dem Verfahrensausgang bestimmt und an Stichproben geprüft. Weil vor allem strittige Fälle vor Gericht landen und veröffentlicht werden, ist das ein Richtwert, keine Wahrscheinlichkeit für den Einzelfall.</p>
+<p><b>Treffsicherheit:</b> Für jedes der {t6.get("n", 0) + t7.get("n", 0)} Urteile mit bezifferter Entschädigung hat der Schätzer das Ergebnis berechnet, ohne dieses Urteil zu kennen. Bei der missbräuchlichen Kündigung lag der tatsächliche Betrag in {t6.get("spanne", 0)} Prozent der Fälle in der angezeigten Spanne, bei der fristlosen in {t7.get("spanne", 0)} Prozent. Der wahrscheinlichste Wert lag im Mittel {str(t6.get("abw", 0)).replace(".", ",")} beziehungsweise {str(t7.get("abw", 0)).replace(".", ",")} Monatslöhne daneben. Dienstjahre, Alter und Umstände verbessern die Schätzung nur wenig: Gerichte entscheiden stark nach den Umständen des Einzelfalls. Der Schätzer zeigt deshalb den üblichen Rahmen, nicht den Betrag im konkreten Fall.</p>"""
     n = len(data)
     n336 = sum(1 for d in data if d["a"] == "336a")
     n337 = sum(1 for d in data if d["a"] == "337c")
@@ -652,6 +740,8 @@ def build_rechner(B_, R, K):
          f"Die Arbeitgeberin schuldet den Lohn bis zum Ende der ordentlichen Kündigungsfrist, abzüglich dessen, was die Person anderweitig verdient (Art. 337c Abs. 1 und 2 OR). Dazu kommt eine Entschädigung von höchstens sechs Monatslöhnen. Gerichte sprachen meist {l7} bis {h7} Monatslöhne zu, im Mittel {m7}."),
         ("Wie hoch ist die Entschädigung bei missbräuchlicher Kündigung im Durchschnitt?",
          f"Im Mittel {m6} Monatslöhne, die mittlere Hälfte der Urteile liegt zwischen {l6} und {h6} Monatslöhnen. Grundlage sind {n336} Schweizer Urteile mit bezifferter Entschädigung, neuere Urteile zählen stärker."),
+        ("Wie oft geht eine Klage wegen missbräuchlicher Kündigung leer aus?",
+         f"Oft: In rund {aus.get('336a', {}).get('nichts', 0)} Prozent der ausgewerteten Urteile gab es keine Entschädigung, weil das Gericht die Kündigung nicht als missbräuchlich beurteilte. Bei der fristlosen Kündigung hielt das Gericht sie in rund {aus.get('337c', {}).get('nichts', 0)} Prozent der Fälle für gerechtfertigt. Für Arbeitgeber heisst das: Eine gut begründete und dokumentierte Kündigung hat vor Gericht gute Chancen."),
         ("Wovon hängt die Höhe der Entschädigung ab?",
          "Massgebend sind die Schwere des Fehlverhaltens der kündigenden Partei, die Dauer des Arbeitsverhältnisses, das Alter, die wirtschaftlichen Folgen für die gekündigte Person und ein allfälliges Mitverschulden. Langjährige und ältere Mitarbeitende erhalten in den Urteilen deutlich mehr, ein Mitverschulden senkt die Entschädigung."),
         ("Wie gross ist das Risiko bei der Kündigung älterer Mitarbeitender?",
@@ -692,7 +782,7 @@ def build_rechner(B_, R, K):
   <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="{up}tools.html">Tools</a> › <a href="index.html">Rechner</a></div><span class="hand">Neu</span>
   <h1>Was kostet eine Kündigung? Entschädigungs-Schätzer</h1>
   <p class="lead">Wie hoch ist das Kostenrisiko bei einer missbräuchlichen oder ungerechtfertigten fristlosen Kündigung? Gib die Eckdaten deines Falls ein: Der Schätzer sucht die ähnlichsten von {n} Schweizer Urteilen und zeigt dir die übliche Entschädigung.</p>
-  <p class="es-kurz">Kurz gesagt: Gerichte sprechen bei missbräuchlicher Kündigung meist {l6} bis {h6} Monatslöhne zu, bei ungerechtfertigter fristloser Kündigung {l7} bis {h7}. Das Maximum von sechs Monatslöhnen ist selten.</p></div>
+  <p class="es-kurz">Kurz gesagt: Gerichte sprechen bei missbräuchlicher Kündigung meist {l6} bis {h6} Monatslöhne zu, bei ungerechtfertigter fristloser Kündigung {l7} bis {h7}. Das Maximum von sechs Monatslöhnen ist selten.{kurz_aus}</p></div>
 </div></section>
 <div class="narrow page calc-page" style="{B_.cat_style('arbeitsrecht')}">
 {form}
@@ -706,6 +796,7 @@ def build_rechner(B_, R, K):
         ("Gerichtskosten", "keine bis CHF 30’000 Streitwert", "keine bis CHF 30’000 Streitwert"),
         ("Anwalt", "eigene Kosten; wer verliert, zahlt unter Umständen der Gegenseite eine Parteientschädigung", "eigene Kosten; wer verliert, zahlt unter Umständen der Gegenseite eine Parteientschädigung")])}
 <p><b>Beispiel:</b> Monatslohn CHF 8’000, fristlose Entlassung ohne genügenden Grund, Kündigungsfrist drei Monate. Lohn für die Kündigungsfrist CHF 24’000, dazu eine Entschädigung von meist {l7} bis {h7} Monatslöhnen. Das ergibt rund CHF {chf(bsp_lo)} bis {chf(bsp_hi)}, ohne Anwaltskosten und Sozialversicherungsbeiträge auf dem Lohn.</p>
+{genau_html}
 <h2 id="genugtuung">Genugtuung bei Mobbing und Persönlichkeitsverletzung</h2>
 <p>Verletzt der Arbeitgeber die Persönlichkeit einer Mitarbeiterin oder eines Mitarbeiters schwer, kann das Gericht eine Genugtuung zusprechen (Art. 328 und 49 OR). Sie wird in Franken bemessen, nicht in Monatslöhnen, und hat kein gesetzliches Maximum. In den ausgewerteten Urteilen lag sie meist bei CHF {chf(gts.get("lo", 0))} bis {chf(gts.get("hi", 0))}, im Mittel bei CHF {chf(gts.get("med", 0))}; der höchste Betrag waren CHF {chf(gts.get("max", 0))}. In {gts.get("n_null", 0)} von {gts.get("n", 0)} Urteilen gab es gar keine Genugtuung.</p>
 {table(["Art der Verletzung", "Urteile mit Genugtuung", "Betrag im Mittel"], [(e(v), str(gts["kat"][k][0]), "CHF " + chf(gts["kat"][k][1]) if gts["kat"][k][0] else "–") for k, v in GT_KAT.items()]) if gts else ""}
@@ -737,7 +828,7 @@ def build_rechner(B_, R, K):
 <p>Alle Zahlen und die Methode findest du in der <a href="{up}urteile/statistik.html">Urteils-Statistik Arbeitsrecht</a>.</p>
 <h2>Weitere Rechner</h2><div class="tool-chips">{''.join(f'<a class="tool-chip" href="{kk}.html" style="{B_.cat_style(cc)}">{B_.ICONS[cc]}{e(tt)}</a>' for kk, tt, _, cc in B_.tools.RECHNER)}</div>
 </div>
-<script>window.US_GT={json.dumps([{k: v for k, v in x.items() if k != "date"} for x in gtd], ensure_ascii=False, separators=(",", ":"))};window.US_GTS={json.dumps({k: (round(v) if isinstance(v, float) else v) for k, v in gts.items() if k != "kat"})};window.US_ALT={json.dumps({k: round(v, 2) for k, v in alts.items()})};window.US_KOEF={json.dumps({k: round(v, 3) for k, v in ko.items() if k in ("dj", "al")})};window.US_JAHR={(R.get("stand") or "2026")[:4]};window.US_DATA={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>
+<script>window.US_GT={json.dumps([{k: v for k, v in x.items() if k != "date"} for x in gtd], ensure_ascii=False, separators=(",", ":"))};window.US_GTS={json.dumps({k: (round(v) if isinstance(v, float) else v) for k, v in gts.items() if k != "kat"})};window.US_ALT={json.dumps({k: round(v, 2) for k, v in alts.items()})};window.US_AUS={json.dumps(aus)};window.US_TREF={json.dumps(tref)};window.US_KOEF={json.dumps({k: round(v, 3) for k, v in ko.items() if k in ("dj", "al")})};window.US_JAHR={(R.get("stand") or "2026")[:4]};window.US_DATA={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>
 <script>{RECHNER_JS}</script>"""
     ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Entschädigungs-Schätzer bei Kündigung", "applicationCategory": "BusinessApplication",
            "operatingSystem": "Web", "url": B_.SITE_URL + "rechner/entschaedigung.html", "inLanguage": "de-CH", "isAccessibleForFree": True,
