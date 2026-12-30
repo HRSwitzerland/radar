@@ -1,0 +1,608 @@
+{
+ "TI_TRAC_002_12-1995-313_1996-01-30": {
+  "entsch": null
+ },
+ "NE_TC_005_CCC-1997-7260_1997-05-12": {
+  "merkmale_patch": {
+   "dienstjahre": 0.5
+  }
+ },
+ "TI_TRAC_002_12-1997-16_1997-06-27": {
+  "entsch": null
+ },
+ "TI_TRAC_002_12-1997-151_1997-10-30": {
+  "entsch": null
+ },
+ "NE_TC_005_CCC-1997-7313_1998-03-24": {
+  "merkmale_patch": {
+   "dienstjahre": 1
+  }
+ },
+ "TI_TRAC_002_12-1998-12_1998-09-16": {
+  "entsch": null
+ },
+ "TI_TRAC_002_12-1998-229_1999-01-13": {
+  "merkmale_patch": {
+   "dienstjahre": 4.5
+  }
+ },
+ "TI_TRAC_002_12-1998-130_1999-03-12": {
+  "entsch": null
+ },
+ "TI_TRAC_002_12-1999-226_2000-02-02": {
+  "entsch": null
+ },
+ "NE_TC_005_CCC-2000-49_2000-08-08": {
+  "merkmale_patch": {
+   "dienstjahre": 4
+  }
+ },
+ "NE_TC_005_CCC-2000-121_2001-02-12": {
+  "merkmale_patch": {
+   "dienstjahre": 38,
+   "alter": 61
+  }
+ },
+ "GE_CJ_003_C-29472-2000_2002-07-09": {
+  "merkmale_patch": {
+   "dienstjahre": 1.5
+  }
+ },
+ "TI_TRAC_002_12-2002-72_2002-07-19": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-10742-2001_2002-08-14": {
+  "entsch": null
+ },
+ "TI_TRAC_002_12-2002-69_2002-10-16": {
+  "entsch": null
+ },
+ "TI_TRAC_002_12-2002-92_2002-10-30": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-23183-2000_2002-11-12": {
+  "merkmale_patch": {
+   "dienstjahre": 15,
+   "alter": 55
+  }
+ },
+ "NE_TC_005_CCC-2003-34-35_2003-07-21": {
+  "merkmale_patch": {
+   "dienstjahre": 9
+  }
+ },
+ "GE_CJ_003_C-5464-2003_2004-01-26": {
+  "merkmale_patch": {
+   "dienstjahre": 1.5
+  }
+ },
+ "NE_TC_001_CC-2001-62_2004-05-10": {
+  "merkmale_patch": {
+   "dienstjahre": 1.5
+  }
+ },
+ "GE_CJ_003_C-3904-2002_2004-10-13": {
+  "entsch": null
+ },
+ "NE_TC_005_CCC-2004-40_2004-11-24": {
+  "merkmale_patch": {
+   "dienstjahre": null
+  }
+ },
+ "GE_CJ_003_C-8645-2002_2005-01-25": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-25143-2002_2005-02-09": {
+  "merkmale_patch": {
+   "dienstjahre": 26,
+   "alter": 52
+  }
+ },
+ "NE_TC_005_CCC-2005-16_2005-09-21": {
+  "merkmale_patch": {
+   "dienstjahre": null
+  }
+ },
+ "GE_CJ_003_C-6257-2004_2005-10-04": {
+  "merkmale_patch": {
+   "dienstjahre": 1
+  }
+ },
+ "GE_CJ_003_C-21343-2003_2005-10-20": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-25448-2003_2005-11-30": {
+  "entsch": null
+ },
+ "TI_TRAC_002_12-1996-159_1996-11-18": {
+  "entsch": {
+   "art": "336a",
+   "mt": 2,
+   "quelle": "hand"
+  }
+ },
+ "GE_CJ_003_C-12716-2003_2006-01-12": {
+  "merkmale_patch": {
+   "dienstjahre": 4
+  }
+ },
+ "GR_KG_006_ZF-2006-33_2006-07-11": {
+  "entsch": {
+   "art": "336a",
+   "mt": 1,
+   "quelle": "hand"
+  }
+ },
+ "TI_TRAC_002_12-2006-1_2007-01-16": {
+  "entsch": {
+   "art": "337c",
+   "mt": 2,
+   "quelle": "hand"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 1.5
+  }
+ },
+ "GE_CJ_003_C-26281-2005_2007-02-22": {
+  "merkmale_patch": {
+   "dienstjahre": 18,
+   "alter": 56
+  }
+ },
+ "GE_CJ_003_C-3941-2005_2007-03-09": {
+  "merkmale_patch": {
+   "dienstjahre": 20,
+   "alter": null
+  }
+ },
+ "ZH_OG_999_AN070039-L_2007-03-13": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-22179-2006_2007-08-07": {
+  "entsch": null
+ },
+ "NE_TC_005_CCC-2007-54_2007-08-30": {
+  "merkmale_patch": {
+   "dienstjahre": 1
+  }
+ },
+ "GE_CJ_003_C-27579-2005_2008-02-11": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-14705-2006_2008-02-27": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-16261-2007_2008-07-17": {
+  "merkmale_patch": {
+   "dienstjahre": 0.5
+  }
+ },
+ "GE_CJ_003_C-12360-2006_2008-09-25": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-6913-2007_2008-12-19": {
+  "entsch": null
+ },
+ "NE_TC_005_CCC-2008-66_2009-02-02": {
+  "merkmale_patch": {
+   "dienstjahre": 2.5
+  }
+ },
+ "GE_CJ_003_C-9922-2007_2009-02-13": {
+  "merkmale_patch": {
+   "dienstjahre": 2.5,
+   "alter": 46
+  }
+ },
+ "GE_CJ_003_C-17078-2007_2009-02-16": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-29130-2007_2009-05-28": {
+  "merkmale_patch": {
+   "dienstjahre": 0.5
+  }
+ },
+ "GE_CJ_003_C-18187-2006_2009-06-29": {
+  "merkmale_patch": {
+   "dienstjahre": 1
+  }
+ },
+ "VD_TC_010_e7f6cfc7-9fce-4c3c-8606-d66328e40ec1": {
+  "merkmale_patch": {
+   "dienstjahre": 20,
+   "alter": 64
+  }
+ },
+ "GE_CJ_003_C-2695-2007_2009-09-15": {
+  "merkmale_patch": {
+   "dienstjahre": 2.5
+  }
+ },
+ "VD_TC_010_81265666-a32d-4307-bf1c-be64e4f2e37c": {
+  "merkmale_patch": {
+   "dienstjahre": null
+  }
+ },
+ "VD_TC_007_3eed8af8-455a-42c5-bdb8-02ecd5b47524": {
+  "entsch": null
+ },
+ "VD_TC_010_ca7ccd14-0a20-4ad8-a620-1afdd92cb75c": {
+  "entsch": null
+ },
+ "VD_TC_010_3bbd6f9a-32c5-403d-85a8-9f0b046d5528": {
+  "merkmale_patch": {
+   "dienstjahre": 0.25
+  }
+ },
+ "GE_CJ_003_C-27348-2008_2010-05-26": {
+  "entsch": null
+ },
+ "VD_TC_010_d74994a6-877b-4008-aa33-b90e88417bf2": {
+  "merkmale_patch": {
+   "dienstjahre": 1
+  }
+ },
+ "TI_TRAC_002_12-2009-168_2010-11-29": {
+  "entsch": null
+ },
+ "NE_TC_001_CC-2009-90_2011-05-19": {
+  "merkmale_patch": {
+   "dienstjahre": 12,
+   "alter": 38
+  }
+ },
+ "GE_CJ_003_C-28719-2009_2011-08-19": {
+  "merkmale_patch": {
+   "dienstjahre": null,
+   "alter": 48
+  }
+ },
+ "VD_TC_002_c8adb7b9-e2d7-4d30-9ff1-581c199c4ebd": {
+  "merkmale_patch": {
+   "dienstjahre": 2
+  }
+ },
+ "GE_CJ_003_C-5231-2010_2012-03-05": {
+  "entsch": null
+ },
+ "VD_TC_002_de719943-a8e1-4a46-aafc-8d97cca75de5": {
+  "entsch": {
+   "art": "337c",
+   "mt": 1,
+   "quelle": "hand"
+  }
+ },
+ "TI_TRAC_002_12-2011-107_2013-02-01": {
+  "entsch": null
+ },
+ "VD_TC_002_0459319a-b023-4b16-9365-48f6b3a30de6": {
+  "entsch": null
+ },
+ "VD_TC_002_3f12e635-b07b-4c9f-b4c0-78f0c1c342fc": {
+  "merkmale_patch": {
+   "dienstjahre": 1.5
+  }
+ },
+ "GE_CJ_003_C-10815-2008_2013-12-10": {
+  "merkmale_patch": {
+   "dienstjahre": null
+  }
+ },
+ "VD_TC_002_828c88cc-464a-436e-84f0-5124e7df0451": {
+  "merkmale_patch": {
+   "dienstjahre": null
+  }
+ },
+ "GE_CJ_003_C-9327-2011_2014-05-23": {
+  "entsch": null
+ },
+ "ZH_OG_001_LA130026_2014-10-13": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-28483-2011_2014-11-18": {
+  "entsch": null
+ },
+ "VD_TC_002_d88c3839-8c8f-42e0-a9f7-13f96016b0dd": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-27328-2013_2015-07-23": {
+  "merkmale_patch": {
+   "dienstjahre": 6.5
+  }
+ },
+ "NE_TC_002_CACIV-2015-38_2016-01-06": {
+  "merkmale_patch": {
+   "dienstjahre": 12
+  }
+ },
+ "VD_TC_002_c5757ab8-ee28-4f68-a727-49fb9ae25cf9": {
+  "entsch": null
+ },
+ "VD_TC_002_f3c67c98-b69a-4954-87f8-4db3c096b215": {
+  "entsch": null
+ },
+ "VD_TC_999_ca7efa2b-ce8a-4b48-a50e-c9e839bec69e": {
+  "entsch": null
+ },
+ "VD_TC_002_e0f520de-faf0-40d3-8959-dd6f9097f4bb": {
+  "merkmale_patch": {
+   "alter": 61
+  }
+ },
+ "TI_TRAC_002_12-2015-211_2017-02-20": {
+  "merkmale_patch": {
+   "alter": null
+  }
+ },
+ "GE_CJ_003_C-26902-2013_2017-02-27": {
+  "entsch": null
+ },
+ "VD_TC_002_1dcae89b-a994-4bef-b763-845f0bcd4840": {
+  "merkmale_patch": {
+   "alter": 24
+  }
+ },
+ "ZH_OG_001_LA170005_2017-05-03": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-9292-2015_2018-04-18": {
+  "entsch": {
+   "art": "337c",
+   "mt": 0.5,
+   "quelle": "hand"
+  }
+ },
+ "NE_TC_002_CACIV-2018-10_2018-07-06": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-8626-2016_2018-10-01": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-10450-2016_2018-10-09": {
+  "merkmale_patch": {
+   "dienstjahre": 0.5
+  }
+ },
+ "NE_TC_002_CACIV-2018-46_2018-11-12": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-266-2016_2018-11-19": {
+  "merkmale_patch": {
+   "dienstjahre": 1.5
+  }
+ },
+ "TI_TRAC_002_12-2018-33_2019-06-28": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-10277-2017_2020-01-13": {
+  "merkmale_patch": {
+   "dienstjahre": null
+  }
+ },
+ "GE_CJ_003_C-6597-2017_2020-02-27": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-7165-2018_2020-03-03": {
+  "entsch": null
+ },
+ "VD_TC_007_f5bed18c-5248-4b18-b3f3-7fb49cb4f218": {
+  "entsch": null
+ },
+ "TI_TRAC_002_12-2019-185_2020-09-02": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-23834-2018_2020-09-25": {
+  "merkmale_patch": {
+   "alter": 33
+  }
+ },
+ "VD_TC_002_032d505d-b6a6-4952-a225-c05bff3ca494": {
+  "merkmale_patch": {
+   "dienstjahre": 4.5
+  }
+ },
+ "VD_TC_002_4cec6631-2466-45b8-bff2-a2bffa1e32c2": {
+  "merkmale_patch": {
+   "dienstjahre": 7
+  }
+ },
+ "GE_CJ_003_C-14678-2019_2021-09-08": {
+  "merkmale_patch": {
+   "dienstjahre": 1.5,
+   "alter": 60
+  }
+ },
+ "NE_TC_002_CACIV-2021-48_2021-09-08": {
+  "merkmale_patch": {
+   "dienstjahre": 0
+  }
+ },
+ "GE_CJ_003_C-26693-2019_2021-11-30": {
+  "merkmale_patch": {
+   "alter": 59
+  }
+ },
+ "NE_TC_002_CACIV-2022-16_2022-04-21": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-24013-2017_2022-04-26": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-9304-2020_2022-05-29": {
+  "merkmale_patch": {
+   "dienstjahre": 2.5
+  }
+ },
+ "GE_CJ_003_C-25462-2018_2022-05-30": {
+  "merkmale_patch": {
+   "alter": 61
+  }
+ },
+ "VD_TC_002_de4cd8db-c6dc-4797-a175-03bf01e1feb5": {
+  "merkmale_patch": {
+   "dienstjahre": 2.5
+  }
+ },
+ "GE_CJ_003_C-15071-2020_2023-07-03": {
+  "merkmale_patch": {
+   "dienstjahre": 8
+  }
+ },
+ "GE_CJ_003_C-18092-2020_2023-07-03": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-27826-2019_2023-07-04": {
+  "entsch": null
+ },
+ "TI_TRAC_002_12-2023-67_2023-07-19": {
+  "entsch": null
+ },
+ "ZH_OG_001_LA220010_2023-08-04": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-30432-2018_2024-01-15": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-25408-2021_2024-03-19": {
+  "merkmale_patch": {
+   "dienstjahre": 3.5,
+   "alter": 49
+  }
+ },
+ "VD_TC_002_833200e6-e1f1-4b4e-a22f-137435d21316": {
+  "merkmale_patch": {
+   "alter": 52
+  }
+ },
+ "VD_TC_002_a32eb400-4bb3-4a34-bc8c-1e29041efd07": {
+  "merkmale_patch": {
+   "dienstjahre": 1
+  }
+ },
+ "VD_TC_999_84ef6e0d-e376-4a6a-8717-14e5d979eec5": {
+  "merkmale_patch": {
+   "alter": 58
+  }
+ },
+ "FR_TC_001_102-2024-103_2024-10-10": {
+  "merkmale_patch": {
+   "dienstjahre": 1.5
+  }
+ },
+ "VD_TC_010_8c38d083-b254-4cdd-80f5-31f84b5c905a": {
+  "entsch": null
+ },
+ "VD_TC_002_ba6e7e56-b335-45db-bf95-26d9cbeab738": {
+  "merkmale_patch": {
+   "alter": 62
+  }
+ },
+ "GE_CJ_003_C-26882-2018_2025-01-13": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-14570-2022_2025-01-22": {
+  "merkmale_patch": {
+   "dienstjahre": 0.5,
+   "alter": 26
+  }
+ },
+ "VD_TC_002_698c9c3b-2b45-4d3c-82f1-9c7f7b65a469": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-12514-2022_2025-04-28": {
+  "entsch": null
+ },
+ "ZG_OG_001_Z1-2024-17_2025-08-27": {
+  "entsch": {
+   "art": "337c",
+   "mt": 1,
+   "quelle": "hand"
+  }
+ },
+ "VD_TC_002_ed537915-44a4-403f-b22c-638c5708d414": {
+  "merkmale_patch": {
+   "alter": null
+  }
+ },
+ "GE_CJ_003_C-23408-2023_2025-11-10": {
+  "entsch": {
+   "art": "337c",
+   "mt": 0.75,
+   "quelle": "hand"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 0.5,
+   "alter": 35
+  }
+ },
+ "VD_TC_002_b834196a-fb72-45ab-8328-e9edc202f390": {
+  "merkmale_patch": {
+   "dienstjahre": 12
+  }
+ },
+ "GE_CJ_003_C-1095-2023_2025-12-08": {
+  "entsch": null
+ },
+ "VD_TC_002_3eaa20b0-bc54-42c9-a2bf-f4d901c70212": {
+  "merkmale_patch": {
+   "dienstjahre": 2
+  }
+ },
+ "GE_CJ_003_C-1669-2024_2026-05-15": {
+  "merkmale_patch": {
+   "dienstjahre": 1.5,
+   "alter": 59
+  }
+ },
+ "GE_CJ_003_C-12448-2023_2026-06-11": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-18575-2023_2026-06-17": {
+  "merkmale_patch": {
+   "dienstjahre": 9.5
+  }
+ },
+ "VD_TC_002_291c5864-2518-4191-8697-571bdf53b456": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-216-2023_2026-09-07": {
+  "merkmale_patch": {
+   "dienstjahre": 16
+  }
+ },
+ "GR_KG_006_ZF-2003-59_2004-03-16": {
+  "entsch": {
+   "art": "337c",
+   "mt": 2,
+   "quelle": "chf-hand"
+  }
+ },
+ "GE_CJ_003_C-21006-2013_2016-03-02": {
+  "entsch": {
+   "art": "337c",
+   "mt": 2.5,
+   "quelle": "chf-hand"
+  }
+ },
+ "GE_CJ_003_C-6934-2016_2017-06-21": {
+  "entsch": {
+   "art": "336a",
+   "mt": 0.5,
+   "quelle": "chf-hand"
+  }
+ },
+ "GE_CJ_003_C-24100-2020_2022-04-11": {
+  "entsch": {
+   "art": "336a",
+   "mt": 2,
+   "quelle": "chf-hand"
+  }
+ },
+ "FR_TC_001_102-2026-22_2026-06-17": {
+  "entsch": {
+   "art": "336a",
+   "mt": 6,
+   "quelle": "chf-hand"
+  }
+ }
+}

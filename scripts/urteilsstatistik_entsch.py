@@ -176,3 +176,47 @@ def merkmale(text):
     out["jahr_kuendigung"] = e_j
     out["faktoren"] = [k for k, rx in FAKTOREN.items() if len(re.findall(rx, t, re.I)) >= (2 if k in ("krankheit", "verdacht") else 1)]
     return out
+
+# ---------- Entschädigung nur in Franken: über den Monatslohn in Monatslöhne umrechnen ----------
+CHF_AMT = re.compile(r"(?:CHF|Fr\.|SFr\.)\s?(\d{1,3}(?:['’ ]\d{3})+|\d{3,6})(?:[.,]\d{2})?|(\d{1,3}(?:['’ ]\d{3})+|\d{3,6})(?:[.,]\d{2})?\s?(?:fr\.|francs|CHF|Franken)", re.I)
+CHF_KW = re.compile(r"indemnit[ée]s?\s(?:pour (?:licenciement|congé|résiliation)|(?:fondée |basée )?(?:sur|selon|au sens de|en vertu de) l'art(?:icle)?\.? 33[67]|de l'art\.? 33[67])|"
+                    r"336a|337c (?:al\.|Abs\.|cpv\.) ?3|Entschädigung (?:gemäss|nach|wegen|aus|im Sinne von) (?:Art\. ?)?33[67]|"
+                    r"Entschädigung wegen (?:missbräuchlicher|ungerechtfertigter)|Pönale|pénalité|"
+                    r"indennit[àa] (?:per (?:licenziamento|disdetta)|ai sensi dell'art\.? 33[67])", re.I)
+
+
+def chf_monate(text, fallback_art=None, kantonal=False):
+    """Entschädigung, die nur in Franken genannt ist, in Monatslöhne umrechnen. Nur wenn der Betrag genau
+    (±7 %) einem Vielfachen eines halben Monatslohns entspricht (mit oder ohne 13. Monatslohn)."""
+    m = merkmale(text)
+    lohn = m.get("lohn")
+    if not lohn or not (1500 <= lohn <= 40000):
+        return None
+    grenze = 0
+    if kantonal:
+        m0 = RECHT.search(text)
+        if m0 and m0.start() < len(text) * 0.85:
+            grenze = len(saetze(text[:m0.start()]))
+    best = None
+    for i, s in enumerate(saetze(text)):
+        if len(s) > 700 or not CHF_KW.search(s) or MON.search(s):
+            continue
+        if VERWEIS.search(s) or (PERSON.search(s) and not re.search(r"336a|337c (?:al\.|Abs\.) ?3", s)):
+            continue
+        if i < grenze and not GERICHT_SUBJ.search(s):
+            continue
+        if ANTRAG.search(s) or not POS.search(s):
+            continue
+        for a in CHF_AMT.finditer(s):
+            near = [k for k in CHF_KW.finditer(s) if abs(k.start() - a.start()) < 160]
+            if not near:
+                continue
+            betrag = int(re.sub(r"\D", "", a.group(1) or a.group(2)))
+            for basis in (lohn, lohn * 13 / 12):
+                v = betrag / basis
+                ziel = round(v * 2) / 2
+                if 0.5 <= ziel <= 6 and abs(v - ziel) <= 0.07 * ziel:
+                    best = {"i": i, "v": ziel, "art": art_aus(s, fallback_art), "betrag": betrag, "lohn": lohn, "satz": s[:400], "pos": True, "antrag": False}
+                    break
+    return best if best and best["art"] else None
+

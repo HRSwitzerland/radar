@@ -338,7 +338,11 @@ def main():
         rec["entsch"] = {"art": b["art"], "mt": b["v"], "quelle": "auto"} if b else None
         rec["merkmale"] = ENT.merkmale(r["_text"])
         rec.pop("entsch_kand", None)
-        rec.update(korr.get(r["ref"], {}))
+        k_ = dict(korr.get(r["ref"], {}))
+        mp_ = k_.pop("merkmale_patch", None)
+        rec.update(k_)
+        if mp_:
+            rec["merkmale"] = {**(rec.get("merkmale") or {}), **mp_}
         out.append(rec)
     json.dump({"stand": date.today().isoformat(), "urteile": out}, open(os.path.join(D, "urteile.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     # Kurzbericht

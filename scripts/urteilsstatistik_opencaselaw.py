@@ -28,6 +28,54 @@ NICHT = re.compile(r"^(bger|bge|bvger|bstger|bpatger|mkg|ecthr|hudoc|untb|unwgad
                    r"steuer|admin|baurek|strafg|straf_|_vg|_sv|_vwg|asyl", re.I)
 
 
+# Zuordnung Datei/Kammer -> Hierarchie-Code wie bei entscheidsuche (nur obere kantonale Zivilinstanzen)
+def hierarchie(datei, kammer, docket):
+    b = os.path.basename(datei).replace(".parquet", "")
+    k = (kammer or "").strip()
+    d = (docket or "").strip()
+    if b == "ge_gerichte":
+        return "GE_CJ_003_ocl" if (k == "CAPH" or d.startswith("CAPH")) else None
+    if b == "vd_gerichte":
+        return "VD_TC_ocl" if k in ("CACI", "CREC", "CCIV") else None
+    if b == "ti_gerichte":
+        m = re.match(r"(\d\d)\.", d)
+        return "TI_TRAC_ocl" if (m and 11 <= int(m.group(1)) <= 17) or k in [str(i) for i in range(11, 18)] else None
+    if b == "zh_obergericht":
+        return "ZH_OG_ocl" if "Zivilkammer" in k else None
+    if b == "ne_gerichte":
+        return "NE_TC_ocl" if k in ("CACIV", "CCC", "CC", "CCIV") else None
+    if b == "gr_gerichte":
+        return "GR_KG_ocl" if k in ("ZK1", "ZK2", "ZF", "ZB") else None
+    if b == "fr_gerichte":
+        return "FR_TC_ocl" if (not k or "appel civil" in k) else None
+    if b == "bs_appellationsgericht":
+        return "BS_APG_ocl" if k in ("ZB", "BEZ", "ZK") else None
+    if b == "bl_gerichte":
+        return "BL_KG_ocl" if k in ("", "Kantonsgericht", "Kantonsgericht, Abteilung Zivilrecht") else None
+    if b == "so_gerichte":
+        return "SO_OG_ocl" if (k == "Zivilkammer" or k.startswith("ZK")) else None
+    if b == "vs_gerichte":
+        return "VS_BZG_ocl" if re.match(r"Kantonsgericht / [ZC]", k) else None
+    if b in ("ag_gerichte", "ag_zivilgericht"):
+        return "AG_OG_ocl" if (k in ("AGVE", "ZOR", "ZVE") or "Zivilkammer" in k) else None
+    if b == "be_zivilstraf":
+        return "BE_OG_ocl" if k == "ZK" else None
+    if b == "zg_obergericht":
+        return "ZG_OG_ocl" if k in ("Z1", "Z2", "Zivilabteilung", "BZ") else None
+    if b == "tg_gerichte":
+        return "TG_OG_ocl" if k.startswith("Obergericht") else None
+    if b == "lu_gerichte":
+        return "LU_KG_ocl" if (not k or "Kantonsgericht / 1" in k or "Obergericht" in k) else None
+    if b == "ar_gerichte":
+        return "AR_OG_ocl" if k in ("", "Obergericht") else None
+    einfach = {"sg_kantonsgericht": "SG_KG", "sz_gerichte": "SZ_KG", "gl_gerichte": "GL_OG", "nw_gerichte": "NW_OG",
+               "ow_gerichte": "OW_OG", "ur_gerichte": "UR_OG", "ai_gerichte": "AI_KG", "sh_obergericht": "SH_OG", "ju_gerichte": "JU_TC"}
+    return einfach[b] + "_ocl" if b in einfach else None
+
+
+ZAHL = re.compile(r"\b\d{1,3}(?:['’]\d{3})+(?:[.,]\d{2})?\b")
+
+
 def norm_ref(r):
     return re.sub(r"[^0-9A-Za-z]", "", r or "").upper()
 
@@ -47,13 +95,31 @@ def laden(pfad):
 
 
 def bestand():
-    refs = set()
+    """Refs von entscheidsuche, dazu ein Index (Kanton, Datum) -> Frankenbeträge für den inhaltlichen Abgleich,
+    weil GE und VD bei opencaselaw andere Nummern tragen (CAPH/…, P3…)."""
+    refs, idx, rohrefs = set(), {}, set()
     p = os.path.join(OUT, "kantone_texte.jsonl.gz")
     if os.path.exists(p):
         for line in gzip.open(p, "rt", encoding="utf-8"):
             d = json.loads(line)
             refs.add(norm_ref(d.get("ref")))
-    return refs
+            if re.match(r"C/\d+/\d{4}$", d.get("ref") or ""):
+                rohrefs.add(d["ref"])
+            kt = (d.get("hierarchy") or d.get("id") or "")[:2]
+            idx.setdefault((kt, (d.get("date") or "")[:10]), []).append(set(ZAHL.findall(d.get("text") or "")))
+    return refs, idx, rohrefs
+
+
+def doppelt(t, kt, datum, idx, rohrefs):
+    kopf = t[:3000]
+    for m in re.finditer(r"C/\d+/\d{4}", kopf):
+        if m.group(0) in rohrefs:
+            return True
+    kand = idx.get((kt, datum), [])
+    if not kand:
+        return False
+    z = set(ZAHL.findall(t))
+    return any(len(z & k) >= 2 for k in kand) or (len(kand) == 1 and not z)
 
 
 def main():
@@ -62,9 +128,18 @@ def main():
     print("Dateien (kantonal, gefiltert):", len(files), flush=True)
     for p, s in sorted(files, key=lambda x: -x[1]):
         print(f"  {p}  {s / 1e6:.0f} MB")
-    have = bestand()
+    have, idx, rohrefs = bestand()
     print("Bestand entscheidsuche:", len(have), flush=True)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from urteilsstatistik_kantone_auswerten import ist_arbeitsrecht
+    gesehen = set()
     out = []
+    if modus == "holen":
+        files = [f for f in files if hierarchie(f[0], "", "") is not None or os.path.basename(f[0]) in (
+            "ge_gerichte.parquet", "vd_gerichte.parquet", "ti_gerichte.parquet", "zh_obergericht.parquet", "ne_gerichte.parquet",
+            "gr_gerichte.parquet", "bs_appellationsgericht.parquet", "so_gerichte.parquet", "vs_gerichte.parquet", "ag_gerichte.parquet",
+            "ag_zivilgericht.parquet", "be_zivilstraf.parquet", "zg_obergericht.parquet", "tg_gerichte.parquet")]
+        print("Dateien für holen:", len(files), flush=True)
     for p, s in files:
         try:
             pf, ziel = laden(p)
@@ -89,8 +164,25 @@ def main():
                 kammern[(row.get("court"), (row.get("chamber") or "")[:60])] += 1
                 neu = norm_ref(row.get("docket_number")) not in have
                 stat["neu"] += neu
-                if modus == "holen" and neu:
-                    out.append({"id": "ocl:" + str(row.get("decision_id")), "ref": row.get("docket_number") or "",
+                if modus != "holen" or not neu:
+                    continue
+                hier = hierarchie(p, row.get("chamber"), row.get("docket_number"))
+                if not hier:
+                    stat["kein_gericht"] += 1
+                    continue
+                if not ist_arbeitsrecht(t):
+                    stat["kein_arbeitsrecht"] += 1
+                    continue
+                if doppelt(t, hier[:2], d, idx, rohrefs):
+                    stat["doppelt"] += 1
+                    continue
+                nr = norm_ref(row.get("docket_number")) + d
+                if nr in gesehen:
+                    continue
+                gesehen.add(nr)
+                stat["neu_ok"] += 1
+                if True:
+                    out.append({"id": "ocl:" + str(row.get("decision_id")), "ref": row.get("docket_number") or "", "hierarchy": hier,
                                 "date": d, "lang": row.get("language") or "", "court_ocl": row.get("court") or "",
                                 "chamber": row.get("chamber") or "", "canton": (row.get("canton") or "").upper(),
                                 "title": (row.get("title") or "")[:300], "laenge": len(t),
@@ -108,7 +200,8 @@ def main():
         with gzip.open(os.path.join(OUT, "kantone_ocl_texte.jsonl.gz"), "wt", encoding="utf-8") as f:
             for r in out:
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
-        print("Neu gespeichert:", len(out))
+        print("Neu gespeichert:", len(out), "Grösse MB:", round(os.path.getsize(os.path.join(OUT, "kantone_ocl_texte.jsonl.gz")) / 1e6, 1))
+        print("pro Gericht:", Counter(r["hierarchy"] for r in out).most_common())
 
 
 if __name__ == "__main__":

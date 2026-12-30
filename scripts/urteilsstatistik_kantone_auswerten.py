@@ -145,6 +145,9 @@ def berufung_von(t):
 
 def main():
     rows = A.lade("kantone_texte.jsonl.gz")
+    # zweite Quelle (opencaselaw.ch, CC0): nur Urteile, die bei entscheidsuche fehlen
+    if os.path.exists(os.path.join(D, "kantone_ocl_texte.jsonl.gz")):
+        rows += A.lade("kantone_ocl_texte.jsonl.gz")
     if not rows:
         print("keine kantonalen Daten")
         return
@@ -210,7 +213,11 @@ def main():
                "entsch": {"art": bst["art"], "mt": bst["v"], "quelle": "auto"} if bst else None,
                "merkmale": ENT.merkmale(t), "laenge": r.get("laenge"),
                "url": (r.get("meta") or {}).get("att_content_url")}
-        rec.update(korr.get(r["id"], {}))
+        k_ = dict(korr.get(r["id"], {}))
+        mp_ = k_.pop("merkmale_patch", None)
+        rec.update(k_)
+        if mp_:
+            rec["merkmale"] = {**(rec.get("merkmale") or {}), **mp_}
         if rec.get("ausschliessen"):
             raus["manuell"] += 1
             continue
