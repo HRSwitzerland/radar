@@ -83,7 +83,7 @@
 <div class="field"><label for="es-lohn">Gross monthly salary in CHF</label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="z.B. 7500"><small>optional, for the amount in francs</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13th month's salary agreed</label></div>
 </div>
 <fieldset class="es-kd"><legend>What applies to the case?</legend><div class="es-chks"><label class="es-chk"><input type="checkbox" name="fak" value="rache"> Retaliatory dismissal (after asserting claims)</label><label class="es-chk"><input type="checkbox" name="fak" value="krankheit"> Illness or incapacity for work involved</label><label class="es-chk"><input type="checkbox" name="fak" value="schwanger"> Pregnancy or maternity</label><label class="es-chk"><input type="checkbox" name="fak" value="gewerkschaft"> Trade union or staff representation</label><label class="es-chk"><input type="checkbox" name="fak" value="persoenlichkeit"> Violation of personality, bullying, humiliating manner</label><label class="es-chk"><input type="checkbox" name="fak" value="verdacht"> Unproven suspicion or accusation</label><label class="es-chk"><input type="checkbox" name="fak" value="anhoerung"> Without hearing or warning, abruptly</label></div></fieldset>
-<fieldset><legend>Contributory fault of the dismissed person</legend><div class="es-segs"><label class="es-seg"><input type="radio" name="mv" value="0" checked> <span>none</span></label><label class="es-seg"><input type="radio" name="mv" value="0.2"> <span>minor (−20 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.4"> <span>considerable (−40 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.6"> <span>serious (−60 %)</span></label></div><small class="es-hint">Did the dismissed person contribute to the termination, for example through their own misconduct? Courts then reduce the compensation.</small></fieldset>
+<fieldset><legend>Contributory fault of the dismissed person</legend><div class="es-segs"><label class="es-seg"><input type="radio" name="mv" value="0" checked> <span>none</span></label><label class="es-seg"><input type="radio" name="mv" value="0-0.2"> <span>minor (0–20 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.2-0.5"> <span>considerable (20–50 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.5-1"> <span>serious (50–100 %)</span></label></div><small class="es-hint">Did the dismissed person contribute to the termination, for example through their own misconduct? Courts then reduce the compensation. The percentages show the deduction.</small></fieldset>
 <button class="btn" type="submit">Estimate compensation</button>
 </form>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
@@ -125,7 +125,7 @@
 <h2>How the estimator works</h2>
 <p>For abusive and unjustified summary dismissal, the law allows compensation of <b>at most six months' salary</b>. Within this range, the court decides at its discretion. According to the Federal Supreme Court, what matters most is the seriousness of the misconduct, the manner of dismissal, the length of employment, age, the economic consequences and any contributory fault.</p>
 <p>The estimator compares your details with all analysed judgments in which compensation is quantified. The more closely a judgment matches your case, the more influence it has: it compares the type of termination, length of service, age and the circumstances you ticked; very similar judgments count many times more than loosely similar ones. More recent judgments also count more: a ten-year-old judgment carries half the weight of a current one. Length of service and age are also factored in: how much they increase compensation is estimated from the judgments, so a judgment with fewer years of service than your case is adjusted upwards and one with more is adjusted downwards. It shows the middle half of the amounts awarded. Cantonal judgments later changed by the Federal Supreme Court are not included. The features of the judgments are read automatically from the text and may be incomplete in individual cases; check the linked judgments yourself.</p>
-<p>Contributory fault on the part of the dismissed person reduces the compensation. Because it cannot be read reliably from the text of the judgments, the estimator applies a fixed deduction: 20 per cent for minor, 40 per cent for considerable and 60 per cent for serious contributory fault. This is an empirical value, not calculated from the judgments.</p>
+<p>Contributory fault on the part of the dismissed person reduces the compensation. Because it cannot be read reliably from the text of the judgments, the estimator applies a deduction band: 0 to 20 per cent for minor, 20 to 50 per cent for considerable and 50 to 100 per cent for serious contributory fault. The range shown covers the entire band. With serious contributory fault, the compensation may therefore lapse entirely, which the Federal Supreme Court allows in exceptional cases. This is an empirical value, not calculated from the judgments.</p>
 <h2>Good to know</h2>
 <ul>
 <li><b>Deadline:</b> Anyone seeking compensation for abusive dismissal must object in writing before the end of the notice period and sue within 180 days of the end of employment (Art. 336b CO). Otherwise the claim lapses.</li>
@@ -143,7 +143,7 @@
 (function(){var D=window.US_DATA||[];var f=document.getElementById('es-form');if(!f)return;
 var L={bis:'bis',ml:'months\' salary',ml1:'month\'s salary',oft:'Most common: around',etwa:'etwa',spanne:'range',max:'6 months\' salary (maximum)',
 g1:'Based on',g2:'judgments with quantified compensation. The roughly',g3:'most similar count most: the closer a judgment is in years of service, age and circumstances, and the more recent it is, the more weight it carries.',
-angepasst:'Length of service and age are factored in: judgments involving fewer years of service or younger people than your case are adjusted upwards, those involving more are adjusted downwards.',fuerdich:'adjusted to your case:',mv1:'Contributory fault taken into account: range',mv2:'This is an empirical value, not calculated from the judgments.',
+angepasst:'Length of service and age are factored in: judgments involving fewer years of service or younger people than your case are adjusted upwards, those involving more are adjusted downwards.',fuerdich:'adjusted to your case:',mv1:'Contributory fault taken into account: deduction of',mv3:'the range above covers this entire band.',mv2:'This is an empirical value, not calculated from the judgments.',
 s1:'very similar',s2:'fairly similar',s3:'loosely similar',
 gt1:'Based on',gt2:'judgments with an award, from the Federal Supreme Court and cantonal courts, checked by hand.',gt3:'The most weight goes to the',gt4:'judgments on the same type of violation.',gt5:'In a further',gt6:'judgments, courts rejected the claim entirely, mostly because the violation was not serious enough or the compensation for the dismissal already covered it.',
 gtmax:'Highest amount in the judgments:',
@@ -167,16 +167,18 @@ function chf0(x){return 'CHF '+(Math.round(x/500)*500).toString().replace(/\B(?=
 function toggle(){var gt=f.querySelector('input[name=art]:checked').value==='gt';
  [].forEach.call(f.querySelectorAll('.es-kd'),function(x){x.hidden=gt;});var g=document.getElementById('es-gt');if(g)g.hidden=!gt;}
 [].forEach.call(f.querySelectorAll('input[name=art]'),function(r){r.addEventListener('change',toggle);});toggle();
+function mvb(){var x=f.querySelector('input[name=mv]:checked'),p=(x?x.value:'0').split('-');return {a:parseFloat(p[0])||0,b:parseFloat(p[1]||p[0])||0};}
+function mvtxt(m){return m.b>0?'<p class="es-mv">'+L.mv1+' '+Math.round(m.a*100)+'–'+Math.round(m.b*100)+' %, '+L.mv3+' '+L.mv2+'</p>':'';}
 function runGt(mv){
  var kEl=f.querySelector('input[name=gtk]:checked'),k=kEl?kEl.value:'',Y=window.US_JAHR||new Date().getFullYear();
  var pos=G.filter(function(c){return c.b>0;});
  pos.forEach(function(c){c._w=(k&&c.k!==k?0.25:1)*Math.pow(0.5,Math.max(0,Y-(+c.y))/10);});
  var arr=pos.map(function(c){return {v:c.b,w:c._w};});
  if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
- var med=wq(arr,0.5)*(1-mv),lo=wq(arr,0.25)*(1-mv),hi=wq(arr,0.75)*(1-mv),nk=pos.filter(function(c){return c.k===k;}).length;
+ var med=wq(arr,0.5)*(1-(mv.a+mv.b)/2),lo=wq(arr,0.25)*(1-mv.b),hi=wq(arr,0.75)*(1-mv.a),nk=pos.filter(function(c){return c.k===k;}).length;
  var h='<div class="es-result"><p class="es-big">'+(lo===hi?chf0(lo):chf0(lo)+' – '+chf0(hi))+'</p>';
  h+='<p class="es-med">'+L.oft+' <b>'+chf0(med)+'</b> · '+L.gtmax+' '+chf0(GS.max||0)+'</p>';
- h+='<p class="es-basis">'+L.gt1+' '+pos.length+' '+L.gt2+(k?' '+L.gt3+' '+nk+' '+L.gt4:'')+' '+L.gt5+' '+(G.length-pos.length)+' '+L.gt6+'</p>'+(mv?'<p class="es-mv">'+L.mv1+' −'+Math.round(mv*100)+' %. '+L.mv2+'</p>':'')+'</div>';
+ h+='<p class="es-basis">'+L.gt1+' '+pos.length+' '+L.gt2+(k?' '+L.gt3+' '+nk+' '+L.gt4:'')+' '+L.gt5+' '+(G.length-pos.length)+' '+L.gt6+'</p>'+mvtxt(mv)+'</div>';
  pos.sort(function(a,b){return b._w-a._w||(+b.y)-(+a.y);});
  h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
  pos.slice(0,8).forEach(function(c){var same=c.k===k;
@@ -185,10 +187,10 @@ function runGt(mv){
  out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 function run(ev){if(ev)ev.preventDefault();
 var art=f.querySelector('input[name=art]:checked').value;
-if(art==='gt'){var mvG=f.querySelector('input[name=mv]:checked');runGt(mvG?parseFloat(mvG.value):0);return;}
+if(art==='gt'){runGt(mvb());return;}
 var dj=num('es-dj'),al=num('es-alter'),lohn=num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
 var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
-var mvEl=f.querySelector('input[name=mv]:checked'),mv=mvEl?parseFloat(mvEl.value):0;
+var mv=mvb();
 var pool=D.filter(function(c){return c.a===art||(art==='glg'&&c.a==='336a');});
 var Y=window.US_JAHR||new Date().getFullYear();
 var KEY=['rache','schwanger','gewerkschaft','verdacht'];
@@ -212,14 +214,14 @@ pool.forEach(function(c){var v=c.m;
  c._v=Math.max(0.5,Math.min(6,Math.round(v*4)/4));});
 var arr=pool.filter(function(c){return c._w>1e-4;}).map(function(c){return {v:c._v,w:c._w};});
 if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
-var med=wq(arr,0.5)*(1-mv),lo=wq(arr,0.25)*(1-mv),hi=wq(arr,0.75)*(1-mv);
+var r2=function(x){return Math.round(x*2)/2;};var med=r2(wq(arr,0.5)*(1-(mv.a+mv.b)/2)),lo=r2(wq(arr,0.25)*(1-mv.b)),hi=r2(wq(arr,0.75)*(1-mv.a));
 var pos=Math.max(0,Math.min(100,med/6*100)),pl=lo/6*100,ph=hi/6*100;
 var h='<div class="es-result"><p class="es-big">'+(lo===hi?fm(lo):fm(lo)+'–'+fm(hi))+' <span>'+mlw(hi)+'</span></p>';
 h+='<p class="es-med">'+L.oft+' <b>'+fm(med)+' '+mlw(med)+'</b>'+(lohn?' (≈ <b>'+chf(med*lohn*fak13)+'</b>, '+L.spanne+' '+chf(lo*lohn*fak13)+' – '+chf(hi*lohn*fak13)+')':'')+'</p>';
 h+='<div class="es-scale" aria-hidden="true"><span class="es-range" style="left:'+pl+'%;width:'+Math.max(2,ph-pl)+'%"></span><span class="es-dot" style="left:'+pos+'%"></span><span class="es-t0">0</span><span class="es-t6">'+L.max+'</span></div>';
 var AU=(window.US_AUS||{})[art],TR=(window.US_TREF||{})[art==='glg'?'336a':art];
-if(AU&&(art==='336a'||art==='337c')){var evm=med*(1-AU.nichts/100);h+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
-h+='<p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+String(TR.abw).replace('.',',')+' '+L.t4:'')+'</p>'+(mv?'<p class="es-mv">'+L.mv1+' −'+Math.round(mv*100)+' %. '+L.mv2+'</p>':'')+'</div>';
+if(AU&&(art==='336a'||art==='337c')){var evm=r2(med*(1-AU.nichts/100));h+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
+h+='<p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+String(TR.abw).replace('.',',')+' '+L.t4:'')+'</p>'+mvtxt(mv)+'</div>';
 h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
 var wmax=pool.length?pool[0]._w:1;
 pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)info.push(fm(c.d)+' '+(c.d===1?L.dj1:L.dj));if(c.al)info.push(c.al+' '+L.alt);

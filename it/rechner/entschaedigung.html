@@ -83,7 +83,7 @@
 <div class="field"><label for="es-lohn">Salario mensile lordo in CHF</label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="z.B. 7500"><small>facoltativo, per l'importo in franchi</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13a mensilità concordata</label></div>
 </div>
 <fieldset class="es-kd"><legend>Cosa si applica al caso?</legend><div class="es-chks"><label class="es-chk"><input type="checkbox" name="fak" value="rache"> Disdetta per ritorsione (dopo aver fatto valere pretese)</label><label class="es-chk"><input type="checkbox" name="fak" value="krankheit"> Malattia o incapacità lavorativa in gioco</label><label class="es-chk"><input type="checkbox" name="fak" value="schwanger"> Gravidanza o maternità</label><label class="es-chk"><input type="checkbox" name="fak" value="gewerkschaft"> Sindacato o rappresentanza del personale</label><label class="es-chk"><input type="checkbox" name="fak" value="persoenlichkeit"> Lesione della personalità, mobbing, modo umiliante</label><label class="es-chk"><input type="checkbox" name="fak" value="verdacht"> Sospetto o accusa non provati</label><label class="es-chk"><input type="checkbox" name="fak" value="anhoerung"> Senza audizione né ammonimento, in modo brusco</label></div></fieldset>
-<fieldset><legend>Colpa concorrente della persona licenziata</legend><div class="es-segs"><label class="es-seg"><input type="radio" name="mv" value="0" checked> <span>nessuna</span></label><label class="es-seg"><input type="radio" name="mv" value="0.2"> <span>lieve (−20 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.4"> <span>considerevole (−40 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.6"> <span>grave (−60 %)</span></label></div><small class="es-hint">La persona licenziata ha contribuito alla disdetta, ad esempio con un proprio comportamento scorretto? In tal caso i tribunali riducono l'indennità.</small></fieldset>
+<fieldset><legend>Colpa concorrente della persona licenziata</legend><div class="es-segs"><label class="es-seg"><input type="radio" name="mv" value="0" checked> <span>nessuna</span></label><label class="es-seg"><input type="radio" name="mv" value="0-0.2"> <span>lieve (0–20 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.2-0.5"> <span>considerevole (20–50 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.5-1"> <span>grave (50–100 %)</span></label></div><small class="es-hint">La persona licenziata ha contribuito alla disdetta, ad esempio con un proprio comportamento scorretto? In tal caso i tribunali riducono l'indennità. Le percentuali indicano la deduzione.</small></fieldset>
 <button class="btn" type="submit">Stimare l'indennità</button>
 </form>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
@@ -125,7 +125,7 @@
 <h2>Come funziona lo stimatore</h2>
 <p>In caso di licenziamento abusivo e di licenziamento immediato ingiustificato, la legge consente un'indennità di <b>al massimo sei mensilità</b>. Entro questo quadro il tribunale decide secondo il suo apprezzamento. Secondo il Tribunale federale sono determinanti soprattutto la gravità della colpa, il modo della disdetta, la durata del rapporto di lavoro, l'età, le conseguenze economiche ed un'eventuale colpa concomitante.</p>
 <p>Lo stimatore confronta i tuoi dati con tutte le sentenze analizzate in cui l'indennità è quantificata. Più una sentenza corrisponde al tuo caso, più influisce: vengono confrontati il tipo di disdetta, gli anni di servizio, l'età e le circostanze selezionate; le sentenze molto simili contano molte volte più di quelle poco simili. Le sentenze più recenti contano inoltre di più: una sentenza di dieci anni fa pesa la metà di una attuale. In più vengono considerati anni di servizio ed età: quanto aumentano l'indennità è stimato dalle sentenze; una sentenza con meno anni di servizio rispetto al tuo caso viene quindi riportata al rialzo, una con più anni al ribasso. Viene mostrata la metà centrale degli importi riconosciuti. Le sentenze cantonali modificate in seguito dal Tribunale federale non sono incluse. Le caratteristiche delle sentenze vengono lette automaticamente dal testo e possono essere incomplete; verifica tu stesso le sentenze collegate.</p>
-<p>Una colpa concorrente della persona licenziata riduce l'indennità. Poiché non può essere ricavata in modo affidabile dal testo delle sentenze, lo stimatore applica una deduzione fissa: 20 per cento per una colpa lieve, 40 per cento per una colpa considerevole e 60 per cento per una colpa grave. Si tratta di un valore empirico, non calcolato dalle sentenze.</p>
+<p>Una colpa concorrente della persona licenziata riduce l'indennità. Poiché non può essere ricavata in modo affidabile dal testo delle sentenze, lo stimatore applica un intervallo di deduzione: dal 0 al 20 per cento per una colpa lieve, dal 20 al 50 per cento per una colpa considerevole e dal 50 al 100 per cento per una colpa grave. La forchetta indicata copre tutto l'intervallo. In caso di colpa grave l'indennità può quindi anche venire meno del tutto, come il Tribunale federale ammette in via eccezionale. Si tratta di un valore empirico, non calcolato dalle sentenze.</p>
 <h2>Da sapere</h2>
 <ul>
 <li><b>Termine:</b> Chi vuole un'indennità per licenziamento abusivo deve fare opposizione per scritto entro la fine del termine di disdetta e promuovere l'azione entro 180 giorni dalla fine del rapporto di lavoro (art. 336b CO). Altrimenti la pretesa decade.</li>
@@ -143,7 +143,7 @@
 (function(){var D=window.US_DATA||[];var f=document.getElementById('es-form');if(!f)return;
 var L={bis:'bis',ml:'mensilità',ml1:'mensilità',oft:'Il più frequente: circa',etwa:'etwa',spanne:'forchetta',max:'6 mensilità (massimo)',
 g1:'Base:',g2:'sentenze con un\'indennità quantificata. Contano di più le circa',g3:'più simili: più una sentenza è vicina per anni di servizio, età e circostanze e più è recente, più pesa.',
-angepasst:'Anni di servizio ed età sono considerati: le sentenze con meno anni di servizio o persone più giovani rispetto al tuo caso vengono riportate al rialzo, quelle con più al ribasso.',fuerdich:'riportato al tuo caso:',mv1:'Colpa concorrente considerata: forchetta',mv2:'Si tratta di un valore empirico, non calcolato dalle sentenze.',
+angepasst:'Anni di servizio ed età sono considerati: le sentenze con meno anni di servizio o persone più giovani rispetto al tuo caso vengono riportate al rialzo, quelle con più al ribasso.',fuerdich:'riportato al tuo caso:',mv1:'Colpa concorrente considerata: deduzione del',mv3:'la forchetta qui sopra copre tutto questo intervallo.',mv2:'Si tratta di un valore empirico, non calcolato dalle sentenze.',
 s1:'molto simile',s2:'abbastanza simile',s3:'poco simile',
 gt1:'Base:',gt2:'sentenze con riparazione morale riconosciuta, del Tribunale federale e di tribunali cantonali, verificate a mano.',gt3:'Contano di più le',gt4:'sentenze sullo stesso tipo di lesione.',gt5:'In altre',gt6:'sentenze i tribunali hanno respinto del tutto la riparazione, per lo più perché la lesione non era abbastanza grave o perché l\'indennità per la disdetta la copriva già.',
 gtmax:'Importo più alto nelle sentenze:',
@@ -167,16 +167,18 @@ function chf0(x){return 'CHF '+(Math.round(x/500)*500).toString().replace(/\B(?=
 function toggle(){var gt=f.querySelector('input[name=art]:checked').value==='gt';
  [].forEach.call(f.querySelectorAll('.es-kd'),function(x){x.hidden=gt;});var g=document.getElementById('es-gt');if(g)g.hidden=!gt;}
 [].forEach.call(f.querySelectorAll('input[name=art]'),function(r){r.addEventListener('change',toggle);});toggle();
+function mvb(){var x=f.querySelector('input[name=mv]:checked'),p=(x?x.value:'0').split('-');return {a:parseFloat(p[0])||0,b:parseFloat(p[1]||p[0])||0};}
+function mvtxt(m){return m.b>0?'<p class="es-mv">'+L.mv1+' '+Math.round(m.a*100)+'–'+Math.round(m.b*100)+' %, '+L.mv3+' '+L.mv2+'</p>':'';}
 function runGt(mv){
  var kEl=f.querySelector('input[name=gtk]:checked'),k=kEl?kEl.value:'',Y=window.US_JAHR||new Date().getFullYear();
  var pos=G.filter(function(c){return c.b>0;});
  pos.forEach(function(c){c._w=(k&&c.k!==k?0.25:1)*Math.pow(0.5,Math.max(0,Y-(+c.y))/10);});
  var arr=pos.map(function(c){return {v:c.b,w:c._w};});
  if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
- var med=wq(arr,0.5)*(1-mv),lo=wq(arr,0.25)*(1-mv),hi=wq(arr,0.75)*(1-mv),nk=pos.filter(function(c){return c.k===k;}).length;
+ var med=wq(arr,0.5)*(1-(mv.a+mv.b)/2),lo=wq(arr,0.25)*(1-mv.b),hi=wq(arr,0.75)*(1-mv.a),nk=pos.filter(function(c){return c.k===k;}).length;
  var h='<div class="es-result"><p class="es-big">'+(lo===hi?chf0(lo):chf0(lo)+' – '+chf0(hi))+'</p>';
  h+='<p class="es-med">'+L.oft+' <b>'+chf0(med)+'</b> · '+L.gtmax+' '+chf0(GS.max||0)+'</p>';
- h+='<p class="es-basis">'+L.gt1+' '+pos.length+' '+L.gt2+(k?' '+L.gt3+' '+nk+' '+L.gt4:'')+' '+L.gt5+' '+(G.length-pos.length)+' '+L.gt6+'</p>'+(mv?'<p class="es-mv">'+L.mv1+' −'+Math.round(mv*100)+' %. '+L.mv2+'</p>':'')+'</div>';
+ h+='<p class="es-basis">'+L.gt1+' '+pos.length+' '+L.gt2+(k?' '+L.gt3+' '+nk+' '+L.gt4:'')+' '+L.gt5+' '+(G.length-pos.length)+' '+L.gt6+'</p>'+mvtxt(mv)+'</div>';
  pos.sort(function(a,b){return b._w-a._w||(+b.y)-(+a.y);});
  h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
  pos.slice(0,8).forEach(function(c){var same=c.k===k;
@@ -185,10 +187,10 @@ function runGt(mv){
  out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 function run(ev){if(ev)ev.preventDefault();
 var art=f.querySelector('input[name=art]:checked').value;
-if(art==='gt'){var mvG=f.querySelector('input[name=mv]:checked');runGt(mvG?parseFloat(mvG.value):0);return;}
+if(art==='gt'){runGt(mvb());return;}
 var dj=num('es-dj'),al=num('es-alter'),lohn=num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
 var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
-var mvEl=f.querySelector('input[name=mv]:checked'),mv=mvEl?parseFloat(mvEl.value):0;
+var mv=mvb();
 var pool=D.filter(function(c){return c.a===art||(art==='glg'&&c.a==='336a');});
 var Y=window.US_JAHR||new Date().getFullYear();
 var KEY=['rache','schwanger','gewerkschaft','verdacht'];
@@ -212,14 +214,14 @@ pool.forEach(function(c){var v=c.m;
  c._v=Math.max(0.5,Math.min(6,Math.round(v*4)/4));});
 var arr=pool.filter(function(c){return c._w>1e-4;}).map(function(c){return {v:c._v,w:c._w};});
 if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
-var med=wq(arr,0.5)*(1-mv),lo=wq(arr,0.25)*(1-mv),hi=wq(arr,0.75)*(1-mv);
+var r2=function(x){return Math.round(x*2)/2;};var med=r2(wq(arr,0.5)*(1-(mv.a+mv.b)/2)),lo=r2(wq(arr,0.25)*(1-mv.b)),hi=r2(wq(arr,0.75)*(1-mv.a));
 var pos=Math.max(0,Math.min(100,med/6*100)),pl=lo/6*100,ph=hi/6*100;
 var h='<div class="es-result"><p class="es-big">'+(lo===hi?fm(lo):fm(lo)+'–'+fm(hi))+' <span>'+mlw(hi)+'</span></p>';
 h+='<p class="es-med">'+L.oft+' <b>'+fm(med)+' '+mlw(med)+'</b>'+(lohn?' (≈ <b>'+chf(med*lohn*fak13)+'</b>, '+L.spanne+' '+chf(lo*lohn*fak13)+' – '+chf(hi*lohn*fak13)+')':'')+'</p>';
 h+='<div class="es-scale" aria-hidden="true"><span class="es-range" style="left:'+pl+'%;width:'+Math.max(2,ph-pl)+'%"></span><span class="es-dot" style="left:'+pos+'%"></span><span class="es-t0">0</span><span class="es-t6">'+L.max+'</span></div>';
 var AU=(window.US_AUS||{})[art],TR=(window.US_TREF||{})[art==='glg'?'336a':art];
-if(AU&&(art==='336a'||art==='337c')){var evm=med*(1-AU.nichts/100);h+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
-h+='<p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+String(TR.abw).replace('.',',')+' '+L.t4:'')+'</p>'+(mv?'<p class="es-mv">'+L.mv1+' −'+Math.round(mv*100)+' %. '+L.mv2+'</p>':'')+'</div>';
+if(AU&&(art==='336a'||art==='337c')){var evm=r2(med*(1-AU.nichts/100));h+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
+h+='<p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+String(TR.abw).replace('.',',')+' '+L.t4:'')+'</p>'+mvtxt(mv)+'</div>';
 h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
 var wmax=pool.length?pool[0]._w:1;
 pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)info.push(fm(c.d)+' '+(c.d===1?L.dj1:L.dj));if(c.al)info.push(c.al+' '+L.alt);
