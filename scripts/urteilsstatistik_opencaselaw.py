@@ -39,7 +39,7 @@ def hierarchie(datei, kammer, docket):
         return "VD_TC_ocl" if k in ("CACI", "CREC", "CCIV") else None
     if b == "ti_gerichte":
         m = re.match(r"(\d\d)\.", d)
-        return "TI_TRAC_ocl" if (m and 11 <= int(m.group(1)) <= 17) or k in [str(i) for i in range(11, 18)] else None
+        return "TI_TRAC_ocl" if (m and int(m.group(1)) in (11, 12, 13, 15, 16, 17)) else None
     if b == "zh_obergericht":
         return "ZH_OG_ocl" if "Zivilkammer" in k else None
     if b == "ne_gerichte":
@@ -71,6 +71,37 @@ def hierarchie(datei, kammer, docket):
     einfach = {"sg_kantonsgericht": "SG_KG", "sz_gerichte": "SZ_KG", "gl_gerichte": "GL_OG", "nw_gerichte": "NW_OG",
                "ow_gerichte": "OW_OG", "ur_gerichte": "UR_OG", "ai_gerichte": "AI_KG", "sh_obergericht": "SH_OG", "ju_gerichte": "JU_TC"}
     return einfach[b] + "_ocl" if b in einfach else None
+
+
+KOPF_NEIN = re.compile(r"Steuer|Verwaltungsrecht|Verwaltungsgericht|Sozialversicher|Versicherungsgericht|Personalrekurs|Aufsichtsbeh|"
+                       r"assicurazion|amministrativ|assurances? sociales|Submission|esecuzione e fallimenti|Schuldbetreibung|"
+                       r"Invalidenleistung|berufliche[nr]? Vorsorge|Untersuchungshaft|Haftverl|Strafkammer|EO-Beschwerde|droit administratif", re.I)
+
+
+def kopf_ok(datei, docket, t):
+    """Zweite, inhaltliche Prüfung: Verwaltungs-, Sozialversicherungs-, Steuer- und Strafsachen sowie erste Instanzen weg."""
+    b = os.path.basename(datei).replace(".parquet", "")
+    d = (docket or "").strip()
+    kopf = re.sub(r"\s+", " ", t[:900])
+    if KOPF_NEIN.search(kopf):
+        return False
+    if b == "fr_gerichte":
+        return d.startswith(("101 ", "102 "))
+    if b == "bl_gerichte":
+        return d.startswith("400") or "Zivilrecht" in kopf
+    if b == "lu_gerichte":
+        return not d.startswith("AR ")
+    if b == "ar_gerichte":
+        return not d.startswith("KG ")
+    if b == "gl_gerichte":
+        return "Obergericht" in kopf
+    if b == "ow_gerichte":
+        return not d.startswith("VVGE")
+    if b == "sz_gerichte":
+        return d.startswith("ZK")
+    if b == "ai_gerichte":
+        return False
+    return True
 
 
 ZAHL = re.compile(r"\b\d{1,3}(?:['’]\d{3})+(?:[.,]\d{2})?\b")
@@ -176,19 +207,28 @@ def main():
                 if not hier:
                     stat["kein_gericht"] += 1
                     continue
+                if not kopf_ok(p, row.get("docket_number"), t):
+                    stat["kopf_nein"] += 1
+                    continue
                 if not ist_arbeitsrecht(t):
                     stat["kein_arbeitsrecht"] += 1
                     continue
                 if doppelt(t, hier[:2], d, idx, rohrefs):
                     stat["doppelt"] += 1
                     continue
-                nr = norm_ref(row.get("docket_number")) + d
+                import hashlib
+                nr = hashlib.md5(re.sub(r"\W", "", t[200:3000]).encode()).hexdigest()  # gleiche Urteile unter zwei Nummern
                 if nr in gesehen:
                     continue
                 gesehen.add(nr)
                 stat["neu_ok"] += 1
+                ref = row.get("docket_number") or ""
+                if hier.startswith("GE_"):
+                    mc = re.search(r"C/\d+/\d{4}", re.sub(r"\s+", " ", t[:1500]))
+                    if mc:
+                        ref = mc.group(0)  # wie bei entscheidsuche und im Bundesgericht zitiert
                 if True:
-                    out.append({"id": "ocl:" + str(row.get("decision_id")), "ref": row.get("docket_number") or "", "hierarchy": hier,
+                    out.append({"id": "ocl:" + str(row.get("decision_id")), "ref": ref, "hierarchy": hier,
                                 "date": d, "lang": row.get("language") or "", "court_ocl": row.get("court") or "",
                                 "chamber": row.get("chamber") or "", "canton": (row.get("canton") or "").upper(),
                                 "title": (row.get("title") or "")[:300], "laenge": len(t),

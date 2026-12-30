@@ -174,7 +174,7 @@ def merkmale(text):
         if 1500 <= v <= 60000:
             out["lohn"] = v
     out["jahr_kuendigung"] = e_j
-    out["faktoren"] = [k for k, rx in FAKTOREN.items() if len(re.findall(rx, t, re.I)) >= (2 if k in ("krankheit", "verdacht") else 1)]
+    out["faktoren"] = [k for k, rx in FAKTOREN.items() if len(re.findall(rx, t, re.I)) >= (2 if k in ("krankheit", "verdacht", "rache", "persoenlichkeit", "gewerkschaft") else 1)]
     return out
 
 # ---------- Entschädigung nur in Franken: über den Monatslohn in Monatslöhne umrechnen ----------

@@ -775,7 +775,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "schwanger",
-"persoenlichkeit",
 "mitverschulden",
 "verdacht"
 ]
@@ -881,9 +880,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -1230,9 +1227,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -1334,9 +1329,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -1944,7 +1937,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "verdacht"
 ]
 }
@@ -1973,7 +1965,6 @@
 "lohn": 3700,
 "jahr_kuendigung": null,
 "faktoren": [
-"gewerkschaft",
 "mitverschulden"
 ]
 }
@@ -2335,9 +2326,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -2474,8 +2463,7 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "rache",
-"krankheit",
-"gewerkschaft"
+"krankheit"
 ]
 }
 },
@@ -2615,7 +2603,6 @@
 "lohn": 5500,
 "jahr_kuendigung": null,
 "faktoren": [
-"gewerkschaft",
 "anhoerung"
 ]
 }
@@ -2673,7 +2660,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"persoenlichkeit",
 "anhoerung"
 ]
 }
@@ -2783,9 +2769,7 @@
 "merkmale": {
 "lohn": 4000,
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -3207,7 +3191,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "mitverschulden",
 "anhoerung"
 ]
@@ -3362,8 +3345,7 @@
 "jahr_kuendigung": 2002,
 "faktoren": [
 "krankheit",
-"schwanger",
-"gewerkschaft"
+"schwanger"
 ]
 }
 },
@@ -3438,9 +3420,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -3516,9 +3496,7 @@
 "merkmale": {
 "dienstjahre": 3.0,
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -3567,9 +3545,7 @@
 "merkmale": {
 "alter": 16,
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -3875,9 +3851,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -3934,11 +3908,7 @@
 "kosten": 5500,
 "verfahren": false,
 "laenge": 27300,
-"entsch": {
-"art": "337c",
-"mt": 3,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -4097,7 +4067,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"persoenlichkeit",
 "verdacht"
 ]
 }
@@ -4395,9 +4364,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -4726,7 +4693,6 @@
 "lohn": 6060,
 "jahr_kuendigung": null,
 "faktoren": [
-"gewerkschaft",
 "persoenlichkeit",
 "anhoerung"
 ]
@@ -4835,7 +4801,6 @@
 "lohn": 6257,
 "jahr_kuendigung": null,
 "faktoren": [
-"gewerkschaft",
 "persoenlichkeit",
 "anhoerung"
 ]
@@ -5200,7 +5165,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "mitverschulden"
 ]
 }
@@ -5288,7 +5252,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"gewerkschaft",
 "anhoerung"
 ]
 }
@@ -5504,9 +5467,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"rache"
-]
+"faktoren": []
 }
 },
 {
@@ -6352,9 +6313,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -6410,7 +6369,6 @@
 "alter": 56,
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "verdacht"
 ]
 }
@@ -6508,7 +6466,6 @@
 "faktoren": [
 "krankheit",
 "gewerkschaft",
-"persoenlichkeit",
 "mitverschulden",
 "anhoerung"
 ]
@@ -6720,9 +6677,7 @@
 "merkmale": {
 "lohn": 5255,
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -6746,9 +6701,7 @@
 "merkmale": {
 "lohn": 7088,
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -6773,9 +6726,7 @@
 "alter": 63,
 "lohn": 5019,
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -6799,9 +6750,7 @@
 "merkmale": {
 "lohn": 4882,
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -6826,9 +6775,7 @@
 "alter": 62,
 "lohn": 8083,
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -6852,9 +6799,7 @@
 "merkmale": {
 "lohn": 4220,
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -7502,8 +7447,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"schwanger",
-"gewerkschaft"
+"schwanger"
 ]
 }
 },
@@ -7581,8 +7525,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"gewerkschaft"
+"krankheit"
 ]
 }
 },
@@ -7712,9 +7655,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -7739,9 +7680,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -7813,7 +7752,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"gewerkschaft",
 "anhoerung"
 ]
 }
@@ -7867,7 +7805,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "mitverschulden",
 "verdacht",
 "anhoerung"
@@ -7898,7 +7835,6 @@
 "lohn": 4943,
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "mitverschulden",
 "anhoerung"
 ]
@@ -7929,8 +7865,7 @@
 "alter": 63,
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
-"persoenlichkeit"
+"rache"
 ]
 }
 },
@@ -7958,7 +7893,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "anhoerung"
 ]
 }
@@ -8386,7 +8320,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"persoenlichkeit",
 "mitverschulden"
 ]
 }
@@ -8520,7 +8453,6 @@
 "dienstjahre": 32.0,
 "jahr_kuendigung": 2004,
 "faktoren": [
-"rache",
 "krankheit",
 "gewerkschaft",
 "persoenlichkeit"
@@ -9351,8 +9283,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"gewerkschaft"
+"krankheit"
 ]
 }
 },
@@ -9635,9 +9566,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -9877,9 +9806,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
-"krankheit",
-"gewerkschaft"
+"krankheit"
 ]
 }
 },
@@ -9904,9 +9831,7 @@
 "merkmale": {
 "dienstjahre": 8.0,
 "jahr_kuendigung": 1999,
-"faktoren": [
-"rache"
-]
+"faktoren": []
 }
 },
 {
@@ -9963,9 +9888,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"rache"
-]
+"faktoren": []
 }
 },
 {
@@ -10216,8 +10139,7 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "rache",
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -10514,9 +10436,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"rache"
-]
+"faktoren": []
 }
 },
 {
@@ -10670,7 +10590,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "mitverschulden"
 ]
 }
@@ -10694,11 +10613,7 @@
 "kosten": 3700,
 "verfahren": true,
 "laenge": 25493,
-"entsch": {
-"art": "336a",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -11133,9 +11048,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -11161,9 +11074,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -11640,9 +11551,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -11729,9 +11638,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -11892,8 +11799,7 @@
 "lohn": 5000,
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -12352,9 +12258,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -12511,9 +12415,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -12765,9 +12667,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -12790,9 +12690,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -12815,9 +12713,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -12840,9 +12736,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -12865,9 +12759,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -12890,9 +12782,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -12915,9 +12805,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -13078,9 +12966,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -13622,7 +13508,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "persoenlichkeit"
 ]
 }
@@ -14302,8 +14187,7 @@
 "lohn": 4200,
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
-"gewerkschaft"
+"rache"
 ]
 }
 },
@@ -14330,8 +14214,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"gewerkschaft"
+"krankheit"
 ]
 }
 },
@@ -14357,9 +14240,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -14712,7 +14593,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "verdacht"
 ]
 }
@@ -14738,9 +14618,7 @@
 "merkmale": {
 "lohn": 5000,
 "jahr_kuendigung": null,
-"faktoren": [
-"rache"
-]
+"faktoren": []
 }
 },
 {
@@ -14817,7 +14695,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"persoenlichkeit",
 "mitverschulden",
 "anhoerung"
 ]
@@ -15080,9 +14957,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -15133,9 +15008,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -15406,7 +15279,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "persoenlichkeit"
 ]
 }
@@ -15811,7 +15683,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"persoenlichkeit",
 "verdacht"
 ]
 }
@@ -15919,7 +15790,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "rache",
-"persoenlichkeit",
 "mitverschulden",
 "anhoerung"
 ]
@@ -16024,7 +15894,6 @@
 "lohn": 3000,
 "jahr_kuendigung": 2004,
 "faktoren": [
-"rache",
 "krankheit",
 "schwanger",
 "persoenlichkeit",
@@ -16508,8 +16377,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
-"gewerkschaft"
+"rache"
 ]
 }
 },
@@ -16669,9 +16537,7 @@
 "merkmale": {
 "alter": 21,
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -16778,9 +16644,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -16857,9 +16721,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -17018,7 +16880,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "anhoerung"
 ]
 }
@@ -17046,8 +16907,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -17182,9 +17042,7 @@
 "alter": 54,
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ],
 "dienstjahre": 34
 }
@@ -17289,9 +17147,7 @@
 "merkmale": {
 "lohn": 4877,
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -17314,9 +17170,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -18071,7 +17925,6 @@
 "lohn": 8000,
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "mitverschulden"
 ]
 }
@@ -18102,8 +17955,7 @@
 "lohn": 4943,
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"gewerkschaft"
+"krankheit"
 ]
 }
 },
@@ -18134,9 +17986,7 @@
 "merkmale": {
 "lohn": 4363,
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -18160,8 +18010,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"gewerkschaft"
+"krankheit"
 ]
 }
 },
@@ -19158,7 +19007,6 @@
 "lohn": 14950,
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "anhoerung"
 ]
 }
@@ -19683,8 +19531,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"schwanger",
-"persoenlichkeit"
+"schwanger"
 ]
 }
 },
@@ -19859,7 +19706,6 @@
 "lohn": 5795,
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "krankheit",
 "gewerkschaft",
 "anhoerung"
@@ -20017,9 +19863,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -20117,9 +19961,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -21342,7 +21184,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "rache",
-"persoenlichkeit",
 "verdacht"
 ]
 }
@@ -22063,9 +21904,7 @@
 "merkmale": {
 "lohn": 14500,
 "jahr_kuendigung": null,
-"faktoren": [
-"rache"
-]
+"faktoren": []
 }
 },
 {
@@ -22171,7 +22010,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"persoenlichkeit",
 "mitverschulden",
 "verdacht"
 ]
@@ -22199,9 +22037,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -23578,7 +23414,6 @@
 "faktoren": [
 "rache",
 "schwanger",
-"persoenlichkeit",
 "verdacht"
 ]
 }
@@ -23610,9 +23445,7 @@
 "dienstjahre": 5.0,
 "lohn": 2000,
 "jahr_kuendigung": 2004,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -23934,8 +23767,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -24051,9 +23883,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -24624,8 +24454,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -24734,7 +24563,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"persoenlichkeit",
 "anhoerung"
 ]
 }
@@ -24995,8 +24823,7 @@
 "lohn": 3600,
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -25349,8 +25176,7 @@
 "dienstjahre": 2.0,
 "jahr_kuendigung": 2010,
 "faktoren": [
-"krankheit",
-"gewerkschaft"
+"krankheit"
 ]
 }
 },
@@ -25425,8 +25251,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"schwanger",
-"gewerkschaft"
+"schwanger"
 ]
 }
 },
@@ -25660,8 +25485,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"gewerkschaft"
+"krankheit"
 ]
 }
 },
@@ -26366,9 +26190,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -26524,8 +26346,6 @@
 "lohn": 7350,
 "jahr_kuendigung": null,
 "faktoren": [
-"gewerkschaft",
-"persoenlichkeit",
 "mitverschulden"
 ]
 }
@@ -27231,7 +27051,6 @@
 "lohn": 3000,
 "jahr_kuendigung": null,
 "faktoren": [
-"gewerkschaft",
 "persoenlichkeit"
 ]
 }
@@ -27539,8 +27358,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ],
 "dienstjahre": 12
 }
@@ -28238,9 +28056,7 @@
 "merkmale": {
 "lohn": 2125,
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -28343,8 +28159,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"schwanger",
-"gewerkschaft"
+"schwanger"
 ]
 }
 },
@@ -29969,7 +29784,6 @@
 "lohn": 1818,
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "mitverschulden",
 "anhoerung"
 ]
@@ -30566,8 +30380,7 @@
 "lohn": 5000,
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -30718,7 +30531,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"persoenlichkeit",
 "verdacht"
 ]
 }
@@ -31083,7 +30895,6 @@
 "faktoren": [
 "rache",
 "gewerkschaft",
-"persoenlichkeit",
 "mitverschulden"
 ]
 }
@@ -31169,9 +30980,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -33093,7 +32902,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "verdacht"
 ]
 }
@@ -33998,7 +33806,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"persoenlichkeit",
 "mitverschulden",
 "verdacht"
 ]
@@ -34482,9 +34289,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -34510,10 +34315,7 @@
 "merkmale": {
 "lohn": 4009,
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft",
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -34539,8 +34341,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -34624,7 +34425,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"persoenlichkeit",
 "verdacht"
 ]
 }
@@ -35449,7 +35249,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"persoenlichkeit",
 "mitverschulden",
 "verdacht"
 ],
@@ -35996,9 +35795,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -36474,9 +36271,7 @@
 },
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"rache"
-],
+"faktoren": [],
 "alter": 57
 }
 },
@@ -37194,7 +36989,6 @@
 "lohn": 11000,
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "krankheit"
 ]
 }
@@ -37330,7 +37124,6 @@
 "lohn": 20245,
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "krankheit",
 "mitverschulden",
 "anhoerung"
@@ -37811,7 +37604,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"persoenlichkeit",
 "mitverschulden",
 "anhoerung"
 ]
@@ -38323,7 +38115,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "krankheit",
 "persoenlichkeit"
 ]
@@ -38351,9 +38142,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"rache"
-]
+"faktoren": []
 }
 },
 {
@@ -38522,9 +38311,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -38784,7 +38571,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "verdacht"
 ]
 }
@@ -38842,7 +38628,6 @@
 "lohn": 2014,
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "krankheit",
 "persoenlichkeit"
 ]
@@ -39007,7 +38792,6 @@
 "dienstjahre": 0.0,
 "jahr_kuendigung": 2013,
 "faktoren": [
-"persoenlichkeit",
 "anhoerung"
 ]
 }
@@ -39876,7 +39660,6 @@
 "jahr_kuendigung": 2017,
 "faktoren": [
 "krankheit",
-"persoenlichkeit",
 "verdacht"
 ]
 }
@@ -39993,7 +39776,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"gewerkschaft",
 "mitverschulden"
 ]
 }
@@ -40221,8 +40003,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -40849,7 +40630,6 @@
 "alter": 32,
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "verdacht"
 ]
 }
@@ -41380,7 +41160,6 @@
 "lohn": 6255,
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "krankheit",
 "persoenlichkeit"
 ],
@@ -41558,9 +41337,7 @@
 "lohn": 3179,
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"gewerkschaft",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -41661,7 +41438,6 @@
 "dienstjahre": 17.0,
 "jahr_kuendigung": 2017,
 "faktoren": [
-"rache",
 "persoenlichkeit"
 ]
 }
@@ -41740,8 +41516,7 @@
 "lohn": 5853,
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -41885,9 +41660,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"rache"
-]
+"faktoren": []
 }
 },
 {
@@ -42116,9 +41889,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -42531,7 +42302,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "verdacht"
 ]
 }
@@ -42810,9 +42580,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"rache"
-]
+"faktoren": []
 }
 },
 {
@@ -42844,7 +42612,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"persoenlichkeit",
 "mitverschulden",
 "anhoerung"
 ]
@@ -43530,7 +43297,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"gewerkschaft",
 "verdacht"
 ]
 }
@@ -43662,7 +43428,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "mitverschulden",
 "anhoerung"
 ]
@@ -43691,9 +43456,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -44217,9 +43980,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -44588,7 +44349,6 @@
 "lohn": 5000,
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "schwanger"
 ]
 }
@@ -44865,9 +44625,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -45023,9 +44781,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -45266,7 +45022,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "mitverschulden",
 "verdacht"
 ]
@@ -45794,9 +45549,7 @@
 "merkmale": {
 "lohn": 7000,
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -45872,9 +45625,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -46269,9 +46020,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -46323,9 +46072,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -46631,9 +46378,7 @@
 "merkmale": {
 "alter": 64,
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -46660,8 +46405,7 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "schwanger",
-"gewerkschaft",
-"persoenlichkeit"
+"gewerkschaft"
 ]
 }
 },
@@ -46861,9 +46605,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -46963,9 +46705,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -47112,9 +46852,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"rache"
-]
+"faktoren": []
 }
 },
 {
@@ -47139,9 +46877,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -47166,9 +46902,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -47193,9 +46927,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -47401,8 +47133,7 @@
 "alter": 45,
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"gewerkschaft"
+"krankheit"
 ]
 }
 },
@@ -47962,7 +47693,6 @@
 "lohn": 6100,
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "anhoerung"
 ]
 }
@@ -47991,7 +47721,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"persoenlichkeit",
 "verdacht"
 ]
 }
@@ -48146,9 +47875,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"rache"
-]
+"faktoren": []
 }
 },
 {
@@ -48845,7 +48572,6 @@
 "faktoren": [
 "rache",
 "krankheit",
-"persoenlichkeit",
 "verdacht"
 ]
 }
@@ -48875,7 +48601,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "krankheit"
 ]
 }
@@ -49300,9 +49025,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
+"faktoren": []
 }
 },
 {
@@ -49692,7 +49415,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "gewerkschaft",
 "persoenlichkeit",
 "verdacht"
@@ -49798,7 +49520,6 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit",
-"gewerkschaft",
 "persoenlichkeit",
 "mitverschulden"
 ]
@@ -50709,8 +50430,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -50857,7 +50577,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "krankheit"
 ]
 }
@@ -50960,9 +50679,7 @@
 "merkmale": {
 "lohn": 10000,
 "jahr_kuendigung": null,
-"faktoren": [
-"rache"
-]
+"faktoren": []
 }
 },
 {
@@ -51183,7 +50900,6 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"rache",
 "persoenlichkeit"
 ]
 }
@@ -51479,8 +51195,7 @@
 "lohn": 5800,
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -52305,9 +52020,7 @@
 "entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
+"faktoren": []
 }
 },
 {
@@ -52459,8 +52172,7 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
-"krankheit",
-"persoenlichkeit"
+"krankheit"
 ]
 }
 },
@@ -52756,9 +52468,7 @@
 "merkmale": {
 "lohn": 5424,
 "jahr_kuendigung": null,
-"faktoren": [
-"rache"
-]
+"faktoren": []
 }
 },
 {

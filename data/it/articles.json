@@ -5359,14 +5359,14 @@
    "_src": "fba0c6ab434c"
   },
   "urteils-statistik-arbeitsrecht-entschaedigung-kuendigung": {
-   "title": "6587 sentenze di diritto del lavoro analizzate: chi vince in tribunale e quanto costa un licenziamento",
+   "title": "7087 sentenze di diritto del lavoro analizzate: chi vince in tribunale e quanto costa un licenziamento",
    "seo_title": "Statistica delle sentenze in diritto del lavoro: possibilità e indennità",
    "teaser": "HR Radar ha analizzato tutte le sentenze pubblicate del Tribunale federale in diritto del lavoro dal 2000 e delle istanze cantonali di ricorso dal 1996. Risultato: i ricorsi a Losanna hanno raramente successo, quelli dei datori di lavoro un po' più spesso. In caso di licenziamento abusivo l'indennità tipica è di tre mensilità. Un nuovo stimatore fa il calcolo per il tuo caso.",
-   "summary": "Per la nuova statistica delle sentenze HR Radar ha analizzato 6587 decisioni: 2009 sentenze del Tribunale federale in diritto del lavoro (dal 2000 al 2026) e 4578 sentenze di istanze cantonali di ricorso (dal 1996). Le sentenze cantonali poi annullate o rinviate dal Tribunale federale non sono incluse. Le sentenze più recenti contano di più: una sentenza di dieci anni pesa la metà di una attuale. Al Tribunale federale il 13 % dei ricorsi è stato accolto in tutto o in parte, quelli dei datori di lavoro (15 %) più spesso di quelli dei lavoratori (10 %). L'indennità mediana per licenziamento abusivo è di tre mensilità, per licenziamento immediato ingiustificato di due. Una procedura a Losanna dura in mediana sei mesi e costa circa CHF 2000 di tassa di giustizia.",
+   "summary": "Per la nuova statistica delle sentenze HR Radar ha analizzato 7087 decisioni: 2009 sentenze del Tribunale federale in diritto del lavoro (dal 2000 al 2026) e 5078 sentenze di istanze cantonali di ricorso (dal 1996). Le sentenze cantonali poi annullate o rinviate dal Tribunale federale non sono incluse. Le sentenze più recenti contano di più: una sentenza di dieci anni pesa la metà di una attuale. Al Tribunale federale il 13 % dei ricorsi è stato accolto in tutto o in parte, quelli dei datori di lavoro (15 %) più spesso di quelli dei lavoratori (10 %). L'indennità mediana per licenziamento abusivo è di tre mensilità, per licenziamento immediato ingiustificato di due. Una procedura a Losanna dura in mediana sei mesi e costa circa CHF 2000 di tassa di giustizia.",
    "sections": [
     {
-     "h": "I dati: oltre 6500 sentenze, le più recenti pesano di più",
-     "p": "Sono state analizzate tutte le sentenze della I Corte di diritto civile del Tribunale federale sul contratto di lavoro pubblicate su entscheidsuche.ch dal 2000, nonché le sentenze pubblicate delle istanze cantonali di ricorso in diritto del lavoro dal 1996, soprattutto di Ginevra, Vaud, Ticino e Zurigo. Il diritto del personale pubblico e le assicurazioni sociali non sono inclusi. Le sentenze cantonali sono state confrontate con quelle del Tribunale federale: 91 sentenze annullate o rinviate in tutto o in parte dal Tribunale federale sono escluse, 593 sentenze confermate sono segnalate. Poiché giurisprudenza, livello salariale e procedura evolvono, tutti i tassi, le mediane e le forchette sono ponderati secondo l'attualità; i numeri non sono ponderati."
+     "h": "I dati: oltre 7000 sentenze, le più recenti pesano di più",
+     "p": "Sono state analizzate tutte le sentenze della I Corte di diritto civile del Tribunale federale sul contratto di lavoro pubblicate su entscheidsuche.ch dal 2000, nonché le sentenze pubblicate delle istanze cantonali di ricorso in diritto del lavoro dal 1996, completate dal set di dati aperto di opencaselaw.ch, soprattutto di Ginevra, Vaud, Ticino e Zurigo. Il diritto del personale pubblico e le assicurazioni sociali non sono inclusi. Le sentenze cantonali sono state confrontate con quelle del Tribunale federale: 100 sentenze annullate o rinviate in tutto o in parte dal Tribunale federale sono escluse, 696 sentenze confermate sono segnalate. Poiché giurisprudenza, livello salariale e procedura evolvono, tutti i tassi, le mediane e le forchette sono ponderati secondo l'attualità; i numeri non sono ponderati."
     },
     {
      "h": "Al Tribunale federale falliscono quasi nove ricorsi su dieci",
@@ -5374,7 +5374,7 @@
     },
     {
      "h": "Indennità: per lo più da due a quattro mensilità",
-     "p": "In caso di licenziamento abusivo e di licenziamento immediato ingiustificato la legge consente un'indennità di al massimo sei mensilità (art. 336a e art. 337c cpv. 3 CO). In 164 sentenze con un'indennità quantificata per licenziamento abusivo la mediana era di tre mensilità, la metà centrale tra due e quattro. Per il licenziamento immediato ingiustificato la mediana era di due mensilità in 186 sentenze, la metà centrale tra una e tre; si aggiunge il salario fino alla fine del termine di disdetta ordinario (art. 337c cpv. 1 CO). I tribunali riconoscono raramente il massimo di sei mensilità: in un caso su sei per il licenziamento abusivo, in meno di un caso su dieci per quello immediato. Determinanti sono la gravità della colpa, il modo della disdetta, gli anni di servizio, l'età, le conseguenze economiche ed un'eventuale colpa concomitante. Quanto potrebbe essere nel tuo caso lo mostra lo stimatore dell'indennità."
+     "p": "In caso di licenziamento abusivo e di licenziamento immediato ingiustificato la legge consente un'indennità di al massimo sei mensilità (art. 336a e art. 337c cpv. 3 CO). In 143 sentenze con un'indennità quantificata per licenziamento abusivo la mediana era di tre mensilità, la metà centrale tra due e quattro. Per il licenziamento immediato ingiustificato la mediana era di due mensilità in 149 sentenze, la metà centrale tra una e tre; si aggiunge il salario fino alla fine del termine di disdetta ordinario (art. 337c cpv. 1 CO). I tribunali riconoscono raramente il massimo di sei mensilità: in circa un caso su dieci per il licenziamento abusivo, quasi mai per quello immediato. Determinanti sono la gravità della colpa, il modo della disdetta, gli anni di servizio, l'età, le conseguenze economiche ed un'eventuale colpa concomitante. Quanto potrebbe essere nel tuo caso lo mostra lo stimatore dell'indennità."
     },
     {
      "h": "Cantoni: grandi differenze nei rimedi giuridici",
@@ -5382,7 +5382,7 @@
     },
     {
      "h": "Novità: stimare l'indennità per il proprio caso",
-     "p": "Con lo stimatore dell'indennità di HR Radar si può valutare quante mensilità i tribunali hanno riconosciuto in casi comparabili. Si inseriscono il tipo di licenziamento, gli anni di servizio, l'età, se si vuole il salario mensile e circostanze come una disdetta per ritorsione, una malattia, una gravidanza, un sospetto non provato o una colpa concomitante. Lo stimatore cerca le più simili tra 363 sentenze con un'indennità quantificata, le pondera secondo somiglianza e attualità e mostra la forchetta abituale in mensilità e in franchi, con i link alle sentenze più vicine. Funziona nel browser, non salva alcun dato e non sostituisce una consulenza nel caso concreto."
+     "p": "Con lo stimatore dell'indennità di HR Radar si può valutare quante mensilità i tribunali hanno riconosciuto in casi comparabili. Si inseriscono il tipo di licenziamento, gli anni di servizio, l'età, se si vuole il salario mensile e circostanze come una disdetta per ritorsione, una malattia, una gravidanza, un sospetto non provato o una colpa concomitante. Lo stimatore cerca le più simili tra 300 sentenze con un'indennità quantificata, le pondera secondo somiglianza e attualità e mostra la forchetta abituale in mensilità e in franchi, con i link alle sentenze più vicine. Funziona nel browser, non salva alcun dato e non sostituisce una consulenza nel caso concreto."
     }
    ],
    "takeaways": [
@@ -5391,7 +5391,7 @@
     "Un ricorso al Tribunale federale conviene raramente quando si tratta di questioni di apprezzamento come l'importo di un'indennità. Valuta le possibilità con sobrietà prima di ricorrere dopo una procedura cantonale persa.",
     "Usa lo stimatore dell'indennità per una prima valutazione nelle trattative transattive, ad esempio davanti all'autorità di conciliazione, e verifica tu stesso le sentenze collegate."
    ],
-   "_src": "e3f65b3486f1"
+   "_src": "0d6b2cafef23"
   },
   "ki-am-arbeitsplatz-umfrage-schatten-ki-vertrauliche-daten-2026": {
    "title": "IA sul lavoro: il 14 % inserisce dati riservati in strumenti di IA privati",

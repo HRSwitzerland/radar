@@ -5359,14 +5359,14 @@
    "_src": "fba0c6ab434c"
   },
   "urteils-statistik-arbeitsrecht-entschaedigung-kuendigung": {
-   "title": "6587 employment law judgments analysed: who wins in court and what a dismissal costs",
+   "title": "7087 employment law judgments analysed: who wins in court and what a dismissal costs",
    "seo_title": "Employment law case statistics: chances and compensation",
    "teaser": "HR Radar has analysed all published employment law judgments of the Federal Supreme Court since 2000 and of the cantonal appeal courts since 1996. The result: appeals to Lausanne rarely succeed, employers' appeals a little more often. For abusive dismissal, typical compensation is three months' salary. A new estimator works it out for your case.",
-   "summary": "For the new case statistics, HR Radar analysed 6587 decisions: 2009 employment law judgments of the Federal Supreme Court (2000 to 2026) and 4578 judgments of cantonal appeal courts (since 1996). Cantonal judgments later overturned or remanded by the Federal Supreme Court are not included. Newer judgments count more: a ten-year-old judgment carries half the weight of a current one. At the Federal Supreme Court, 13 % of appeals succeeded in whole or in part, employers' appeals (15 %) more often than employees' (10 %). Median compensation for abusive dismissal is three months' salary, for unjustified summary dismissal two. Proceedings in Lausanne take a median of six months and cost around CHF 2000 in court fees.",
+   "summary": "For the new case statistics, HR Radar analysed 7087 decisions: 2009 employment law judgments of the Federal Supreme Court (2000 to 2026) and 5078 judgments of cantonal appeal courts (since 1996). Cantonal judgments later overturned or remanded by the Federal Supreme Court are not included. Newer judgments count more: a ten-year-old judgment carries half the weight of a current one. At the Federal Supreme Court, 13 % of appeals succeeded in whole or in part, employers' appeals (15 %) more often than employees' (10 %). Median compensation for abusive dismissal is three months' salary, for unjustified summary dismissal two. Proceedings in Lausanne take a median of six months and cost around CHF 2000 in court fees.",
    "sections": [
     {
-     "h": "The data: over 6500 judgments, newer ones count more",
-     "p": "We analysed all judgments of the First Civil Law Division of the Federal Supreme Court on employment contracts published on entscheidsuche.ch since 2000, plus the published employment law judgments of the cantonal appeal courts since 1996, mainly from Geneva, Vaud, Ticino and Zurich. Public-sector employment law and social insurance are not included. Cantonal judgments were matched with Federal Supreme Court judgments: 91 judgments that the Federal Supreme Court overturned or remanded in whole or in part are excluded, and 593 confirmed judgments are marked. Because case law, salary levels and procedure evolve, all rates, medians and ranges are weighted by recency; counts are unweighted."
+     "h": "The data: over 7000 judgments, newer ones count more",
+     "p": "We analysed all judgments of the First Civil Law Division of the Federal Supreme Court on employment contracts published on entscheidsuche.ch since 2000, plus the published employment law judgments of the cantonal appeal courts since 1996, supplemented by the open opencaselaw.ch dataset, mainly from Geneva, Vaud, Ticino and Zurich. Public-sector employment law and social insurance are not included. Cantonal judgments were matched with Federal Supreme Court judgments: 100 judgments that the Federal Supreme Court overturned or remanded in whole or in part are excluded, and 696 confirmed judgments are marked. Because case law, salary levels and procedure evolve, all rates, medians and ranges are weighted by recency; counts are unweighted."
     },
     {
      "h": "At the Federal Supreme Court, almost nine out of ten appeals fail",
@@ -5374,7 +5374,7 @@
     },
     {
      "h": "Compensation: usually two to four months' salary",
-     "p": "For abusive dismissal and unjustified summary dismissal, the law allows compensation of at most six months' salary (Art. 336a and Art. 337c para. 3 CO). In 164 judgments with quantified compensation for abusive dismissal, the median was three months' salary, the middle half between two and four. For unjustified summary dismissal, the median in 186 judgments was two months' salary, the middle half between one and three; on top comes salary until the end of the ordinary notice period (Art. 337c para. 1 CO). Courts rarely award the maximum of six months' salary: in one case in six for abusive dismissal, in fewer than one in ten for summary dismissal. What matters is the seriousness of the misconduct, the manner of dismissal, years of service, age, the economic consequences and any contributory fault. To see what it could be in your case, use the compensation estimator."
+     "p": "For abusive dismissal and unjustified summary dismissal, the law allows compensation of at most six months' salary (Art. 336a and Art. 337c para. 3 CO). In 143 judgments with quantified compensation for abusive dismissal, the median was three months' salary, the middle half between two and four. For unjustified summary dismissal, the median in 149 judgments was two months' salary, the middle half between one and three; on top comes salary until the end of the ordinary notice period (Art. 337c para. 1 CO). Courts rarely award the maximum of six months' salary: in about one case in ten for abusive dismissal, almost never for summary dismissal. What matters is the seriousness of the misconduct, the manner of dismissal, years of service, age, the economic consequences and any contributory fault. To see what it could be in your case, use the compensation estimator."
     },
     {
      "h": "Cantons: large differences in appeals",
@@ -5382,7 +5382,7 @@
     },
     {
      "h": "New: estimate compensation for your own case",
-     "p": "HR Radar's compensation estimator lets you gauge how many months' salary courts have awarded in comparable cases. You enter the type of dismissal, years of service, age, optionally the monthly salary, and circumstances such as retaliatory dismissal, illness, pregnancy, an unproven suspicion or contributory fault. The estimator finds the most similar of 363 judgments with quantified compensation, weights them by similarity and recency, and shows the usual range in months' salary and francs, with links to the closest judgments. It runs in the browser, stores no data and does not replace advice on an individual case."
+     "p": "HR Radar's compensation estimator lets you gauge how many months' salary courts have awarded in comparable cases. You enter the type of dismissal, years of service, age, optionally the monthly salary, and circumstances such as retaliatory dismissal, illness, pregnancy, an unproven suspicion or contributory fault. The estimator finds the most similar of 300 judgments with quantified compensation, weights them by similarity and recency, and shows the usual range in months' salary and francs, with links to the closest judgments. It runs in the browser, stores no data and does not replace advice on an individual case."
     }
    ],
    "takeaways": [
@@ -5391,7 +5391,7 @@
     "An appeal to the Federal Supreme Court rarely pays off when it concerns matters of discretion such as the amount of compensation. Assess the chances soberly before appealing after losing at cantonal level.",
     "Use the compensation estimator for an initial assessment in settlement negotiations, for example before the conciliation authority, and check the linked judgments yourself."
    ],
-   "_src": "e3f65b3486f1"
+   "_src": "0d6b2cafef23"
   },
   "ki-am-arbeitsplatz-umfrage-schatten-ki-vertrauliche-daten-2026": {
    "title": "AI at work: 14 per cent type confidential data into private AI tools",

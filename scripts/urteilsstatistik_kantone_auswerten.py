@@ -158,6 +158,10 @@ def main():
     for b in bger:
         if b.get("kanton") and b.get("vorinstanz_datum"):
             bidx[(b["kanton"], b["vorinstanz_datum"])].append(b)
+    bkopf = defaultdict(list)
+    for b in bger:
+        if b.get("kanton"):
+            bkopf[b["kanton"]].append((b, re.sub(r"\s+", " ", btexte.get(b["ref"], "")[:8000])))
     korr = {}
     kp = os.path.join(D, "korrekturen_kantone.json")
     if os.path.exists(kp):
@@ -203,6 +207,15 @@ def main():
                 bref = b["ref"]
                 bstatus = {"gutgeheissen": "aufgehoben", "teilweise": "aufgehoben", "kreuz": "aufgehoben",
                            "abgewiesen": "bestaetigt", "nicht_eingetreten": "bestaetigt"}.get(b["ergebnis"], "offen")
+        if bref is None and len(r["ref"]) >= 6:
+            # das Bundesgericht nennt die Dossiernummer der Vorinstanz oft im Kopf (C/…/…, LA…, 12.20…)
+            rx = re.compile(r"(?<![\w./])" + re.escape(r["ref"]) + r"(?![\w/]|\.\d)")
+            for b, kopf_b in bkopf.get(kt, ()):
+                if rx.search(kopf_b):
+                    bref = b["ref"]
+                    bstatus = {"gutgeheissen": "aufgehoben", "teilweise": "aufgehoben", "kreuz": "aufgehoben",
+                               "abgewiesen": "bestaetigt", "nicht_eingetreten": "bestaetigt"}.get(b["ergebnis"], "offen")
+                    break
         if bstatus == "aufgehoben":
             raus["vom_bger_geaendert"] += 1
             continue

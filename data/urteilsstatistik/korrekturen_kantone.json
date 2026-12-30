@@ -124,7 +124,9 @@
  "GE_CJ_003_C-12716-2003_2006-01-12": {
   "merkmale_patch": {
    "dienstjahre": 4
-  }
+  },
+  "bger": "4C-64/2006",
+  "bger_status": "bestaetigt"
  },
  "GR_KG_006_ZF-2006-33_2006-07-11": {
   "entsch": {
@@ -332,7 +334,9 @@
  "TI_TRAC_002_12-2015-211_2017-02-20": {
   "merkmale_patch": {
    "alter": null
-  }
+  },
+  "bger": "4A_164/2017",
+  "bger_status": "bestaetigt"
  },
  "GE_CJ_003_C-26902-2013_2017-02-27": {
   "entsch": null
@@ -738,6 +742,9 @@
   "entsch": null
  },
  "ocl:ti_gerichte_12.2003.32": {
+  "entsch": null
+ },
+ "GE_CJ_003_C-27205-2004_2008-11-10": {
   "entsch": null
  }
 }
