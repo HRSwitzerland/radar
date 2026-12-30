@@ -813,7 +813,7 @@ def build_rechner(B_, R, K):
     bericht_html, bericht_js, modus_html = bericht_teil(B_, up, R)
     form = f"""<form id="es-form" class="calc es-form" novalidate>
 {modus_html}
-<fieldset><legend>Um welche Kündigung geht es?</legend>
+<fieldset><legend>Was steht im Raum?</legend><small class="es-hint es-hint-top">Welchen Vorwurf könnte die betroffene Person gegen die Arbeitgeberin erheben?</small>
 <label class="es-radio"><input type="radio" name="art" value="336a" checked> <span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>
 <label class="es-radio"><input type="radio" name="art" value="337c"> <span><b>Ungerechtfertigte fristlose Kündigung</b><small>ohne wichtigen Grund (Art. 337c OR)</small></span></label>
 <label class="es-radio"><input type="radio" name="art" value="glg"> <span><b>Diskriminierende Kündigung</b><small>wegen des Geschlechts, z.B. Schwangerschaft (Art. 5 GlG)</small></span></label>
