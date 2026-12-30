@@ -173,6 +173,9 @@ def main():
         if not g:
             raus["gericht"] += 1
             continue
+        if (r.get("ref") or "").startswith("TPRAC"):  # Prud'hommes de l'administration cantonale VD: öffentliches Personalrecht
+            raus["oeffentlich"] += 1
+            continue
         arts = Counter(ART_RX.findall(t))
         kopf = t[:2500]
         if not ist_arbeitsrecht(t):

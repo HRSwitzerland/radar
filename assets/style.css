@@ -1374,3 +1374,8 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 .es-vg-txt, .es-vg-urteil { font-size: .95rem; }
 .es-vg-ann { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 8px; }
 .es-vg-ann summary { cursor: pointer; font-weight: 600; font-size: .92rem; color: var(--catc, var(--accent-ink)); }
+.es-modus { margin-bottom: 6px; }
+.es-ampel { display: inline-block; margin: 4px 0 8px; padding: 6px 14px; border-radius: 999px; font-weight: 700; font-size: .95rem; }
+.es-check { margin: 4px 0 8px; padding-left: 0; list-style: none; }
+.es-check li { position: relative; padding-left: 26px; margin: 6px 0; font-size: .93rem; }
+.es-check li::before { content: ""; position: absolute; left: 0; top: .2em; width: 14px; height: 14px; border: 2px solid var(--catc, var(--accent)); border-radius: 4px; }

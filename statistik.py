@@ -719,7 +719,7 @@ def bericht_teil(B_, up, R):
     """Vergleichsrechnung und PDF-Kurzbericht (vorerst nur Deutsch). Das PDF entsteht im Browser;
     übermittelt wird nur die E-Mail-Adresse an das Newsletter-Formular von Brevo."""
     if B_.LANG != "de" or not B_.NL_ACTION:
-        return "", ""
+        return "", "", ""
     import hashlib
     e = B_.e
     js_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "schaetzer-bericht.js")
@@ -729,13 +729,13 @@ def bericht_teil(B_, up, R):
     html_ = f"""<section id="es-bericht" class="es-bericht" hidden aria-labelledby="es-b-h">
 <span class="hand">Neu · Kurzbericht als PDF</span>
 <h2 id="es-b-h">Risikoeinschätzung als PDF</h2>
-<p>Halte die Einschätzung fest, etwa für das Dossier oder die Geschäftsleitung: mit den Angaben zum Fall, dem Sachverhalt, der Begründung, der Vergleichsrechnung und den ähnlichsten Urteilen. Alter, Dienstjahre, Lohn und Umstände übernimmt der Bericht aus der Schätzung oben.</p>
+<p>Halte die Einschätzung fest, etwa für das Dossier oder die Geschäftsleitung: Angaben zum Fall, Kostenrisiko, Begründung, ähnlichste Urteile und die Gesetzesartikel im Anhang. Alter, Dienstjahre, Lohn und Umstände übernimmt der Bericht aus der Schätzung oben.</p>
 <form id="es-bf" class="calc es-bf" novalidate>
 <div class="calc-grid">
 <div class="field"><label for="es-b-name">Name der betroffenen Person *</label><input id="es-b-name" type="text" maxlength="120" required autocomplete="off" placeholder="z.B. Muster Anna"></div>
 <div class="field"><label for="es-b-fkt">Funktion</label><input id="es-b-fkt" type="text" maxlength="120" autocomplete="off" placeholder="z.B. Sachbearbeiterin Buchhaltung"></div>
 <div class="field"><label for="es-b-firma">Arbeitgeber</label><input id="es-b-firma" type="text" maxlength="120" autocomplete="organization" placeholder="z.B. Muster AG"></div>
-<div class="field"><label for="es-b-datum">Datum der Kündigung</label><input id="es-b-datum" type="date"></div>
+<div class="field"><label for="es-b-datum" id="es-b-datum-l">Datum der Kündigung</label><input id="es-b-datum" type="date"></div>
 <div class="field"><label for="es-b-von">Erstellt von</label><input id="es-b-von" type="text" maxlength="120" autocomplete="name" placeholder="z.B. Max Beispiel, HR"></div>
 </div>
 <div class="field"><label for="es-b-sv">Sachverhalt *</label><textarea id="es-b-sv" rows="6" maxlength="3000" required placeholder="Was ist passiert, warum wurde oder wird gekündigt, und wie lief die Kündigung ab (Gespräch, Verwarnungen, Fristen)?"></textarea><small><span id="es-b-svn">0</span> / 3000 Zeichen</small></div>
@@ -755,7 +755,11 @@ def bericht_teil(B_, up, R):
     logo = re.sub(r' class="[^"]*"| aria-hidden="true"', "", B_.LOGO)
     js = (f'<script>window.ES_UP={json.dumps(up)};window.ES_STAND={json.dumps((R.get("stand") or "")[:10])};'
           f'window.ES_LOGO={json.dumps(logo)};</script><script src="{up}assets/schaetzer-bericht.js?v={ver}" defer></script>')
-    return html_, js
+    modus = """<fieldset class="es-modus"><legend>Wo steht der Fall?</legend><div class="es-segs">
+<label class="es-seg"><input type="radio" name="es-modus" value="vor" checked> <span>Kündigung geplant: Risiko prüfen</span></label>
+<label class="es-seg"><input type="radio" name="es-modus" value="nach"> <span>Kündigung bereits ausgesprochen</span></label>
+</div><small class="es-hint">Vor der Kündigung zeigt der Schätzer das Kostenrisiko und was du vorher prüfen solltest; danach, ob sich ein Vergleich lohnt.</small></fieldset>"""
+    return html_, js, modus
 
 
 def build_rechner(B_, R, K):
@@ -806,8 +810,9 @@ def build_rechner(B_, R, K):
     gtw = "".join(f'<label class="es-seg"><input type="radio" name="gtk" value="{k}"{" checked" if k == "mobbing" else ""}> <span>{e(v)}</span></label>' for k, v in GT_KAT.items())
     mvw = "".join(f'<label class="es-seg"><input type="radio" name="mv" value="{v}"{" checked" if v == "0" else ""}> <span>{e(t)}</span></label>'
                   for v, t in (("0", "keines"), ("0-0.2", "leicht (0–20 %)"), ("0.2-0.5", "erheblich (20–50 %)"), ("0.5-1", "schwer (50–100 %)")))
-    bericht_html, bericht_js = bericht_teil(B_, up, R)
+    bericht_html, bericht_js, modus_html = bericht_teil(B_, up, R)
     form = f"""<form id="es-form" class="calc es-form" novalidate>
+{modus_html}
 <fieldset><legend>Um welche Kündigung geht es?</legend>
 <label class="es-radio"><input type="radio" name="art" value="336a" checked> <span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>
 <label class="es-radio"><input type="radio" name="art" value="337c"> <span><b>Ungerechtfertigte fristlose Kündigung</b><small>ohne wichtigen Grund (Art. 337c OR)</small></span></label>

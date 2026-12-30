@@ -44239,26 +44239,6 @@
 "url": "https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_007_ZK2-2012-37_2013-05-30.pdf"
 },
 {
-"id": "VD_TC_999_7b23920a-51c0-456d-9252-392d9ec9d800",
-"ref": "TPRAC 30 mai 2013",
-"date": "2013-05-30",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 40687,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_7b23920a-51c0-456d-9252-392d9ec9d800.pdf"
-},
-{
 "id": "VD_TC_002_9be4c592-0bd0-4248-8e78-fd5bc483dbd2",
 "ref": "CACI 31 mai 2013/276",
 "date": "2013-05-31",
@@ -47346,29 +47326,6 @@
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-20610-2011_2014-02-28.pdf"
 },
 {
-"id": "VD_TC_999_3ee76cb1-6335-4381-b3cb-0a638ae52261",
-"ref": "TPRAC 3 mars 2014",
-"date": "2014-03-03",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2010,
-"faktoren": [
-"krankheit"
-]
-},
-"laenge": 31194,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_3ee76cb1-6335-4381-b3cb-0a638ae52261.pdf"
-},
-{
 "id": "GE_CJ_003_C-141-2012_2014-03-05",
 "ref": "C/141/2012",
 "date": "2014-03-05",
@@ -48901,46 +48858,6 @@
 "url": "https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_002_735-2013-190_2014-06-12.pdf"
 },
 {
-"id": "VD_TC_999_c1d6b71c-3760-4a16-b7cb-8c1bc8c239c8",
-"ref": "TPRAC 17 juin 2014",
-"date": "2014-06-17",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "gutgeheissen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 68530,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_c1d6b71c-3760-4a16-b7cb-8c1bc8c239c8.pdf"
-},
-{
-"id": "VD_TC_999_e9693b6a-e54f-42aa-88f4-db741e003509",
-"ref": "TPRAC 17 juin 2014",
-"date": "2014-06-17",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 63032,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_e9693b6a-e54f-42aa-88f4-db741e003509.pdf"
-},
-{
 "id": "GE_CJ_003_C-1446-2014_2014-06-19",
 "ref": "C/1446/2014",
 "date": "2014-06-19",
@@ -49098,46 +49015,6 @@
 },
 "laenge": 21299,
 "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_LA140013_2014-07-03.pdf"
-},
-{
-"id": "VD_TC_999_40ccc0e3-4138-4411-9443-151537e79c2d",
-"ref": "TPRAC 4 juillet 2014",
-"date": "2014-07-04",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 34930,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_40ccc0e3-4138-4411-9443-151537e79c2d.pdf"
-},
-{
-"id": "VD_TC_999_8b381fdd-dc18-43cc-8c65-ed73d4d6bd52",
-"ref": "TPRAC 4 juillet 2014",
-"date": "2014-07-04",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 25316,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_8b381fdd-dc18-43cc-8c65-ed73d4d6bd52.pdf"
 },
 {
 "id": "VD_TC_009_38058efe-644e-4079-9062-a896fe229216",
@@ -49572,48 +49449,6 @@
 "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_004_VO140118_2014-08-21.pdf"
 },
 {
-"id": "VD_TC_999_c7d647af-cfa8-4d65-9668-8c401e0adf03",
-"ref": "TPRAC 25 août 2014",
-"date": "2014-08-25",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit"
-]
-},
-"laenge": 10859,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_c7d647af-cfa8-4d65-9668-8c401e0adf03.pdf"
-},
-{
-"id": "VD_TC_999_a4658ce8-e373-4f83-b5f1-48edc9cf2cb9",
-"ref": "TPRAC 28 août 2014",
-"date": "2014-08-28",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "gutgeheissen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 52888,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_a4658ce8-e373-4f83-b5f1-48edc9cf2cb9.pdf"
-},
-{
 "id": "ZH_OG_001_PS140207_2014-08-29",
 "ref": "PS140207",
 "date": "2014-08-29",
@@ -49680,26 +49515,6 @@
 },
 "laenge": 73601,
 "url": "https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_007_ZK2-2012-36_2014-09-02.pdf"
-},
-{
-"id": "VD_TC_999_59614685-7578-4eaf-97ef-0eb853047acf",
-"ref": "TPRAC 2 septembre 2014",
-"date": "2014-09-02",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 21487,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_59614685-7578-4eaf-97ef-0eb853047acf.pdf"
 },
 {
 "id": "GE_CJ_003_C-1186-2013_2014-09-04",
@@ -49942,26 +49757,6 @@
 },
 "laenge": 50411,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-4288-2012_2014-09-26.pdf"
-},
-{
-"id": "VD_TC_999_c9b85060-5e14-48b8-a81f-122b1076cb69",
-"ref": "TPRAC 29 septembre 2014",
-"date": "2014-09-29",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "gutgeheissen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 23122,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_c9b85060-5e14-48b8-a81f-122b1076cb69.pdf"
 },
 {
 "id": "VD_TC_002_9b1e664c-a775-4ab7-b3ef-8377f056d846",
@@ -50535,26 +50330,6 @@
 "url": "https://entscheidsuche.ch/docs/VS_Gerichte/VS_BZG_999_C3-13-50_2014-11-07.pdf"
 },
 {
-"id": "VD_TC_999_5d5d697e-9f44-4791-9230-bfe6eaf42bf0",
-"ref": "TPRAC 11 novembre 2014",
-"date": "2014-11-11",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 36467,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_5d5d697e-9f44-4791-9230-bfe6eaf42bf0.pdf"
-},
-{
 "id": "VD_TC_002_1583d024-100f-467b-b61b-50989e1bc8cf",
 "ref": "CACI 14 novembre 2014/592",
 "date": "2014-11-14",
@@ -51012,27 +50787,6 @@
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-8400-2012_2014-12-09.pdf"
 },
 {
-"id": "VD_TC_999_0a55a9f2-6e0c-458a-9707-95478d966d39",
-"ref": "TPRAC 12 décembre 2014",
-"date": "2014-12-12",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"alter": 30,
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 47254,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_0a55a9f2-6e0c-458a-9707-95478d966d39.pdf"
-},
-{
 "id": "ZH_OG_001_LA140009_2014-12-12",
 "ref": "LA140009",
 "date": "2014-12-12",
@@ -51230,26 +50984,6 @@
 },
 "laenge": 98311,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_cce58923-bc85-4e26-bdfa-f50a60bd2972.pdf"
-},
-{
-"id": "VD_TC_999_be51c95e-96af-439d-b917-b61f2e04eb90",
-"ref": "TPRAC 24 décembre 2014",
-"date": "2014-12-24",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "gutgeheissen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 33989,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_be51c95e-96af-439d-b917-b61f2e04eb90.pdf"
 },
 {
 "id": "GE_CJ_003_C-17692-2011_2015-01-05",
@@ -51622,26 +51356,6 @@
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_7e6c2fcc-c431-40ff-ba8d-ff1d3eaf9a8c.pdf"
 },
 {
-"id": "VD_TC_999_41f124c3-ea5f-4400-92d2-4b7022480d2b",
-"ref": "TPRAC 26 janvier 2015",
-"date": "2015-01-26",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 23162,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_41f124c3-ea5f-4400-92d2-4b7022480d2b.pdf"
-},
-{
 "id": "TI_TRAC_002_12-2014-100_2015-01-27",
 "ref": "12.2014.100",
 "date": "2015-01-27",
@@ -51865,28 +51579,6 @@
 },
 "laenge": 63655,
 "url": "https://entscheidsuche.ch/docs/JU_Gerichte/JU_TC_002_CC-2014-58_2015-02-10.pdf"
-},
-{
-"id": "VD_TC_999_9900fc16-b510-4ff7-9d96-ad3f4559583d",
-"ref": "TPRAC 10 février 2015",
-"date": "2015-02-10",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [
-"zeugnis"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 37416,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_9900fc16-b510-4ff7-9d96-ad3f4559583d.pdf"
 },
 {
 "id": "VD_TC_002_56ba5649-c046-45b7-b54c-df8d03be7865",
@@ -52657,46 +52349,6 @@
 },
 "laenge": 24407,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_010_b6a15ec8-6546-4779-9fc6-7f6d80279337.pdf"
-},
-{
-"id": "VD_TC_999_b84d79f5-9c9f-48d5-947f-a64f00f19f20",
-"ref": "TPRAC 8 avril 2015",
-"date": "2015-04-08",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "gutgeheissen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 56514,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_b84d79f5-9c9f-48d5-947f-a64f00f19f20.pdf"
-},
-{
-"id": "VD_TC_999_e04bf775-ccbb-45db-b9e5-20a8a2cc7b27",
-"ref": "TPRAC 9 avril 2015",
-"date": "2015-04-09",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 56851,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_e04bf775-ccbb-45db-b9e5-20a8a2cc7b27.pdf"
 },
 {
 "id": "GE_CJ_003_C-14539-2011_2015-04-14",
@@ -55151,28 +54803,6 @@
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_0e3d99dc-d908-4bf6-9c80-0ce565ab90b8.pdf"
 },
 {
-"id": "VD_TC_999_67318665-278d-42a9-9023-d2e3554ae270",
-"ref": "TPRAC 19 octobre 2015",
-"date": "2015-10-19",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
-},
-"laenge": 64929,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_67318665-278d-42a9-9023-d2e3554ae270.pdf"
-},
-{
 "id": "GE_CJ_003_C-15129-2013_2015-10-21",
 "ref": "C/15129/2013",
 "date": "2015-10-21",
@@ -55583,26 +55213,6 @@
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_11fb58a8-7e58-4e0a-9ccf-fda0af51eb49.pdf"
 },
 {
-"id": "VD_TC_999_bff5f6c5-9592-4780-b398-e7def4b85073",
-"ref": "TPRAC 12 novembre 2015",
-"date": "2015-11-12",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "gutgeheissen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 41697,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_bff5f6c5-9592-4780-b398-e7def4b85073.pdf"
-},
-{
 "id": "VD_TC_002_0a95d577-2035-4c72-9b47-0fd82795c8ac",
 "ref": "CACI 13 novembre 2015/610",
 "date": "2015-11-13",
@@ -55920,26 +55530,6 @@
 },
 "laenge": 14420,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_010_cc6e7f25-1034-4ded-aefc-473b76a62f3e.pdf"
-},
-{
-"id": "VD_TC_999_0502eefc-bf50-4f1d-8547-3565be227e4d",
-"ref": "TPRAC 4 décembre 2015",
-"date": "2015-12-04",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 62326,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_0502eefc-bf50-4f1d-8547-3565be227e4d.pdf"
 },
 {
 "id": "GE_CJ_003_C-272-2014_2015-12-07",
@@ -56377,26 +55967,6 @@
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-11103-2013_2015-12-21.pdf"
 },
 {
-"id": "VD_TC_999_40ff998e-3952-491a-9160-07c8bc5c502a",
-"ref": "TPRAC 22 décembre 2015",
-"date": "2015-12-22",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 29213,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_40ff998e-3952-491a-9160-07c8bc5c502a.pdf"
-},
-{
 "id": "FR_TC_001_102-2014-235_2015-12-31",
 "ref": "102 2014 235",
 "date": "2015-12-31",
@@ -56744,33 +56314,6 @@
 },
 "laenge": 44196,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-24666-2013_2016-01-22.pdf"
-},
-{
-"id": "VD_TC_999_68631687-b66b-4f81-9b15-c4b1b1444b62",
-"ref": "TPRAC 22 janvier 2016",
-"date": "2016-01-22",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"lohnfortzahlung",
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit",
-"gewerkschaft",
-"persoenlichkeit"
-]
-},
-"laenge": 56657,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_68631687-b66b-4f81-9b15-c4b1b1444b62.pdf"
 },
 {
 "id": "ZH_OG_999_AN150017_2016-01-22",
@@ -57475,28 +57018,6 @@
 "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_LA150040_2016-03-08.pdf"
 },
 {
-"id": "VD_TC_999_a01648d6-b2c1-4340-a9ac-13503d21ea38",
-"ref": "TPRAC 9 mars 2016",
-"date": "2016-03-09",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
-},
-"laenge": 51519,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_a01648d6-b2c1-4340-a9ac-13503d21ea38.pdf"
-},
-{
 "id": "GR_KG_007_ZK2-2015-6_2016-03-16",
 "ref": "ZK2 2015 6",
 "date": "2016-03-16",
@@ -58061,32 +57582,6 @@
 },
 "laenge": 34609,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_010_79b90dce-242b-4fb7-a705-5db261355ba0.pdf"
-},
-{
-"id": "VD_TC_999_d4d8efaf-b3f1-482b-837b-928eeb599f98",
-"ref": "TPRAC 29 avril 2016",
-"date": "2016-04-29",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "erste_instanz",
-"berufung_von": null,
-"themen": [
-"fristlos"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2001,
-"faktoren": [
-"verdacht",
-"anhoerung"
-]
-},
-"laenge": 52622,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_d4d8efaf-b3f1-482b-837b-928eeb599f98.pdf"
 },
 {
 "id": "ZH_OG_001_LA160010_2016-05-02",
@@ -58658,51 +58153,6 @@
 },
 "laenge": 31471,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-2682-2014_2016-06-17.pdf"
-},
-{
-"id": "VD_TC_999_665eaa40-faa5-499b-9b3d-debffb2c9614",
-"ref": "TPRAC 17 juin 2016",
-"date": "2016-06-17",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "gutgeheissen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 46292,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_665eaa40-faa5-499b-9b3d-debffb2c9614.pdf"
-},
-{
-"id": "VD_TC_999_ca7efa2b-ce8a-4b48-a50e-c9e839bec69e",
-"ref": "TPRAC 17 juin 2016",
-"date": "2016-06-17",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [
-"fristlos"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"rache",
-"anhoerung"
-]
-},
-"laenge": 29024,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_ca7efa2b-ce8a-4b48-a50e-c9e839bec69e.pdf"
 },
 {
 "id": "TI_TRAC_002_12-2015-120_2016-06-20",
@@ -59309,32 +58759,6 @@
 },
 "laenge": 59085,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-18667-2013_2016-07-27.pdf"
-},
-{
-"id": "VD_TC_999_bfc09564-0371-4147-bb61-5ce9f7c6bfe5",
-"ref": "TPRAC 28 juillet 2016",
-"date": "2016-07-28",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [
-"ueberstunden",
-"zeugnis"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft",
-"anhoerung"
-]
-},
-"laenge": 61282,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_bfc09564-0371-4147-bb61-5ce9f7c6bfe5.pdf"
 },
 {
 "id": "ZH_OG_001_RU160019_2016-08-02",
@@ -59952,26 +59376,6 @@
 },
 "laenge": 9187,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_beddcd81-a0a9-416d-9f82-2c603aa72843.pdf"
-},
-{
-"id": "VD_TC_999_6ac28e9c-a3da-4935-9c27-02f028137666",
-"ref": "TPRAC 7 octobre 2016",
-"date": "2016-10-07",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 43931,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_6ac28e9c-a3da-4935-9c27-02f028137666.pdf"
 },
 {
 "id": "VD_TC_010_70aa0832-24a2-446d-9665-d148d67956cf",
@@ -61467,29 +60871,6 @@
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-21921-2014_2017-02-13.pdf"
 },
 {
-"id": "VD_TC_999_4f33c8ea-9f9c-4ef1-a535-5a9d37e750bd",
-"ref": "TPRAC 17 février 2017",
-"date": "2017-02-17",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 9.0,
-"jahr_kuendigung": 2014,
-"faktoren": [
-"krankheit"
-]
-},
-"laenge": 36981,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_4f33c8ea-9f9c-4ef1-a535-5a9d37e750bd.pdf"
-},
-{
 "id": "TI_TRAC_002_12-2015-211_2017-02-20",
 "ref": "12.2015.211",
 "date": "2017-02-20",
@@ -62093,31 +61474,6 @@
 },
 "laenge": 12344,
 "url": "https://entscheidsuche.ch/docs/TI_Gerichte/TI_TRAC_004_16-2016-82_2017-03-30.html"
-},
-{
-"id": "VD_TC_999_1a2e5d25-0bba-4827-ac5d-7343aa00de5b",
-"ref": "TPRAC 3 avril 2017",
-"date": "2017-04-03",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 6353,
-"jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
-},
-"laenge": 47685,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_1a2e5d25-0bba-4827-ac5d-7343aa00de5b.pdf"
 },
 {
 "id": "FR_TC_001_102-2016-224_2017-04-04",
@@ -65016,26 +64372,6 @@
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-4705-2016_2017-11-16.pdf"
 },
 {
-"id": "VD_TC_999_bea12607-762e-4ae0-8566-385341f49263",
-"ref": "TPRAC 16 novembre 2017",
-"date": "2017-11-16",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 32001,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_bea12607-762e-4ae0-8566-385341f49263.pdf"
-},
-{
 "id": "BS_APG_001_ZB-2017-18_2017-11-17",
 "ref": "ZB.2017.18",
 "date": "2017-11-17",
@@ -67077,26 +66413,6 @@
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_1cb5aae9-bfad-4965-bb9e-dd872e7fd49b.pdf"
 },
 {
-"id": "VD_TC_999_13b5166f-1778-401f-bd55-f709e9df1228",
-"ref": "TPRAC 4 mai 2018",
-"date": "2018-05-04",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 36313,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_13b5166f-1778-401f-bd55-f709e9df1228.pdf"
-},
-{
 "id": "GE_CJ_003_C-282-2016_2018-05-09",
 "ref": "C/282/2016",
 "date": "2018-05-09",
@@ -67906,30 +67222,6 @@
 },
 "laenge": 97571,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-11911-2012_2018-07-13.pdf"
-},
-{
-"id": "VD_TC_999_b5b5dc0b-7dfb-4f87-b950-14399eaaa737",
-"ref": "TPRAC 13 juillet 2018",
-"date": "2018-07-13",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"gleichstellung"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
-},
-"laenge": 65723,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_b5b5dc0b-7dfb-4f87-b950-14399eaaa737.pdf"
 },
 {
 "id": "GE_CJ_003_C-592-2018_2018-07-23",
@@ -70746,30 +70038,6 @@
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_010_007e031a-f86c-4c65-937a-ba994dd51e5c.pdf"
 },
 {
-"id": "VD_TC_999_8da35261-9a0b-42d5-8bfe-4c612d8f58fb",
-"ref": "TPRAC 29 janvier 2019",
-"date": "2019-01-29",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"fristlos"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit"
-]
-},
-"laenge": 39855,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_8da35261-9a0b-42d5-8bfe-4c612d8f58fb.pdf"
-},
-{
 "id": "ZH_OG_001_RU180077_2019-01-29",
 "ref": "RU180077",
 "date": "2019-01-29",
@@ -71728,26 +70996,6 @@
 },
 "laenge": 31494,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_010_20cdd173-f41d-4ba0-9927-a8ba95205d48.pdf"
-},
-{
-"id": "VD_TC_999_e0568a69-7616-4e20-aadf-56e42ce5edc0",
-"ref": "TPRAC 10 avril 2019",
-"date": "2019-04-10",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 32119,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_e0568a69-7616-4e20-aadf-56e42ce5edc0.pdf"
 },
 {
 "id": "GE_CJ_003_C-13978-2016_2019-04-11",
@@ -74510,30 +73758,6 @@
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_010_02587355-5124-41a3-8162-47f1e4509d40.pdf"
 },
 {
-"id": "VD_TC_999_8cec8244-3fa0-4443-88ce-9a974aaf8d7e",
-"ref": "TPRAC 18 novembre 2019",
-"date": "2019-11-18",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "erste_instanz",
-"berufung_von": null,
-"themen": [
-"gleichstellung"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"schwanger"
-]
-},
-"laenge": 55358,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_8cec8244-3fa0-4443-88ce-9a974aaf8d7e.pdf"
-},
-{
 "id": "GE_CJ_003_C-13602-2019_2019-11-19",
 "ref": "C/13602/2019",
 "date": "2019-11-19",
@@ -76457,30 +75681,6 @@
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_d42262b9-83a6-4918-98ea-6c6d3c0aa533.pdf"
 },
 {
-"id": "VD_TC_999_65accea3-ca51-4067-b4a7-6de7d1416536",
-"ref": "TPRAC 29 avril 2020",
-"date": "2020-04-29",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "erste_instanz",
-"berufung_von": null,
-"themen": [
-"fristlos"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"alter": 16,
-"lohn": 8173,
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 25819,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_65accea3-ca51-4067-b4a7-6de7d1416536.pdf"
-},
-{
 "id": "VD_TC_002_b4aa90e3-1b25-4f4a-b9cd-124f611d0e11",
 "ref": "CACI 30 avril 2020/161",
 "date": "2020-04-30",
@@ -77326,33 +76526,6 @@
 },
 "laenge": 15166,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-30398-2018_2020-07-09.pdf"
-},
-{
-"id": "VD_TC_999_cff919de-f3be-4438-934e-714ebbd19511",
-"ref": "TPRAC 10 juillet 2020",
-"date": "2020-07-10",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "erste_instanz",
-"berufung_von": null,
-"themen": [
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 7434,
-"jahr_kuendigung": null,
-"faktoren": [
-"schwanger",
-"persoenlichkeit",
-"anhoerung"
-]
-},
-"laenge": 42058,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_cff919de-f3be-4438-934e-714ebbd19511.pdf"
 },
 {
 "id": "GE_CJ_003_C-21478-2017_2020-07-20",
@@ -80056,30 +79229,6 @@
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-21922-2019_2021-02-01.pdf"
 },
 {
-"id": "VD_TC_999_7c30bdc6-5e7f-4fd4-8513-848124116d71",
-"ref": "TPRAC 1er février 2021",
-"date": "2021-02-01",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"zeugnis"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit"
-]
-},
-"laenge": 32781,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_7c30bdc6-5e7f-4fd4-8513-848124116d71.pdf"
-},
-{
 "id": "ZH_OG_999_AN200092-L_2021-02-01",
 "ref": "AN200092-L",
 "date": "2021-02-01",
@@ -81863,36 +81012,6 @@
 },
 "laenge": 11537,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_b33dfb9d-56f4-40fb-aeac-40e08379bf89.pdf"
-},
-{
-"id": "VD_TC_999_48322a72-d4f5-4d92-9d74-c114e16916e2",
-"ref": "TPRAC 15 juin 2021",
-"date": "2021-06-15",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"lohnfortzahlung",
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2016,
-"faktoren": [
-"krankheit",
-"schwanger",
-"gewerkschaft",
-"persoenlichkeit",
-"mitverschulden"
-]
-},
-"laenge": 90855,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_48322a72-d4f5-4d92-9d74-c114e16916e2.pdf"
 },
 {
 "id": "ZH_OG_001_LA210005_2021-06-15",
@@ -83705,27 +82824,6 @@
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-4541-2020_2021-11-14.pdf"
 },
 {
-"id": "VD_TC_999_a41ef29b-ecb5-4fc8-992d-cfb9fc14c38a",
-"ref": "TPRAC 16 novembre 2021",
-"date": "2021-11-16",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "erste_instanz",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"alter": 24,
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 30228,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_a41ef29b-ecb5-4fc8-992d-cfb9fc14c38a.pdf"
-},
-{
 "id": "ZH_OG_001_LA210025_2021-11-16",
 "ref": "LA210025",
 "date": "2021-11-16",
@@ -84901,30 +83999,6 @@
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_010_fc2387d7-2ab5-4b5f-9fd9-d7e4e44adbae.pdf"
 },
 {
-"id": "VD_TC_999_9e51f277-078b-4d54-ac9d-79cdacc5b771",
-"ref": "TPRAC 15 février 2022",
-"date": "2022-02-15",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"gleichstellung"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
-},
-"laenge": 52776,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_9e51f277-078b-4d54-ac9d-79cdacc5b771.pdf"
-},
-{
 "id": "GE_CJ_003_C-1526-2020_2022-02-18",
 "ref": "C/1526/2020",
 "date": "2022-02-18",
@@ -85426,29 +84500,6 @@
 },
 "laenge": 35038,
 "url": "https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_007_ZK2-2021-53_2022-03-24.pdf"
-},
-{
-"id": "VD_TC_999_d65a59c0-6ad1-4295-9448-c90a6cb35261",
-"ref": "TPRAC 24 mars 2022",
-"date": "2022-03-24",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"alter": 62,
-"jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
-},
-"laenge": 59990,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_d65a59c0-6ad1-4295-9448-c90a6cb35261.pdf"
 },
 {
 "id": "GE_CJ_003_C-24030-2018_2022-03-25",
@@ -86873,26 +85924,6 @@
 "url": "https://entscheidsuche.ch/docs/TI_Gerichte/TI_TRAC_003_13-2021-151_2022-06-08.html"
 },
 {
-"id": "VD_TC_999_d704b376-d710-45dc-a7f5-d6fa9bfc8e98",
-"ref": "TPRAC 9 juin 2022",
-"date": "2022-06-09",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 39076,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_d704b376-d710-45dc-a7f5-d6fa9bfc8e98.pdf"
-},
-{
 "id": "ZH_OG_001_LA220009_2022-06-09",
 "ref": "LA220009",
 "date": "2022-06-09",
@@ -87050,32 +86081,6 @@
 },
 "laenge": 6776,
 "url": "https://entscheidsuche.ch/docs/TI_Gerichte/TI_TRAC_002_12-2022-45_2022-06-21.html"
-},
-{
-"id": "VD_TC_999_4f3473ba-82af-4a0f-8871-1c79f7c29d51",
-"ref": "TPRAC 22 juin 2022",
-"date": "2022-06-22",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "erste_instanz",
-"berufung_von": null,
-"themen": [
-"fristlos"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit",
-"verdacht",
-"anhoerung"
-]
-},
-"laenge": 57363,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_4f3473ba-82af-4a0f-8871-1c79f7c29d51.pdf"
 },
 {
 "id": "ZH_OG_001_RA210013_2022-06-24",
@@ -97147,92 +96152,6 @@
 "url": "https://entscheidsuche.ch/docs/TI_Gerichte/TI_TRAC_002_12-2023-142_2024-10-07.html"
 },
 {
-"id": "VD_TC_999_35ce17b3-2c76-4e66-b605-944acfd18825",
-"ref": "TPRAC 7 octobre 2024",
-"date": "2024-10-07",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit"
-]
-},
-"laenge": 41073,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_35ce17b3-2c76-4e66-b605-944acfd18825.pdf"
-},
-{
-"id": "VD_TC_999_84ef6e0d-e376-4a6a-8717-14e5d979eec5",
-"ref": "TPRAC 7 octobre 2024/5",
-"date": "2024-10-07",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "erste_instanz",
-"berufung_von": null,
-"themen": [
-"fristlos",
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 6,
-"quelle": "auto"
-},
-"merkmale": {
-"lohn": 12807,
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit",
-"gewerkschaft",
-"persoenlichkeit",
-"mitverschulden",
-"verdacht",
-"anhoerung"
-],
-"alter": 58
-},
-"laenge": 89674,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_84ef6e0d-e376-4a6a-8717-14e5d979eec5.pdf"
-},
-{
-"id": "VD_TC_999_7d37a2df-4035-46e7-a1ef-333c554e95ba",
-"ref": "TPRAC 8 octobre 2024/2",
-"date": "2024-10-08",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"lohnfortzahlung",
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit",
-"gewerkschaft",
-"persoenlichkeit",
-"anhoerung"
-]
-},
-"laenge": 97697,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_7d37a2df-4035-46e7-a1ef-333c554e95ba.pdf"
-},
-{
 "id": "VD_TC_002_13bc690d-b40a-4278-8aa5-5be785af4c53",
 "ref": "CACI 9 octobre 2024/454",
 "date": "2024-10-09",
@@ -102349,33 +101268,6 @@
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_ed537915-44a4-403f-b22c-638c5708d414.pdf"
 },
 {
-"id": "VD_TC_999_b30f925c-803c-415e-9a34-ce809a91aba5",
-"ref": "TPRAC 16 octobre 2025/6",
-"date": "2025-10-16",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [
-"fristlos"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit",
-"gewerkschaft",
-"persoenlichkeit",
-"verdacht"
-]
-},
-"laenge": 77825,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_b30f925c-803c-415e-9a34-ce809a91aba5.pdf"
-},
-{
 "id": "ZH_OG_001_LA240019_2025-10-21",
 "ref": "LA240019",
 "date": "2025-10-21",
@@ -102989,34 +101881,6 @@
 },
 "laenge": 60672,
 "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_999_AH250049_2025-11-13.pdf"
-},
-{
-"id": "VD_TC_999_f1479048-523e-4bb6-a177-a5da5fff628c",
-"ref": "TPRAC 14 novembre 2025/7",
-"date": "2025-11-14",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"lohnfortzahlung",
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit",
-"gewerkschaft",
-"persoenlichkeit",
-"mitverschulden"
-]
-},
-"laenge": 43990,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_f1479048-523e-4bb6-a177-a5da5fff628c.pdf"
 },
 {
 "id": "ZH_OG_999_AN240011_2025-11-18",
@@ -106527,30 +105391,6 @@
 },
 "laenge": 67089,
 "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_999_AN240031_2026-06-23.pdf"
-},
-{
-"id": "VD_TC_999_8d6737f5-8ef8-4801-b389-ae1b9e0da4bc",
-"ref": "TPRAC 2 juillet 2026/10",
-"date": "2026-07-02",
-"lang": "",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
-},
-"laenge": 25154,
-"url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_999_8d6737f5-8ef8-4801-b389-ae1b9e0da4bc.pdf"
 },
 {
 "id": "ZG_OG_001_Z1-2025-33_2026-07-03",
@@ -119063,9 +117903,9 @@
 }
 ],
 "ausgeschlossen": {
-"oeffentlich": 314,
+"oeffentlich": 366,
 "gericht": 260,
 "strafrecht": 220,
-"vom_bger_geaendert": 100
+"vom_bger_geaendert": 99
 }
 }

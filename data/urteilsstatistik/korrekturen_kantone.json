@@ -324,7 +324,8 @@
   "entsch": null
  },
  "VD_TC_999_ca7efa2b-ce8a-4b48-a50e-c9e839bec69e": {
-  "entsch": null
+  "entsch": null,
+  "ausschliessen": true
  },
  "VD_TC_002_e0f520de-faf0-40d3-8959-dd6f9097f4bb": {
   "merkmale_patch": {
@@ -486,7 +487,8 @@
  "VD_TC_999_84ef6e0d-e376-4a6a-8717-14e5d979eec5": {
   "merkmale_patch": {
    "alter": 58
-  }
+  },
+  "ausschliessen": true
  },
  "FR_TC_001_102-2024-103_2024-10-10": {
   "merkmale_patch": {
@@ -746,5 +748,152 @@
  },
  "GE_CJ_003_C-27205-2004_2008-11-10": {
   "entsch": null
+ },
+ "VD_TC_999_7b23920a-51c0-456d-9252-392d9ec9d800": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_3ee76cb1-6335-4381-b3cb-0a638ae52261": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_c1d6b71c-3760-4a16-b7cb-8c1bc8c239c8": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_e9693b6a-e54f-42aa-88f4-db741e003509": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_40ccc0e3-4138-4411-9443-151537e79c2d": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_8b381fdd-dc18-43cc-8c65-ed73d4d6bd52": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_c7d647af-cfa8-4d65-9668-8c401e0adf03": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_a4658ce8-e373-4f83-b5f1-48edc9cf2cb9": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_59614685-7578-4eaf-97ef-0eb853047acf": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_c9b85060-5e14-48b8-a81f-122b1076cb69": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_5d5d697e-9f44-4791-9230-bfe6eaf42bf0": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_0a55a9f2-6e0c-458a-9707-95478d966d39": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_be51c95e-96af-439d-b917-b61f2e04eb90": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_41f124c3-ea5f-4400-92d2-4b7022480d2b": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_9900fc16-b510-4ff7-9d96-ad3f4559583d": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_b84d79f5-9c9f-48d5-947f-a64f00f19f20": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_e04bf775-ccbb-45db-b9e5-20a8a2cc7b27": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_67318665-278d-42a9-9023-d2e3554ae270": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_bff5f6c5-9592-4780-b398-e7def4b85073": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_0502eefc-bf50-4f1d-8547-3565be227e4d": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_40ff998e-3952-491a-9160-07c8bc5c502a": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_68631687-b66b-4f81-9b15-c4b1b1444b62": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_a01648d6-b2c1-4340-a9ac-13503d21ea38": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_d4d8efaf-b3f1-482b-837b-928eeb599f98": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_665eaa40-faa5-499b-9b3d-debffb2c9614": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_bfc09564-0371-4147-bb61-5ce9f7c6bfe5": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_6ac28e9c-a3da-4935-9c27-02f028137666": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_4f33c8ea-9f9c-4ef1-a535-5a9d37e750bd": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_1a2e5d25-0bba-4827-ac5d-7343aa00de5b": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_bea12607-762e-4ae0-8566-385341f49263": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_13b5166f-1778-401f-bd55-f709e9df1228": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_b5b5dc0b-7dfb-4f87-b950-14399eaaa737": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_8da35261-9a0b-42d5-8bfe-4c612d8f58fb": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_e0568a69-7616-4e20-aadf-56e42ce5edc0": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_8cec8244-3fa0-4443-88ce-9a974aaf8d7e": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_65accea3-ca51-4067-b4a7-6de7d1416536": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_cff919de-f3be-4438-934e-714ebbd19511": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_7c30bdc6-5e7f-4fd4-8513-848124116d71": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_48322a72-d4f5-4d92-9d74-c114e16916e2": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_a41ef29b-ecb5-4fc8-992d-cfb9fc14c38a": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_9e51f277-078b-4d54-ac9d-79cdacc5b771": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_d65a59c0-6ad1-4295-9448-c90a6cb35261": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_d704b376-d710-45dc-a7f5-d6fa9bfc8e98": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_4f3473ba-82af-4a0f-8871-1c79f7c29d51": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_35ce17b3-2c76-4e66-b605-944acfd18825": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_7d37a2df-4035-46e7-a1ef-333c554e95ba": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_b30f925c-803c-415e-9a34-ce809a91aba5": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_f1479048-523e-4bb6-a177-a5da5fff628c": {
+  "ausschliessen": true
+ },
+ "VD_TC_999_8d6737f5-8ef8-4801-b389-ae1b9e0da4bc": {
+  "ausschliessen": true
  }
 }

@@ -26,6 +26,7 @@
   function chfR(a, b) { return 'CHF ' + grp(Math.round(a / 500) * 500) + '–' + grp(Math.round(b / 500) * 500); }
   function numv(id) { var el = $(id); if (!el) return null; var v = parseFloat((el.value || '').replace(/[’' ]/g, '').replace(',', '.')); return isNaN(v) ? null : v; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function modus() { var r = document.querySelector('input[name=es-modus]:checked'); return r ? r.value : 'nach'; }
   function mvKey(mv) { if (!mv || !mv.b) return '0'; return (mv.a === 0 ? '0' : String(mv.a)) + '-' + String(mv.b); }
 
   /* ---------- Vergleichsrechnung ---------- */
@@ -114,6 +115,44 @@
     el.innerHTML = h;
   }
 
+  /* ---------- Vor der Kündigung: Risikoanalyse ---------- */
+  function vorRender(S) {
+    var box = $('es-vg'); if (box) box.remove();
+    var out = $('es-out'); if (!out || !S) return;
+    var res = out.querySelector('.es-result');
+    box = document.createElement('section'); box.id = 'es-vg'; box.className = 'es-vg es-vor';
+    var h = '<h3>Soll gekündigt werden? Risikoanalyse</h3>';
+    if (S.art === 'gt') {
+      h += '<p class="es-vg-note">Bei einer Persönlichkeitsverletzung geht es um die Genugtuung oben. Kläre die Vorwürfe ab und nimm die Fürsorgepflicht wahr, bevor du über eine Kündigung entscheidest.</p>';
+    } else {
+      h += '<div id="es-vg-res"></div>';
+      if (S.lohn) h += '<details class="es-vg-ann"><summary>Annahmen zu den Kosten anpassen</summary><div class="calc-grid es-vg-grid">' +
+        (S.art === '337c' ? '<div class="field"><label for="vg-frist">Kündigungsfrist, die bei fristloser Kündigung wegfällt (Monate)</label><input id="vg-frist" type="number" min="0" max="12" step="0.5" value="' + fristDefault(S.dj) + '"></div>' : '') +
+        '<div class="field"><label for="vg-anwalt">Eigene Anwaltskosten bis zum Urteil (CHF)</label><input id="vg-anwalt" type="number" min="0" step="500" value="8000"></div>' +
+        '<div class="field"><label for="vg-partei">Parteientschädigung, falls verloren (CHF)</label><input id="vg-partei" type="number" min="0" step="500" value="5000"></div>' +
+        '<div class="field"><label for="vg-gk">Gerichtskosten, falls verloren (CHF)</label><input id="vg-gk" type="number" min="0" step="500" value="' + (vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) || { gk: 0 }).gk + '"></div></div></details>';
+    }
+    box.innerHTML = h;
+    if (res && res.nextSibling) out.insertBefore(box, res.nextSibling); else out.appendChild(box);
+    if (S.art !== 'gt') {
+      [].forEach.call(box.querySelectorAll('input'), function (i) { i.addEventListener('input', function () { vorShow(S); }); });
+      vorShow(S);
+    }
+  }
+  function vorShow(S) {
+    var el = $('es-vg-res'); if (!el) return;
+    var V = S.lohn ? vgCalc(S, vgInputs()) : null, A = ampel(S, V, true);
+    var h = '<p class="es-ampel" style="color:' + A.c + ';background:' + A.b + '">' + A.t + '</p>';
+    if (V) h += '<div class="es-vg-kpis"><div><span>Falls angefochten und verloren: Kosten total</span><b>' + chfR(V.verl.lo, V.verl.hi) + '</b></div>' +
+      '<div><span>Davon Entschädigung</span><b>' + chfR(V.komp.lo, V.komp.hi) + '</b></div>' +
+      '<div><span>Gericht spricht nichts zu</span><b>' + (V.nichts ? 'in rund ' + V.nichts + ' %' : '–') + '</b></div></div>';
+    else h += '<p class="es-vg-note">Mit dem Monatslohn oben siehst du das Kostenrisiko auch in Franken.</p>';
+    if ((S.fac || []).indexOf('schwanger') >= 0) h += '<p class="es-vg-urteil"><b>Achtung Sperrfrist:</b> Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung durch die Arbeitgeberin nichtig (Art. 336c OR).</p>';
+    h += '<p class="es-vg-txt"><b>Vor der Kündigung prüfen:</b></p><ul class="es-check">' + tipps(S, true).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>';
+    h += '<p class="es-vg-note">Die Einstufung beruht auf der geschätzten Entschädigung, gewichtet mit der Chance, dass ein Gericht nichts zuspricht' + (S.art === '337c' ? ', und dem Lohn für die Kündigungsfrist' : '') + '. Sie ist eine Orientierung, keine rechtliche Beurteilung.</p>';
+    el.innerHTML = h;
+  }
+
   /* ---------- Formular Kurzbericht ---------- */
   function setStatus(t, ok) { var s = $('es-b-status'); if (s) { s.textContent = t; s.className = 'es-b-status' + (ok ? ' ok' : (t ? ' err' : '')); } }
   function nlAnmelden(mail) {
@@ -137,183 +176,207 @@
   function iso2ch(v) { if (!v) return ''; var p = v.split('-'); return p.length === 3 ? p[2] + '.' + p[1] + '.' + p[0] : v; }
   function plain(html) { var t = document.createElement('div'); t.innerHTML = (html || '').replace(/<\/p>/g, '\n'); return (t.textContent || '').trim(); }
 
-  function fallText(c, S) {
-    if (S.art === 'gt') return 'Genugtuung wegen ' + (GK[c.k] || 'Persönlichkeitsverletzung') + ': ' + chf(c.b) + ' zugesprochen.';
-    var t = (ARTK[c.a] || 'Kündigung');
+  function merkmale(c) {
     var p = [];
-    if (c.d !== null && c.d !== undefined) p.push('nach ' + fm(c.d) + (r2(c.d) === 1 ? ' Dienstjahr' : ' Dienstjahren'));
-    if (c.al) p.push('Person ' + c.al + ' Jahre alt');
-    t += p.length ? ' ' + p.join(', ') : '';
-    var f = (c.f || []).filter(function (k) { return k !== 'mitverschulden'; }).map(function (k) { return FK[k] || k; });
-    if (f.length) t += '; Umstände: ' + f.join(', ');
-    t += '. Zugesprochen: ' + fm(c.m) + ' ' + ml(c.m);
-    if (Math.abs(c.v - c.m) >= 0.25) t += ' (auf diesen Fall umgerechnet: ' + fm(c.v) + ')';
-    t += '.';
-    if (c.z) t += ' Urteil des Bundesgerichts.'; else if (c.b) t += ' Vom Bundesgericht bestätigt.';
-    return t;
+    if (c.d !== null && c.d !== undefined) p.push(fm(c.d) + (r2(c.d) === 1 ? ' Dienstjahr' : ' Dienstjahre'));
+    if (c.al) p.push(c.al + ' Jahre');
+    (c.f || []).forEach(function (k) { if (k !== 'mitverschulden') p.push(FK[k] || k); });
+    return p.join(', ') || '–';
   }
 
-  function tipps(S) {
+  // Prüfliste bzw. Tipps aus Arbeitgebersicht, passend zu den Angaben (höchstens 5)
+  function tipps(S, vor) {
     var t = [], fac = S.fac || [];
-    if (S.art === '337c') t.push('Fristlos nur bei einer schweren Verfehlung oder nach einer Verwarnung kündigen, und innert weniger Arbeitstage, nachdem der Grund bekannt ist. Im Zweifel ist eine ordentliche Kündigung mit Freistellung oft günstiger.');
-    if (fac.indexOf('anhoerung') >= 0) t.push('Vor einer Kündigung die Person anhören und bei Leistungs- oder Verhaltensmängeln schriftlich verwarnen. Eine brüske Kündigung ohne Gespräch erhöht die Entschädigung.');
-    if (fac.indexOf('verdacht') >= 0) t.push('Vorwürfe vor der Kündigung sorgfältig abklären, Beweise sichern und die Person anhören. Ein unbewiesener Vorwurf, etwa eines Diebstahls, erhöht das Risiko deutlich.');
-    if (fac.indexOf('rache') >= 0) t.push('Kündigungen kurz nach einer berechtigten Forderung (Lohn, Überstunden, Beschwerde) gelten schnell als Rachekündigung. Den sachlichen Grund und seinen zeitlichen Ablauf dokumentieren.');
-    if (fac.indexOf('krankheit') >= 0) t.push('Sperrfristen prüfen (Art. 336c OR). Eine Kündigung wegen Krankheit ist nicht per se missbräuchlich, aber heikel, wenn die Arbeitsleistung nicht beeinträchtigt war.');
-    if (fac.indexOf('schwanger') >= 0 || S.art === 'glg') t.push('Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung durch die Arbeitgeberin nichtig (Art. 336c OR). Das Diskriminierungsverbot nach dem Gleichstellungsgesetz gilt auch bei der Begründung.');
-    if (fac.indexOf('gewerkschaft') >= 0) t.push('Gewerkschaftliche Tätigkeit und die Funktion als Personalvertretung sind besonders geschützt (Art. 336 Abs. 2 OR). Nur mit einem klar dokumentierten, davon unabhängigen Grund kündigen.');
-    if (fac.indexOf('persoenlichkeit') >= 0 || S.art === 'gt') t.push('Konflikte und Mobbingvorwürfe vor einer Kündigung abklären, etwa mit einer internen Untersuchung, und die Fürsorgepflicht wahrnehmen (Art. 328 OR).');
-    if (S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10) t.push('Bei älteren Mitarbeitenden mit langer Dienstzeit gilt eine erhöhte Fürsorgepflicht: rechtzeitig informieren, anhören und mildere Lösungen prüfen.');
-    t.push('Im Streitfall ist ein Vergleich vor der Schlichtungsbehörde oft günstiger als ein Urteil. Die Vergleichsrechnung in diesem Bericht hilft bei der Verhandlung.');
-    return t;
+    if (vor) t.push('Kündigungsgrund sachlich und schriftlich dokumentiert, Ablauf und Zeitpunkt nachvollziehbar?');
+    if (fac.indexOf('krankheit') >= 0 || vor) t.push('Sperrfristen geprüft: Krankheit, Unfall, Schwangerschaft, Militärdienst (Art. 336c OR)? Eine Kündigung während einer Sperrfrist ist nichtig.');
+    if (S.art === '337c') t.push('Fristlos nur bei schwerer Verfehlung oder nach Verwarnung, innert weniger Arbeitstage nach Kenntnis des Grundes. Im Zweifel ordentlich kündigen und freistellen.');
+    if (fac.indexOf('anhoerung') >= 0 || vor) t.push('Person vorher angehört und bei Leistungs- oder Verhaltensmängeln schriftlich verwarnt?');
+    if (fac.indexOf('verdacht') >= 0) t.push('Vorwürfe abgeklärt und Beweise gesichert? Ein unbewiesener Verdacht erhöht die Entschädigung deutlich.');
+    if (fac.indexOf('rache') >= 0) t.push('Keine zeitliche Nähe zu einer berechtigten Forderung oder Beschwerde der Person (Rachekündigung, Art. 336 Abs. 1 lit. d OR)?');
+    if (fac.indexOf('schwanger') >= 0 || S.art === 'glg') t.push('Kein Bezug zu Geschlecht, Schwangerschaft oder Familiensituation (Art. 3 GlG)? Während der Schwangerschaft gilt eine Sperrfrist.');
+    if (fac.indexOf('gewerkschaft') >= 0) t.push('Gewerkschaftliche Tätigkeit oder Personalvertretung? Nur mit klar dokumentiertem, davon unabhängigem Grund kündigen (Art. 336 Abs. 2 OR).');
+    if (fac.indexOf('persoenlichkeit') >= 0 || S.art === 'gt') t.push('Konflikt- oder Mobbingvorwürfe abgeklärt, etwa mit einer internen Untersuchung (Art. 328 OR)?');
+    if (S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10) t.push('Ältere Person mit langer Dienstzeit: erhöhte Fürsorgepflicht, frühzeitig informieren und mildere Lösungen prüfen.');
+    if (S.al !== null && S.dj !== null && S.al >= 50 && S.dj >= 20) t.push('Abgangsentschädigung nach Art. 339b OR geprüft (ab 50 Jahren und 20 Dienstjahren)?');
+    if (!vor) t.push('Ein Vergleich vor der Schlichtungsbehörde ist oft günstiger als ein Urteil.');
+    return t.slice(0, 5);
   }
 
-  function h2(t) { return { text: t, style: 'h2', margin: [0, 16, 0, 6], headlineLevel: 1 }; }
-  function kv(rows) {
-    return { table: { widths: [150, '*'], body: rows.map(function (r) { return [{ text: r[0], style: 'k' }, { text: r[1] || '–', style: 'v' }]; }) },
-      layout: { hLineWidth: function () { return 0.5; }, vLineWidth: function () { return 0; }, hLineColor: function () { return C.line; }, paddingTop: function () { return 4; }, paddingBottom: function () { return 4; } } };
+  // Ampel: erwartete Kosten in Monatslöhnen (gewichtet mit der Erfolgschance), Sperrfrist übersteuert
+  function ampel(S, V, vor) {
+    if (S.art === 'gt') return null;
+    var ch = chanceP(S), fr = S.art === '337c' ? (V ? V.frist : fristDefault(S.dj)) : 0;
+    var x = ch.p * (S.med + fr);
+    var st = x < 1 ? 0 : (x <= 2 ? 1 : 2);
+    if (vor && (S.fac || []).indexOf('schwanger') >= 0) st = 2;
+    return [{ t: 'Geringes Kostenrisiko', c: '#1f8a62', b: '#e3f6ec' }, { t: 'Mittleres Kostenrisiko', c: '#b9780a', b: '#fff3d6' }, { t: 'Hohes Kostenrisiko', c: '#d9452f', b: '#ffece6' }][st];
+  }
+
+  // Gesetzestexte (Fedlex, OR Stand 1.10.2026, GlG Stand 1.7.2020); Auslassungen mit […]
+  var GESETZ = {
+    'OR 335': ['Art. 335 OR', '1 Ein unbefristetes Arbeitsverhältnis kann von jeder Vertragspartei gekündigt werden.\n2 Der Kündigende muss die Kündigung schriftlich begründen, wenn die andere Partei dies verlangt.'],
+    'OR 335c': ['Art. 335c Abs. 1 OR', '1 Das Arbeitsverhältnis kann im ersten Dienstjahr mit einer Kündigungsfrist von einem Monat, im zweiten bis und mit dem neunten Dienstjahr mit einer Frist von zwei Monaten und nachher mit einer Frist von drei Monaten je auf das Ende eines Monats gekündigt werden.'],
+    'OR 336': ['Art. 336 Abs. 1 und 2 OR', '1 Die Kündigung eines Arbeitsverhältnisses ist missbräuchlich, wenn eine Partei sie ausspricht: a. wegen einer Eigenschaft, die der anderen Partei kraft ihrer Persönlichkeit zusteht, es sei denn, diese Eigenschaft stehe in einem Zusammenhang mit dem Arbeitsverhältnis oder beeinträchtige wesentlich die Zusammenarbeit im Betrieb; b. weil die andere Partei ein verfassungsmässiges Recht ausübt, es sei denn, die Rechtsausübung verletze eine Pflicht aus dem Arbeitsverhältnis oder beeinträchtige wesentlich die Zusammenarbeit im Betrieb; c. ausschliesslich um die Entstehung von Ansprüchen der anderen Partei aus dem Arbeitsverhältnis zu vereiteln; d. weil die andere Partei nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht; e. weil die andere Partei schweizerischen obligatorischen Militär- oder Schutzdienst oder schweizerischen Zivildienst leistet oder eine nicht freiwillig übernommene gesetzliche Pflicht erfüllt.\n2 Die Kündigung des Arbeitsverhältnisses durch den Arbeitgeber ist im Weiteren missbräuchlich, wenn sie ausgesprochen wird: a. weil der Arbeitnehmer einem Arbeitnehmerverband angehört oder nicht angehört oder weil er eine gewerkschaftliche Tätigkeit rechtmässig ausübt; b. während der Arbeitnehmer gewählter Arbeitnehmervertreter in einer betrieblichen oder in einer dem Unternehmen angeschlossenen Einrichtung ist, und der Arbeitgeber nicht beweisen kann, dass er einen begründeten Anlass zur Kündigung hatte; c. im Rahmen einer Massenentlassung, ohne dass die Arbeitnehmervertretung oder, falls es keine solche gibt, die Arbeitnehmer, konsultiert worden sind (Art. 335f).'],
+    'OR 336a': ['Art. 336a OR', '1 Die Partei, die das Arbeitsverhältnis missbräuchlich kündigt, hat der anderen Partei eine Entschädigung auszurichten.\n2 Die Entschädigung wird vom Richter unter Würdigung aller Umstände festgesetzt, darf aber den Betrag nicht übersteigen, der dem Lohn des Arbeitnehmers für sechs Monate entspricht. Schadenersatzansprüche aus einem anderen Rechtstitel sind vorbehalten.\n3 Ist die Kündigung nach Artikel 336 Absatz 2 Buchstabe c missbräuchlich, so darf die Entschädigung nicht mehr als den Lohn des Arbeitnehmers für zwei Monate betragen.'],
+    'OR 336b': ['Art. 336b OR', '1 Wer gestützt auf Artikel 336 und 336a eine Entschädigung geltend machen will, muss gegen die Kündigung längstens bis zum Ende der Kündigungsfrist beim Kündigenden schriftlich Einsprache erheben.\n2 Ist die Einsprache gültig erfolgt und einigen sich die Parteien nicht über die Fortsetzung des Arbeitsverhältnisses, so kann die Partei, der gekündigt worden ist, ihren Anspruch auf Entschädigung geltend machen. Wird nicht innert 180 Tagen nach Beendigung des Arbeitsverhältnisses eine Klage anhängig gemacht, ist der Anspruch verwirkt.'],
+    'OR 336c': ['Art. 336c Abs. 1 lit. b und c, Abs. 2 OR (Auszug)', '1 Nach Ablauf der Probezeit darf der Arbeitgeber das Arbeitsverhältnis nicht kündigen: […] b. während der Arbeitnehmer ohne eigenes Verschulden durch Krankheit oder durch Unfall ganz oder teilweise an der Arbeitsleistung verhindert ist, und zwar im ersten Dienstjahr während 30 Tagen, ab zweitem bis und mit fünftem Dienstjahr während 90 Tagen und ab sechstem Dienstjahr während 180 Tagen; c. während der Schwangerschaft und in den 16 Wochen nach der Niederkunft einer Arbeitnehmerin; […]\n2 Die Kündigung, die während einer der in Absatz 1 festgesetzten Sperrfristen erklärt wird, ist nichtig; ist dagegen die Kündigung vor Beginn einer solchen Frist erfolgt, aber die Kündigungsfrist bis dahin noch nicht abgelaufen, so wird deren Ablauf unterbrochen und erst nach Beendigung der Sperrfrist fortgesetzt.'],
+    'OR 337': ['Art. 337 OR', '1 Aus wichtigen Gründen kann der Arbeitgeber wie der Arbeitnehmer jederzeit das Arbeitsverhältnis fristlos auflösen; er muss die fristlose Vertragsauflösung schriftlich begründen, wenn die andere Partei dies verlangt.\n2 Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein dem Kündigenden nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden darf.\n3 Über das Vorhandensein solcher Umstände entscheidet der Richter nach seinem Ermessen, darf aber in keinem Fall die unverschuldete Verhinderung des Arbeitnehmers an der Arbeitsleistung als wichtigen Grund anerkennen.'],
+    'OR 337c': ['Art. 337c OR', '1 Entlässt der Arbeitgeber den Arbeitnehmer fristlos ohne wichtigen Grund, so hat dieser Anspruch auf Ersatz dessen, was er verdient hätte, wenn das Arbeitsverhältnis unter Einhaltung der Kündigungsfrist oder durch Ablauf der bestimmten Vertragszeit beendigt worden wäre.\n2 Der Arbeitnehmer muss sich daran anrechnen lassen, was er infolge der Beendigung des Arbeitsverhältnisses erspart hat und was er durch anderweitige Arbeit verdient oder zu verdienen absichtlich unterlassen hat.\n3 Der Richter kann den Arbeitgeber verpflichten, dem Arbeitnehmer eine Entschädigung zu bezahlen, die er nach freiem Ermessen unter Würdigung aller Umstände festlegt; diese Entschädigung darf jedoch den Lohn des Arbeitnehmers für sechs Monate nicht übersteigen.'],
+    'OR 328': ['Art. 328 Abs. 1 OR', '1 Der Arbeitgeber hat im Arbeitsverhältnis die Persönlichkeit des Arbeitnehmers zu achten und zu schützen, auf dessen Gesundheit gebührend Rücksicht zu nehmen und für die Wahrung der Sittlichkeit zu sorgen. Er muss insbesondere dafür sorgen, dass Arbeitnehmerinnen und Arbeitnehmer nicht sexuell belästigt werden und dass den Opfern von sexuellen Belästigungen keine weiteren Nachteile entstehen.'],
+    'OR 49': ['Art. 49 Abs. 1 OR', '1 Wer in seiner Persönlichkeit widerrechtlich verletzt wird, hat Anspruch auf Leistung einer Geldsumme als Genugtuung, sofern die Schwere der Verletzung es rechtfertigt und diese nicht anders wiedergutgemacht worden ist.'],
+    'OR 339b': ['Art. 339b Abs. 1 OR', '1 Endigt das Arbeitsverhältnis eines mindestens 50 Jahre alten Arbeitnehmers nach 20 oder mehr Dienstjahren, so hat ihm der Arbeitgeber eine Abgangsentschädigung auszurichten.'],
+    'OR 339c': ['Art. 339c Abs. 1–3 OR', '1 Die Höhe der Entschädigung kann durch schriftliche Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag bestimmt werden, darf aber den Betrag nicht unterschreiten, der dem Lohn des Arbeitnehmers für zwei Monate entspricht.\n2 Ist die Höhe der Entschädigung nicht bestimmt, so ist sie vom Richter unter Würdigung aller Umstände nach seinem Ermessen festzusetzen, darf aber den Betrag nicht übersteigen, der dem Lohn des Arbeitnehmers für acht Monate entspricht.\n3 Die Entschädigung kann herabgesetzt werden oder wegfallen, wenn das Arbeitsverhältnis vom Arbeitnehmer ohne wichtigen Grund gekündigt oder vom Arbeitgeber aus wichtigem Grund fristlos aufgelöst wird, oder wenn dieser durch die Leistung der Entschädigung in eine Notlage versetzt würde.'],
+    'GlG 3': ['Art. 3 Abs. 1 und 2 GlG', '1 Arbeitnehmerinnen und Arbeitnehmer dürfen aufgrund ihres Geschlechts weder direkt noch indirekt benachteiligt werden, namentlich nicht unter Berufung auf den Zivilstand, auf die familiäre Situation oder, bei Arbeitnehmerinnen, auf eine Schwangerschaft.\n2 Das Verbot gilt insbesondere für die Anstellung, Aufgabenzuteilung, Gestaltung der Arbeitsbedingungen, Entlöhnung, Aus- und Weiterbildung, Beförderung und Entlassung.'],
+    'GlG 5': ['Art. 5 Abs. 2 und 4 GlG (Auszug)', '2 Besteht die Diskriminierung in der Ablehnung einer Anstellung oder in der Kündigung eines obligationenrechtlichen Arbeitsverhältnisses, so hat die betroffene Person lediglich Anspruch auf eine Entschädigung. Diese ist unter Würdigung aller Umstände festzusetzen und wird auf der Grundlage des voraussichtlichen oder tatsächlichen Lohnes errechnet.\n4 […] Die Entschädigung bei Diskriminierung in der Kündigung eines obligationenrechtlichen Arbeitsverhältnisses nach Absatz 2 und bei Diskriminierung durch sexuelle Belästigung nach Absatz 3 darf den Betrag nicht übersteigen, der sechs Monatslöhnen entspricht.']
+  };
+  function gesetze(S, vor) {
+    var k = [];
+    if (S.art === '336a') k = ['OR 336', 'OR 336a', 'OR 336b'];
+    else if (S.art === '337c') k = ['OR 337', 'OR 337c', 'OR 335c'];
+    else if (S.art === 'glg') k = ['GlG 3', 'GlG 5', 'OR 336b'];
+    else k = ['OR 328', 'OR 49'];
+    if (S.art !== 'gt' && (vor || (S.fac || []).indexOf('krankheit') >= 0 || (S.fac || []).indexOf('schwanger') >= 0)) k.push('OR 336c');
+    if (vor && S.art !== 'gt') k.unshift('OR 335');
+    if (S.al !== null && S.dj !== null && S.al >= 50 && S.dj >= 20) k.push('OR 339b', 'OR 339c');
+    return k;
+  }
+
+  function h2(t) { return { text: t, style: 'h2', margin: [0, 8, 0, 3], headlineLevel: 1 }; }
+  var LAY = { hLineWidth: function () { return 0.5; }, vLineWidth: function () { return 0; }, hLineColor: function () { return C.line; }, paddingTop: function () { return 3; }, paddingBottom: function () { return 3; } };
+  function kv4(rows) { // zweispaltige Angaben: Label, Wert, Label, Wert
+    var body = [];
+    for (var i = 0; i < rows.length; i += 2) {
+      var a = rows[i], b = rows[i + 1] || ['', ''];
+      body.push([{ text: a[0], style: 'k' }, { text: a[1] || '–', style: 'v' }, { text: b[0], style: 'k' }, { text: b[1] || (b[0] ? '–' : ''), style: 'v' }]);
+    }
+    return { table: { widths: [78, '*', 78, '*'], body: body }, layout: LAY };
   }
   function kpi(label, value, sub, fill) {
-    return { table: { dontBreakRows: true, widths: ['*'], body: [[{ stack: [{ text: label, style: 'kpil' }, { text: value, style: 'kpiv' }, sub ? { text: sub, style: 'kpis' } : ''], fillColor: fill || C.lilab, margin: [8, 7, 8, 7] }]] }, layout: 'noBorders' };
+    return { table: { dontBreakRows: true, widths: ['*'], body: [[{ stack: [{ text: label, style: 'kpil' }, { text: value, style: 'kpiv' }, sub ? { text: sub, style: 'kpis' } : ''], fillColor: fill || C.lilab, margin: [8, 5, 8, 5] }]] }, layout: 'noBorders' };
   }
+  function row3(a, b, c) { return { columns: [a, { width: 8, text: '' }, b].concat(c ? [{ width: 8, text: '' }, c] : []) }; }
 
   function baueDoc(S, V, M) {
+    var vor = M.modus === 'vor', gt = S.art === 'gt';
     var jetzt = new Date();
     var ref = 'HRR-' + jetzt.getFullYear() + ('0' + (jetzt.getMonth() + 1)).slice(-2) + ('0' + jetzt.getDate()).slice(-2) + '-' + Math.random().toString(16).slice(2, 6).toUpperCase();
     var zeit = dstr(jetzt) + ', ' + ('0' + jetzt.getHours()).slice(-2) + ':' + ('0' + jetzt.getMinutes()).slice(-2) + ' Uhr';
-    var gt = S.art === 'gt';
-    var c = [];
+    var m = S.lohn ? S.lohn * (S.fak13 || 1) : 0;
+    var A = ampel(S, V, vor);
+    var c = [], nr = 0;
+    function sec(t) { nr += 1; return h2(nr + '. ' + t); }
 
-    // Kopf
     c.push({ columns: [
-      { width: 34, svg: window.ES_LOGO || '<svg viewBox="0 0 40 40"></svg>', fit: [34, 34] },
-      { width: '*', stack: [{ text: 'HR Radar', style: 'brand' }, { text: 'Kündigungskosten-Schätzer · hr-radar.ch', style: 'brandsub' }], margin: [8, 2, 0, 0] },
-      { width: 'auto', stack: [{ text: 'Abfrage vom ' + zeit, style: 'meta', alignment: 'right' }, { text: 'Referenz ' + ref, style: 'meta', alignment: 'right' }], margin: [0, 4, 0, 0] }
+      { width: 30, svg: window.ES_LOGO || '<svg viewBox="0 0 40 40"></svg>', fit: [30, 30] },
+      { width: '*', stack: [{ text: 'HR Radar', style: 'brand' }, { text: 'Kündigungskosten-Schätzer · hr-radar.ch', style: 'brandsub' }], margin: [7, 1, 0, 0] },
+      { width: 'auto', stack: [{ text: 'Abfrage vom ' + zeit, style: 'meta', alignment: 'right' }, { text: 'Referenz ' + ref, style: 'meta', alignment: 'right' }].concat(M.von ? [{ text: 'Erstellt von ' + M.von, style: 'meta', alignment: 'right' }] : []), margin: [0, 1, 0, 0] }
     ] });
-    c.push({ canvas: [{ type: 'rect', x: 0, y: 0, w: 495, h: 3, color: C.lila }], margin: [0, 10, 0, 14] });
-    c.push({ text: gt ? 'Risikoeinschätzung Genugtuung' : 'Risikoeinschätzung Kündigung', style: 'h1' });
-    c.push({ text: (M.name ? M.name + (M.fkt ? ', ' + M.fkt : '') : '') + (M.firma ? ' · ' + M.firma : ''), style: 'sub', margin: [0, 2, 0, 10] });
-    c.push({ table: { widths: ['*'], body: [[{ text: [{ text: 'Wichtig: ', bold: true }, 'Dieser Bericht ist eine statistische Schätzung anhand veröffentlichter Schweizer Gerichtsurteile. Er ist keine Rechtsberatung und ersetzt keine Beurteilung des Einzelfalls durch eine Fachperson. Gerichte entscheiden nach Ermessen und unter Würdigung aller Umstände; das Ergebnis im konkreten Fall kann deutlich abweichen.'], fillColor: C.sun, margin: [10, 8, 10, 8], style: 'small' }]] }, layout: 'noBorders' });
+    c.push({ canvas: [{ type: 'rect', x: 0, y: 0, w: 495, h: 3, color: C.lila }], margin: [0, 8, 0, 10] });
+    c.push({ columns: [
+      { width: '*', stack: [
+        { text: gt ? 'Risikoeinschätzung Genugtuung' : (vor ? 'Risikoeinschätzung vor einer Kündigung' : 'Risikoeinschätzung nach einer Kündigung'), style: 'h1' },
+        { text: [M.name, M.fkt].filter(Boolean).join(', ') + (M.firma ? ' · ' + M.firma : ''), style: 'sub', margin: [0, 1, 0, 0] }] },
+      A ? { width: 'auto', table: { body: [[{ text: A.t, color: A.c, bold: true, fontSize: 10, fillColor: A.b, margin: [10, 6, 10, 6] }]] }, layout: 'noBorders', margin: [8, 4, 0, 0] } : { width: 0, text: '' }
+    ] });
+    c.push({ table: { widths: ['*'], body: [[{ text: [{ text: 'Statistische Schätzung, keine Rechtsberatung. ', bold: true }, 'Grundlage sind veröffentlichte Schweizer Gerichtsurteile. Gerichte entscheiden nach Ermessen; im Einzelfall kann das Ergebnis deutlich abweichen.'], fillColor: C.sun, margin: [9, 6, 9, 6], style: 'small' }]] }, layout: 'noBorders', margin: [0, 8, 0, 0] });
 
-    // Angaben
-    c.push(h2('1. Angaben zum Fall'));
-    var rows = [['Betroffene Person', M.name], ['Funktion', M.fkt], ['Arbeitgeber', M.firma], ['Datum der Kündigung', iso2ch(M.datum)], ['Art des Falls', ART[S.art]]];
+    // 1. Angaben und Sachverhalt
+    c.push(sec('Fall'));
+    var rows = [['Person', M.name], ['Funktion', M.fkt], ['Arbeitgeber', M.firma], [vor ? 'Geplante Kündigung' : 'Kündigung vom', iso2ch(M.datum)]];
     if (!gt) {
-      rows.push(['Dienstjahre', S.dj !== null ? fm(S.dj) : 'nicht angegeben']);
-      rows.push(['Alter bei der Kündigung', S.al !== null ? S.al + ' Jahre' : 'nicht angegeben']);
-      rows.push(['Monatslohn brutto', S.lohn ? chf(S.lohn) + (S.fak13 > 1 ? ' (mit 13. Monatslohn)' : '') : 'nicht angegeben']);
-      var f = (S.fac || []).map(function (k) { return FK[k] || k; });
-      rows.push(['Umstände', f.length ? f.join(', ') : 'keine angegeben']);
+      rows.push(['Dienstjahre', S.dj !== null ? fm(S.dj) : '']); rows.push(['Alter', S.al !== null ? S.al + ' Jahre' : '']);
+      rows.push(['Monatslohn', S.lohn ? chf(S.lohn) + (S.fak13 > 1 ? ' (13×)' : '') : '']); rows.push(['Mitverschulden', MV[mvKey(S.mv)] || 'keines']);
+      rows.push(['Art', ARTK[S.art] || '']); rows.push(['Umstände', (S.fac || []).map(function (k) { return FK[k] || k; }).join(', ') || 'keine']);
     } else {
-      rows.push(['Art der Verletzung', GK[S.k] || '–']);
+      rows.push(['Art', 'Genugtuung']); rows.push(['Verletzung', GK[S.k] || '']); rows.push(['Mitverschulden', MV[mvKey(S.mv)] || 'keines']);
     }
-    rows.push(['Mitverschulden', MV[mvKey(S.mv)] || 'keines']);
-    rows.push(['Erstellt von', M.von]);
-    c.push(kv(rows));
-    c.push(h2('2. Sachverhalt'));
-    c.push({ text: M.sv, style: 'body' });
+    rows = rows.filter(function (r) { return r[1] || ['Person', 'Dienstjahre', 'Alter', 'Art', 'Umstände', 'Mitverschulden', 'Monatslohn', 'Verletzung'].indexOf(r[0]) >= 0; });
+    c.push(kv4(rows));
+    c.push({ text: [{ text: 'Sachverhalt: ', bold: true }, M.sv], style: 'body', margin: [0, 6, 0, 0] });
 
-    // Ergebnis
-    c.push(h2('3. Ergebnis der Schätzung'));
+    // 2. Ergebnis
+    c.push(sec(vor ? 'Kostenrisiko, falls die Kündigung angefochten wird' : 'Ergebnis'));
     if (gt) {
-      c.push({ columns: [kpi('Übliche Spanne', chfR(S.lo, S.hi), 'mittlere Hälfte der Urteile'), { width: 10, text: '' }, kpi('Am häufigsten', 'rund ' + chf5(S.med), 'Genugtuung in Franken')] });
+      c.push(row3(kpi('Übliche Genugtuung', chfR(S.lo, S.hi), 'mittlere Hälfte der Urteile'), kpi('Am häufigsten', 'rund ' + chf5(S.med), 'in Franken')));
     } else {
-      var m = S.lohn ? S.lohn * (S.fak13 || 1) : 0;
-      c.push({ columns: [
-        kpi('Übliche Spanne', fm(S.lo) + '–' + fm(S.hi) + ' ' + ml(S.hi), m ? chf(S.lo * m) + ' – ' + chf(S.hi * m) : 'mittlere Hälfte der ähnlichsten Urteile'),
-        { width: 10, text: '' },
+      c.push(row3(
+        kpi('Übliche Entschädigung', fm(S.lo) + '–' + fm(S.hi) + ' ' + ml(S.hi), m ? chf(S.lo * m) + ' – ' + chf(S.hi * m) : 'mittlere Hälfte der ähnlichsten Urteile'),
         kpi('Am häufigsten', 'rund ' + fm(S.med) + ' ' + ml(S.med), m ? '≈ ' + chf(S.med * m) : ''),
-        { width: 10, text: '' },
-        kpi(S.au ? 'Gericht spricht nichts zu' : 'Maximum nach Gesetz', S.au ? 'in rund ' + S.au.nichts + ' %' : '6 Monatslöhne', S.au ? (S.art === '336a' ? 'Kündigung nicht missbräuchlich' : 'fristlose Kündigung gerechtfertigt') : '', S.au ? C.mint : C.lilab)
-      ] });
-      if (S.au) {
-        var ev = r2(S.med * (1 - S.au.nichts / 100));
-        c.push({ text: 'Rechnet man das Risiko ein, dass ein Gericht nichts zuspricht, entspricht die Entschädigung im Mittel rund ' + fm(ev) + ' ' + ml(ev) + (m ? ' (≈ ' + chf(ev * m) + ')' : '') + '. Die Spanne oben gilt für den Fall, dass das Gericht der gekündigten Person recht gibt.', style: 'body', margin: [0, 8, 0, 0] });
-      }
+        S.au ? kpi('Gericht spricht nichts zu', 'in rund ' + S.au.nichts + ' %', S.art === '336a' ? 'Kündigung nicht missbräuchlich' : 'Fristlose gerechtfertigt', C.mint) : kpi('Maximum nach Gesetz', '6 Monatslöhne', '')
+      ));
     }
 
-    // Vergleich
-    if (!gt) {
-      c.push(h2('4. Vergleich oder Prozess?'));
+    // 3. Vergleich
+    if (!gt && vor && V) {
+      c.push({ text: 'Falls die Kündigung angefochten wird und das Gericht der Person recht gibt, kostet das die Arbeitgeberin insgesamt rund ' + chfR(V.verl.lo, V.verl.hi) + ', inklusive ' + (S.art === '337c' ? 'Lohn für die Kündigungsfrist, ' : '') + 'Anwalts- und Gerichtskosten (Annahmen: eigene Anwaltskosten ' + chf(V.anwalt) + ', Parteientschädigung ' + chf(V.partei) + ', Gerichtskosten ' + (V.gk ? chf(V.gk) : 'keine') + ').', style: 'body', margin: [0, 6, 0, 0] });
+    }
+    if (!gt && !vor) {
+      c.push(sec('Vergleich oder Prozess?'));
       if (!V) {
-        c.push({ text: 'Ohne Angabe des Monatslohns lässt sich die Vergleichsrechnung nicht in Franken erstellen. Gib im Schätzer den Monatslohn ein, um sie in den Bericht aufzunehmen.', style: 'body' });
+        c.push({ text: 'Für die Rechnung in Franken im Schätzer den Monatslohn eingeben.', style: 'body' });
       } else {
-        c.push({ columns: [kpi('Wirtschaftlich sinnvoller Vergleich', chfR(V.unten, V.oben), 'Einstieg im unteren Bereich realistisch', C.mint), { width: 10, text: '' }, kpi('Erwartete Kosten eines Prozesses', chf5(V.oben), 'gewichtet mit der Erfolgschance'), { width: 10, text: '' }, kpi('Falls der Prozess verloren geht', chfR(V.verl.lo, V.verl.hi), 'inkl. Anwalts- und Gerichtskosten', C.sun)] });
-        var vr = [['Entschädigung (Spanne)', chf(V.komp.lo) + ' – ' + chf(V.komp.hi) + ', am häufigsten ' + chf(V.komp.med)]];
-        if (S.art === '337c') vr.push(['Lohn bis Ende der Kündigungsfrist', fm(V.frist) + ' Monate: ' + chf(V.rest) + ' (abzüglich anderweitigem Verdienst)']);
-        vr.push(['Gerichtskosten, falls verloren', V.gk ? chf(V.gk) : 'keine (Streitwert bis CHF 30’000, Art. 114 ZPO)']);
-        vr.push(['Parteientschädigung, falls verloren', chf(V.partei) + ' (Annahme)']);
-        vr.push(['Eigene Anwaltskosten', chf(V.anwalt) + ' (Annahme, fallen bei einem Prozess immer an)']);
-        vr.push(['Chance, dass das Gericht nichts zuspricht', V.nichts ? 'rund ' + V.nichts + ' % der vergleichbaren Urteile' : 'nicht ausgewertet']);
-        if (V.angebot) vr.push(['Geprüfter Betrag', chf(V.angebot)]);
-        c.push({ text: '', margin: [0, 6, 0, 0] });
-        c.push(kv(vr));
-        c.push({ text: 'Bis rund ' + chf5(V.oben) + ' ist ein Vergleich für die Arbeitgeberin im Mittel günstiger als ein Prozess. ' + (V.urteil ? V.urteil + ' ' : '') + (V.quelle && V.quelle !== 'keine' ? V.quelle + ' ' : ''), style: 'body', margin: [0, 8, 0, 0] });
-        c.push({ text: 'Nicht eingerechnet sind Zeitaufwand, Verfahrensdauer und Reputation. Lohn für die Kündigungsfrist unterliegt den Sozialversicherungsbeiträgen, eine gerichtlich festgesetzte Entschädigung nach Art. 336a oder 337c Abs. 3 OR nicht; bei einem Vergleich nur, wenn die Entschädigung klar ausgewiesen ist.', style: 'small', color: C.muted, margin: [0, 6, 0, 0] });
+        c.push(row3(
+          kpi('Wirtschaftlich sinnvoller Vergleich', chfR(V.unten, V.oben), 'Einstieg im unteren Bereich', C.mint),
+          kpi('Erwartete Kosten eines Prozesses', chf5(V.oben), 'gewichtet mit der Erfolgschance'),
+          kpi('Falls der Prozess verloren geht', chfR(V.verl.lo, V.verl.hi), 'inkl. Anwalts- und Gerichtskosten', C.sun)));
+        var ann = 'Annahmen: ' + (S.art === '337c' ? 'Lohn für ' + fm(V.frist) + ' Monate Kündigungsfrist ' + chf(V.rest) + '; ' : '') + 'Gerichtskosten ' + (V.gk ? chf(V.gk) : 'keine (bis CHF 30’000)') + '; Parteientschädigung ' + chf(V.partei) + '; eigene Anwaltskosten ' + chf(V.anwalt) + (V.nichts ? '; Gericht spricht in rund ' + V.nichts + ' % nichts zu' : '') + '.';
+        c.push({ text: 'Ein Vergleich bis rund ' + chf5(V.oben) + ' ist für die Arbeitgeberin im Mittel günstiger als ein Prozess. ' + (V.urteil ? V.urteil : ''), style: 'body', margin: [0, 6, 0, 2] });
+        c.push({ text: ann + ' Lohn ist sozialversicherungspflichtig, eine gerichtlich festgesetzte Entschädigung nach Art. 336a bzw. 337c Abs. 3 OR nicht.', style: 'small', color: C.muted });
       }
     }
 
-    // Begründung
-    var n = gt ? 5 : 5;
-    c.push(h2((gt ? '4' : '5') + '. Begründung'));
-    var beg = [];
-    if (gt) {
-      beg.push('Grundlage sind ' + S.n + ' von Hand geprüfte Urteile des Bundesgerichts und kantonaler Gerichte, in denen eine Genugtuung zugesprochen wurde. Am stärksten zählen die Urteile zur gleichen Art der Verletzung; neuere Urteile zählen mehr als ältere.');
-      beg.push('Eine Genugtuung gibt es nur bei einer schweren Verletzung der Persönlichkeit. War auch die Kündigung missbräuchlich, gilt die Entschädigung dafür einen Teil der Genugtuung bereits ab.');
-    } else {
-      beg.push('Der Schätzer vergleicht die Angaben mit ' + S.n + ' veröffentlichten Urteilen mit bezifferter Entschädigung. Am stärksten zählen die rund ' + S.eff + ' ähnlichsten: Je näher ein Urteil bei Dienstjahren, Alter und Umständen liegt und je neuer es ist, desto mehr Gewicht hat es.');
-      if (S.dj !== null || S.al !== null) beg.push('Dienstjahre und Alter sind eingerechnet. Das Bundesgericht nennt beides ausdrücklich als Kriterien; Urteile mit weniger Dienstjahren oder jüngeren Personen werden auf diesen Fall hochgerechnet, solche mit mehr heruntergerechnet.');
-      if ((S.fac || []).length) beg.push('Berücksichtigt sind die angegebenen Umstände (' + S.fac.map(function (k) { return FK[k] || k; }).join(', ') + '). Urteile mit denselben Umständen erhalten mehr Gewicht.');
-      if (S.tr) beg.push('Treffsicherheit: Rechnet man den Schätzer für jedes Urteil nach, ohne dieses Urteil zu kennen, lag der tatsächliche Betrag in ' + S.tr.spanne + ' % der Fälle in der angegebenen Spanne; der wahrscheinlichste Wert lag im Mittel ' + String(S.tr.abw).replace('.', ',') + ' Monatslöhne daneben.');
-      var exT = plain(S.ex); if (exT) beg.push(exT);
-    }
-    if (S.mv && S.mv.b) beg.push('Mitverschulden: Abzug von ' + Math.round(S.mv.a * 100) + ' bis ' + Math.round(S.mv.b * 100) + ' %. Die Spanne deckt diesen ganzen Bereich ab. Das ist ein Erfahrungswert, nicht aus den Urteilen berechnet.');
-    beg.forEach(function (t) { c.push({ text: t, style: 'body', margin: [0, 0, 0, 5] }); });
+    // 4. Prüfliste / Tipps (vor der Kündigung vor den Urteilen)
+    var tp = tipps(S, vor).slice(0, vor ? 5 : 3);
+    function tipBlock() { return [sec(vor ? 'Vor der Kündigung prüfen' : 'So senkt die Arbeitgeberin das Risiko'),
+      { ul: tp.map(function (t) { return { text: t, style: 'body', margin: [0, 0, 0, 2] }; }), markerColor: C.coral, type: vor ? 'square' : 'disc' }]; }
+    if (vor) c.push.apply(c, tipBlock());
 
-    // Urteile
-    c.push(h2((gt ? '5' : '6') + '. Die ähnlichsten Urteile'));
-    var ul = (S.top || []).map(function (u) {
-      return { stack: [
-        { text: [{ text: u.r, bold: true, link: u.u, color: C.lila }, { text: '  ' + u.g + ', ' + u.y, color: C.muted }], style: 'body' },
-        { text: fallText(u, S), style: 'body', margin: [0, 1, 0, 6] }
-      ] };
+    // Begründung und Urteile
+    c.push(sec('Begründung und ähnlichste Urteile'));
+    var beg = gt
+      ? 'Grundlage sind ' + S.n + ' von Hand geprüfte Urteile mit zugesprochener Genugtuung; Urteile zur gleichen Art der Verletzung und neuere Urteile zählen stärker.'
+      : 'Der Schätzer vergleicht den Fall mit ' + S.n + ' Urteilen mit bezifferter Entschädigung; am stärksten zählen die rund ' + S.eff + ' ähnlichsten nach Dienstjahren, Alter, Umständen und Aktualität. Dienstjahre und Alter sind umgerechnet.' + (S.tr ? ' Treffsicherheit: ' + S.tr.spanne + ' % der nachgerechneten Urteile lagen in der Spanne.' : '');
+    if (S.mv && S.mv.b) beg += ' Mitverschulden: Abzug ' + Math.round(S.mv.a * 100) + '–' + Math.round(S.mv.b * 100) + ' % (Erfahrungswert).';
+    c.push({ text: beg, style: 'body', margin: [0, 0, 0, 5] });
+    var tb = [[{ text: 'Urteil', style: 'th' }, { text: 'Gericht, Jahr', style: 'th' }, { text: gt ? 'Verletzung' : 'Merkmale', style: 'th' }, { text: 'Zugesprochen', style: 'th', alignment: 'right' }]];
+    (S.top || []).slice(0, vor ? 3 : 4).forEach(function (u) {
+      tb.push([{ text: u.r, link: u.u, color: C.lila, style: 'td' }, { text: u.g + ', ' + u.y + (u.z ? '' : (u.b ? ' (BGer bestätigt)' : '')), style: 'td' },
+        { text: gt ? (GK[u.k] || '–') : merkmale(u), style: 'td' }, { text: gt ? chf(u.b) : fm(u.m) + ' ' + ml(u.m), style: 'td', alignment: 'right', noWrap: true }]);
     });
-    c.push({ ul: ul, markerColor: C.lila });
-    c.push({ text: 'Die Kurzbeschreibungen fassen die ausgewerteten Merkmale der Urteile zusammen. Den vollständigen Entscheid öffnest du über den Link bei der Urteilsnummer.', style: 'small', color: C.muted });
+    c.push({ table: { headerRows: 1, widths: [98, 100, '*', 58], body: tb }, layout: LAY });
 
-    // Tipps
-    c.push(h2((gt ? '6' : '7') + '. So senkt die Arbeitgeberin das Risiko'));
-    c.push({ ul: tipps(S).map(function (t) { return { text: t, style: 'body', margin: [0, 0, 0, 4] }; }), markerColor: C.coral });
+    if (gt && !vor) c.push.apply(c, tipBlock());
 
-    // Methodik
-    c.push(h2('Methodik und Hinweise'));
-    c.push({ text: 'Datengrundlage: veröffentlichte Urteile des Bundesgerichts (seit 2000) und der kantonalen Rechtsmittelinstanzen (seit 1996) aus entscheidsuche.ch und opencaselaw.ch, ohne kantonale Urteile, die das Bundesgericht aufgehoben hat. Die Beträge, Dienstjahre und Altersangaben wurden von Hand geprüft. Neuere Urteile zählen stärker: Ein zehn Jahre altes Urteil hat halb so viel Gewicht wie ein aktuelles. Datenstand: ' + iso2ch(window.ES_STAND || '') + '. Methode und alle Zahlen: hr-radar.ch/urteile/statistik.html', style: 'small' });
-    c.push({ text: 'Dieser Bericht wurde im Browser erstellt; die Angaben zum Fall wurden nicht an HR Radar übermittelt. Er stellt keine Rechtsberatung dar. Für eine verbindliche Beurteilung wende dich an eine Fachperson für Arbeitsrecht oder an deinen Arbeitgeberverband.', style: 'small', margin: [0, 6, 0, 0] });
+
+    // Anhang: Rechtsgrundlagen
+    var gs = gesetze(S, vor);
+    c.push({ text: 'Anhang: Rechtsgrundlagen', style: 'h2', pageBreak: 'before', margin: [0, 0, 0, 4] });
+    c.push({ text: 'Wortlaut nach Fedlex (OR Stand 1. Oktober 2026, GlG Stand 1. Juli 2020). Auslassungen sind mit […] gekennzeichnet.', style: 'small', color: C.muted, margin: [0, 0, 0, 6] });
+    var endnote = { text: 'Datengrundlage: veröffentlichte Urteile des Bundesgerichts (seit 2000) und kantonaler Rechtsmittelinstanzen (seit 1996), entscheidsuche.ch und opencaselaw.ch; Beträge, Dienstjahre und Alter von Hand geprüft; Datenstand ' + iso2ch(window.ES_STAND || '') + '. Methode: hr-radar.ch/urteile/statistik.html. Der Bericht wurde im Browser erstellt; die Falldaten wurden nicht an HR Radar übermittelt.', style: 'small', color: C.muted, margin: [0, 12, 0, 0] };
+    gs.forEach(function (k) {
+      var g = GESETZ[k]; if (!g) return;
+      c.push({ stack: [{ text: g[0], bold: true, fontSize: 9.5, margin: [0, 6, 0, 2] }].concat(g[1].split('\n').map(function (p) { return { text: p, style: 'law' }; })), unbreakable: true });
+    });
+    endnote.margin = [0, 14, 0, 0]; c.push(endnote);
 
     return {
-      pageSize: 'A4', pageMargins: [50, 44, 50, 54],
-      pageBreakBefore: function (node, follow, nodesOnPage, prev) {
-        // Überschrift nie allein unten auf der Seite: mindestens 90 pt Platz für den folgenden Inhalt
-        return node.headlineLevel === 1 && node.startPosition && node.startPosition.top > 841 - 54 - 120;
-      },
+      pageSize: 'A4', pageMargins: [50, 40, 50, 50],
+      pageBreakBefore: function (node) { return node.headlineLevel === 1 && node.startPosition && node.startPosition.top > 841 - 50 - 110; },
       info: { title: 'Risikoeinschätzung ' + (M.name || ''), author: 'HR Radar', subject: 'Kündigungskosten-Schätzer', creator: 'hr-radar.ch' },
       content: c,
       footer: function (cur, tot) {
-        return { margin: [50, 18, 50, 0], columns: [
+        return { margin: [50, 16, 50, 0], columns: [
           { text: 'HR Radar · Kündigungskosten-Schätzer · Statistische Schätzung, keine Rechtsberatung', style: 'foot' },
-          { text: 'Seite ' + cur + ' von ' + tot, style: 'foot', alignment: 'right', width: 80 }
-        ] };
+          { text: 'Seite ' + cur + ' von ' + tot, style: 'foot', alignment: 'right', width: 80 }] };
       },
-      defaultStyle: { font: 'Roboto', fontSize: 9.5, color: C.ink, lineHeight: 1.25 },
+      defaultStyle: { font: 'Roboto', fontSize: 8.7, color: C.ink, lineHeight: 1.18 },
       styles: {
-        brand: { fontSize: 15, bold: true, color: C.ink }, brandsub: { fontSize: 8.5, color: C.muted },
-        meta: { fontSize: 8, color: C.muted },
-        h1: { fontSize: 20, bold: true, color: C.ink }, sub: { fontSize: 11, color: C.muted },
-        h2: { fontSize: 12.5, bold: true, color: C.lila },
-        k: { fontSize: 9, color: C.muted }, v: { fontSize: 9.5 },
-        body: { fontSize: 9.5 }, small: { fontSize: 8.3, lineHeight: 1.3 },
-        kpil: { fontSize: 7.8, color: C.muted }, kpiv: { fontSize: 13, bold: true, margin: [0, 2, 0, 1] }, kpis: { fontSize: 7.8, color: C.muted },
-        foot: { fontSize: 7.5, color: C.muted }
+        brand: { fontSize: 14, bold: true }, brandsub: { fontSize: 8, color: C.muted }, meta: { fontSize: 7.8, color: C.muted },
+        h1: { fontSize: 16, bold: true }, sub: { fontSize: 9.5, color: C.muted }, h2: { fontSize: 10.8, bold: true, color: C.lila },
+        k: { fontSize: 8, color: C.muted }, v: { fontSize: 8.8 }, body: { fontSize: 8.7 }, small: { fontSize: 7.6, lineHeight: 1.2 },
+        th: { fontSize: 7.8, color: C.muted, bold: true }, td: { fontSize: 8.2 },
+        kpil: { fontSize: 7.5, color: C.muted }, kpiv: { fontSize: 11.5, bold: true, margin: [0, 1, 0, 0] }, kpis: { fontSize: 7.5, color: C.muted },
+        law: { fontSize: 8.4, margin: [0, 0, 0, 2] }, foot: { fontSize: 7.2, color: C.muted }
       }
     };
   }
@@ -329,7 +392,8 @@
     var S = window.ES_LAST;
     if (!S) { setStatus('Bitte zuerst oben eine Schätzung berechnen.'); return; }
     var M = { name: ($('es-b-name').value || '').trim(), fkt: ($('es-b-fkt').value || '').trim(), firma: ($('es-b-firma').value || '').trim(),
-      datum: $('es-b-datum').value || '', von: ($('es-b-von').value || '').trim(), sv: ($('es-b-sv').value || '').trim() };
+      datum: $('es-b-datum').value || '', von: ($('es-b-von').value || '').trim(), sv: ($('es-b-sv').value || '').trim(),
+      modus: modus() };
     var mail = ($('es-b-mail').value || '').trim();
     var fehl = [];
     if (!M.name) fehl.push('Name der betroffenen Person');
@@ -350,7 +414,8 @@
 
   window.esNach = function () {
     var S = window.ES_LAST;
-    vgRender(S);
+    if (modus() === 'vor') vorRender(S); else vgRender(S);
+    if (window.esUmschalten) window.esUmschalten();
     var b = $('es-bericht');
     if (b) b.hidden = false;
     var nl = $('es-nl');
@@ -359,6 +424,16 @@
   document.addEventListener('DOMContentLoaded', function () {
     var f = $('es-bf');
     if (f) f.addEventListener('submit', berichtSenden);
+    var modi = document.querySelectorAll('input[name=es-modus]');
+    var umschalten = function () {
+      var vor = modus() === 'vor';
+      var h = $('es-b-h'); if (h) h.textContent = vor ? 'Risikoanalyse als PDF' : 'Risikoeinschätzung als PDF';
+      var l = $('es-b-datum-l'); if (l) l.textContent = vor ? 'Geplantes Kündigungsdatum' : 'Datum der Kündigung';
+      var t = $('es-b-sv'); if (t) t.placeholder = vor ? 'Warum soll gekündigt werden, und was ist bisher passiert (Gespräche, Verwarnungen, Absenzen, Forderungen der Person)?' : 'Was ist passiert, warum wurde gekündigt, und wie lief die Kündigung ab (Gespräch, Verwarnungen, Fristen)?';
+    };
+    [].forEach.call(modi, function (r) { r.addEventListener('change', function () { umschalten(); if (window.ES_LAST) window.esNach(); }); });
+    umschalten();
+    window.esUmschalten = umschalten;
     var sv = $('es-b-sv'), cnt = $('es-b-svn');
     if (sv && cnt) sv.addEventListener('input', function () { cnt.textContent = sv.value.length; });
   });
