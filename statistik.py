@@ -715,6 +715,43 @@ f.addEventListener('submit',run);
 """
 
 
+ES_INFO = {
+ "336a": [
+  "Rachekündigung: Die Person hat berechtigte Ansprüche geltend gemacht, etwa Lohn, Überstunden oder eine Beschwerde wegen Mobbing, und wird deshalb entlassen.",
+  "Wegen einer persönlichen Eigenschaft ohne Bezug zur Arbeit, etwa Alter, Herkunft, Religion, sexuelle Orientierung oder eine Krankheit, welche die Arbeit nicht beeinträchtigt.",
+  "Weil die Person ein verfassungsmässiges Recht ausübt, Militär- oder Zivildienst leistet, einer Gewerkschaft angehört oder gewählte Personalvertretung ist.",
+  "Um Ansprüche zu vereiteln, etwa kurz vor einer Treueprämie oder einer Abgangsentschädigung, oder bei einer Massenentlassung ohne Konsultation.",
+  "Wegen der Art und Weise: zum Beispiel eine langjährige ältere Mitarbeiterin, die ohne Anhörung und ohne Suche nach milderen Lösungen entlassen wird.",
+  "Die Kündigung bleibt gültig. Die Person muss bis Ende der Kündigungsfrist schriftlich Einsprache erheben und kann dann eine Entschädigung von bis zu 6 Monatslöhnen verlangen (Art. 336 bis 336b OR)."
+ ],
+ "337c": [
+  "Fristlos darf nur kündigen, wem die Fortsetzung bis zum Ende der Kündigungsfrist nicht zuzumuten ist: bei einer schweren Verfehlung wie Diebstahl, Gewalt oder schwerer Beleidigung, sonst erst nach einer Verwarnung.",
+  "Ungerechtfertigt ist sie typischerweise, wenn der Vorwurf nicht bewiesen ist, die Verfehlung zu leicht war, keine Verwarnung vorausging oder die Arbeitgeberin mehr als ein paar Arbeitstage zugewartet hat.",
+  "Krankheit oder eine andere unverschuldete Verhinderung ist nie ein wichtiger Grund.",
+  "Folge: Lohn bis zum Ende der ordentlichen Kündigungsfrist und zusätzlich eine Entschädigung von bis zu 6 Monatslöhnen (Art. 337 und 337c OR)."
+ ],
+ "glg": [
+  "Kündigung wegen des Geschlechts, des Zivilstands, der familiären Situation oder einer Schwangerschaft, etwa nach Bekanntgabe der Schwangerschaft, nach dem Mutterschaftsurlaub oder wegen des Wunsches nach Teilzeit für die Kinderbetreuung.",
+  "Kündigung als Reaktion auf eine Beschwerde wegen Diskriminierung oder sexueller Belästigung: Hier gilt zusätzlich ein besonderer Kündigungsschutz (Art. 10 GlG).",
+  "Die Person muss die Diskriminierung nur glaubhaft machen; dann muss die Arbeitgeberin beweisen, dass die Kündigung andere Gründe hatte. Entschädigung bis 6 Monatslöhne (Art. 3, 5 und 6 GlG)."
+ ],
+ "gt": [
+  "Mobbing: systematische Schikanen, Anfeindungen oder Ausgrenzung über längere Zeit, gegen welche die Arbeitgeberin nicht einschreitet.",
+  "Sexuelle Belästigung am Arbeitsplatz oder eine Rufschädigung, etwa ein unbewiesener Diebstahlvorwurf vor dem Team oder eine öffentliche Blossstellung.",
+  "Eine Genugtuung gibt es nur bei einer schweren Verletzung der Persönlichkeit, meist einige tausend Franken, auch zusätzlich zu einer Entschädigung für die Kündigung (Art. 328 und 49 OR)."
+ ]
+}
+
+
+def es_info(k):
+    """Ausklappbare Kurzinfo, wann ein Tatbestand vorliegt (letzter Eintrag = Rechtsfolge)."""
+    L = ES_INFO.get(k, [])
+    if not L:
+        return ""
+    li = "".join(f"<li>{t}</li>" for t in L[:-1])
+    return f'<details class="es-info"><summary>Wann trifft das zu?</summary><ul>{li}</ul><p>{L[-1]}</p></details>'
+
+
 def bericht_teil(B_, up, R):
     """Vergleichsrechnung und PDF-Kurzbericht (vorerst nur Deutsch). Das PDF entsteht im Browser;
     übermittelt wird nur die E-Mail-Adresse an das Newsletter-Formular von Brevo."""
@@ -814,10 +851,10 @@ def build_rechner(B_, R, K):
     form = f"""<form id="es-form" class="calc es-form" novalidate>
 {modus_html}
 <fieldset><legend>Was steht im Raum?</legend><small class="es-hint es-hint-top">Welchen Vorwurf könnte die betroffene Person gegen die Arbeitgeberin erheben?</small>
-<label class="es-radio"><input type="radio" name="art" value="336a" checked> <span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>
-<label class="es-radio"><input type="radio" name="art" value="337c"> <span><b>Ungerechtfertigte fristlose Kündigung</b><small>ohne wichtigen Grund (Art. 337c OR)</small></span></label>
-<label class="es-radio"><input type="radio" name="art" value="glg"> <span><b>Diskriminierende Kündigung</b><small>wegen des Geschlechts, z.B. Schwangerschaft (Art. 5 GlG)</small></span></label>
-<label class="es-radio"><input type="radio" name="art" value="gt"> <span><b>Persönlichkeitsverletzung oder Mobbing</b><small>Genugtuung in Franken (Art. 328 und 49 OR), auch zusätzlich zur Kündigung</small></span></label>
+<label class="es-radio"><input type="radio" name="art" value="336a" checked> <span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>{es_info('336a')}
+<label class="es-radio"><input type="radio" name="art" value="337c"> <span><b>Ungerechtfertigte fristlose Kündigung</b><small>ohne wichtigen Grund (Art. 337c OR)</small></span></label>{es_info('337c')}
+<label class="es-radio"><input type="radio" name="art" value="glg"> <span><b>Diskriminierende Kündigung</b><small>wegen des Geschlechts, z.B. Schwangerschaft (Art. 5 GlG)</small></span></label>{es_info('glg')}
+<label class="es-radio"><input type="radio" name="art" value="gt"> <span><b>Persönlichkeitsverletzung oder Mobbing</b><small>Genugtuung in Franken (Art. 328 und 49 OR), auch zusätzlich zur Kündigung</small></span></label>{es_info('gt')}
 </fieldset>
 <fieldset id="es-gt" hidden><legend>Was ist passiert?</legend><div class="es-segs es-segs-col">{gtw}</div><small class="es-hint">Eine Genugtuung gibt es nur bei einer schweren Verletzung der Persönlichkeit. Wenn auch die Kündigung missbräuchlich war, gilt die Entschädigung dafür einen Teil schon ab.</small></fieldset>
 <div class="calc-grid es-kd">
