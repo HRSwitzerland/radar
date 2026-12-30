@@ -1472,13 +1472,13 @@ def build_calendar():
                   f"DTSTART;VALUE=DATE:{start.strftime('%Y%m%d')}", f"DTEND;VALUE=DATE:{end.strftime('%Y%m%d')}",
                   f"SUMMARY:{_ics_text(title)}", f"DESCRIPTION:{_ics_text(text)}", f"URL:{url}", "TRANSP:TRANSPARENT", "END:VEVENT"]
     lines.append("END:VCALENDAR")
-    with open(os.path.join(ROOT, CAL_FILE), "w", encoding="utf-8", newline="") as f:
+    with open(os.path.join(ROOT, i18n.PREFIX + CAL_FILE), "w", encoding="utf-8", newline="") as f:  # je Sprache ein Kalender
         f.write("\r\n".join(_ics_fold(l) for l in lines) + "\r\n")
     return len(events)
 
 
 def cal_subscribe_box():
-    https_url = SITE_URL + CAL_FILE
+    https_url = SITE_URL + i18n.PREFIX + CAL_FILE
     webcal = "webcal://" + https_url.split("://", 1)[-1]
     google = "https://calendar.google.com/calendar/r?cid=" + webcal
     return f"""<section class="cal-sub no-print" id="kalender" aria-labelledby="kal-h">

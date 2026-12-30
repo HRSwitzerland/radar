@@ -1,0 +1,1038 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HR Radar//Fristen und Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HR Radar: Fristen und Termine
+X-WR-TIMEZONE:Europe/Zurich
+X-WR-CALDESC:Inkrafttreten\, Fristen und Termine für HR in der Schweiz. Oh
+ ne Gewähr\, massgebend sind die verlinkten Quellen.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a-abstimmung-ahv-mwst-29-november@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:13th AHV pension: on Sunday voters decide on the financing
+DESCRIPTION:On 29 November\, voters will decide on 0.4 percentage points mo
+ re VAT for the AHV (old-age and survivors' insurance). The polls show a cl
+ ose race. What the proposal means for employers and payroll\, and what it 
+ does not.\n\nhttps://hr-radar.ch/artikel/abstimmung-ahv-mwst-29-november.h
+ tml
+URL:https://hr-radar.ch/artikel/abstimmung-ahv-mwst-29-november.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-argv2-32c@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Start-ups: new exemptions from working and rest time rules from 1 D
+ ecember 2026
+DESCRIPTION:With a revision of Ordinance 2 to the Employment Act (ArGV 2)\,
+  the Federal Council has implemented parliamentary initiative 16.442. Exem
+ ptions from the general rules on working and rest time only apply if all t
+ he following are met: specific skills\, a high degree of autonomy\, an equ
+ ity stake through an employee participation plan and work on specific\, ti
+ me-limited projects.\n\nhttps://hr-radar.ch/artikel/argv2-32c.html
+URL:https://hr-radar.ch/artikel/argv2-32c.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-eu-plattformrichtlinie-2-dezember-2026@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:EU Platform Work Directive: presumption of employment applies from 
+ 2 December
+DESCRIPTION:In a week's time\, the deadline for transposing the EU Platform
+  Work Directive expires. Most member states are behind schedule\, but Swis
+ s companies that arrange work in the EU via apps would do well to look at 
+ it now.\n\nhttps://hr-radar.ch/artikel/eu-plattformrichtlinie-2-dezember-2
+ 026.html
+URL:https://hr-radar.ch/artikel/eu-plattformrichtlinie-2-dezember-2026.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-sanktionen-russland-1569-neue-listungen-dezember-2026@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Russia sanctions: Switzerland freezes 826 companies and 743 individ
+ uals\, what businesses must check now
+DESCRIPTION:The EAER is adopting the EU's largest sanctions round yet again
+ st Russia's arms industry. Since 8 December\, 11 pm\, an asset freeze and 
+ a ban on making funds available apply to 1\,569 new entries\, including fo
+ r Swiss SMEs.\n\nhttps://hr-radar.ch/artikel/sanktionen-russland-1569-neue
+ -listungen-dezember-2026.html
+URL:https://hr-radar.ch/artikel/sanktionen-russland-1569-neue-listungen-dez
+ ember-2026.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-c1eea5db35a2478d@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:National Council approves the Switzerland-EU package (112 to 81) an
+ d wants only a popular majority\; reconciliation of differences in the Cou
+ ncil of States in spring 2027
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-bb979fb620c1e0ef@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Suspension of deadlines in social insurance law up to and including
+  2.1.2027: objection deadlines (e.g. against Suva\, compensation funds) ar
+ e suspended
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-ahv-renten-2027@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:AHV/IV pensions rise by around 1.59%\, contribution rate stays at 1
+ 0.6%
+DESCRIPTION:The Federal Council is increasing pensions from 1 January 2027:
+  the minimum pension rises to CHF 1\,280 and the maximum pension to CHF 2\
+ ,560 a month. The AHV/IV/EO contribution rate remains at 10.6% (5.3% each 
+ for employers and employees). The 13th AHV pension will be paid for the fi
+ rst time in December 2026.\n\nhttps://hr-radar.ch/artikel/ahv-renten-2027.
+ html
+URL:https://hr-radar.ch/artikel/ahv-renten-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-bvg-mindestzins@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:BVG minimum interest rate rises to 2%
+DESCRIPTION:The Federal Council is raising the minimum interest rate in man
+ datory occupational pensions (BVG) from 1.25% to 2% from January 2027. It 
+ is thus going beyond the BVG Commission's recommendation of 1.75%.\n\nhttp
+ s://hr-radar.ch/artikel/bvg-mindestzins.html
+URL:https://hr-radar.ch/artikel/bvg-mindestzins.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-banken-gav-vab-2027-mutterschaftsurlaub-ki-mitwirkung@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Banking CLA 2027: 18 weeks' maternity leave and a say on AI – wha
+ t applies from 1 January
+DESCRIPTION:From 1 January 2027\, new rules apply in banks covered by the a
+ greement on the employment conditions of bank employees (VAB): longer mate
+ rnity and adoption leave\, more holiday for apprentices and participation 
+ when new technologies such as AI are introduced. What HR needs to implemen
+ t now and what other sectors can learn from it.\n\nhttps://hr-radar.ch/art
+ ikel/banken-gav-vab-2027-mutterschaftsurlaub-ki-mitwirkung.html
+URL:https://hr-radar.ch/artikel/banken-gav-vab-2027-mutterschaftsurlaub-ki-
+ mitwirkung.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-unternehmensabgabe-radio-tv-2027-schwelle@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Business radio and TV levy 2027: threshold rises to CHF 1.2 million
+  turnover
+DESCRIPTION:From 1 January 2027\, companies with less than 1.2 million fran
+ cs in turnover will no longer pay the radio and TV levy. More than 60\,000
+  businesses will no longer receive an invoice\, and a new tariff is planne
+ d for 2028.\n\nhttps://hr-radar.ch/artikel/unternehmensabgabe-radio-tv-202
+ 7-schwelle.html
+URL:https://hr-radar.ch/artikel/unternehmensabgabe-radio-tv-2027-schwelle.h
+ tml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-mindestloehne-2027@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Cantonal minimum wages 2027
+DESCRIPTION:Geneva: CHF 24.73 per hour. Basel-Stadt: CHF 22.50 (previously 
+ 22.20)\; the minimum wage must be reached every month\, and a 13th month's
+  salary does not compensate. Neuchâtel: CHF 21.52 (previously 21.35). Jur
+ a: CHF 21.40 (unchanged). Ticino: CHF 20.50 to 21.00 depending on the sect
+ or. City of Lucerne: CHF 23.00 (previously 22.75). In Valais\, the minimum
+  wage initiative was rejected on 29 November 2026.\n\nhttps://hr-radar.ch/
+ artikel/mindestloehne-2027.html
+URL:https://hr-radar.ch/artikel/mindestloehne-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-cab5e902e85946a7@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:City of Zurich: Minimum Wage Ordinance enters into force (transitio
+ n period for employers until 31.12.2027)
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-zivildienst-2027-einsatzbetriebe-it-hr-marketing-abgabe@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Civilian service 2027: no more assignments in IT\, HR and marketing
+ \, levy rises
+DESCRIPTION:From 1 January 2027\, people doing civilian service may no long
+ er be assigned to IT\, human resources\, communications\, marketing or cat
+ ering. At the same time\, their assignments will cost more. What hospitals
+ \, care homes\, schools and organisations hosting civilian service workers
+  should plan now.\n\nhttps://hr-radar.ch/artikel/zivildienst-2027-einsatzb
+ etriebe-it-hr-marketing-abgabe.html
+URL:https://hr-radar.ch/artikel/zivildienst-2027-einsatzbetriebe-it-hr-mark
+ eting-abgabe.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-34ce8db2d1d9535f@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Corporate radio/TV levy: turnover threshold rises to CHF 1.2 millio
+ n
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-grenzgaenger-frankreich@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Cross-border commuters from France: home-office days and pay data b
+ ecome reportable
+DESCRIPTION:From 2027\, employers will report home-office days and pay data
+  for employees resident in France to the cantonal tax authorities\; the au
+ tomatic exchange of pay data with France starts on 1 January 2027. The key
+  thresholds are 40% of working time for tax and 49.9% for social security.
+  The first transmission for 2026 takes place at the beginning of 2027\, an
+ d by 28 February 2027 in the canton of Vaud.\n\nhttps://hr-radar.ch/artike
+ l/grenzgaenger-frankreich.html
+URL:https://hr-radar.ch/artikel/grenzgaenger-frankreich.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-grenzgaenger-homeoffice-lohndatenaustausch-2027@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Cross-border commuters working from home: what the pay data exchang
+ e requires of employers from 2027
+DESCRIPTION:On 1 January 2027\, the Federal Act on the Automatic Exchange o
+ f Pay Data (AIALG) enters into force. For employees resident in France\, e
+ mployers will report the teleworking rate and gross pay for 2026 for the f
+ irst time\, and they must inform those concerned by the end of February. W
+ hat needs to be done now and how employers can manage home office abroad.\
+ n\nhttps://hr-radar.ch/artikel/grenzgaenger-homeoffice-lohndatenaustausch-
+ 2027.html
+URL:https://hr-radar.ch/artikel/grenzgaenger-homeoffice-lohndatenaustausch-
+ 2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-krypto-informationsaustausch-2027-estv-wegleitung-firmen@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Crypto information exchange 2027: what providers and companies hold
+ ing crypto assets must do now
+DESCRIPTION:From 1 January 2027\, Swiss crypto service providers must recor
+ d their customers for tax purposes. The FTA published its guidance on 16 D
+ ecember. Companies that hold crypto assets themselves should also expect q
+ uestions from their platform.\n\nhttps://hr-radar.ch/artikel/krypto-inform
+ ationsaustausch-2027-estv-wegleitung-firmen.html
+URL:https://hr-radar.ch/artikel/krypto-informationsaustausch-2027-estv-wegl
+ eitung-firmen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-gav-zustellung-2027-allgemeinverbindlich-kuriere-lieferdienste@hr-rad
+ ar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Delivery CLA 2027: minimum wages\, time recording and two-hour shif
+ ts apply across the whole sector
+DESCRIPTION:The Federal Council has declared the collective labour agreemen
+ t for the delivery sector generally binding. From 1 January 2027\, binding
+  minimum standards apply to around 30\,000 workers\, including in companie
+ s that did not take part in the negotiations. What employers with courier\
+ , parcel and delivery staff need to check now.\n\nhttps://hr-radar.ch/arti
+ kel/gav-zustellung-2027-allgemeinverbindlich-kuriere-lieferdienste.html
+URL:https://hr-radar.ch/artikel/gav-zustellung-2027-allgemeinverbindlich-ku
+ riere-lieferdienste.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-e0511c36d4cb89dc@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Delivery CLA declared generally binding: minimum wages\, time recor
+ ding and a two-hour minimum shift for courier\, parcel and delivery servic
+ es
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-stellenmeldepflicht-2027@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Job registration requirement 2027: now including retail
+DESCRIPTION:According to the provisional list\, around 14.7% of people in e
+ mployment will work in occupations subject to the job registration require
+ ment in 2027 (2026: 10.8%). New additions include retail\, security staff\
+ , bartenders\, strategic planning specialists and directing and production
+ . On 2 December 2026\, the EAER confirmed the list unchanged (see follow-u
+ p article).\n\nhttps://hr-radar.ch/artikel/stellenmeldepflicht-2027.html
+URL:https://hr-radar.ch/artikel/stellenmeldepflicht-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-rechtsaenderungen-2027-unternehmen-1-januar-ueberblick@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Legal changes 2027: what applies to companies and SMEs from 1 Janua
+ ry – an overview
+DESCRIPTION:Transparency register\, patent law\, radio and TV levy\, crypto
+  assets and packaging: several changes for companies enter into force at t
+ he turn of the year. The key deadlines and obligations at a glance\, with 
+ a checklist for Legal.\n\nhttps://hr-radar.ch/artikel/rechtsaenderungen-20
+ 27-unternehmen-1-januar-ueberblick.html
+URL:https://hr-radar.ch/artikel/rechtsaenderungen-2027-unternehmen-1-januar
+ -ueberblick.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-mindestlohn-2027-neuenburg-luzern@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Minimum wage 2027: Neuchâtel rises to CHF 21.52\, City of Lucerne 
+ to CHF 23
+DESCRIPTION:The last amounts are now known: Neuchâtel is raising its minim
+ um wage by 17 centimes for 2027\, the City of Lucerne by 25 centimes\, and
+  Jura is unchanged. The overview for the pay round.\n\nhttps://hr-radar.ch
+ /artikel/mindestlohn-2027-neuenburg-luzern.html
+URL:https://hr-radar.ch/artikel/mindestlohn-2027-neuenburg-luzern.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-mindestlohn-wallis-nein-zuerich-2027@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Minimum wage: Valais narrowly says no\, Zurich starts in 2027\, and
+  in February Switzerland decides on CLA precedence
+DESCRIPTION:Valais is not introducing a cantonal minimum wage. At the same 
+ time\, the City of Zurich is bringing its minimum wage into force on 1 Jan
+ uary 2027. An overview of what employers with sites in French-speaking Swi
+ tzerland and Zurich need to bear in mind now.\n\nhttps://hr-radar.ch/artik
+ el/mindestlohn-wallis-nein-zuerich-2027.html
+URL:https://hr-radar.ch/artikel/mindestlohn-wallis-nein-zuerich-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-f18ed4eaa550d0a2@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New AHV/BVG figures\, BVG minimum interest rate 2 %\, flexitime tol
+ erance for short-time work abolished
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-bvg-grenzbetraege@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New BVG threshold amounts and pillar 3a maximums from 2027
+DESCRIPTION:With the pension increase\, the BVG values rise: entry threshol
+ d CHF 23\,040\, coordination deduction CHF 26\,880\, upper threshold CHF 9
+ 2\,160\, maximum coordinated salary CHF 65\,280\, minimum coordinated sala
+ ry CHF 3\,840. The maximum pillar 3a deduction is CHF 7\,373 with a pensio
+ n fund and CHF 36\,864 without.\n\nhttps://hr-radar.ch/artikel/bvg-grenzbe
+ traege.html
+URL:https://hr-radar.ch/artikel/bvg-grenzbetraege.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-0f35015ed096e83e@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Packaging Ordinance enters into force\; further obligations pha
+ sed in until 2032
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-verpackungsverordnung-2027@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Packaging Ordinance from 2027: what obligations manufacturers a
+ nd retailers face
+DESCRIPTION:The new Packaging Ordinance enters into force on 1 January 2027
+ . It replaces the rules on beverage packaging and covers all packaging for
+  the first time. The main obligations are phased in until 2032\, but compa
+ nies should start preparing now.\n\nhttps://hr-radar.ch/artikel/verpackung
+ sverordnung-2027.html
+URL:https://hr-radar.ch/artikel/verpackungsverordnung-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-40314bed8d52e7ea@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New guidance on the salary certificate: for gifts in kind above CHF
+  600\, only the excess must be declared (from tax year 2027)
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-86159e448f882c93@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New list of occupations subject to the job vacancy reporting obliga
+ tion applies\, including retail sales staff
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-patentrecht-2027@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New patent law from 1 January 2027: every application gets a search
+DESCRIPTION:From January\, the IPI will examine the state of the art for ev
+ ery patent application\, and on request carry out a full examination to in
+ ternational standards. What SMEs and inventors should know before the cut-
+ off date.\n\nhttps://hr-radar.ch/artikel/patentrecht-2027.html
+URL:https://hr-radar.ch/artikel/patentrecht-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-schwangerschaft-kostenbeteiligung-franchise-2027-kvg@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Pregnancy 2027: no more deductible from day one – what HR can tel
+ l employees
+DESCRIPTION:From 1 January 2027\, pregnant women pay neither the deductible
+  (franchise) nor the co-payment to their health insurer from the start of 
+ pregnancy\, rather than only from the 13th week. Nothing changes for emplo
+ yers on pay\, but the information given to employees should be accurate.\n
+ \nhttps://hr-radar.ch/artikel/schwangerschaft-kostenbeteiligung-franchise-
+ 2027-kvg.html
+URL:https://hr-radar.ch/artikel/schwangerschaft-kostenbeteiligung-franchise
+ -2027-kvg.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-lohnausweis-2027-wegleitung-naturalgeschenke@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Salary certificate 2027: for gifts above CHF 600\, only the excess 
+ now counts
+DESCRIPTION:On 14 December\, the tax administration published the guidance 
+ on the salary certificate for 2027. A trap for gifts in kind disappears\, 
+ but only from tax year 2027. The stricter rule still applies to the salary
+  certificates you send out in January\, and AHV calculates differently.\n\
+ nhttps://hr-radar.ch/artikel/lohnausweis-2027-wegleitung-naturalgeschenke.
+ html
+URL:https://hr-radar.ch/artikel/lohnausweis-2027-wegleitung-naturalgeschenk
+ e.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-kurzarbeit-2027@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Short-time work: flexitime tolerance ends\, extended benefit period
+  expires
+DESCRIPTION:From 2027\, the tolerance of 20 hours of positive flexitime bal
+ ance no longer applies\; positive balances must be reduced before benefits
+  are drawn. The maximum benefit period extended to 24 months applies until
+  31 January 2027\; from 1 February to 31 July 2027\, a maximum of 18 month
+ s applies under the Federal Council's decision of 18 December 2026. From 2
+ 028\, a higher employer share of the waiting period (3 days instead of 1) 
+ is planned\; the consultation will follow in spring 2027.\n\nhttps://hr-ra
+ dar.ch/artikel/kurzarbeit-2027.html
+URL:https://hr-radar.ch/artikel/kurzarbeit-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-krankentaggeld-2027-freizuegigkeitsabkommen-zuweisung@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Sickness benefit 2027: new free-transfer agreement helps companies 
+ that cannot find an insurer
+DESCRIPTION:From 1 January 2027\, a revised free-transfer agreement applies
+  among sickness benefit insurers. It regulates who pays for ongoing cases 
+ when the insurer changes and assigns employers who\, through no fault of t
+ heir own\, can no longer obtain collective insurance to an insurer.\n\nhtt
+ ps://hr-radar.ch/artikel/krankentaggeld-2027-freizuegigkeitsabkommen-zuwei
+ sung.html
+URL:https://hr-radar.ch/artikel/krankentaggeld-2027-freizuegigkeitsabkommen
+ -zuweisung.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-1a583a57db547f70@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Sickness benefit: insurers' revised free-transfer agreement applies
+  (obligation to pay in advance\, allocation from 4.1.2027)
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-streik-swiss-piloten-lohn-kuendigung-was-arbeitgeber-wissen@hr-radar.
+ ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Strike possible from January: what the escalating CLA dispute at Sw
+ iss shows employers
+DESCRIPTION:Swiss and the pilots' association Aeropers are now fighting out
+  their CLA dispute in public\, and the peace obligation lapses on 1 Januar
+ y. What applies to pay\, dismissal and operations in the event of a strike
+ .\n\nhttps://hr-radar.ch/artikel/streik-swiss-piloten-lohn-kuendigung-was-
+ arbeitgeber-wissen.html
+URL:https://hr-radar.ch/artikel/streik-swiss-piloten-lohn-kuendigung-was-ar
+ beitgeber-wissen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-drittstaatenkontingente-2027-unveraendert@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Third-country quotas 2027: Federal Council sticks to 8\,500 permits
+ \, what HR needs to know
+DESCRIPTION:The maximum numbers for skilled workers from third countries\, 
+ for EU/EFTA service providers and for people from the United Kingdom remai
+ n the same in 2027 as in 2026. For employers this means planning certainty
+ \, but no less effort in the permit procedure.\n\nhttps://hr-radar.ch/arti
+ kel/drittstaatenkontingente-2027-unveraendert.html
+URL:https://hr-radar.ch/artikel/drittstaatenkontingente-2027-unveraendert.h
+ tml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-transparenzregister-konzernstrukturen@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Transparency register in a group: how Legal correctly identifies be
+ neficial owners through chains of companies
+DESCRIPTION:On 1 January 2027 the first reporting deadline expires for comp
+ anies limited by shares subject to an ordinary audit. Reporting is only si
+ mple where the position is clear – with holding structures\, shareholder
+  agreements or foreign parent companies\, the pitfalls lie in the detail.\
+ n\nhttps://hr-radar.ch/artikel/transparenzregister-konzernstrukturen.html
+URL:https://hr-radar.ch/artikel/transparenzregister-konzernstrukturen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-transparenzregister-fristen-2027@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Transparency register: for many companies limited by shares\, the r
+ eporting deadline expires on 1 January 2027
+DESCRIPTION:The new Transparency Act has applied since 1 October 2026. Exis
+ ting companies must report their beneficial owners in stages until April 2
+ 027\, and a company limited by shares subject to an ordinary audit in just
+  five weeks.\n\nhttps://hr-radar.ch/artikel/transparenzregister-fristen-20
+ 27.html
+URL:https://hr-radar.ch/artikel/transparenzregister-fristen-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-88eb4744e1fdcb52@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Transparency register: reporting deadline for public limited compan
+ ies with ordinary audit\; new patent law\; VAT portal obligation for the n
+ et tax rate and flat tax rate methods
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-stellenmeldepflicht-2027-definitive-liste@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Vacancy reporting obligation 2027: list is final\, sales staff to b
+ e reported to the RAV from January
+DESCRIPTION:The EAER has confirmed the occupations subject to the reporting
+  obligation for 2027. 14.7 percent of the workforce is now covered\, mainl
+ y because retail sales staff are being added. What employers should prepar
+ e now for job ads from 1 January.\n\nhttps://hr-radar.ch/artikel/stellenme
+ ldepflicht-2027-definitive-liste.html
+URL:https://hr-radar.ch/artikel/stellenmeldepflicht-2027-definitive-liste.h
+ tml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-quellensteuertarife-2027-lohnlauf-januar@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Withholding tax rates 2027: Zurich and Thurgau are in\, three canto
+ ns missing – what HR must do before January payroll
+DESCRIPTION:The FTA has published the 2027 withholding tax rates for 23 can
+ tons\, including Zurich and Thurgau since 16 December. Basel-Landschaft\, 
+ St. Gallen and Schwyz are still missing. New are four tariff codes in Tici
+ no. A checklist for the first payroll run of the new year.\n\nhttps://hr-r
+ adar.ch/artikel/quellensteuertarife-2027-lohnlauf-januar.html
+URL:https://hr-radar.ch/artikel/quellensteuertarife-2027-lohnlauf-januar.ht
+ ml
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-quellensteuertarife-2027-alle-kantone-wallis-korrektur@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Withholding tax rates 2027: all 26 cantons are in\, Valais has corr
+ ected its rate file
+DESCRIPTION:Since 18 December\, the 2027 withholding tax rates have been av
+ ailable for all cantons. Anyone who loaded the Valais pay rates early need
+ s to update them: the canton has adjusted the tax rates for several tariff
+  codes.\n\nhttps://hr-radar.ch/artikel/quellensteuertarife-2027-alle-kanto
+ ne-wallis-korrektur.html
+URL:https://hr-radar.ch/artikel/quellensteuertarife-2027-alle-kantone-walli
+ s-korrektur.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-c5c2d4fad35286d7@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:SECO: unemployment figures for December 2026 and 2026 annual review
+  of unemployment and short-time work
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-6fa8564a7fea3fe9@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:EU Machinery Regulation and revised Swiss Machinery Ordinance apply
+ \; thanks to the MRA update\, Swiss conformity assessments remain recognis
+ ed in the EU
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-maschinenverordnung-2027-mra-einigung-schweizer-zertifikate@hr-radar.
+ ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Machinery Ordinance 2027: Switzerland and the EU reach agreement\, 
+ Swiss certificates remain valid
+DESCRIPTION:A month before the deadline\, the hurdle for machinery exporter
+ s has gone: Switzerland and the EU have updated the machinery chapter of t
+ he mutual recognition agreement. No EU representative is needed\, but the 
+ solution is limited until the end of 2028.\n\nhttps://hr-radar.ch/artikel/
+ maschinenverordnung-2027-mra-einigung-schweizer-zertifikate.html
+URL:https://hr-radar.ch/artikel/maschinenverordnung-2027-mra-einigung-schwe
+ izer-zertifikate.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-maschinenverordnung-mra-2027@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:New EU Machinery Regulation from 20 January 2027: Swiss certificate
+ s may no longer be enough
+DESCRIPTION:In eight weeks\, the new Machinery Regulation will apply in the
+  EU. Because Brussels is not updating the Mutual Recognition Agreement\, S
+ wiss exporters face additional certification and the need for a representa
+ tive in the EU.\n\nhttps://hr-radar.ch/artikel/maschinenverordnung-mra-202
+ 7.html
+URL:https://hr-radar.ch/artikel/maschinenverordnung-mra-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-06bfb8fd7707e511@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:End of the extended 24-month maximum period for short-time work com
+ pensation
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-kurzarbeit-hoechstbezugsdauer-18-monate-februar-2027@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Short-time work 2027: from 1 February\, a maximum of 18 instead of 
+ 24 months
+DESCRIPTION:The Federal Council is only extending the temporary maximum per
+ iod for short-time work compensation to 18 months\, valid until the end of
+  July 2027. What businesses on short-time work should recalculate now.\n\n
+ https://hr-radar.ch/artikel/kurzarbeit-hoechstbezugsdauer-18-monate-februa
+ r-2027.html
+URL:https://hr-radar.ch/artikel/kurzarbeit-hoechstbezugsdauer-18-monate-feb
+ ruar-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-4b5c6cc571343c44@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Transparency register: reporting deadline for other companies with 
+ ordinary audit
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-iv-integrationsreform-lohnbeitraege@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Disability insurance integration reform: payroll contributions to r
+ ise by 0.2 percentage points
+DESCRIPTION:Disability insurance (IV) is in danger of running out of money.
+  The Federal Council wants to raise payroll contributions\, temporarily pu
+ t an extra burden on high salaries and integrate young people with health 
+ problems in a more targeted way. The consultation runs until 4 February 20
+ 27\, and criticism is coming from both sides.\n\nhttps://hr-radar.ch/artik
+ el/iv-integrationsreform-lohnbeitraege.html
+URL:https://hr-radar.ch/artikel/iv-integrationsreform-lohnbeitraege.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-b6d12cdf20766962@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:End of consultation on the IV integration reform (including +0.2 pa
+ yroll percentage points)
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-bbef1b7a8e0b3661@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Popular vote on issues including the precedence of CLA minimum wage
+ s over cantonal minimum wages (AVEG amendment)
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-796cd6dd569a211d@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Vaud: deadline for reporting the home-office days of French cross-b
+ order commuters in 2026
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-19f20f39d6188c99@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Transparency register: reporting deadline for public limited compan
+ ies without ordinary audit
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-mindestlohn-medien-2027-branchenvereinbarung-journalisten@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Minimum wage in Swiss media 2027: what the new sector agreement req
+ uires of publishers
+DESCRIPTION:After more than 20 years without a collective labour agreement\
+ , media professionals in German-speaking Switzerland and Ticino once again
+  have binding minimum standards. On 24 December the professional associati
+ on Impressum signed as well. What publishers must implement by 1 April 202
+ 7\, and what the model shows for other sectors.\n\nhttps://hr-radar.ch/art
+ ikel/mindestlohn-medien-2027-branchenvereinbarung-journalisten.html
+URL:https://hr-radar.ch/artikel/mindestlohn-medien-2027-branchenvereinbarun
+ g-journalisten.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-f25d418e8a62ae1a@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Sector agreement for private media (German-speaking Switzerland\, T
+ icino) in force: minimum wages from CHF 5\,300\, 13th monthly salary\, fiv
+ e weeks' holiday
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-e3cdaf48fac00e7b@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Transparency register: reporting deadline for all other companies (
+ including limited liability companies without ordinary audit)
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-ac73d6ec4e733376@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:BVV 3: more flexible beneficiary rules in pillar 3a
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-bvv-anpassungen@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Pillar 3a: more flexibility on beneficiaries from 1 June 2027
+DESCRIPTION:The Federal Council has amended the BVV 3 ordinance and several
+  occupational pension (BVG) ordinances. From June 2027\, insured persons c
+ an designate the beneficiaries of their pillar 3a benefits more flexibly. 
+ The BVV 2 ordinance is being coordinated with the 13th AHV retirement pens
+ ion\, and pension funds will gain access to short-term liquidity for excha
+ nge rate risks.\n\nhttps://hr-radar.ch/artikel/bvv-anpassungen.html
+URL:https://hr-radar.ch/artikel/bvv-anpassungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-cfa9ab4dd2ee16f0@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Harmonisation of EO benefits for parents
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-eo-angleichung@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Loss of earnings (EO) benefits for parents to be aligned from 1 Jul
+ y 2027
+DESCRIPTION:Parliament has adopted a revision of the Loss of Earnings Compe
+ nsation Act that harmonises benefits for the various groups of beneficiari
+ es. Mothers\, fathers\, the mother's wife\, adoptive parents and parents o
+ f children with serious health impairments will now also receive ancillary
+  EO benefits such as child and business allowances\, which until now were 
+ only paid to people doing military or civilian service.\n\nhttps://hr-rada
+ r.ch/artikel/eo-angleichung.html
+URL:https://hr-radar.ch/artikel/eo-angleichung.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-806efdb49979fe63@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Sickness benefit: companies that were already uninsured on 1.1.2027
+  can apply for an allocation
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-29f3a0ba8441d169@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Short-time work: temporary 18-month maximum period ends\; the Feder
+ al Council will decide on the follow-up rules in spring 2027
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-eu-ki-verordnung-schweizer-firmen-hr-recruiting-2027@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:EU AI Act: what Swiss companies and HR should clarify by December 2
+ 027
+DESCRIPTION:The EU has postponed the rules for high-risk AI\; for AI in rec
+ ruiting and personnel management they now apply from 2 December 2027. When
+  the regulation affects Swiss companies\, which obligations already apply 
+ today and how employers can protect themselves under Swiss law.\n\nhttps:/
+ /hr-radar.ch/artikel/eu-ki-verordnung-schweizer-firmen-hr-recruiting-2027.
+ html
+URL:https://hr-radar.ch/artikel/eu-ki-verordnung-schweizer-firmen-hr-recrui
+ ting-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-d33063d093181043@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:City of Zurich: end of the transition period for implementing the m
+ inimum wage
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-ebcbd249faff7960@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Crypto assets (CARF): self-certifications of existing customers mus
+ t be on file\; registration with the FTA for providers subject to reportin
+ g in 2027
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-e801ada6c155fa7b@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:City of St. Gallen: employer's share of the non-occupational accide
+ nt premium is dropped\, full continued pay now six instead of twelve month
+ s
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-8ec8d913b648a065@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20280630
+DTEND;VALUE=DATE:20280701
+SUMMARY:Crypto assets (CARF): providers' first report to the FTA for 2027
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-5f95021f205cc33b@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20281001
+DTEND;VALUE=DATE:20281002
+SUMMARY:Transparency register: deadline where all beneficial owners are ent
+ ered in the commercial register
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-04cf76c4bee37daf@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20281231
+DTEND;VALUE=DATE:20290101
+SUMMARY:MRA Switzerland-EU: temporary update of the machinery chapter expir
+ es (reassessment with the Switzerland-EU package)
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-7793df33056ea165@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:Delivery at weekends: throughout federal law\, deadlines only start
+  on the next working day
+DESCRIPTION:https://hr-radar.ch/aenderungen.html
+URL:https://hr-radar.ch/aenderungen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-fristenlauf-wochenendzustellung-2029@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:Post in the letterbox on Saturday: from 2029\, deadlines will only 
+ start on Monday
+DESCRIPTION:The Federal Council is bringing the new delivery rule into forc
+ e for all federal law on 1 January 2029. If you receive or send rulings\, 
+ judgments or notices of termination by A-Post Plus\, you should adjust how
+  you calculate deadlines.\n\nhttps://hr-radar.ch/artikel/fristenlauf-woche
+ nendzustellung-2029.html
+URL:https://hr-radar.ch/artikel/fristenlauf-wochenendzustellung-2029.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a-fairness-nein-individualbesteuerung-2032-hr@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20320101
+DTEND;VALUE=DATE:20320102
+SUMMARY:No to the fairness initiative: individual taxation is coming in 203
+ 2\, and HR should already have it on its radar
+DESCRIPTION:With the clear no to the Centre party's initiative\, the switch
+  in the taxation of married couples is final. For employers\, this is abou
+ t more than tax: it concerns workloads\, skilled workers and withholding t
+ ax.\n\nhttps://hr-radar.ch/artikel/fairness-nein-individualbesteuerung-203
+ 2-hr.html
+URL:https://hr-radar.ch/artikel/fairness-nein-individualbesteuerung-2032-hr
+ .html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -338,7 +338,7 @@ def fix_paths(content, site_url):
     # absolute Adressen von Seiten (nicht von Dateien in assets/) auf /<sprache>/ umbiegen
     su = re.escape(site_url)
     others = "|".join(l + "/" for l in LANGS if l != "de")
-    content = re.sub(su + r'(?!' + others + r'|assets/|apple-touch|favicon|llms\.txt|robots\.txt|[0-9a-f]{32}\.txt|termine\.ics|[\w\-/]+\.csv)([\w\-./#?=&%]*)',
+    content = re.sub(su + r'(?!' + others + r'|assets/|apple-touch|favicon|llms\.txt|robots\.txt|[0-9a-f]{32}\.txt|[\w\-/]+\.csv)([\w\-./#?=&%]*)',
                      lambda m: site_url + PREFIX + m.group(1), content)
     content = content.replace('<html lang="de-CH">', f'<html lang="{HREFLANG[LANG]}">').replace('content="de_CH"', f'content="{OG_LOCALE[LANG]}"')
     content = content.replace('"inLanguage": "de-CH"', f'"inLanguage": "{HREFLANG[LANG]}"')
