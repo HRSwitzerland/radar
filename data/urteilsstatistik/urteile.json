@@ -2332,11 +2332,7 @@
 "kosten": 2000,
 "verfahren": false,
 "laenge": 20224,
-"entsch": {
-"art": "337c",
-"mt": 2.8,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -2730,11 +2726,7 @@
 "kosten": null,
 "verfahren": false,
 "laenge": 12957,
-"entsch": {
-"art": "337c",
-"mt": 1.5,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -3913,13 +3905,14 @@
 "quelle": "auto"
 },
 "merkmale": {
-"alter": 17,
+"alter": null,
 "jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit",
 "mitverschulden",
 "anhoerung"
-]
+],
+"dienstjahre": 5
 }
 },
 {
@@ -4199,7 +4192,11 @@
 "kosten": 5000,
 "verfahren": false,
 "laenge": 20614,
-"entsch": null,
+"entsch": {
+"art": "336a",
+"mt": 2.5,
+"quelle": "chf-hand"
+},
 "merkmale": {
 "lohn": 4500,
 "jahr_kuendigung": null,
@@ -6453,7 +6450,8 @@
 "persoenlichkeit",
 "mitverschulden",
 "anhoerung"
-]
+],
+"alter": 46
 }
 },
 {
@@ -7985,11 +7983,7 @@
 "kosten": 2000,
 "verfahren": false,
 "laenge": 31118,
-"entsch": {
-"art": "337c",
-"mt": 3,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -8828,11 +8822,7 @@
 "kosten": 2000,
 "verfahren": false,
 "laenge": 15245,
-"entsch": {
-"art": "336a",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 6466,
 "jahr_kuendigung": null,
@@ -9104,7 +9094,8 @@
 "krankheit",
 "persoenlichkeit",
 "mitverschulden"
-]
+],
+"dienstjahre": 7
 }
 },
 {
@@ -10368,7 +10359,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 0.5,
 "jahr_kuendigung": 2005,
 "faktoren": []
 }
@@ -10675,11 +10666,7 @@
 "kosten": null,
 "verfahren": false,
 "laenge": 15265,
-"entsch": {
-"art": "336a",
-"mt": 4,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -10738,11 +10725,7 @@
 "kosten": 2000,
 "verfahren": false,
 "laenge": 25544,
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -10843,7 +10826,11 @@
 "kosten": null,
 "verfahren": false,
 "laenge": 23454,
-"entsch": null,
+"entsch": {
+"art": "337c",
+"mt": 2.5,
+"quelle": "chf-hand"
+},
 "merkmale": {
 "lohn": 6000,
 "jahr_kuendigung": null,
@@ -11334,7 +11321,8 @@
 },
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 15
 }
 },
 {
@@ -11982,11 +11970,7 @@
 "kosten": 6000,
 "verfahren": false,
 "laenge": 15774,
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -12012,11 +11996,7 @@
 "kosten": 6000,
 "verfahren": false,
 "laenge": 27318,
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -15934,11 +15914,7 @@
 "kosten": 2000,
 "verfahren": false,
 "laenge": 35885,
-"entsch": {
-"art": "336a",
-"mt": 4,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -16933,11 +16909,7 @@
 "kosten": 8500,
 "verfahren": false,
 "laenge": 26244,
-"entsch": {
-"art": "337c",
-"mt": 4,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -16968,11 +16940,7 @@
 "kosten": 6500,
 "verfahren": false,
 "laenge": 26223,
-"entsch": {
-"art": "337c",
-"mt": 4,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -17211,13 +17179,14 @@
 "quelle": "auto"
 },
 "merkmale": {
-"alter": 33,
+"alter": 54,
 "jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
 "persoenlichkeit"
-]
+],
+"dienstjahre": 34
 }
 },
 {
@@ -17449,11 +17418,7 @@
 "kosten": 3500,
 "verfahren": false,
 "laenge": 21265,
-"entsch": {
-"art": "337c",
-"mt": 4,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -21008,7 +20973,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"alter": 30,
+"alter": null,
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
@@ -21042,9 +21007,10 @@
 "quelle": "auto"
 },
 "merkmale": {
-"alter": 30,
+"alter": null,
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 1
 }
 },
 {
@@ -21074,9 +21040,10 @@
 "quelle": "auto"
 },
 "merkmale": {
-"alter": 30,
+"alter": null,
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 12
 }
 },
 {
@@ -21106,9 +21073,10 @@
 "quelle": "auto"
 },
 "merkmale": {
-"alter": 30,
+"alter": null,
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 20
 }
 },
 {
@@ -21130,11 +21098,7 @@
 "kosten": 7000,
 "verfahren": false,
 "laenge": 26927,
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 1.0,
 "jahr_kuendigung": 2007,
@@ -21819,11 +21783,7 @@
 "kosten": 6000,
 "verfahren": false,
 "laenge": 24583,
-"entsch": {
-"art": "337c",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -21850,11 +21810,7 @@
 "kosten": 6000,
 "verfahren": false,
 "laenge": 27443,
-"entsch": {
-"art": "337c",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -23513,11 +23469,7 @@
 "kosten": 4000,
 "verfahren": false,
 "laenge": 31548,
-"entsch": {
-"art": "337c",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -24706,7 +24658,8 @@
 "merkmale": {
 "lohn": 5500,
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 12
 }
 },
 {
@@ -25653,7 +25606,8 @@
 "merkmale": {
 "alter": 64,
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 13
 }
 },
 {
@@ -26472,7 +26426,8 @@
 "faktoren": [
 "mitverschulden",
 "anhoerung"
-]
+],
+"dienstjahre": 0.5
 }
 },
 {
@@ -27586,7 +27541,8 @@
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
-]
+],
+"dienstjahre": 12
 }
 },
 {
@@ -28097,11 +28053,7 @@
 "kosten": 2500,
 "verfahren": false,
 "laenge": 28184,
-"entsch": {
-"art": "337c",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "alter": 61,
 "lohn": 5000,
@@ -28591,7 +28543,9 @@
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
-]
+],
+"dienstjahre": 11,
+"alter": 59
 }
 },
 {
@@ -31034,7 +30988,11 @@
 "kosten": 600,
 "verfahren": false,
 "laenge": 28590,
-"entsch": null,
+"entsch": {
+"art": "336a",
+"mt": 4.5,
+"quelle": "chf-hand"
+},
 "merkmale": {
 "dienstjahre": 19.0,
 "lohn": 7032,
@@ -31118,8 +31076,8 @@
 "quelle": "manuell"
 },
 "merkmale": {
-"dienstjahre": 2.0,
-"alter": 50,
+"dienstjahre": 2.5,
+"alter": 45,
 "lohn": 5300,
 "jahr_kuendigung": 2012,
 "faktoren": [
@@ -33849,7 +33807,8 @@
 "faktoren": [
 "krankheit",
 "mitverschulden"
-]
+],
+"dienstjahre": 5
 }
 },
 {
@@ -33879,7 +33838,9 @@
 "merkmale": {
 "lohn": 10650,
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 4,
+"alter": 65
 }
 },
 {
@@ -35491,7 +35452,8 @@
 "persoenlichkeit",
 "mitverschulden",
 "verdacht"
-]
+],
+"dienstjahre": 7
 }
 },
 {
@@ -36514,7 +36476,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "rache"
-]
+],
+"alter": 57
 }
 },
 {
@@ -38476,7 +38439,8 @@
 "merkmale": {
 "lohn": 2000,
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 1.5
 }
 },
 {
@@ -38936,7 +38900,11 @@
 "kosten": 2000,
 "verfahren": false,
 "laenge": 25894,
-"entsch": null,
+"entsch": {
+"art": "337c",
+"mt": 1,
+"quelle": "chf-hand"
+},
 "merkmale": {
 "lohn": 6913,
 "jahr_kuendigung": null,
@@ -39648,7 +39616,11 @@
 "kosten": 2000,
 "verfahren": false,
 "laenge": 34142,
-"entsch": null,
+"entsch": {
+"art": "336a",
+"mt": 2,
+"quelle": "chf-hand"
+},
 "merkmale": {
 "dienstjahre": 1.0,
 "lohn": 4200,
@@ -41404,14 +41376,15 @@
 "quelle": "manuell"
 },
 "merkmale": {
-"alter": 25,
+"alter": null,
 "lohn": 6255,
 "jahr_kuendigung": null,
 "faktoren": [
 "rache",
 "krankheit",
 "persoenlichkeit"
-]
+],
+"dienstjahre": 26
 }
 },
 {
@@ -42642,7 +42615,8 @@
 "persoenlichkeit",
 "mitverschulden",
 "anhoerung"
-]
+],
+"dienstjahre": 1
 }
 },
 {
@@ -44455,7 +44429,8 @@
 "faktoren": [
 "krankheit",
 "mitverschulden"
-]
+],
+"alter": 43
 }
 },
 {
@@ -45022,7 +44997,8 @@
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
-]
+],
+"dienstjahre": 19
 }
 },
 {
@@ -45238,7 +45214,8 @@
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
-]
+],
+"alter": 43
 }
 },
 {
@@ -48200,7 +48177,7 @@
 },
 "merkmale": {
 "dienstjahre": 3.0,
-"alter": 59,
+"alter": 62,
 "jahr_kuendigung": 2017,
 "faktoren": []
 }
@@ -49296,7 +49273,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"alter": 64,
+"alter": 62,
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
@@ -49424,7 +49401,11 @@
 "kosten": 4500,
 "verfahren": false,
 "laenge": 24215,
-"entsch": null,
+"entsch": {
+"art": "337c",
+"mt": 4.5,
+"quelle": "chf-hand"
+},
 "merkmale": {
 "lohn": 9000,
 "jahr_kuendigung": null,
@@ -51751,7 +51732,9 @@
 "faktoren": [
 "krankheit",
 "anhoerung"
-]
+],
+"dienstjahre": 1.5,
+"alter": 29
 }
 },
 {
@@ -52019,7 +52002,8 @@
 "persoenlichkeit",
 "mitverschulden",
 "verdacht"
-]
+],
+"dienstjahre": 1.5
 }
 },
 {

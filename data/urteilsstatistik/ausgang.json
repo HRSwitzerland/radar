@@ -656,7 +656,7 @@
 "date": "2006-04-12",
 "src": "bger",
 "art": "336a",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "4C-390/2005",
@@ -880,7 +880,7 @@
 "date": "2007-03-09",
 "src": "bger",
 "art": "337c",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "4C-23/2007",
@@ -894,7 +894,7 @@
 "date": "2007-03-16",
 "src": "bger",
 "art": "337c",
-"ausgang": "nichts"
+"ausgang": "ja"
 },
 {
 "ref": "4A_20/2007",
@@ -953,18 +953,11 @@
 "ausgang": "nichts"
 },
 {
-"ref": "4A_66/2007",
-"date": "2007-07-13",
-"src": "bger",
-"art": "337c",
-"ausgang": "ja"
-},
-{
 "ref": "4C-100/2006",
 "date": "2007-07-13",
 "src": "bger",
 "art": "337c",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "4A_170/2007",
@@ -1237,7 +1230,7 @@
 "date": "2009-04-22",
 "src": "bger",
 "art": "337c",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "4A_592/2008",
@@ -1251,7 +1244,7 @@
 "date": "2009-04-22",
 "src": "bger",
 "art": "337c",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "4A_107/2009",
@@ -1538,7 +1531,7 @@
 "date": "2010-10-11",
 "src": "bger",
 "art": "337c",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "4A_395/2010",
@@ -1592,20 +1585,6 @@
 {
 "ref": "4A_511/2010",
 "date": "2010-12-22",
-"src": "bger",
-"art": "337c",
-"ausgang": "ja"
-},
-{
-"ref": "4A_608/2010",
-"date": "2011-01-10",
-"src": "bger",
-"art": "337c",
-"ausgang": "ja"
-},
-{
-"ref": "4A_474/2010",
-"date": "2011-01-12",
 "src": "bger",
 "art": "337c",
 "ausgang": "ja"
@@ -2049,7 +2028,7 @@
 "date": "2016-01-28",
 "src": "bger",
 "art": "336a",
-"ausgang": "nichts"
+"ausgang": "ja"
 },
 {
 "ref": "4A_485/2015",
@@ -2574,7 +2553,7 @@
 "date": "2019-09-02",
 "src": "bger",
 "art": "337c",
-"ausgang": "nichts"
+"ausgang": "ja"
 },
 {
 "ref": "4A_293/2019",
@@ -2589,6 +2568,13 @@
 "src": "bger",
 "art": "336a",
 "ausgang": "nichts"
+},
+{
+"ref": "4A_395/2018",
+"date": "2019-12-10",
+"src": "bger",
+"art": "336a",
+"ausgang": "ja"
 },
 {
 "ref": "4A_249/2019",
@@ -3232,7 +3218,7 @@
 "date": "2024-10-30",
 "src": "bger",
 "art": "337c",
-"ausgang": "nichts"
+"ausgang": "ja"
 },
 {
 "ref": "4A_234/2024",
@@ -3438,6 +3424,13 @@
 "ausgang": "ja"
 },
 {
+"ref": "12.1996.159",
+"date": "1996-11-18",
+"src": "kant",
+"art": "336a",
+"ausgang": "ja"
+},
+{
 "ref": "CCC.1997.7260",
 "date": "1997-05-12",
 "src": "kant",
@@ -3508,13 +3501,6 @@
 "ausgang": "ja"
 },
 {
-"ref": "12.1997.151",
-"date": "1997-10-30",
-"src": "kant",
-"art": "336a",
-"ausgang": "ja"
-},
-{
 "ref": "12.1997.256",
 "date": "1998-01-14",
 "src": "kant",
@@ -3548,13 +3534,6 @@
 "src": "kant",
 "art": "336a",
 "ausgang": "nichts"
-},
-{
-"ref": "12.1998.12",
-"date": "1998-09-16",
-"src": "kant",
-"art": "336a",
-"ausgang": "ja"
 },
 {
 "ref": "12.1998.102",
@@ -3655,13 +3634,6 @@
 "ausgang": "ja"
 },
 {
-"ref": "12.1998.130",
-"date": "1999-03-12",
-"src": "kant",
-"art": "336a",
-"ausgang": "ja"
-},
-{
 "ref": "12.1999.2",
 "date": "1999-04-01",
 "src": "kant",
@@ -3680,13 +3652,6 @@
 "date": "1999-05-27",
 "src": "kant",
 "art": "337c",
-"ausgang": "ja"
-},
-{
-"ref": "12.1999.226",
-"date": "2000-02-02",
-"src": "kant",
-"art": "336a",
 "ausgang": "ja"
 },
 {
@@ -3788,27 +3753,6 @@
 "ausgang": "ja"
 },
 {
-"ref": "12.2002.72",
-"date": "2002-07-19",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
-},
-{
-"ref": "C/10742/2001",
-"date": "2002-08-14",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
-},
-{
-"ref": "12.2002.69",
-"date": "2002-10-16",
-"src": "kant",
-"art": "336a",
-"ausgang": "ja"
-},
-{
 "ref": "C/9028/2001",
 "date": "2002-10-25",
 "src": "kant",
@@ -3821,13 +3765,6 @@
 "src": "kant",
 "art": "336a",
 "ausgang": "nichts"
-},
-{
-"ref": "12.2002.92",
-"date": "2002-10-30",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
 },
 {
 "ref": "12.2002.95",
@@ -4033,13 +3970,6 @@
 "ausgang": "ja"
 },
 {
-"ref": "C/3904/2002",
-"date": "2004-10-13",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
-},
-{
 "ref": "ZF 2004 59",
 "date": "2004-10-25",
 "src": "kant",
@@ -4191,13 +4121,6 @@
 "date": "2005-11-15",
 "src": "kant",
 "art": "337c",
-"ausgang": "ja"
-},
-{
-"ref": "C/25448/2003",
-"date": "2005-11-30",
-"src": "kant",
-"art": "336a",
 "ausgang": "ja"
 },
 {
@@ -4355,13 +4278,6 @@
 "ausgang": "nichts"
 },
 {
-"ref": "12.2006.1",
-"date": "2007-01-16",
-"src": "kant",
-"art": "336a",
-"ausgang": "ja"
-},
-{
 "ref": "12.2006.26",
 "date": "2007-01-30",
 "src": "kant",
@@ -4413,13 +4329,6 @@
 {
 "ref": "12.2006.143",
 "date": "2007-03-12",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
-},
-{
-"ref": "AN070039-L",
-"date": "2007-03-13",
 "src": "kant",
 "art": "337c",
 "ausgang": "ja"
@@ -4576,7 +4485,7 @@
 "date": "2008-02-11",
 "src": "kant",
 "art": "336a",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "C/6489/2006",
@@ -4712,13 +4621,6 @@
 "ausgang": "ja"
 },
 {
-"ref": "C/12360/2006",
-"date": "2008-09-25",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
-},
-{
 "ref": "12.2008.45",
 "date": "2008-10-17",
 "src": "kant",
@@ -4775,13 +4677,6 @@
 "ausgang": "ja"
 },
 {
-"ref": "C/6913/2007",
-"date": "2008-12-19",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
-},
-{
 "ref": "CCC.2008.66",
 "date": "2009-02-02",
 "src": "kant",
@@ -4800,7 +4695,7 @@
 "date": "2009-02-16",
 "src": "kant",
 "art": "336a",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "C/13457/2007",
@@ -5115,13 +5010,6 @@
 "date": "2010-05-18",
 "src": "kant",
 "art": "337c",
-"ausgang": "ja"
-},
-{
-"ref": "C/27348/2008",
-"date": "2010-05-26",
-"src": "kant",
-"art": "336a",
 "ausgang": "ja"
 },
 {
@@ -5846,13 +5734,6 @@
 "ausgang": "ja"
 },
 {
-"ref": "C/9327/2011",
-"date": "2014-05-23",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
-},
-{
 "ref": "2014_OG Z 12 16 und 12 17",
 "date": "2014-05-28",
 "src": "kant",
@@ -5923,13 +5804,6 @@
 "ausgang": "nichts"
 },
 {
-"ref": "LA130026",
-"date": "2014-10-13",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
-},
-{
 "ref": "C/24374/2012",
 "date": "2014-10-14",
 "src": "kant",
@@ -5949,13 +5823,6 @@
 "src": "kant",
 "art": "336a",
 "ausgang": "nichts"
-},
-{
-"ref": "C/28483/2011",
-"date": "2014-11-18",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
 },
 {
 "ref": "AH140052",
@@ -6046,7 +5913,7 @@
 "date": "2015-04-01",
 "src": "kant",
 "art": "337c",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "LA140035",
@@ -6280,6 +6147,13 @@
 "ausgang": "nichts"
 },
 {
+"ref": "C/21006/2013",
+"date": "2016-03-02",
+"src": "kant",
+"art": "337c",
+"ausgang": "ja"
+},
+{
 "ref": "C/26622/2013",
 "date": "2016-03-18",
 "src": "kant",
@@ -6291,7 +6165,7 @@
 "date": "2016-04-12",
 "src": "kant",
 "art": "337c",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "LA160010",
@@ -6340,7 +6214,7 @@
 "date": "2016-06-17",
 "src": "kant",
 "art": "337c",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "CACI 20 juin 2016/362",
@@ -6487,7 +6361,7 @@
 "date": "2017-02-27",
 "src": "kant",
 "art": "337c",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "LA160025",
@@ -6564,7 +6438,7 @@
 "date": "2017-06-21",
 "src": "kant",
 "art": "336a",
-"ausgang": "nichts"
+"ausgang": "ja"
 },
 {
 "ref": "12.2015.218",
@@ -6868,13 +6742,6 @@
 "ausgang": "ja"
 },
 {
-"ref": "CACIV.2018.10",
-"date": "2018-07-06",
-"src": "kant",
-"art": "336a",
-"ausgang": "ja"
-},
-{
 "ref": "CACI 10 août 2018/457",
 "date": "2018-08-10",
 "src": "kant",
@@ -6921,7 +6788,7 @@
 "date": "2018-10-01",
 "src": "kant",
 "art": "336a",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "CACI 15 octobre 2018/574",
@@ -6956,7 +6823,7 @@
 "date": "2018-11-12",
 "src": "kant",
 "art": "336a",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "C/4542/2017",
@@ -7162,13 +7029,6 @@
 "ausgang": "ja"
 },
 {
-"ref": "12.2018.33",
-"date": "2019-06-28",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
-},
-{
 "ref": "CACI 16 juillet 2019/432",
 "date": "2019-07-16",
 "src": "kant",
@@ -7323,13 +7183,6 @@
 "ausgang": "nichts"
 },
 {
-"ref": "C/6597/2017",
-"date": "2020-02-27",
-"src": "kant",
-"art": "336a",
-"ausgang": "ja"
-},
-{
 "ref": "C/17836/2018",
 "date": "2020-03-04",
 "src": "kant",
@@ -7414,13 +7267,6 @@
 "ausgang": "nichts"
 },
 {
-"ref": "CCIV 23 juin 2020/15/2020",
-"date": "2020-06-23",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
-},
-{
 "ref": "C/30442/2018",
 "date": "2020-07-03",
 "src": "kant",
@@ -7440,13 +7286,6 @@
 "src": "kant",
 "art": "336a",
 "ausgang": "nichts"
-},
-{
-"ref": "12.2019.185",
-"date": "2020-09-02",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
 },
 {
 "ref": "ZK2 2019 42",
@@ -7944,20 +7783,6 @@
 "src": "kant",
 "art": "336a",
 "ausgang": "nichts"
-},
-{
-"ref": "CACIV.2022.16",
-"date": "2022-04-21",
-"src": "kant",
-"art": "336a",
-"ausgang": "ja"
-},
-{
-"ref": "C/24013/2017",
-"date": "2022-04-26",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
 },
 {
 "ref": "C/16825/2019",
@@ -8468,14 +8293,14 @@
 "date": "2023-07-03",
 "src": "kant",
 "art": "336a",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "C/27826/2019",
 "date": "2023-07-04",
 "src": "kant",
 "art": "336a",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "Z1 2022 25",
@@ -8487,13 +8312,6 @@
 {
 "ref": "12.2023.67",
 "date": "2023-07-19",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
-},
-{
-"ref": "LA220010",
-"date": "2023-08-04",
 "src": "kant",
 "art": "337c",
 "ausgang": "ja"
@@ -8671,7 +8489,7 @@
 "date": "2024-01-15",
 "src": "kant",
 "art": "336a",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "C/4853/2020",
@@ -8954,13 +8772,6 @@
 "ausgang": "nichts"
 },
 {
-"ref": "C/26882/2018",
-"date": "2025-01-13",
-"src": "kant",
-"art": "336a",
-"ausgang": "ja"
-},
-{
 "ref": "C/14570/2022",
 "date": "2025-01-22",
 "src": "kant",
@@ -8989,13 +8800,6 @@
 "ausgang": "nichts"
 },
 {
-"ref": "CACI 24 février 2025/105",
-"date": "2025-02-24",
-"src": "kant",
-"art": "336a",
-"ausgang": "ja"
-},
-{
 "ref": "CC 2025 6",
 "date": "2025-03-05",
 "src": "kant",
@@ -9021,7 +8825,7 @@
 "date": "2025-04-28",
 "src": "kant",
 "art": "336a",
-"ausgang": "ja"
+"ausgang": "nichts"
 },
 {
 "ref": "AH240127",
@@ -9413,6 +9217,13 @@
 "date": "2026-06-11",
 "src": "kant",
 "art": "337c",
+"ausgang": "nichts"
+},
+{
+"ref": "102 2026 22",
+"date": "2026-06-17",
+"src": "kant",
+"art": "336a",
 "ausgang": "ja"
 },
 {
@@ -9456,13 +9267,6 @@
 "src": "kant",
 "art": "336a",
 "ausgang": "nichts"
-},
-{
-"ref": "CACI 2 septembre 2026/583",
-"date": "2026-09-02",
-"src": "kant",
-"art": "337c",
-"ausgang": "ja"
 },
 {
 "ref": "C/216/2023",
