@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       teil:
-        description: "bger, kantone, kantone_voll oder kantone_uebersicht (Zeitplan: beides)"
+        description: "bger, kantone, kantone_voll, kantone_uebersicht, ocl (opencaselaw) oder ocl_probe (Zeitplan: alles)"
         default: "bger"
   schedule:
     - cron: "37 3 3 * *"
@@ -33,11 +33,14 @@ jobs:
         env:
           TEIL: ${{ github.event.inputs.teil || 'alles' }}
         run: |
-          if [ "$TEIL" = "bger" ]; then python scripts/urteilsstatistik_holen.py;
+          pip install -q pyarrow
+          if [ "$TEIL" = "ocl_probe" ]; then MODUS=probe python scripts/urteilsstatistik_opencaselaw.py; exit 0;
+          elif [ "$TEIL" = "ocl" ]; then MODUS=holen python scripts/urteilsstatistik_opencaselaw.py;
+          elif [ "$TEIL" = "bger" ]; then python scripts/urteilsstatistik_holen.py;
           elif [ "$TEIL" = "kantone_uebersicht" ]; then NUR_UEBERSICHT=1 python scripts/urteilsstatistik_kantone.py;
           elif [ "$TEIL" = "kantone_voll" ]; then VOLL_AUS_BESTAND=1 python scripts/urteilsstatistik_kantone.py;
           elif [ "$TEIL" = "kantone" ]; then python scripts/urteilsstatistik_kantone.py;
-          else python scripts/urteilsstatistik_holen.py && python scripts/urteilsstatistik_kantone.py; fi
+          else python scripts/urteilsstatistik_holen.py && python scripts/urteilsstatistik_kantone.py && MODUS=holen python scripts/urteilsstatistik_opencaselaw.py; fi
       - name: Auswerten
         run: |
           python scripts/urteilsstatistik_auswerten.py
