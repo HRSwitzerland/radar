@@ -106,7 +106,10 @@ def bestand():
             if re.match(r"C/\d+/\d{4}$", d.get("ref") or ""):
                 rohrefs.add(d["ref"])
             kt = (d.get("hierarchy") or d.get("id") or "")[:2]
-            idx.setdefault((kt, (d.get("date") or "")[:10]), []).append(set(ZAHL.findall(d.get("text") or "")))
+            z = set(ZAHL.findall(d.get("text") or ""))
+            idx.setdefault((kt, (d.get("date") or "")[:10]), []).append(z)
+            if len(z) >= 3:
+                idx.setdefault((kt, "*"), []).append(z)
     return refs, idx, rohrefs
 
 
@@ -115,10 +118,13 @@ def doppelt(t, kt, datum, idx, rohrefs):
     for m in re.finditer(r"C/\d+/\d{4}", kopf):
         if m.group(0) in rohrefs:
             return True
+    z = set(ZAHL.findall(t))
+    # opencaselaw führt bei VD teils ein anderes Datum: dann über viele gemeinsame Frankenbeträge im ganzen Kanton
+    if len(z) >= 3 and any(len(z & k) >= 4 and len(z & k) >= 0.5 * min(len(z), len(k)) for k in idx.get((kt, "*"), [])):
+        return True
     kand = idx.get((kt, datum), [])
     if not kand:
         return False
-    z = set(ZAHL.findall(t))
     return any(len(z & k) >= 2 for k in kand) or (len(kand) == 1 and not z)
 
 

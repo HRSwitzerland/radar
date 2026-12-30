@@ -604,5 +604,140 @@
    "mt": 6,
    "quelle": "chf-hand"
   }
+ },
+ "GE_CJ_003_C-5095-2005_2006-07-18": {
+  "merkmale_patch": {
+   "alter": 57
+  }
+ },
+ "GE_CJ_003_C-27273-2004_2008-11-10": {
+  "entsch": null
+ },
+ "VD_TC_002_59983f90-4ff5-4b97-be51-3edf15a4ff0a": {
+  "merkmale_patch": {
+   "dienstjahre": 5
+  }
+ },
+ "VD_TC_002_d03af932-f119-4dfe-85db-1b43f6af509c": {
+  "merkmale_patch": {
+   "dienstjahre": 2.5
+  }
+ },
+ "NE_TC_002_CACIV-2015-81_2016-02-05": {
+  "merkmale_patch": {
+   "dienstjahre": 12,
+   "alter": 34
+  }
+ },
+ "GE_CJ_003_C-11532-2013_2016-11-08": {
+  "merkmale_patch": {
+   "dienstjahre": 5
+  }
+ },
+ "FR_TC_001_102-2017-361_2018-05-18": {
+  "merkmale_patch": {
+   "dienstjahre": 16,
+   "alter": 37
+  }
+ },
+ "GE_CJ_003_C-18145-2015_2020-07-29": {
+  "merkmale_patch": {
+   "dienstjahre": 1,
+   "alter": 56
+  }
+ },
+ "AG_OG_001_ZOR-2022-31_2023-02-14": {
+  "merkmale_patch": {
+   "dienstjahre": 5
+  }
+ },
+ "ocl:ar_gerichte_KG_ARGVP_2005_3463": {
+  "entsch": null
+ },
+ "ocl:ge_gerichte_CAPH_189_2006": {
+  "merkmale_patch": {
+   "dienstjahre": 2
+  }
+ },
+ "ocl:ge_gerichte_CAPH_53_2006": {
+  "entsch": null
+ },
+ "ocl:ge_gerichte_CAPH_16_2005": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2023.139": {
+  "entsch": null,
+  "merkmale_patch": {
+   "alter": 63
+  }
+ },
+ "ocl:ti_gerichte_12.1999.149": {
+  "entsch": null
+ },
+ "ocl:ur_gerichte_00_01_05": {
+  "entsch": null
+ },
+ "ocl:vd_gerichte_P322.052811": {
+  "entsch": null
+ },
+ "ocl:vd_gerichte_PT19.003058": {
+  "entsch": null
+ },
+ "ocl:vd_gerichte_P319.021246": {
+  "entsch": null
+ },
+ "ocl:vd_gerichte_TL15.007574": {
+  "entsch": null
+ },
+ "ocl:vd_gerichte_P314.049503": {
+  "entsch": null
+ },
+ "ocl:vd_gerichte_CM09.035358": {
+  "entsch": null
+ },
+ "ocl:zh_obergericht_LA110020": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2003.18": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2003.19": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2003.20": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2003.21": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2003.22": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2003.23": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2003.24": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2003.25": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2003.26": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2003.27": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2003.28": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2003.30": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2003.31": {
+  "entsch": null
+ },
+ "ocl:ti_gerichte_12.2003.32": {
+  "entsch": null
  }
 }

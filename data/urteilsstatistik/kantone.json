@@ -20238,7 +20238,8 @@
 "mitverschulden",
 "verdacht",
 "anhoerung"
-]
+],
+"alter": 57
 },
 "laenge": 49910,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-5095-2005_2006-07-18.pdf"
@@ -28313,11 +28314,7 @@
 ],
 "bger": "4A_590/2008",
 "bger_status": "bestaetigt",
-"entsch": {
-"art": "337c",
-"mt": 4,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -48246,7 +48243,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 5.0,
+"dienstjahre": 5,
 "lohn": 4600,
 "jahr_kuendigung": 2011,
 "faktoren": [
@@ -53701,7 +53698,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 2.5,
 "alter": 50,
 "lohn": 5300,
 "jahr_kuendigung": 2012,
@@ -57555,7 +57552,9 @@
 "krankheit",
 "mitverschulden",
 "anhoerung"
-]
+],
+"dienstjahre": 12,
+"alter": 34
 },
 "laenge": 22524,
 "url": "https://entscheidsuche.ch/docs/NE_Omni/NE_TC_002_CACIV-2015-81_2016-02-05.html"
@@ -60997,7 +60996,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
-]
+],
+"dienstjahre": 5
 },
 "laenge": 18359,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-11532-2013_2016-11-08.pdf"
@@ -67909,7 +67909,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"alter": 16,
+"alter": 37,
 "lohn": 5639,
 "jahr_kuendigung": null,
 "faktoren": [
@@ -67918,7 +67918,8 @@
 "gewerkschaft",
 "persoenlichkeit",
 "verdacht"
-]
+],
+"dienstjahre": 16
 },
 "laenge": 70868,
 "url": "https://entscheidsuche.ch/docs/FR_Gerichte/FR_TC_001_102-2017-361_2018-05-18.pdf"
@@ -78314,8 +78315,8 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
-"alter": 57,
+"dienstjahre": 1,
+"alter": 56,
 "lohn": 6720,
 "jahr_kuendigung": 2015,
 "faktoren": [
@@ -90846,7 +90847,8 @@
 "krankheit",
 "mitverschulden",
 "verdacht"
-]
+],
+"dienstjahre": 5
 },
 "laenge": 97899,
 "url": "https://entscheidsuche.ch/docs/AG_Gerichte/AG_OG_001_ZOR-2022-31_2023-02-14.pdf"
@@ -108859,31 +108861,6 @@
 "url": "https://agve.weblaw.ch/pdf/AGVE-2009-69.pdf"
 },
 {
-"id": "ocl:ag_zivilgericht_ZSU.2023.48",
-"ref": "ZSU.2023.48",
-"date": "2023-05-01",
-"lang": "de",
-"gericht": "AG_OG",
-"kanton": "AG",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"konkurrenzverbot"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"alter": 18,
-"jahr_kuendigung": null,
-"faktoren": [
-"anhoerung"
-]
-},
-"laenge": 52594,
-"url": "https://decwork.ag.ch/api/main/v1/de/decrees_pdf/7206"
-},
-{
 "id": "ocl:ag_zivilgericht_ZSU.2022.35",
 "ref": "ZSU.2022.35",
 "date": "2022-03-28",
@@ -109310,11 +109287,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 3.0,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -110367,73 +110340,6 @@
 "url": "https://bl.swisslex.ch/api/doc/getAsset?id=072e4a9a-0ef4-43a9-9cbb-1fe5bcbb5135&lang=de&queryLang=De&source=hitlist-search&transactionId=240433794"
 },
 {
-"id": "ocl:bs_appellationsgericht_AG.2021.581",
-"ref": "BEZ.2021.22",
-"date": "2021-10-27",
-"lang": "de",
-"gericht": "BS_APG",
-"kanton": "BS",
-"ergebnis": "nicht_eingetreten",
-"berufung_von": null,
-"themen": [],
-"bger": "4A_626/2021",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 67974,
-"url": "https://rechtsprechung.gerichte.bs.ch/cgi-bin/nph-omniscgi.exe?OmnisPlatform=WINDOWS&WebServerUrl=&WebServerScript=/cgi-bin/nph-omniscgi.exe&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,7000&Parametername=WEB&Schema=BS_FI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=DE&nF30_KEY=72274&W10_KEY=3048540&nTrefferzeile=411&Template=search_result_document.html"
-},
-{
-"id": "ocl:bs_appellationsgericht_AG.2017.652",
-"ref": "ZB.2016.30",
-"date": "2016-02-02",
-"lang": "de",
-"gericht": "BS_APG",
-"kanton": "BS",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"zeugnis",
-"bonus",
-"lohnfortzahlung"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 16000,
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit"
-]
-},
-"laenge": 35937,
-"url": "https://rechtsprechung.gerichte.bs.ch/cgi-bin/nph-omniscgi.exe?OmnisPlatform=WINDOWS&WebServerUrl=&WebServerScript=/cgi-bin/nph-omniscgi.exe&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,7000&Parametername=WEB&Schema=BS_FI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=DE&nF30_KEY=58885&W10_KEY=3049147&nTrefferzeile=124&Template=search_result_document.html"
-},
-{
-"id": "ocl:bs_appellationsgericht_AG.2017.225",
-"ref": "ZB.2016.24",
-"date": "2017-03-30",
-"lang": "de",
-"gericht": "BS_APG",
-"kanton": "BS",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 34275,
-"url": "https://rechtsprechung.gerichte.bs.ch/cgi-bin/nph-omniscgi.exe?OmnisPlatform=WINDOWS&WebServerUrl=&WebServerScript=/cgi-bin/nph-omniscgi.exe&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,7000&Parametername=WEB&Schema=BS_FI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=DE&nF30_KEY=56997&W10_KEY=3049147&nTrefferzeile=234&Template=search_result_document.html"
-},
-{
 "id": "ocl:bs_appellationsgericht_AG.2014.233",
 "ref": "ZB.2013.54",
 "date": "2014-04-03",
@@ -110561,32 +110467,6 @@
 "url": "https://rechtsprechung.gerichte.bs.ch/cgi-bin/nph-omniscgi.exe?OmnisPlatform=WINDOWS&WebServerUrl=&WebServerScript=/cgi-bin/nph-omniscgi.exe&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,7000&Parametername=WEB&Schema=BS_FI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=DE&nF30_KEY=47409&W10_KEY=3858975&nTrefferzeile=230&Template=search_result_document.html"
 },
 {
-"id": "ocl:bs_appellationsgericht_AG.2026.479",
-"ref": "ZB.2026.6",
-"date": "2026-07-15",
-"lang": "de",
-"gericht": "BS_APG",
-"kanton": "BS",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"sperrfrist",
-"lohnfortzahlung"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit",
-"schwanger"
-]
-},
-"laenge": 37377,
-"url": "https://rechtsprechung.gerichte.bs.ch/cgi-bin/nph-omniscgi.exe?OmnisPlatform=WINDOWS&WebServerUrl=&WebServerScript=/cgi-bin/nph-omniscgi.exe&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,7000&Parametername=WEB&Schema=BS_FI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=DE&nF30_KEY=79905&W10_KEY=4981554&nTrefferzeile=50&Template=search_result_document.html"
-},
-{
 "id": "ocl:ge_gerichte_CAPH_189_2010",
 "ref": "CAPH/189/2010",
 "date": "2010-11-15",
@@ -110707,26 +110587,6 @@
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0002/CAPH_000245_2006_C_6812_2005.pdf"
 },
 {
-"id": "ocl:ge_gerichte_CAPH_240_2006",
-"ref": "CAPH/240/2006",
-"date": "2006-12-07",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AN",
-"themen": [],
-"bger": "4C-16/2007",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 35793,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0002/CAPH_000240_2006_C_12295_2004.pdf"
-},
-{
 "id": "ocl:ge_gerichte_CAPH_239_2006",
 "ref": "CAPH/239/2006",
 "date": "2006-12-07",
@@ -110821,55 +110681,6 @@
 },
 "laenge": 21298,
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0002/CAPH_000223_2006_C_5565_2005.pdf"
-},
-{
-"id": "ocl:ge_gerichte_CAPH_220_2006",
-"ref": "CAPH/220/2006",
-"date": "2006-11-20",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [
-"bonus"
-],
-"bger": "4C-8/2007",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 23348,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0002/CAPH_000220_2006_C_27318_2005.pdf"
-},
-{
-"id": "ocl:ge_gerichte_CAPH_221_2006",
-"ref": "CAPH/221/2006",
-"date": "2006-11-20",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "teilweise",
-"berufung_von": "AG",
-"themen": [
-"lohn"
-],
-"bger": "4C-8/2007",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"dienstjahre": 0.0,
-"lohn": 12000,
-"jahr_kuendigung": 2005,
-"faktoren": [
-"krankheit",
-"verdacht"
-]
-},
-"laenge": 44284,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0002/CAPH_000221_2006_C_20183_2005.pdf"
 },
 {
 "id": "ocl:ge_gerichte_CAPH_217_2006",
@@ -110997,31 +110808,6 @@
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0001/CAPH_000199_2006_C_27437_2004.pdf"
 },
 {
-"id": "ocl:ge_gerichte_CAPH_196_2006",
-"ref": "CAPH/196/2006",
-"date": "2006-09-20",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit",
-"verdacht"
-]
-},
-"laenge": 27318,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0001/CAPH_000196_2006_C_25756_2004.pdf"
-},
-{
 "id": "ocl:ge_gerichte_CAPH_193_2006",
 "ref": "CAPH/193/2006",
 "date": "2006-09-19",
@@ -111073,7 +110859,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 2.0,
+"dienstjahre": 2,
 "jahr_kuendigung": 2004,
 "faktoren": [
 "krankheit",
@@ -111437,33 +111223,6 @@
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0001/CAPH_000125_2006_C_17377_2005.pdf"
 },
 {
-"id": "ocl:ge_gerichte_CAPH_101_2006",
-"ref": "CAPH/101/2006",
-"date": "2006-05-29",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "teilweise",
-"berufung_von": "AG",
-"themen": [
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2002,
-"faktoren": [
-"krankheit",
-"gewerkschaft",
-"persoenlichkeit"
-]
-},
-"laenge": 60300,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0001/CAPH_000101_2006_C_10506_2004.pdf"
-},
-{
 "id": "ocl:ge_gerichte_CAPH_98_2006",
 "ref": "CAPH/98/2006",
 "date": "2006-05-23",
@@ -111515,33 +111274,6 @@
 },
 "laenge": 35772,
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0000/CAPH_000093_2006_C_23974_2004.pdf"
-},
-{
-"id": "ocl:ge_gerichte_CAPH_84_2006",
-"ref": "CAPH/84/2006",
-"date": "2006-05-10",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AN",
-"themen": [
-"fristlos",
-"gav"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 1.0,
-"jahr_kuendigung": 2004,
-"faktoren": [
-"gewerkschaft",
-"anhoerung"
-]
-},
-"laenge": 57951,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0000/CAPH_000084_2006_C_17847_2004.pdf"
 },
 {
 "id": "ocl:ge_gerichte_CAPH_74_2006",
@@ -111640,28 +111372,6 @@
 },
 "laenge": 18020,
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0000/CAPH_000065_2006_C_4776_2005.pdf"
-},
-{
-"id": "ocl:ge_gerichte_CAPH_66_2006",
-"ref": "CAPH/66/2006",
-"date": "2006-04-10",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
-},
-"laenge": 17678,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0000/CAPH_000066_2006_C_5128_2005.pdf"
 },
 {
 "id": "ocl:ge_gerichte_CAPH_67_2006",
@@ -111804,11 +111514,7 @@
 ],
 "bger": "4C-112/2006",
 "bger_status": "bestaetigt",
-"entsch": {
-"art": "336a",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 7.0,
 "jahr_kuendigung": 2005,
@@ -111913,37 +111619,6 @@
 },
 "laenge": 23850,
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0000/CAPH_000036_2006_C_22001_2003.pdf"
-},
-{
-"id": "ocl:ge_gerichte_CAPH_35_2006",
-"ref": "CAPH/35/2006",
-"date": "2006-02-14",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [
-"missbraeuchlich",
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 3.0,
-"lohn": 7500,
-"jahr_kuendigung": 2003,
-"faktoren": [
-"rache",
-"krankheit",
-"gewerkschaft",
-"persoenlichkeit",
-"verdacht"
-]
-},
-"laenge": 35376,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0000/CAPH_000035_2006_C_16117_2004.pdf"
 },
 {
 "id": "ocl:ge_gerichte_CAPH_33_2006",
@@ -112131,54 +111806,6 @@
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2006/0000/CAPH_000002_2006_C_24656_2003.pdf"
 },
 {
-"id": "ocl:ge_gerichte_CAPH_269_2005",
-"ref": "CAPH/269/2005",
-"date": "2005-12-20",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "teilweise",
-"berufung_von": "AN",
-"themen": [
-"konkurrenzverbot"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 35598,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2005/0002/CAPH_000269_2005_C_8955_2004.pdf"
-},
-{
-"id": "ocl:ge_gerichte_CAPH_267_2005",
-"ref": "CAPH/267/2005",
-"date": "2005-12-20",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2004,
-"faktoren": [
-"rache",
-"persoenlichkeit"
-]
-},
-"laenge": 30078,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2005/0002/CAPH_000267_2005_C_28224_2004.pdf"
-},
-{
 "id": "ocl:ge_gerichte_CAPH_264_2005",
 "ref": "CAPH/264/2005",
 "date": "2005-12-16",
@@ -112347,31 +111974,6 @@
 },
 "laenge": 27265,
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2005/0002/CAPH_000253_2005_C_10820_2004.pdf"
-},
-{
-"id": "ocl:ge_gerichte_CAPH_252_2005",
-"ref": "CAPH/252/2005",
-"date": "2005-11-29",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AG",
-"themen": [
-"zeugnis",
-"bonus"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 6.0,
-"lohn": 20000,
-"jahr_kuendigung": 2003,
-"faktoren": []
-},
-"laenge": 40991,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2005/0002/CAPH_000252_2005_C_10827_2004.pdf"
 },
 {
 "id": "ocl:ge_gerichte_CAPH_247_2005",
@@ -112807,28 +112409,6 @@
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2005/0001/CAPH_000167_2005_C_25405_2003.pdf"
 },
 {
-"id": "ocl:ge_gerichte_CAPH_166_2005",
-"ref": "CAPH/166/2005",
-"date": "2005-08-26",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "unklar",
-"berufung_von": "AG",
-"themen": [
-"bonus"
-],
-"bger": "4C-340/2005",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 13092,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2005/0001/CAPH_000166_2005_C_11369_2004.pdf"
-},
-{
 "id": "ocl:ge_gerichte_CAPH_163_2005",
 "ref": "CAPH/163/2005",
 "date": "2005-08-19",
@@ -113164,27 +112744,6 @@
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2005/0001/CAPH_000109_2005_C_3297_2004.pdf"
 },
 {
-"id": "ocl:ge_gerichte_CAPH_118_2005",
-"ref": "CAPH/118/2005",
-"date": "2005-05-25",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [],
-"bger": "4C-239/2005",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"lohn": 3800,
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 20019,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2005/0001/CAPH_000118_2005_C_25527_2002.pdf"
-},
-{
 "id": "ocl:ge_gerichte_CAPH_102_2005",
 "ref": "CAPH/102/2005",
 "date": "2005-05-11",
@@ -113342,29 +112901,6 @@
 },
 "laenge": 20173,
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2005/0000/CAPH_000088_2005_C_3722_2004.pdf"
-},
-{
-"id": "ocl:ge_gerichte_CAPH_86_2005",
-"ref": "CAPH/86/2005",
-"date": "2005-04-20",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AN",
-"themen": [
-"bonus"
-],
-"bger": "4C-183/2005",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"dienstjahre": 12.0,
-"jahr_kuendigung": 2003,
-"faktoren": []
-},
-"laenge": 23653,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2005/0000/CAPH_000086_2005_C_26346_2003.pdf"
 },
 {
 "id": "ocl:ge_gerichte_CAPH_84_2005",
@@ -113623,26 +113159,6 @@
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2005/0000/CAPH_000041_2005_C_19041_2003.pdf"
 },
 {
-"id": "ocl:ge_gerichte_CAPH_37_2005",
-"ref": "CAPH/37/2005",
-"date": "2005-02-16",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 42821,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2005/0000/CAPH_000037_2005_C_9087_2002.pdf"
-},
-{
 "id": "ocl:ge_gerichte_CAPH_38_2005",
 "ref": "CAPH/38/2005",
 "date": "2005-02-11",
@@ -113685,11 +113201,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 3,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 0.0,
 "jahr_kuendigung": 2002,
@@ -113809,35 +113321,6 @@
 },
 "laenge": 25460,
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2004/0001/CAPH_000190_2004_C_3984_2003.pdf"
-},
-{
-"id": "ocl:ge_gerichte_CAPH_187_2004",
-"ref": "CAPH/187/2004",
-"date": "2004-12-02",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [
-"fristlos"
-],
-"bger": null,
-"bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 2,
-"quelle": "auto"
-},
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"mitverschulden",
-"anhoerung"
-]
-},
-"laenge": 27850,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2004/0001/CAPH_000187_2004_C_30328_2002.pdf"
 },
 {
 "id": "ocl:ge_gerichte_CAPH_201_2004",
@@ -114232,27 +113715,6 @@
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2004/0001/CAPH_000130_2004_C_3059_2003.pdf"
 },
 {
-"id": "ocl:ge_gerichte_CAPH_127_2004",
-"ref": "CAPH/127/2004",
-"date": "2004-09-29",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AN",
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 2400,
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 8641,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2004/0001/CAPH_000127_2004_C_9544_2003.pdf"
-},
-{
 "id": "ocl:ge_gerichte_CAPH_163_2004",
 "ref": "CAPH/163/2004",
 "date": "2004-09-29",
@@ -114296,32 +113758,6 @@
 },
 "laenge": 78712,
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2004/0001/CAPH_000132_2004_C_16171_2000.pdf"
-},
-{
-"id": "ocl:ge_gerichte_CAPH_121_2004",
-"ref": "CAPH/121/2004",
-"date": "2004-09-07",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [
-"missbraeuchlich",
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 9000,
-"jahr_kuendigung": null,
-"faktoren": [
-"rache"
-]
-},
-"laenge": 17335,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2004/0001/CAPH_000121_2004_C_29701_2002.pdf"
 },
 {
 "id": "ocl:ge_gerichte_CAPH_107_2004",
@@ -114446,30 +113882,6 @@
 },
 "laenge": 21346,
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2004/0000/CAPH_000008_2004_C_23490_2002.pdf"
-},
-{
-"id": "ocl:ge_gerichte_CAPH_4_2004",
-"ref": "CAPH/4/2004",
-"date": "2004-01-15",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AG",
-"themen": [
-"bonus"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 4.0,
-"lohn": 5000,
-"jahr_kuendigung": 2002,
-"faktoren": []
-},
-"laenge": 13219,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2004/0000/CAPH_000004_2004_C_9092_2002.pdf"
 },
 {
 "id": "ocl:ge_gerichte_CAPH_170_2003",
@@ -114653,53 +114065,6 @@
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2003/0001/CAPH_000195_2003_C_13817_2002.pdf"
 },
 {
-"id": "ocl:ge_gerichte_CAPH_181_2003",
-"ref": "CAPH/181/2003",
-"date": "2003-09-18",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [
-"bonus"
-],
-"bger": "4C-212/2004",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"dienstjahre": 8.0,
-"jahr_kuendigung": 2000,
-"faktoren": [
-"persoenlichkeit"
-]
-},
-"laenge": 29174,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2003/0001/CAPH_000181_2003_C_5538_2002.pdf"
-},
-{
-"id": "ocl:ge_gerichte_CAPH_200_2003",
-"ref": "CAPH/200/2003",
-"date": "2003-09-15",
-"lang": "de",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AG",
-"themen": [
-"bonus"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 30426,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2003/0002/CAPH_000200_2003_C_29155_2001.pdf"
-},
-{
 "id": "ocl:ge_gerichte_CAPH_172_2003",
 "ref": "CAPH/172/2003",
 "date": "2003-09-09",
@@ -114819,33 +114184,6 @@
 },
 "laenge": 43092,
 "url": "https://justice.ge.ch/apps/decis/fr/caph/file/2003/0000/CAPH_000039_2003_C_29527_2001.pdf"
-},
-{
-"id": "ocl:ge_gerichte_CAPH_145_2002",
-"ref": "CAPH/145/2002",
-"date": "2002-10-28",
-"lang": "fr",
-"gericht": "GE_CJ",
-"kanton": "GE",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [
-"missbraeuchlich",
-"massenentlassung"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2000,
-"faktoren": [
-"gewerkschaft",
-"anhoerung"
-]
-},
-"laenge": 22606,
-"url": "https://justice.ge.ch/apps/decis/fr/caph/file/2002/0001/CAPH_000145_2002_C_8619_2001.pdf"
 },
 {
 "id": "ocl:ge_gerichte_CAPH_29_2002",
@@ -116660,105 +115998,6 @@
 "url": "https://jurisprudence.ne.ch/scripts/omnisapi.dll?OmnisPlatform=WINDOWS&WebServerUrl=&WebServerScript=/scripts/omnisapi.dll&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,7000&Parametername=NEWEB&Schema=NE_WEB&Aufruf=getMarkupDocument&cSprache=FRE&nF30_KEY=716&Template=search_result_document.html"
 },
 {
-"id": "ocl:nw_gerichte_ZA 21 2",
-"ref": "ZA 21 2",
-"date": "2021-06-24",
-"lang": "de",
-"gericht": "NW_OG",
-"kanton": "NW",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [
-"fristlos",
-"missbraeuchlich",
-"ueberstunden",
-"ferien",
-"gav"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit",
-"mitverschulden"
-]
-},
-"laenge": 95561,
-"url": "https://www.nw.ch/_rte/publikation/27956"
-},
-{
-"id": "ocl:nw_gerichte_ZA 21 5",
-"ref": "ZA 21 5",
-"date": "2021-06-24",
-"lang": "de",
-"gericht": "NW_OG",
-"kanton": "NW",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"konkurrenzverbot"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 39854,
-"url": "https://www.nw.ch/_rte/publikation/25835"
-},
-{
-"id": "ocl:nw_gerichte_BAZ 23 4",
-"ref": "BAZ 23 4",
-"date": "2023-05-11",
-"lang": "de",
-"gericht": "NW_OG",
-"kanton": "NW",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 35213,
-"url": "https://www.nw.ch/_rte/publikation/32818"
-},
-{
-"id": "ocl:nw_gerichte_ZA 24 11",
-"ref": "ZA 24 11",
-"date": "2024-12-05",
-"lang": "de",
-"gericht": "NW_OG",
-"kanton": "NW",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"missbraeuchlich",
-"zeugnis",
-"lohnfortzahlung"
-],
-"bger": "4A_88/2025",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"lohn": 6666,
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit",
-"persoenlichkeit"
-]
-},
-"laenge": 39695,
-"url": "https://www.nw.ch/_rte/publikation/37840"
-},
-{
 "id": "ocl:ow_gerichte_AbR 2002_03 Nr. 7",
 "ref": "AbR 2002/03 Nr. 7",
 "date": "2003-03-18",
@@ -117680,26 +116919,6 @@
 "url": "https://gerichte.sz.ch/tribunavtplus/ServletDownload/ZK1_2017_46_eb9cb516b72ea9d822b390383b5bf9d26be79e7c15dc1294b5b3abde85406c1a19802d3f84a82a48905baa5184fac4af572270eb0d5d05948b1a968224ce0127ea2e94432a3f2899a2ba69cf3333726b?path=eb9cb516b72ea9d822b390383b5bf9d26be79e7c15dc1294b5b3abde85406c1a19802d3f84a82a48905baa5184fac4af572270eb0d5d05948b1a968224ce0127ea2e94432a3f2899a2ba69cf3333726b&pathIsEncrypted=1&dossiernummer=ZK1_2017_46"
 },
 {
-"id": "ocl:sz_gerichte_ZK1_2018_13",
-"ref": "ZK1 2018 13",
-"date": "2019-12-03",
-"lang": "de",
-"gericht": "SZ_KG",
-"kanton": "SZ",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": "4A_38/2020",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 15289,
-"url": "https://gerichte.sz.ch/tribunavtplus/ServletDownload/ZK1_2018_13_eb9cb516b72ea9d822b390383b5bf9d228a887375fee6076405ddb313ccea0f1ee13e1d58b4f9486dccc948407a0a1c0cc028ae4331a9c19ef3702604543c4edea2e94432a3f2899a2ba69cf3333726b?path=eb9cb516b72ea9d822b390383b5bf9d228a887375fee6076405ddb313ccea0f1ee13e1d58b4f9486dccc948407a0a1c0cc028ae4331a9c19ef3702604543c4edea2e94432a3f2899a2ba69cf3333726b&pathIsEncrypted=1&dossiernummer=ZK1_2018_13"
-},
-{
 "id": "ocl:sz_gerichte_ZK1_2024_37",
 "ref": "ZK1 2024 37",
 "date": "2025-11-04",
@@ -117972,26 +117191,6 @@
 "url": "https://rechtsprechung.tg.ch/og/rbog-2006-nr-6"
 },
 {
-"id": "ocl:tg_gerichte_RBOG-2006-10",
-"ref": "RBOG-2006-10",
-"date": "2006-10-11",
-"lang": "de",
-"gericht": "TG_OG",
-"kanton": "TG",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 11627,
-"url": "https://rechtsprechung.tg.ch/og/rbog-2006-nr-10"
-},
-{
 "id": "ocl:tg_gerichte_RBOG-2005-16",
 "ref": "RBOG-2005-16",
 "date": "2004-12-07",
@@ -118260,51 +117459,6 @@
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=139178&Template=results/document_ita.fiw"
 },
 {
-"id": "ocl:ti_gerichte_12.2024.130",
-"ref": "12.2024.130",
-"date": "2025-02-13",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "teilweise",
-"berufung_von": "AG",
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 59471,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=139086&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2024.65",
-"ref": "12.2024.65",
-"date": "2024-10-22",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [
-"fristlos"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"mitverschulden",
-"verdacht"
-]
-},
-"laenge": 33178,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=139131&Template=results/document_ita.fiw"
-},
-{
 "id": "ocl:ti_gerichte_12.2024.69",
 "ref": "12.2024.69",
 "date": "2024-10-11",
@@ -118350,31 +117504,6 @@
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=137901&Template=results/document_ita.fiw"
 },
 {
-"id": "ocl:ti_gerichte_12.2023.108",
-"ref": "12.2023.108",
-"date": "2024-03-25",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [
-"sperrfrist",
-"lohnfortzahlung"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit"
-]
-},
-"laenge": 45443,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=137309&Template=results/document_ita.fiw"
-},
-{
 "id": "ocl:ti_gerichte_36.2023.20",
 "ref": "36.2023.20",
 "date": "2024-02-12",
@@ -118412,11 +117541,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "alter": 63,
 "jahr_kuendigung": null,
@@ -118426,56 +117551,6 @@
 },
 "laenge": 40061,
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=137277&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2023.66",
-"ref": "12.2023.66",
-"date": "2023-11-09",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [
-"gav"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"gewerkschaft"
-]
-},
-"laenge": 28423,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=136620&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2023.69",
-"ref": "12.2023.69",
-"date": "2023-10-06",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "teilweise",
-"berufung_von": "AG",
-"themen": [
-"missbraeuchlich",
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit",
-"verdacht"
-]
-},
-"laenge": 46108,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=137021&Template=results/document_ita.fiw"
 },
 {
 "id": "ocl:ti_gerichte_12.2023.59",
@@ -118503,26 +117578,6 @@
 },
 "laenge": 37657,
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=136190&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_13.2023.29",
-"ref": "13.2023.29",
-"date": "2023-06-13",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 33132,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=136619&Template=results/document_ita.fiw"
 },
 {
 "id": "ocl:ti_gerichte_80.2022.246",
@@ -118586,48 +117641,6 @@
 },
 "laenge": 15180,
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=135708&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2022.175",
-"ref": "12.2022.175",
-"date": "2023-03-07",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AG",
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 9.0,
-"jahr_kuendigung": 2022,
-"faktoren": []
-},
-"laenge": 27441,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=135505&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2022.174",
-"ref": "12.2022.174",
-"date": "2023-03-07",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AG",
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 3.0,
-"jahr_kuendigung": 2022,
-"faktoren": []
-},
-"laenge": 27652,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=135504&Template=results/document_ita.fiw"
 },
 {
 "id": "ocl:ti_gerichte_38.2022.103",
@@ -118804,32 +117817,6 @@
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=134835&Template=results/document_ita.fiw"
 },
 {
-"id": "ocl:ti_gerichte_12.2022.81",
-"ref": "12.2022.81",
-"date": "2022-10-25",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [
-"missbraeuchlich"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 2.0,
-"jahr_kuendigung": 2019,
-"faktoren": [
-"rache",
-"verdacht"
-]
-},
-"laenge": 29805,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=135159&Template=results/document_ita.fiw"
-},
-{
 "id": "ocl:ti_gerichte_12.2022.74",
 "ref": "12.2022.74",
 "date": "2022-10-03",
@@ -118995,51 +117982,6 @@
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=133314&Template=results/document_ita.fiw"
 },
 {
-"id": "ocl:ti_gerichte_12.2021.88",
-"ref": "12.2021.88",
-"date": "2022-02-24",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [],
-"bger": "4A_145/2022",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2016,
-"faktoren": [
-"verdacht"
-]
-},
-"laenge": 28084,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=133810&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2021.89",
-"ref": "12.2021.89",
-"date": "2022-02-24",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [],
-"bger": "4A_145/2022",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"verdacht"
-]
-},
-"laenge": 27597,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=133808&Template=results/document_ita.fiw"
-},
-{
 "id": "ocl:ti_gerichte_32.2021.55",
 "ref": "32.2021.55",
 "date": "2021-10-15",
@@ -119060,28 +118002,6 @@
 },
 "laenge": 20038,
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=133088&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2020.69",
-"ref": "12.2020.69",
-"date": "2021-05-25",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [
-"bonus"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 25066,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=132286&Template=results/document_ita.fiw"
 },
 {
 "id": "ocl:ti_gerichte_12.2020.68",
@@ -119129,28 +118049,6 @@
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=132284&Template=results/document_ita.fiw"
 },
 {
-"id": "ocl:ti_gerichte_12.2020.66",
-"ref": "12.2020.66",
-"date": "2021-05-25",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [
-"bonus"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 25384,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=132282&Template=results/document_ita.fiw"
-},
-{
 "id": "ocl:ti_gerichte_12.2020.117",
 "ref": "12.2020.117",
 "date": "2021-02-05",
@@ -119173,29 +118071,6 @@
 },
 "laenge": 18997,
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=131899&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2020.77",
-"ref": "12.2020.77",
-"date": "2021-02-04",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "teilweise",
-"berufung_von": "AG",
-"themen": [
-"ueberstunden",
-"lohn"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 15080,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=131854&Template=results/document_ita.fiw"
 },
 {
 "id": "ocl:ti_gerichte_12.2020.116",
@@ -119334,26 +118209,6 @@
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=129569&Template=results/document_ita.fiw"
 },
 {
-"id": "ocl:ti_gerichte_14.2020.1",
-"ref": "14.2020.1",
-"date": "2020-06-12",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "gutgeheissen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 21018,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=129596&Template=results/document_ita.fiw"
-},
-{
 "id": "ocl:ti_gerichte_12.2019.82",
 "ref": "12.2019.82",
 "date": "2020-05-25",
@@ -119395,74 +118250,6 @@
 },
 "laenge": 20242,
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=130232&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2018.80",
-"ref": "12.2018.80",
-"date": "2020-03-05",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AG",
-"themen": [
-"persoenlichkeit",
-"gleichstellung"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 23613,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=129730&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2016.207",
-"ref": "12.2016.207",
-"date": "2020-02-11",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [
-"ueberstunden"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 13139,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=129476&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2018.107",
-"ref": "12.2018.107",
-"date": "2019-10-16",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [
-"ueberstunden",
-"bonus"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 41651,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=128619&Template=results/document_ita.fiw"
 },
 {
 "id": "ocl:ti_gerichte_52.2018.177",
@@ -119753,46 +118540,6 @@
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=124511&Template=results/document_ita.fiw"
 },
 {
-"id": "ocl:ti_gerichte_12.2016.63",
-"ref": "12.2016.63",
-"date": "2017-09-07",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 18292,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=124284&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2014.192",
-"ref": "12.2014.192",
-"date": "2017-04-05",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [],
-"bger": "4A_279/2017",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 17560,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=125775&Template=results/document_ita.fiw"
-},
-{
 "id": "ocl:ti_gerichte_31.2016.11",
 "ref": "31.2016.11",
 "date": "2017-03-15",
@@ -119927,117 +118674,6 @@
 },
 "laenge": 28490,
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=120583&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2014.102",
-"ref": "12.2014.102",
-"date": "2015-11-25",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [
-"ueberstunden"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 8.0,
-"jahr_kuendigung": 2009,
-"faktoren": []
-},
-"laenge": 20515,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=120344&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2014.185",
-"ref": "12.2014.185",
-"date": "2015-08-24",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 17128,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=119555&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2014.163",
-"ref": "12.2014.163",
-"date": "2015-07-07",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "teilweise",
-"berufung_von": "AG",
-"themen": [
-"ueberstunden"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 28180,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=119156&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2014.201",
-"ref": "12.2014.201",
-"date": "2015-06-19",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [
-"ueberstunden",
-"bonus",
-"gav"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 22029,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=119135&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2014.63",
-"ref": "12.2014.63",
-"date": "2015-04-28",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "teilweise",
-"berufung_von": "AN",
-"themen": [
-"bonus"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 48908,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=119712&Template=results/document_ita.fiw"
 },
 {
 "id": "ocl:ti_gerichte_12.2014.166",
@@ -120529,54 +119165,6 @@
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=110491&Template=results/document_ita.fiw"
 },
 {
-"id": "ocl:ti_gerichte_12.2010.163",
-"ref": "12.2010.163",
-"date": "2012-01-30",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [
-"lohn"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 10000,
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 26830,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=110373&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2011.76",
-"ref": "12.2011.76",
-"date": "2011-12-23",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [
-"missbraeuchlich"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 4.0,
-"jahr_kuendigung": 2009,
-"faktoren": [
-"persoenlichkeit"
-]
-},
-"laenge": 45116,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=110160&Template=results/document_ita.fiw"
-},
-{
 "id": "ocl:ti_gerichte_12.2011.75",
 "ref": "12.2011.75",
 "date": "2011-12-22",
@@ -121053,31 +119641,6 @@
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=100304&Template=results/document_ita.fiw"
 },
 {
-"id": "ocl:ti_gerichte_12.2007.192",
-"ref": "12.2007.192",
-"date": "2008-11-11",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "teilweise",
-"berufung_von": "AN",
-"themen": [
-"bonus"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit",
-"gewerkschaft"
-]
-},
-"laenge": 55514,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=99667&Template=results/document_ita.fiw"
-},
-{
 "id": "ocl:ti_gerichte_60.2008.302",
 "ref": "60.2008.302",
 "date": "2008-10-15",
@@ -121351,31 +119914,6 @@
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=88568&Template=results/document_ita.fiw"
 },
 {
-"id": "ocl:ti_gerichte_12.2005.74",
-"ref": "12.2005.74",
-"date": "2006-03-22",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [
-"missbraeuchlich"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 0.0,
-"jahr_kuendigung": 2003,
-"faktoren": [
-"verdacht"
-]
-},
-"laenge": 17213,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=88567&Template=results/document_ita.fiw"
-},
-{
 "id": "ocl:ti_gerichte_16.2005.106",
 "ref": "16.2005.106",
 "date": "2006-03-06",
@@ -121591,11 +120129,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -121620,11 +120154,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -121649,11 +120179,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -121678,11 +120204,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -121707,11 +120229,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -121736,11 +120254,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 2001,
 "jahr_kuendigung": null,
@@ -121766,11 +120280,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -121795,11 +120305,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -121824,11 +120330,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -121853,11 +120355,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -121882,11 +120380,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -121911,11 +120405,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 2001,
 "jahr_kuendigung": null,
@@ -121941,11 +120431,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -121970,11 +120456,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -122067,50 +120549,6 @@
 "url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=13103&Template=results/document_ita.fiw"
 },
 {
-"id": "ocl:ti_gerichte_12.2000.189",
-"ref": "12.2000.189",
-"date": "2001-06-21",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AG",
-"themen": [
-"fristlos"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 29594,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=11627&Template=results/document_ita.fiw"
-},
-{
-"id": "ocl:ti_gerichte_12.2000.218",
-"ref": "12.2000.218",
-"date": "2001-02-16",
-"lang": "it",
-"gericht": "TI_TRAC",
-"kanton": "TI",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [
-"bonus"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 24236,
-"url": "https://www.sentenze.ti.ch/cgi-bin/nph-omniscgi?OmnisPlatform=WINDOWS&WebServerUrl=www.sentenze.ti.ch&WebServerScript=/cgi-bin/nph-omniscgi&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,193.246.182.54:6000&Parametername=WWWTI&Schema=TI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=ITA&nF30_KEY=11656&Template=results/document_ita.fiw"
-},
-{
 "id": "ocl:ti_gerichte_12.1999.149",
 "ref": "12.1999.149",
 "date": "2000-02-04",
@@ -122124,11 +120562,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 6.0,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "dienstjahre": 3.0,
 "jahr_kuendigung": 1999,
@@ -122766,11 +121200,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 3,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -122844,287 +121274,6 @@
 "url": "https://www.ur.ch/_doc/37444"
 },
 {
-"id": "ocl:vd_gerichte_PT15.028974",
-"ref": "PT15.028974",
-"date": "2025-07-07",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [
-"missbraeuchlich",
-"bonus",
-"lohnfortzahlung",
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 45000,
-"jahr_kuendigung": null,
-"faktoren": [
-"rache",
-"krankheit",
-"persoenlichkeit",
-"mitverschulden",
-"anhoerung"
-]
-},
-"laenge": 137202,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/5d3c3d9f-0fa6-49cc-b9a8-6adc7e8290df"
-},
-{
-"id": "ocl:vd_gerichte_P322.052811",
-"ref": "P322.052811",
-"date": "2024-01-09",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [
-"fristlos"
-],
-"bger": null,
-"bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 2,
-"quelle": "auto"
-},
-"merkmale": {
-"lohn": 3600,
-"jahr_kuendigung": null,
-"faktoren": [
-"rache",
-"krankheit",
-"schwanger",
-"gewerkschaft",
-"persoenlichkeit",
-"mitverschulden",
-"anhoerung"
-]
-},
-"laenge": 58929,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/29bc7b4a-dc50-4064-a79b-570417044e13"
-},
-{
-"id": "ocl:vd_gerichte_PT18.031983",
-"ref": "PT18.031983",
-"date": "2024-07-01",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [
-"bonus"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 72146,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/5b90bd85-f4ad-4292-aa9d-9b3eb5ec481d"
-},
-{
-"id": "ocl:vd_gerichte_PT21.025664",
-"ref": "PT21.025664",
-"date": "2024-01-15",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [
-"missbraeuchlich",
-"zeugnis"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 3.0,
-"lohn": 7300,
-"jahr_kuendigung": 2020,
-"faktoren": [
-"rache",
-"krankheit"
-]
-},
-"laenge": 45641,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/08360e38-15b9-4313-a962-26767d8e2f22"
-},
-{
-"id": "ocl:vd_gerichte_PT21.027701",
-"ref": "PT21.027701",
-"date": "2022-11-09",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [
-"ueberstunden",
-"lohnfortzahlung",
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 7.0,
-"jahr_kuendigung": 2020,
-"faktoren": [
-"krankheit",
-"schwanger",
-"gewerkschaft",
-"persoenlichkeit",
-"verdacht",
-"anhoerung"
-]
-},
-"laenge": 101785,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/65c92161-e07c-42ad-943f-340f2de0ae1e"
-},
-{
-"id": "ocl:vd_gerichte_JI22.020752",
-"ref": "JI22.020752",
-"date": "2023-06-19",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 5100,
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit"
-]
-},
-"laenge": 21628,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/e19bc6ac-326a-44ce-872d-b0f29af43802"
-},
-{
-"id": "ocl:vd_gerichte_P320.051047",
-"ref": "P320.051047",
-"date": "2024-03-06",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [
-"zeugnis",
-"gav"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 7324,
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit",
-"schwanger",
-"gewerkschaft"
-]
-},
-"laenge": 43191,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/f44015c9-51de-4db7-bdeb-7d63fc16b395"
-},
-{
-"id": "ocl:vd_gerichte_P320.050615",
-"ref": "P320.050615",
-"date": "2020-09-24",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "nicht_eingetreten",
-"berufung_von": "AN",
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 6200,
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 9775,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/f771d423-3d11-4049-8250-9e10fc605c63"
-},
-{
-"id": "ocl:vd_gerichte_PT19.003058",
-"ref": "PT19.003058",
-"date": "2021-07-09",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": "AN",
-"themen": [
-"missbraeuchlich",
-"persoenlichkeit",
-"gleichstellung"
-],
-"bger": null,
-"bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 6.0,
-"quelle": "auto"
-},
-"merkmale": {
-"lohn": 5880,
-"jahr_kuendigung": null,
-"faktoren": [
-"rache",
-"krankheit",
-"persoenlichkeit"
-]
-},
-"laenge": 68652,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/666b58a9-a0a0-4761-b042-882dc097c52b"
-},
-{
-"id": "ocl:vd_gerichte_PT18.022561",
-"ref": "PT18.022561",
-"date": "2021-07-06",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [
-"missbraeuchlich",
-"gleichstellung"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 4800,
-"jahr_kuendigung": null,
-"faktoren": [
-"rache",
-"schwanger"
-]
-},
-"laenge": 58100,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/064a3a9f-d71c-4312-b626-18ba0535a9ce"
-},
-{
 "id": "ocl:vd_gerichte_PT19.032266",
 "ref": "PT19.032266",
 "date": "2021-05-04",
@@ -123148,91 +121297,6 @@
 },
 "laenge": 37498,
 "url": "https://prestations.vd.ch/pub/101623/api/decision/download/f9b75365-1479-42d7-bd75-bfeb7cde32dd"
-},
-{
-"id": "ocl:vd_gerichte_JS20.028949",
-"ref": "JS20.028949",
-"date": "2021-03-31",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [
-"ueberstunden"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 4237,
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit"
-]
-},
-"laenge": 55448,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/33d37ed9-a9bb-484b-9c16-d37b777b8d04"
-},
-{
-"id": "ocl:vd_gerichte_PT18.005196",
-"ref": "PT18.005196",
-"date": "2021-02-12",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [
-"ueberstunden"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 6800,
-"jahr_kuendigung": null,
-"faktoren": [
-"rache",
-"gewerkschaft"
-]
-},
-"laenge": 27922,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/0a57d57a-366b-4cde-82f9-3e55b9071931"
-},
-{
-"id": "ocl:vd_gerichte_P319.021246",
-"ref": "P319.021246",
-"date": "2018-10-29",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": "AN",
-"themen": [
-"missbraeuchlich"
-],
-"bger": null,
-"bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 4,
-"quelle": "auto"
-},
-"merkmale": {
-"lohn": 4700,
-"jahr_kuendigung": null,
-"faktoren": [
-"rache",
-"krankheit",
-"persoenlichkeit",
-"mitverschulden",
-"verdacht",
-"anhoerung"
-]
-},
-"laenge": 56834,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/4cec6631-2466-45b8-bff2-a2bffa1e32c2"
 },
 {
 "id": "ocl:vd_gerichte_PT16.049304",
@@ -123264,372 +121328,6 @@
 "url": "https://prestations.vd.ch/pub/101623/api/decision/download/3a76f06a-42de-49d1-8c58-0f01e6e0dcf7"
 },
 {
-"id": "ocl:vd_gerichte_PT15.023958",
-"ref": "PT15.023958",
-"date": "2018-06-14",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [
-"missbraeuchlich"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 7.0,
-"jahr_kuendigung": 2014,
-"faktoren": [
-"anhoerung"
-]
-},
-"laenge": 27033,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/32da2faf-e34f-42e1-bebd-f9dc40b7ed60"
-},
-{
-"id": "ocl:vd_gerichte_PT16.011104",
-"ref": "PT16.011104",
-"date": "2018-02-27",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [
-"missbraeuchlich",
-"ueberstunden",
-"zeugnis",
-"ferien"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"alter": 16,
-"jahr_kuendigung": null,
-"faktoren": [
-"rache",
-"krankheit",
-"persoenlichkeit",
-"anhoerung"
-]
-},
-"laenge": 54063,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/bfe1c971-46bf-4376-994c-a17adfec8899"
-},
-{
-"id": "ocl:vd_gerichte_PT16.014474",
-"ref": "PT16.014474",
-"date": "2018-01-03",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [
-"missbraeuchlich"
-],
-"bger": "4A_96/2018",
-"bger_status": "bestaetigt",
-"entsch": {
-"art": "336a",
-"mt": 1,
-"quelle": "auto"
-},
-"merkmale": {
-"lohn": 11000,
-"jahr_kuendigung": null,
-"faktoren": [
-"rache",
-"krankheit"
-]
-},
-"laenge": 41125,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/579f783f-4ad7-4555-b003-58a4a1244d0b"
-},
-{
-"id": "ocl:vd_gerichte_PT13.039595",
-"ref": "PT13.039595",
-"date": "2017-06-26",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": "AG",
-"themen": [
-"ueberstunden",
-"ferien"
-],
-"bger": "4A_425/2017",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"lohn": 3100,
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 60711,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/76e5cb62-6371-4f89-9fe5-6858d1960e20"
-},
-{
-"id": "ocl:vd_gerichte_TL15.007574",
-"ref": "TL15.007574",
-"date": "2017-12-20",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": "AN",
-"themen": [
-"fristlos"
-],
-"bger": null,
-"bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 3,
-"quelle": "auto"
-},
-"merkmale": {
-"dienstjahre": 9.0,
-"jahr_kuendigung": 2008,
-"faktoren": [
-"anhoerung"
-]
-},
-"laenge": 19581,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/4500c717-c418-48b1-b6ac-c71fc7106088"
-},
-{
-"id": "ocl:vd_gerichte_P314.049503",
-"ref": "P314.049503",
-"date": "2016-04-13",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": "AN",
-"themen": [
-"fristlos",
-"ueberstunden"
-],
-"bger": null,
-"bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 6,
-"quelle": "auto"
-},
-"merkmale": {
-"alter": 38,
-"lohn": 3954,
-"jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit",
-"mitverschulden",
-"verdacht",
-"anhoerung"
-]
-},
-"laenge": 44560,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/f3c67c98-b69a-4954-87f8-4db3c096b215"
-},
-{
-"id": "ocl:vd_gerichte_JS13.047787",
-"ref": "JS13.047787",
-"date": "2015-09-18",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit"
-]
-},
-"laenge": 38319,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/32abd139-7199-47fc-a323-7afb1519abaa"
-},
-{
-"id": "ocl:vd_gerichte_TL11.047830",
-"ref": "TL11.047830",
-"date": "2015-06-29",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"alter": 30,
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 39510,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/a93618b3-29d0-4d28-9bd5-3df142aff620"
-},
-{
-"id": "ocl:vd_gerichte_PT13.001666",
-"ref": "PT13.001666",
-"date": "2015-06-04",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [
-"fristlos"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"schwanger",
-"anhoerung"
-]
-},
-"laenge": 35195,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/baeb4d00-e6d4-4784-971e-7a50def8b9e1"
-},
-{
-"id": "ocl:vd_gerichte_TD14.010874",
-"ref": "TD14.010874",
-"date": "2014-09-26",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 6006,
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit"
-]
-},
-"laenge": 35738,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/6bf85259-7e0a-49d0-8c48-274c1348a063"
-},
-{
-"id": "ocl:vd_gerichte_PT11.049619",
-"ref": "PT11.049619",
-"date": "2014-03-21",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AN",
-"themen": [
-"fristlos",
-"missbraeuchlich"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 3577,
-"jahr_kuendigung": null,
-"faktoren": [
-"rache",
-"mitverschulden",
-"verdacht",
-"anhoerung"
-]
-},
-"laenge": 42213,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/6be85c27-d9e1-465c-82eb-bc2d69e9b9c0"
-},
-{
-"id": "ocl:vd_gerichte_PD13.039099",
-"ref": "PD13.039099",
-"date": "2014-03-04",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit"
-]
-},
-"laenge": 22212,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/cd5beb64-bf40-45bc-920a-ed444d55e849"
-},
-{
-"id": "ocl:vd_gerichte_T209.025542",
-"ref": "T209.025542",
-"date": "2013-07-16",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": null,
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 4950,
-"jahr_kuendigung": null,
-"faktoren": [
-"anhoerung"
-]
-},
-"laenge": 63412,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/dcf145b4-53d3-4fe3-9fb1-884cdc613f74"
-},
-{
-"id": "ocl:vd_gerichte_PT11.033370",
-"ref": "PT11.033370",
-"date": "2013-09-05",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": "AN",
-"themen": [
-"missbraeuchlich",
-"lohnfortzahlung",
-"gleichstellung"
-],
-"bger": "4A_507/2013",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"lohn": 4266,
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit",
-"schwanger"
-]
-},
-"laenge": 39613,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/2c139e10-6392-4695-a63e-5bdc9b977700"
-},
-{
 "id": "ocl:vd_gerichte_JY13.024875",
 "ref": "JY13.024875",
 "date": "2013-07-17",
@@ -123652,58 +121350,6 @@
 "url": "https://prestations.vd.ch/pub/101623/api/decision/download/385a1146-016a-4d25-a29f-ec9aa26442c8"
 },
 {
-"id": "ocl:vd_gerichte_PT10.025386",
-"ref": "PT10.025386",
-"date": "2012-09-13",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AG",
-"themen": [
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 5700,
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit",
-"persoenlichkeit"
-]
-},
-"laenge": 46752,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/5c0ad5da-1e60-4c42-9103-f6bc1fbb6fd3"
-},
-{
-"id": "ocl:vd_gerichte_PP10.024780",
-"ref": "PP10.024780",
-"date": "2012-06-04",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "abgewiesen",
-"berufung_von": "AG",
-"themen": [
-"lohnfortzahlung"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 6000,
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit",
-"verdacht"
-]
-},
-"laenge": 34311,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/b81025fd-bcd3-426a-b4fc-a07dad5a0f75"
-},
-{
 "id": "ocl:vd_gerichte_CM10.024420",
 "ref": "CM10.024420",
 "date": "2010-08-26",
@@ -123724,81 +121370,6 @@
 },
 "laenge": 54579,
 "url": "https://prestations.vd.ch/pub/101623/api/decision/download/269f5627-89cf-420a-9097-d3c15e7ce994"
-},
-{
-"id": "ocl:vd_gerichte_CM09.035358",
-"ref": "CM09.035358",
-"date": "2009-11-18",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"persoenlichkeit"
-],
-"bger": null,
-"bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 6,
-"quelle": "auto"
-},
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": [
-"persoenlichkeit"
-]
-},
-"laenge": 56529,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/3eed8af8-455a-42c5-bdb8-02ecd5b47524"
-},
-{
-"id": "ocl:vd_gerichte_CM09.034250",
-"ref": "CM09.034250",
-"date": "2009-11-09",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "unklar",
-"berufung_von": null,
-"themen": [
-"konkurrenzverbot"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 3840,
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 63694,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/7caf1b1d-355d-4e7d-8807-76818bd74c1b"
-},
-{
-"id": "ocl:vd_gerichte_444f21e1-c663-491b-ad04-50efe6c663f9",
-"ref": "PT10.042750",
-"date": "2018-01-16",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "teilweise",
-"berufung_von": null,
-"themen": [
-"ueberstunden",
-"zeugnis"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"lohn": 4800,
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 26881,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/444f21e1-c663-491b-ad04-50efe6c663f9"
 },
 {
 "id": "ocl:vd_gerichte_243_I",
@@ -123842,32 +121413,6 @@
 },
 "laenge": 11666,
 "url": "https://prestations.vd.ch/pub/101623/api/decision/download/fe57f485-0cf1-4802-b0d5-23341014761d"
-},
-{
-"id": "ocl:vd_gerichte_082f5170-fade-4ed2-86d3-bc9b4f929085",
-"ref": "CACI 2026/460",
-"date": "2026-11-26",
-"lang": "fr",
-"gericht": "VD_TC",
-"kanton": "VD",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AG",
-"themen": [
-"gav"
-],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"dienstjahre": 10.0,
-"jahr_kuendigung": null,
-"faktoren": [
-"krankheit",
-"gewerkschaft"
-]
-},
-"laenge": 34913,
-"url": "https://prestations.vd.ch/pub/101623/api/decision/download/082f5170-fade-4ed2-86d3-bc9b4f929085"
 },
 {
 "id": "ocl:zg_obergericht_Z1 2023 6",
@@ -124080,11 +121625,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -124549,27 +122090,6 @@
 },
 "laenge": 41485,
 "url": "https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/LA150033-O10.pdf"
-},
-{
-"id": "ocl:zh_obergericht_LY150052",
-"ref": "LY150052",
-"date": "2016-01-21",
-"lang": "de",
-"gericht": "ZH_OG",
-"kanton": "ZH",
-"ergebnis": "gutgeheissen",
-"berufung_von": "AG",
-"themen": [],
-"bger": null,
-"bger_status": null,
-"entsch": null,
-"merkmale": {
-"alter": 30,
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 48184,
-"url": "https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/LY150052-O4.pdf"
 },
 {
 "id": "ocl:zh_obergericht_LA150031",
@@ -125220,26 +122740,6 @@
 "url": "https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/LA220003-O7.pdf"
 },
 {
-"id": "ocl:zh_obergericht_LA230027",
-"ref": "LA230027",
-"date": "2024-07-10",
-"lang": "de",
-"gericht": "ZH_OG",
-"kanton": "ZH",
-"ergebnis": "nicht_eingetreten",
-"berufung_von": "AN",
-"themen": [],
-"bger": "4A_483/2024",
-"bger_status": "bestaetigt",
-"entsch": null,
-"merkmale": {
-"jahr_kuendigung": null,
-"faktoren": []
-},
-"laenge": 30741,
-"url": "https://www.gerichte-zh.ch/fileadmin/user_upload/entscheide/oeffentlich/LA230027-O4.pdf"
-},
-{
 "id": "ocl:zh_obergericht_LA230009",
 "ref": "LA230009",
 "date": "2024-05-22",
@@ -125425,9 +122925,9 @@
 }
 ],
 "ausgeschlossen": {
-"oeffentlich": 395,
+"oeffentlich": 390,
 "gericht": 260,
-"strafrecht": 231,
-"vom_bger_geaendert": 98
+"strafrecht": 229,
+"vom_bger_geaendert": 96
 }
 }

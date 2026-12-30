@@ -244,6 +244,8 @@ In Brevo (einmalig, von Hand):
 - Manuelle Korrekturen: `korrekturen.json` (Bundesgericht, Schlüssel = Aktenzeichen) und
   `korrekturen_kantone.json` (kantonal, Schlüssel = entscheidsuche-ID; `{"ausschliessen": true}` entfernt ein Urteil).
 - Genugtuung (Fallart «Persönlichkeitsverletzung oder Mobbing»): `genugtuung.json`, von Hand geprüfte Urteile
+- Zweite Quelle: `kantone_ocl_texte.jsonl.gz` aus dem offenen Datensatz von opencaselaw.ch (Hugging Face voilaj/swiss-caselaw, CC0), Workflow-Teil `ocl`. Nur obere kantonale Zivilinstanzen; Doppel zu entscheidsuche werden über Referenz, Genfer Dossiernummer (C/…) und gemeinsame Frankenbeträge ausgeschieden.
+- Handkorrekturen: `korrekturen.json` (Bundesgericht, Schlüssel = Referenz) und `korrekturen_kantone.json` (Schlüssel = id). `"entsch": null` streicht einen unklaren Betrag, `"merkmale_patch": {"dienstjahre": …, "alter": …}` setzt oder löscht (null) Dienstjahre/Alter. Alle Entschädigungen wurden im Dez. 2026 einzeln geprüft; neue Urteile mit Betrag beim nächsten Lauf nachprüfen.
   (Bundesgericht und kantonal) mit zugesprochenem Betrag in CHF oder 0 = abgewiesen und Kategorie
   (mobbing, ruf, diskrim, andere). Wird nicht automatisch nachgeführt; neue Urteile von Hand ergänzen.
 - Abgangsentschädigung (Art. 339b–339d OR) und Hinweis für ältere Mitarbeitende (ab 55) erscheinen im Schätzer als
