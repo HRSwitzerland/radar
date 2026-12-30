@@ -2065,7 +2065,7 @@
   "Diskriminierung, z.B. wegen Schwangerschaft": "Discrimination, p. ex. en raison d'une grossesse",
   "Verletzende Kündigung oder andere Verletzung der Fürsorgepflicht": "Licenciement blessant ou autre violation du devoir de protection",
   "Eine Genugtuung gibt es nur bei einer schweren Verletzung der Persönlichkeit. Wenn auch die Kündigung missbräuchlich war, gilt die Entschädigung dafür einen Teil schon ab.": "Une indemnité pour tort moral n'est due qu'en cas d'atteinte grave à la personnalité. Si le licenciement était aussi abusif, l'indemnité pour licenciement abusif en couvre déjà une partie.",
-  "Genugtuung bei Mobbing und Persönlichkeitsverletzung": "Tort moral en cas de harcèlement et d'atteinte à la personnalité",
+  "Genugtuung bei Mobbing und Persönlichkeitsverletzung": "Tort moral en cas de mobbing et d’atteinte à la personnalité",
   "Verletzt der Arbeitgeber die Persönlichkeit einer Mitarbeiterin oder eines Mitarbeiters schwer, kann das Gericht eine Genugtuung zusprechen (Art. {n} und {n} OR). Sie wird in Franken bemessen, nicht in Monatslöhnen, und hat kein gesetzliches Maximum. In den ausgewerteten Urteilen lag sie meist bei CHF {n} bis {n}, im Mittel bei CHF {n}; der höchste Betrag waren CHF {n}. In {n} von {n} Urteilen gab es gar keine Genugtuung.": "Si l'employeur porte gravement atteinte à la personnalité d'un collaborateur ou d'une collaboratrice, le tribunal peut allouer une indemnité pour tort moral (art. {n} et {n} CO). Elle est fixée en francs, et non en mois de salaire, et n'a pas de plafond légal. Dans les jugements analysés, elle se situait le plus souvent entre CHF {n} et {n}, avec une médiane de CHF {n} ; le montant le plus élevé était de CHF {n}. Dans {n} jugements sur {n}, aucune indemnité n'a été allouée.",
   "Art der Verletzung": "Type d'atteinte",
   "Urteile mit Genugtuung": "Jugements avec indemnité",
@@ -2194,7 +2194,12 @@
   "PDF erstellen": "Créer le PDF",
   "optional": "facultatif",
   "für den Betrag in Franken": "pour le montant en francs",
-  "Schnell: wenige Angaben, sofort ein Ergebnis. Detailliert: genauere Schätzung mit Umständen, Kosten in Franken und PDF-Bericht; alle zusätzlichen Angaben sind freiwillig.": "Rapide : peu d’informations, résultat immédiat. Détaillé : estimation plus précise avec circonstances, coûts en francs et rapport PDF ; toutes les informations supplémentaires sont facultatives."
+  "Schnell: wenige Angaben, sofort ein Ergebnis. Detailliert: genauere Schätzung mit Umständen, Kosten in Franken und PDF-Bericht; alle zusätzlichen Angaben sind freiwillig.": "Rapide : peu d’informations, résultat immédiat. Détaillé : estimation plus précise avec circonstances, coûts en francs et rapport PDF ; toutes les informations supplémentaires sont facultatives.",
+  "Wie wird geschätzt?": "Comment l’estimation est-elle calculée ?",
+  "Risikoanalyse vor einer geplanten Kündigung": "Analyse des risques avant un licenciement prévu",
+  "Vergleichsrechnung: Vergleich oder Prozess": "Calcul de transaction : transaction ou procès",
+  "Ähnlichste Schweizer Urteile zum Fall": "Jugements suisses les plus proches du cas",
+  "PDF-Bericht mit Gesetzestexten": "Rapport PDF avec les textes de loi"
  },
  "sub": {
   "Ereignis vom ": "Événement du ",

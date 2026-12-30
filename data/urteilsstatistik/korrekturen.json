@@ -15,6 +15,9 @@
    "art": "337c",
    "mt": 1.1,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 1
   }
  },
  "4A_694/2015": {
@@ -36,6 +39,10 @@
    "art": "337c",
    "mt": 3,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 12,
+   "alter": 34
   }
  },
  "4A_401/2016": {
@@ -43,6 +50,10 @@
    "art": "336a",
    "mt": 2,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 3,
+   "alter": 58
   }
  },
  "4A_711/2016": {
@@ -62,8 +73,8 @@
    "quelle": "manuell"
   },
   "merkmale_patch": {
-   "dienstjahre": 4,
-   "alter": 65
+   "dienstjahre": 4.5,
+   "alter": 66
   }
  },
  "4A_92/2017": {
@@ -71,6 +82,9 @@
    "art": "336a",
    "mt": 3.8,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 22
   }
  },
  "4A_240/2017": {
@@ -80,7 +94,7 @@
    "quelle": "manuell"
   },
   "merkmale_patch": {
-   "dienstjahre": 7
+   "dienstjahre": 6.5
   }
  },
  "4A_7/2018": {
@@ -88,6 +102,9 @@
    "art": "337c",
    "mt": 3,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 1
   }
  },
  "4A_431/2017": {
@@ -95,6 +112,9 @@
    "art": "337c",
    "mt": 0,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 4
   }
  },
  "4A_482/2017": {
@@ -102,6 +122,10 @@
    "art": "336a",
    "mt": 6,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 5,
+   "alter": 48
   }
  },
  "4A_485/2017": {
@@ -111,7 +135,8 @@
    "quelle": "manuell"
   },
   "merkmale_patch": {
-   "alter": 57
+   "alter": 57,
+   "dienstjahre": 21.5
   }
  },
  "4A_375/2018": {
@@ -119,6 +144,9 @@
    "art": "336a",
    "mt": 4.5,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 15.5
   }
  },
  "4A_224/2018": {
@@ -126,6 +154,9 @@
    "art": "336a",
    "mt": 2,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 1.5
   }
  },
  "4A_96/2018": {
@@ -133,6 +164,9 @@
    "art": "336a",
    "mt": 1,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 1
   }
  },
  "4A_166/2018": {
@@ -140,6 +174,9 @@
    "art": "336a",
    "mt": 4,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 7.5
   }
  },
  "4A_225/2018": {
@@ -157,6 +194,9 @@
    "art": "337c",
    "mt": 1,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 1.5
   }
  },
  "4A_485/2019": {
@@ -171,6 +211,9 @@
    "art": "glg",
    "mt": 3,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 10.5
   }
  },
  "4A_585/2019": {
@@ -178,6 +221,9 @@
    "art": "337c",
    "mt": 1,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 9
   }
  },
  "4A_21/2020": {
@@ -185,6 +231,9 @@
    "art": "337c",
    "mt": 1.1,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 3.5
   }
  },
  "4A_255/2020": {
@@ -220,6 +269,9 @@
    "art": "337c",
    "mt": 1,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 1.5
   }
  },
  "4A_532/2021": {
@@ -227,6 +279,10 @@
    "art": "336a",
    "mt": 5,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 2,
+   "alter": 50
   }
  },
  "4A_215/2022": {
@@ -244,6 +300,9 @@
    "art": "337c",
    "mt": 3,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 0.5
   }
  },
  "4A_259/2022": {
@@ -251,6 +310,9 @@
    "art": "336a",
    "mt": 6,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 1.5
   }
  },
  "4A_194/2023": {
@@ -258,6 +320,9 @@
    "art": "336a",
    "mt": 3,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 4
   }
  },
  "4A_50/2023": {
@@ -272,6 +337,9 @@
    "art": "337c",
    "mt": 4.1,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 3.5
   }
  },
  "4A_463/2024": {
@@ -286,6 +354,9 @@
    "art": "337c",
    "mt": 6,
    "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 9.5
   }
  },
  "4A_56/2026": {
@@ -314,8 +385,11 @@
  "4A_395/2018": {
   "entsch": {
    "art": "336a",
-   "mt": 2,
-   "quelle": "chf-hand"
+   "mt": 1,
+   "quelle": "manuell"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 0.5
   }
  },
  "4A_50/2020": {
@@ -341,6 +415,9 @@
    "art": "337c",
    "mt": 4.5,
    "quelle": "chf-hand"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 1
   }
  },
  "4A_102/2025": {
@@ -360,7 +437,8 @@
    "quelle": "manuell"
   },
   "merkmale_patch": {
-   "alter": 43
+   "alter": 43,
+   "dienstjahre": 7
   }
  },
  "4C-128/2003": {
@@ -377,7 +455,8 @@
  },
  "4C-155/2005": {
   "merkmale_patch": {
-   "alter": 46
+   "alter": 46,
+   "dienstjahre": 6
   }
  },
  "4C-298/2005": {
@@ -433,7 +512,8 @@
  },
  "4A_344/2010": {
   "merkmale_patch": {
-   "alter": null
+   "alter": null,
+   "dienstjahre": 18
   }
  },
  "4A_346/2010": {
@@ -469,22 +549,24 @@
  "4A_92/2012": {
   "merkmale_patch": {
    "dienstjahre": 12
-  }
+  },
+  "entsch": null
  },
  "4A_558/2012": {
   "merkmale_patch": {
-   "dienstjahre": 13,
+   "dienstjahre": 12.5,
    "alter": 64
   }
  },
  "4A_135/2013": {
   "merkmale_patch": {
-   "dienstjahre": 0.5
+   "dienstjahre": 0.5,
+   "alter": 44
   }
  },
  "4A_2/2014": {
   "merkmale_patch": {
-   "dienstjahre": 12
+   "dienstjahre": 15.5
   }
  },
  "4A_60/2014": {
@@ -498,7 +580,7 @@
  },
  "4A_300/2022": {
   "merkmale_patch": {
-   "dienstjahre": 19
+   "dienstjahre": 18.5
   }
  },
  "4A_333/2023": {
@@ -508,7 +590,8 @@
  },
  "4A_617/2023": {
   "merkmale_patch": {
-   "alter": 62
+   "alter": 62,
+   "dienstjahre": 19
   }
  },
  "4A_398/2025": {
@@ -522,6 +605,9 @@
    "art": "336a",
    "mt": 2.5,
    "quelle": "chf-hand"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 1
   }
  },
  "4C-417/2006": {
@@ -529,6 +615,9 @@
    "art": "337c",
    "mt": 2.5,
    "quelle": "chf-hand"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 3.5
   }
  },
  "4A_624/2018": {
@@ -536,12 +625,149 @@
    "art": "337c",
    "mt": 1,
    "quelle": "chf-hand"
+  },
+  "merkmale_patch": {
+   "dienstjahre": 3
   }
  },
  "4C-95/2004": {
   "entsch": null
  },
  "4C-282/2006": {
+  "entsch": null
+ },
+ "4C-271/2000": {
+  "merkmale_patch": {
+   "dienstjahre": 3
+  }
+ },
+ "4C-143/2002": {
+  "merkmale_patch": {
+   "dienstjahre": 0.5
+  }
+ },
+ "4C-242/2003": {
+  "merkmale_patch": {
+   "dienstjahre": 0
+  }
+ },
+ "4C-351/2004": {
+  "merkmale_patch": {
+   "dienstjahre": 1.5
+  }
+ },
+ "4C-237/2005": {
+  "merkmale_patch": {
+   "dienstjahre": 5.5,
+   "alter": 61
+  }
+ },
+ "4C-64/2006": {
+  "merkmale_patch": {
+   "dienstjahre": 4.5
+  },
+  "entsch": {
+   "art": "337c",
+   "mt": 2,
+   "quelle": "manuell"
+  }
+ },
+ "4C-66/2006": {
+  "merkmale_patch": {
+   "dienstjahre": 7
+  },
+  "entsch": {
+   "art": "337c",
+   "mt": 3,
+   "quelle": "manuell"
+  }
+ },
+ "4C-406/2005": {
+  "merkmale_patch": {
+   "dienstjahre": 1.5
+  }
+ },
+ "4C-312/2006": {
+  "merkmale_patch": {
+   "dienstjahre": 1
+  }
+ },
+ "4C-57/2007": {
+  "merkmale_patch": {
+   "dienstjahre": 2
+  }
+ },
+ "4A_369/2007": {
+  "merkmale_patch": {
+   "dienstjahre": 4.5
+  }
+ },
+ "4C-74/2007": {
+  "merkmale_patch": {
+   "dienstjahre": 1
+  }
+ },
+ "4A_279/2008": {
+  "merkmale_patch": {
+   "dienstjahre": 3,
+   "alter": 57
+  },
+  "entsch": {
+   "art": "336a",
+   "mt": 3,
+   "quelle": "manuell"
+  }
+ },
+ "4A_517/2010": {
+  "merkmale_patch": {
+   "dienstjahre": 0.5
+  }
+ },
+ "4A_475/2010": {
+  "merkmale_patch": {
+   "dienstjahre": 7.5
+  }
+ },
+ "4A_183/2012": {
+  "merkmale_patch": {
+   "alter": 63
+  }
+ },
+ "4A_402/2021": {
+  "merkmale_patch": {
+   "dienstjahre": 12.5
+  }
+ },
+ "4C-25/2006": {
+  "merkmale_patch": {
+   "dienstjahre": 22
+  }
+ },
+ "4A_15/2007": {
+  "entsch": null
+ },
+ "4A_320/2008": {
+  "merkmale_patch": {
+   "dienstjahre": 0
+  }
+ },
+ "4A_422/2008": {
+  "merkmale_patch": {
+   "dienstjahre": 1.5
+  }
+ },
+ "4A_403/2011": {
+  "merkmale_patch": {
+   "dienstjahre": 1
+  }
+ },
+ "4A_228/2015": {
+  "entsch": null
+ },
+ "4A_390/2021": {
+  "entsch": null
+ },
+ "4C-414/2005": {
   "entsch": null
  }
 }

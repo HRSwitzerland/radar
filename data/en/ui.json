@@ -2066,7 +2066,7 @@
   "Diskriminierung, z.B. wegen Schwangerschaft": "Discrimination, e.g. because of pregnancy",
   "Verletzende Kündigung oder andere Verletzung der Fürsorgepflicht": "Hurtful dismissal or other breach of the duty of care",
   "Eine Genugtuung gibt es nur bei einer schweren Verletzung der Persönlichkeit. Wenn auch die Kündigung missbräuchlich war, gilt die Entschädigung dafür einen Teil schon ab.": "Compensation for non-material damage is only awarded for a serious violation of personality rights. If the dismissal was also abusive, the compensation for it already covers part of this.",
-  "Genugtuung bei Mobbing und Persönlichkeitsverletzung": "Compensation for bullying and violation of personality rights",
+  "Genugtuung bei Mobbing und Persönlichkeitsverletzung": "Compensation for bullying and personality violations",
   "Verletzt der Arbeitgeber die Persönlichkeit einer Mitarbeiterin oder eines Mitarbeiters schwer, kann das Gericht eine Genugtuung zusprechen (Art. {n} und {n} OR). Sie wird in Franken bemessen, nicht in Monatslöhnen, und hat kein gesetzliches Maximum. In den ausgewerteten Urteilen lag sie meist bei CHF {n} bis {n}, im Mittel bei CHF {n}; der höchste Betrag waren CHF {n}. In {n} von {n} Urteilen gab es gar keine Genugtuung.": "If the employer seriously violates an employee's personality rights, the court can award compensation for non-material damage (Art. {n} and {n} CO). It is set in francs, not in months' pay, and has no statutory maximum. In the judgments analysed, it was usually CHF {n} to {n}, with a median of CHF {n}; the highest amount was CHF {n}. In {n} of {n} judgments, nothing was awarded.",
   "Art der Verletzung": "Type of violation",
   "Urteile mit Genugtuung": "Judgments with an award",
@@ -2195,7 +2195,12 @@
   "PDF erstellen": "Create PDF",
   "optional": "optional",
   "für den Betrag in Franken": "for the amount in francs",
-  "Schnell: wenige Angaben, sofort ein Ergebnis. Detailliert: genauere Schätzung mit Umständen, Kosten in Franken und PDF-Bericht; alle zusätzlichen Angaben sind freiwillig.": "Quick: a few details, instant result. Detailed: a more precise estimate with circumstances, costs in francs and a PDF report; all additional details are optional."
+  "Schnell: wenige Angaben, sofort ein Ergebnis. Detailliert: genauere Schätzung mit Umständen, Kosten in Franken und PDF-Bericht; alle zusätzlichen Angaben sind freiwillig.": "Quick: a few details, instant result. Detailed: a more precise estimate with circumstances, costs in francs and a PDF report; all additional details are optional.",
+  "Wie wird geschätzt?": "How is the estimate calculated?",
+  "Risikoanalyse vor einer geplanten Kündigung": "Risk analysis before a planned dismissal",
+  "Vergleichsrechnung: Vergleich oder Prozess": "Settlement calculation: settle or go to court",
+  "Ähnlichste Schweizer Urteile zum Fall": "Most similar Swiss judgments for the case",
+  "PDF-Bericht mit Gesetzestexten": "PDF report with statutory texts"
  },
  "sub": {
   "Ereignis vom ": "Event of ",

@@ -313,6 +313,7 @@ def build_page(B_, R, BG, K):
                 ("Streitwert bis CHF 30’000", "vor den kantonalen Gerichten keine Gerichtskosten (Art. 114 ZPO), am Bundesgericht eine reduzierte Gebühr (Art. 65 BGG)"),
                 ("Wer verliert", "trägt die Gerichtskosten und zahlt der Gegenseite in der Regel eine Parteientschädigung; die eigenen Anwaltskosten kommen dazu")]
     csv_name = "urteilsstatistik-arbeitsrecht.csv"
+    csv_url = re.sub(r"(?:fr|it|en)/$", "", B_.SITE_URL) + "urteile/" + csv_name  # die CSV liegt nur einmal im Stammverzeichnis
     upd = B_.d_short(R["stand"]) if R.get("stand") else ""
     faq = [("Wie gross sind die Chancen einer Beschwerde ans Bundesgericht im Arbeitsrecht?",
             f"Gering: Von {chf(n_s)} Beschwerden, über die das Bundesgericht seit {j0} in der Sache entschieden hat, waren nach Aktualität gewichtet {fmt(p_s, 0)} % ganz oder teilweise erfolgreich. Arbeitgebende hatten mit {fmt(ag[2], 0)} % etwas bessere Chancen als Arbeitnehmende mit {fmt(an[2], 0)} %. Das Bundesgericht prüft den Sachverhalt nur auf Willkür und greift beim Ermessen der kantonalen Gerichte (etwa bei der Höhe einer Entschädigung) nur zurückhaltend ein."),
@@ -386,7 +387,7 @@ def build_page(B_, R, BG, K):
 <p><b>Dienstjahre und Alter:</b> Aus den Urteilen mit bekannten Dienstjahren beziehungsweise bekanntem Alter wird per gewichteter Regression geschätzt, wie stark beides die Entschädigung erhöht (Dienstjahre logarithmisch, Alter ab 45 Jahren). Weil Alter und Dienstjahre eng zusammenhängen, wird der Alterseffekt nur zur Hälfte angerechnet.</p>
 <p><b>Abgleich:</b> Kantonale Urteile werden über Kanton, Datum und Inhalt mit den Bundesgerichtsurteilen verknüpft. Hat das Bundesgericht eine Beschwerde gutgeheissen oder die Sache zurückgewiesen, fällt das kantonale Urteil aus der Statistik.</p>
 <p><b>Grenzen:</b> Ans Bundesgericht gelangen nur strittige Fälle mit genügendem Streitwert; die meisten Streitigkeiten enden mit einem Vergleich und erscheinen in keiner Statistik. Die Erfolgsquote am Bundesgericht sagt deshalb nichts über die Chancen vor der ersten Instanz. Die Statistik ersetzt keine Beratung im Einzelfall.</p>
-<p><b>Download:</b> <a href="{csv_name}" download>alle ausgewerteten Urteile als CSV</a> (Aktenzeichen, Datum, Gericht, Ausgang, Thema, Entschädigung). Stand: {upd}. Die Daten werden monatlich aktualisiert.</p>
+<p><b>Download:</b> <a href="{csv_url}" download>alle ausgewerteten Urteile als CSV</a> (Aktenzeichen, Datum, Gericht, Ausgang, Thema, Entschädigung). Stand: {upd}. Die Daten werden monatlich aktualisiert.</p>
 </div>
 
 <h2>Häufige Fragen</h2>
@@ -400,7 +401,7 @@ def build_page(B_, R, BG, K):
            "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
            "temporalCoverage": f"{j0}/{j1}", "spatialCoverage": "Schweiz",
            "keywords": ["Arbeitsrecht", "Bundesgericht", "missbräuchliche Kündigung", "fristlose Kündigung", "Entschädigung", "Statistik"],
-           "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": B_.SITE_URL + "urteile/" + csv_name}]},
+           "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": csv_url}]},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": qq, "acceptedAnswer": {"@type": "Answer", "text": a}} for qq, a in faq]},
           B_.breadcrumb([("Home", B_.SITE_URL), ("Urteile", B_.SITE_URL + "urteile/"), ("Statistik", B_.SITE_URL + "urteile/statistik.html")])]
     B_.write("urteile/statistik.html", B_.layout("Urteils-Statistik Arbeitsrecht: Wer gewinnt vor Gericht?", body, 1, active="urteile", ld=ld, cat="arbeitsrecht",
@@ -627,7 +628,7 @@ al1:'Ältere Mitarbeitende:',al2:'Bei Personen ab 55 sprachen die Gerichte im Mi
 ab1:'Abgangsentschädigung prüfen:',ab2:'Endet das Arbeitsverhältnis ab 50 Jahren und nach 20 oder mehr Dienstjahren, schuldet der Arbeitgeber eine Abgangsentschädigung, auch wenn die Kündigung nicht missbräuchlich ist (Art. 339b OR). Vertraglich kann sie festgelegt werden, aber nicht unter 2 Monatslöhnen; sonst setzt sie das Gericht fest, höchstens auf 8 Monatslöhne (Art. 339c OR). Leistungen der Pensionskasse, die der Arbeitgeber finanziert hat, dürfen abgezogen werden (Art. 339d OR). Deshalb fällt sie in der Praxis oft ganz oder teilweise weg.',ab3:'Bei deinem Lohn entsprechen 2 bis 8 Monatslöhne',
 
 fk:{rache:'Rachekündigung',krankheit:'Krankheit',schwanger:'Schwangerschaft',gewerkschaft:'Gewerkschaft',persoenlichkeit:'Persönlichkeitsverletzung',verdacht:'Verdacht',anhoerung:'ohne Anhörung',mitverschulden:'Mitverschulden'},
-aehnlich:'Die ähnlichsten Urteile',dj:'Jahre im Betrieb',dj1:'Jahr im Betrieb',alt:'Jahre alt',wenig:'Zu wenig vergleichbare Urteile.',bger:'vom Bundesgericht bestätigt'};
+aehnlich:'Die ähnlichsten Urteile',how:'Wie wird geschätzt?',dj:'Jahre im Betrieb',dj1:'Jahr im Betrieb',alt:'Jahre alt',wenig:'Zu wenig vergleichbare Urteile.',bger:'vom Bundesgericht bestätigt'};
 var out=document.getElementById('es-out');
 function num(id){var v=parseFloat((document.getElementById(id).value||'').replace(/[’' ]/g,'').replace(',','.'));return isNaN(v)?null:v;}
 function wq(arr,p){var s=arr.slice().sort(function(a,b){return a.v-b.v;});var tot=0;s.forEach(function(x){tot+=x.w;});var acc=0;for(var i=0;i<s.length;i++){acc+=s[i].w;if(acc>=tot*p)return s[i].v;}return s.length?s[s.length-1].v:null;}
@@ -650,11 +651,11 @@ function runGt(mv){
  var med=wq(arr,0.5)*(1-(mv.a+mv.b)/2),lo=wq(arr,0.25)*(1-mv.b),hi=wq(arr,0.75)*(1-mv.a),nk=pos.filter(function(c){return c.k===k;}).length;
  var h='<div class="es-result"><p class="es-big">'+(lo===hi?chf0(lo):chf0(lo)+' – '+chf0(hi))+'</p>';
  h+='<p class="es-med">'+L.oft+' <b>'+chf0(med)+'</b> · '+L.gtmax+' '+chf0(GS.max||0)+'</p>';
- h+='<p class="es-basis">'+L.gt1+' '+pos.length+' '+L.gt2+(k?' '+L.gt3+' '+nk+' '+L.gt4:'')+' '+L.gt5+' '+(G.length-pos.length)+' '+L.gt6+'</p>'+mvtxt(mv)+'</div>';
+ h+='<details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.gt1+' '+pos.length+' '+L.gt2+(k?' '+L.gt3+' '+nk+' '+L.gt4:'')+' '+L.gt5+' '+(G.length-pos.length)+' '+L.gt6+'</p></details>'+mvtxt(mv)+'</div>';
  pos.sort(function(a,b){return b._w-a._w||(+b.y)-(+a.y);});
  h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
  pos.slice(0,8).forEach(function(c){var same=c.k===k;
-  h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+chf0(c.b)+'</span><span class="es-sim '+(same?'s1':'s3')+'">'+(L.gk[c.k]||'')+'</span>'+(c.z?'':'')+'</li>';});
+  h+='<li><div class="es-c1"><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a><span class="es-m">'+chf0(c.b)+'</span><span class="es-sim '+(same?'s1':'s3')+'">'+(L.gk[c.k]||'')+'</span></div><small>'+c.g+', '+c.y+'</small></li>';});
  h+='</ol>';
  window.ES_LAST={art:'gt',k:k,mv:mv,med:med,lo:lo,hi:hi,n:pos.length,top:pos.slice(0,6).map(function(c){return {r:c.r,g:c.g,y:c.y,b:c.b,k:c.k,u:c.u};})};
  out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();if(!window.ES_NOSCROLL)out.scrollIntoView({behavior:'smooth',block:'nearest'});}
@@ -694,13 +695,13 @@ h+='<p class="es-med">'+L.oft+' <b>'+fm(med)+' '+mlw(med)+'</b>'+(lohn?' (≈ <b
 h+='<div class="es-scale" aria-hidden="true"><span class="es-range" style="left:'+pl+'%;width:'+Math.max(2,ph-pl)+'%"></span><span class="es-dot" style="left:'+pos+'%"></span><span class="es-t0">0</span><span class="es-t6">'+L.max+'</span></div>';
 var AU=(window.US_AUS||{})[art],TR=(window.US_TREF||{})[art==='glg'?'336a':art];
 if(AU&&(art==='336a'||art==='337c')){var evm=r2(med*(1-AU.nichts/100));h+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
-h+='<p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+String(TR.abw).replace('.',',')+' '+L.t4:'')+'</p>'+mvtxt(mv)+'</div>';
+h+='<details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+String(TR.abw).replace('.',',')+' '+L.t4:'')+'</p></details>'+mvtxt(mv)+'</div>';
 h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
 var wmax=pool.length?pool[0]._w:1;
 pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)info.push(fm(c.d)+' '+(c.d===1?L.dj1:L.dj));if(c.al)info.push(c.al+' '+L.alt);
  c._t.forEach(function(k){info.push('✓ '+(L.fk[k]||k));});if(c.b)info.push(L.bger);
  var q=c._w/wmax,lab=q>0.66?L.s1:(q>0.33?L.s2:L.s3),cls=q>0.66?'s1':(q>0.33?'s2':'s3');
- h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+(Math.abs(c._v-c.m)>=0.25?' <small class="es-adj">('+L.fuerdich+' '+fm(c._v)+')</small>':'')+'</span><span class="es-sim '+cls+'">'+lab+'</span>'+(info.length?'<small>'+info.join(' · ')+'</small>':'')+'</li>';});
+ h+='<li><div class="es-c1"><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+(Math.abs(c._v-c.m)>=0.25?' <span class="es-adj">('+L.fuerdich+' '+fm(c._v)+')</span>':'')+'</span><span class="es-sim '+cls+'">'+lab+'</span></div><small>'+[c.g+', '+c.y].concat(info).join(' · ')+'</small></li>';});
 h+='</ol>';
 var ex='';
 if(fac.indexOf('persoenlichkeit')>=0&&GS.n_pos)ex+='<p><b>'+L.ph1+'</b> '+L.ph2+' '+chf0(GS.lo)+' – '+chf0(GS.hi)+'. '+L.ph3+'</p>';
@@ -944,6 +945,8 @@ def build_rechner(B_, R, K):
            "operatingSystem": "Web", "url": B_.SITE_URL + "rechner/entschaedigung.html", "inLanguage": "de-CH", "isAccessibleForFree": True,
            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF"}, "publisher": B_.PUBLISHER_LD,
            "description": f"Schätzt die Entschädigung bei missbräuchlicher und ungerechtfertigter fristloser Kündigung in der Schweiz anhand von {n} Gerichtsurteilen.",
+           "featureList": ["Risikoanalyse vor einer geplanten Kündigung", "Vergleichsrechnung: Vergleich oder Prozess", "Ähnlichste Schweizer Urteile zum Fall",
+                           "PDF-Bericht mit Gesetzestexten", "Genugtuung bei Mobbing und Persönlichkeitsverletzung"],
            "isBasedOn": B_.SITE_URL + "urteile/statistik.html", "dateModified": (R.get("stand") or "")[:10] or None},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": qq, "acceptedAnswer": {"@type": "Answer", "text": a}} for qq, a in faq]},
           B_.breadcrumb([("Home", B_.SITE_URL), ("Tools", B_.SITE_URL + "tools.html"), ("Rechner", B_.SITE_URL + "rechner/"), ("Kündigungskosten-Schätzer", B_.SITE_URL + "rechner/entschaedigung.html")])]

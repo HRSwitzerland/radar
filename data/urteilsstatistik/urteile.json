@@ -777,7 +777,8 @@
 "schwanger",
 "mitverschulden",
 "verdacht"
-]
+],
+"dienstjahre": 3
 }
 },
 {
@@ -1885,7 +1886,8 @@
 },
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 0.5
 }
 },
 {
@@ -2801,7 +2803,8 @@
 "faktoren": [
 "persoenlichkeit",
 "mitverschulden"
-]
+],
+"dienstjahre": 0
 }
 },
 {
@@ -4172,7 +4175,8 @@
 "faktoren": [
 "krankheit",
 "anhoerung"
-]
+],
+"dienstjahre": 1
 }
 },
 {
@@ -5166,7 +5170,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "mitverschulden"
-]
+],
+"dienstjahre": 1.5
 }
 },
 {
@@ -6409,7 +6414,8 @@
 "mitverschulden",
 "anhoerung"
 ],
-"alter": 46
+"alter": 46,
+"dienstjahre": 6
 }
 },
 {
@@ -7396,7 +7402,9 @@
 "faktoren": [
 "rache",
 "mitverschulden"
-]
+],
+"dienstjahre": 5.5,
+"alter": 61
 }
 },
 {
@@ -8543,7 +8551,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "mitverschulden"
-]
+],
+"dienstjahre": 22
 }
 },
 {
@@ -8718,11 +8727,7 @@
 "kosten": 9000,
 "verfahren": false,
 "laenge": 35166,
-"entsch": {
-"art": "336a",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 4900,
 "jahr_kuendigung": null,
@@ -9215,15 +9220,16 @@
 "verfahren": false,
 "laenge": 36625,
 "entsch": {
-"art": "336a",
+"art": "337c",
 "mt": 2,
-"quelle": "auto"
+"quelle": "manuell"
 },
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
 "verdacht"
-]
+],
+"dienstjahre": 4.5
 }
 },
 {
@@ -9247,15 +9253,16 @@
 "verfahren": false,
 "laenge": 40012,
 "entsch": {
-"art": "336a",
+"art": "337c",
 "mt": 3,
-"quelle": "auto"
+"quelle": "manuell"
 },
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
 "verdacht"
-]
+],
+"dienstjahre": 7
 }
 },
 {
@@ -9362,7 +9369,8 @@
 "faktoren": [
 "persoenlichkeit",
 "mitverschulden"
-]
+],
+"dienstjahre": 1.5
 }
 },
 {
@@ -10054,7 +10062,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "anhoerung"
-]
+],
+"dienstjahre": 1
 }
 },
 {
@@ -10751,7 +10760,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "mitverschulden"
-]
+],
+"dienstjahre": 3.5
 }
 },
 {
@@ -11293,7 +11303,8 @@
 "schwanger",
 "persoenlichkeit",
 "mitverschulden"
-]
+],
+"dienstjahre": 2
 }
 },
 {
@@ -11602,11 +11613,7 @@
 "kosten": 6000,
 "verfahren": false,
 "laenge": 23045,
-"entsch": {
-"art": "337c",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 21000,
 "jahr_kuendigung": null,
@@ -12914,7 +12921,8 @@
 "persoenlichkeit",
 "mitverschulden",
 "verdacht"
-]
+],
+"dienstjahre": 4.5
 }
 },
 {
@@ -13350,7 +13358,8 @@
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
-]
+],
+"dienstjahre": 1
 }
 },
 {
@@ -14923,8 +14932,8 @@
 "laenge": 30448,
 "entsch": {
 "art": "336a",
-"mt": 5.8,
-"quelle": "auto"
+"mt": 3,
+"quelle": "manuell"
 },
 "merkmale": {
 "jahr_kuendigung": null,
@@ -14932,7 +14941,9 @@
 "krankheit",
 "persoenlichkeit",
 "mitverschulden"
-]
+],
+"dienstjahre": 3,
+"alter": 57
 }
 },
 {
@@ -15252,7 +15263,8 @@
 },
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 0
 }
 },
 {
@@ -15556,7 +15568,8 @@
 "faktoren": [
 "rache",
 "verdacht"
-]
+],
+"dienstjahre": 1.5
 }
 },
 {
@@ -20819,7 +20832,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
-]
+],
+"dienstjahre": 18
 }
 },
 {
@@ -21132,7 +21146,8 @@
 "krankheit",
 "verdacht",
 "anhoerung"
-]
+],
+"dienstjahre": 0.5
 }
 },
 {
@@ -21494,7 +21509,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "verdacht"
-]
+],
+"dienstjahre": 7.5
 }
 },
 {
@@ -23159,7 +23175,8 @@
 "faktoren": [
 "verdacht",
 "anhoerung"
-]
+],
+"dienstjahre": 1
 }
 },
 {
@@ -24479,11 +24496,7 @@
 "kosten": 2000,
 "verfahren": false,
 "laenge": 20508,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 5500,
 "jahr_kuendigung": null,
@@ -24724,7 +24737,8 @@
 },
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"alter": 63
 }
 },
 {
@@ -25432,7 +25446,7 @@
 "alter": 64,
 "jahr_kuendigung": null,
 "faktoren": [],
-"dienstjahre": 13
+"dienstjahre": 12.5
 }
 },
 {
@@ -26249,7 +26263,8 @@
 "mitverschulden",
 "anhoerung"
 ],
-"dienstjahre": 0.5
+"dienstjahre": 0.5,
+"alter": 44
 }
 },
 {
@@ -27360,7 +27375,7 @@
 "faktoren": [
 "krankheit"
 ],
-"dienstjahre": 12
+"dienstjahre": 15.5
 }
 },
 {
@@ -30065,11 +30080,7 @@
 "kosten": 600,
 "verfahren": false,
 "laenge": 13475,
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "lohn": 3700,
 "jahr_kuendigung": null,
@@ -30955,7 +30966,8 @@
 "krankheit",
 "verdacht",
 "anhoerung"
-]
+],
+"dienstjahre": 1
 }
 },
 {
@@ -32328,7 +32340,9 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "mitverschulden"
-]
+],
+"dienstjahre": 12,
+"alter": 34
 }
 },
 {
@@ -32822,7 +32836,9 @@
 "krankheit",
 "persoenlichkeit",
 "mitverschulden"
-]
+],
+"dienstjahre": 3,
+"alter": 58
 }
 },
 {
@@ -33647,8 +33663,8 @@
 "lohn": 10650,
 "jahr_kuendigung": null,
 "faktoren": [],
-"dienstjahre": 4,
-"alter": 65
+"dienstjahre": 4.5,
+"alter": 66
 }
 },
 {
@@ -34007,7 +34023,7 @@
 "quelle": "manuell"
 },
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 22,
 "alter": 50,
 "lohn": 12337,
 "jahr_kuendigung": 2014,
@@ -35252,7 +35268,7 @@
 "mitverschulden",
 "verdacht"
 ],
-"dienstjahre": 7
+"dienstjahre": 6.5
 }
 },
 {
@@ -35642,7 +35658,8 @@
 "faktoren": [
 "persoenlichkeit",
 "mitverschulden"
-]
+],
+"dienstjahre": 1
 }
 },
 {
@@ -35879,7 +35896,8 @@
 "krankheit",
 "persoenlichkeit",
 "mitverschulden"
-]
+],
+"dienstjahre": 4
 }
 },
 {
@@ -36187,7 +36205,9 @@
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
-]
+],
+"dienstjahre": 5,
+"alter": 48
 }
 },
 {
@@ -36272,7 +36292,8 @@
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [],
-"alter": 57
+"alter": 57,
+"dienstjahre": 21.5
 }
 },
 {
@@ -36384,7 +36405,8 @@
 "schwanger",
 "gewerkschaft",
 "verdacht"
-]
+],
+"dienstjahre": 15.5
 }
 },
 {
@@ -36827,7 +36849,8 @@
 "rache",
 "krankheit",
 "mitverschulden"
-]
+],
+"dienstjahre": 1.5
 }
 },
 {
@@ -36990,7 +37013,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
-]
+],
+"dienstjahre": 1
 }
 },
 {
@@ -37606,7 +37630,8 @@
 "krankheit",
 "mitverschulden",
 "anhoerung"
-]
+],
+"dienstjahre": 7.5
 }
 },
 {
@@ -38261,7 +38286,8 @@
 "faktoren": [
 "verdacht",
 "anhoerung"
-]
+],
+"dienstjahre": 1.5
 }
 },
 {
@@ -38696,7 +38722,8 @@
 "faktoren": [
 "krankheit",
 "anhoerung"
-]
+],
+"dienstjahre": 3
 }
 },
 {
@@ -39402,11 +39429,11 @@
 "laenge": 34142,
 "entsch": {
 "art": "336a",
-"mt": 2,
-"quelle": "chf-hand"
+"mt": 1,
+"quelle": "manuell"
 },
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 0.5,
 "lohn": 4200,
 "jahr_kuendigung": 2014,
 "faktoren": [
@@ -40363,7 +40390,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "schwanger"
-]
+],
+"dienstjahre": 10.5
 }
 },
 {
@@ -40741,7 +40769,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "anhoerung"
-]
+],
+"dienstjahre": 9
 }
 },
 {
@@ -40972,7 +41001,8 @@
 "merkmale": {
 "lohn": 5250,
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 3.5
 }
 },
 {
@@ -42614,7 +42644,8 @@
 "krankheit",
 "mitverschulden",
 "anhoerung"
-]
+],
+"dienstjahre": 1.5
 }
 },
 {
@@ -43430,7 +43461,9 @@
 "faktoren": [
 "mitverschulden",
 "anhoerung"
-]
+],
+"dienstjahre": 2,
+"alter": 50
 }
 },
 {
@@ -43748,11 +43781,7 @@
 "kosten": 2000,
 "verfahren": false,
 "laenge": 31888,
-"entsch": {
-"art": "336a",
-"mt": 6,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "alter": 63,
 "lohn": 6250,
@@ -44062,7 +44091,8 @@
 "krankheit",
 "mitverschulden",
 "verdacht"
-]
+],
+"dienstjahre": 12.5
 }
 },
 {
@@ -44191,7 +44221,8 @@
 "krankheit",
 "mitverschulden"
 ],
-"alter": 43
+"alter": 43,
+"dienstjahre": 7
 }
 },
 {
@@ -44756,7 +44787,7 @@
 "krankheit",
 "persoenlichkeit"
 ],
-"dienstjahre": 19
+"dienstjahre": 18.5
 }
 },
 {
@@ -45354,7 +45385,8 @@
 },
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 0.5
 }
 },
 {
@@ -45857,7 +45889,7 @@
 "quelle": "manuell"
 },
 "merkmale": {
-"dienstjahre": 3.0,
+"dienstjahre": 1.5,
 "jahr_kuendigung": 2021,
 "faktoren": [
 "persoenlichkeit",
@@ -46251,7 +46283,8 @@
 },
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 4
 }
 },
 {
@@ -49002,7 +49035,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
-]
+],
+"dienstjahre": 19
 }
 },
 {
@@ -49132,7 +49166,8 @@
 "merkmale": {
 "lohn": 9000,
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 1
 }
 },
 {
@@ -49161,7 +49196,7 @@
 "quelle": "manuell"
 },
 "merkmale": {
-"dienstjahre": 3.0,
+"dienstjahre": 3.5,
 "alter": 51,
 "lohn": 2400,
 "jahr_kuendigung": 2021,
@@ -50123,7 +50158,8 @@
 "krankheit",
 "mitverschulden",
 "anhoerung"
-]
+],
+"dienstjahre": 9.5
 }
 },
 {

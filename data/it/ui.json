@@ -2195,7 +2195,12 @@
   "PDF erstellen": "Crea PDF",
   "optional": "facoltativo",
   "für den Betrag in Franken": "per l’importo in franchi",
-  "Schnell: wenige Angaben, sofort ein Ergebnis. Detailliert: genauere Schätzung mit Umständen, Kosten in Franken und PDF-Bericht; alle zusätzlichen Angaben sind freiwillig.": "Rapida: pochi dati, risultato immediato. Dettagliata: stima più precisa con circostanze, costi in franchi e rapporto PDF; tutti i dati aggiuntivi sono facoltativi."
+  "Schnell: wenige Angaben, sofort ein Ergebnis. Detailliert: genauere Schätzung mit Umständen, Kosten in Franken und PDF-Bericht; alle zusätzlichen Angaben sind freiwillig.": "Rapida: pochi dati, risultato immediato. Dettagliata: stima più precisa con circostanze, costi in franchi e rapporto PDF; tutti i dati aggiuntivi sono facoltativi.",
+  "Wie wird geschätzt?": "Come viene calcolata la stima?",
+  "Risikoanalyse vor einer geplanten Kündigung": "Analisi dei rischi prima di una disdetta prevista",
+  "Vergleichsrechnung: Vergleich oder Prozess": "Calcolo della transazione: transazione o processo",
+  "Ähnlichste Schweizer Urteile zum Fall": "Sentenze svizzere più simili al caso",
+  "PDF-Bericht mit Gesetzestexten": "Rapporto PDF con i testi di legge"
  },
  "sub": {
   "Ereignis vom ": "Evento del ",

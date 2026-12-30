@@ -1393,3 +1393,17 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 #es-b-teaser p { margin: 4px 0 12px; }
 .es-bf[hidden], #es-b-teaser[hidden] { display: none !important; }
 .es-opt, .field label .es-opt, .field small.es-opt { display: inline; font-weight: 400; font-size: .78rem; color: var(--muted); margin: 0 0 0 4px; }
+.es-cases li { line-height: 1.45; }
+.es-cases .es-c1 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
+.es-cases .es-c1 .es-m { margin-left: 0; }
+.es-cases .es-c1 .es-sim { margin-left: 0; }
+.es-cases .es-adj { display: inline; font-size: .78rem; font-weight: 400; color: var(--muted); margin-left: 2px; }
+.es-how { margin-top: 8px; }
+.es-how summary { cursor: pointer; font-size: .85rem; font-weight: 600; color: var(--muted); }
+.es-how summary:hover { color: var(--ink); }
+.es-how .es-basis { margin-top: 6px; }
+.es-check li:has(input)::before { content: none; }
+.es-check li:has(input) { padding-left: 0; }
+.es-check label { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; }
+.es-check input { flex: 0 0 auto; width: 18px; height: 18px; margin: .15em 0 0; accent-color: var(--catc, var(--accent)); }
+.es-check input:checked + span { color: var(--muted); text-decoration: line-through; text-decoration-color: rgba(0,0,0,.25); }

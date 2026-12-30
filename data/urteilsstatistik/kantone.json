@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-30",
+"stand": "2026-12-31",
 "urteile": [
 {
 "id": "NE_TC_005_CCC-1995-6997_1996-01-10",
@@ -3606,11 +3606,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -3633,11 +3629,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -3660,11 +3652,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -3687,11 +3675,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -3714,11 +3698,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -3741,11 +3721,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -3768,11 +3744,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -3795,11 +3767,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -3822,11 +3790,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -3849,11 +3813,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "336a",
-"mt": 2,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -7803,7 +7763,8 @@
 "faktoren": [
 "krankheit",
 "verdacht"
-]
+],
+"dienstjahre": 4
 },
 "laenge": 10339,
 "url": "https://entscheidsuche.ch/docs/TI_Gerichte/TI_TRAC_002_12-2001-57_2001-07-18.html"
@@ -11687,7 +11648,7 @@
 "persoenlichkeit",
 "mitverschulden"
 ],
-"dienstjahre": 9
+"dienstjahre": 9.5
 },
 "laenge": 21856,
 "url": "https://entscheidsuche.ch/docs/NE_Omni/NE_TC_005_CCC-2003-34-35_2003-07-21.html"
@@ -12374,7 +12335,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.5,
+"dienstjahre": 1,
 "jahr_kuendigung": 2003,
 "faktoren": [
 "gewerkschaft",
@@ -12558,7 +12519,8 @@
 "faktoren": [
 "mitverschulden",
 "verdacht"
-]
+],
+"dienstjahre": 2
 },
 "laenge": 56320,
 "url": "https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_006_ZF-2003-59_2004-03-16.pdf"
@@ -12924,7 +12886,8 @@
 "krankheit",
 "mitverschulden",
 "anhoerung"
-]
+],
+"alter": 40
 },
 "laenge": 31344,
 "url": "https://entscheidsuche.ch/docs/NE_Omni/NE_TC_001_CC-2001-62_2004-05-10.html"
@@ -13987,11 +13950,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "337c",
-"mt": 1,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": [
@@ -14285,7 +14244,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 10,
 "jahr_kuendigung": 1999,
 "faktoren": [
 "mitverschulden"
@@ -14541,7 +14500,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
-]
+],
+"alter": 38
 },
 "laenge": 37391,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-27612-2002_2004-09-23.pdf"
@@ -15102,7 +15062,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": null,
+"dienstjahre": 0,
 "jahr_kuendigung": 2002,
 "faktoren": [
 "gewerkschaft",
@@ -17651,12 +17611,13 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": null,
+"dienstjahre": 20,
 "jahr_kuendigung": 2002,
 "faktoren": [
 "krankheit",
 "anhoerung"
-]
+],
+"alter": 55
 },
 "laenge": 13210,
 "url": "https://entscheidsuche.ch/docs/NE_Omni/NE_TC_005_CCC-2005-16_2005-09-21.html"
@@ -17685,7 +17646,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "persoenlichkeit"
-]
+],
+"dienstjahre": 1.5
 },
 "laenge": 16936,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-27205-2004_2005-09-23.pdf"
@@ -17774,7 +17736,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1,
+"dienstjahre": 0.5,
 "jahr_kuendigung": 2001,
 "faktoren": [
 "krankheit",
@@ -18899,7 +18861,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
-]
+],
+"dienstjahre": 2.5
 },
 "laenge": 44316,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-6628-2001_2006-02-07.pdf"
@@ -20932,7 +20895,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "mitverschulden"
-]
+],
+"dienstjahre": 6.5
 },
 "laenge": 35184,
 "url": "https://entscheidsuche.ch/docs/NE_Omni/NE_TC_001_CC-2002-116_2006-12-29.html"
@@ -22871,7 +22835,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 14.0,
+"dienstjahre": 16,
 "alter": 53,
 "jahr_kuendigung": 2005,
 "faktoren": [
@@ -23463,7 +23427,9 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
-]
+],
+"dienstjahre": 1.5,
+"alter": 38
 },
 "laenge": 66935,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-5021-2006_2007-07-06.pdf"
@@ -24758,7 +24724,8 @@
 "faktoren": [
 "rache",
 "gewerkschaft"
-]
+],
+"dienstjahre": 2.5
 },
 "laenge": 23539,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-17258-2006_2007-11-23.pdf"
@@ -25591,7 +25558,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 0.5,
 "jahr_kuendigung": 2005,
 "faktoren": [
 "krankheit",
@@ -26451,7 +26418,8 @@
 "krankheit",
 "mitverschulden",
 "verdacht"
-]
+],
+"dienstjahre": 1.5
 },
 "laenge": 42622,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-28098-2006_2008-05-06.pdf"
@@ -29092,7 +29060,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 5.0,
+"dienstjahre": 1.5,
 "lohn": 4925,
 "jahr_kuendigung": 2007,
 "faktoren": [
@@ -29102,7 +29070,8 @@
 "persoenlichkeit",
 "mitverschulden",
 "anhoerung"
-]
+],
+"alter": 28
 },
 "laenge": 26359,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-12236-2007_2009-03-10.pdf"
@@ -31645,7 +31614,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": null,
+"dienstjahre": 0,
 "jahr_kuendigung": 2008,
 "faktoren": [
 "krankheit",
@@ -32707,11 +32676,12 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 1.5,
 "jahr_kuendigung": 2009,
 "faktoren": [
 "mitverschulden"
-]
+],
+"alter": 53
 },
 "laenge": 20004,
 "url": "https://entscheidsuche.ch/docs/NE_Omni/NE_TC_005_CCC-2009-162_2010-03-02.html"
@@ -33497,7 +33467,8 @@
 "faktoren": [
 "krankheit",
 "verdacht"
-]
+],
+"dienstjahre": 1
 },
 "laenge": 23041,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-15509-2008_2010-05-11.pdf"
@@ -34861,7 +34832,8 @@
 },
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 9.5
 },
 "laenge": 11731,
 "url": "https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_005_100-2010-990_2010-08-31.html"
@@ -35359,7 +35331,8 @@
 "merkmale": {
 "lohn": 2900,
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 3.5
 },
 "laenge": 14031,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-12606-2009_2010-10-07.pdf"
@@ -37102,7 +37075,8 @@
 "krankheit",
 "schwanger",
 "mitverschulden"
-]
+],
+"dienstjahre": 5
 },
 "laenge": 23179,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_010_1f29dd4a-1617-428d-b899-6e92736bf63b.pdf"
@@ -38464,7 +38438,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": null,
+"dienstjahre": 4,
 "lohn": 7000,
 "jahr_kuendigung": 2009,
 "faktoren": [
@@ -41088,7 +41062,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "mitverschulden"
-]
+],
+"dienstjahre": 1.5
 },
 "laenge": 19336,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_de719943-a8e1-4a46-aafc-8d97cca75de5.pdf"
@@ -42595,7 +42570,9 @@
 "rache",
 "mitverschulden",
 "verdacht"
-]
+],
+"dienstjahre": 20.5,
+"alter": 42
 },
 "laenge": 98848,
 "url": "https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_001_400-12-152_2012-12-17.pdf"
@@ -42628,7 +42605,8 @@
 "krankheit",
 "persoenlichkeit",
 "verdacht"
-]
+],
+"dienstjahre": 2.5
 },
 "laenge": 41860,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_89a3d181-e31f-4639-bd59-9f0b91bebd79.pdf"
@@ -43924,7 +43902,8 @@
 "rache",
 "persoenlichkeit",
 "mitverschulden"
-]
+],
+"dienstjahre": 5.5
 },
 "laenge": 70827,
 "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_999_AN110043-L_2013-04-30.pdf"
@@ -44413,7 +44392,9 @@
 "mitverschulden",
 "verdacht",
 "anhoerung"
-]
+],
+"dienstjahre": 11,
+"alter": 40
 },
 "laenge": 53262,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_d30f9051-d740-4a87-a9bb-d10ce9e79aeb.pdf"
@@ -46743,7 +46724,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 1.5,
 "lohn": 5178,
 "jahr_kuendigung": 2011,
 "faktoren": [
@@ -54050,7 +54031,8 @@
 },
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 0
 },
 "laenge": 29423,
 "url": "https://entscheidsuche.ch/docs/TI_Gerichte/TI_TRAC_002_12-2013-181_2015-08-21.html"
@@ -56055,7 +56037,8 @@
 "mitverschulden",
 "anhoerung"
 ],
-"dienstjahre": 12
+"dienstjahre": 16,
+"alter": 37
 },
 "laenge": 29004,
 "url": "https://entscheidsuche.ch/docs/NE_Omni/NE_TC_002_CACIV-2015-38_2016-01-06.html"
@@ -56542,7 +56525,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"alter": 53,
+"alter": null,
 "lohn": 6300,
 "jahr_kuendigung": null,
 "faktoren": [
@@ -58250,7 +58233,8 @@
 "verdacht",
 "anhoerung"
 ],
-"alter": 61
+"alter": 61,
+"dienstjahre": 14
 },
 "laenge": 32693,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_e0f520de-faf0-40d3-8959-dd6f9097f4bb.pdf"
@@ -58932,7 +58916,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "mitverschulden"
-]
+],
+"dienstjahre": 1.5
 },
 "laenge": 64856,
 "url": "https://entscheidsuche.ch/docs/FR_Gerichte/FR_TC_001_102-2016-38_2016-08-22.pdf"
@@ -60267,7 +60252,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "rache"
-]
+],
+"dienstjahre": 2.5
 },
 "laenge": 23668,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_48d2b987-9031-466c-b2cd-58f0358f1129.pdf"
@@ -61308,7 +61294,8 @@
 "faktoren": [
 "krankheit",
 "mitverschulden"
-]
+],
+"dienstjahre": 0.5
 },
 "laenge": 23793,
 "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_LA170006_2017-03-21.pdf"
@@ -61337,7 +61324,8 @@
 "merkmale": {
 "alter": 42,
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 1.5
 },
 "laenge": 27730,
 "url": "https://entscheidsuche.ch/docs/NE_Omni/NE_TC_004_ARMC-2017-6_2017-03-22.html"
@@ -62633,7 +62621,8 @@
 "krankheit",
 "gewerkschaft",
 "mitverschulden"
-]
+],
+"dienstjahre": 2.5
 },
 "laenge": 38263,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-6934-2016_2017-06-21.pdf"
@@ -63566,7 +63555,8 @@
 "faktoren": [
 "krankheit",
 "schwanger"
-]
+],
+"dienstjahre": 3
 },
 "laenge": 29021,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_a3b2c177-f0a5-4740-b048-e1e0bc9b8371.pdf"
@@ -63767,7 +63757,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "anhoerung"
-]
+],
+"dienstjahre": 1.5
 },
 "laenge": 38604,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-4511-2016_2017-09-26.pdf"
@@ -64548,7 +64539,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 5.0,
+"dienstjahre": 5.5,
 "lohn": 5500,
 "jahr_kuendigung": 2015,
 "faktoren": [
@@ -64882,7 +64873,8 @@
 "krankheit",
 "persoenlichkeit",
 "mitverschulden"
-]
+],
+"alter": 34
 },
 "laenge": 67904,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_467cb2aa-dd39-42bb-85de-177275769c53.pdf"
@@ -65964,11 +65956,7 @@
 ],
 "bger": null,
 "bger_status": null,
-"entsch": {
-"art": "glg",
-"mt": 0.5,
-"quelle": "auto"
-},
+"entsch": null,
 "merkmale": {
 "jahr_kuendigung": null,
 "faktoren": []
@@ -67068,7 +67056,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 2,
 "lohn": 1850,
 "jahr_kuendigung": 2017,
 "faktoren": [
@@ -68075,7 +68063,8 @@
 "faktoren": [
 "mitverschulden",
 "verdacht"
-]
+],
+"dienstjahre": 0.5
 },
 "laenge": 54925,
 "url": "https://entscheidsuche.ch/docs/BS_Omni/BS_APG_001_ZB-2018-11_2018-09-27.html"
@@ -70658,7 +70647,9 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "verdacht"
-]
+],
+"dienstjahre": 3.5,
+"alter": 35
 },
 "laenge": 98655,
 "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_LA180004_2019-03-08.pdf"
@@ -70831,7 +70822,8 @@
 "persoenlichkeit",
 "mitverschulden",
 "verdacht"
-]
+],
+"dienstjahre": 4.5
 },
 "laenge": 64880,
 "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_LA180031_2019-03-20.pdf"
@@ -71302,7 +71294,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 4.5,
 "alter": 32,
 "lohn": 1650,
 "jahr_kuendigung": 2016,
@@ -71393,7 +71385,9 @@
 "mitverschulden",
 "verdacht",
 "anhoerung"
-]
+],
+"dienstjahre": 0.5,
+"alter": 25
 },
 "laenge": 87051,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_18977149-5d16-4be3-95af-921193ea36d9.pdf"
@@ -74301,7 +74295,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": null,
+"dienstjahre": 10,
 "lohn": 6690,
 "jahr_kuendigung": 2016,
 "faktoren": [
@@ -75791,7 +75785,8 @@
 "faktoren": [
 "rache",
 "persoenlichkeit"
-]
+],
+"dienstjahre": 1.5
 },
 "laenge": 59023,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_a0e6ffb6-c067-48b5-85bb-72d63d569d39.pdf"
@@ -76477,7 +76472,8 @@
 "faktoren": [
 "krankheit",
 "persoenlichkeit"
-]
+],
+"dienstjahre": 2.5
 },
 "laenge": 24568,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-30442-2018_2020-07-03.pdf"
@@ -77163,7 +77159,8 @@
 "faktoren": [
 "mitverschulden",
 "verdacht"
-]
+],
+"dienstjahre": 2
 },
 "laenge": 33600,
 "url": "https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_007_ZK2-2019-42_2020-09-07.pdf"
@@ -77375,7 +77372,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 0.5,
 "lohn": 4700,
 "jahr_kuendigung": 2018,
 "faktoren": [
@@ -78761,7 +78758,8 @@
 "rache",
 "verdacht",
 "anhoerung"
-]
+],
+"dienstjahre": 2
 },
 "laenge": 50250,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_ea1c09a4-ea87-4a3a-90e2-e33bf1970f1c.pdf"
@@ -78972,7 +78970,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 0.5,
 "jahr_kuendigung": 2018,
 "faktoren": [
 "krankheit",
@@ -80179,7 +80177,8 @@
 "faktoren": [
 "krankheit",
 "mitverschulden"
-]
+],
+"dienstjahre": 0.5
 },
 "laenge": 50024,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_ef3141d3-41d0-4cbb-9765-70353f662ed0.pdf"
@@ -80793,7 +80792,8 @@
 "krankheit",
 "gewerkschaft",
 "verdacht"
-]
+],
+"dienstjahre": 3.5
 },
 "laenge": 23055,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-30477-2018_2021-05-25.pdf"
@@ -82175,7 +82175,8 @@
 },
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 1.5
 },
 "laenge": 21433,
 "url": "https://entscheidsuche.ch/docs/TI_Gerichte/TI_TRAC_002_12-2021-39_2021-09-15.html"
@@ -82705,7 +82706,8 @@
 "krankheit",
 "mitverschulden",
 "anhoerung"
-]
+],
+"dienstjahre": 16.5
 },
 "laenge": 57163,
 "url": "https://entscheidsuche.ch/docs/NE_Omni/NE_TC_002_CACIV-2021-50_2021-11-02.html"
@@ -84638,7 +84640,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
-]
+],
+"dienstjahre": 0.5
 },
 "laenge": 84568,
 "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_LA210023_2022-04-06.pdf"
@@ -84731,7 +84734,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 0.5,
 "lohn": 10900,
 "jahr_kuendigung": 2019,
 "faktoren": [
@@ -84793,7 +84796,8 @@
 "rache",
 "krankheit",
 "gewerkschaft"
-]
+],
+"alter": 55
 },
 "laenge": 56714,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-24100-2020_2022-04-11.pdf"
@@ -87180,7 +87184,8 @@
 "faktoren": [
 "mitverschulden",
 "anhoerung"
-]
+],
+"alter": 37
 },
 "laenge": 37237,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_de4cd8db-c6dc-4797-a175-03bf01e1feb5.pdf"
@@ -87524,7 +87529,9 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "krankheit"
-]
+],
+"dienstjahre": 6,
+"alter": 50
 },
 "laenge": 58696,
 "url": "https://entscheidsuche.ch/docs/FR_Gerichte/FR_TC_001_102-2022-19_2022-11-09.pdf"
@@ -87695,7 +87702,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "mitverschulden"
-]
+],
+"dienstjahre": 1.5
 },
 "laenge": 33239,
 "url": "https://entscheidsuche.ch/docs/TI_Gerichte/TI_TRAC_002_12-2022-104_2022-11-15.html"
@@ -88420,7 +88428,8 @@
 },
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 0
 },
 "laenge": 29353,
 "url": "https://entscheidsuche.ch/docs/BS_Omni/BS_APG_001_BEZ-2022-53_2023-01-18.html"
@@ -89325,7 +89334,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "gewerkschaft"
-]
+],
+"dienstjahre": 9
 },
 "laenge": 47804,
 "url": "https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_007_ZK2-2022-33_2023-03-08.pdf"
@@ -90166,7 +90176,8 @@
 "persoenlichkeit",
 "mitverschulden",
 "anhoerung"
-]
+],
+"dienstjahre": 6.5
 },
 "laenge": 69108,
 "url": "https://entscheidsuche.ch/docs/FR_Gerichte/FR_TC_001_102-2022-86_2023-05-23.pdf"
@@ -91544,7 +91555,8 @@
 "faktoren": [
 "rache",
 "krankheit"
-]
+],
+"dienstjahre": 3
 },
 "laenge": 46829,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_54719847-5b29-49fd-8f00-5a11be6a3e04.pdf"
@@ -91846,7 +91858,9 @@
 "gewerkschaft",
 "mitverschulden",
 "anhoerung"
-]
+],
+"dienstjahre": 2.5,
+"alter": 57
 },
 "laenge": 80378,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_0e147c21-f46b-4bde-a26c-f691dbb04cae.pdf"
@@ -93567,7 +93581,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 1.0,
+"dienstjahre": 0.5,
 "jahr_kuendigung": 2020,
 "faktoren": [
 "mitverschulden",
@@ -94523,7 +94537,8 @@
 "persoenlichkeit",
 "anhoerung"
 ],
-"alter": 52
+"alter": 52,
+"dienstjahre": 7.5
 },
 "laenge": 49272,
 "url": "https://entscheidsuche.ch/docs/VD_FindInfo/VD_TC_002_833200e6-e1f1-4b4e-a22f-137435d21316.pdf"
@@ -96205,7 +96220,8 @@
 "faktoren": [
 "mitverschulden"
 ],
-"dienstjahre": 1.5
+"dienstjahre": 1.5,
+"alter": 41
 },
 "laenge": 59309,
 "url": "https://entscheidsuche.ch/docs/FR_Gerichte/FR_TC_001_102-2024-103_2024-10-10.pdf"
@@ -96478,7 +96494,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "mitverschulden"
-]
+],
+"dienstjahre": 0
 },
 "laenge": 15125,
 "url": "https://entscheidsuche.ch/docs/TI_Gerichte/TI_TRAC_002_12-2024-63_2024-11-07.html"
@@ -97966,7 +97983,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 12.0,
+"dienstjahre": 11.5,
 "alter": 31,
 "jahr_kuendigung": 2019,
 "faktoren": [
@@ -99081,7 +99098,9 @@
 "schwanger",
 "mitverschulden",
 "anhoerung"
-]
+],
+"dienstjahre": 0.5,
+"alter": 35
 },
 "laenge": 64081,
 "url": "https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_999_AH240127_2025-05-14.pdf"
@@ -99677,7 +99696,8 @@
 "faktoren": [
 "krankheit",
 "schwanger"
-]
+],
+"dienstjahre": 0.5
 },
 "laenge": 44662,
 "url": "https://entscheidsuche.ch/docs/TI_Gerichte/TI_TRAC_002_12-2025-18_2025-06-23.html"
@@ -100502,7 +100522,8 @@
 },
 "merkmale": {
 "jahr_kuendigung": null,
-"faktoren": []
+"faktoren": [],
+"dienstjahre": 1.5
 },
 "laenge": 62608,
 "url": "https://entscheidsuche.ch/docs/ZG_Obergericht/ZG_OG_001_Z1-2024-17_2025-08-27.pdf"
@@ -100734,7 +100755,8 @@
 "persoenlichkeit",
 "mitverschulden",
 "verdacht"
-]
+],
+"dienstjahre": 2.5
 },
 "laenge": 35485,
 "url": "https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_001_400-2025-60_2025-09-09.pdf"
@@ -102876,7 +102898,7 @@
 "quelle": "auto"
 },
 "merkmale": {
-"dienstjahre": 0.0,
+"dienstjahre": 0.5,
 "lohn": 5366,
 "jahr_kuendigung": 2019,
 "faktoren": [
@@ -103785,7 +103807,8 @@
 "persoenlichkeit",
 "mitverschulden",
 "anhoerung"
-]
+],
+"alter": 29
 },
 "laenge": 97146,
 "url": "https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_003_C-27208-2020_2026-03-02.pdf"
@@ -105287,7 +105310,7 @@
 "quelle": "chf-hand"
 },
 "merkmale": {
-"dienstjahre": 3.0,
+"dienstjahre": 2,
 "lohn": 10100,
 "jahr_kuendigung": 2023,
 "faktoren": []
@@ -106427,7 +106450,8 @@
 "jahr_kuendigung": null,
 "faktoren": [
 "mitverschulden"
-]
+],
+"dienstjahre": 2.5
 },
 "laenge": 78916,
 "url": "https://decwork.ag.ch/api/main/v1/de/decrees_pdf/5067"
@@ -113103,7 +113127,8 @@
 "faktoren": [
 "persoenlichkeit",
 "mitverschulden"
-]
+],
+"dienstjahre": 0
 },
 "laenge": 22822,
 "url": "https://gerichtsentscheide.so.ch/cgi-bin/nph-omniscgi.exe?OmnisPlatform=WINDOWS&WebServerUrl=&WebServerScript=/cgi-bin/nph-omniscgi.exe&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=7001&Parametername=WEB&Schema=JGWEB&Aufruf=getMarkupDocument&cSprache=DE&nF30_KEY=162811&Template=/simple/search_result_document.html"

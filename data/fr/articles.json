@@ -5396,7 +5396,7 @@
     },
     {
      "h": "Indemnité : le plus souvent deux à quatre mois de salaire",
-     "p": "En cas de licenciement abusif et de licenciement immédiat injustifié, la loi permet une indemnité de six mois de salaire au plus (art. 336a et art. 337c al. 3 CO). Dans 143 jugements avec une indemnité chiffrée pour licenciement abusif, la médiane était de trois mois de salaire, la moitié centrale entre deux et quatre. Pour le licenciement immédiat injustifié, la médiane était de deux mois dans 148 jugements, la moitié centrale entre un et trois ; s'y ajoute le salaire jusqu'à la fin du délai de congé ordinaire (art. 337c al. 1 CO). Les tribunaux allouent rarement le maximum de six mois : dans environ un cas sur dix pour le licenciement abusif, presque jamais pour le licenciement immédiat. Sont déterminants la gravité de la faute, la manière de licencier, les années de service, l'âge, les conséquences économiques et une éventuelle faute concomitante. Pour savoir combien cela pourrait représenter dans ton cas, utilise l'estimateur des coûts de licenciement."
+     "p": "En cas de licenciement abusif et de licenciement immédiat injustifié, la loi permet une indemnité de six mois de salaire au plus (art. 336a et art. 337c al. 3 CO). Dans 128 jugements avec une indemnité chiffrée pour licenciement abusif, la médiane était de trois mois de salaire, la moitié centrale entre deux et quatre. Pour le licenciement immédiat injustifié, la médiane était de deux mois dans 147 jugements, la moitié centrale entre un et trois ; s'y ajoute le salaire jusqu'à la fin du délai de congé ordinaire (art. 337c al. 1 CO). Les tribunaux allouent rarement le maximum de six mois : dans environ un cas sur dix pour le licenciement abusif, presque jamais pour le licenciement immédiat. Sont déterminants la gravité de la faute, la manière de licencier, les années de service, l'âge, les conséquences économiques et une éventuelle faute concomitante. Pour savoir combien cela pourrait représenter dans ton cas, utilise l'estimateur des coûts de licenciement."
     },
     {
      "h": "Cantons : de grandes différences dans les voies de recours",
@@ -5404,7 +5404,7 @@
     },
     {
      "h": "Nouveau : estimer l'indemnité pour son propre cas",
-     "p": "L'estimateur des coûts de licenciement de HR Radar permet d'évaluer combien de mois de salaire les tribunaux ont alloués dans des cas comparables. On saisit le type de licenciement, les années de service, l'âge, si on le souhaite le salaire mensuel, ainsi que des circonstances comme un congé-représailles, une maladie, une grossesse, un soupçon non prouvé ou une faute concomitante. L'estimateur cherche les plus semblables parmi 299 jugements avec une indemnité chiffrée, les pondère selon la similitude et l'actualité et affiche la fourchette habituelle en mois de salaire et en francs, avec des liens vers les jugements les plus proches. Il fonctionne dans le navigateur, n'enregistre aucune donnée et ne remplace pas un conseil dans le cas concret."
+     "p": "L'estimateur des coûts de licenciement de HR Radar permet d'évaluer combien de mois de salaire les tribunaux ont alloués dans des cas comparables. On saisit le type de licenciement, les années de service, l'âge, si on le souhaite le salaire mensuel, ainsi que des circonstances comme un congé-représailles, une maladie, une grossesse, un soupçon non prouvé ou une faute concomitante. L'estimateur cherche les plus semblables parmi 282 jugements avec une indemnité chiffrée, les pondère selon la similitude et l'actualité et affiche la fourchette habituelle en mois de salaire et en francs, avec des liens vers les jugements les plus proches. Il fonctionne dans le navigateur, n'enregistre aucune donnée et ne remplace pas un conseil dans le cas concret."
     }
    ],
    "takeaways": [
@@ -5413,7 +5413,7 @@
     "Un recours au Tribunal fédéral vaut rarement la peine lorsqu'il s'agit de questions d'appréciation comme le montant d'une indemnité. Évalue les chances avec sobriété avant de recourir après une procédure cantonale perdue.",
     "Utilise l'estimateur des coûts de licenciement pour une première évaluation lors de négociations transactionnelles, par exemple devant l'autorité de conciliation, et vérifie toi-même les jugements liés."
    ],
-   "_src": "dc5425107c32"
+   "_src": "95fa84d86bf5"
   },
   "ki-am-arbeitsplatz-umfrage-schatten-ki-vertrauliche-daten-2026": {
    "title": "IA au travail : 14 % saisissent des données confidentielles dans des outils d'IA privés",

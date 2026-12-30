@@ -154,7 +154,7 @@
       '<div><span>' + T('Gericht spricht nichts zu') + '</span><b>' + (V.nichts ? T('in rund {0} %', V.nichts) : '–') + '</b></div></div>';
     else h += '<p class="es-vg-note">' + (schnell() ? T('Mit «Detailliert» und dem Monatslohn siehst du das Kostenrisiko auch in Franken.') : T('Mit dem Monatslohn oben siehst du das Kostenrisiko auch in Franken.')) + '</p>';
     if ((S.fac || []).indexOf('schwanger') >= 0) h += '<p class="es-vg-urteil">' + T('<b>Achtung Sperrfrist:</b> Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung durch die Arbeitgeberin nichtig (Art. 336c OR).') + '</p>';
-    h += '<p class="es-vg-txt"><b>' + T('Vor der Kündigung prüfen:') + '</b></p><ul class="es-check">' + tipps(S, true).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>';
+    h += '<p class="es-vg-txt"><b>' + T('Vor der Kündigung prüfen:') + '</b></p><ul class="es-check">' + tipps(S, true).map(function (t) { return '<li><label><input type="checkbox"> <span>' + esc(t) + '</span></label></li>'; }).join('') + '</ul>';
     h += '<p class="es-vg-note">' + (S.art === '337c' ? T('Die Einstufung beruht auf der geschätzten Entschädigung, gewichtet mit der Chance, dass ein Gericht nichts zuspricht, und dem Lohn für die Kündigungsfrist. Sie ist eine Orientierung, keine rechtliche Beurteilung.') : T('Die Einstufung beruht auf der geschätzten Entschädigung, gewichtet mit der Chance, dass ein Gericht nichts zuspricht. Sie ist eine Orientierung, keine rechtliche Beurteilung.')) + '</p>';
     el.innerHTML = h;
   }
