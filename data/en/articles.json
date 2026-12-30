@@ -5454,6 +5454,37 @@
     }
    ],
    "_src": "4d98020e3820"
+  },
+  "2c-82-2024-kartell-selbstanzeige-marker-bonusregelung-weko": {
+   "title": "FSC 2C_82/2024: cartel self-reporting – when an early «marker» secures full immunity from sanctions, and when it does not",
+   "seo_title": "FSC 2C_82/2024: cartel leniency and the marker",
+   "teaser": "A company that is the first to report a cartel infringement to COMCO, the Swiss Competition Commission, can avoid the fine altogether. In a judgment earmarked for publication, the Federal Supreme Court makes clear: if an investigation is already under way, the very first marker must describe the infringement concretely in terms of subject matter, geography and time. Anything supplied only years later counts as a new self-report.",
+   "summary": "In its judgment 2C_82/2024 and 2C_83/2024 of 19 November 2026, the Federal Supreme Court upheld COMCO sanctions of CHF 30,800 and CHF 119,000 against a construction company for cover bids on two building projects in the Lower Engadine. The company had filed a self-report early, in 2012, and obtained first place for the agreements reported at that time, but it had limited its report to road construction and stated that it was not active in building construction in the Engadine. Because an investigation was already running at that point, the marker itself should have contained concrete information on the market concerned; the information on building construction from 2015 counts as a separate, later self-report. Nor is the «bonus plus» reduction of up to 80 per cent available for infringements that had already been reported earlier.",
+   "takeaways": [
+    "If you suspect collusion, first establish internally which markets, regions, periods and projects might be affected, and word the marker as concretely as possible.",
+    "If an investigation is already under way, a general report is not enough: the marker must define the infringement in terms of subject matter, geography and time, and evidence must follow quickly.",
+    "Check statements in the self-report such as «not active in this market» carefully; they can expressly exclude a market from the self-report.",
+    "Continue internal investigations promptly after a self-report and report new findings immediately; anything supplied later counts as a new self-report with a lower ranking."
+   ],
+   "sections": [
+    {
+     "h": "The case: cover bids and a limited self-report",
+     "p": "In October 2012, the secretariat of the Competition Commission (COMCO) opened an investigation into 19 construction companies over collusion in the Lower Engadine. Two days later, a large construction company set a so-called marker by e-mail and reported agreements in road construction in the Engadine; shortly afterwards it extended the report to road construction throughout the canton of Graubünden and mentioned indications of collusion in building construction, expressly outside the Lower Engadine. Regarding building construction in the Engadine, it stated that it was not active there. In December 2012, another company supplied documents on two building projects in an Engadine municipality, on which the first company had submitted cover bids in 2011. The first company only provided concrete information on these in November 2015, after the secretariat had asked it to do so."
+    },
+    {
+     "h": "What a marker must contain",
+     "p": "Under Art. 49a para. 2 of the Cartel Act (CartA) and Art. 8 of the CartA Sanctions Ordinance (CSO), COMCO waives the sanction in full if a company is the first either to enable an investigation to be opened or, where an investigation is already running, to provide evidence that allows the infringement to be established. The Federal Supreme Court holds that considerably higher requirements apply to this second option, known as cooperation to establish the infringement. A marker does secure the time of receipt, but it must already contain information on the sector, the geographic scope and the product or service. If an investigation is already under way, the information must clearly define the infringement in terms of subject matter, geography and time and add significant value compared with the initial suspicion; further evidence must follow within a useful period. A company that holds back important information cannot later attach it to the early marker, otherwise the race for first place would be distorted."
+    },
+    {
+     "h": "No bonus plus for infringements reported earlier",
+     "p": "Because the 2015 report counts as a separate self-report and another company had already supplied sufficient evidence in 2012, the construction company was not the first to report for these projects. It therefore relied on the «bonus plus» rule in Art. 12 para. 3 CSO, which allows a reduction of up to 80 per cent where a company voluntarily reports further infringements unknown to the authorities. The Federal Supreme Court rejected this: the rule requires the further infringement to be reported after the first self-report. The reports on other regions and cantons from 2012 and 2013 came earlier and added no extra value for these proceedings. The 30 per cent reduction under Art. 12 paras. 1 and 2 CSO was upheld; the court left open whether a company can «move up» to first place."
+    },
+    {
+     "h": "Behavioural measures and length of proceedings",
+     "p": "COMCO had also prohibited the company from asking competitors for protection, cover bids or a waiver of bidding, and from exchanging information on prices before the bid deadline, except for indispensable information in joint ventures and subcontracting. The Federal Supreme Court found these measures proportionate for civil engineering as well, because the company had in the past taken part in numerous infringements across the entire construction sector; infringements dating back more than ten years can also establish a risk of repetition. It found no breach of the requirement to decide without undue delay despite proceedings lasting around eleven years. The request to protect information from the self-report beyond the usual anonymisation failed because no specific business secrets were identified. The judgment concerns the Cartel Act currently in force; the planned revision of the Cartel Act does not affect it."
+    }
+   ],
+   "_src": "16b2c5e99b61"
   }
  },
  "termine": {

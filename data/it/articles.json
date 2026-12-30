@@ -5454,6 +5454,37 @@
     }
    ],
    "_src": "4d98020e3820"
+  },
+  "2c-82-2024-kartell-selbstanzeige-marker-bonusregelung-weko": {
+   "title": "TF 2C_82/2024: autodenuncia in materia di cartelli – quando un «marker» precoce garantisce la rinuncia totale alla sanzione e quando no",
+   "seo_title": "TF 2C_82/2024: autodenuncia cartello e marker",
+   "teaser": "Chi denuncia per primo alla COMCO un'infrazione al diritto dei cartelli può sfuggire interamente alla multa. In una sentenza destinata alla pubblicazione, il Tribunale federale chiarisce: se un'inchiesta è già in corso, già il primo marker deve descrivere concretamente l'infrazione per oggetto, estensione geografica e periodo. Ciò che viene fornito solo anni dopo vale come nuova autodenuncia.",
+   "summary": "Con sentenza 2C_82/2024 e 2C_83/2024 del 19 novembre 2026, il Tribunale federale ha confermato sanzioni della COMCO di CHF 30'800 e CHF 119'000 contro un'impresa di costruzioni per offerte di comodo in due progetti di edilizia in Bassa Engadina. Nel 2012 l'impresa aveva presentato presto un'autodenuncia e ottenuto il primo rango per gli accordi allora annunciati, ma aveva limitato l'annuncio alla costruzione stradale e dichiarato di non essere attiva nell'edilizia in Engadina. Poiché allora era già in corso un'inchiesta, già il marker avrebbe dovuto contenere indicazioni concrete sul mercato interessato; le indicazioni sull'edilizia del 2015 valgono come autodenuncia distinta e successiva. Nemmeno la riduzione «bonus plus» fino all'80 % è concessa per infrazioni già annunciate in precedenza.",
+   "takeaways": [
+    "In caso di sospetto di accordi, chiarire anzitutto internamente quali mercati, regioni, periodi e progetti potrebbero essere interessati e formulare il marker nel modo più concreto possibile.",
+    "Se un'inchiesta è già in corso, un annuncio generico non basta: il marker deve determinare l'infrazione per oggetto, estensione geografica e periodo, e le prove devono seguire rapidamente.",
+    "Verificare con cura le dichiarazioni nell'autodenuncia come «non attiva in questo mercato»; possono escludere espressamente un mercato dall'autodenuncia.",
+    "Proseguire rapidamente le indagini interne dopo un'autodenuncia e annunciare subito ogni nuova scoperta; quanto fornito più tardi vale come nuova autodenuncia con un rango peggiore."
+   ],
+   "sections": [
+    {
+     "h": "Il caso: offerte di comodo e un'autodenuncia limitata",
+     "p": "Nell'ottobre 2012 la segreteria della Commissione della concorrenza (COMCO) ha aperto un'inchiesta contro 19 imprese di costruzioni per accordi in Bassa Engadina. Due giorni dopo, una grande impresa di costruzioni ha posto per e-mail un cosiddetto marker e annunciato accordi nella costruzione stradale in Engadina; poco dopo ha esteso l'annuncio alla costruzione stradale in tutto il Cantone dei Grigioni e segnalato indizi di accordi nell'edilizia, espressamente al di fuori della Bassa Engadina. Riguardo all'edilizia in Engadina, ha dichiarato di non esservi attiva. Nel dicembre 2012 un'altra impresa ha fornito documenti su due progetti di edilizia in un comune engadinese, nei quali la prima impresa aveva presentato offerte di comodo nel 2011. Quest'ultima ha fornito indicazioni concrete al riguardo solo nel novembre 2015, dopo che la segreteria l'aveva invitata a farlo."
+    },
+    {
+     "h": "Che cosa deve contenere un marker",
+     "p": "Secondo l'art. 49a cpv. 2 LCart e l'art. 8 OS LCart, la COMCO rinuncia interamente alla sanzione se un'impresa è la prima a permettere l'apertura di un'inchiesta oppure, se un'inchiesta è già in corso, a fornire prove che consentono di constatare l'infrazione. Il Tribunale federale rileva che per questa seconda variante, la cosiddetta cooperazione di constatazione, valgono requisiti nettamente più elevati. Un marker garantisce sì il momento della ricezione, ma deve già contenere indicazioni sul settore, sull'estensione geografica e sul prodotto o servizio. Se un'inchiesta è già in corso, le indicazioni devono determinare chiaramente l'infrazione per oggetto, estensione geografica e periodo e apportare un netto valore aggiunto rispetto al sospetto iniziale; le ulteriori prove devono seguire in tempo utile. Chi indugia nel fornire indizi importanti non può attribuirli a posteriori al marker precoce, altrimenti la corsa al primo rango sarebbe falsata."
+    },
+    {
+     "h": "Niente bonus plus per infrazioni annunciate in precedenza",
+     "p": "Poiché l'annuncio del 2015 vale come autodenuncia distinta e un'altra impresa aveva già fornito prove sufficienti nel 2012, l'impresa di costruzioni non era la prima denunciante per questi progetti. Ha quindi invocato la regola «bonus plus» dell'art. 12 cpv. 3 OS LCart, che consente una riduzione fino all'80 % se un'impresa annuncia spontaneamente altre infrazioni sconosciute alle autorità. Il Tribunale federale lo nega: la regola presuppone che l'annuncio dell'ulteriore infrazione avvenga dopo la prima autodenuncia. Gli annunci relativi ad altre regioni e cantoni del 2012 e del 2013 erano anteriori e non apportavano alcun valore aggiunto per questo procedimento. È stata confermata la riduzione del 30 % secondo l'art. 12 cpv. 1 e 2 OS LCart; il Tribunale ha lasciato aperta la questione se un'impresa possa «subentrare» nel primo rango."
+    },
+    {
+     "h": "Misure comportamentali e durata del procedimento",
+     "p": "La COMCO aveva inoltre vietato all'impresa di chiedere a concorrenti protezione, offerte di comodo o la rinuncia a presentare un'offerta, e di scambiarsi informazioni sui prezzi prima della scadenza del termine di inoltro, salvo le informazioni indispensabili nell'ambito di consorzi e subappalti. Il Tribunale federale ha ritenuto proporzionate queste misure anche per il genio civile, perché in passato l'impresa aveva partecipato a numerose infrazioni nell'intero settore delle costruzioni; anche infrazioni risalenti a più di dieci anni fa possono fondare un rischio di recidiva. Ha negato una violazione del principio di celerità nonostante una durata del procedimento di circa undici anni. La richiesta di proteggere indicazioni dell'autodenuncia oltre l'abituale anonimizzazione è fallita, perché non erano stati indicati segreti d'affari concreti. La sentenza riguarda la legge sui cartelli in vigore; la prevista revisione della legge sui cartelli non vi incide."
+    }
+   ],
+   "_src": "16b2c5e99b61"
   }
  },
  "termine": {
