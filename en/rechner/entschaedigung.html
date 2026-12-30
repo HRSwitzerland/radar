@@ -36,7 +36,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=a99c505e">
+<link rel="stylesheet" href="../../assets/style.css?v=213d28d0">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -73,7 +73,7 @@
 <fieldset class="es-tiefe"><legend>How detailed?</legend><div class="es-segs">
 <label class="es-seg"><input type="radio" name="es-tiefe" value="schnell" checked> <span>Quick</span></label>
 <label class="es-seg"><input type="radio" name="es-tiefe" value="detail"> <span>Detailed</span></label>
-</div><small class="es-hint" id="es-tiefe-hint">Quick: a few details, instant result. Detailed: a more precise estimate with circumstances, costs in francs and a PDF report.</small></fieldset>
+</div><small class="es-hint" id="es-tiefe-hint">Quick: a few details, instant result. Detailed: a more precise estimate with circumstances, costs in francs and a PDF report; all additional details are optional.</small></fieldset>
 <fieldset class="es-modus"><legend>Where does the case stand?</legend><div class="es-segs">
 <label class="es-seg"><input type="radio" name="es-modus" value="vor" checked> <span>Dismissal planned: check the risk</span></label>
 <label class="es-seg"><input type="radio" name="es-modus" value="nach"> <span>Dismissal already given</span></label>
@@ -88,19 +88,19 @@
 <div class="calc-grid es-kd">
 <div class="field"><label for="es-dj">Years of service</label><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="e.g. 6"></div>
 <div class="field"><label for="es-alter">Age at dismissal</label><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="e.g. 48"></div>
-<div class="field es-det"><label for="es-lohn">Gross monthly salary in CHF</label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="e.g. 7500"><small>optional, for the amount in francs</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13th month's salary agreed</label></div>
+<div class="field es-det"><label for="es-lohn">Gross monthly salary in CHF <small class="es-opt">optional</small></label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="e.g. 7500"><small>for the amount in francs</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13th month's salary agreed</label></div>
 </div>
-<fieldset class="es-kd es-det"><legend>What applies to the case?</legend><div class="es-chks"><label class="es-chk"><input type="checkbox" name="fak" value="rache"> Retaliatory dismissal (after asserting claims)</label><label class="es-chk"><input type="checkbox" name="fak" value="krankheit"> Illness or incapacity for work involved</label><label class="es-chk"><input type="checkbox" name="fak" value="schwanger"> Pregnancy or maternity</label><label class="es-chk"><input type="checkbox" name="fak" value="gewerkschaft"> Trade union or staff representation</label><label class="es-chk"><input type="checkbox" name="fak" value="persoenlichkeit"> Violation of personality, bullying, humiliating manner</label><label class="es-chk"><input type="checkbox" name="fak" value="verdacht"> Unproven suspicion or accusation</label><label class="es-chk"><input type="checkbox" name="fak" value="anhoerung"> Without hearing or warning, abruptly</label></div></fieldset>
-<fieldset class="es-det"><legend>Contributory fault of the dismissed person</legend><div class="es-segs"><label class="es-seg"><input type="radio" name="mv" value="0" checked> <span>none</span></label><label class="es-seg"><input type="radio" name="mv" value="0-0.2"> <span>minor (0–20 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.2-0.5"> <span>considerable (20–50 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.5-1"> <span>serious (50–100 %)</span></label></div><small class="es-hint">Did the dismissed person contribute to the termination, for example through their own misconduct? Courts then reduce the compensation. The percentages show the deduction.</small></fieldset>
-<fieldset class="es-det es-bfeld"><legend>Details for the PDF report</legend><small class="es-hint es-hint-top">Not needed for the estimate. These details stay in your browser and only appear in the PDF.</small>
+<fieldset class="es-kd es-det"><legend>What applies to the case? <small class="es-opt">optional</small></legend><div class="es-chks"><label class="es-chk"><input type="checkbox" name="fak" value="rache"> Retaliatory dismissal (after asserting claims)</label><label class="es-chk"><input type="checkbox" name="fak" value="krankheit"> Illness or incapacity for work involved</label><label class="es-chk"><input type="checkbox" name="fak" value="schwanger"> Pregnancy or maternity</label><label class="es-chk"><input type="checkbox" name="fak" value="gewerkschaft"> Trade union or staff representation</label><label class="es-chk"><input type="checkbox" name="fak" value="persoenlichkeit"> Violation of personality, bullying, humiliating manner</label><label class="es-chk"><input type="checkbox" name="fak" value="verdacht"> Unproven suspicion or accusation</label><label class="es-chk"><input type="checkbox" name="fak" value="anhoerung"> Without hearing or warning, abruptly</label></div></fieldset>
+<fieldset class="es-det"><legend>Contributory fault of the dismissed person <small class="es-opt">optional</small></legend><div class="es-segs"><label class="es-seg"><input type="radio" name="mv" value="0" checked> <span>none</span></label><label class="es-seg"><input type="radio" name="mv" value="0-0.2"> <span>minor (0–20 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.2-0.5"> <span>considerable (20–50 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.5-1"> <span>serious (50–100 %)</span></label></div><small class="es-hint">Did the dismissed person contribute to the termination, for example through their own misconduct? Courts then reduce the compensation. The percentages show the deduction.</small></fieldset>
+<fieldset class="es-det es-bfeld"><legend>Details for the PDF report <small class="es-opt">optional</small></legend><small class="es-hint es-hint-top">Not needed for the estimate. These details stay in your browser and only appear in the PDF.</small>
 <div class="calc-grid">
-<div class="field"><label for="es-b-name">Name of the person concerned</label><input id="es-b-name" type="text" maxlength="120" autocomplete="off" placeholder="e.g. Anna Example"></div>
-<div class="field"><label for="es-b-fkt">Position</label><input id="es-b-fkt" type="text" maxlength="120" autocomplete="off" placeholder="e.g. accounting clerk"></div>
-<div class="field"><label for="es-b-firma">Employer</label><input id="es-b-firma" type="text" maxlength="120" autocomplete="organization" placeholder="e.g. Example Ltd"></div>
-<div class="field"><label for="es-b-datum" id="es-b-datum-l">Date of dismissal</label><input id="es-b-datum" type="date"></div>
-<div class="field"><label for="es-b-von">Prepared by</label><input id="es-b-von" type="text" maxlength="120" autocomplete="name" placeholder="e.g. Max Example, HR"></div>
+<div class="field"><label for="es-b-name">Name of the person concerned <small class="es-opt">optional</small></label><input id="es-b-name" type="text" maxlength="120" autocomplete="off" placeholder="e.g. Anna Example"></div>
+<div class="field"><label for="es-b-fkt">Position <small class="es-opt">optional</small></label><input id="es-b-fkt" type="text" maxlength="120" autocomplete="off" placeholder="e.g. accounting clerk"></div>
+<div class="field"><label for="es-b-firma">Employer <small class="es-opt">optional</small></label><input id="es-b-firma" type="text" maxlength="120" autocomplete="organization" placeholder="e.g. Example Ltd"></div>
+<div class="field"><label for="es-b-datum"><span id="es-b-datum-l">Date of dismissal</span> <small class="es-opt">optional</small></label><input id="es-b-datum" type="date"></div>
+<div class="field"><label for="es-b-von">Prepared by <small class="es-opt">optional</small></label><input id="es-b-von" type="text" maxlength="120" autocomplete="name" placeholder="e.g. Max Example, HR"></div>
 </div>
-<div class="field"><label for="es-b-sv">Facts</label><textarea id="es-b-sv" rows="5" maxlength="3000" placeholder="What happened, why was the person dismissed, and how did the dismissal go (meeting, warnings, deadlines)?"></textarea><small><span id="es-b-svn">0</span> / 3000 characters</small></div>
+<div class="field"><label for="es-b-sv">Facts <small class="es-opt">optional</small></label><textarea id="es-b-sv" rows="5" maxlength="3000" placeholder="What happened, why was the person dismissed, and how did the dismissal go (meeting, warnings, deadlines)?"></textarea><small><span id="es-b-svn">0</span> / 3000 characters</small></div>
 </fieldset>
 <button class="btn" type="submit">Estimate now</button>
 </form>

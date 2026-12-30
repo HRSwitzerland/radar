@@ -2192,7 +2192,10 @@
   "Ich melde mich damit für den kostenlosen HR-Radar-Newsletter an (jeden Dienstag, Abmelden jederzeit möglich). Meine E-Mail-Adresse wird vom Versanddienst Brevo verarbeitet.": "I hereby sign up for the free HR Radar newsletter (every Tuesday, unsubscribe at any time). My email address is processed by the mailing service Brevo.",
   "Mir ist klar, dass der Bericht eine statistische Schätzung anhand veröffentlichter Urteile ist und keine Rechtsberatung.": "I understand that the report is a statistical estimate based on published judgments and not legal advice.",
   "Deine Falldaten bleiben bei dir: Das PDF entsteht direkt in deinem Browser. Name, Sachverhalt und alle anderen Angaben zum Fall werden nicht übermittelt und nicht gespeichert. An uns geht nur deine E-Mail-Adresse für den Newsletter.": "Your case data stays with you: the PDF is created directly in your browser. The name, facts and all other case details are neither transmitted nor stored. Only your email address reaches us, for the newsletter.",
-  "PDF erstellen": "Create PDF"
+  "PDF erstellen": "Create PDF",
+  "optional": "optional",
+  "für den Betrag in Franken": "for the amount in francs",
+  "Schnell: wenige Angaben, sofort ein Ergebnis. Detailliert: genauere Schätzung mit Umständen, Kosten in Franken und PDF-Bericht; alle zusätzlichen Angaben sind freiwillig.": "Quick: a few details, instant result. Detailed: a more precise estimate with circumstances, costs in francs and a PDF report; all additional details are optional."
  },
  "sub": {
   "Ereignis vom ": "Event of ",

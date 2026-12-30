@@ -36,7 +36,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=a99c505e">
+<link rel="stylesheet" href="../../assets/style.css?v=213d28d0">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -73,7 +73,7 @@
 <fieldset class="es-tiefe"><legend>Quanto dettagliata?</legend><div class="es-segs">
 <label class="es-seg"><input type="radio" name="es-tiefe" value="schnell" checked> <span>Rapida</span></label>
 <label class="es-seg"><input type="radio" name="es-tiefe" value="detail"> <span>Dettagliata</span></label>
-</div><small class="es-hint" id="es-tiefe-hint">Rapida: pochi dati, risultato immediato. Dettagliata: stima più precisa con circostanze, costi in franchi e rapporto PDF.</small></fieldset>
+</div><small class="es-hint" id="es-tiefe-hint">Rapida: pochi dati, risultato immediato. Dettagliata: stima più precisa con circostanze, costi in franchi e rapporto PDF; tutti i dati aggiuntivi sono facoltativi.</small></fieldset>
 <fieldset class="es-modus"><legend>A che punto è il caso?</legend><div class="es-segs">
 <label class="es-seg"><input type="radio" name="es-modus" value="vor" checked> <span>Disdetta prevista: verificare il rischio</span></label>
 <label class="es-seg"><input type="radio" name="es-modus" value="nach"> <span>Disdetta già data</span></label>
@@ -88,19 +88,19 @@
 <div class="calc-grid es-kd">
 <div class="field"><label for="es-dj">Anni di servizio</label><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="ad es. 6"></div>
 <div class="field"><label for="es-alter">Età al momento del licenziamento</label><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="ad es. 48"></div>
-<div class="field es-det"><label for="es-lohn">Salario mensile lordo in CHF</label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="ad es. 7500"><small>facoltativo, per l'importo in franchi</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13a mensilità concordata</label></div>
+<div class="field es-det"><label for="es-lohn">Salario mensile lordo in CHF <small class="es-opt">facoltativo</small></label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="ad es. 7500"><small>per l’importo in franchi</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13a mensilità concordata</label></div>
 </div>
-<fieldset class="es-kd es-det"><legend>Cosa si applica al caso?</legend><div class="es-chks"><label class="es-chk"><input type="checkbox" name="fak" value="rache"> Disdetta per ritorsione (dopo aver fatto valere pretese)</label><label class="es-chk"><input type="checkbox" name="fak" value="krankheit"> Malattia o incapacità lavorativa in gioco</label><label class="es-chk"><input type="checkbox" name="fak" value="schwanger"> Gravidanza o maternità</label><label class="es-chk"><input type="checkbox" name="fak" value="gewerkschaft"> Sindacato o rappresentanza del personale</label><label class="es-chk"><input type="checkbox" name="fak" value="persoenlichkeit"> Lesione della personalità, mobbing, modo umiliante</label><label class="es-chk"><input type="checkbox" name="fak" value="verdacht"> Sospetto o accusa non provati</label><label class="es-chk"><input type="checkbox" name="fak" value="anhoerung"> Senza audizione né ammonimento, in modo brusco</label></div></fieldset>
-<fieldset class="es-det"><legend>Colpa concorrente della persona licenziata</legend><div class="es-segs"><label class="es-seg"><input type="radio" name="mv" value="0" checked> <span>nessuna</span></label><label class="es-seg"><input type="radio" name="mv" value="0-0.2"> <span>lieve (0–20 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.2-0.5"> <span>considerevole (20–50 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.5-1"> <span>grave (50–100 %)</span></label></div><small class="es-hint">La persona licenziata ha contribuito alla disdetta, ad esempio con un proprio comportamento scorretto? In tal caso i tribunali riducono l'indennità. Le percentuali indicano la deduzione.</small></fieldset>
-<fieldset class="es-det es-bfeld"><legend>Dati per il rapporto PDF</legend><small class="es-hint es-hint-top">Non necessari per la stima. Questi dati restano nel tuo browser e compaiono solo nel PDF.</small>
+<fieldset class="es-kd es-det"><legend>Cosa si applica al caso? <small class="es-opt">facoltativo</small></legend><div class="es-chks"><label class="es-chk"><input type="checkbox" name="fak" value="rache"> Disdetta per ritorsione (dopo aver fatto valere pretese)</label><label class="es-chk"><input type="checkbox" name="fak" value="krankheit"> Malattia o incapacità lavorativa in gioco</label><label class="es-chk"><input type="checkbox" name="fak" value="schwanger"> Gravidanza o maternità</label><label class="es-chk"><input type="checkbox" name="fak" value="gewerkschaft"> Sindacato o rappresentanza del personale</label><label class="es-chk"><input type="checkbox" name="fak" value="persoenlichkeit"> Lesione della personalità, mobbing, modo umiliante</label><label class="es-chk"><input type="checkbox" name="fak" value="verdacht"> Sospetto o accusa non provati</label><label class="es-chk"><input type="checkbox" name="fak" value="anhoerung"> Senza audizione né ammonimento, in modo brusco</label></div></fieldset>
+<fieldset class="es-det"><legend>Colpa concorrente della persona licenziata <small class="es-opt">facoltativo</small></legend><div class="es-segs"><label class="es-seg"><input type="radio" name="mv" value="0" checked> <span>nessuna</span></label><label class="es-seg"><input type="radio" name="mv" value="0-0.2"> <span>lieve (0–20 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.2-0.5"> <span>considerevole (20–50 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.5-1"> <span>grave (50–100 %)</span></label></div><small class="es-hint">La persona licenziata ha contribuito alla disdetta, ad esempio con un proprio comportamento scorretto? In tal caso i tribunali riducono l'indennità. Le percentuali indicano la deduzione.</small></fieldset>
+<fieldset class="es-det es-bfeld"><legend>Dati per il rapporto PDF <small class="es-opt">facoltativo</small></legend><small class="es-hint es-hint-top">Non necessari per la stima. Questi dati restano nel tuo browser e compaiono solo nel PDF.</small>
 <div class="calc-grid">
-<div class="field"><label for="es-b-name">Nome della persona interessata</label><input id="es-b-name" type="text" maxlength="120" autocomplete="off" placeholder="p. es. Esempio Anna"></div>
-<div class="field"><label for="es-b-fkt">Funzione</label><input id="es-b-fkt" type="text" maxlength="120" autocomplete="off" placeholder="p. es. impiegata contabile"></div>
-<div class="field"><label for="es-b-firma">Datore di lavoro</label><input id="es-b-firma" type="text" maxlength="120" autocomplete="organization" placeholder="p. es. Esempio SA"></div>
-<div class="field"><label for="es-b-datum" id="es-b-datum-l">Data della disdetta</label><input id="es-b-datum" type="date"></div>
-<div class="field"><label for="es-b-von">Redatto da</label><input id="es-b-von" type="text" maxlength="120" autocomplete="name" placeholder="p. es. Max Esempio, HR"></div>
+<div class="field"><label for="es-b-name">Nome della persona interessata <small class="es-opt">facoltativo</small></label><input id="es-b-name" type="text" maxlength="120" autocomplete="off" placeholder="p. es. Esempio Anna"></div>
+<div class="field"><label for="es-b-fkt">Funzione <small class="es-opt">facoltativo</small></label><input id="es-b-fkt" type="text" maxlength="120" autocomplete="off" placeholder="p. es. impiegata contabile"></div>
+<div class="field"><label for="es-b-firma">Datore di lavoro <small class="es-opt">facoltativo</small></label><input id="es-b-firma" type="text" maxlength="120" autocomplete="organization" placeholder="p. es. Esempio SA"></div>
+<div class="field"><label for="es-b-datum"><span id="es-b-datum-l">Data della disdetta</span> <small class="es-opt">facoltativo</small></label><input id="es-b-datum" type="date"></div>
+<div class="field"><label for="es-b-von">Redatto da <small class="es-opt">facoltativo</small></label><input id="es-b-von" type="text" maxlength="120" autocomplete="name" placeholder="p. es. Max Esempio, HR"></div>
 </div>
-<div class="field"><label for="es-b-sv">Fattispecie</label><textarea id="es-b-sv" rows="5" maxlength="3000" placeholder="Cosa è successo, perché si è disdetto e come si è svolta la disdetta (colloquio, ammonimenti, termini)?"></textarea><small><span id="es-b-svn">0</span> / 3000 caratteri</small></div>
+<div class="field"><label for="es-b-sv">Fattispecie <small class="es-opt">facoltativo</small></label><textarea id="es-b-sv" rows="5" maxlength="3000" placeholder="Cosa è successo, perché si è disdetto e come si è svolta la disdetta (colloquio, ammonimenti, termini)?"></textarea><small><span id="es-b-svn">0</span> / 3000 caratteri</small></div>
 </fieldset>
 <button class="btn" type="submit">Stima ora</button>
 </form>

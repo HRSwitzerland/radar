@@ -767,20 +767,20 @@ def bericht_teil(B_, up, R):
     modus = """<fieldset class="es-tiefe"><legend>Wie genau soll es sein?</legend><div class="es-segs">
 <label class="es-seg"><input type="radio" name="es-tiefe" value="schnell" checked> <span>Schnell</span></label>
 <label class="es-seg"><input type="radio" name="es-tiefe" value="detail"> <span>Detailliert</span></label>
-</div><small class="es-hint" id="es-tiefe-hint">Schnell: wenige Angaben, sofort ein Ergebnis. Detailliert: genauere Schätzung mit Umständen, Kosten in Franken und PDF-Bericht.</small></fieldset>"""
+</div><small class="es-hint" id="es-tiefe-hint">Schnell: wenige Angaben, sofort ein Ergebnis. Detailliert: genauere Schätzung mit Umständen, Kosten in Franken und PDF-Bericht; alle zusätzlichen Angaben sind freiwillig.</small></fieldset>"""
     modus_vn = """<fieldset class="es-modus"><legend>Wo steht der Fall?</legend><div class="es-segs">
 <label class="es-seg"><input type="radio" name="es-modus" value="vor" checked> <span>Kündigung geplant: Risiko prüfen</span></label>
 <label class="es-seg"><input type="radio" name="es-modus" value="nach"> <span>Kündigung bereits ausgesprochen</span></label>
 </div><small class="es-hint">Vor der Kündigung zeigt der Schätzer das Kostenrisiko und was du vorher prüfen solltest; danach, ob sich ein Vergleich lohnt.</small></fieldset>"""
-    felder = """<fieldset class="es-det es-bfeld"><legend>Angaben für den PDF-Bericht</legend><small class="es-hint es-hint-top">Für die Schätzung nicht nötig. Diese Angaben bleiben in deinem Browser und erscheinen nur im PDF.</small>
+    felder = """<fieldset class="es-det es-bfeld"><legend>Angaben für den PDF-Bericht <small class="es-opt">optional</small></legend><small class="es-hint es-hint-top">Für die Schätzung nicht nötig. Diese Angaben bleiben in deinem Browser und erscheinen nur im PDF.</small>
 <div class="calc-grid">
-<div class="field"><label for="es-b-name">Name der betroffenen Person</label><input id="es-b-name" type="text" maxlength="120" autocomplete="off" placeholder="z.B. Muster Anna"></div>
-<div class="field"><label for="es-b-fkt">Funktion</label><input id="es-b-fkt" type="text" maxlength="120" autocomplete="off" placeholder="z.B. Sachbearbeiterin Buchhaltung"></div>
-<div class="field"><label for="es-b-firma">Arbeitgeber</label><input id="es-b-firma" type="text" maxlength="120" autocomplete="organization" placeholder="z.B. Muster AG"></div>
-<div class="field"><label for="es-b-datum" id="es-b-datum-l">Datum der Kündigung</label><input id="es-b-datum" type="date"></div>
-<div class="field"><label for="es-b-von">Erstellt von</label><input id="es-b-von" type="text" maxlength="120" autocomplete="name" placeholder="z.B. Max Beispiel, HR"></div>
+<div class="field"><label for="es-b-name">Name der betroffenen Person <small class="es-opt">optional</small></label><input id="es-b-name" type="text" maxlength="120" autocomplete="off" placeholder="z.B. Muster Anna"></div>
+<div class="field"><label for="es-b-fkt">Funktion <small class="es-opt">optional</small></label><input id="es-b-fkt" type="text" maxlength="120" autocomplete="off" placeholder="z.B. Sachbearbeiterin Buchhaltung"></div>
+<div class="field"><label for="es-b-firma">Arbeitgeber <small class="es-opt">optional</small></label><input id="es-b-firma" type="text" maxlength="120" autocomplete="organization" placeholder="z.B. Muster AG"></div>
+<div class="field"><label for="es-b-datum"><span id="es-b-datum-l">Datum der Kündigung</span> <small class="es-opt">optional</small></label><input id="es-b-datum" type="date"></div>
+<div class="field"><label for="es-b-von">Erstellt von <small class="es-opt">optional</small></label><input id="es-b-von" type="text" maxlength="120" autocomplete="name" placeholder="z.B. Max Beispiel, HR"></div>
 </div>
-<div class="field"><label for="es-b-sv">Sachverhalt</label><textarea id="es-b-sv" rows="5" maxlength="3000" placeholder="Was ist passiert, warum wurde gekündigt, und wie lief die Kündigung ab (Gespräch, Verwarnungen, Fristen)?"></textarea><small><span id="es-b-svn">0</span> / 3000 Zeichen</small></div>
+<div class="field"><label for="es-b-sv">Sachverhalt <small class="es-opt">optional</small></label><textarea id="es-b-sv" rows="5" maxlength="3000" placeholder="Was ist passiert, warum wurde gekündigt, und wie lief die Kündigung ab (Gespräch, Verwarnungen, Fristen)?"></textarea><small><span id="es-b-svn">0</span> / 3000 Zeichen</small></div>
 </fieldset>"""
     if not B_.NL_ACTION:
         return "", "", modus, felder
@@ -877,10 +877,10 @@ def build_rechner(B_, R, K):
 <div class="calc-grid es-kd">
 <div class="field"><label for="es-dj">Dienstjahre</label><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="z.B. 6"></div>
 <div class="field"><label for="es-alter">Alter bei der Kündigung</label><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="z.B. 48"></div>
-<div class="field es-det"><label for="es-lohn">Monatslohn brutto in CHF</label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="z.B. 7500"><small>freiwillig, für den Betrag in Franken</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13. Monatslohn vereinbart</label></div>
+<div class="field es-det"><label for="es-lohn">Monatslohn brutto in CHF <small class="es-opt">optional</small></label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="z.B. 7500"><small>für den Betrag in Franken</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13. Monatslohn vereinbart</label></div>
 </div>
-<fieldset class="es-kd es-det"><legend>Was trifft auf den Fall zu?</legend><div class="es-chks">{fak}</div></fieldset>
-<fieldset class="es-det"><legend>Mitverschulden der gekündigten Person</legend><div class="es-segs">{mvw}</div><small class="es-hint">Hat die gekündigte Person die Kündigung mitverursacht, etwa durch eigenes Fehlverhalten? Dann senken Gerichte die Entschädigung. Die Prozente geben den Abzug an.</small></fieldset>
+<fieldset class="es-kd es-det"><legend>Was trifft auf den Fall zu? <small class="es-opt">optional</small></legend><div class="es-chks">{fak}</div></fieldset>
+<fieldset class="es-det"><legend>Mitverschulden der gekündigten Person <small class="es-opt">optional</small></legend><div class="es-segs">{mvw}</div><small class="es-hint">Hat die gekündigte Person die Kündigung mitverursacht, etwa durch eigenes Fehlverhalten? Dann senken Gerichte die Entschädigung. Die Prozente geben den Abzug an.</small></fieldset>
 {bericht_felder}
 <button class="btn" type="submit">Jetzt schätzen</button>
 </form>

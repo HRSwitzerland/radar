@@ -2191,7 +2191,10 @@
   "Ich melde mich damit für den kostenlosen HR-Radar-Newsletter an (jeden Dienstag, Abmelden jederzeit möglich). Meine E-Mail-Adresse wird vom Versanddienst Brevo verarbeitet.": "Je m’inscris ainsi à la newsletter gratuite de HR Radar (chaque mardi, désinscription possible à tout moment). Mon adresse e-mail est traitée par le service d’envoi Brevo.",
   "Mir ist klar, dass der Bericht eine statistische Schätzung anhand veröffentlichter Urteile ist und keine Rechtsberatung.": "Je comprends que le rapport est une estimation statistique basée sur des jugements publiés et non un conseil juridique.",
   "Deine Falldaten bleiben bei dir: Das PDF entsteht direkt in deinem Browser. Name, Sachverhalt und alle anderen Angaben zum Fall werden nicht übermittelt und nicht gespeichert. An uns geht nur deine E-Mail-Adresse für den Newsletter.": "Les données du cas restent chez toi : le PDF est créé directement dans ton navigateur. Le nom, les faits et toutes les autres informations sur le cas ne sont ni transmis ni enregistrés. Seule ton adresse e-mail nous parvient, pour la newsletter.",
-  "PDF erstellen": "Créer le PDF"
+  "PDF erstellen": "Créer le PDF",
+  "optional": "facultatif",
+  "für den Betrag in Franken": "pour le montant en francs",
+  "Schnell: wenige Angaben, sofort ein Ergebnis. Detailliert: genauere Schätzung mit Umständen, Kosten in Franken und PDF-Bericht; alle zusätzlichen Angaben sind freiwillig.": "Rapide : peu d’informations, résultat immédiat. Détaillé : estimation plus précise avec circonstances, coûts en francs et rapport PDF ; toutes les informations supplémentaires sont facultatives."
  },
  "sub": {
   "Ereignis vom ": "Événement du ",

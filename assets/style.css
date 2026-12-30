@@ -1392,3 +1392,4 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 .es-bfeld .field { margin-bottom: 10px; }
 #es-b-teaser p { margin: 4px 0 12px; }
 .es-bf[hidden], #es-b-teaser[hidden] { display: none !important; }
+.es-opt, .field label .es-opt, .field small.es-opt { display: inline; font-weight: 400; font-size: .78rem; color: var(--muted); margin: 0 0 0 4px; }
