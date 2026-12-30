@@ -36,7 +36,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=99452077">
+<link rel="stylesheet" href="../../assets/style.css?v=a99c505e">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -69,8 +69,15 @@
   <p class="es-kurz">In breve: in caso di licenziamento abusivo i tribunali riconoscono per lo più da 2 a 4 mensilità, in caso di licenziamento immediato ingiustificato da 1 a 3. Il massimo di sei mensilità è raro. In circa il 65 per cento delle sentenze sulla disdetta abusiva non è però stato riconosciuto nulla.</p></div>
 </div></section>
 <div class="narrow page calc-page" style="--catc:var(--cc-arbeitsrecht);--catb:var(--cb-arbeitsrecht);">
-<form id="es-form" class="calc es-form" novalidate>
-
+<form id="es-form" class="calc es-form es-schnell" novalidate>
+<fieldset class="es-tiefe"><legend>Quanto dettagliata?</legend><div class="es-segs">
+<label class="es-seg"><input type="radio" name="es-tiefe" value="schnell" checked> <span>Rapida</span></label>
+<label class="es-seg"><input type="radio" name="es-tiefe" value="detail"> <span>Dettagliata</span></label>
+</div><small class="es-hint" id="es-tiefe-hint">Rapida: pochi dati, risultato immediato. Dettagliata: stima più precisa con circostanze, costi in franchi e rapporto PDF.</small></fieldset>
+<fieldset class="es-modus"><legend>A che punto è il caso?</legend><div class="es-segs">
+<label class="es-seg"><input type="radio" name="es-modus" value="vor" checked> <span>Disdetta prevista: verificare il rischio</span></label>
+<label class="es-seg"><input type="radio" name="es-modus" value="nach"> <span>Disdetta già data</span></label>
+</div><small class="es-hint">Prima della disdetta lo stimatore mostra il rischio di costi e cosa verificare; dopo, se conviene una transazione.</small></fieldset>
 <fieldset><legend>Qual è il rischio?</legend><small class="es-hint es-hint-top">Quale contestazione potrebbe sollevare la persona interessata nei confronti del datore di lavoro?</small>
 <label class="es-radio"><input type="radio" name="art" value="336a" checked> <span><b>Licenziamento abusivo</b><small>disdetta ordinaria per un motivo vietato (art. 336 CO)</small></span></label><details class="es-info"><summary>Quando è il caso?</summary><ul><li>Disdetta per ritorsione: la persona ha fatto valere pretese legittime, ad esempio salario, ore straordinarie o un reclamo per mobbing, e viene licenziata per questo motivo.</li><li>A causa di una caratteristica personale senza legame con il lavoro, ad esempio età, origine, religione, orientamento sessuale o una malattia che non pregiudica il lavoro.</li><li>Perché la persona esercita un diritto costituzionale, presta servizio militare o civile, è membro di un sindacato o è rappresentante eletta del personale.</li><li>Per vanificare pretese, ad esempio poco prima di un premio di fedeltà o di un'indennità di partenza, o in caso di licenziamento collettivo senza consultazione.</li><li>Per il modo in cui avviene: ad esempio una collaboratrice anziana di lunga data licenziata senza essere sentita e senza cercare soluzioni meno drastiche.</li></ul><p>La disdetta resta valida. La persona deve fare opposizione per iscritto entro la fine del termine di disdetta e può poi chiedere un'indennità fino a 6 mensilità (art. 336 a 336b CO).</p></details>
 <label class="es-radio"><input type="radio" name="art" value="337c"> <span><b>Licenziamento immediato ingiustificato</b><small>senza cause gravi (art. 337c CO)</small></span></label><details class="es-info"><summary>Quando è il caso?</summary><ul><li>Il licenziamento immediato è ammesso solo se la continuazione fino alla fine del termine di disdetta non è esigibile: in caso di colpa grave come furto, violenza o grave offesa, altrimenti solo dopo un ammonimento.</li><li>È tipicamente ingiustificato se l'addebito non è provato, se la colpa era troppo lieve, se non vi è stato un ammonimento o se il datore di lavoro ha atteso più di qualche giorno lavorativo.</li><li>La malattia o un altro impedimento non colpevole non è mai un motivo grave.</li></ul><p>Conseguenza: il salario fino alla fine del termine di disdetta ordinario e in più un'indennità fino a 6 mensilità (art. 337 e 337c CO).</p></details>
@@ -79,16 +86,45 @@
 </fieldset>
 <fieldset id="es-gt" hidden><legend>Che cosa è successo?</legend><div class="es-segs es-segs-col"><label class="es-seg"><input type="radio" name="gtk" value="mobbing" checked> <span>Mobbing o molestie sessuali</span></label><label class="es-seg"><input type="radio" name="gtk" value="ruf"> <span>Danno alla reputazione o sospetto ingiustificato</span></label><label class="es-seg"><input type="radio" name="gtk" value="diskrim"> <span>Discriminazione, ad es. per gravidanza</span></label><label class="es-seg"><input type="radio" name="gtk" value="andere"> <span>Disdetta offensiva o altra violazione del dovere di protezione</span></label></div><small class="es-hint">Una riparazione morale spetta solo in caso di grave lesione della personalità. Se anche la disdetta era abusiva, l'indennità per disdetta abusiva ne copre già una parte.</small></fieldset>
 <div class="calc-grid es-kd">
-<div class="field"><label for="es-dj">Anni di servizio</label><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="z.B. 6"></div>
-<div class="field"><label for="es-alter">Età al momento del licenziamento</label><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="z.B. 48"></div>
-<div class="field"><label for="es-lohn">Salario mensile lordo in CHF</label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="z.B. 7500"><small>facoltativo, per l'importo in franchi</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13a mensilità concordata</label></div>
+<div class="field"><label for="es-dj">Anni di servizio</label><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="ad es. 6"></div>
+<div class="field"><label for="es-alter">Età al momento del licenziamento</label><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="ad es. 48"></div>
+<div class="field es-det"><label for="es-lohn">Salario mensile lordo in CHF</label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="ad es. 7500"><small>facoltativo, per l'importo in franchi</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13a mensilità concordata</label></div>
 </div>
-<fieldset class="es-kd"><legend>Cosa si applica al caso?</legend><div class="es-chks"><label class="es-chk"><input type="checkbox" name="fak" value="rache"> Disdetta per ritorsione (dopo aver fatto valere pretese)</label><label class="es-chk"><input type="checkbox" name="fak" value="krankheit"> Malattia o incapacità lavorativa in gioco</label><label class="es-chk"><input type="checkbox" name="fak" value="schwanger"> Gravidanza o maternità</label><label class="es-chk"><input type="checkbox" name="fak" value="gewerkschaft"> Sindacato o rappresentanza del personale</label><label class="es-chk"><input type="checkbox" name="fak" value="persoenlichkeit"> Lesione della personalità, mobbing, modo umiliante</label><label class="es-chk"><input type="checkbox" name="fak" value="verdacht"> Sospetto o accusa non provati</label><label class="es-chk"><input type="checkbox" name="fak" value="anhoerung"> Senza audizione né ammonimento, in modo brusco</label></div></fieldset>
-<fieldset><legend>Colpa concorrente della persona licenziata</legend><div class="es-segs"><label class="es-seg"><input type="radio" name="mv" value="0" checked> <span>nessuna</span></label><label class="es-seg"><input type="radio" name="mv" value="0-0.2"> <span>lieve (0–20 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.2-0.5"> <span>considerevole (20–50 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.5-1"> <span>grave (50–100 %)</span></label></div><small class="es-hint">La persona licenziata ha contribuito alla disdetta, ad esempio con un proprio comportamento scorretto? In tal caso i tribunali riducono l'indennità. Le percentuali indicano la deduzione.</small></fieldset>
+<fieldset class="es-kd es-det"><legend>Cosa si applica al caso?</legend><div class="es-chks"><label class="es-chk"><input type="checkbox" name="fak" value="rache"> Disdetta per ritorsione (dopo aver fatto valere pretese)</label><label class="es-chk"><input type="checkbox" name="fak" value="krankheit"> Malattia o incapacità lavorativa in gioco</label><label class="es-chk"><input type="checkbox" name="fak" value="schwanger"> Gravidanza o maternità</label><label class="es-chk"><input type="checkbox" name="fak" value="gewerkschaft"> Sindacato o rappresentanza del personale</label><label class="es-chk"><input type="checkbox" name="fak" value="persoenlichkeit"> Lesione della personalità, mobbing, modo umiliante</label><label class="es-chk"><input type="checkbox" name="fak" value="verdacht"> Sospetto o accusa non provati</label><label class="es-chk"><input type="checkbox" name="fak" value="anhoerung"> Senza audizione né ammonimento, in modo brusco</label></div></fieldset>
+<fieldset class="es-det"><legend>Colpa concorrente della persona licenziata</legend><div class="es-segs"><label class="es-seg"><input type="radio" name="mv" value="0" checked> <span>nessuna</span></label><label class="es-seg"><input type="radio" name="mv" value="0-0.2"> <span>lieve (0–20 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.2-0.5"> <span>considerevole (20–50 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.5-1"> <span>grave (50–100 %)</span></label></div><small class="es-hint">La persona licenziata ha contribuito alla disdetta, ad esempio con un proprio comportamento scorretto? In tal caso i tribunali riducono l'indennità. Le percentuali indicano la deduzione.</small></fieldset>
+<fieldset class="es-det es-bfeld"><legend>Dati per il rapporto PDF</legend><small class="es-hint es-hint-top">Non necessari per la stima. Questi dati restano nel tuo browser e compaiono solo nel PDF.</small>
+<div class="calc-grid">
+<div class="field"><label for="es-b-name">Nome della persona interessata</label><input id="es-b-name" type="text" maxlength="120" autocomplete="off" placeholder="p. es. Esempio Anna"></div>
+<div class="field"><label for="es-b-fkt">Funzione</label><input id="es-b-fkt" type="text" maxlength="120" autocomplete="off" placeholder="p. es. impiegata contabile"></div>
+<div class="field"><label for="es-b-firma">Datore di lavoro</label><input id="es-b-firma" type="text" maxlength="120" autocomplete="organization" placeholder="p. es. Esempio SA"></div>
+<div class="field"><label for="es-b-datum" id="es-b-datum-l">Data della disdetta</label><input id="es-b-datum" type="date"></div>
+<div class="field"><label for="es-b-von">Redatto da</label><input id="es-b-von" type="text" maxlength="120" autocomplete="name" placeholder="p. es. Max Esempio, HR"></div>
+</div>
+<div class="field"><label for="es-b-sv">Fattispecie</label><textarea id="es-b-sv" rows="5" maxlength="3000" placeholder="Cosa è successo, perché si è disdetto e come si è svolta la disdetta (colloquio, ammonimenti, termini)?"></textarea><small><span id="es-b-svn">0</span> / 3000 caratteri</small></div>
+</fieldset>
 <button class="btn" type="submit">Stima ora</button>
 </form>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
-
+<section id="es-bericht" class="es-bericht" hidden aria-labelledby="es-b-h">
+<span class="hand">Rapporto PDF</span>
+<h2 id="es-b-h">Valutazione del rischio in PDF</h2>
+<div id="es-b-teaser"><p>Con più dati la stima diventa più precisa: circostanze del caso, colpa concorrente e salario per i costi in franchi. Ricevi inoltre un rapporto PDF con i dati del caso, la motivazione, le sentenze più simili e gli articoli di legge.</p>
+<button class="btn" type="button" id="es-b-zudetail">Stima dettagliata e PDF</button></div>
+<form id="es-bf" class="calc es-bf" novalidate hidden>
+<p>Il rapporto contiene i dati del caso, il rischio di costi, la motivazione, le sentenze più simili e gli articoli di legge in allegato. Nome e fattispecie li inserisci più in alto nel modulo.</p>
+<div class="field"><label for="es-b-mail">Il tuo indirizzo e-mail *</label><input id="es-b-mail" type="email" required autocomplete="email" placeholder="nome@azienda.ch"></div>
+<label class="consent"><input type="checkbox" id="es-b-nl" required><span>Mi iscrivo così alla newsletter gratuita di HR Radar (ogni martedì, disiscrizione possibile in qualsiasi momento). Il mio indirizzo e-mail è trattato dal servizio di invio Brevo. <a href="../datenschutz.html">Protezione dei dati</a></span></label>
+<label class="consent"><input type="checkbox" id="es-b-ok" required><span>Sono consapevole che il rapporto è una stima statistica basata su sentenze pubblicate e non una consulenza legale.</span></label>
+<p class="es-b-privat">I dati del caso restano a te: il PDF viene creato direttamente nel tuo browser. Nome, fattispecie e tutti gli altri dati del caso non vengono trasmessi né salvati. A noi arriva solo il tuo indirizzo e-mail per la newsletter.</p>
+<button class="btn" type="submit">Crea PDF</button>
+<p id="es-b-status" class="es-b-status" role="status" aria-live="polite"></p>
+</form>
+<iframe name="es-b-frame" id="es-b-frame" title="Newsletter" hidden></iframe>
+<form id="es-b-nlf" action="https://80169828.sibforms.com/serve/MUIFAMqZooWAUzLeW-CBfCWgJ9T3T5t3nfnOB2CxuuFRuY8cWPvjC16MMGamZyvvDS68TNMaT4_vDVGoyf5rZ8tJe43mHLYVrVGaGGKh3Amj6CNNm1pq1URSE0JkTLhKJYjIAK0Nt0ofe46S8MIJkkMirKF-viu5GrzKC0wNof0E2jIKyzaT3wKioHvHkcCQIK1ieoXcld7NovmnmA==" method="post" target="es-b-frame" hidden>
+<input type="hidden" name="EMAIL" value=""><input type="hidden" name="OPT_IN" value="1"><input type="hidden" name="THEMA_ARBEITSRECHT" value="1"><input type="hidden" name="THEMA_GESETZE" value="1"><input type="hidden" name="THEMA_LOHN" value="1"><input type="hidden" name="THEMA_ARBEITSMARKT" value="1"><input type="hidden" name="THEMA_GESUNDHEIT" value="1"><input type="hidden" name="THEMA_DIGITAL" value="1"><input type="hidden" name="THEMA_PRAXIS" value="1"><input type="hidden" name="THEMA_LEGAL" value="1"><input type="hidden" name="EILMELDUNG" value="1">
+<input type="hidden" name="email_address_check" value=""><input type="hidden" name="locale" value="it"><input type="hidden" name="html_type" value="simple">
+</form>
+</section>
 <div id="es-nl" class="es-nl" hidden><div class="nl-box nl-box-narrow" id="newsletter">
   <div><span class="hand">Newsletter · ogni martedì</span><h2>Nuove sentenze su disdetta e indennità</h2><p>Ogni martedì le nuove decisioni sulle disdette, brevemente commentate dal punto di vista del datore di lavoro, e le principali notizie HR della settimana. Gratuito e disdicibile in qualsiasi momento.</p></div>
   <form class="nl-inline" action="https://80169828.sibforms.com/serve/MUIFAMqZooWAUzLeW-CBfCWgJ9T3T5t3nfnOB2CxuuFRuY8cWPvjC16MMGamZyvvDS68TNMaT4_vDVGoyf5rZ8tJe43mHLYVrVGaGGKh3Amj6CNNm1pq1URSE0JkTLhKJYjIAK0Nt0ofe46S8MIJkkMirKF-viu5GrzKC0wNof0E2jIKyzaT3wKioHvHkcCQIK1ieoXcld7NovmnmA==" method="post">
@@ -169,7 +205,7 @@ function chf0(x){return 'CHF '+(Math.round(x/500)*500).toString().replace(/\B(?=
 function toggle(){var gt=f.querySelector('input[name=art]:checked').value==='gt';
  [].forEach.call(f.querySelectorAll('.es-kd'),function(x){x.hidden=gt;});var g=document.getElementById('es-gt');if(g)g.hidden=!gt;}
 [].forEach.call(f.querySelectorAll('input[name=art]'),function(r){r.addEventListener('change',toggle);});toggle();
-function mvb(){var x=f.querySelector('input[name=mv]:checked'),p=(x?x.value:'0').split('-');return {a:parseFloat(p[0])||0,b:parseFloat(p[1]||p[0])||0};}
+function mvb(){if(f.classList.contains('es-schnell'))return {a:0,b:0};var x=f.querySelector('input[name=mv]:checked'),p=(x?x.value:'0').split('-');return {a:parseFloat(p[0])||0,b:parseFloat(p[1]||p[0])||0};}
 function mvtxt(m){return m.b>0?'<p class="es-mv">'+L.mv1+' '+Math.round(m.a*100)+'–'+Math.round(m.b*100)+' %, '+L.mv3+' '+L.mv2+'</p>':'';}
 function runGt(mv){
  var kEl=f.querySelector('input[name=gtk]:checked'),k=kEl?kEl.value:'',Y=window.US_JAHR||new Date().getFullYear();
@@ -187,12 +223,12 @@ function runGt(mv){
   h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+chf0(c.b)+'</span><span class="es-sim '+(same?'s1':'s3')+'">'+(L.gk[c.k]||'')+'</span>'+(c.z?'':'')+'</li>';});
  h+='</ol>';
  window.ES_LAST={art:'gt',k:k,mv:mv,med:med,lo:lo,hi:hi,n:pos.length,top:pos.slice(0,6).map(function(c){return {r:c.r,g:c.g,y:c.y,b:c.b,k:c.k,u:c.u};})};
- out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();out.scrollIntoView({behavior:'smooth',block:'nearest'});}
+ out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();if(!window.ES_NOSCROLL)out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 function run(ev){if(ev)ev.preventDefault();
 var art=f.querySelector('input[name=art]:checked').value;
 if(art==='gt'){runGt(mvb());return;}
-var dj=num('es-dj'),al=num('es-alter'),lohn=num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
-var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
+var schnell=f.classList.contains('es-schnell');var dj=num('es-dj'),al=num('es-alter'),lohn=schnell?null:num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
+var fac=schnell?[]:[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
 var mv=mvb();
 var pool=D.filter(function(c){return c.a===art||(art==='glg'&&c.a==='336a');});
 var Y=window.US_JAHR||new Date().getFullYear();
@@ -239,10 +275,13 @@ if(al!==null&&dj!==null&&al>=50&&dj>=20)ex+='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?'
 if(ex)h=h.replace('<h3>','<div class="es-extra">'+ex+'</div><h3>');
 window.ES_LAST={art:art,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
  top:pool.slice(0,6).map(function(c){return {a:c.a,m:c.m,v:c._v,d:c.d,al:c.al,f:c.f,r:c.r,g:c.g,y:c.y,u:c.u,b:c.b,z:c.z};})};
-out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();out.scrollIntoView({behavior:'smooth',block:'nearest'});}
+out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();if(!window.ES_NOSCROLL)out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 f.addEventListener('submit',run);
+function tiefe(){var x=f.querySelector('input[name=es-tiefe]:checked');f.classList.toggle('es-schnell',!x||x.value==='schnell');}
+[].forEach.call(f.querySelectorAll('input[name=es-tiefe]'),function(r){r.addEventListener('change',function(){tiefe();if(!out.hidden){window.ES_NOSCROLL=1;run();window.ES_NOSCROLL=0;}});});tiefe();
+window.esDetail=function(){var d=f.querySelector('input[name=es-tiefe][value=detail]');if(!d)return;d.checked=true;d.dispatchEvent(new Event('change'));var l=document.getElementById('es-lohn');if(l){l.scrollIntoView({behavior:'smooth',block:'center'});try{l.focus({preventScroll:true});}catch(e){}}};
 })();
-</script>
+</script><script>window.ES_UP="../";window.ES_LANG="it";window.ES_STAND="2026-12-30";window.ES_LOGO="<svg viewBox=\"0 0 40 40\"><rect x=\"5\" y=\"6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#5a46d6\"/><rect x=\"8.5\" y=\"8.3\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"31\" cy=\"10.25\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"3\" y=\"15.8\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#217b5d\"/><rect x=\"6.5\" y=\"18.1\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"29\" cy=\"20.05\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"6\" y=\"25.6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#ff6f59\"/><rect x=\"9.5\" y=\"27.9\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"32\" cy=\"29.85\" r=\"1.7\" fill=\"#fbf8f1\"/></svg>";</script><script src="../../assets/schaetzer-bericht-i18n.js?v=29f30f78" defer></script><script src="../../assets/schaetzer-bericht.js?v=5cca01c9" defer></script>
 </main>
 <footer class="site-foot">
   <div class="wrap">

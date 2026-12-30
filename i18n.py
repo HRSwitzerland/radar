@@ -162,7 +162,7 @@ def _tr_attr(m):
     name, val = m.group(1), m.group(2)
     if name == "content" and (val.startswith(("http", "width=", "#", "index", "noindex", "summary", "@")) or "_" in val[:6]):
         return m.group(0)
-    if not re.search(r"[A-Za-zÄÖÜäöüé]{2}", val):
+    if not re.search(r"[A-Za-zÄÖÜäöüé]{2}", val) and not val.startswith("z.B."):
         return m.group(0)
     import html as _h
     return f'{name}="{_h.escape(legal_tr(_tr_text(_h.unescape(val))), quote=True)}"'

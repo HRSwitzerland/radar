@@ -639,7 +639,7 @@ function chf0(x){return 'CHF '+(Math.round(x/500)*500).toString().replace(/\B(?=
 function toggle(){var gt=f.querySelector('input[name=art]:checked').value==='gt';
  [].forEach.call(f.querySelectorAll('.es-kd'),function(x){x.hidden=gt;});var g=document.getElementById('es-gt');if(g)g.hidden=!gt;}
 [].forEach.call(f.querySelectorAll('input[name=art]'),function(r){r.addEventListener('change',toggle);});toggle();
-function mvb(){var x=f.querySelector('input[name=mv]:checked'),p=(x?x.value:'0').split('-');return {a:parseFloat(p[0])||0,b:parseFloat(p[1]||p[0])||0};}
+function mvb(){if(f.classList.contains('es-schnell'))return {a:0,b:0};var x=f.querySelector('input[name=mv]:checked'),p=(x?x.value:'0').split('-');return {a:parseFloat(p[0])||0,b:parseFloat(p[1]||p[0])||0};}
 function mvtxt(m){return m.b>0?'<p class="es-mv">'+L.mv1+' '+Math.round(m.a*100)+'–'+Math.round(m.b*100)+' %, '+L.mv3+' '+L.mv2+'</p>':'';}
 function runGt(mv){
  var kEl=f.querySelector('input[name=gtk]:checked'),k=kEl?kEl.value:'',Y=window.US_JAHR||new Date().getFullYear();
@@ -657,12 +657,12 @@ function runGt(mv){
   h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+chf0(c.b)+'</span><span class="es-sim '+(same?'s1':'s3')+'">'+(L.gk[c.k]||'')+'</span>'+(c.z?'':'')+'</li>';});
  h+='</ol>';
  window.ES_LAST={art:'gt',k:k,mv:mv,med:med,lo:lo,hi:hi,n:pos.length,top:pos.slice(0,6).map(function(c){return {r:c.r,g:c.g,y:c.y,b:c.b,k:c.k,u:c.u};})};
- out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();out.scrollIntoView({behavior:'smooth',block:'nearest'});}
+ out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();if(!window.ES_NOSCROLL)out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 function run(ev){if(ev)ev.preventDefault();
 var art=f.querySelector('input[name=art]:checked').value;
 if(art==='gt'){runGt(mvb());return;}
-var dj=num('es-dj'),al=num('es-alter'),lohn=num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
-var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
+var schnell=f.classList.contains('es-schnell');var dj=num('es-dj'),al=num('es-alter'),lohn=schnell?null:num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
+var fac=schnell?[]:[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
 var mv=mvb();
 var pool=D.filter(function(c){return c.a===art||(art==='glg'&&c.a==='336a');});
 var Y=window.US_JAHR||new Date().getFullYear();
@@ -709,8 +709,11 @@ if(al!==null&&dj!==null&&al>=50&&dj>=20)ex+='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?'
 if(ex)h=h.replace('<h3>','<div class="es-extra">'+ex+'</div><h3>');
 window.ES_LAST={art:art,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
  top:pool.slice(0,6).map(function(c){return {a:c.a,m:c.m,v:c._v,d:c.d,al:c.al,f:c.f,r:c.r,g:c.g,y:c.y,u:c.u,b:c.b,z:c.z};})};
-out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();out.scrollIntoView({behavior:'smooth',block:'nearest'});}
+out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();if(!window.ES_NOSCROLL)out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 f.addEventListener('submit',run);
+function tiefe(){var x=f.querySelector('input[name=es-tiefe]:checked');f.classList.toggle('es-schnell',!x||x.value==='schnell');}
+[].forEach.call(f.querySelectorAll('input[name=es-tiefe]'),function(r){r.addEventListener('change',function(){tiefe();if(!out.hidden){window.ES_NOSCROLL=1;run();window.ES_NOSCROLL=0;}});});tiefe();
+window.esDetail=function(){var d=f.querySelector('input[name=es-tiefe][value=detail]');if(!d)return;d.checked=true;d.dispatchEvent(new Event('change'));var l=document.getElementById('es-lohn');if(l){l.scrollIntoView({behavior:'smooth',block:'center'});try{l.focus({preventScroll:true});}catch(e){}}};
 })();
 """
 
@@ -753,50 +756,64 @@ def es_info(k):
 
 
 def bericht_teil(B_, up, R):
-    """Vergleichsrechnung und PDF-Kurzbericht (vorerst nur Deutsch). Das PDF entsteht im Browser;
-    übermittelt wird nur die E-Mail-Adresse an das Newsletter-Formular von Brevo."""
-    if B_.LANG != "de" or not B_.NL_ACTION:
-        return "", "", ""
+    """Wahl Schnell/Detailliert, Wahl vor/nach der Kündigung, Fallangaben für den PDF-Bericht und das Formular
+    für den Bericht. Das PDF entsteht im Browser; übermittelt wird nur die E-Mail-Adresse an das Newsletter-Formular von Brevo."""
     import hashlib
     e = B_.e
-    js_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "schaetzer-bericht.js")
-    ver = hashlib.md5(open(js_path, "rb").read()).hexdigest()[:8] if os.path.exists(js_path) else "0"
-    topics = "".join(f'<input type="hidden" name="{B_.nl.ATTR[k]}" value="1">' for k in B_.CATS)
-    dse = f' <a href="{up}datenschutz.html">Datenschutz</a>' if B_.HAS_PUBLISHER else ""
-    html_ = f"""<section id="es-bericht" class="es-bericht" hidden aria-labelledby="es-b-h">
-<span class="hand">Neu · Kurzbericht als PDF</span>
-<h2 id="es-b-h">Risikoeinschätzung als PDF</h2>
-<p>Halte die Einschätzung fest, etwa für das Dossier oder die Geschäftsleitung: Angaben zum Fall, Kostenrisiko, Begründung, ähnlichste Urteile und die Gesetzesartikel im Anhang. Alter, Dienstjahre, Lohn und Umstände übernimmt der Bericht aus der Schätzung oben.</p>
-<form id="es-bf" class="calc es-bf" novalidate>
+    base = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
+    def ver(name):
+        p = os.path.join(base, name)
+        return hashlib.md5(open(p, "rb").read()).hexdigest()[:8] if os.path.exists(p) else "0"
+    modus = """<fieldset class="es-tiefe"><legend>Wie genau soll es sein?</legend><div class="es-segs">
+<label class="es-seg"><input type="radio" name="es-tiefe" value="schnell" checked> <span>Schnell</span></label>
+<label class="es-seg"><input type="radio" name="es-tiefe" value="detail"> <span>Detailliert</span></label>
+</div><small class="es-hint" id="es-tiefe-hint">Schnell: wenige Angaben, sofort ein Ergebnis. Detailliert: genauere Schätzung mit Umständen, Kosten in Franken und PDF-Bericht.</small></fieldset>"""
+    modus_vn = """<fieldset class="es-modus"><legend>Wo steht der Fall?</legend><div class="es-segs">
+<label class="es-seg"><input type="radio" name="es-modus" value="vor" checked> <span>Kündigung geplant: Risiko prüfen</span></label>
+<label class="es-seg"><input type="radio" name="es-modus" value="nach"> <span>Kündigung bereits ausgesprochen</span></label>
+</div><small class="es-hint">Vor der Kündigung zeigt der Schätzer das Kostenrisiko und was du vorher prüfen solltest; danach, ob sich ein Vergleich lohnt.</small></fieldset>"""
+    felder = """<fieldset class="es-det es-bfeld"><legend>Angaben für den PDF-Bericht</legend><small class="es-hint es-hint-top">Für die Schätzung nicht nötig. Diese Angaben bleiben in deinem Browser und erscheinen nur im PDF.</small>
 <div class="calc-grid">
-<div class="field"><label for="es-b-name">Name der betroffenen Person *</label><input id="es-b-name" type="text" maxlength="120" required autocomplete="off" placeholder="z.B. Muster Anna"></div>
+<div class="field"><label for="es-b-name">Name der betroffenen Person</label><input id="es-b-name" type="text" maxlength="120" autocomplete="off" placeholder="z.B. Muster Anna"></div>
 <div class="field"><label for="es-b-fkt">Funktion</label><input id="es-b-fkt" type="text" maxlength="120" autocomplete="off" placeholder="z.B. Sachbearbeiterin Buchhaltung"></div>
 <div class="field"><label for="es-b-firma">Arbeitgeber</label><input id="es-b-firma" type="text" maxlength="120" autocomplete="organization" placeholder="z.B. Muster AG"></div>
 <div class="field"><label for="es-b-datum" id="es-b-datum-l">Datum der Kündigung</label><input id="es-b-datum" type="date"></div>
 <div class="field"><label for="es-b-von">Erstellt von</label><input id="es-b-von" type="text" maxlength="120" autocomplete="name" placeholder="z.B. Max Beispiel, HR"></div>
 </div>
-<div class="field"><label for="es-b-sv">Sachverhalt *</label><textarea id="es-b-sv" rows="6" maxlength="3000" required placeholder="Was ist passiert, warum wurde oder wird gekündigt, und wie lief die Kündigung ab (Gespräch, Verwarnungen, Fristen)?"></textarea><small><span id="es-b-svn">0</span> / 3000 Zeichen</small></div>
+<div class="field"><label for="es-b-sv">Sachverhalt</label><textarea id="es-b-sv" rows="5" maxlength="3000" placeholder="Was ist passiert, warum wurde gekündigt, und wie lief die Kündigung ab (Gespräch, Verwarnungen, Fristen)?"></textarea><small><span id="es-b-svn">0</span> / 3000 Zeichen</small></div>
+</fieldset>"""
+    if not B_.NL_ACTION:
+        return "", "", modus, felder
+    modus = modus + "\n" + modus_vn
+    topics = "".join(f'<input type="hidden" name="{B_.nl.ATTR[k]}" value="1">' for k in B_.CATS)
+    dse = f' <a href="{up}datenschutz.html">Datenschutz</a>' if B_.HAS_PUBLISHER else ""
+    html_ = f"""<section id="es-bericht" class="es-bericht" hidden aria-labelledby="es-b-h">
+<span class="hand">PDF-Bericht</span>
+<h2 id="es-b-h">Risikoeinschätzung als PDF</h2>
+<div id="es-b-teaser"><p>Mit mehr Angaben wird die Schätzung genauer: Umstände des Falls, Mitverschulden und Lohn für die Kosten in Franken. Dazu erhältst du einen PDF-Bericht mit Angaben zum Fall, Begründung, ähnlichsten Urteilen und den Gesetzesartikeln.</p>
+<button class="btn" type="button" id="es-b-zudetail">Detailliert schätzen und PDF erhalten</button></div>
+<form id="es-bf" class="calc es-bf" novalidate hidden>
+<p>Der Bericht enthält die Angaben zum Fall, das Kostenrisiko, die Begründung, die ähnlichsten Urteile und die Gesetzesartikel im Anhang. Name und Sachverhalt gibst du oben im Formular ein.</p>
 <div class="field"><label for="es-b-mail">Deine E-Mail-Adresse *</label><input id="es-b-mail" type="email" required autocomplete="email" placeholder="name@firma.ch"></div>
 <label class="consent"><input type="checkbox" id="es-b-nl" required><span>Ich melde mich damit für den kostenlosen HR-Radar-Newsletter an (jeden Dienstag, Abmelden jederzeit möglich). Meine E-Mail-Adresse wird vom Versanddienst Brevo verarbeitet.{dse}</span></label>
-<label class="consent"><input type="checkbox" id="es-b-ok" required><span>Mir ist klar, dass der Bericht eine statistische Schätzung anhand veröffentlichter Urteile ist und <b>keine Rechtsberatung</b>.</span></label>
-<p class="es-b-privat"><b>Deine Falldaten bleiben bei dir:</b> Das PDF entsteht direkt in deinem Browser. Name, Sachverhalt und alle anderen Angaben zum Fall werden nicht übermittelt und nicht gespeichert. An uns geht nur deine E-Mail-Adresse für den Newsletter.</p>
+<label class="consent"><input type="checkbox" id="es-b-ok" required><span>Mir ist klar, dass der Bericht eine statistische Schätzung anhand veröffentlichter Urteile ist und keine Rechtsberatung.</span></label>
+<p class="es-b-privat">Deine Falldaten bleiben bei dir: Das PDF entsteht direkt in deinem Browser. Name, Sachverhalt und alle anderen Angaben zum Fall werden nicht übermittelt und nicht gespeichert. An uns geht nur deine E-Mail-Adresse für den Newsletter.</p>
 <button class="btn" type="submit">PDF erstellen</button>
 <p id="es-b-status" class="es-b-status" role="status" aria-live="polite"></p>
 </form>
-<iframe name="es-b-frame" id="es-b-frame" title="Newsletter-Anmeldung" hidden></iframe>
+<iframe name="es-b-frame" id="es-b-frame" title="Newsletter" hidden></iframe>
 <form id="es-b-nlf" action="{e(B_.NL_ACTION)}" method="post" target="es-b-frame" hidden>
 <input type="hidden" name="EMAIL" value=""><input type="hidden" name="OPT_IN" value="1">{topics}<input type="hidden" name="{B_.nl.ALERT_ATTR}" value="1">
-<input type="hidden" name="email_address_check" value=""><input type="hidden" name="locale" value="de"><input type="hidden" name="html_type" value="simple">
+<input type="hidden" name="email_address_check" value=""><input type="hidden" name="locale" value="{B_.LANG}"><input type="hidden" name="html_type" value="simple">
 </form>
 </section>"""
     logo = re.sub(r' class="[^"]*"| aria-hidden="true"', "", B_.LOGO)
-    js = (f'<script>window.ES_UP={json.dumps(up)};window.ES_STAND={json.dumps((R.get("stand") or "")[:10])};'
-          f'window.ES_LOGO={json.dumps(logo)};</script><script src="{up}assets/schaetzer-bericht.js?v={ver}" defer></script>')
-    modus = """<fieldset class="es-modus"><legend>Wo steht der Fall?</legend><div class="es-segs">
-<label class="es-seg"><input type="radio" name="es-modus" value="vor" checked> <span>Kündigung geplant: Risiko prüfen</span></label>
-<label class="es-seg"><input type="radio" name="es-modus" value="nach"> <span>Kündigung bereits ausgesprochen</span></label>
-</div><small class="es-hint">Vor der Kündigung zeigt der Schätzer das Kostenrisiko und was du vorher prüfen solltest; danach, ob sich ein Vergleich lohnt.</small></fieldset>"""
-    return html_, js, modus
+    js = (f'<script>window.ES_UP={json.dumps(up)};window.ES_LANG={json.dumps(B_.LANG)};window.ES_STAND={json.dumps((R.get("stand") or "")[:10])};'
+          f'window.ES_LOGO={json.dumps(logo)};</script>')
+    if B_.LANG != "de":
+        js += f'<script src="{up}assets/schaetzer-bericht-i18n.js?v={ver("schaetzer-bericht-i18n.js")}" defer></script>'
+    js += f'<script src="{up}assets/schaetzer-bericht.js?v={ver("schaetzer-bericht.js")}" defer></script>'
+    return html_, js, modus, felder
 
 
 def build_rechner(B_, R, K):
@@ -847,8 +864,8 @@ def build_rechner(B_, R, K):
     gtw = "".join(f'<label class="es-seg"><input type="radio" name="gtk" value="{k}"{" checked" if k == "mobbing" else ""}> <span>{e(v)}</span></label>' for k, v in GT_KAT.items())
     mvw = "".join(f'<label class="es-seg"><input type="radio" name="mv" value="{v}"{" checked" if v == "0" else ""}> <span>{e(t)}</span></label>'
                   for v, t in (("0", "keines"), ("0-0.2", "leicht (0–20 %)"), ("0.2-0.5", "erheblich (20–50 %)"), ("0.5-1", "schwer (50–100 %)")))
-    bericht_html, bericht_js, modus_html = bericht_teil(B_, up, R)
-    form = f"""<form id="es-form" class="calc es-form" novalidate>
+    bericht_html, bericht_js, modus_html, bericht_felder = bericht_teil(B_, up, R)
+    form = f"""<form id="es-form" class="calc es-form es-schnell" novalidate>
 {modus_html}
 <fieldset><legend>Was steht im Raum?</legend><small class="es-hint es-hint-top">Welchen Vorwurf könnte die betroffene Person gegen die Arbeitgeberin erheben?</small>
 <label class="es-radio"><input type="radio" name="art" value="336a" checked> <span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>{es_info('336a')}
@@ -860,10 +877,11 @@ def build_rechner(B_, R, K):
 <div class="calc-grid es-kd">
 <div class="field"><label for="es-dj">Dienstjahre</label><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="z.B. 6"></div>
 <div class="field"><label for="es-alter">Alter bei der Kündigung</label><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="z.B. 48"></div>
-<div class="field"><label for="es-lohn">Monatslohn brutto in CHF</label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="z.B. 7500"><small>freiwillig, für den Betrag in Franken</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13. Monatslohn vereinbart</label></div>
+<div class="field es-det"><label for="es-lohn">Monatslohn brutto in CHF</label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="z.B. 7500"><small>freiwillig, für den Betrag in Franken</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13. Monatslohn vereinbart</label></div>
 </div>
-<fieldset class="es-kd"><legend>Was trifft auf den Fall zu?</legend><div class="es-chks">{fak}</div></fieldset>
-<fieldset><legend>Mitverschulden der gekündigten Person</legend><div class="es-segs">{mvw}</div><small class="es-hint">Hat die gekündigte Person die Kündigung mitverursacht, etwa durch eigenes Fehlverhalten? Dann senken Gerichte die Entschädigung. Die Prozente geben den Abzug an.</small></fieldset>
+<fieldset class="es-kd es-det"><legend>Was trifft auf den Fall zu?</legend><div class="es-chks">{fak}</div></fieldset>
+<fieldset class="es-det"><legend>Mitverschulden der gekündigten Person</legend><div class="es-segs">{mvw}</div><small class="es-hint">Hat die gekündigte Person die Kündigung mitverursacht, etwa durch eigenes Fehlverhalten? Dann senken Gerichte die Entschädigung. Die Prozente geben den Abzug an.</small></fieldset>
+{bericht_felder}
 <button class="btn" type="submit">Jetzt schätzen</button>
 </form>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
