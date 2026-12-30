@@ -152,6 +152,25 @@ URL:https://hr-radar.ch/artikel/gav-zustellung-2027-allgemeinverbindlich-ku
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a-banken-gav-vab-2027-mutterschaftsurlaub-ki-mitwirkung@hr-radar.ch
+DTSTAMP:20261230T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:CCT des banques 2027 : 18 semaines de congé maternité et particip
+ ation pour l'IA – ce qui s'applique dès le 1er janvier
+DESCRIPTION:Dès le 1er janvier 2027\, de nouvelles règles s'appliquent da
+ ns les banques soumises à la convention sur les conditions de travail du 
+ personnel bancaire (VAB) : congé maternité et congé d'adoption plus lon
+ gs\, davantage de vacances pour les apprentis et participation lors de l'i
+ ntroduction de nouvelles technologies comme l'IA. Ce que les RH doivent me
+ ttre en œuvre maintenant et ce que les autres branches peuvent en retenir
+ .\n\nhttps://hr-radar.ch/artikel/banken-gav-vab-2027-mutterschaftsurlaub-k
+ i-mitwirkung.html
+URL:https://hr-radar.ch/artikel/banken-gav-vab-2027-mutterschaftsurlaub-ki-
+ mitwirkung.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:t-1126e8f5a1541e3d@hr-radar.ch
 DTSTAMP:20261230T060000Z
 DTSTART;VALUE=DATE:20270101
