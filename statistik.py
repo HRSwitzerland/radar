@@ -4,7 +4,7 @@ Daten: data/urteilsstatistik/urteile.json (Bundesgericht) und kantone.json (kant
 erzeugt von scripts/urteilsstatistik_auswerten.py und scripts/urteilsstatistik_kantone_auswerten.py.
 Wird von build.py importiert: statistik.build(B).
 """
-import csv, io, json, os, statistics as st
+import csv, io, json, os, re, statistics as st
 from collections import Counter, defaultdict
 
 DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "urteilsstatistik")
@@ -656,7 +656,8 @@ function runGt(mv){
  pos.slice(0,8).forEach(function(c){var same=c.k===k;
   h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+chf0(c.b)+'</span><span class="es-sim '+(same?'s1':'s3')+'">'+(L.gk[c.k]||'')+'</span>'+(c.z?'':'')+'</li>';});
  h+='</ol>';
- out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
+ window.ES_LAST={art:'gt',k:k,mv:mv,med:med,lo:lo,hi:hi,n:pos.length,top:pos.slice(0,6).map(function(c){return {r:c.r,g:c.g,y:c.y,b:c.b,k:c.k,u:c.u};})};
+ out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 function run(ev){if(ev)ev.preventDefault();
 var art=f.querySelector('input[name=art]:checked').value;
 if(art==='gt'){runGt(mvb());return;}
@@ -706,10 +707,55 @@ if(fac.indexOf('persoenlichkeit')>=0&&GS.n_pos)ex+='<p><b>'+L.ph1+'</b> '+L.ph2+
 if(al!==null&&al>=55&&AS.n&&art!=='337c')ex+='<p><b>'+L.al1+'</b> '+L.al2+' '+fm(AS.med)+' '+L.al3+' '+fm(AS.lo)+'–'+fm(AS.hi)+', '+L.al4+' '+fm(AS.med_alle)+'). '+L.al5+'</p>';
 if(al!==null&&dj!==null&&al>=50&&dj>=20)ex+='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?' '+L.ab3+' '+chf(2*lohn*fak13)+' – '+chf(8*lohn*fak13)+'.':'')+'</p>';
 if(ex)h=h.replace('<h3>','<div class="es-extra">'+ex+'</div><h3>');
-out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
+window.ES_LAST={art:art,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
+ top:pool.slice(0,6).map(function(c){return {a:c.a,m:c.m,v:c._v,d:c.d,al:c.al,f:c.f,r:c.r,g:c.g,y:c.y,u:c.u,b:c.b,z:c.z};})};
+out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 f.addEventListener('submit',run);
 })();
 """
+
+
+def bericht_teil(B_, up, R):
+    """Vergleichsrechnung und PDF-Kurzbericht (vorerst nur Deutsch). Das PDF entsteht im Browser;
+    übermittelt wird nur die E-Mail-Adresse an das Newsletter-Formular von Brevo."""
+    if B_.LANG != "de" or not B_.NL_ACTION:
+        return "", ""
+    import hashlib
+    e = B_.e
+    js_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "schaetzer-bericht.js")
+    ver = hashlib.md5(open(js_path, "rb").read()).hexdigest()[:8] if os.path.exists(js_path) else "0"
+    topics = "".join(f'<input type="hidden" name="{B_.nl.ATTR[k]}" value="1">' for k in B_.CATS)
+    dse = f' <a href="{up}datenschutz.html">Datenschutz</a>' if B_.HAS_PUBLISHER else ""
+    html_ = f"""<section id="es-bericht" class="es-bericht" hidden aria-labelledby="es-b-h">
+<span class="hand">Neu · Kurzbericht als PDF</span>
+<h2 id="es-b-h">Risikoeinschätzung als PDF</h2>
+<p>Halte die Einschätzung fest, etwa für das Dossier oder die Geschäftsleitung: mit den Angaben zum Fall, dem Sachverhalt, der Begründung, der Vergleichsrechnung und den ähnlichsten Urteilen. Alter, Dienstjahre, Lohn und Umstände übernimmt der Bericht aus der Schätzung oben.</p>
+<form id="es-bf" class="calc es-bf" novalidate>
+<div class="calc-grid">
+<div class="field"><label for="es-b-name">Name der betroffenen Person *</label><input id="es-b-name" type="text" maxlength="120" required autocomplete="off" placeholder="z.B. Muster Anna"></div>
+<div class="field"><label for="es-b-fkt">Funktion</label><input id="es-b-fkt" type="text" maxlength="120" autocomplete="off" placeholder="z.B. Sachbearbeiterin Buchhaltung"></div>
+<div class="field"><label for="es-b-firma">Arbeitgeber</label><input id="es-b-firma" type="text" maxlength="120" autocomplete="organization" placeholder="z.B. Muster AG"></div>
+<div class="field"><label for="es-b-datum">Datum der Kündigung</label><input id="es-b-datum" type="date"></div>
+<div class="field"><label for="es-b-von">Erstellt von</label><input id="es-b-von" type="text" maxlength="120" autocomplete="name" placeholder="z.B. Max Beispiel, HR"></div>
+</div>
+<div class="field"><label for="es-b-sv">Sachverhalt *</label><textarea id="es-b-sv" rows="6" maxlength="3000" required placeholder="Was ist passiert, warum wurde oder wird gekündigt, und wie lief die Kündigung ab (Gespräch, Verwarnungen, Fristen)?"></textarea><small><span id="es-b-svn">0</span> / 3000 Zeichen</small></div>
+<div class="field"><label for="es-b-mail">Deine E-Mail-Adresse *</label><input id="es-b-mail" type="email" required autocomplete="email" placeholder="name@firma.ch"></div>
+<label class="consent"><input type="checkbox" id="es-b-nl" required><span>Ich melde mich damit für den kostenlosen HR-Radar-Newsletter an (jeden Dienstag, Abmelden jederzeit möglich). Meine E-Mail-Adresse wird vom Versanddienst Brevo verarbeitet.{dse}</span></label>
+<label class="consent"><input type="checkbox" id="es-b-ok" required><span>Mir ist klar, dass der Bericht eine statistische Schätzung anhand veröffentlichter Urteile ist und <b>keine Rechtsberatung</b>.</span></label>
+<p class="es-b-privat"><b>Deine Falldaten bleiben bei dir:</b> Das PDF entsteht direkt in deinem Browser. Name, Sachverhalt und alle anderen Angaben zum Fall werden nicht übermittelt und nicht gespeichert. An uns geht nur deine E-Mail-Adresse für den Newsletter.</p>
+<button class="btn" type="submit">PDF erstellen</button>
+<p id="es-b-status" class="es-b-status" role="status" aria-live="polite"></p>
+</form>
+<iframe name="es-b-frame" id="es-b-frame" title="Newsletter-Anmeldung" hidden></iframe>
+<form id="es-b-nlf" action="{e(B_.NL_ACTION)}" method="post" target="es-b-frame" hidden>
+<input type="hidden" name="EMAIL" value=""><input type="hidden" name="OPT_IN" value="1">{topics}<input type="hidden" name="{B_.nl.ALERT_ATTR}" value="1">
+<input type="hidden" name="email_address_check" value=""><input type="hidden" name="locale" value="de"><input type="hidden" name="html_type" value="simple">
+</form>
+</section>"""
+    logo = re.sub(r' class="[^"]*"| aria-hidden="true"', "", B_.LOGO)
+    js = (f'<script>window.ES_UP={json.dumps(up)};window.ES_STAND={json.dumps((R.get("stand") or "")[:10])};'
+          f'window.ES_LOGO={json.dumps(logo)};</script><script src="{up}assets/schaetzer-bericht.js?v={ver}" defer></script>')
+    return html_, js
 
 
 def build_rechner(B_, R, K):
@@ -760,6 +806,7 @@ def build_rechner(B_, R, K):
     gtw = "".join(f'<label class="es-seg"><input type="radio" name="gtk" value="{k}"{" checked" if k == "mobbing" else ""}> <span>{e(v)}</span></label>' for k, v in GT_KAT.items())
     mvw = "".join(f'<label class="es-seg"><input type="radio" name="mv" value="{v}"{" checked" if v == "0" else ""}> <span>{e(t)}</span></label>'
                   for v, t in (("0", "keines"), ("0-0.2", "leicht (0–20 %)"), ("0.2-0.5", "erheblich (20–50 %)"), ("0.5-1", "schwer (50–100 %)")))
+    bericht_html, bericht_js = bericht_teil(B_, up, R)
     form = f"""<form id="es-form" class="calc es-form" novalidate>
 <fieldset><legend>Um welche Kündigung geht es?</legend>
 <label class="es-radio"><input type="radio" name="art" value="336a" checked> <span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>
@@ -778,6 +825,7 @@ def build_rechner(B_, R, K):
 <button class="btn" type="submit">Jetzt schätzen</button>
 </form>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
+{bericht_html}
 <div id="es-nl" class="es-nl" hidden>{B_.nl_inline(up, "Neue Urteile zu Kündigung und Entschädigung", "Jeden Dienstag die neuen Entscheide zu Kündigungen, kurz eingeordnet aus Arbeitgebersicht, dazu die wichtigsten HR-News der Woche. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>"""
     body = f"""<section class="cat-hero" style="{B_.cat_style('arbeitsrecht')}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{B_.ICONS['arbeitsrecht']}</span>
@@ -831,7 +879,7 @@ def build_rechner(B_, R, K):
 <h2>Weitere Rechner</h2><div class="tool-chips">{''.join(f'<a class="tool-chip" href="{kk}.html" style="{B_.cat_style(cc)}">{B_.ICONS[cc]}{e(tt)}</a>' for kk, tt, _, cc in B_.tools.RECHNER)}</div>
 </div>
 <script>window.US_GT={json.dumps([{k: v for k, v in x.items() if k != "date"} for x in gtd], ensure_ascii=False, separators=(",", ":"))};window.US_GTS={json.dumps({k: (round(v) if isinstance(v, float) else v) for k, v in gts.items() if k != "kat"})};window.US_ALT={json.dumps({k: round(v, 2) for k, v in alts.items()})};window.US_AUS={json.dumps(aus)};window.US_TREF={json.dumps(tref)};window.US_KOEF={json.dumps({k: round(v, 3) for k, v in ko.items() if k in ("dj", "al")})};window.US_JAHR={(R.get("stand") or "2026")[:4]};window.US_DATA={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>
-<script>{RECHNER_JS}</script>"""
+<script>{RECHNER_JS}</script>{bericht_js}"""
     ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Kündigungskosten-Schätzer: Entschädigung und Genugtuung bei Kündigung", "applicationCategory": "BusinessApplication",
            "operatingSystem": "Web", "url": B_.SITE_URL + "rechner/entschaedigung.html", "inLanguage": "de-CH", "isAccessibleForFree": True,
            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF"}, "publisher": B_.PUBLISHER_LD,

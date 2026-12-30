@@ -1344,3 +1344,33 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 .es-extra p { margin: 6px 0; }
 .es-form [hidden] { display: none !important; }
 .es-risk { margin: 12px 0 4px; padding: 10px 14px; border-radius: 12px; background: var(--lilac); font-size: .93rem; }
+
+/* Kündigungskosten-Schätzer: Vergleich und PDF-Bericht */
+.es-vg { margin: 18px 0 6px; padding: 18px 18px 14px; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); }
+.es-vg h3 { margin: 0 0 6px; font-family: var(--font-display); font-size: 1.15rem; }
+.es-vg-note { margin: 6px 0 0; font-size: .88rem; color: var(--muted); }
+.es-vg-grid { margin-top: 10px; }
+.es-vg-grid .field small { color: var(--muted); }
+.es-vg-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 12px 0 8px; }
+.es-vg-kpis div { padding: 10px 12px; border-radius: 14px; background: var(--catb, #efebff); }
+.es-vg-kpis div:first-child { background: #e3f6ec; }
+.es-vg-kpis span { display: block; font-size: .78rem; color: var(--muted); }
+.es-vg-kpis b { display: block; font-family: var(--font-display); font-size: 1.12rem; margin-top: 2px; }
+.es-vg-txt { margin: 6px 0; }
+.es-vg-urteil { margin: 8px 0; padding: 10px 12px; border-left: 3px solid var(--catc, var(--accent)); background: var(--sun-soft); border-radius: 0 10px 10px 0; }
+.es-bericht { margin: 26px 0 10px; padding: 22px 20px; border-radius: var(--radius); background: var(--catb, #efebff); }
+.es-bericht h2 { margin: 4px 0 6px; }
+.es-bf { background: var(--paper); margin-top: 12px; }
+.es-bf textarea { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; resize: vertical; box-sizing: border-box; }
+.es-bf .field { margin-bottom: 10px; }
+.es-b-privat { font-size: .88rem; padding: 10px 12px; background: #e3f6ec; border-radius: 12px; margin: 10px 0 12px; }
+.es-b-status { margin: 10px 0 0; font-size: .92rem; min-height: 1.2em; }
+.es-b-status.err { color: var(--accent-ink); }
+.es-b-status.ok { color: #1f8a62; }
+@media (max-width: 640px) { .es-vg-kpis { grid-template-columns: 1fr; } .es-bericht { padding: 18px 14px; } }
+.es-vg .field label { display: block; font-weight: 600; font-size: .9rem; margin-bottom: 4px; }
+.es-vg .field input { width: 100%; box-sizing: border-box; font: inherit; padding: 9px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+.es-vg .field small { display: block; margin-top: 3px; font-size: .8rem; }
+.es-vg-txt, .es-vg-urteil { font-size: .95rem; }
+.es-vg-ann { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 8px; }
+.es-vg-ann summary { cursor: pointer; font-weight: 600; font-size: .92rem; color: var(--catc, var(--accent-ink)); }

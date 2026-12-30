@@ -36,7 +36,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/style.css?v=63ab5186">
+<link rel="stylesheet" href="../assets/style.css?v=03bd2b48">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -87,6 +87,32 @@
 <button class="btn" type="submit">Jetzt schätzen</button>
 </form>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
+<section id="es-bericht" class="es-bericht" hidden aria-labelledby="es-b-h">
+<span class="hand">Neu · Kurzbericht als PDF</span>
+<h2 id="es-b-h">Risikoeinschätzung als PDF</h2>
+<p>Halte die Einschätzung fest, etwa für das Dossier oder die Geschäftsleitung: mit den Angaben zum Fall, dem Sachverhalt, der Begründung, der Vergleichsrechnung und den ähnlichsten Urteilen. Alter, Dienstjahre, Lohn und Umstände übernimmt der Bericht aus der Schätzung oben.</p>
+<form id="es-bf" class="calc es-bf" novalidate>
+<div class="calc-grid">
+<div class="field"><label for="es-b-name">Name der betroffenen Person *</label><input id="es-b-name" type="text" maxlength="120" required autocomplete="off" placeholder="z.B. Muster Anna"></div>
+<div class="field"><label for="es-b-fkt">Funktion</label><input id="es-b-fkt" type="text" maxlength="120" autocomplete="off" placeholder="z.B. Sachbearbeiterin Buchhaltung"></div>
+<div class="field"><label for="es-b-firma">Arbeitgeber</label><input id="es-b-firma" type="text" maxlength="120" autocomplete="organization" placeholder="z.B. Muster AG"></div>
+<div class="field"><label for="es-b-datum">Datum der Kündigung</label><input id="es-b-datum" type="date"></div>
+<div class="field"><label for="es-b-von">Erstellt von</label><input id="es-b-von" type="text" maxlength="120" autocomplete="name" placeholder="z.B. Max Beispiel, HR"></div>
+</div>
+<div class="field"><label for="es-b-sv">Sachverhalt *</label><textarea id="es-b-sv" rows="6" maxlength="3000" required placeholder="Was ist passiert, warum wurde oder wird gekündigt, und wie lief die Kündigung ab (Gespräch, Verwarnungen, Fristen)?"></textarea><small><span id="es-b-svn">0</span> / 3000 Zeichen</small></div>
+<div class="field"><label for="es-b-mail">Deine E-Mail-Adresse *</label><input id="es-b-mail" type="email" required autocomplete="email" placeholder="name@firma.ch"></div>
+<label class="consent"><input type="checkbox" id="es-b-nl" required><span>Ich melde mich damit für den kostenlosen HR-Radar-Newsletter an (jeden Dienstag, Abmelden jederzeit möglich). Meine E-Mail-Adresse wird vom Versanddienst Brevo verarbeitet. <a href="../datenschutz.html">Datenschutz</a></span></label>
+<label class="consent"><input type="checkbox" id="es-b-ok" required><span>Mir ist klar, dass der Bericht eine statistische Schätzung anhand veröffentlichter Urteile ist und <b>keine Rechtsberatung</b>.</span></label>
+<p class="es-b-privat"><b>Deine Falldaten bleiben bei dir:</b> Das PDF entsteht direkt in deinem Browser. Name, Sachverhalt und alle anderen Angaben zum Fall werden nicht übermittelt und nicht gespeichert. An uns geht nur deine E-Mail-Adresse für den Newsletter.</p>
+<button class="btn" type="submit">PDF erstellen</button>
+<p id="es-b-status" class="es-b-status" role="status" aria-live="polite"></p>
+</form>
+<iframe name="es-b-frame" id="es-b-frame" title="Newsletter-Anmeldung" hidden></iframe>
+<form id="es-b-nlf" action="https://80169828.sibforms.com/serve/MUIFAJLveruUsCzyIzbb1uLRbTXY8Pl144fUeTnlGmfzvh9gnMIy8_FU9YJo-pxCzPHZ_QkYztve5AbUlqBHoHYt_Bll2bkmCPEAr6QBFBEFHc-bo51x-7IA7NqoeeMW6MGbwhlGMrUYGfZub3UAPsREI8Zwz3s_cTWYhIwLBAwFnfKm7RkHYNGnPQict075NyPj7pDBoG1316tJbg==" method="post" target="es-b-frame" hidden>
+<input type="hidden" name="EMAIL" value=""><input type="hidden" name="OPT_IN" value="1"><input type="hidden" name="THEMA_ARBEITSRECHT" value="1"><input type="hidden" name="THEMA_GESETZE" value="1"><input type="hidden" name="THEMA_LOHN" value="1"><input type="hidden" name="THEMA_ARBEITSMARKT" value="1"><input type="hidden" name="THEMA_GESUNDHEIT" value="1"><input type="hidden" name="THEMA_DIGITAL" value="1"><input type="hidden" name="THEMA_PRAXIS" value="1"><input type="hidden" name="THEMA_LEGAL" value="1"><input type="hidden" name="EILMELDUNG" value="1">
+<input type="hidden" name="email_address_check" value=""><input type="hidden" name="locale" value="de"><input type="hidden" name="html_type" value="simple">
+</form>
+</section>
 <div id="es-nl" class="es-nl" hidden><div class="nl-box nl-box-narrow" id="newsletter">
   <div><span class="hand">Newsletter · jeden Dienstag</span><h2>Neue Urteile zu Kündigung und Entschädigung</h2><p>Jeden Dienstag die neuen Entscheide zu Kündigungen, kurz eingeordnet aus Arbeitgebersicht, dazu die wichtigsten HR-News der Woche. Kostenlos und jederzeit abbestellbar.</p></div>
   <form class="nl-inline" action="https://80169828.sibforms.com/serve/MUIFAJLveruUsCzyIzbb1uLRbTXY8Pl144fUeTnlGmfzvh9gnMIy8_FU9YJo-pxCzPHZ_QkYztve5AbUlqBHoHYt_Bll2bkmCPEAr6QBFBEFHc-bo51x-7IA7NqoeeMW6MGbwhlGMrUYGfZub3UAPsREI8Zwz3s_cTWYhIwLBAwFnfKm7RkHYNGnPQict075NyPj7pDBoG1316tJbg==" method="post">
@@ -184,7 +210,8 @@ function runGt(mv){
  pos.slice(0,8).forEach(function(c){var same=c.k===k;
   h+='<li><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a> <span>'+c.g+', '+c.y+'</span><span class="es-m">'+chf0(c.b)+'</span><span class="es-sim '+(same?'s1':'s3')+'">'+(L.gk[c.k]||'')+'</span>'+(c.z?'':'')+'</li>';});
  h+='</ol>';
- out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
+ window.ES_LAST={art:'gt',k:k,mv:mv,med:med,lo:lo,hi:hi,n:pos.length,top:pos.slice(0,6).map(function(c){return {r:c.r,g:c.g,y:c.y,b:c.b,k:c.k,u:c.u};})};
+ out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 function run(ev){if(ev)ev.preventDefault();
 var art=f.querySelector('input[name=art]:checked').value;
 if(art==='gt'){runGt(mvb());return;}
@@ -234,10 +261,12 @@ if(fac.indexOf('persoenlichkeit')>=0&&GS.n_pos)ex+='<p><b>'+L.ph1+'</b> '+L.ph2+
 if(al!==null&&al>=55&&AS.n&&art!=='337c')ex+='<p><b>'+L.al1+'</b> '+L.al2+' '+fm(AS.med)+' '+L.al3+' '+fm(AS.lo)+'–'+fm(AS.hi)+', '+L.al4+' '+fm(AS.med_alle)+'). '+L.al5+'</p>';
 if(al!==null&&dj!==null&&al>=50&&dj>=20)ex+='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?' '+L.ab3+' '+chf(2*lohn*fak13)+' – '+chf(8*lohn*fak13)+'.':'')+'</p>';
 if(ex)h=h.replace('<h3>','<div class="es-extra">'+ex+'</div><h3>');
-out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'});}
+window.ES_LAST={art:art,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
+ top:pool.slice(0,6).map(function(c){return {a:c.a,m:c.m,v:c._v,d:c.d,al:c.al,f:c.f,r:c.r,g:c.g,y:c.y,u:c.u,b:c.b,z:c.z};})};
+out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();out.scrollIntoView({behavior:'smooth',block:'nearest'});}
 f.addEventListener('submit',run);
 })();
-</script>
+</script><script>window.ES_UP="../";window.ES_STAND="2026-12-30";window.ES_LOGO="<svg viewBox=\"0 0 40 40\"><rect x=\"5\" y=\"6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#5a46d6\"/><rect x=\"8.5\" y=\"8.3\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"31\" cy=\"10.25\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"3\" y=\"15.8\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#217b5d\"/><rect x=\"6.5\" y=\"18.1\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"29\" cy=\"20.05\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"6\" y=\"25.6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#ff6f59\"/><rect x=\"9.5\" y=\"27.9\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"32\" cy=\"29.85\" r=\"1.7\" fill=\"#fbf8f1\"/></svg>";</script><script src="../assets/schaetzer-bericht.js?v=2c51facf" defer></script>
 </main>
 <footer class="site-foot">
   <div class="wrap">
