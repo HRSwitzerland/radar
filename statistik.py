@@ -292,7 +292,7 @@ def build_page(B_, R, BG, K):
     plus20 = ko["dj"] * (math.log(21) - math.log(3))
     dj_bsp = (f"20 statt 2 Jahre im Betrieb war, erhielt bei sonst gleichen Umständen rund {fmt(plus20)} Monatslöhne mehr. "
               f"Das Alter wirkt zusätzlich, aber schwächer, weil ältere Personen meist auch mehr Dienstjahre haben: rund {fmt(ko['al'], 2)} Monatslöhne pro zehn Jahre über 45. "
-              f"Diese Werte rechnet der Entschädigungs-Schätzer in jede Schätzung ein.")
+              f"Diese Werte rechnet der Kündigungskosten-Schätzer in jede Schätzung ein.")
     # Kantone (BGer nach Vorinstanz)
     bk = [(f"{KANTON_NAME.get(k, k)}", fmt(v[2], 0) + " %", v[0]) for k, v in R["bger_kanton"] if v[0] >= 10]
     kant_rows = []
@@ -354,7 +354,7 @@ def build_page(B_, R, BG, K):
 <div class="us-ents">{ent_html}</div>
 <p class="us-note">Anzahl Urteile nach zugesprochener Entschädigung in Monatslöhnen; «1–2» heisst mehr als 1 bis und mit 2 Monatslöhne.</p>
 {ent_tab}
-<p>Was die Höhe bestimmt, hat das Bundesgericht immer wieder festgehalten: die Schwere des Fehlverhaltens der kündigenden Partei, die Art, wie gekündigt wurde, die Dauer des Arbeitsverhältnisses, das Alter und die Chancen auf dem Arbeitsmarkt, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden. Genau diese Merkmale kannst du im <a href="{up}rechner/entschaedigung.html">Entschädigungs-Schätzer</a> eingeben.</p>
+<p>Was die Höhe bestimmt, hat das Bundesgericht immer wieder festgehalten: die Schwere des Fehlverhaltens der kündigenden Partei, die Art, wie gekündigt wurde, die Dauer des Arbeitsverhältnisses, das Alter und die Chancen auf dem Arbeitsmarkt, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden. Genau diese Merkmale kannst du im <a href="{up}rechner/entschaedigung.html">Kündigungskosten-Schätzer</a> eingeben.</p>
 
 <h2 id="dienstjahre">Was Dienstjahre und Alter ausmachen</h2>
 <p>Je länger jemand im Betrieb war und je älter die Person ist, desto höher fällt die Entschädigung aus. Das Bundesgericht nennt beides ausdrücklich als Kriterien, und die Urteile zeigen es deutlich: Wer {dj_bsp}</p>
@@ -775,14 +775,14 @@ def build_rechner(B_, R, K):
 </div>
 <fieldset class="es-kd"><legend>Was trifft auf den Fall zu?</legend><div class="es-chks">{fak}</div></fieldset>
 <fieldset><legend>Mitverschulden der gekündigten Person</legend><div class="es-segs">{mvw}</div><small class="es-hint">Hat die gekündigte Person die Kündigung mitverursacht, etwa durch eigenes Fehlverhalten? Dann senken Gerichte die Entschädigung. Die Prozente geben den Abzug an.</small></fieldset>
-<button class="btn" type="submit">Entschädigung schätzen</button>
+<button class="btn" type="submit">Jetzt schätzen</button>
 </form>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
 <div id="es-nl" class="es-nl" hidden>{B_.nl_inline(up, "Neue Urteile zu Kündigung und Entschädigung", "Jeden Dienstag die neuen Entscheide zu Kündigungen, kurz eingeordnet aus Arbeitgebersicht, dazu die wichtigsten HR-News der Woche. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>"""
     body = f"""<section class="cat-hero" style="{B_.cat_style('arbeitsrecht')}"><div class="wrap">
   <span class="cat-big" aria-hidden="true">{B_.ICONS['arbeitsrecht']}</span>
   <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="{up}tools.html">Tools</a> › <a href="index.html">Rechner</a></div><span class="hand">Neu</span>
-  <h1>Was kostet eine Kündigung? Entschädigungs-Schätzer</h1>
+  <h1>Was kostet eine Kündigung? Kündigungskosten-Schätzer</h1>
   <p class="lead">Wie hoch ist das Kostenrisiko bei einer missbräuchlichen oder ungerechtfertigten fristlosen Kündigung? Gib die Eckdaten deines Falls ein: Der Schätzer sucht die ähnlichsten von {n} Schweizer Urteilen und zeigt dir die übliche Entschädigung.</p>
   <p class="es-kurz">Kurz gesagt: Gerichte sprechen bei missbräuchlicher Kündigung meist {l6} bis {h6} Monatslöhne zu, bei ungerechtfertigter fristloser Kündigung {l7} bis {h7}. Das Maximum von sechs Monatslöhnen ist selten.{kurz_aus}</p></div>
 </div></section>
@@ -832,13 +832,13 @@ def build_rechner(B_, R, K):
 </div>
 <script>window.US_GT={json.dumps([{k: v for k, v in x.items() if k != "date"} for x in gtd], ensure_ascii=False, separators=(",", ":"))};window.US_GTS={json.dumps({k: (round(v) if isinstance(v, float) else v) for k, v in gts.items() if k != "kat"})};window.US_ALT={json.dumps({k: round(v, 2) for k, v in alts.items()})};window.US_AUS={json.dumps(aus)};window.US_TREF={json.dumps(tref)};window.US_KOEF={json.dumps({k: round(v, 3) for k, v in ko.items() if k in ("dj", "al")})};window.US_JAHR={(R.get("stand") or "2026")[:4]};window.US_DATA={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>
 <script>{RECHNER_JS}</script>"""
-    ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Entschädigungs-Schätzer bei Kündigung", "applicationCategory": "BusinessApplication",
+    ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Kündigungskosten-Schätzer: Entschädigung und Genugtuung bei Kündigung", "applicationCategory": "BusinessApplication",
            "operatingSystem": "Web", "url": B_.SITE_URL + "rechner/entschaedigung.html", "inLanguage": "de-CH", "isAccessibleForFree": True,
            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF"}, "publisher": B_.PUBLISHER_LD,
            "description": f"Schätzt die Entschädigung bei missbräuchlicher und ungerechtfertigter fristloser Kündigung in der Schweiz anhand von {n} Gerichtsurteilen.",
            "isBasedOn": B_.SITE_URL + "urteile/statistik.html", "dateModified": (R.get("stand") or "")[:10] or None},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": qq, "acceptedAnswer": {"@type": "Answer", "text": a}} for qq, a in faq]},
-          B_.breadcrumb([("Home", B_.SITE_URL), ("Tools", B_.SITE_URL + "tools.html"), ("Rechner", B_.SITE_URL + "rechner/"), ("Entschädigungs-Schätzer", B_.SITE_URL + "rechner/entschaedigung.html")])]
+          B_.breadcrumb([("Home", B_.SITE_URL), ("Tools", B_.SITE_URL + "tools.html"), ("Rechner", B_.SITE_URL + "rechner/"), ("Kündigungskosten-Schätzer", B_.SITE_URL + "rechner/entschaedigung.html")])]
     B_.write("rechner/entschaedigung.html", B_.layout("Missbräuchliche Kündigung: Entschädigung und Kosten schätzen", body, 1, active="rechner", ld=ld,
              desc=f"Was kostet eine Kündigung? Bei missbräuchlicher Kündigung sprechen Gerichte meist {l6} bis {h6} Monatslöhne zu, bei fristloser {l7} bis {h7}. Schätzer nach {n} Urteilen."))
 
@@ -928,4 +928,4 @@ def news_card(up):
         return ""
     n = f"{k['n']:,}".replace(",", "’")
     return (f'<a class="np-week np-stat" href="{up}urteile/statistik.html"><span class="hand"><span class="nps-ico">{CHART_ICO}</span>Neu: {n} Urteile ausgewertet</span>'
-            f'<b>Was kostet eine Kündigung vor Gericht?</b><span>Statistik und Entschädigungs-Schätzer →</span></a>')
+            f'<b>Was kostet eine Kündigung vor Gericht?</b><span>Statistik und Kündigungskosten-Schätzer →</span></a>')
