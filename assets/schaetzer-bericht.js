@@ -75,7 +75,8 @@
   function setzeBox(box) {
     var p = $('es-p-vg'), out = $('es-out');
     if (p) { p.innerHTML = ''; p.appendChild(box); return; }
-    var res = out && out.querySelector('.es-result');
+    var res = out && out.querySelector('.es-result'), akt = res && res.querySelector('.es-akt');
+    if (akt) { res.insertBefore(box, akt); return; }
     if (res && res.nextSibling) out.insertBefore(box, res.nextSibling); else if (out) out.appendChild(box);
   }
   // eigene Annahmen und abgehakte Punkte überstehen die Live-Aktualisierung
@@ -180,7 +181,6 @@
     var h = '';
     if (S.null0) { el.innerHTML = h + '<p class="es-vg-txt">' + T('Nach deinen Angaben ist kein Kostenrisiko aus einer missbräuchlichen Kündigung zu erwarten. Bleib bei der sauberen Dokumentation, damit das so bleibt.') + '</p>'; chip(A); return; }
     if (V) h += '<div class="es-vg-kpis"><div><span>' + T('Falls angefochten und verloren: Kosten total') + '</span><b>' + chfR(V.verl.lo, V.verl.hi) + '</b></div>' +
-      '<div><span>' + T('Davon Entschädigung') + '</span><b>' + chfR(V.komp.lo, V.komp.hi) + '</b></div>' +
       '<div><span>' + T('Gericht spricht nichts zu') + '</span><b>' + (V.nichts ? T('in rund {0} %', V.nichts) : '–') + '</b></div></div>';
     else h += '<p class="es-vg-note">' + T('Mit dem Monatslohn aus Schritt 1 siehst du das Kostenrisiko auch in Franken.') + '</p>';
     if ((S.fac || []).indexOf('schwanger') >= 0) h += '<p class="es-vg-urteil">' + T('<b>Achtung Sperrfrist:</b> Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung durch die Arbeitgeberin nichtig (Art. 336c OR).') + '</p>';
@@ -256,6 +256,7 @@
       if (S.keine && S.grund === 'wirt' && S.nb === 'ja') add('Wahren Grund benennen', T('Wird die Stelle neu besetzt, trägt der wirtschaftliche Grund nicht. Benenne und dokumentiere den wahren Grund, etwa Leistung oder Verhalten. Soll der wirtschaftliche Grund gelten, warte mindestens sechs Monate, bis du die Stelle neu ausschreibst.'));
       if (S.keine && S.grund === 'wirt' && S.nb !== 'ja') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung. Schreibe die Stelle mindestens sechs Monate lang nicht neu aus, sonst wirkt der Grund vorgeschoben.'));
       if (S.keine && S.grund === 'pers' && S.dk === 'nein') add('Eskalation nachholen', T('Bevor du kündigst: Mängel besprechen, schriftlich verwarnen und eine Frist zur Verbesserung setzen. So wird aus einem Risikofall meist ein sauberer Fall.'));
+      if (S.art === '337c' && S.fk && S.fk.z === 'nein') add('Rasch handeln oder ordentlich kündigen', T('Fristlos kündigen kannst du nur innert zwei bis drei Arbeitstagen, nachdem der Grund bekannt ist. Ist diese Frist vorbei, kündige ordentlich und stelle die Person allenfalls frei.'));
       if (S.art === '337c') add('Fristlos nur im Ausnahmefall', T('Nur bei schwerer Verfehlung oder wiederholtem Fehlverhalten trotz Verwarnung, und innert zwei bis drei Arbeitstagen nach Kenntnis.'));
       if (S.art === '337c') add('Lieber ordentlich kündigen und freistellen', T('Reicht der Grund für eine fristlose Kündigung nicht klar aus, kündige ordentlich und stelle die Person frei: Das kostet meist weniger. Ist das Fehlverhalten noch nicht schwer genug für eine Kündigung, sprich zuerst eine schriftliche Verwarnung aus.'));
       if (alt) add('Alternativen im Unternehmen prüfen', T('Bei älteren Mitarbeitenden mit langer Dienstzeit frühzeitig informieren, anhören und mildere Lösungen prüfen und festhalten, etwa eine andere Stelle, ein tieferes Pensum, Weiterbildung oder eine Frühpensionierung.'));
@@ -298,8 +299,8 @@
     if (!L.length) return;
     var box = document.createElement('section'); box.id = 'es-empf'; box.className = 'es-empf';
     box.innerHTML = '<h3>' + (vor ? T('So minderst du das Risiko') : T('So milderst du die Folgen')) + '</h3>' +
-      '<ul class="es-tipps es-tipps-kurz">' + L.map(function (x) { return '<li><span class="es-tipp-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg></span><span><b>' + esc(x.t) + '</b></span></li>'; }).join('') + '</ul>' +
-      '<p class="es-vg-note">' + T('Was zu jedem Punkt konkret zu tun ist, steht ausführlich im PDF-Bericht. Die Empfehlungen richten sich nach deinen Angaben und ersetzen keine Beratung im Einzelfall.') + '</p>';
+      '<ul class="es-tipps es-tipps-auf">' + L.map(function (x) { return '<li><details><summary><span class="es-tipp-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg></span><b>' + esc(x.t) + '</b></summary><p>' + esc(x.d) + '</p></details></li>'; }).join('') + '</ul>' +
+      '<p class="es-vg-note">' + T('Tippe auf einen Punkt für die Erklärung. Im PDF-Bericht stehen alle Empfehlungen zusammen mit der Begründung. Die Empfehlungen richten sich nach deinen Angaben und ersetzen keine Beratung im Einzelfall.') + '</p>';
     pe.insertBefore(box, pe.firstChild);
   }
 
@@ -309,6 +310,8 @@
     var ch = chanceP(S), fr = S.art === '337c' ? (V ? V.frist : fristDefault(S.dj)) : 0;
     var x = ch.p * (S.med + fr);
     var st = x < 1 ? 0 : (x <= 2 ? 1 : 2);
+    // Fristlos: zu spät, ohne Verwarnung oder nur Verdacht = hoch; schwerer Grund rasch umgesetzt = eine Stufe tiefer
+    if (S.art === '337c' && S.fk) { if (S.fk.z === 'nein' || S.fk.g === 'ohne' || S.fk.g === 'verdacht') st = 2; else if (S.fk.z === 'ja') st = Math.max(0, st - 1); }
     // Ältere Person mit langer Dienstzeit: erhöhte Fürsorgepflicht; fehlt die Anhörung, ist das Risiko hoch
     if (S.art !== '337c' && S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10) st = Math.max(st, (S.fac || []).indexOf('anhoerung') >= 0 ? 2 : 1);
     if (vor && (S.fac || []).indexOf('schwanger') >= 0) st = 2;
@@ -363,6 +366,12 @@
   }
   function row3(a, b, c) { return { columns: [a, { width: 8, text: '' }, b].concat(c ? [{ width: 8, text: '' }, c] : []) }; }
 
+  function linkZurSchaetzung() {
+    var h = location.hash || ''; if (h.indexOf('art=') < 0) return '';
+    var can = document.querySelector('link[rel=canonical]');
+    var base = can && /^https:\/\//.test(can.href) ? can.href : location.href.split('#')[0];
+    return base.split('#')[0] + h;
+  }
   function baueDoc(S, V, M) {
     var vor = M.modus === 'vor', gt = S.art === 'gt';
     var jetzt = new Date();
@@ -397,7 +406,8 @@
       rows.push([T('Art'), S.keine ? (S.grund === 'wirt' ? T('Ordentliche Kündigung aus wirtschaftlichen Gründen') : (S.grund === 'pers' ? T('Ordentliche Kündigung aus persönlichen Gründen') : T('Ordentliche Kündigung ohne besonderen Grund'))) : (ARTK[S.art] || ''), 1]);
       if (S.keine && S.grund === 'wirt' && S.nb) rows.push([T('Stelle neu besetzt'), S.nb === 'ja' ? T('ja') : T('nein'), 1]);
       if (S.keine && S.grund === 'pers' && S.dk) rows.push([T('Eskalation dokumentiert'), S.dk === 'ja' ? T('ja') : T('nein'), 1]);
-      if (S.gt) rows.push([T('Persönlichkeitsverletzung'), GK[S.gt.k] || T('ja'), 1]); rows.push([T('Umstände'), (S.fac || []).map(function (k) { return FK[k] || k; }).join(', ') || T('keine'), 1]);
+      if (S.gt) rows.push([T('Persönlichkeitsverletzung'), GK[S.gt.k] || T('ja'), 1]);
+      if (S.fk) { rows.push([T('Grund der fristlosen Kündigung'), { schwer: T('schwere Verfehlung'), verw: T('Fehlverhalten trotz Verwarnung'), ohne: T('ohne vorherige Verwarnung'), verdacht: T('Verdacht') }[S.fk.g] || '', 1]); rows.push([T('Innert 2–3 Arbeitstagen'), S.fk.z === 'ja' ? T('ja') : T('nein'), 1]); } rows.push([T('Umstände'), (S.fac || []).map(function (k) { return FK[k] || k; }).join(', ') || T('keine'), 1]);
     } else {
       rows.push([T('Art'), T('Genugtuung'), 1]); rows.push([T('Verletzung'), GK[S.k] || '', 1]); rows.push([T('Mitverschulden'), MV[mvKey(S.mv)] || T('keines'), 1]);
     }
@@ -424,6 +434,15 @@
     if (!gt && S.gt) c.push({ margin: [0, 6, 0, 0], stack: [row3(
       kpi(T('Zusätzlich möglich: Genugtuung'), chfR(S.gt.lo, S.gt.hi), T('nur bei schwerer Persönlichkeitsverletzung'), C.sun),
       kpi(T('Am häufigsten'), T('rund {0}', chf5(S.gt.med)), T('in Franken')))] });
+
+    // Link zur Schätzung als QR-Code: Die Angaben stecken im Teil hinter «#», der nicht an den Server geht; Name und Sachverhalt sind nicht dabei
+    var lnk = linkZurSchaetzung();
+    if (lnk) c.push({ margin: [0, 8, 0, 0], columns: [
+      { width: 62, qr: lnk, fit: 62, foreground: C.ink },
+      { width: '*', margin: [8, 4, 0, 0], stack: [
+        { text: T('Schätzung online öffnen und Angaben ändern'), bold: true, fontSize: 9.2 },
+        { text: T('QR-Code scannen oder Link öffnen: Die Angaben zum Fall stecken im Link selbst und werden nicht bei HR Radar gespeichert. Name und Sachverhalt sind nicht enthalten.'), style: 'small', color: C.muted, margin: [0, 2, 0, 2] },
+        { text: T('Zur Schätzung'), link: lnk, color: C.lila, fontSize: 8.5 }] }] });
 
     // 3. Vergleich
     if (!gt && vor && V) {
@@ -515,6 +534,7 @@
 
   function berichtSenden(ev) {
     ev.preventDefault();
+    if (window.esHashJetzt) window.esHashJetzt();
     var S = window.ES_LAST;
     if (!S) { setStatus(T('Bitte zuerst oben eine Schätzung berechnen.')); return; }
     function val(id) { var el = $(id); return el ? (el.value || '').trim() : ''; }
@@ -567,5 +587,6 @@
     var sv = $('es-b-sv'), cnt = $('es-b-svn');
     if (sv && cnt) sv.addEventListener('input', function () { cnt.textContent = sv.value.length; });
   });
+  window.esMerken = merken;
   window.esBericht = { vgCalc: vgCalc, baueDoc: baueDoc };
 })();
