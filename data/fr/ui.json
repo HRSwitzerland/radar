@@ -2199,7 +2199,21 @@
   "Risikoanalyse vor einer geplanten Kündigung": "Analyse des risques avant un licenciement prévu",
   "Vergleichsrechnung: Vergleich oder Prozess": "Calcul de transaction : transaction ou procès",
   "Ähnlichste Schweizer Urteile zum Fall": "Jugements suisses les plus proches du cas",
-  "PDF-Bericht mit Gesetzestexten": "Rapport PDF avec les textes de loi"
+  "PDF-Bericht mit Gesetzestexten": "Rapport PDF avec les textes de loi",
+  "Erklärung": "Explication",
+  "1 weniger": "1 de moins",
+  "1 mehr": "1 de plus",
+  "Ergebnis anzeigen": "Afficher le résultat",
+  "Ergebnis": "Résultat",
+  "Risikoanalyse": "Analyse des risques",
+  "Eckdaten eingeben, Ergebnis sofort sehen: So viel sprachen Gerichte in den ähnlichsten von {n} Schweizer Urteilen zu.": "Saisis les données clés et vois le résultat aussitôt : voici ce que les tribunaux ont alloué dans les plus proches de {n} jugements suisses.",
+  "Gericht spricht nichts zu": "Le tribunal n’alloue rien",
+  "Entschädigung zugesprochen": "Indemnité allouée",
+  "Ausgang vergleichbarer Urteile": "Issue des jugements comparables",
+  "Neu schätzen": "Nouvelle estimation",
+  "Link teilen": "Partager le lien",
+  "Link kopiert": "Lien copié",
+  "Link zu dieser Schätzung:": "Lien vers cette estimation :"
  },
  "sub": {
   "Ereignis vom ": "Événement du ",

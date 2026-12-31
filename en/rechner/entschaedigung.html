@@ -36,7 +36,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=9f941d76">
+<link rel="stylesheet" href="../../assets/style.css?v=414866b8">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -61,37 +61,38 @@
 </header>
 
 <main id="inhalt" tabindex="-1">
-<section class="cat-hero" style="--catc:var(--cc-arbeitsrecht);--catb:var(--cb-arbeitsrecht);"><div class="wrap">
-  <span class="cat-big" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 21h14M7 7h10M7 7l-3 7a3 3 0 0 0 6 0L7 7zM17 7l-3 7a3 3 0 0 0 6 0l-3-7z"/></svg></span>
-  <div><div class="crumbs"><a href="../">Home</a> › <a href="../tools.html">Tools</a> › <a href="./">Calculators</a></div><span class="hand">New</span>
+<section class="cat-hero es-hero" style="--catc:var(--cc-arbeitsrecht);--catb:var(--cb-arbeitsrecht);"><div class="wrap">
+  <div><div class="crumbs"><a href="../">Home</a> › <a href="../tools.html">Tools</a> › <a href="./">Calculators</a></div>
   <h1>What does a dismissal cost? Dismissal cost estimator</h1>
-  <p class="lead">How big is the cost risk of an abusive dismissal or an unjustified summary dismissal? Enter the key facts of your case: the estimator finds the most similar of 282 Swiss judgments and shows you the usual compensation.</p>
-  <p class="es-kurz">In short: for abusive dismissal, courts usually award 2 to 4 months' pay, for unjustified summary dismissal 1 to 3. The maximum of six months' pay is rare. In around 65 per cent of judgments on abusive dismissal, however, nothing was awarded.</p></div>
+  <p class="lead">Enter the key facts and see the result instantly: what courts awarded in the most similar of 282 Swiss judgments.</p></div>
 </div></section>
-<div class="narrow page calc-page" style="--catc:var(--cc-arbeitsrecht);--catb:var(--cb-arbeitsrecht);">
-<form id="es-form" class="calc es-form es-schnell" novalidate>
-<fieldset class="es-tiefe"><legend>How detailed?</legend><div class="es-segs">
+<div class="es-app calc-page" style="--catc:var(--cc-arbeitsrecht);--catb:var(--cb-arbeitsrecht);">
+<div class="es-main"><form id="es-form" class="calc es-form es-schnell" novalidate>
+<fieldset class="es-tiefe"><legend>How detailed? <button type="button" class="es-q" aria-expanded="false" aria-controls="es-tiefe-hint" aria-label="Explanation" title="Explanation">?</button></legend><div class="es-segs">
 <label class="es-seg"><input type="radio" name="es-tiefe" value="schnell" checked> <span>Quick</span></label>
 <label class="es-seg"><input type="radio" name="es-tiefe" value="detail"> <span>Detailed</span></label>
-</div><small class="es-hint" id="es-tiefe-hint">Quick: a few details, instant result. Detailed: a more precise estimate with circumstances, costs in francs and a PDF report; all additional details are optional.</small></fieldset>
-<fieldset class="es-modus"><legend>Where does the case stand?</legend><div class="es-segs">
+</div><small class="es-hint" id="es-tiefe-hint" hidden>Quick: a few details, instant result. Detailed: a more precise estimate with circumstances, costs in francs and a PDF report; all additional details are optional.</small></fieldset>
+<fieldset class="es-modus"><legend>Where does the case stand? <button type="button" class="es-q" aria-expanded="false" aria-controls="es-modus-hint" aria-label="Explanation" title="Explanation">?</button></legend><div class="es-segs">
 <label class="es-seg"><input type="radio" name="es-modus" value="vor" checked> <span>Dismissal planned: check the risk</span></label>
 <label class="es-seg"><input type="radio" name="es-modus" value="nach"> <span>Dismissal already given</span></label>
-</div><small class="es-hint">Before a dismissal, the estimator shows the cost risk and what you should check first; afterwards, whether a settlement is worth it.</small></fieldset>
-<fieldset><legend>What is at stake?</legend><small class="es-hint es-hint-top">What claim could the person concerned bring against the employer?</small>
-<label class="es-radio"><input type="radio" name="art" value="336a" checked> <span><b>Abusive dismissal</b><small>ordinary dismissal for a prohibited reason (Art. 336 CO)</small></span></label><details class="es-info"><summary>When does this apply?</summary><ul><li>Retaliatory dismissal: the person asserted legitimate claims, such as pay, overtime or a complaint about bullying, and is dismissed for that reason.</li><li>Because of a personal characteristic unrelated to the job, such as age, origin, religion, sexual orientation or an illness that does not affect the work.</li><li>Because the person exercises a constitutional right, performs military or civilian service, belongs to a union or is an elected employee representative.</li><li>To defeat entitlements, for example shortly before a loyalty bonus or a severance payment, or in a mass redundancy without consultation.</li><li>Because of the manner: for example a long-serving older employee dismissed without a hearing and without looking for milder solutions.</li></ul><p>The dismissal remains valid. The person must object in writing by the end of the notice period and can then claim compensation of up to 6 months' salary (Art. 336 to 336b CO).</p></details>
-<label class="es-radio"><input type="radio" name="art" value="337c"> <span><b>Unjustified summary dismissal</b><small>without good cause (Art. 337c CO)</small></span></label><details class="es-info"><summary>When does this apply?</summary><ul><li>Summary dismissal is only allowed if continuing until the end of the notice period cannot reasonably be expected: for serious misconduct such as theft, violence or a serious insult, otherwise only after a warning.</li><li>It is typically unjustified if the allegation is not proven, the misconduct was too minor, there was no prior warning, or the employer waited more than a few working days.</li><li>Illness or any other inability to work through no fault of the employee is never valid cause.</li></ul><p>Consequence: pay until the end of the ordinary notice period plus compensation of up to 6 months' salary (Art. 337 and 337c CO).</p></details>
-<label class="es-radio"><input type="radio" name="art" value="glg"> <span><b>Discriminatory dismissal</b><small>on grounds of sex, e.g. pregnancy (Art. 5 GEA)</small></span></label><details class="es-info"><summary>When does this apply?</summary><ul><li>Dismissal because of sex, marital status, family situation or pregnancy, for example after announcing a pregnancy, after maternity leave or because of a wish to work part-time for childcare.</li><li>Dismissal in response to a complaint about discrimination or sexual harassment: special protection against dismissal also applies (Art. 10 GEA).</li></ul><p>The person only has to show that discrimination is likely; the employer must then prove that the dismissal had other reasons. Compensation of up to 6 months' salary (Art. 3, 5 and 6 GEA).</p></details>
-<label class="es-radio"><input type="radio" name="art" value="gt"> <span><b>Violation of personality rights or bullying</b><small>Compensation for non-material damage in francs (Art. 328 and 49 CO), also in addition to the dismissal</small></span></label><details class="es-info"><summary>When does this apply?</summary><ul><li>Bullying: systematic harassment, hostility or exclusion over a longer period that the employer does not stop.</li><li>Sexual harassment at work or damage to reputation, such as an unproven theft accusation in front of the team or public humiliation.</li></ul><p>Moral damages are only awarded for a serious violation of personality rights, usually a few thousand francs, possibly on top of compensation for the dismissal (Art. 328 and 49 CO).</p></details>
+</div><small class="es-hint" id="es-modus-hint" hidden>Before a dismissal, the estimator shows the cost risk and what you should check first; afterwards, whether a settlement is worth it.</small></fieldset>
+<fieldset class="es-arts"><legend>What is at stake? <button type="button" class="es-q" aria-expanded="false" aria-controls="es-art-hint" aria-label="Explanation" title="Explanation">?</button></legend><small class="es-hint" id="es-art-hint" hidden>What claim could the person concerned bring against the employer?</small>
+<div class="es-cards">
+<label class="es-card"><input type="radio" name="art" value="336a" checked><span class="es-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg></span><span><b>Abusive dismissal</b><small>ordinary dismissal for a prohibited reason (Art. 336 CO)</small></span></label>
+<label class="es-card"><input type="radio" name="art" value="337c"><span class="es-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span><b>Unjustified summary dismissal</b><small>without good cause (Art. 337c CO)</small></span></label>
+<label class="es-card"><input type="radio" name="art" value="glg"><span class="es-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 10h8M8 14h8"/></svg></span><span><b>Discriminatory dismissal</b><small>on grounds of sex, e.g. pregnancy (Art. 5 GEA)</small></span></label>
+<label class="es-card"><input type="radio" name="art" value="gt"><span class="es-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 8l4 4M21 8l-4 4"/></svg></span><span><b>Violation of personality rights or bullying</b><small>Compensation for non-material damage in francs (Art. 328 and 49 CO), also in addition to the dismissal</small></span></label>
+</div>
+<details class="es-info"><summary>When does this apply?</summary><div class="es-inf" data-a="336a"><ul><li>Retaliatory dismissal: the person asserted legitimate claims, such as pay, overtime or a complaint about bullying, and is dismissed for that reason.</li><li>Because of a personal characteristic unrelated to the job, such as age, origin, religion, sexual orientation or an illness that does not affect the work.</li><li>Because the person exercises a constitutional right, performs military or civilian service, belongs to a union or is an elected employee representative.</li><li>To defeat entitlements, for example shortly before a loyalty bonus or a severance payment, or in a mass redundancy without consultation.</li><li>Because of the manner: for example a long-serving older employee dismissed without a hearing and without looking for milder solutions.</li></ul><p>The dismissal remains valid. The person must object in writing by the end of the notice period and can then claim compensation of up to 6 months' salary (Art. 336 to 336b CO).</p></div><div class="es-inf" data-a="337c"><ul><li>Summary dismissal is only allowed if continuing until the end of the notice period cannot reasonably be expected: for serious misconduct such as theft, violence or a serious insult, otherwise only after a warning.</li><li>It is typically unjustified if the allegation is not proven, the misconduct was too minor, there was no prior warning, or the employer waited more than a few working days.</li><li>Illness or any other inability to work through no fault of the employee is never valid cause.</li></ul><p>Consequence: pay until the end of the ordinary notice period plus compensation of up to 6 months' salary (Art. 337 and 337c CO).</p></div><div class="es-inf" data-a="glg"><ul><li>Dismissal because of sex, marital status, family situation or pregnancy, for example after announcing a pregnancy, after maternity leave or because of a wish to work part-time for childcare.</li><li>Dismissal in response to a complaint about discrimination or sexual harassment: special protection against dismissal also applies (Art. 10 GEA).</li></ul><p>The person only has to show that discrimination is likely; the employer must then prove that the dismissal had other reasons. Compensation of up to 6 months' salary (Art. 3, 5 and 6 GEA).</p></div><div class="es-inf" data-a="gt"><ul><li>Bullying: systematic harassment, hostility or exclusion over a longer period that the employer does not stop.</li><li>Sexual harassment at work or damage to reputation, such as an unproven theft accusation in front of the team or public humiliation.</li></ul><p>Moral damages are only awarded for a serious violation of personality rights, usually a few thousand francs, possibly on top of compensation for the dismissal (Art. 328 and 49 CO).</p></div></details>
 </fieldset>
-<fieldset id="es-gt" hidden><legend>What happened?</legend><div class="es-segs es-segs-col"><label class="es-seg"><input type="radio" name="gtk" value="mobbing" checked> <span>Bullying or sexual harassment</span></label><label class="es-seg"><input type="radio" name="gtk" value="ruf"> <span>Damage to reputation or unfounded suspicion</span></label><label class="es-seg"><input type="radio" name="gtk" value="diskrim"> <span>Discrimination, e.g. because of pregnancy</span></label><label class="es-seg"><input type="radio" name="gtk" value="andere"> <span>Hurtful dismissal or other breach of the duty of care</span></label></div><small class="es-hint">Compensation for non-material damage is only awarded for a serious violation of personality rights. If the dismissal was also abusive, the compensation for it already covers part of this.</small></fieldset>
+<fieldset id="es-gt" hidden><legend>What happened? <button type="button" class="es-q" aria-expanded="false" aria-controls="es-gt-hint" aria-label="Explanation" title="Explanation">?</button></legend><small class="es-hint" id="es-gt-hint" hidden>Compensation for non-material damage is only awarded for a serious violation of personality rights. If the dismissal was also abusive, the compensation for it already covers part of this.</small><div class="es-segs es-segs-col"><label class="es-seg"><input type="radio" name="gtk" value="mobbing" checked> <span>Bullying or sexual harassment</span></label><label class="es-seg"><input type="radio" name="gtk" value="ruf"> <span>Damage to reputation or unfounded suspicion</span></label><label class="es-seg"><input type="radio" name="gtk" value="diskrim"> <span>Discrimination, e.g. because of pregnancy</span></label><label class="es-seg"><input type="radio" name="gtk" value="andere"> <span>Hurtful dismissal or other breach of the duty of care</span></label></div></fieldset>
 <div class="calc-grid es-kd">
-<div class="field"><label for="es-dj">Years of service</label><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="e.g. 6"></div>
-<div class="field"><label for="es-alter">Age at dismissal</label><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="e.g. 48"></div>
+<div class="field"><label for="es-dj">Years of service</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-dj" data-d="-1" aria-label="1 less">−</button><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="e.g. 6"><button type="button" class="es-stepb" data-for="es-dj" data-d="1" aria-label="1 more">+</button></div></div>
+<div class="field"><label for="es-alter">Age at dismissal</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-alter" data-d="-1" aria-label="1 less">−</button><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="e.g. 48"><button type="button" class="es-stepb" data-for="es-alter" data-d="1" aria-label="1 more">+</button></div></div>
 <div class="field es-det"><label for="es-lohn">Gross monthly salary in CHF <small class="es-opt">optional</small></label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="e.g. 7500"><small>for the amount in francs</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13th month's salary agreed</label></div>
 </div>
 <fieldset class="es-kd es-det"><legend>What applies to the case? <small class="es-opt">optional</small></legend><div class="es-chks"><label class="es-chk"><input type="checkbox" name="fak" value="rache"> Retaliatory dismissal (after asserting claims)</label><label class="es-chk"><input type="checkbox" name="fak" value="krankheit"> Illness or incapacity for work involved</label><label class="es-chk"><input type="checkbox" name="fak" value="schwanger"> Pregnancy or maternity</label><label class="es-chk"><input type="checkbox" name="fak" value="gewerkschaft"> Trade union or staff representation</label><label class="es-chk"><input type="checkbox" name="fak" value="persoenlichkeit"> Violation of personality, bullying, humiliating manner</label><label class="es-chk"><input type="checkbox" name="fak" value="verdacht"> Unproven suspicion or accusation</label><label class="es-chk"><input type="checkbox" name="fak" value="anhoerung"> Without hearing or warning, abruptly</label></div></fieldset>
-<fieldset class="es-det"><legend>Contributory fault of the dismissed person <small class="es-opt">optional</small></legend><div class="es-segs"><label class="es-seg"><input type="radio" name="mv" value="0" checked> <span>none</span></label><label class="es-seg"><input type="radio" name="mv" value="0-0.2"> <span>minor (0–20 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.2-0.5"> <span>considerable (20–50 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.5-1"> <span>serious (50–100 %)</span></label></div><small class="es-hint">Did the dismissed person contribute to the termination, for example through their own misconduct? Courts then reduce the compensation. The percentages show the deduction.</small></fieldset>
+<fieldset class="es-det"><legend>Contributory fault of the dismissed person <small class="es-opt">optional</small> <button type="button" class="es-q" aria-expanded="false" aria-controls="es-mv-hint" aria-label="Explanation" title="Explanation">?</button></legend><div class="es-segs"><label class="es-seg"><input type="radio" name="mv" value="0" checked> <span>none</span></label><label class="es-seg"><input type="radio" name="mv" value="0-0.2"> <span>minor (0–20 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.2-0.5"> <span>considerable (20–50 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.5-1"> <span>serious (50–100 %)</span></label></div><small class="es-hint" id="es-mv-hint" hidden>Did the dismissed person contribute to the termination, for example through their own misconduct? Courts then reduce the compensation. The percentages show the deduction.</small></fieldset>
 <fieldset class="es-det es-bfeld"><legend>Details for the PDF report <small class="es-opt">optional</small></legend><small class="es-hint es-hint-top">Not needed for the estimate. These details stay in your browser and only appear in the PDF.</small>
 <div class="calc-grid">
 <div class="field"><label for="es-b-name">Name of the person concerned <small class="es-opt">optional</small></label><input id="es-b-name" type="text" maxlength="120" autocomplete="off" placeholder="e.g. Anna Example"></div>
@@ -102,10 +103,14 @@
 </div>
 <div class="field"><label for="es-b-sv">Facts <small class="es-opt">optional</small></label><textarea id="es-b-sv" rows="5" maxlength="3000" placeholder="What happened, why was the person dismissed, and how did the dismissal go (meeting, warnings, deadlines)?"></textarea><small><span id="es-b-svn">0</span> / 3000 characters</small></div>
 </fieldset>
-<button class="btn" type="submit">Estimate now</button>
-</form>
+<button class="btn es-go" type="submit">Show result</button>
+</form></div>
+<aside id="es-side" class="es-side" aria-label="Result"><div class="es-stick">
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
-<section id="es-bericht" class="es-bericht" hidden aria-labelledby="es-b-h">
+<div id="es-tabs" class="es-tabs" role="tablist" aria-label="Result" hidden><button type="button" role="tab" id="es-t-erg" aria-controls="es-p-erg" aria-selected="true">Result</button><button type="button" role="tab" id="es-t-urt" aria-controls="es-p-urt" aria-selected="false" tabindex="-1">Judgments</button><button type="button" role="tab" id="es-t-vg" aria-controls="es-p-vg" aria-selected="false" tabindex="-1">Risk analysis</button><button type="button" role="tab" id="es-t-pdf" aria-controls="es-p-pdf" aria-selected="false" tabindex="-1">PDF</button></div>
+<div id="es-p-erg" class="es-panel" role="tabpanel" aria-labelledby="es-t-erg"></div>
+<div id="es-p-urt" class="es-panel" role="tabpanel" aria-labelledby="es-t-urt" hidden></div>
+<div id="es-p-vg" class="es-panel" role="tabpanel" aria-labelledby="es-t-vg" hidden></div><div id="es-p-pdf" class="es-panel" role="tabpanel" aria-labelledby="es-t-pdf" hidden><section id="es-bericht" class="es-bericht" hidden aria-labelledby="es-b-h">
 <span class="hand">PDF report</span>
 <h2 id="es-b-h">Risk assessment as PDF</h2>
 <div id="es-b-teaser"><p>More details make the estimate more precise: circumstances of the case, contributory fault and salary for costs in francs. You also get a PDF report with the case details, reasoning, most similar judgments and the statutory provisions.</p>
@@ -135,7 +140,12 @@
     <input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">
     <p class="nl-small">You receive all sections and occasional breaking news. <a href="../newsletter.html#anmelden">Choose your topics</a></p>
   </form>
-</div></div>
+</div></div></div>
+</div></aside>
+</div>
+<button type="button" id="es-bar" class="es-bar" hidden><span class="es-chip" id="es-bar-chip" hidden></span><span class="es-bar-l">Result</span><b id="es-bar-t"></b><span class="es-bar-go" aria-hidden="true">↓</span></button>
+<div class="narrow page calc-page" style="--catc:var(--cc-arbeitsrecht);--catb:var(--cb-arbeitsrecht);">
+<p class="es-kurz">In short: for abusive dismissal, courts usually award 2 to 4 months' pay, for unjustified summary dismissal 1 to 3. The maximum of six months' pay is rare. In around 65 per cent of judgments on abusive dismissal, however, nothing was awarded.</p>
 <div class="calc-note"><p><b>Important:</b> The estimate is based on published judgments (128 on abusive, 147 on summary dismissals) and shows what courts have awarded in similar cases. Every case is different, and most disputes end in a settlement. Not legal advice: for your case, it is worth getting advice, for example from an employment law specialist, your association or a trade union.</p>
 <p class="refs-label">Legal basis</p><div class="refs"><span class="ref">Art. 336 CO</span><span class="ref">Art. 336a CO</span><span class="ref">Art. 336b CO</span><span class="ref">Art. 337c CO</span><span class="ref">Art. 5 GEA</span></div></div>
 <h2 id="kosten">What does a dismissal cost the employer?</h2>
@@ -193,8 +203,8 @@ al1:'Older employees:',al2:'For people aged 55 and over, courts awarded a median
 ab1:'Check severance pay:',ab2:'If employment ends at age 50 or over and after 20 or more years of service, the employer owes severance pay, even if the dismissal is not abusive (Art. 339b CO). It can be set by contract, but not below 2 months\' pay; otherwise the court sets it, at most 8 months\' pay (Art. 339c CO). Pension fund benefits financed by the employer may be deducted (Art. 339d CO). This is why in practice it often falls away in whole or in part.',ab3:'With your pay, 2 to 8 months\' pay corresponds to',
 
 fk:{rache:'Retaliation',krankheit:'Illness',schwanger:'Pregnancy',gewerkschaft:'Trade union',persoenlichkeit:'Violation of personality',verdacht:'Suspicion',anhoerung:'without hearing',mitverschulden:'Contributory fault'},
-aehnlich:'The most similar judgments',how:'How is the estimate calculated?',dj:'years of service',dj1:'year of service',alt:'years old',wenig:'Too few comparable judgments.',bger:'confirmed by the Federal Supreme Court'};
-var out=document.getElementById('es-out');
+aehnlich:'The most similar judgments',how:'How is the estimate calculated?',nb0:'Court awards nothing',nb1:'Compensation awarded',nbx:'Outcome of comparable judgments',neu:'New estimate',teilen:'Share link',kopiert:'Link copied',lnk:'Link to this estimate:',dj:'years of service',dj1:'year of service',alt:'years old',wenig:'Too few comparable judgments.',bger:'confirmed by the Federal Supreme Court'};
+var out=document.getElementById('es-out'),PE=document.getElementById('es-p-erg')||out,PU=document.getElementById('es-p-urt')||out,TB=document.getElementById('es-tabs');
 function num(id){var v=parseFloat((document.getElementById(id).value||'').replace(/[’' ]/g,'').replace(',','.'));return isNaN(v)?null:v;}
 function wq(arr,p){var s=arr.slice().sort(function(a,b){return a.v-b.v;});var tot=0;s.forEach(function(x){tot+=x.w;});var acc=0;for(var i=0;i<s.length;i++){acc+=s[i].w;if(acc>=tot*p)return s[i].v;}return s.length?s[s.length-1].v:null;}
 function fm(x){return (Math.round(x*2)/2).toString().replace('.',',');}
@@ -214,19 +224,22 @@ function runGt(mv){
  var arr=pos.map(function(c){return {v:c.b,w:c._w};});
  if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
  var med=wq(arr,0.5)*(1-(mv.a+mv.b)/2),lo=wq(arr,0.25)*(1-mv.b),hi=wq(arr,0.75)*(1-mv.a),nk=pos.filter(function(c){return c.k===k;}).length;
+ var mx=Math.max(GS.max||hi,hi)||1;
  var h='<div class="es-result"><p class="es-big">'+(lo===hi?chf0(lo):chf0(lo)+' – '+chf0(hi))+'</p>';
- h+='<p class="es-med">'+L.oft+' <b>'+chf0(med)+'</b> · '+L.gtmax+' '+chf0(GS.max||0)+'</p>';
- h+='<details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.gt1+' '+pos.length+' '+L.gt2+(k?' '+L.gt3+' '+nk+' '+L.gt4:'')+' '+L.gt5+' '+(G.length-pos.length)+' '+L.gt6+'</p></details>'+mvtxt(mv)+'</div>';
+ h+='<p class="es-med">'+L.oft+' <b>'+chf0(med)+'</b></p>';
+ h+=skala(lo/mx*100,hi/mx*100,med/mx*100,'CHF 0',chf0(mx),chf0(med));
+ h+=aktionen()+'</div>';
+ var he='<p class="es-basis">'+L.gtmax+' '+chf0(GS.max||0)+'.</p><details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.gt1+' '+pos.length+' '+L.gt2+(k?' '+L.gt3+' '+nk+' '+L.gt4:'')+' '+L.gt5+' '+(G.length-pos.length)+' '+L.gt6+'</p></details>'+mvtxt(mv);
  pos.sort(function(a,b){return b._w-a._w||(+b.y)-(+a.y);});
- h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
+ var hu='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
  pos.slice(0,8).forEach(function(c){var same=c.k===k;
-  h+='<li><div class="es-c1"><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a><span class="es-m">'+chf0(c.b)+'</span><span class="es-sim '+(same?'s1':'s3')+'">'+(L.gk[c.k]||'')+'</span></div><small>'+c.g+', '+c.y+'</small></li>';});
- h+='</ol>';
+  hu+='<li><div class="es-c1"><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a><span class="es-m">'+chf0(c.b)+'</span><span class="es-sim '+(same?'s1':'s3')+'">'+(L.gk[c.k]||'')+'</span></div><small>'+c.g+', '+c.y+'</small></li>';});
+ hu+='</ol>';
  window.ES_LAST={art:'gt',k:k,mv:mv,med:med,lo:lo,hi:hi,n:pos.length,top:pos.slice(0,6).map(function(c){return {r:c.r,g:c.g,y:c.y,b:c.b,k:c.k,u:c.u};})};
- out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();if(!window.ES_NOSCROLL)out.scrollIntoView({behavior:'smooth',block:'nearest'});}
-function run(ev){if(ev)ev.preventDefault();
+ zeigen(h,he,hu);}
+function run(ev){if(ev&&ev.preventDefault)ev.preventDefault();
 var art=f.querySelector('input[name=art]:checked').value;
-if(art==='gt'){runGt(mvb());return;}
+if(art==='gt'){runGt(mvb());nachLauf(ev);return;}
 var schnell=f.classList.contains('es-schnell');var dj=num('es-dj'),al=num('es-alter'),lohn=schnell?null:num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
 var fac=schnell?[]:[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
 var mv=mvb();
@@ -254,34 +267,99 @@ pool.forEach(function(c){var v=c.m;
 var arr=pool.filter(function(c){return c._w>1e-4;}).map(function(c){return {v:c._v,w:c._w};});
 if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
 var r2=function(x){return Math.round(x*2)/2;};var med=r2(wq(arr,0.5)*(1-(mv.a+mv.b)/2)),lo=r2(wq(arr,0.25)*(1-mv.b)),hi=r2(wq(arr,0.75)*(1-mv.a));
-var pos=Math.max(0,Math.min(100,med/6*100)),pl=lo/6*100,ph=hi/6*100;
 var h='<div class="es-result"><p class="es-big">'+(lo===hi?fm(lo):fm(lo)+'–'+fm(hi))+' <span>'+mlw(hi)+'</span></p>';
 h+='<p class="es-med">'+L.oft+' <b>'+fm(med)+' '+mlw(med)+'</b>'+(lohn?' (≈ <b>'+chf(med*lohn*fak13)+'</b>, '+L.spanne+' '+chf(lo*lohn*fak13)+' – '+chf(hi*lohn*fak13)+')':'')+'</p>';
-h+='<div class="es-scale" aria-hidden="true"><span class="es-range" style="left:'+pl+'%;width:'+Math.max(2,ph-pl)+'%"></span><span class="es-dot" style="left:'+pos+'%"></span><span class="es-t0">0</span><span class="es-t6">'+L.max+'</span></div>';
+h+=skala(lo/6*100,hi/6*100,med/6*100,'0',L.max,fm(med),6);
 var AU=(window.US_AUS||{})[art],TR=(window.US_TREF||{})[art==='glg'?'336a':art];
-if(AU&&(art==='336a'||art==='337c')){var evm=r2(med*(1-AU.nichts/100));h+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
-h+='<details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+String(TR.abw).replace('.',',')+' '+L.t4:'')+'</p></details>'+mvtxt(mv)+'</div>';
-h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
+if(AU&&(art==='336a'||art==='337c'))h+='<div class="es-nb"><span class="es-nb-l">'+L.nbx+'</span><span class="es-nb-bar" aria-hidden="true"><span style="width:'+AU.nichts+'%"></span></span><span class="es-nb-k"><span><i class="k0"></i>'+L.nb0+': '+AU.nichts+' %</span><span><i class="k1"></i>'+L.nb1+': '+(100-AU.nichts)+' %</span></span></div>';
+h+=aktionen()+'</div>';
+var he='';
+if(AU&&(art==='336a'||art==='337c')){var evm=r2(med*(1-AU.nichts/100));he+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
+var he2='<details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+String(TR.abw).replace('.',',')+' '+L.t4:'')+'</p></details>'+mvtxt(mv);
+var hu='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
 var wmax=pool.length?pool[0]._w:1;
 pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)info.push(fm(c.d)+' '+(c.d===1?L.dj1:L.dj));if(c.al)info.push(c.al+' '+L.alt);
  c._t.forEach(function(k){info.push('✓ '+(L.fk[k]||k));});if(c.b)info.push(L.bger);
  var q=c._w/wmax,lab=q>0.66?L.s1:(q>0.33?L.s2:L.s3),cls=q>0.66?'s1':(q>0.33?'s2':'s3');
- h+='<li><div class="es-c1"><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+(Math.abs(c._v-c.m)>=0.25?' <span class="es-adj">('+L.fuerdich+' '+fm(c._v)+')</span>':'')+'</span><span class="es-sim '+cls+'">'+lab+'</span></div><small>'+[c.g+', '+c.y].concat(info).join(' · ')+'</small></li>';});
-h+='</ol>';
+ hu+='<li><div class="es-c1"><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+(Math.abs(c._v-c.m)>=0.25?' <span class="es-adj">('+L.fuerdich+' '+fm(c._v)+')</span>':'')+'</span><span class="es-sim '+cls+'">'+lab+'</span></div><small>'+[c.g+', '+c.y].concat(info).join(' · ')+'</small></li>';});
+hu+='</ol>';
 var ex='';
 if(fac.indexOf('persoenlichkeit')>=0&&GS.n_pos)ex+='<p><b>'+L.ph1+'</b> '+L.ph2+' '+chf0(GS.lo)+' – '+chf0(GS.hi)+'. '+L.ph3+'</p>';
 if(al!==null&&al>=55&&AS.n&&art!=='337c')ex+='<p><b>'+L.al1+'</b> '+L.al2+' '+fm(AS.med)+' '+L.al3+' '+fm(AS.lo)+'–'+fm(AS.hi)+', '+L.al4+' '+fm(AS.med_alle)+'). '+L.al5+'</p>';
 if(al!==null&&dj!==null&&al>=50&&dj>=20)ex+='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?' '+L.ab3+' '+chf(2*lohn*fak13)+' – '+chf(8*lohn*fak13)+'.':'')+'</p>';
-if(ex)h=h.replace('<h3>','<div class="es-extra">'+ex+'</div><h3>');
+if(ex)he+='<div class="es-extra">'+ex+'</div>';
 window.ES_LAST={art:art,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
  top:pool.slice(0,6).map(function(c){return {a:c.a,m:c.m,v:c._v,d:c.d,al:c.al,f:c.f,r:c.r,g:c.g,y:c.y,u:c.u,b:c.b,z:c.z};})};
-out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();if(!window.ES_NOSCROLL)out.scrollIntoView({behavior:'smooth',block:'nearest'});}
+zeigen(h,he+he2,hu);nachLauf(ev);}
+function skala(pl,ph,pd,t0,t1,mlab,tk){pl=Math.max(0,Math.min(100,pl));ph=Math.max(pl,Math.min(100,ph));pd=Math.max(0,Math.min(100,pd));
+ var s='<div class="es-scale" aria-hidden="true">';if(tk)for(var i=1;i<tk;i++)s+='<i class="es-tk" style="left:'+(i/tk*100)+'%"></i>';
+ return s+'<span class="es-range" style="left:'+pl+'%;width:'+Math.max(2,ph-pl)+'%"></span><span class="es-dot" style="left:'+pd+'%"><b>'+mlab+'</b></span><span class="es-t0">'+t0+'</span><span class="es-t6">'+t1+'</span></div>';}
+var ICO_NEU='<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
+ ICO_LINK='<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>';
+function aktionen(){return '<div class="es-akt"><span class="es-chip" id="es-chip" hidden></span><span class="es-akt-b"><button type="button" class="es-a" data-a="neu">'+ICO_NEU+' '+L.neu+'</button><button type="button" class="es-a" data-a="teilen">'+ICO_LINK+' <span>'+L.teilen+'</span></button></span></div>';}
+function zeigen(h,he,hu){
+ if(PE===out){out.innerHTML=h+he+hu;}else{out.innerHTML=h;PE.innerHTML=he;PU.innerHTML=hu;}
+ out.hidden=false;if(TB)TB.hidden=false;
+ var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;
+ if(window.esNach)window.esNach();
+ leiste();}
+var touched=false;
+function nachLauf(ev){hashSchreiben();
+ if(ev&&ev.type==='submit'){var sd=document.getElementById('es-side')||out;sd.scrollIntoView({behavior:'smooth',block:'start'});}}
+function tab(id,fokus){if(!TB)return;[].forEach.call(TB.querySelectorAll('[role=tab]'),function(b){var on=b.id===id;b.setAttribute('aria-selected',on?'true':'false');b.tabIndex=on?0:-1;
+ var p=document.getElementById(b.getAttribute('aria-controls'));if(p)p.hidden=!on;if(on&&fokus)b.focus();});}
+if(TB){TB.addEventListener('click',function(e){var b=e.target.closest('[role=tab]');if(b)tab(b.id);});
+ TB.addEventListener('keydown',function(e){var bs=[].slice.call(TB.querySelectorAll('[role=tab]')),i=bs.indexOf(document.activeElement);if(i<0)return;
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=bs[(i+(e.key==='ArrowRight'?1:bs.length-1))%bs.length];tab(n.id,true);}});}
+window.esTab=tab;
+function chk(n){return f.querySelector('input[name="'+n+'"]:checked');}
+function setR(n,v){if(v===null||v===undefined)return;var x=f.querySelector('input[name="'+n+'"][value="'+v+'"]');if(x)x.checked=true;}
+function zustand(){var p=new URLSearchParams(),a=chk('art');p.set('art',a?a.value:'336a');
+ var t=chk('es-tiefe');if(t&&t.value!=='schnell')p.set('t',t.value);
+ var m=chk('es-modus');if(m&&m.value!=='vor')p.set('m',m.value);
+ [['es-dj','dj'],['es-alter','al'],['es-lohn','l']].forEach(function(x){var el=document.getElementById(x[0]);if(el&&el.value!=='')p.set(x[1],el.value);});
+ var x13=document.getElementById('es-13');if(x13&&x13.checked)p.set('x13','1');
+ var fa=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;}).join('.');if(fa)p.set('f',fa);
+ var mv=chk('mv');if(mv&&mv.value!=='0')p.set('mv',mv.value);
+ var k=chk('gtk');if(a&&a.value==='gt'&&k)p.set('k',k.value);
+ return p.toString();}
+function hashSchreiben(){if(!touched)return;try{history.replaceState(null,'',location.pathname+location.search+'#'+zustand());}catch(e){}}
+function hashLesen(){var h=location.hash.slice(1);if(h.indexOf('art=')<0)return false;var p=new URLSearchParams(h);
+ setR('art',p.get('art'));setR('es-tiefe',p.get('t')||'schnell');setR('es-modus',p.get('m')||'vor');setR('mv',p.get('mv')||'0');setR('gtk',p.get('k'));
+ [['es-dj','dj'],['es-alter','al'],['es-lohn','l']].forEach(function(x){var el=document.getElementById(x[0]);if(el&&p.get(x[1])!==null)el.value=p.get(x[1]);});
+ var x13=document.getElementById('es-13');if(x13)x13.checked=p.get('x13')==='1';
+ var fa=(p.get('f')||'').split('.');[].forEach.call(f.querySelectorAll('input[name=fak]'),function(x){x.checked=fa.indexOf(x.value)>=0;});
+ return true;}
+function nachSetzen(){toggle();tiefe();var mr=chk('es-modus');if(mr)mr.dispatchEvent(new Event('change'));}
+function neu(){f.reset();touched=false;try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}nachSetzen();run();
+ var t=document.getElementById('es-t-erg');if(t)tab(t.id);f.scrollIntoView({behavior:'smooth',block:'start'});}
+function teilen(btn){touched=true;hashSchreiben();var u=location.href,sp=btn.querySelector('span');
+ function ok(){if(!sp)return;var a=sp.textContent;sp.textContent=L.kopiert+' ✓';setTimeout(function(){sp.textContent=a;},2200);}
+ if(navigator.share&&window.matchMedia&&matchMedia('(pointer: coarse)').matches){navigator.share({title:document.title,url:u}).catch(function(){});return;}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(ok,function(){window.prompt(L.lnk,u);});}else window.prompt(L.lnk,u);}
+out.addEventListener('click',function(e){var b=e.target.closest('.es-a');if(!b)return;if(b.dataset.a==='neu')neu();else teilen(b);});
+var BAR=document.getElementById('es-bar'),sichtbar=true;
+function leiste(){if(!BAR)return;var b=out.querySelector('.es-big'),t=document.getElementById('es-bar-t');if(t)t.textContent=b?b.textContent:'';
+ BAR.hidden=!(b&&!sichtbar&&window.innerWidth<1000&&BAR.dataset.unten==='1');}
+if(BAR&&'IntersectionObserver' in window){new IntersectionObserver(function(en){en.forEach(function(x){sichtbar=x.isIntersecting;BAR.dataset.unten=x.boundingClientRect.top>0?'1':'0';leiste();});}).observe(out);
+ BAR.addEventListener('click',function(){(document.getElementById('es-side')||out).scrollIntoView({behavior:'smooth',block:'start'});});
+ window.addEventListener('resize',leiste);}
+var tmr=null;function live(e){var t=e.target;if(!t||(t.id&&t.id.indexOf('es-b-')===0))return;touched=true;clearTimeout(tmr);tmr=setTimeout(function(){run();},220);}
+f.addEventListener('input',live);f.addEventListener('change',live);
+f.addEventListener('click',function(e){var b=e.target.closest('.es-stepb');if(!b)return;var i=document.getElementById(b.dataset.for);if(!i)return;
+ var v=parseFloat((i.value||'').replace(',','.')),d=+b.dataset.d,mn=parseFloat(i.min),mx=parseFloat(i.max);
+ v=isNaN(v)?(i.id==='es-alter'?40:(d>0?1:0)):v+d;if(!isNaN(mn))v=Math.max(mn,v);if(!isNaN(mx))v=Math.min(mx,v);
+ i.value=v;i.dispatchEvent(new Event('input',{bubbles:true}));});
+document.addEventListener('click',function(e){var q=e.target.closest('.es-q');if(!q)return;e.preventDefault();var h=document.getElementById(q.getAttribute('aria-controls'));if(!h)return;
+ var o=q.getAttribute('aria-expanded')==='true';q.setAttribute('aria-expanded',o?'false':'true');h.hidden=o;});
 f.addEventListener('submit',run);
 function tiefe(){var x=f.querySelector('input[name=es-tiefe]:checked');f.classList.toggle('es-schnell',!x||x.value==='schnell');}
-[].forEach.call(f.querySelectorAll('input[name=es-tiefe]'),function(r){r.addEventListener('change',function(){tiefe();if(!out.hidden){window.ES_NOSCROLL=1;run();window.ES_NOSCROLL=0;}});});tiefe();
+[].forEach.call(f.querySelectorAll('input[name=es-tiefe]'),function(r){r.addEventListener('change',tiefe);});tiefe();
+function init(){var g=hashLesen();if(g){touched=true;nachSetzen();}run();}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,0);});else setTimeout(init,0);
 window.esDetail=function(){var d=f.querySelector('input[name=es-tiefe][value=detail]');if(!d)return;d.checked=true;d.dispatchEvent(new Event('change'));var l=document.getElementById('es-lohn');if(l){l.scrollIntoView({behavior:'smooth',block:'center'});try{l.focus({preventScroll:true});}catch(e){}}};
 })();
-</script><script>window.ES_UP="../";window.ES_LANG="en";window.ES_STAND="2026-12-30";window.ES_LOGO="<svg viewBox=\"0 0 40 40\"><rect x=\"5\" y=\"6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#5a46d6\"/><rect x=\"8.5\" y=\"8.3\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"31\" cy=\"10.25\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"3\" y=\"15.8\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#217b5d\"/><rect x=\"6.5\" y=\"18.1\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"29\" cy=\"20.05\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"6\" y=\"25.6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#ff6f59\"/><rect x=\"9.5\" y=\"27.9\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"32\" cy=\"29.85\" r=\"1.7\" fill=\"#fbf8f1\"/></svg>";</script><script src="../../assets/schaetzer-bericht-i18n.js?v=29f30f78" defer></script><script src="../../assets/schaetzer-bericht.js?v=df760bcc" defer></script>
+</script><script>window.ES_UP="../";window.ES_LANG="en";window.ES_STAND="2026-12-30";window.ES_LOGO="<svg viewBox=\"0 0 40 40\"><rect x=\"5\" y=\"6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#5a46d6\"/><rect x=\"8.5\" y=\"8.3\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"31\" cy=\"10.25\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"3\" y=\"15.8\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#217b5d\"/><rect x=\"6.5\" y=\"18.1\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"29\" cy=\"20.05\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"6\" y=\"25.6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#ff6f59\"/><rect x=\"9.5\" y=\"27.9\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"32\" cy=\"29.85\" r=\"1.7\" fill=\"#fbf8f1\"/></svg>";</script><script src="../../assets/schaetzer-bericht-i18n.js?v=63e7515a" defer></script><script src="../../assets/schaetzer-bericht.js?v=e84de922" defer></script>
 </main>
 <footer class="site-foot">
   <div class="wrap">
@@ -391,14 +469,14 @@ if (bar) {
 document.querySelectorAll('[data-copy]').forEach(function (b) {
   b.addEventListener('click', function () {
     var src = document.querySelector(b.getAttribute('data-copy')); if (!src) return;
-    var done = function () { b.querySelector('span').textContent = 'Link kopiert'; };
+    var done = function () { b.querySelector('span').textContent = 'Link copied'; };
     try { navigator.clipboard.writeText(src.value).then(done, function () { src.select(); }); } catch (err) { src.select(); }
   });
 });
 var copy = document.getElementById('copy-link');
 if (copy) {
   copy.addEventListener('click', function () {
-    var done = function () { copy.querySelector('span').textContent = 'Link kopiert'; };
+    var done = function () { copy.querySelector('span').textContent = 'Link copied'; };
     try { navigator.clipboard.writeText(location.href).then(done, function () {}); } catch (err) {}
   });
 }

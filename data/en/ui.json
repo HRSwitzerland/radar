@@ -2200,7 +2200,21 @@
   "Risikoanalyse vor einer geplanten Kündigung": "Risk analysis before a planned dismissal",
   "Vergleichsrechnung: Vergleich oder Prozess": "Settlement calculation: settle or go to court",
   "Ähnlichste Schweizer Urteile zum Fall": "Most similar Swiss judgments for the case",
-  "PDF-Bericht mit Gesetzestexten": "PDF report with statutory texts"
+  "PDF-Bericht mit Gesetzestexten": "PDF report with statutory texts",
+  "Erklärung": "Explanation",
+  "1 weniger": "1 less",
+  "1 mehr": "1 more",
+  "Ergebnis anzeigen": "Show result",
+  "Ergebnis": "Result",
+  "Risikoanalyse": "Risk analysis",
+  "Eckdaten eingeben, Ergebnis sofort sehen: So viel sprachen Gerichte in den ähnlichsten von {n} Schweizer Urteilen zu.": "Enter the key facts and see the result instantly: what courts awarded in the most similar of {n} Swiss judgments.",
+  "Gericht spricht nichts zu": "Court awards nothing",
+  "Entschädigung zugesprochen": "Compensation awarded",
+  "Ausgang vergleichbarer Urteile": "Outcome of comparable judgments",
+  "Neu schätzen": "New estimate",
+  "Link teilen": "Share link",
+  "Link kopiert": "Link copied",
+  "Link zu dieser Schätzung:": "Link to this estimate:"
  },
  "sub": {
   "Ereignis vom ": "Event of ",

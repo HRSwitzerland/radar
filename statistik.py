@@ -628,8 +628,8 @@ al1:'Ältere Mitarbeitende:',al2:'Bei Personen ab 55 sprachen die Gerichte im Mi
 ab1:'Abgangsentschädigung prüfen:',ab2:'Endet das Arbeitsverhältnis ab 50 Jahren und nach 20 oder mehr Dienstjahren, schuldet der Arbeitgeber eine Abgangsentschädigung, auch wenn die Kündigung nicht missbräuchlich ist (Art. 339b OR). Vertraglich kann sie festgelegt werden, aber nicht unter 2 Monatslöhnen; sonst setzt sie das Gericht fest, höchstens auf 8 Monatslöhne (Art. 339c OR). Leistungen der Pensionskasse, die der Arbeitgeber finanziert hat, dürfen abgezogen werden (Art. 339d OR). Deshalb fällt sie in der Praxis oft ganz oder teilweise weg.',ab3:'Bei deinem Lohn entsprechen 2 bis 8 Monatslöhne',
 
 fk:{rache:'Rachekündigung',krankheit:'Krankheit',schwanger:'Schwangerschaft',gewerkschaft:'Gewerkschaft',persoenlichkeit:'Persönlichkeitsverletzung',verdacht:'Verdacht',anhoerung:'ohne Anhörung',mitverschulden:'Mitverschulden'},
-aehnlich:'Die ähnlichsten Urteile',how:'Wie wird geschätzt?',dj:'Jahre im Betrieb',dj1:'Jahr im Betrieb',alt:'Jahre alt',wenig:'Zu wenig vergleichbare Urteile.',bger:'vom Bundesgericht bestätigt'};
-var out=document.getElementById('es-out');
+aehnlich:'Die ähnlichsten Urteile',how:'Wie wird geschätzt?',nb0:'Gericht spricht nichts zu',nb1:'Entschädigung zugesprochen',nbx:'Ausgang vergleichbarer Urteile',neu:'Neu schätzen',teilen:'Link teilen',kopiert:'Link kopiert',lnk:'Link zu dieser Schätzung:',dj:'Jahre im Betrieb',dj1:'Jahr im Betrieb',alt:'Jahre alt',wenig:'Zu wenig vergleichbare Urteile.',bger:'vom Bundesgericht bestätigt'};
+var out=document.getElementById('es-out'),PE=document.getElementById('es-p-erg')||out,PU=document.getElementById('es-p-urt')||out,TB=document.getElementById('es-tabs');
 function num(id){var v=parseFloat((document.getElementById(id).value||'').replace(/[’' ]/g,'').replace(',','.'));return isNaN(v)?null:v;}
 function wq(arr,p){var s=arr.slice().sort(function(a,b){return a.v-b.v;});var tot=0;s.forEach(function(x){tot+=x.w;});var acc=0;for(var i=0;i<s.length;i++){acc+=s[i].w;if(acc>=tot*p)return s[i].v;}return s.length?s[s.length-1].v:null;}
 function fm(x){return (Math.round(x*2)/2).toString().replace('.',',');}
@@ -649,19 +649,22 @@ function runGt(mv){
  var arr=pos.map(function(c){return {v:c.b,w:c._w};});
  if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
  var med=wq(arr,0.5)*(1-(mv.a+mv.b)/2),lo=wq(arr,0.25)*(1-mv.b),hi=wq(arr,0.75)*(1-mv.a),nk=pos.filter(function(c){return c.k===k;}).length;
+ var mx=Math.max(GS.max||hi,hi)||1;
  var h='<div class="es-result"><p class="es-big">'+(lo===hi?chf0(lo):chf0(lo)+' – '+chf0(hi))+'</p>';
- h+='<p class="es-med">'+L.oft+' <b>'+chf0(med)+'</b> · '+L.gtmax+' '+chf0(GS.max||0)+'</p>';
- h+='<details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.gt1+' '+pos.length+' '+L.gt2+(k?' '+L.gt3+' '+nk+' '+L.gt4:'')+' '+L.gt5+' '+(G.length-pos.length)+' '+L.gt6+'</p></details>'+mvtxt(mv)+'</div>';
+ h+='<p class="es-med">'+L.oft+' <b>'+chf0(med)+'</b></p>';
+ h+=skala(lo/mx*100,hi/mx*100,med/mx*100,'CHF 0',chf0(mx),chf0(med));
+ h+=aktionen()+'</div>';
+ var he='<p class="es-basis">'+L.gtmax+' '+chf0(GS.max||0)+'.</p><details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.gt1+' '+pos.length+' '+L.gt2+(k?' '+L.gt3+' '+nk+' '+L.gt4:'')+' '+L.gt5+' '+(G.length-pos.length)+' '+L.gt6+'</p></details>'+mvtxt(mv);
  pos.sort(function(a,b){return b._w-a._w||(+b.y)-(+a.y);});
- h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
+ var hu='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
  pos.slice(0,8).forEach(function(c){var same=c.k===k;
-  h+='<li><div class="es-c1"><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a><span class="es-m">'+chf0(c.b)+'</span><span class="es-sim '+(same?'s1':'s3')+'">'+(L.gk[c.k]||'')+'</span></div><small>'+c.g+', '+c.y+'</small></li>';});
- h+='</ol>';
+  hu+='<li><div class="es-c1"><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a><span class="es-m">'+chf0(c.b)+'</span><span class="es-sim '+(same?'s1':'s3')+'">'+(L.gk[c.k]||'')+'</span></div><small>'+c.g+', '+c.y+'</small></li>';});
+ hu+='</ol>';
  window.ES_LAST={art:'gt',k:k,mv:mv,med:med,lo:lo,hi:hi,n:pos.length,top:pos.slice(0,6).map(function(c){return {r:c.r,g:c.g,y:c.y,b:c.b,k:c.k,u:c.u};})};
- out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();if(!window.ES_NOSCROLL)out.scrollIntoView({behavior:'smooth',block:'nearest'});}
-function run(ev){if(ev)ev.preventDefault();
+ zeigen(h,he,hu);}
+function run(ev){if(ev&&ev.preventDefault)ev.preventDefault();
 var art=f.querySelector('input[name=art]:checked').value;
-if(art==='gt'){runGt(mvb());return;}
+if(art==='gt'){runGt(mvb());nachLauf(ev);return;}
 var schnell=f.classList.contains('es-schnell');var dj=num('es-dj'),al=num('es-alter'),lohn=schnell?null:num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
 var fac=schnell?[]:[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
 var mv=mvb();
@@ -689,31 +692,96 @@ pool.forEach(function(c){var v=c.m;
 var arr=pool.filter(function(c){return c._w>1e-4;}).map(function(c){return {v:c._v,w:c._w};});
 if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
 var r2=function(x){return Math.round(x*2)/2;};var med=r2(wq(arr,0.5)*(1-(mv.a+mv.b)/2)),lo=r2(wq(arr,0.25)*(1-mv.b)),hi=r2(wq(arr,0.75)*(1-mv.a));
-var pos=Math.max(0,Math.min(100,med/6*100)),pl=lo/6*100,ph=hi/6*100;
 var h='<div class="es-result"><p class="es-big">'+(lo===hi?fm(lo):fm(lo)+'–'+fm(hi))+' <span>'+mlw(hi)+'</span></p>';
 h+='<p class="es-med">'+L.oft+' <b>'+fm(med)+' '+mlw(med)+'</b>'+(lohn?' (≈ <b>'+chf(med*lohn*fak13)+'</b>, '+L.spanne+' '+chf(lo*lohn*fak13)+' – '+chf(hi*lohn*fak13)+')':'')+'</p>';
-h+='<div class="es-scale" aria-hidden="true"><span class="es-range" style="left:'+pl+'%;width:'+Math.max(2,ph-pl)+'%"></span><span class="es-dot" style="left:'+pos+'%"></span><span class="es-t0">0</span><span class="es-t6">'+L.max+'</span></div>';
+h+=skala(lo/6*100,hi/6*100,med/6*100,'0',L.max,fm(med),6);
 var AU=(window.US_AUS||{})[art],TR=(window.US_TREF||{})[art==='glg'?'336a':art];
-if(AU&&(art==='336a'||art==='337c')){var evm=r2(med*(1-AU.nichts/100));h+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
-h+='<details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+String(TR.abw).replace('.',',')+' '+L.t4:'')+'</p></details>'+mvtxt(mv)+'</div>';
-h+='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
+if(AU&&(art==='336a'||art==='337c'))h+='<div class="es-nb"><span class="es-nb-l">'+L.nbx+'</span><span class="es-nb-bar" aria-hidden="true"><span style="width:'+AU.nichts+'%"></span></span><span class="es-nb-k"><span><i class="k0"></i>'+L.nb0+': '+AU.nichts+' %</span><span><i class="k1"></i>'+L.nb1+': '+(100-AU.nichts)+' %</span></span></div>';
+h+=aktionen()+'</div>';
+var he='';
+if(AU&&(art==='336a'||art==='337c')){var evm=r2(med*(1-AU.nichts/100));he+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
+var he2='<details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+String(TR.abw).replace('.',',')+' '+L.t4:'')+'</p></details>'+mvtxt(mv);
+var hu='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
 var wmax=pool.length?pool[0]._w:1;
 pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)info.push(fm(c.d)+' '+(c.d===1?L.dj1:L.dj));if(c.al)info.push(c.al+' '+L.alt);
  c._t.forEach(function(k){info.push('✓ '+(L.fk[k]||k));});if(c.b)info.push(L.bger);
  var q=c._w/wmax,lab=q>0.66?L.s1:(q>0.33?L.s2:L.s3),cls=q>0.66?'s1':(q>0.33?'s2':'s3');
- h+='<li><div class="es-c1"><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+(Math.abs(c._v-c.m)>=0.25?' <span class="es-adj">('+L.fuerdich+' '+fm(c._v)+')</span>':'')+'</span><span class="es-sim '+cls+'">'+lab+'</span></div><small>'+[c.g+', '+c.y].concat(info).join(' · ')+'</small></li>';});
-h+='</ol>';
+ hu+='<li><div class="es-c1"><a href="'+c.u+'" target="_blank" rel="noopener"><b>'+c.r+'</b></a><span class="es-m">'+fm(c.m)+' '+mlw(c.m)+(Math.abs(c._v-c.m)>=0.25?' <span class="es-adj">('+L.fuerdich+' '+fm(c._v)+')</span>':'')+'</span><span class="es-sim '+cls+'">'+lab+'</span></div><small>'+[c.g+', '+c.y].concat(info).join(' · ')+'</small></li>';});
+hu+='</ol>';
 var ex='';
 if(fac.indexOf('persoenlichkeit')>=0&&GS.n_pos)ex+='<p><b>'+L.ph1+'</b> '+L.ph2+' '+chf0(GS.lo)+' – '+chf0(GS.hi)+'. '+L.ph3+'</p>';
 if(al!==null&&al>=55&&AS.n&&art!=='337c')ex+='<p><b>'+L.al1+'</b> '+L.al2+' '+fm(AS.med)+' '+L.al3+' '+fm(AS.lo)+'–'+fm(AS.hi)+', '+L.al4+' '+fm(AS.med_alle)+'). '+L.al5+'</p>';
 if(al!==null&&dj!==null&&al>=50&&dj>=20)ex+='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?' '+L.ab3+' '+chf(2*lohn*fak13)+' – '+chf(8*lohn*fak13)+'.':'')+'</p>';
-if(ex)h=h.replace('<h3>','<div class="es-extra">'+ex+'</div><h3>');
+if(ex)he+='<div class="es-extra">'+ex+'</div>';
 window.ES_LAST={art:art,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
  top:pool.slice(0,6).map(function(c){return {a:c.a,m:c.m,v:c._v,d:c.d,al:c.al,f:c.f,r:c.r,g:c.g,y:c.y,u:c.u,b:c.b,z:c.z};})};
-out.innerHTML=h;out.hidden=false;var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;if(window.esNach)window.esNach();if(!window.ES_NOSCROLL)out.scrollIntoView({behavior:'smooth',block:'nearest'});}
+zeigen(h,he+he2,hu);nachLauf(ev);}
+function skala(pl,ph,pd,t0,t1,mlab,tk){pl=Math.max(0,Math.min(100,pl));ph=Math.max(pl,Math.min(100,ph));pd=Math.max(0,Math.min(100,pd));
+ var s='<div class="es-scale" aria-hidden="true">';if(tk)for(var i=1;i<tk;i++)s+='<i class="es-tk" style="left:'+(i/tk*100)+'%"></i>';
+ return s+'<span class="es-range" style="left:'+pl+'%;width:'+Math.max(2,ph-pl)+'%"></span><span class="es-dot" style="left:'+pd+'%"><b>'+mlab+'</b></span><span class="es-t0">'+t0+'</span><span class="es-t6">'+t1+'</span></div>';}
+var ICO_NEU='<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
+ ICO_LINK='<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>';
+function aktionen(){return '<div class="es-akt"><span class="es-chip" id="es-chip" hidden></span><span class="es-akt-b"><button type="button" class="es-a" data-a="neu">'+ICO_NEU+' '+L.neu+'</button><button type="button" class="es-a" data-a="teilen">'+ICO_LINK+' <span>'+L.teilen+'</span></button></span></div>';}
+function zeigen(h,he,hu){
+ if(PE===out){out.innerHTML=h+he+hu;}else{out.innerHTML=h;PE.innerHTML=he;PU.innerHTML=hu;}
+ out.hidden=false;if(TB)TB.hidden=false;
+ var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;
+ if(window.esNach)window.esNach();
+ leiste();}
+var touched=false;
+function nachLauf(ev){hashSchreiben();
+ if(ev&&ev.type==='submit'){var sd=document.getElementById('es-side')||out;sd.scrollIntoView({behavior:'smooth',block:'start'});}}
+function tab(id,fokus){if(!TB)return;[].forEach.call(TB.querySelectorAll('[role=tab]'),function(b){var on=b.id===id;b.setAttribute('aria-selected',on?'true':'false');b.tabIndex=on?0:-1;
+ var p=document.getElementById(b.getAttribute('aria-controls'));if(p)p.hidden=!on;if(on&&fokus)b.focus();});}
+if(TB){TB.addEventListener('click',function(e){var b=e.target.closest('[role=tab]');if(b)tab(b.id);});
+ TB.addEventListener('keydown',function(e){var bs=[].slice.call(TB.querySelectorAll('[role=tab]')),i=bs.indexOf(document.activeElement);if(i<0)return;
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=bs[(i+(e.key==='ArrowRight'?1:bs.length-1))%bs.length];tab(n.id,true);}});}
+window.esTab=tab;
+function chk(n){return f.querySelector('input[name="'+n+'"]:checked');}
+function setR(n,v){if(v===null||v===undefined)return;var x=f.querySelector('input[name="'+n+'"][value="'+v+'"]');if(x)x.checked=true;}
+function zustand(){var p=new URLSearchParams(),a=chk('art');p.set('art',a?a.value:'336a');
+ var t=chk('es-tiefe');if(t&&t.value!=='schnell')p.set('t',t.value);
+ var m=chk('es-modus');if(m&&m.value!=='vor')p.set('m',m.value);
+ [['es-dj','dj'],['es-alter','al'],['es-lohn','l']].forEach(function(x){var el=document.getElementById(x[0]);if(el&&el.value!=='')p.set(x[1],el.value);});
+ var x13=document.getElementById('es-13');if(x13&&x13.checked)p.set('x13','1');
+ var fa=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;}).join('.');if(fa)p.set('f',fa);
+ var mv=chk('mv');if(mv&&mv.value!=='0')p.set('mv',mv.value);
+ var k=chk('gtk');if(a&&a.value==='gt'&&k)p.set('k',k.value);
+ return p.toString();}
+function hashSchreiben(){if(!touched)return;try{history.replaceState(null,'',location.pathname+location.search+'#'+zustand());}catch(e){}}
+function hashLesen(){var h=location.hash.slice(1);if(h.indexOf('art=')<0)return false;var p=new URLSearchParams(h);
+ setR('art',p.get('art'));setR('es-tiefe',p.get('t')||'schnell');setR('es-modus',p.get('m')||'vor');setR('mv',p.get('mv')||'0');setR('gtk',p.get('k'));
+ [['es-dj','dj'],['es-alter','al'],['es-lohn','l']].forEach(function(x){var el=document.getElementById(x[0]);if(el&&p.get(x[1])!==null)el.value=p.get(x[1]);});
+ var x13=document.getElementById('es-13');if(x13)x13.checked=p.get('x13')==='1';
+ var fa=(p.get('f')||'').split('.');[].forEach.call(f.querySelectorAll('input[name=fak]'),function(x){x.checked=fa.indexOf(x.value)>=0;});
+ return true;}
+function nachSetzen(){toggle();tiefe();var mr=chk('es-modus');if(mr)mr.dispatchEvent(new Event('change'));}
+function neu(){f.reset();touched=false;try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}nachSetzen();run();
+ var t=document.getElementById('es-t-erg');if(t)tab(t.id);f.scrollIntoView({behavior:'smooth',block:'start'});}
+function teilen(btn){touched=true;hashSchreiben();var u=location.href,sp=btn.querySelector('span');
+ function ok(){if(!sp)return;var a=sp.textContent;sp.textContent=L.kopiert+' ✓';setTimeout(function(){sp.textContent=a;},2200);}
+ if(navigator.share&&window.matchMedia&&matchMedia('(pointer: coarse)').matches){navigator.share({title:document.title,url:u}).catch(function(){});return;}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(ok,function(){window.prompt(L.lnk,u);});}else window.prompt(L.lnk,u);}
+out.addEventListener('click',function(e){var b=e.target.closest('.es-a');if(!b)return;if(b.dataset.a==='neu')neu();else teilen(b);});
+var BAR=document.getElementById('es-bar'),sichtbar=true;
+function leiste(){if(!BAR)return;var b=out.querySelector('.es-big'),t=document.getElementById('es-bar-t');if(t)t.textContent=b?b.textContent:'';
+ BAR.hidden=!(b&&!sichtbar&&window.innerWidth<1000&&BAR.dataset.unten==='1');}
+if(BAR&&'IntersectionObserver' in window){new IntersectionObserver(function(en){en.forEach(function(x){sichtbar=x.isIntersecting;BAR.dataset.unten=x.boundingClientRect.top>0?'1':'0';leiste();});}).observe(out);
+ BAR.addEventListener('click',function(){(document.getElementById('es-side')||out).scrollIntoView({behavior:'smooth',block:'start'});});
+ window.addEventListener('resize',leiste);}
+var tmr=null;function live(e){var t=e.target;if(!t||(t.id&&t.id.indexOf('es-b-')===0))return;touched=true;clearTimeout(tmr);tmr=setTimeout(function(){run();},220);}
+f.addEventListener('input',live);f.addEventListener('change',live);
+f.addEventListener('click',function(e){var b=e.target.closest('.es-stepb');if(!b)return;var i=document.getElementById(b.dataset.for);if(!i)return;
+ var v=parseFloat((i.value||'').replace(',','.')),d=+b.dataset.d,mn=parseFloat(i.min),mx=parseFloat(i.max);
+ v=isNaN(v)?(i.id==='es-alter'?40:(d>0?1:0)):v+d;if(!isNaN(mn))v=Math.max(mn,v);if(!isNaN(mx))v=Math.min(mx,v);
+ i.value=v;i.dispatchEvent(new Event('input',{bubbles:true}));});
+document.addEventListener('click',function(e){var q=e.target.closest('.es-q');if(!q)return;e.preventDefault();var h=document.getElementById(q.getAttribute('aria-controls'));if(!h)return;
+ var o=q.getAttribute('aria-expanded')==='true';q.setAttribute('aria-expanded',o?'false':'true');h.hidden=o;});
 f.addEventListener('submit',run);
 function tiefe(){var x=f.querySelector('input[name=es-tiefe]:checked');f.classList.toggle('es-schnell',!x||x.value==='schnell');}
-[].forEach.call(f.querySelectorAll('input[name=es-tiefe]'),function(r){r.addEventListener('change',function(){tiefe();if(!out.hidden){window.ES_NOSCROLL=1;run();window.ES_NOSCROLL=0;}});});tiefe();
+[].forEach.call(f.querySelectorAll('input[name=es-tiefe]'),function(r){r.addEventListener('change',tiefe);});tiefe();
+function init(){var g=hashLesen();if(g){touched=true;nachSetzen();}run();}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,0);});else setTimeout(init,0);
 window.esDetail=function(){var d=f.querySelector('input[name=es-tiefe][value=detail]');if(!d)return;d.checked=true;d.dispatchEvent(new Event('change'));var l=document.getElementById('es-lohn');if(l){l.scrollIntoView({behavior:'smooth',block:'center'});try{l.focus({preventScroll:true});}catch(e){}}};
 })();
 """
@@ -747,6 +815,34 @@ ES_INFO = {
 }
 
 
+def qb(hid):
+    """Kleiner Fragezeichen-Knopf, der eine Erklärung auf- und zuklappt."""
+    return f'<button type="button" class="es-q" aria-expanded="false" aria-controls="{hid}" aria-label="Erklärung" title="Erklärung">?</button>'
+
+
+ART_ICO = {
+    "336a": '<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/>',
+    "337c": '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+    "glg": '<circle cx="12" cy="12" r="9"/><path d="M8 10h8M8 14h8"/>',
+    "gt": '<circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 8l4 4M21 8l-4 4"/>',
+}
+
+
+def art_ico(k):
+    return f'<span class="es-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">{ART_ICO[k]}</svg></span>'
+
+
+def es_infos():
+    """Ein Aufklapper «Wann trifft das zu?»; gezeigt wird der Teil zur gewählten Fallart."""
+    teile = []
+    for k in ("336a", "337c", "glg", "gt"):
+        L = ES_INFO.get(k, [])
+        if L:
+            li = "".join(f"<li>{t}</li>" for t in L[:-1])
+            teile.append(f'<div class="es-inf" data-a="{k}"><ul>{li}</ul><p>{L[-1]}</p></div>')
+    return f'<details class="es-info"><summary>Wann trifft das zu?</summary>{"".join(teile)}</details>'
+
+
 def es_info(k):
     """Ausklappbare Kurzinfo, wann ein Tatbestand vorliegt (letzter Eintrag = Rechtsfolge)."""
     L = ES_INFO.get(k, [])
@@ -765,14 +861,14 @@ def bericht_teil(B_, up, R):
     def ver(name):
         p = os.path.join(base, name)
         return hashlib.md5(open(p, "rb").read()).hexdigest()[:8] if os.path.exists(p) else "0"
-    modus = """<fieldset class="es-tiefe"><legend>Wie genau soll es sein?</legend><div class="es-segs">
+    modus = f"""<fieldset class="es-tiefe"><legend>Wie genau soll es sein? {qb("es-tiefe-hint")}</legend><div class="es-segs">
 <label class="es-seg"><input type="radio" name="es-tiefe" value="schnell" checked> <span>Schnell</span></label>
 <label class="es-seg"><input type="radio" name="es-tiefe" value="detail"> <span>Detailliert</span></label>
-</div><small class="es-hint" id="es-tiefe-hint">Schnell: wenige Angaben, sofort ein Ergebnis. Detailliert: genauere Schätzung mit Umständen, Kosten in Franken und PDF-Bericht; alle zusätzlichen Angaben sind freiwillig.</small></fieldset>"""
-    modus_vn = """<fieldset class="es-modus"><legend>Wo steht der Fall?</legend><div class="es-segs">
+</div><small class="es-hint" id="es-tiefe-hint" hidden>Schnell: wenige Angaben, sofort ein Ergebnis. Detailliert: genauere Schätzung mit Umständen, Kosten in Franken und PDF-Bericht; alle zusätzlichen Angaben sind freiwillig.</small></fieldset>"""
+    modus_vn = f"""<fieldset class="es-modus"><legend>Wo steht der Fall? {qb("es-modus-hint")}</legend><div class="es-segs">
 <label class="es-seg"><input type="radio" name="es-modus" value="vor" checked> <span>Kündigung geplant: Risiko prüfen</span></label>
 <label class="es-seg"><input type="radio" name="es-modus" value="nach"> <span>Kündigung bereits ausgesprochen</span></label>
-</div><small class="es-hint">Vor der Kündigung zeigt der Schätzer das Kostenrisiko und was du vorher prüfen solltest; danach, ob sich ein Vergleich lohnt.</small></fieldset>"""
+</div><small class="es-hint" id="es-modus-hint" hidden>Vor der Kündigung zeigt der Schätzer das Kostenrisiko und was du vorher prüfen solltest; danach, ob sich ein Vergleich lohnt.</small></fieldset>"""
     felder = """<fieldset class="es-det es-bfeld"><legend>Angaben für den PDF-Bericht <small class="es-opt">optional</small></legend><small class="es-hint es-hint-top">Für die Schätzung nicht nötig. Diese Angaben bleiben in deinem Browser und erscheinen nur im PDF.</small>
 <div class="calc-grid">
 <div class="field"><label for="es-b-name">Name der betroffenen Person <small class="es-opt">optional</small></label><input id="es-b-name" type="text" maxlength="120" autocomplete="off" placeholder="z.B. Muster Anna"></div>
@@ -868,35 +964,52 @@ def build_rechner(B_, R, K):
     bericht_html, bericht_js, modus_html, bericht_felder = bericht_teil(B_, up, R)
     form = f"""<form id="es-form" class="calc es-form es-schnell" novalidate>
 {modus_html}
-<fieldset><legend>Was steht im Raum?</legend><small class="es-hint es-hint-top">Welchen Vorwurf könnte die betroffene Person gegen die Arbeitgeberin erheben?</small>
-<label class="es-radio"><input type="radio" name="art" value="336a" checked> <span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>{es_info('336a')}
-<label class="es-radio"><input type="radio" name="art" value="337c"> <span><b>Ungerechtfertigte fristlose Kündigung</b><small>ohne wichtigen Grund (Art. 337c OR)</small></span></label>{es_info('337c')}
-<label class="es-radio"><input type="radio" name="art" value="glg"> <span><b>Diskriminierende Kündigung</b><small>wegen des Geschlechts, z.B. Schwangerschaft (Art. 5 GlG)</small></span></label>{es_info('glg')}
-<label class="es-radio"><input type="radio" name="art" value="gt"> <span><b>Persönlichkeitsverletzung oder Mobbing</b><small>Genugtuung in Franken (Art. 328 und 49 OR), auch zusätzlich zur Kündigung</small></span></label>{es_info('gt')}
+<fieldset class="es-arts"><legend>Was steht im Raum? {qb("es-art-hint")}</legend><small class="es-hint" id="es-art-hint" hidden>Welchen Vorwurf könnte die betroffene Person gegen die Arbeitgeberin erheben?</small>
+<div class="es-cards">
+<label class="es-card"><input type="radio" name="art" value="336a" checked>{art_ico('336a')}<span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>
+<label class="es-card"><input type="radio" name="art" value="337c">{art_ico('337c')}<span><b>Ungerechtfertigte fristlose Kündigung</b><small>ohne wichtigen Grund (Art. 337c OR)</small></span></label>
+<label class="es-card"><input type="radio" name="art" value="glg">{art_ico('glg')}<span><b>Diskriminierende Kündigung</b><small>wegen des Geschlechts, z.B. Schwangerschaft (Art. 5 GlG)</small></span></label>
+<label class="es-card"><input type="radio" name="art" value="gt">{art_ico('gt')}<span><b>Persönlichkeitsverletzung oder Mobbing</b><small>Genugtuung in Franken (Art. 328 und 49 OR), auch zusätzlich zur Kündigung</small></span></label>
+</div>
+{es_infos()}
 </fieldset>
-<fieldset id="es-gt" hidden><legend>Was ist passiert?</legend><div class="es-segs es-segs-col">{gtw}</div><small class="es-hint">Eine Genugtuung gibt es nur bei einer schweren Verletzung der Persönlichkeit. Wenn auch die Kündigung missbräuchlich war, gilt die Entschädigung dafür einen Teil schon ab.</small></fieldset>
+<fieldset id="es-gt" hidden><legend>Was ist passiert? {qb("es-gt-hint")}</legend><small class="es-hint" id="es-gt-hint" hidden>Eine Genugtuung gibt es nur bei einer schweren Verletzung der Persönlichkeit. Wenn auch die Kündigung missbräuchlich war, gilt die Entschädigung dafür einen Teil schon ab.</small><div class="es-segs es-segs-col">{gtw}</div></fieldset>
 <div class="calc-grid es-kd">
-<div class="field"><label for="es-dj">Dienstjahre</label><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="z.B. 6"></div>
-<div class="field"><label for="es-alter">Alter bei der Kündigung</label><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="z.B. 48"></div>
+<div class="field"><label for="es-dj">Dienstjahre</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-dj" data-d="-1" aria-label="1 weniger">−</button><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="z.B. 6"><button type="button" class="es-stepb" data-for="es-dj" data-d="1" aria-label="1 mehr">+</button></div></div>
+<div class="field"><label for="es-alter">Alter bei der Kündigung</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-alter" data-d="-1" aria-label="1 weniger">−</button><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="z.B. 48"><button type="button" class="es-stepb" data-for="es-alter" data-d="1" aria-label="1 mehr">+</button></div></div>
 <div class="field es-det"><label for="es-lohn">Monatslohn brutto in CHF <small class="es-opt">optional</small></label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="z.B. 7500"><small>für den Betrag in Franken</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13. Monatslohn vereinbart</label></div>
 </div>
 <fieldset class="es-kd es-det"><legend>Was trifft auf den Fall zu? <small class="es-opt">optional</small></legend><div class="es-chks">{fak}</div></fieldset>
-<fieldset class="es-det"><legend>Mitverschulden der gekündigten Person <small class="es-opt">optional</small></legend><div class="es-segs">{mvw}</div><small class="es-hint">Hat die gekündigte Person die Kündigung mitverursacht, etwa durch eigenes Fehlverhalten? Dann senken Gerichte die Entschädigung. Die Prozente geben den Abzug an.</small></fieldset>
+<fieldset class="es-det"><legend>Mitverschulden der gekündigten Person <small class="es-opt">optional</small> {qb("es-mv-hint")}</legend><div class="es-segs">{mvw}</div><small class="es-hint" id="es-mv-hint" hidden>Hat die gekündigte Person die Kündigung mitverursacht, etwa durch eigenes Fehlverhalten? Dann senken Gerichte die Entschädigung. Die Prozente geben den Abzug an.</small></fieldset>
 {bericht_felder}
-<button class="btn" type="submit">Jetzt schätzen</button>
-</form>
+<button class="btn es-go" type="submit">Ergebnis anzeigen</button>
+</form>"""
+    tabs = ('<div id="es-tabs" class="es-tabs" role="tablist" aria-label="Ergebnis" hidden>'
+            '<button type="button" role="tab" id="es-t-erg" aria-controls="es-p-erg" aria-selected="true">Ergebnis</button>'
+            '<button type="button" role="tab" id="es-t-urt" aria-controls="es-p-urt" aria-selected="false" tabindex="-1">Urteile</button>'
+            + ('<button type="button" role="tab" id="es-t-vg" aria-controls="es-p-vg" aria-selected="false" tabindex="-1">Risikoanalyse</button>'
+               '<button type="button" role="tab" id="es-t-pdf" aria-controls="es-p-pdf" aria-selected="false" tabindex="-1">PDF</button>' if bericht_html else "")
+            + '</div>')
+    side = f"""<aside id="es-side" class="es-side" aria-label="Ergebnis"><div class="es-stick">
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
-{bericht_html}
-<div id="es-nl" class="es-nl" hidden>{B_.nl_inline(up, "Neue Urteile zu Kündigung und Entschädigung", "Jeden Dienstag die neuen Entscheide zu Kündigungen, kurz eingeordnet aus Arbeitgebersicht, dazu die wichtigsten HR-News der Woche. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>"""
-    body = f"""<section class="cat-hero" style="{B_.cat_style('arbeitsrecht')}"><div class="wrap">
-  <span class="cat-big" aria-hidden="true">{B_.ICONS['arbeitsrecht']}</span>
-  <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="{up}tools.html">Tools</a> › <a href="index.html">Rechner</a></div><span class="hand">Neu</span>
+{tabs}
+<div id="es-p-erg" class="es-panel" role="tabpanel" aria-labelledby="es-t-erg"></div>
+<div id="es-p-urt" class="es-panel" role="tabpanel" aria-labelledby="es-t-urt" hidden></div>
+{'<div id="es-p-vg" class="es-panel" role="tabpanel" aria-labelledby="es-t-vg" hidden></div><div id="es-p-pdf" class="es-panel" role="tabpanel" aria-labelledby="es-t-pdf" hidden>' + bericht_html if bericht_html else '<div class="es-panel">'}
+<div id="es-nl" class="es-nl" hidden>{B_.nl_inline(up, "Neue Urteile zu Kündigung und Entschädigung", "Jeden Dienstag die neuen Entscheide zu Kündigungen, kurz eingeordnet aus Arbeitgebersicht, dazu die wichtigsten HR-News der Woche. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div></div>
+</div></aside>"""
+    body = f"""<section class="cat-hero es-hero" style="{B_.cat_style('arbeitsrecht')}"><div class="wrap">
+  <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="{up}tools.html">Tools</a> › <a href="index.html">Rechner</a></div>
   <h1>Was kostet eine Kündigung? Kündigungskosten-Schätzer</h1>
-  <p class="lead">Wie hoch ist das Kostenrisiko bei einer missbräuchlichen oder ungerechtfertigten fristlosen Kündigung? Gib die Eckdaten deines Falls ein: Der Schätzer sucht die ähnlichsten von {n} Schweizer Urteilen und zeigt dir die übliche Entschädigung.</p>
-  <p class="es-kurz">Kurz gesagt: Gerichte sprechen bei missbräuchlicher Kündigung meist {l6} bis {h6} Monatslöhne zu, bei ungerechtfertigter fristloser Kündigung {l7} bis {h7}. Das Maximum von sechs Monatslöhnen ist selten.{kurz_aus}</p></div>
+  <p class="lead">Eckdaten eingeben, Ergebnis sofort sehen: So viel sprachen Gerichte in den ähnlichsten von {n} Schweizer Urteilen zu.</p></div>
 </div></section>
+<div class="es-app calc-page" style="{B_.cat_style('arbeitsrecht')}">
+<div class="es-main">{form}</div>
+{side}
+</div>
+<button type="button" id="es-bar" class="es-bar" hidden><span class="es-chip" id="es-bar-chip" hidden></span><span class="es-bar-l">Ergebnis</span><b id="es-bar-t"></b><span class="es-bar-go" aria-hidden="true">↓</span></button>
 <div class="narrow page calc-page" style="{B_.cat_style('arbeitsrecht')}">
-{form}
+<p class="es-kurz">Kurz gesagt: Gerichte sprechen bei missbräuchlicher Kündigung meist {l6} bis {h6} Monatslöhne zu, bei ungerechtfertigter fristloser Kündigung {l7} bis {h7}. Das Maximum von sechs Monatslöhnen ist selten.{kurz_aus}</p>
 <div class="calc-note"><p><b>Wichtig:</b> Die Schätzung beruht auf veröffentlichten Urteilen ({n336} zu missbräuchlichen, {n337} zu fristlosen Kündigungen) und zeigt, was Gerichte in ähnlichen Fällen zugesprochen haben. Jeder Fall ist anders, und die meisten Streitigkeiten enden mit einem Vergleich. Keine Rechtsberatung: Für deinen Fall lohnt sich eine Beratung, etwa bei einer Fachperson für Arbeitsrecht, deinem Verband oder der Gewerkschaft.</p>
 <p class="refs-label">Rechtsgrundlagen</p><div class="refs"><span class="ref">Art. 336 OR</span><span class="ref">Art. 336a OR</span><span class="ref">Art. 336b OR</span><span class="ref">Art. 337c OR</span><span class="ref">Art. 5 GlG</span></div></div>
 <h2 id="kosten">Was kostet eine Kündigung den Arbeitgeber?</h2>

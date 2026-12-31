@@ -71,19 +71,44 @@
     return { frist: numv('vg-frist'), anwalt: numv('vg-anwalt'), partei: numv('vg-partei'), gk: numv('vg-gk'), angebot: numv('vg-angebot') };
   }
 
+  // Box in den Reiter «Risikoanalyse/Vergleich» setzen (sonst wie früher unter das Ergebnis)
+  function setzeBox(box) {
+    var p = $('es-p-vg'), out = $('es-out');
+    if (p) { p.innerHTML = ''; p.appendChild(box); return; }
+    var res = out && out.querySelector('.es-result');
+    if (res && res.nextSibling) out.insertBefore(box, res.nextSibling); else if (out) out.appendChild(box);
+  }
+  // eigene Annahmen und abgehakte Punkte überstehen die Live-Aktualisierung
+  var KEEP = {}, HAKEN = {}, OFFEN = false;
+  function merken() {
+    var dd = document.querySelector('#es-vg .es-vg-ann'); if (dd) OFFEN = dd.open;
+    ['vg-frist', 'vg-anwalt', 'vg-partei', 'vg-gk', 'vg-angebot'].forEach(function (id) { var el = $(id); if (el && el.dataset.dirty) KEEP[id] = el.value; });
+    [].forEach.call(document.querySelectorAll('.es-check input'), function (i) { HAKEN[i.parentNode.textContent.trim()] = i.checked; });
+  }
+  function zurueck(box) {
+    var dd = box.querySelector('.es-vg-ann'); if (dd && OFFEN) dd.open = true;
+    Object.keys(KEEP).forEach(function (id) { var el = $(id); if (el) { el.value = KEEP[id]; el.dataset.dirty = '1'; } });
+    [].forEach.call(box.querySelectorAll('input[id^=vg-]'), function (i) { i.addEventListener('input', function () { i.dataset.dirty = '1'; }); });
+  }
+  function haken(box) {
+    [].forEach.call(box.querySelectorAll('.es-check input'), function (i) {
+      var k = i.parentNode.textContent.trim(); if (HAKEN[k]) i.checked = true;
+      i.addEventListener('change', function () { HAKEN[k] = i.checked; });
+    });
+  }
   function vgRender(S) {
+    merken();
     var box = $('es-vg');
     if (box) box.remove();
     var out = $('es-out');
     if (!out || !S) return;
-    var res = out.querySelector('.es-result');
     box = document.createElement('section');
     box.id = 'es-vg';
     box.className = 'es-vg';
     if (S.art === 'gt') {
-      box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + T('Für die Genugtuung gibt es keine Auswertung zur Erfolgschance vor Gericht. Die Vergleichsrechnung steht deshalb nur für Kündigungen zur Verfügung. Der PDF-Bericht unten enthält die Spanne und die ähnlichsten Urteile.') + '</p>';
+      box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + T('Für die Genugtuung gibt es keine Auswertung zur Erfolgschance vor Gericht. Die Vergleichsrechnung steht deshalb nur für Kündigungen zur Verfügung. Der PDF-Bericht enthält die Spanne und die ähnlichsten Urteile.') + '</p>';
     } else if (!S.lohn) {
-      box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + (schnell() ? T('Wähle oben «Detailliert», gib den <b>Monatslohn</b> ein und schätze neu. Dann rechnet der Schätzer aus, bis zu welchem Betrag ein Vergleich wirtschaftlich günstiger ist als ein Prozess.') : T('Gib oben den <b>Monatslohn</b> ein und schätze neu. Dann rechnet der Schätzer aus, bis zu welchem Betrag ein Vergleich wirtschaftlich günstiger ist als ein Prozess.')) + '</p>';
+      box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + (schnell() ? T('Wähle oben «Detailliert» und gib den <b>Monatslohn</b> ein. Dann rechnet der Schätzer aus, bis zu welchem Betrag ein Vergleich wirtschaftlich günstiger ist als ein Prozess.') : T('Gib oben den <b>Monatslohn</b> ein. Dann rechnet der Schätzer aus, bis zu welchem Betrag ein Vergleich wirtschaftlich günstiger ist als ein Prozess.')) + '</p>';
     } else {
       var d = vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null });
       box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3>' +
@@ -98,7 +123,8 @@
         '<div class="field"><label for="vg-angebot">' + T('Angebot oder Forderung prüfen (CHF)') + '</label><input id="vg-angebot" type="number" min="0" step="500" placeholder="' + T('freiwillig') + '"><small>' + T('z.B. die Forderung der Gegenseite') + '</small></div>' +
         '</div></details>';
     }
-    if (res && res.nextSibling) out.insertBefore(box, res.nextSibling); else out.appendChild(box);
+    setzeBox(box);
+    zurueck(box);
     if (S.art !== 'gt' && S.lohn) {
       var upd = function () { vgShow(S); };
       [].forEach.call(box.querySelectorAll('input'), function (i) { i.addEventListener('input', upd); });
@@ -123,9 +149,9 @@
 
   /* ---------- Vor der Kündigung: Risikoanalyse ---------- */
   function vorRender(S) {
+    merken();
     var box = $('es-vg'); if (box) box.remove();
     var out = $('es-out'); if (!out || !S) return;
-    var res = out.querySelector('.es-result');
     box = document.createElement('section'); box.id = 'es-vg'; box.className = 'es-vg es-vor';
     var h = '<h3>' + T('Soll gekündigt werden? Risikoanalyse') + '</h3>';
     if (S.art === 'gt') {
@@ -139,11 +165,12 @@
         '<div class="field"><label for="vg-gk">' + T('Gerichtskosten, falls verloren (CHF)') + '</label><input id="vg-gk" type="number" min="0" step="500" value="' + (vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) || { gk: 0 }).gk + '"></div></div></details>';
     }
     box.innerHTML = h;
-    if (res && res.nextSibling) out.insertBefore(box, res.nextSibling); else out.appendChild(box);
+    setzeBox(box);
+    zurueck(box);
     if (S.art !== 'gt') {
-      [].forEach.call(box.querySelectorAll('input'), function (i) { i.addEventListener('input', function () { vorShow(S); }); });
+      [].forEach.call(box.querySelectorAll('input[id^=vg-]'), function (i) { i.addEventListener('input', function () { vorShow(S); }); });
       vorShow(S);
-    }
+    } else chip(null);
   }
   function vorShow(S) {
     var el = $('es-vg-res'); if (!el) return;
@@ -155,8 +182,18 @@
     else h += '<p class="es-vg-note">' + (schnell() ? T('Mit «Detailliert» und dem Monatslohn siehst du das Kostenrisiko auch in Franken.') : T('Mit dem Monatslohn oben siehst du das Kostenrisiko auch in Franken.')) + '</p>';
     if ((S.fac || []).indexOf('schwanger') >= 0) h += '<p class="es-vg-urteil">' + T('<b>Achtung Sperrfrist:</b> Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung durch die Arbeitgeberin nichtig (Art. 336c OR).') + '</p>';
     h += '<p class="es-vg-txt"><b>' + T('Vor der Kündigung prüfen:') + '</b></p><ul class="es-check">' + tipps(S, true).map(function (t) { return '<li><label><input type="checkbox"> <span>' + esc(t) + '</span></label></li>'; }).join('') + '</ul>';
+    chip(A);
     h += '<p class="es-vg-note">' + (S.art === '337c' ? T('Die Einstufung beruht auf der geschätzten Entschädigung, gewichtet mit der Chance, dass ein Gericht nichts zuspricht, und dem Lohn für die Kündigungsfrist. Sie ist eine Orientierung, keine rechtliche Beurteilung.') : T('Die Einstufung beruht auf der geschätzten Entschädigung, gewichtet mit der Chance, dass ein Gericht nichts zuspricht. Sie ist eine Orientierung, keine rechtliche Beurteilung.')) + '</p>';
     el.innerHTML = h;
+    haken(el);
+  }
+  // Einstufung zusätzlich oben im Ergebnis und in der Kurzleiste zeigen
+  function chip(A) {
+    var c = $('es-chip'), b = $('es-bar-chip');
+    [c, b].forEach(function (x) {
+      if (!x) return;
+      if (A) { x.textContent = A.t; x.style.color = A.c; x.style.background = A.b; x.hidden = false; } else { x.hidden = true; x.textContent = ''; }
+    });
   }
 
   /* ---------- Formular Kurzbericht ---------- */
@@ -426,7 +463,8 @@
 
   window.esNach = function () {
     var S = window.ES_LAST;
-    if (modus() === 'vor') vorRender(S); else vgRender(S);
+    if (modus() === 'vor') vorRender(S); else { vgRender(S); chip(null); }
+    var tv = $('es-t-vg'); if (tv) tv.textContent = modus() === 'vor' ? T('Risikoanalyse') : T('Vergleich');
     if (window.esUmschalten) window.esUmschalten();
     var b = $('es-bericht');
     if (b) b.hidden = false;
