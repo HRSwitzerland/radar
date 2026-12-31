@@ -2518,7 +2518,13 @@
   "Vereitelung von Ansprüchen": "preventing claims",
   "Im ersten Dienstjahr beträgt die gesetzliche Kündigungsfrist 1 Monat (Art. 335c OR), in der Probezeit 7 Tage (Art. 335b OR).": "In the first year of service the statutory notice period is one month (Art. 335c CO), during the probation period 7 days (Art. 335b CO).",
   "Vom 2. bis zum 9. Dienstjahr beträgt die gesetzliche Kündigungsfrist 2 Monate (Art. 335c OR).": "From the 2nd to the 9th year of service the statutory notice period is two months (Art. 335c CO).",
-  "Ab dem 10. Dienstjahr beträgt die gesetzliche Kündigungsfrist 3 Monate (Art. 335c OR).": "From the 10th year of service the statutory notice period is three months (Art. 335c CO)."
+  "Ab dem 10. Dienstjahr beträgt die gesetzliche Kündigungsfrist 3 Monate (Art. 335c OR).": "From the 10th year of service the statutory notice period is three months (Art. 335c CO).",
+  "Kündigung in der Probezeit": "Notice during the probation period",
+  "In der Probezeit beträgt die Kündigungsfrist 7 Tage (Art. 335b OR).": "During the probation period the notice period is 7 days (Art. 335b CO).",
+  "7 Tage": "7 days",
+  "Probezeit:": "Probation period:",
+  "In der Probezeit können beide Seiten jederzeit mit einer Frist von 7 Tagen kündigen (Art. 335b OR), ohne besonderen Grund und ohne Sperrfristen. Missbräuchlich ist die Kündigung nur bei einem verpönten Grund, etwa wegen einer Schwangerschaft oder einer Gewerkschaftstätigkeit.": "During the probation period either side can give notice at any time with 7 days’ notice (Art. 335b CO), without a particular reason and without protection periods. The dismissal is only abusive if it rests on a prohibited reason, such as pregnancy or trade union activity.",
+  "in der Probezeit": "during probation"
  },
  "sub": {
   "Ereignis vom ": "Event of ",

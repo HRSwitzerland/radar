@@ -2517,7 +2517,13 @@
   "Vereitelung von Ansprüchen": "empêcher des prétentions",
   "Im ersten Dienstjahr beträgt die gesetzliche Kündigungsfrist 1 Monat (Art. 335c OR), in der Probezeit 7 Tage (Art. 335b OR).": "Durant la première année de service, le délai de congé légal est d’un mois (art. 335c CO), pendant le temps d’essai de 7 jours (art. 335b CO).",
   "Vom 2. bis zum 9. Dienstjahr beträgt die gesetzliche Kündigungsfrist 2 Monate (Art. 335c OR).": "De la 2e à la 9e année de service, le délai de congé légal est de deux mois (art. 335c CO).",
-  "Ab dem 10. Dienstjahr beträgt die gesetzliche Kündigungsfrist 3 Monate (Art. 335c OR).": "Dès la 10e année de service, le délai de congé légal est de trois mois (art. 335c CO)."
+  "Ab dem 10. Dienstjahr beträgt die gesetzliche Kündigungsfrist 3 Monate (Art. 335c OR).": "Dès la 10e année de service, le délai de congé légal est de trois mois (art. 335c CO).",
+  "Kündigung in der Probezeit": "Licenciement pendant le temps d’essai",
+  "In der Probezeit beträgt die Kündigungsfrist 7 Tage (Art. 335b OR).": "Pendant le temps d’essai, le délai de congé est de 7 jours (art. 335b CO).",
+  "7 Tage": "7 jours",
+  "Probezeit:": "Temps d’essai :",
+  "In der Probezeit können beide Seiten jederzeit mit einer Frist von 7 Tagen kündigen (Art. 335b OR), ohne besonderen Grund und ohne Sperrfristen. Missbräuchlich ist die Kündigung nur bei einem verpönten Grund, etwa wegen einer Schwangerschaft oder einer Gewerkschaftstätigkeit.": "Pendant le temps d’essai, chaque partie peut résilier à tout moment moyennant un délai de 7 jours (art. 335b CO), sans motif particulier et sans période de protection. Le licenciement n’est abusif que s’il repose sur un motif prohibé, par exemple une grossesse ou une activité syndicale.",
+  "in der Probezeit": "pendant le temps d’essai"
  },
  "sub": {
   "Ereignis vom ": "Événement du ",

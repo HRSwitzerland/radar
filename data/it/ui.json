@@ -2518,7 +2518,13 @@
   "Vereitelung von Ansprüchen": "impedire pretese",
   "Im ersten Dienstjahr beträgt die gesetzliche Kündigungsfrist 1 Monat (Art. 335c OR), in der Probezeit 7 Tage (Art. 335b OR).": "Nel primo anno di servizio il termine di disdetta legale è di un mese (art. 335c CO), durante il periodo di prova di 7 giorni (art. 335b CO).",
   "Vom 2. bis zum 9. Dienstjahr beträgt die gesetzliche Kündigungsfrist 2 Monate (Art. 335c OR).": "Dal 2° al 9° anno di servizio il termine di disdetta legale è di due mesi (art. 335c CO).",
-  "Ab dem 10. Dienstjahr beträgt die gesetzliche Kündigungsfrist 3 Monate (Art. 335c OR).": "Dal 10° anno di servizio il termine di disdetta legale è di tre mesi (art. 335c CO)."
+  "Ab dem 10. Dienstjahr beträgt die gesetzliche Kündigungsfrist 3 Monate (Art. 335c OR).": "Dal 10° anno di servizio il termine di disdetta legale è di tre mesi (art. 335c CO).",
+  "Kündigung in der Probezeit": "Disdetta durante il periodo di prova",
+  "In der Probezeit beträgt die Kündigungsfrist 7 Tage (Art. 335b OR).": "Durante il periodo di prova il termine di disdetta è di 7 giorni (art. 335b CO).",
+  "7 Tage": "7 giorni",
+  "Probezeit:": "Periodo di prova:",
+  "In der Probezeit können beide Seiten jederzeit mit einer Frist von 7 Tagen kündigen (Art. 335b OR), ohne besonderen Grund und ohne Sperrfristen. Missbräuchlich ist die Kündigung nur bei einem verpönten Grund, etwa wegen einer Schwangerschaft oder einer Gewerkschaftstätigkeit.": "Durante il periodo di prova entrambe le parti possono disdire in ogni momento con un termine di 7 giorni (art. 335b CO), senza un motivo particolare e senza periodi di protezione. La disdetta è abusiva solo se poggia su un motivo vietato, ad esempio una gravidanza o un’attività sindacale.",
+  "in der Probezeit": "durante il periodo di prova"
  },
  "sub": {
   "Ereignis vom ": "Evento del ",

@@ -48,6 +48,8 @@
     return { p: P_STUFE[st], nichts: 0, stufe: st, quelle: '' };
   }
   // Rechtliche Einstufung: 0 gering, 1 mittel, 2 hoch
+  function djVertrauen(S) { return !!(S && S.fk && ['dieb', 'konk', 'sex'].indexOf(S.fk.c) >= 0); }
+  function djSchwelle(S) { return djVertrauen(S) ? 15 : 5; }
   var W_FAK = { rache: 2, gewerkschaft: 2, schwanger: 2, eigenschaft: 2, dienst: 2, vereitelung: 1, krankheit: 1, verdacht: 1, anhoerung: 1 };
   function stufe(S, vor) {
     if (!S || S.art === 'gt') return null;
@@ -57,18 +59,21 @@
     // Bei fristloser Kündigung sind Verwarnung und Zeitpunkt über die eigenen Fragen erfasst, «ohne Anhörung oder Verwarnung» zählt dort nicht zusätzlich.
     // Die Sperrfristen bei Krankheit (Art. 336c OR) gelten für die fristlose Kündigung nicht; die übrigen Umstände betreffen nur die ordentliche Kündigung.
     if (S.art === '337c') fac = fac.filter(function (k) { return ['anhoerung', 'krankheit', 'schwanger', 'gewerkschaft', 'eigenschaft', 'dienst', 'vereitelung'].indexOf(k) < 0; });
+    // In der Probezeit gibt es keine Sperrfristen, und eine Kündigung wegen Krankheit ist grundsätzlich zulässig
+    if (S.pz) fac = fac.filter(function (k) { return k !== 'krankheit'; });
     if (S.art === '337c' && S.fk) {
       // Fristlos: zu spät, ohne Verwarnung oder nur Verdacht = hoch; schwere Verfehlung oder Wiederholung trotz Verwarnung,
-      // rasch umgesetzt = gering, bei einer einzelnen Verfehlung ab 5 Dienstjahren mittel, ab 15 hoch (vgl. BGer 4A_444/2026)
+      // rasch umgesetzt = gering, bei einer einzelnen Verfehlung ab 5 Dienstjahren mittel, ab 15 hoch (vgl. BGer 4A_444/2026).
+      // Bei Diebstahl, Treuebruch und sexueller Belästigung wiegt die Dienstzeit wenig: erst ab 15 Dienstjahren mittel.
       if (S.fk.z === 'nein' || S.fk.g === 'ohne' || S.fk.g === 'verdacht') st = 2;
-      else if (S.fk.g === 'schwer' && S.dj !== null) st = S.dj >= 15 ? 2 : (S.dj >= 5 ? 1 : 0);
+      else if (S.fk.g === 'schwer' && S.dj !== null) st = djVertrauen(S) ? (S.dj >= 15 ? 1 : 0) : (S.dj >= 15 ? 2 : (S.dj >= 5 ? 1 : 0));
       // Grenzfall (einmalig, eher leicht, ohne Verwarnung): mittel, nach zehn Dienstjahren hoch
       // Grenzfall trotz Verwarnung (Leistung, Krankschreibung): nur ausnahmsweise ein wichtiger Grund (vgl. BGer 4C.249/2003)
       else if (S.fk.g === 'mittel' || S.fk.g === 'lverw') st = S.dj !== null && S.dj >= 10 ? 2 : 1;
       if (st > 0) n = 1;
     } else if (S.art === '337c') { st = 2; n = 1; }
     else if (S.art === 'glg') { st = 2; n = 1; } // Art. 6 GlG: Glaubhaftmachen genügt
-    else if (S.keine) { if ((S.grund === 'wirt' && S.nb === 'ja') || (S.grund === 'pers' && S.dk === 'nein')) { st = 1; n = 1; } }
+    else if (S.keine && !S.pz) { if ((S.grund === 'wirt' && S.nb === 'ja') || (S.grund === 'pers' && S.dk === 'nein')) { st = 1; n = 1; } }
     fac.forEach(function (k) { if (W_FAK[k] !== undefined) { st = Math.max(st, W_FAK[k]); n++; } });
     var alt = S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10;
     if (alt && fac.indexOf('anhoerung') >= 0) st = 2;
@@ -227,8 +232,8 @@
     if (V) h += '<div class="es-vg-kpis"><div><span>' + T('Falls angefochten und verloren: Kosten total') + '</span><b>' + chfR(V.verl.lo, V.verl.hi) + '</b></div>' +
       '<div><span>' + T('Geschätztes Verlustrisiko') + '</span><b>' + T('rund {0} %', Math.round(V.p * 100)) + '</b></div></div>';
     else h += '<p class="es-vg-note">' + T('Mit dem Monatslohn aus Schritt 1 siehst du das Kostenrisiko auch in Franken.') + '</p>';
-    if ((S.fac || []).indexOf('schwanger') >= 0 && S.art !== '337c') { el.innerHTML = '<p class="es-vg-urteil">' + T('<b>Kein Prozessrisiko, sondern ein Lohnrisiko:</b> Eine nichtige Kündigung muss nicht angefochten werden. Sie beendet das Arbeitsverhältnis nicht, der Lohn ist weiter geschuldet, bis gültig gekündigt wird.') + '</p>'; chip(A); return; }
-    if ((S.fac || []).indexOf('schwanger') >= 0) h += '<p class="es-vg-urteil">' + T('<b>Achtung Sperrfrist:</b> Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung durch die Arbeitgeberin nichtig (Art. 336c OR).') + '</p>';
+    if ((S.fac || []).indexOf('schwanger') >= 0 && S.art !== '337c' && !S.pz) { el.innerHTML = '<p class="es-vg-urteil">' + T('<b>Kein Prozessrisiko, sondern ein Lohnrisiko:</b> Eine nichtige Kündigung muss nicht angefochten werden. Sie beendet das Arbeitsverhältnis nicht, der Lohn ist weiter geschuldet, bis gültig gekündigt wird.') + '</p>'; chip(A); return; }
+    if ((S.fac || []).indexOf('schwanger') >= 0 && !S.pz) h += '<p class="es-vg-urteil">' + T('<b>Achtung Sperrfrist:</b> Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung durch die Arbeitgeberin nichtig (Art. 336c OR).') + '</p>';
     chip(A);
     h += '<p class="es-vg-note">' + T('Die Einstufung beruht auf einer rechtlichen Beurteilung deiner Angaben, etwa Grund, Belege, Zeitpunkt, Alter und Dienstjahre, nicht auf der Quote in veröffentlichten Urteilen: Vor Gericht kommen vor allem Grenzfälle. Sie ist eine Orientierung und ersetzt keine Beratung im Einzelfall.') + '</p>';
     el.innerHTML = h;
@@ -298,18 +303,21 @@
     var alt = !gt && S.art !== '337c' && S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10;
     var abg = !gt && S.al !== null && S.dj !== null && S.al >= 50 && S.dj >= 20;
     var sperr = S.dj === null ? 90 : (S.dj < 1 ? 30 : (S.dj < 5 ? 90 : 180));
+    var pz = !!S.pz;
     if (vor) {
-      if (has('schwanger')) add('Nicht während der Sperrfrist kündigen', T('Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung nichtig (Art. 336c OR). Warte das Ende der Sperrfrist ab.'));
-      if (has('dienst') && S.art !== '337c') add('Dienstpflicht ist kein Kündigungsgrund', T('Militär-, Zivil- oder Schutzdienst und andere gesetzliche Pflichten dürfen kein Kündigungsgrund sein (Art. 336 Abs. 1 lit. e OR). Während des Dienstes, bei mehr als elf Diensttagen auch vier Wochen davor und danach, ist eine Kündigung zudem nichtig (Art. 336c OR).'));
-      if (has('krankheit') && S.art !== '337c') add('Sperrfrist bei Krankheit beachten', T('Nach der Probezeit gilt: ist die Person krank oder verunfallt, ist eine Kündigung während {0} Tagen nichtig (Art. 336c OR). Kündige erst danach und halte den Zeitpunkt fest.', sperr));
+      if (pz) add('Probezeit nutzen', T('In der Probezeit gilt eine Kündigungsfrist von 7 Tagen (Art. 335b OR), und es gibt keine Sperrfristen bei Krankheit, Schwangerschaft oder Dienst. Die Kündigung muss vor dem Ende der Probezeit zugehen. Missbräuchlich oder diskriminierend darf sie auch in der Probezeit nicht sein.'));
+      if (has('schwanger') && !pz) add('Nicht während der Sperrfrist kündigen', T('Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung nichtig (Art. 336c OR). Warte das Ende der Sperrfrist ab.'));
+      if (has('dienst') && S.art !== '337c' && pz) add('Dienstpflicht ist kein Kündigungsgrund', T('Militär-, Zivil- oder Schutzdienst und andere gesetzliche Pflichten dürfen kein Kündigungsgrund sein (Art. 336 Abs. 1 lit. e OR).'));
+      if (has('dienst') && S.art !== '337c' && !pz) add('Dienstpflicht ist kein Kündigungsgrund', T('Militär-, Zivil- oder Schutzdienst und andere gesetzliche Pflichten dürfen kein Kündigungsgrund sein (Art. 336 Abs. 1 lit. e OR). Während des Dienstes, bei mehr als elf Diensttagen auch vier Wochen davor und danach, ist eine Kündigung zudem nichtig (Art. 336c OR).'));
+      if (has('krankheit') && S.art !== '337c' && !pz) add('Sperrfrist bei Krankheit beachten', T('Nach der Probezeit gilt: ist die Person krank oder verunfallt, ist eine Kündigung während {0} Tagen nichtig (Art. 336c OR). Kündige erst danach und halte den Zeitpunkt fest.', sperr));
       if (gt || has('persoenlichkeit')) add('Konflikt abklären, Person schützen', T('Mobbing- oder Belästigungsvorwürfe untersuchen, etwa durch eine externe Stelle, und Schutzmassnahmen treffen (Art. 328 OR). Eine Kündigung ersetzt diese Pflicht nicht.'));
       if (S.keine && S.grund === 'wirt' && S.nb === 'ja') add('Wahren Grund benennen', T('Wird die Stelle neu besetzt, trägt der wirtschaftliche Grund nicht. Benenne und dokumentiere den wahren Grund, etwa Leistung oder Verhalten. Soll der wirtschaftliche Grund gelten, warte mindestens sechs Monate, bis du die Stelle neu ausschreibst.'));
       if (S.keine && S.grund === 'wirt' && S.nb !== 'ja') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung. Schreibe die Stelle mindestens sechs Monate lang nicht neu aus, sonst wirkt der Grund vorgeschoben.'));
-      if (S.keine && S.grund === 'pers' && S.dk === 'nein') add('Eskalation nachholen', T('Bevor du kündigst: Mängel besprechen, schriftlich verwarnen und eine Frist zur Verbesserung setzen. So wird aus einem Risikofall meist ein sauberer Fall.'));
+      if (S.keine && S.grund === 'pers' && S.dk === 'nein' && !pz) add('Eskalation nachholen', T('Bevor du kündigst: Mängel besprechen, schriftlich verwarnen und eine Frist zur Verbesserung setzen. So wird aus einem Risikofall meist ein sauberer Fall.'));
       if (S.art === '337c' && S.fk && S.fk.z === 'nein') add('Rasch handeln oder ordentlich kündigen', T('Fristlos kündigen kannst du nur innert zwei bis drei Arbeitstagen, nachdem der Grund bekannt ist. Ist diese Frist vorbei, kündige ordentlich und stelle die Person allenfalls frei.'));
       if (S.art === '337c' && S.fk && S.fk.g === 'lverw') add('Ordentliche Kündigung prüfen', T('In dieser Konstellation rechtfertigt auch eine Verwarnung die fristlose Kündigung nur ausnahmsweise. Sicherer ist eine ordentliche Kündigung, allenfalls mit Freistellung.'));
       if (S.art === '337c' && S.fk && S.fk.g === 'mittel') add('Verwarnung statt fristloser Kündigung prüfen', T('Bei einem einmaligen, eher leichten Vorfall ist eine fristlose Kündigung ein Grenzfall. Sicherer ist eine schriftliche Verwarnung mit Androhung der fristlosen Kündigung im Wiederholungsfall oder eine ordentliche Kündigung mit Freistellung.'));
-      if (S.art === '337c' && S.fk && S.fk.g === 'schwer' && S.dj !== null && S.dj >= 5) add('Dienstzeit mitbedenken', T('Je länger jemand angestellt ist, desto höher ist die Hürde für eine fristlose Kündigung wegen eines einmaligen Vorfalls. Nach über neun Dienstjahren reichte etwa ein Handywurf in Richtung des Vorgesetzten nicht (BGer 4A_444/2026). Prüfe, ob eine ordentliche Kündigung mit Freistellung genügt.'));
+      if (S.art === '337c' && S.fk && S.fk.g === 'schwer' && S.dj !== null && S.dj >= djSchwelle(S)) add('Dienstzeit mitbedenken', T('Je länger jemand angestellt ist, desto höher ist die Hürde für eine fristlose Kündigung wegen eines einmaligen Vorfalls. Nach über neun Dienstjahren reichte etwa ein Handywurf in Richtung des Vorgesetzten nicht (BGer 4A_444/2026). Prüfe, ob eine ordentliche Kündigung mit Freistellung genügt.'));
       if (S.art === '337c') add('Fristlos nur im Ausnahmefall', T('Nur bei schwerer Verfehlung oder wiederholtem Fehlverhalten trotz Verwarnung, und innert zwei bis drei Arbeitstagen nach Kenntnis.'));
       if (S.art === '337c') add('Lieber ordentlich kündigen und freistellen', T('Reicht der Grund für eine fristlose Kündigung nicht klar aus, kündige ordentlich und stelle die Person frei: Das kostet meist weniger. Ist das Fehlverhalten noch nicht schwer genug für eine Kündigung, sprich zuerst eine schriftliche Verwarnung aus.'));
       if (alt) add('Alternativen im Unternehmen prüfen', T('Bei älteren Mitarbeitenden mit langer Dienstzeit frühzeitig informieren, anhören und mildere Lösungen prüfen und festhalten, etwa eine andere Stelle, ein tieferes Pensum, Weiterbildung oder eine Frühpensionierung.'));
@@ -322,19 +330,20 @@
       if (S.art === 'glg') add('Schutz nach einer Beschwerde beachten', T('Hat sich die Person über eine Diskriminierung oder Belästigung beschwert oder ein Verfahren eingeleitet, ist eine Kündigung ohne begründeten Anlass anfechtbar, während des Verfahrens und sechs Monate danach. Das Gericht kann die Wiedereinstellung anordnen (Art. 10 GlG).'));
       if (S.art === 'glg' || has('schwanger')) add('Geschlechtsneutral begründen', T('Kein Bezug zu Geschlecht, Schwangerschaft oder Familie. Macht die Person eine Diskriminierung glaubhaft, musst du den sachlichen Grund beweisen (Art. 6 GlG).'));
       if (!gt) add('Grund sauber dokumentieren', T('Kündigungsgrund sachlich festhalten: Gespräche, Zielvereinbarungen und Vorfälle mit Datum. Auf Verlangen musst du die Kündigung schriftlich begründen (Art. 335 Abs. 2 OR).'));
-      if (!gt && S.art !== '337c' && !(S.keine && S.grund === 'wirt') && !(S.keine && S.dk)) add('Vorher verwarnen', T('Bei Leistungs- oder Verhaltensmängeln zuerst schriftlich verwarnen und eine Frist zur Verbesserung setzen. So ist der Grund belegt und die Kündigung nachvollziehbar.'));
+      if (!gt && !pz && S.art !== '337c' && !(S.keine && S.grund === 'wirt') && !(S.keine && S.dk)) add('Vorher verwarnen', T('Bei Leistungs- oder Verhaltensmängeln zuerst schriftlich verwarnen und eine Frist zur Verbesserung setzen. So ist der Grund belegt und die Kündigung nachvollziehbar.'));
       if (!gt && (has('anhoerung') || alt)) add('Anhören statt überrumpeln', T('Gib der Person Gelegenheit, Stellung zu nehmen, bevor du entscheidest. Eine brüske Kündigung ohne Anhörung kann missbräuchlich sein.'));
       if (S.mv && S.mv.b) add('Fehlverhalten festhalten', T('Ein Mitverschulden der Person senkt die Entschädigung, aber nur, wenn es belegt ist. Halte Vorfälle schriftlich fest.'));
       var A = !gt ? ampel(S, S.lohn ? vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) : null, true) : null;
       if (A && A.st === 2 && !has('schwanger') && !S.null0) add('Einvernehmliche Lösung prüfen', T('Bei hohem Risiko ist eine Aufhebungsvereinbarung mit Abgangszahlung oft günstiger als ein Rechtsstreit. Die geschätzte Spanne hilft als Verhandlungsbasis.'));
       if (!gt) add('Respektvoll kündigen', T('Kündigungsgespräch vorbereiten und unter vier Augen sachlich führen. Freistellung, ein faires Zeugnis und Unterstützung bei der Stellensuche entschärfen Konflikte.'));
     } else {
-      if (has('schwanger')) add('Gültigkeit der Kündigung prüfen', T('Wurde während der Schwangerschaft gekündigt, ist die Kündigung nichtig (Art. 336c OR). Kläre das sofort und sprich sie allenfalls nach der Sperrfrist neu aus.'));
-      if (has('krankheit') && S.art !== '337c') add('Sperrfrist prüfen', T('War die Person beim Aussprechen der Kündigung krank oder verunfallt und lief die Sperrfrist von {0} Tagen noch, ist die Kündigung nichtig (Art. 336c OR) und muss danach neu ausgesprochen werden. Wird sie erst während der Kündigungsfrist krank, verlängert sich die Frist um die Dauer der Arbeitsunfähigkeit, höchstens um die Sperrfrist.', sperr));
-      if (has('dienst') && S.art !== '337c') add('Gültigkeit der Kündigung prüfen', T('Wurde während des Dienstes gekündigt, bei mehr als elf Diensttagen auch in den vier Wochen davor oder danach, ist die Kündigung nichtig (Art. 336c OR).'));
+      if (pz) add('Probezeit prüfen', T('Ging die Kündigung vor dem Ende der Probezeit zu, gilt die Frist von 7 Tagen, und Sperrfristen gelten nicht (Art. 335b und 336c OR). Hat die Person wegen Krankheit, Unfall oder Dienst gefehlt, verlängert sich die Probezeit entsprechend.'));
+      if (has('schwanger') && !pz) add('Gültigkeit der Kündigung prüfen', T('Wurde während der Schwangerschaft gekündigt, ist die Kündigung nichtig (Art. 336c OR). Kläre das sofort und sprich sie allenfalls nach der Sperrfrist neu aus.'));
+      if (has('krankheit') && S.art !== '337c' && !pz) add('Sperrfrist prüfen', T('War die Person beim Aussprechen der Kündigung krank oder verunfallt und lief die Sperrfrist von {0} Tagen noch, ist die Kündigung nichtig (Art. 336c OR) und muss danach neu ausgesprochen werden. Wird sie erst während der Kündigungsfrist krank, verlängert sich die Frist um die Dauer der Arbeitsunfähigkeit, höchstens um die Sperrfrist.', sperr));
+      if (has('dienst') && S.art !== '337c' && !pz) add('Gültigkeit der Kündigung prüfen', T('Wurde während des Dienstes gekündigt, bei mehr als elf Diensttagen auch in den vier Wochen davor oder danach, ist die Kündigung nichtig (Art. 336c OR).'));
       if (S.art === 'glg') add('Kündigungsschutz nach Art. 10 GlG prüfen', T('Folgte die Kündigung auf eine Beschwerde oder ein Verfahren wegen Diskriminierung oder Belästigung, ist sie ohne begründeten Anlass anfechtbar, während des Verfahrens und sechs Monate danach. Das Gericht kann die Wiedereinstellung anordnen (Art. 10 GlG).'));
       if (S.art === '337c' && S.fk && S.fk.g === 'mittel') add('Grenzfall: Vergleich prüfen', T('Bei einem einmaligen, eher leichten Vorfall halten Gerichte eine fristlose Kündigung oft nicht für gerechtfertigt. Rechne mit Lohn bis Ende der ordentlichen Frist und einer Entschädigung, und prüfe einen Vergleich.'));
-      if (S.art === '337c' && S.fk && S.fk.g === 'schwer' && S.dj !== null && S.dj >= 5) add('Dienstzeit mitbedenken', T('Nach langer Dienstzeit beurteilen Gerichte eine fristlose Kündigung wegen eines einmaligen Vorfalls streng. Nach über neun Dienstjahren reichte etwa ein Handywurf in Richtung des Vorgesetzten nicht (BGer 4A_444/2026). Rechne mit Lohn bis Ende der ordentlichen Frist und einer Entschädigung, und prüfe einen Vergleich.'));
+      if (S.art === '337c' && S.fk && S.fk.g === 'schwer' && S.dj !== null && S.dj >= djSchwelle(S)) add('Dienstzeit mitbedenken', T('Nach langer Dienstzeit beurteilen Gerichte eine fristlose Kündigung wegen eines einmaligen Vorfalls streng. Nach über neun Dienstjahren reichte etwa ein Handywurf in Richtung des Vorgesetzten nicht (BGer 4A_444/2026). Rechne mit Lohn bis Ende der ordentlichen Frist und einer Entschädigung, und prüfe einen Vergleich.'));
       if (S.art === '337c') add('Rechtfertigung kritisch prüfen', T('Ist der wichtige Grund nicht klar belegt, schuldet die Arbeitgeberin den Lohn bis zum Ende der ordentlichen Kündigungsfrist und allenfalls eine Entschädigung. Ein frühes Angebot kann einen Prozess vermeiden.'));
       if (gt || has('persoenlichkeit')) add('Konflikt abklären, Person schützen', T('Mobbing- oder Belästigungsvorwürfe untersuchen, etwa durch eine externe Stelle, und Schutzmassnahmen treffen (Art. 328 OR). Eine Kündigung ersetzt diese Pflicht nicht.'));
       if (S.keine && S.grund === 'wirt' && S.nb === 'ja') add('Wahren Grund benennen', T('Wird die Stelle neu besetzt, trägt der wirtschaftliche Grund nicht. Benenne und dokumentiere den wahren Grund, etwa Leistung oder Verhalten. Soll der wirtschaftliche Grund gelten, warte mindestens sechs Monate, bis du die Stelle neu ausschreibst.'));
@@ -375,6 +384,7 @@
   // Gesetzestexte (Fedlex, OR Stand 1.10.2026, GlG Stand 1.7.2020); Auslassungen mit […]
   var GESETZ = {
     'OR 335': ['Art. 335 OR', '1 Ein unbefristetes Arbeitsverhältnis kann von jeder Vertragspartei gekündigt werden.\n2 Der Kündigende muss die Kündigung schriftlich begründen, wenn die andere Partei dies verlangt.'],
+    'OR 335b': ['Art. 335b Abs. 1 und 3 OR', '1 Das Arbeitsverhältnis kann während der Probezeit jederzeit mit einer Kündigungsfrist von sieben Tagen gekündigt werden; als Probezeit gilt der erste Monat eines Arbeitsverhältnisses.\n3 Bei einer effektiven Verkürzung der Probezeit infolge Krankheit, Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht erfolgt eine entsprechende Verlängerung der Probezeit.'],
     'OR 335c': ['Art. 335c Abs. 1 OR', '1 Das Arbeitsverhältnis kann im ersten Dienstjahr mit einer Kündigungsfrist von einem Monat, im zweiten bis und mit dem neunten Dienstjahr mit einer Frist von zwei Monaten und nachher mit einer Frist von drei Monaten je auf das Ende eines Monats gekündigt werden.'],
     'OR 336': ['Art. 336 Abs. 1 und 2 OR', '1 Die Kündigung eines Arbeitsverhältnisses ist missbräuchlich, wenn eine Partei sie ausspricht: a. wegen einer Eigenschaft, die der anderen Partei kraft ihrer Persönlichkeit zusteht, es sei denn, diese Eigenschaft stehe in einem Zusammenhang mit dem Arbeitsverhältnis oder beeinträchtige wesentlich die Zusammenarbeit im Betrieb; b. weil die andere Partei ein verfassungsmässiges Recht ausübt, es sei denn, die Rechtsausübung verletze eine Pflicht aus dem Arbeitsverhältnis oder beeinträchtige wesentlich die Zusammenarbeit im Betrieb; c. ausschliesslich um die Entstehung von Ansprüchen der anderen Partei aus dem Arbeitsverhältnis zu vereiteln; d. weil die andere Partei nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht; e. weil die andere Partei schweizerischen obligatorischen Militär- oder Schutzdienst oder schweizerischen Zivildienst leistet oder eine nicht freiwillig übernommene gesetzliche Pflicht erfüllt.\n2 Die Kündigung des Arbeitsverhältnisses durch den Arbeitgeber ist im Weiteren missbräuchlich, wenn sie ausgesprochen wird: a. weil der Arbeitnehmer einem Arbeitnehmerverband angehört oder nicht angehört oder weil er eine gewerkschaftliche Tätigkeit rechtmässig ausübt; b. während der Arbeitnehmer gewählter Arbeitnehmervertreter in einer betrieblichen oder in einer dem Unternehmen angeschlossenen Einrichtung ist, und der Arbeitgeber nicht beweisen kann, dass er einen begründeten Anlass zur Kündigung hatte; c. im Rahmen einer Massenentlassung, ohne dass die Arbeitnehmervertretung oder, falls es keine solche gibt, die Arbeitnehmer, konsultiert worden sind (Art. 335f).'],
     'OR 336a': ['Art. 336a OR', '1 Die Partei, die das Arbeitsverhältnis missbräuchlich kündigt, hat der anderen Partei eine Entschädigung auszurichten.\n2 Die Entschädigung wird vom Richter unter Würdigung aller Umstände festgesetzt, darf aber den Betrag nicht übersteigen, der dem Lohn des Arbeitnehmers für sechs Monate entspricht. Schadenersatzansprüche aus einem anderen Rechtstitel sind vorbehalten.\n3 Ist die Kündigung nach Artikel 336 Absatz 2 Buchstabe c missbräuchlich, so darf die Entschädigung nicht mehr als den Lohn des Arbeitnehmers für zwei Monate betragen.'],
@@ -397,7 +407,8 @@
     else if (S.art === '337c') k = ['OR 337', 'OR 337c', 'OR 335c'];
     else if (S.art === 'glg') k = ['GlG 3', 'GlG 5', 'OR 336b'];
     else k = ['OR 328', 'OR 49'];
-    if (S.art !== 'gt' && S.art !== '337c' && (vor || ['krankheit', 'schwanger', 'dienst'].some(function (x) { return (S.fac || []).indexOf(x) >= 0; }))) k.push('OR 336c');
+    if (S.pz && S.art !== 'gt') k.push('OR 335b');
+    if (S.art !== 'gt' && S.art !== '337c' && !S.pz && (vor || ['krankheit', 'schwanger', 'dienst'].some(function (x) { return (S.fac || []).indexOf(x) >= 0; }))) k.push('OR 336c');
     if (vor && S.art !== 'gt') k.unshift('OR 335');
     if (S.gt && S.art !== 'gt') k.push('OR 328', 'OR 49');
     if (S.al !== null && S.dj !== null && S.al >= 50 && S.dj >= 20) k.push('OR 339b', 'OR 339c');
@@ -463,7 +474,7 @@
     function lr(arr, k, v) { if (v) arr.push([k, v]); }
     lr(links, T('Person'), M.name); lr(links, T('Funktion'), M.fkt); lr(links, T('Arbeitgeber'), M.firma);
     if (!gt) {
-      lr(links, T('Alter'), S.al !== null ? T('{0} Jahre', S.al) : ''); lr(links, T('Dienstjahre'), S.dj !== null ? fm(S.dj) : '');
+      lr(links, T('Alter'), S.al !== null ? T('{0} Jahre', S.al) : ''); lr(links, T('Dienstjahre'), S.dj !== null ? fm(S.dj) : ''); if (S.pz) lr(links, T('Probezeit'), T('ja, Kündigung in der Probezeit'));
       lr(links, T('Monatslohn brutto'), S.lohn ? chf(S.lohn) + (S.fak13 > 1 ? ' (13×)' : '') : '');
       lr(rechts, vor ? T('Geplante Kündigung') : T('Kündigung vom'), iso2ch(M.datum));
       lr(rechts, T('Art'), S.keine ? (S.grund === 'wirt' ? T('Ordentliche Kündigung aus wirtschaftlichen Gründen') : (S.grund === 'pers' ? T('Ordentliche Kündigung aus persönlichen Gründen') : T('Ordentliche Kündigung ohne besonderen Grund'))) : (ARTK[S.art] || ''));
@@ -510,7 +521,7 @@
       var rgK = function (a, b) { return (a === b ? fm(a) : fm(a) + '–' + fm(b)) + ' ' + ml(b); };
       var cfK = function (a, b) { return mK ? (a === b ? chf(a * mK) : chf(a * mK) + ' – ' + chf(b * mK)) : ''; };
       var bK = [[{ text: T('So setzen sich die Kosten zusammen, falls die fristlose Kündigung nicht hält'), style: 'small', bold: true, colSpan: 3 }, '', ''],
-        [{ text: [{ text: T('Lohn bis zum Ende der ordentlichen Kündigungsfrist'), bold: true }, ' ' + T('(Art. 337c Abs. 1 OR), abzüglich dessen, was die Person in dieser Zeit anderswo verdient')], style: 'small' }, { text: rgK(frK, frK), style: 'small', bold: true }, { text: cfK(frK, frK), style: 'small' }],
+        [{ text: [{ text: T('Lohn bis zum Ende der ordentlichen Kündigungsfrist'), bold: true }, ' ' + T('(Art. 337c Abs. 1 OR), abzüglich dessen, was die Person in dieser Zeit anderswo verdient')], style: 'small' }, { text: S.pz ? T('7 Tage') : rgK(frK, frK), style: 'small', bold: true }, { text: cfK(frK, frK), style: 'small' }],
         [{ text: [{ text: T('Zusätzlich eine Entschädigung'), bold: true }, ' ' + T('(Art. 337c Abs. 3 OR), höchstens 6 Monatslöhne')], style: 'small' }, { text: rgK(S.lo, S.hi), style: 'small', bold: true }, { text: cfK(S.lo, S.hi), style: 'small' }]];
       if (V) bK.push([{ text: [{ text: T('Anwalts- und Gerichtskosten'), bold: true }, ' ' + T('(Annahmen)')], style: 'small' }, { text: '', style: 'small' }, { text: chf(V.anwalt + V.partei + V.gk), style: 'small' }]);
       bK.push([{ text: T('Zusammen'), style: 'small', bold: true }, { text: rgK(frK + S.lo, frK + S.hi), style: 'small', bold: true }, { text: V ? chf(V.verl.lo) + ' – ' + chf(V.verl.hi) : '', style: 'small', bold: true }]);
@@ -534,7 +545,7 @@
           kpi(T('Erwartete Kosten eines Prozesses'), chf5(V.oben), T('gewichtet mit dem geschätzten Verlustrisiko')),
           kpi(T('Falls der Prozess verloren geht'), chfR(V.verl.lo, V.verl.hi), T('inkl. Anwalts- und Gerichtskosten'), C.sun)));
         var ann = [];
-        if (S.art === '337c') ann.push(V.frist === 1 ? T('Lohn für 1 Monat Kündigungsfrist {0}', chf(V.rest)) : T('Lohn für {0} Monate Kündigungsfrist {1}', fm(V.frist), chf(V.rest)));
+        if (S.art === '337c') ann.push(S.pz ? T('Lohn für 7 Tage Kündigungsfrist {0}', chf(V.rest)) : V.frist === 1 ? T('Lohn für 1 Monat Kündigungsfrist {0}', chf(V.rest)) : T('Lohn für {0} Monate Kündigungsfrist {1}', fm(V.frist), chf(V.rest)));
         ann.push(T('Gerichtskosten {0}', V.gk ? chf(V.gk) : T('keine (bis CHF 30’000)')));
         ann.push(T('Parteientschädigung {0}', chf(V.partei)));
         ann.push(T('eigene Anwaltskosten {0}', chf(V.anwalt)));

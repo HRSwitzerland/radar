@@ -1236,6 +1236,8 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 .es-chk { display: flex; gap: 8px; align-items: flex-start; font-size: .93rem; line-height: 1.35; cursor: pointer; }
 .es-chk input { margin-top: 3px; }
 .es-13 { margin-top: 8px; font-weight: 400 !important; font-size: .88rem !important; }
+.es-pz { margin-top: 8px; font-weight: 400 !important; font-size: .88rem !important; }
+.es-kfr-f.es-pz-aus { display: none; }
 .es-big { font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; margin: 0; color: var(--catc); line-height: 1.1; }
 .es-big span { font-size: 1.1rem; color: var(--ink); font-weight: 700; }
 .es-med { margin: 8px 0 14px; }
