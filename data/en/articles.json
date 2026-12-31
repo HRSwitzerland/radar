@@ -5658,6 +5658,37 @@
     }
    ],
    "_src": "1b5011a5bab5"
+  },
+  "svger-bs-zv-2026-4-krankentaggeld-unfall-austritt-deckungsluecke": {
+   "title": "Sickness benefit after an accident: no cover if the illness only counts after leaving (Basel social insurance court ZV.2026.4)",
+   "seo_title": "Sickness benefit after accident and exit: BS court ZV.2026.4",
+   "teaser": "A temporary worker had an accident three days before her assignment ended. When Suva decided months later that her symptoms were no longer caused by the accident, the employer's daily sickness benefit cover had long expired. The Social Insurance Court of Basel-Stadt shows how a gap can open up between accident and sickness benefits.",
+   "summary": "In judgment ZV.2026.4 of 16 September 2026, the Social Insurance Court of Basel-Stadt dismissed a claim by a former temporary worker against her employer's collective daily sickness benefit insurance. She had an accident on 1 June 2025 and her assignment ended on 4 June 2025; Suva paid daily accident benefits but retroactively classified the symptoms as unrelated to the accident from 24 August 2025. According to the court, what matters for the sickness claim is the point from which an illness causes the incapacity for work, and that point fell after the cover had ended. The judgment could be appealed to the Federal Supreme Court; the publication does not say whether this happened.",
+   "sections": [
+    {
+     "h": "The case: an accident shortly before the assignment ended",
+     "p": "The woman had worked for barely a month as a temporary pharma employee and was insured through her employer under a collective daily sickness benefit policy governed by the Insurance Contract Act (VVG). On 1 June 2025 she fell off her mountain bike and injured a nerve in her arm; the assignment contract had already been terminated with ordinary notice for 4 June 2025. Suva recognised the accident and paid daily benefits from 4 June 2025. In February 2026 it closed the case: the remaining symptoms were no longer caused by the accident from 24 August 2025 at the latest, twelve weeks after the accident. The objection against this decision was still pending when the judgment was issued. The employer then reported an incapacity for work due to illness, which the sickness benefit insurer rejected."
+    },
+    {
+     "h": "What the court decided",
+     "p": "In collective daily sickness benefit insurance, the insured event is incapacity for work due to illness, and under the policy terms the cover ended with the employment relationship. As long as an incapacity for work is caused by an accident, the sickness event cannot occur, because the two insurances do not pay in parallel for the same incapacity; the court relies on Federal Supreme Court judgment FSC 4A_283/2025. What counts is the point from which the accident is no longer the cause of the symptoms, not the day on which Suva stops paying. The woman argued that the illness had existed from the day of the accident, since Suva had retroactively classified the symptoms as unrelated to it. The court disagreed: until 23 August 2025 the incapacity for work was accident-related, and no separate illness during the employment relationship was documented."
+    },
+    {
+     "h": "Why the fallback rules did not help either",
+     "p": "The obligation to make advance payments under Art. 70 ATSG (General Part of Social Insurance Law Act) applies only to social insurances and requires existing cover; daily sickness benefit insurance under the VVG is not a social insurance. Nor did the right to transfer to individual insurance under Art. 71 KVG (Health Insurance Act), which Art. 100 para. 2 VVG makes applicable to unemployed persons, apply: the woman lived in Germany and did not meet the conditions for unemployment under Swiss law. The proceedings were free of charge under Art. 114 let. e CPC. The case illustrates a situation that can recur with short assignments, fixed-term contracts and departures shortly after an accident."
+    },
+    {
+     "h": "What it means for employers",
+     "p": "For the employer, the outcome was neutral: the right to salary and the daily sickness benefit cover ended with the employment relationship, and Suva covered the consequences of the accident. Conflict can arise, however, when employees realise after leaving that they are without cover between accident and sickness benefits and accuse the employer of failing to inform them. Many collective policies require departing insured persons to be informed of a right to transfer; the exact obligations are set out in the policy and the insurance terms. Especially for staff leasing, cross-border commuters and fixed-term assignments, it is worth checking how accident and sickness cover are arranged after an employee leaves."
+    }
+   ],
+   "takeaways": [
+    "What it means for HR: if someone leaves during an incapacity for work, record in writing whether it is due to an accident or an illness, and report both cases to the relevant insurer.",
+    "Inform departing employees, in a way you can prove, of the right to transfer to individual daily sickness benefit insurance where the policy and insurance terms provide for it; check the deadline and procedure in the general terms.",
+    "For temporary and fixed-term assignments, check when daily sickness benefit cover ends and whether the contract provides for extended cover.",
+    "If the accident insurer later classifies symptoms as unrelated to the accident, inform the daily sickness benefit insurer immediately; whether it has to pay depends on whether the illness began while cover was in place."
+   ],
+   "_src": "d39e656db037"
   }
  },
  "termine": {
@@ -5720,6 +5751,11 @@
    "title": "The Federal Supreme Court before Christmas: sickness daily allowance, minimum wage and retaliatory dismissal",
    "intro": "In the week before Christmas, the Federal Supreme Court set the agenda above all. Two judgments on sickness daily allowance show when benefits end as soon as someone is fit to work again in their previous occupation, and when the insurer's expert report counts for more than the medical certificate. A 30% contract for what is in fact full-time work is void if it circumvents the minimum wage, and a dismissal following a pay claim is not automatically a retaliatory dismissal. For the turn of the year, the withholding tax rates of all 26 cantons are now available, and Swiss certificates for machinery will continue to be recognised in the EU. In the Legal area, the right of access under the Data Protection Act and default interest on withholding tax were in focus.",
    "_src": "368315a718bd"
+  },
+  "2026-53": {
+   "title": "Year end: sickness benefit, cartel leniency and new rules from 1 January",
+   "intro": "The last week of the year was dominated by the changes that apply from 1 January 2027: the banking CLA brings 18 weeks of maternity leave and a say in the use of AI, pregnant women no longer pay a deductible from day one, and civilian service excludes assignments in IT, HR and marketing. The Federal Supreme Court clarified, among other things, when long Covid counts as an occupational disease for a hospital doctor, when the former pension fund pays for a disability after a change of job and how the AHV (old-age and survivors' insurance) estimates undeclared wages. Cantonal courts showed that even false time recording does not always justify summary dismissal without a warning, and that a gap can open up between accident and sickness benefits after an employee leaves. An analysis of more than 7,000 employment law judgments and a survey on private AI tools at work provided figures for practice. In the Legal section, the focus was on cartel leniency applications and the value of an early «marker» with the Competition Commission (COMCO).",
+   "_src": "6399b8ac7927"
   }
  },
  "newsletters": {

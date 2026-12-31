@@ -5680,6 +5680,37 @@
     }
    ],
    "_src": "1b5011a5bab5"
+  },
+  "svger-bs-zv-2026-4-krankentaggeld-unfall-austritt-deckungsluecke": {
+   "title": "Indemnités journalières maladie après un accident : pas de couverture si la maladie ne compte qu'après le départ (TAS BS ZV.2026.4)",
+   "seo_title": "IJ maladie après accident et départ : TAS BS ZV.2026.4",
+   "teaser": "Une collaboratrice temporaire a eu un accident trois jours avant la fin de sa mission. Lorsque la Suva a estimé, des mois plus tard, que ses troubles n'étaient plus dus à l'accident, la couverture d'indemnités journalières maladie de l'employeur avait expiré depuis longtemps. Le Tribunal des assurances sociales de Bâle-Ville montre comment une lacune peut apparaître entre indemnités accident et maladie.",
+   "summary": "Par jugement ZV.2026.4 du 16 septembre 2026, le Tribunal des assurances sociales de Bâle-Ville a rejeté l'action d'une ancienne collaboratrice temporaire contre l'assurance collective d'indemnités journalières maladie de son employeur. Elle avait eu un accident le 1er juin 2025 et sa mission avait pris fin le 4 juin 2025 ; la Suva a versé des indemnités journalières accident, mais a qualifié rétroactivement les troubles d'étrangers à l'accident dès le 24 août 2025. Selon le tribunal, ce qui est déterminant pour le cas d'assurance maladie est le moment à partir duquel une maladie cause l'incapacité de travail, et ce moment se situait après la fin de la couverture. Le jugement pouvait être porté devant le Tribunal fédéral ; la publication n'indique pas si cela a été fait.",
+   "sections": [
+    {
+     "h": "Les faits : un accident peu avant la fin de la mission",
+     "p": "La femme travaillait depuis à peine un mois comme collaboratrice temporaire dans la pharma et était assurée par son employeur auprès d'une assurance collective d'indemnités journalières maladie selon la LCA. Le 1er juin 2025, elle a chuté à VTT et s'est blessée à un nerf du bras ; le contrat de mission avait déjà été résilié ordinairement pour le 4 juin 2025. La Suva a reconnu l'accident et versé des indemnités journalières dès le 4 juin 2025. En février 2026, elle a clos le cas : les troubles restants n'étaient plus dus à l'accident au plus tard dès le 24 août 2025, douze semaines après l'accident. L'opposition contre cette décision était encore pendante au moment du jugement. L'employeur a alors annoncé une incapacité de travail pour cause de maladie, que l'assureur d'indemnités journalières maladie a refusé de prendre en charge."
+    },
+    {
+     "h": "Ce que le tribunal a décidé",
+     "p": "Dans l'assurance collective d'indemnités journalières maladie, le cas d'assurance est l'incapacité de travail due à la maladie, et la couverture prenait fin avec les rapports de travail selon les conditions d'assurance. Tant qu'une incapacité de travail découle d'un accident, le cas maladie ne peut pas survenir, car les deux assurances ne paient pas en parallèle pour la même incapacité ; le tribunal s'appuie sur l'arrêt du Tribunal fédéral 4A_283/2025. Ce qui compte, c'est le moment à partir duquel l'accident n'est plus la cause des troubles, et non le jour où la Suva cesse ses paiements. La femme soutenait que la maladie existait déjà le jour de l'accident, puisque la Suva avait qualifié rétroactivement les troubles d'étrangers à l'accident. Le tribunal ne l'a pas suivie : jusqu'au 23 août 2025, l'incapacité de travail était due à l'accident, et aucune maladie distincte pendant les rapports de travail n'était documentée."
+    },
+    {
+     "h": "Pourquoi les règles de secours n'ont pas aidé non plus",
+     "p": "L'obligation de prester à titre provisoire selon l'art. 70 LPGA ne vaut que pour les assurances sociales et suppose une couverture existante ; l'assurance d'indemnités journalières maladie selon la LCA n'est pas une assurance sociale. Le droit de passage dans l'assurance individuelle selon l'art. 71 LAMal, que l'art. 100 al. 2 LCA déclare applicable aux personnes au chômage, n'a pas non plus joué : la femme habitait en Allemagne et ne remplissait pas les conditions du chômage selon le droit suisse. La procédure était gratuite selon l'art. 114 let. e CPC. Le cas illustre une constellation qui peut se répéter lors de missions courtes, de contrats de durée déterminée et de départs peu après un accident."
+    },
+    {
+     "h": "Mise en perspective pour les employeurs",
+     "p": "Pour l'employeur, le résultat était neutre : le droit au salaire et la couverture d'indemnités journalières maladie prenaient fin avec les rapports de travail, les suites de l'accident étaient couvertes par la Suva. Un potentiel de conflit apparaît toutefois lorsque des collaborateurs constatent après leur départ qu'ils se retrouvent sans couverture entre indemnités accident et maladie, et reprochent à l'employeur un manque d'information. De nombreux contrats collectifs prévoient que les assurés sortants doivent être informés d'un droit de passage ; les obligations précises figurent dans la police et les conditions d'assurance. En particulier pour la location de services, les frontaliers et les missions de durée déterminée, il vaut la peine de vérifier comment la protection accident et maladie est réglée après le départ."
+    }
+   ],
+   "takeaways": [
+    "Ce que cela signifie pour les RH : en cas de départ pendant une incapacité de travail, consigne par écrit si elle est due à un accident ou à une maladie, et annonce les deux cas à l'assurance concernée.",
+    "Informe les collaborateurs sortants, de manière vérifiable, du droit de passage dans l'assurance individuelle d'indemnités journalières maladie, si la police et les conditions d'assurance le prévoient ; vérifie le délai et la procédure dans les CGA.",
+    "Pour les missions temporaires et de durée déterminée, vérifie quand la couverture d'indemnités journalières maladie prend fin et si le contrat prévoit une couverture prolongée.",
+    "Si l'assurance-accidents qualifie plus tard des troubles d'étrangers à l'accident, informe immédiatement l'assureur d'indemnités journalières maladie ; son obligation de prester dépend de la question de savoir si la maladie a commencé pendant la couverture."
+   ],
+   "_src": "d39e656db037"
   }
  },
  "termine": {
@@ -5745,6 +5776,11 @@
    "title": "Le Tribunal fédéral avant Noël : indemnités journalières maladie, salaire minimum et congé-représailles",
    "intro": "Durant la semaine précédant Noël, c'est surtout le Tribunal fédéral qui a fait l'actualité. Deux arrêts sur les indemnités journalières maladie montrent quand les prestations prennent fin dès qu'une personne retrouve sa capacité de travail dans sa profession habituelle, et quand l'expertise de l'assureur pèse plus lourd que le certificat médical. Un contrat à 30 % pour un travail effectif à plein temps est nul s'il contourne le salaire minimum, et un licenciement après une réclamation salariale n'est pas automatiquement un congé-représailles. Pour le changement d'année, les barèmes de l'impôt à la source des 26 cantons sont désormais disponibles, et les certificats suisses pour les machines restent reconnus dans l'UE. Côté Legal, le droit d'accès selon la loi sur la protection des données et les intérêts moratoires sur l'impôt anticipé étaient au centre.",
    "_src": "368315a718bd"
+  },
+  "2026-53": {
+   "title": "Fin d'année : indemnités journalières maladie, autodénonciation en droit des cartels et nouvelles règles dès le 1er janvier",
+   "intro": "La dernière semaine de l'année a été marquée par les nouveautés qui s'appliquent dès le 1er janvier 2027 : la CCT des banques apporte 18 semaines de congé maternité et un droit de participation lors de l'utilisation de l'IA, les femmes enceintes ne paient plus de franchise dès le premier jour, et le service civil exclut les affectations dans l'informatique, les RH et le marketing. Le Tribunal fédéral a notamment précisé quand le Covid long est reconnu comme maladie professionnelle chez une médecin hospitalière, quand l'ancienne caisse de pension paie une invalidité après un changement d'emploi et comment l'AVS estime des salaires non déclarés. Des tribunaux cantonaux ont montré que même une saisie erronée du temps de travail ne justifie pas toujours un licenciement immédiat sans avertissement, et qu'une lacune peut apparaître entre indemnités accident et maladie après un départ. Une analyse de plus de 7000 jugements en droit du travail et une enquête sur les outils d'IA privés au travail ont fourni des chiffres pour la pratique. Dans le domaine Legal, il a été question de l'autodénonciation en droit des cartels et de la valeur d'un « marker » précoce auprès de la COMCO.",
+   "_src": "6399b8ac7927"
   }
  },
  "newsletters": {

@@ -5658,6 +5658,37 @@
     }
    ],
    "_src": "1b5011a5bab5"
+  },
+  "svger-bs-zv-2026-4-krankentaggeld-unfall-austritt-deckungsluecke": {
+   "title": "Indennità giornaliera di malattia dopo un infortunio: nessuna copertura se la malattia conta solo dopo l'uscita (TAS BS ZV.2026.4)",
+   "seo_title": "Indennità di malattia dopo infortunio e uscita: TAS BS ZV.2026.4",
+   "teaser": "Una collaboratrice temporanea ha subito un infortunio tre giorni prima della fine della missione. Quando la Suva, mesi dopo, ha ritenuto che i suoi disturbi non fossero più dovuti all'infortunio, la copertura d'indennità giornaliera di malattia del datore di lavoro era scaduta da tempo. Il Tribunale delle assicurazioni sociali di Basilea Città mostra come possa nascere una lacuna tra indennità d'infortunio e di malattia.",
+   "summary": "Con sentenza ZV.2026.4 del 16 settembre 2026, il Tribunale delle assicurazioni sociali di Basilea Città ha respinto l'azione di un'ex collaboratrice temporanea contro l'assicurazione collettiva d'indennità giornaliera di malattia del suo datore di lavoro. Aveva subito un infortunio il 1° giugno 2025 e la sua missione era terminata il 4 giugno 2025; la Suva ha versato indennità giornaliere d'infortunio, ma ha qualificato retroattivamente i disturbi come estranei all'infortunio dal 24 agosto 2025. Secondo il tribunale, per il caso di malattia è determinante il momento a partire dal quale una malattia causa l'incapacità lavorativa, e questo momento era successivo alla fine della copertura. La sentenza poteva essere impugnata davanti al Tribunale federale; dalla pubblicazione non risulta se ciò sia avvenuto.",
+   "sections": [
+    {
+     "h": "Il caso: infortunio poco prima della fine della missione",
+     "p": "La donna lavorava da appena un mese come collaboratrice temporanea nel settore farmaceutico ed era assicurata tramite il datore di lavoro presso un'assicurazione collettiva d'indennità giornaliera di malattia secondo la LCA. Il 1° giugno 2025 è caduta in mountain bike e si è lesionata un nervo del braccio; il contratto di missione era già stato disdetto in via ordinaria per il 4 giugno 2025. La Suva ha riconosciuto l'infortunio e versato indennità giornaliere dal 4 giugno 2025. Nel febbraio 2026 ha chiuso il caso: i disturbi residui non erano più dovuti all'infortunio al più tardi dal 24 agosto 2025, dodici settimane dopo l'infortunio. L'opposizione contro questa decisione era ancora pendente al momento della sentenza. Il datore di lavoro ha quindi notificato un'incapacità lavorativa per malattia, che l'assicuratore d'indennità giornaliera di malattia ha respinto."
+    },
+    {
+     "h": "Che cosa ha deciso il tribunale",
+     "p": "Nell'assicurazione collettiva d'indennità giornaliera di malattia, il caso assicurato è l'incapacità lavorativa dovuta a malattia, e secondo le condizioni d'assicurazione la copertura terminava con il rapporto di lavoro. Finché un'incapacità lavorativa deriva da un infortunio, il caso di malattia non può verificarsi, perché le due assicurazioni non pagano parallelamente per la stessa incapacità; il tribunale si basa sulla sentenza del Tribunale federale TF 4A_283/2025. Determinante è il momento a partire dal quale l'infortunio non è più la causa dei disturbi, non il giorno in cui la Suva sospende i pagamenti. La donna sosteneva che la malattia esistesse già il giorno dell'infortunio, poiché la Suva aveva qualificato retroattivamente i disturbi come estranei all'infortunio. Il tribunale non l'ha seguita: fino al 23 agosto 2025 l'incapacità lavorativa era dovuta all'infortunio, e nessuna malattia autonoma durante il rapporto di lavoro era documentata."
+    },
+    {
+     "h": "Perché neppure le regole di salvaguardia hanno aiutato",
+     "p": "L'obbligo di anticipare le prestazioni secondo l'art. 70 LPGA vale solo per le assicurazioni sociali e presuppone una copertura esistente; l'assicurazione d'indennità giornaliera di malattia secondo la LCA non è un'assicurazione sociale. Neppure il diritto di passaggio all'assicurazione individuale secondo l'art. 71 LAMal, che l'art. 100 cpv. 2 LCA dichiara applicabile alle persone disoccupate, è entrato in gioco: la donna viveva in Germania e non adempiva i presupposti della disoccupazione secondo il diritto svizzero. La procedura era gratuita secondo l'art. 114 lett. e CPC. Il caso mostra una costellazione che può ripetersi con missioni brevi, contratti di durata determinata e uscite poco dopo un infortunio."
+    },
+    {
+     "h": "Valutazione per i datori di lavoro",
+     "p": "Per il datore di lavoro l'esito era neutro: il diritto al salario e la copertura d'indennità giornaliera di malattia terminavano con il rapporto di lavoro, le conseguenze dell'infortunio erano coperte dalla Suva. Un potenziale di conflitto nasce però quando i collaboratori si accorgono dopo l'uscita di essere rimasti senza copertura tra indennità d'infortunio e di malattia, e rimproverano al datore di lavoro una mancata informazione. Molti contratti collettivi prevedono che gli assicurati uscenti debbano essere informati su un diritto di passaggio; gli obblighi precisi figurano nella polizza e nelle condizioni d'assicurazione. Soprattutto per il prestito di personale, i frontalieri e le missioni di durata determinata vale la pena verificare come sono regolate la protezione contro gli infortuni e quella in caso di malattia dopo l'uscita."
+    }
+   ],
+   "takeaways": [
+    "Cosa significa per le HR: in caso di uscita durante un'incapacità lavorativa, metti per iscritto se è dovuta a infortunio o a malattia, e notifica entrambi i casi all'assicurazione competente.",
+    "Informa in modo dimostrabile i collaboratori uscenti sul diritto di passaggio all'assicurazione individuale d'indennità giornaliera di malattia, se la polizza e le condizioni d'assicurazione lo prevedono; verifica termine e procedura nelle CGA.",
+    "Per le missioni temporanee e di durata determinata, verifica quando termina la copertura d'indennità giornaliera di malattia e se il contratto prevede una copertura prolungata.",
+    "Se l'assicurazione infortuni qualifica più tardi dei disturbi come estranei all'infortunio, informa subito l'assicuratore d'indennità giornaliera di malattia; l'obbligo di prestazione dipende dal fatto che la malattia sia iniziata durante la copertura."
+   ],
+   "_src": "d39e656db037"
   }
  },
  "termine": {
@@ -5720,6 +5751,11 @@
    "title": "Il Tribunale federale prima di Natale: indennità giornaliere di malattia, salario minimo e disdetta per rappresaglia",
    "intro": "Nella settimana prima di Natale è stato soprattutto il Tribunale federale a dettare l'agenda. Due sentenze sulle indennità giornaliere di malattia mostrano quando le prestazioni terminano non appena una persona torna abile al lavoro nella professione abituale, e quando la perizia dell'assicuratore conta più del certificato medico. Un contratto al 30 % per un lavoro di fatto a tempo pieno è nullo se elude il salario minimo, e una disdetta dopo una rivendicazione salariale non è automaticamente una disdetta per rappresaglia. Per il cambio d'anno sono ora disponibili le tariffe dell'imposta alla fonte di tutti i 26 Cantoni, e i certificati svizzeri per le macchine restano riconosciuti nell'UE. Nell'ambito Legal erano al centro il diritto d'accesso secondo la legge sulla protezione dei dati e gli interessi di mora sull'imposta preventiva.",
    "_src": "368315a718bd"
+  },
+  "2026-53": {
+   "title": "Fine anno: indennità giornaliera di malattia, autodenuncia nel diritto dei cartelli e nuove regole dal 1° gennaio",
+   "intro": "L'ultima settimana dell'anno è stata segnata dalle novità in vigore dal 1° gennaio 2027: il CCL delle banche porta 18 settimane di congedo maternità e un diritto di partecipazione nell'uso dell'IA, le donne incinte non pagano più la franchigia dal primo giorno, e il servizio civile esclude gli impieghi in informatica, HR e marketing. Il Tribunale federale ha chiarito tra l'altro quando il Long Covid di una medica ospedaliera è una malattia professionale, quando dopo un cambiamento d'impiego la vecchia cassa pensioni paga per un'invalidità e come l'AVS stima i salari non dichiarati. Tribunali cantonali hanno mostrato che anche una registrazione errata del tempo di lavoro non giustifica sempre un licenziamento immediato senza ammonimento, e che dopo un'uscita può nascere una lacuna tra indennità d'infortunio e di malattia. Un'analisi di oltre 7000 sentenze di diritto del lavoro e un sondaggio sugli strumenti di IA privati sul posto di lavoro hanno fornito cifre per la pratica. Nel settore Legal si è parlato dell'autodenuncia nel diritto dei cartelli e del valore di un «marker» precoce presso la COMCO.",
+   "_src": "6399b8ac7927"
   }
  },
  "newsletters": {

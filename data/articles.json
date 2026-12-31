@@ -21,6 +21,77 @@
   "updated": "2026-12-31",
   "articles": [
     {
+      "id": "svger-bs-zv-2026-4-krankentaggeld-unfall-austritt-deckungsluecke",
+      "published": "2026-12-31",
+      "date": "2026-09-16",
+      "category": "arbeitsrecht",
+      "tags": [
+        "Krankentaggeld",
+        "Krankentaggeldversicherung",
+        "Unfall",
+        "Temporärarbeit",
+        "Austritt"
+      ],
+      "themen": [
+        "krankentaggeldversicherung",
+        "unfall-uvg"
+      ],
+      "title": "Krankentaggeld nach Unfall: Keine Deckung, wenn die Krankheit erst nach dem Austritt zählt (SVGer BS ZV.2026.4)",
+      "seo_title": "Krankentaggeld nach Unfall und Austritt: SVGer BS ZV.2026.4",
+      "teaser": "Eine temporäre Mitarbeiterin verunfallte drei Tage vor Einsatzende. Als die Suva ihre Beschwerden Monate später als nicht mehr unfallbedingt einstufte, war der Krankentaggeldschutz des Arbeitgebers längst abgelaufen. Das Sozialversicherungsgericht Basel-Stadt zeigt, wie zwischen Unfall- und Krankentaggeld eine Lücke entstehen kann.",
+      "summary": "Mit Urteil ZV.2026.4 vom 16. September 2026 hat das Sozialversicherungsgericht Basel-Stadt die Klage einer früheren Temporärmitarbeiterin gegen die Kollektiv-Krankentaggeldversicherung ihres Arbeitgebers abgewiesen. Sie war am 1. Juni 2025 verunfallt, ihr Einsatz endete am 4. Juni 2025; die Suva zahlte Unfalltaggeld, stufte die Beschwerden aber rückwirkend ab dem 24. August 2025 als unfallfremd ein. Massgebend für den Krankentaggeld-Fall ist laut Gericht der Zeitpunkt, ab dem eine Krankheit die Arbeitsunfähigkeit verursacht, und dieser lag nach dem Ende des Versicherungsschutzes. Das Urteil konnte ans Bundesgericht weitergezogen werden; ob das geschah, geht aus der Publikation nicht hervor.",
+      "sections": [
+        {
+          "h": "Der Fall: Unfall kurz vor Einsatzende",
+          "p": "Die Frau arbeitete knapp einen Monat als temporäre Pharmamitarbeiterin und war über ihren Arbeitgeber bei einer Kollektiv-Krankentaggeldversicherung nach VVG versichert. Am 1. Juni 2025 stürzte sie mit dem Mountainbike und zog sich eine Nervenverletzung am Arm zu; der Einsatzvertrag war bereits auf den 4. Juni 2025 ordentlich gekündigt. Die Suva anerkannte den Unfall und zahlte ab dem 4. Juni 2025 Taggelder. Im Februar 2026 schloss sie den Fall ab: Die verbleibenden Beschwerden seien spätestens ab dem 24. August 2025, zwölf Wochen nach dem Unfall, nicht mehr unfallbedingt. Die Einsprache gegen diese Verfügung war bei Urteilsfällung noch hängig. Der Arbeitgeber meldete daraufhin eine krankheitsbedingte Arbeitsunfähigkeit, der Krankentaggeldversicherer lehnte ab."
+        },
+        {
+          "h": "Was das Gericht entschieden hat",
+          "p": "Bei der Kollektiv-Krankentaggeldversicherung ist der Versicherungsfall die krankheitsbedingte Arbeitsunfähigkeit, und der Schutz endete gemäss den Versicherungsbedingungen mit dem Arbeitsverhältnis. Solange eine Arbeitsunfähigkeit auf einen Unfall zurückgeht, kann der Krankheitsfall nicht eintreten, weil beide Versicherungen nicht nebeneinander für dieselbe Arbeitsunfähigkeit zahlen; das Gericht stützt sich dabei auf das Bundesgerichtsurteil 4A_283/2025. Entscheidend ist der Zeitpunkt, ab dem der Unfall nicht mehr Ursache der Beschwerden ist, nicht der Tag, an dem die Suva ihre Zahlungen einstellt. Die Frau argumentierte, die Krankheit habe schon am Unfalltag bestanden, weil die Suva die Beschwerden rückwirkend als unfallfremd einstufte. Das Gericht folgte dem nicht: Bis zum 23. August 2025 war die Arbeitsunfähigkeit unfallbedingt, eine eigenständige Krankheit während des Arbeitsverhältnisses war nicht dokumentiert."
+        },
+        {
+          "h": "Warum auch die Auffangregeln nicht halfen",
+          "p": "Die Vorleistungspflicht nach Art. 70 ATSG gilt nur für Sozialversicherungen und setzt einen bestehenden Versicherungsschutz voraus; die Krankentaggeldversicherung nach VVG ist keine Sozialversicherung. Auch das Übertrittsrecht in die Einzelversicherung nach Art. 71 KVG, das Art. 100 Abs. 2 VVG für arbeitslose Personen anwendbar erklärt, griff nicht: Die Frau wohnte in Deutschland und erfüllte die Voraussetzungen der Arbeitslosigkeit nach Schweizer Recht nicht. Das Verfahren war nach Art. 114 lit. e ZPO kostenlos. Der Fall zeigt eine Konstellation, die bei kurzen Einsätzen, befristeten Verträgen und Austritten kurz nach einem Unfall immer wieder vorkommen kann."
+        },
+        {
+          "h": "Einordnung für Arbeitgeber",
+          "p": "Für den Arbeitgeber war das Ergebnis neutral: Der Lohnanspruch und der Krankentaggeldschutz endeten mit dem Arbeitsverhältnis, die Unfallfolgen deckte die Suva. Konfliktpotenzial entsteht aber, wenn Mitarbeitende nach dem Austritt merken, dass sie zwischen Unfall- und Krankentaggeld ohne Deckung dastehen, und dem Arbeitgeber fehlende Information vorwerfen. Viele Kollektivverträge sehen vor, dass austretende Versicherte über ein Übertrittsrecht informiert werden müssen; die genauen Pflichten stehen in der Police und den Versicherungsbedingungen. Gerade bei Personalverleih, Grenzgängern und befristeten Einsätzen lohnt sich ein Blick darauf, wie Unfall- und Krankenschutz nach dem Austritt geregelt sind."
+        }
+      ],
+      "takeaways": [
+        "Das heisst für HR: Bei Austritten während einer Arbeitsunfähigkeit schriftlich festhalten, ob sie unfall- oder krankheitsbedingt ist, und beide Fälle der jeweiligen Versicherung melden.",
+        "Austretende Mitarbeitende nachweisbar über das Übertrittsrecht in die Einzel-Krankentaggeldversicherung informieren, soweit Police und Versicherungsbedingungen dies vorsehen; Frist und Vorgehen in den AVB nachlesen.",
+        "Bei temporären und befristeten Einsätzen prüfen, wann der Krankentaggeldschutz endet und ob der Vertrag eine Nachdeckung kennt.",
+        "Stuft die Unfallversicherung Beschwerden später als unfallfremd ein, den Krankentaggeldversicherer sofort informieren; ob eine Leistungspflicht besteht, hängt davon ab, ob die Krankheit noch während der Deckung begann."
+      ],
+      "refs": [
+        "SVGer BS ZV.2026.4 vom 16.09.2026",
+        "BGer 4A_283/2025 vom 09.04.2026",
+        "Art. 100 Abs. 2 VVG",
+        "Art. 71 KVG",
+        "Art. 70 ATSG",
+        "Art. 114 lit. e ZPO"
+      ],
+      "sources": [
+        {
+          "label": "Sozialversicherungsgericht Basel-Stadt: Urteil ZV.2026.4 vom 16. September 2026",
+          "url": "https://rechtsprechung.gerichte.bs.ch/cgi-bin/nph-omniscgi.exe?OmnisPlatform=WINDOWS&WebServerUrl=&WebServerScript=/cgi-bin/nph-omniscgi.exe&OmnisLibrary=JURISWEB&OmnisClass=rtFindinfoWebHtmlService&OmnisServer=JURISWEB,7000&Parametername=WEB&Schema=BS_FI_WEB&Source=&Aufruf=getMarkupDocument&cSprache=DE&nF30_KEY=80319&W10_KEY=5036770&nTrefferzeile=3&Template=search_result_document.html"
+        },
+        {
+          "label": "opencaselaw: SVGer BS ZV.2026.4 (Volltext)",
+          "url": "https://mcp.opencaselaw.ch/entscheid/bs_sozialversicherungsgericht_SVG.2026.208"
+        },
+        {
+          "label": "Fedlex: Versicherungsvertragsgesetz (VVG), Art. 100",
+          "url": "https://www.fedlex.admin.ch/eli/cc/24/719_735_717/de#art_100"
+        },
+        {
+          "label": "Fedlex: Krankenversicherungsgesetz (KVG), Art. 71",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/de#art_71"
+        }
+      ]
+    },
+    {
       "id": "vger-sg-b-2026-41-fristlose-kuendigung-zeiterfassung-verwarnung",
       "published": "2026-12-31",
       "date": "2026-10-21",
@@ -13151,6 +13222,11 @@
     }
   ],
   "weeks": [
+    {
+      "id": "2026-53",
+      "title": "Jahresende: Krankentaggeld, Kartell-Selbstanzeige und neue Regeln ab 1. Januar",
+      "intro": "Die letzte Woche des Jahres stand im Zeichen der Neuerungen, die ab 1. Januar 2027 gelten: Der Banken-GAV bringt 18 Wochen Mutterschaftsurlaub und Mitsprache beim Einsatz von KI, Schwangere zahlen ab dem ersten Tag keine Franchise mehr, und der Zivildienst schliesst Einsätze in IT, HR und Marketing aus. Das Bundesgericht klärte unter anderem, wann Long Covid bei einer Spitalärztin als Berufskrankheit gilt, wann nach einem Stellenwechsel die alte Pensionskasse für eine Invalidität zahlt und wie die AHV verschwiegene Löhne schätzt. Kantonale Gerichte zeigten, dass auch falsche Zeiterfassung nicht immer eine fristlose Kündigung ohne Verwarnung rechtfertigt und dass zwischen Unfall- und Krankentaggeld nach einem Austritt eine Lücke entstehen kann. Eine Auswertung von über 7000 Arbeitsrechtsurteilen und eine Umfrage zu privaten KI-Tools am Arbeitsplatz lieferten Zahlen für die Praxis. Im Legal-Bereich ging es um die Kartell-Selbstanzeige und den Wert eines frühen «Markers» bei der WEKO."
+    },
     {
       "id": "2026-52",
       "title": "Bundesgericht vor Weihnachten: Krankentaggeld, Mindestlohn und Rachekündigung",
