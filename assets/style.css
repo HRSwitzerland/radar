@@ -1600,3 +1600,34 @@ table.cmp th, table.cmp td { hyphens: auto; -webkit-hyphens: auto; hyphenate-lim
 .es-mehr .es-panel { padding: 0; }
 .es-why { margin: 10px 0 2px; padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--paper) 70%, transparent); font-size: .92rem; }
 .es-why2 { margin-top: 6px; color: var(--muted); font-size: .85rem; }
+
+/* Kündigungscheck: Tipps mit Symbol, Infos */
+.es-artinfo{margin-top:.9rem;font-size:.92em;line-height:1.5}
+.es-artinfo>summary{cursor:pointer;font-weight:650;color:var(--catc)}
+.es-artinfo h3{font-size:1em;margin:1rem 0 .3rem}
+.es-artinfo ul{margin:.2rem 0 .4rem;padding-left:1.2em}
+.es-artinfo li{margin:.25rem 0}
+.es-artinfo p{margin:.3rem 0}
+.es-tipps{list-style:none;margin:.6rem 0 .4rem;padding:0}
+.es-tipps li{display:flex;gap:.65rem;align-items:flex-start;margin:.6rem 0;line-height:1.5;font-size:.9em}
+.es-chk[hidden]{display:none!important}
+.es-tipps-kurz li{align-items:center}
+.es-tipp-ico{flex:none;display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;color:var(--cc-lohn);background:var(--cb-lohn)}
+.es-gtz { margin: 10px 0 2px; padding: 10px 12px; border-radius: 12px; background: var(--sun-soft); font-size: .92rem; }
+.es-b-h3 { margin: 22px 0 8px; font-size: 1.1rem; }
+/* Kündigungscheck: einheitliche Schriftgrössen und Abstände */
+.es-wiz .es-st-lead { font-size: 1rem; }
+.es-wiz legend { font-size: .98rem; }
+.es-wiz .es-hint, .es-wiz .es-hint-top { font-size: .86rem; line-height: 1.5; }
+.es-wiz .es-cta p { font-size: .95rem; line-height: 1.55; }
+.es-wiz .es-cta .es-cta-h { font-size: 1.2rem; }
+.es-wiz .es-vg-note, .es-wiz .es-basis { font-size: .84rem; }
+.es-wiz .es-why, .es-wiz .es-gtz, .es-wiz .es-risk, .es-wiz .es-extra { font-size: .9rem; line-height: 1.55; }
+.es-wiz .es-tipps li { font-size: .95rem; margin: .5rem 0; }
+.es-wiz .es-empf h3, .es-wiz .es-vg h3 { font-size: 1.12rem; }
+.es-wiz .es-fall { font-size: .84rem; }
+#es-rest:not([hidden]) { display: grid; gap: 16px; }
+#es-rest > .es-info { margin: 0; }
+.es-wiz #es-gt .es-segs-col { gap: 6px; }
+.es-wiz .es-more > summary, .es-wiz .es-bfeld > summary, .es-wiz .es-mehr > summary { font-size: 1rem; }
+@media (max-width: 640px) { .es-b-kopf { flex-direction: column; gap: 10px; } .es-wiz .es-b-go { width: 100%; justify-content: center; } }

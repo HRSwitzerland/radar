@@ -253,10 +253,11 @@
       if (has('schwanger')) add('Nicht während der Sperrfrist kündigen', T('Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung nichtig (Art. 336c OR). Warte das Ende der Sperrfrist ab.'));
       if (has('krankheit')) add('Sperrfrist bei Krankheit beachten', T('Ist die Person krank oder verunfallt, ist eine Kündigung während {0} Tagen nichtig (Art. 336c OR). Kündige erst danach und halte den Zeitpunkt fest.', sperr));
       if (gt || has('persoenlichkeit')) add('Konflikt abklären, Person schützen', T('Mobbing- oder Belästigungsvorwürfe untersuchen, etwa durch eine externe Stelle, und Schutzmassnahmen treffen (Art. 328 OR). Eine Kündigung ersetzt diese Pflicht nicht.'));
-      if (S.keine && S.grund === 'wirt' && S.nb === 'ja') add('Wahren Grund benennen', T('Wird die Stelle neu besetzt, trägt der wirtschaftliche Grund nicht. Benenne und dokumentiere den wahren Grund, etwa Leistung oder Verhalten, oder verzichte mindestens sechs Monate lang auf eine Neubesetzung.'));
+      if (S.keine && S.grund === 'wirt' && S.nb === 'ja') add('Wahren Grund benennen', T('Wird die Stelle neu besetzt, trägt der wirtschaftliche Grund nicht. Benenne und dokumentiere den wahren Grund, etwa Leistung oder Verhalten. Soll der wirtschaftliche Grund gelten, warte mindestens sechs Monate, bis du die Stelle neu ausschreibst.'));
       if (S.keine && S.grund === 'wirt' && S.nb !== 'ja') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung. Schreibe die Stelle mindestens sechs Monate lang nicht neu aus, sonst wirkt der Grund vorgeschoben.'));
       if (S.keine && S.grund === 'pers' && S.dk === 'nein') add('Eskalation nachholen', T('Bevor du kündigst: Mängel besprechen, schriftlich verwarnen und eine Frist zur Verbesserung setzen. So wird aus einem Risikofall meist ein sauberer Fall.'));
-      if (S.art === '337c') add('Fristlos nur im Ausnahmefall', T('Nur bei schwerer Verfehlung oder wiederholtem Fehlverhalten trotz Verwarnung, und innert zwei bis drei Arbeitstagen nach Kenntnis. Im Zweifel ordentlich kündigen und freistellen: Das kostet meist weniger.'));
+      if (S.art === '337c') add('Fristlos nur im Ausnahmefall', T('Nur bei schwerer Verfehlung oder wiederholtem Fehlverhalten trotz Verwarnung, und innert zwei bis drei Arbeitstagen nach Kenntnis.'));
+      if (S.art === '337c') add('Lieber ordentlich kündigen und freistellen', T('Reicht der Grund für eine fristlose Kündigung nicht klar aus, kündige ordentlich und stelle die Person frei: Das kostet meist weniger. Ist das Fehlverhalten noch nicht schwer genug für eine Kündigung, sprich zuerst eine schriftliche Verwarnung aus.'));
       if (alt) add('Alternativen im Unternehmen prüfen', T('Bei älteren Mitarbeitenden mit langer Dienstzeit frühzeitig informieren, anhören und mildere Lösungen prüfen und festhalten, etwa eine andere Stelle, ein tieferes Pensum, Weiterbildung oder eine Frühpensionierung.'));
       if (has('verdacht')) add('Vorwürfe abklären und belegen', T('Sachverhalt untersuchen, Beweise sichern und die Person anhören, bevor du entscheidest. Ein unbewiesener Vorwurf erhöht die Entschädigung deutlich.'));
       if (has('rache')) add('Zeitlichen Abstand zu Forderungen wahren', T('Hat die Person kürzlich Ansprüche geltend gemacht oder sich beschwert, muss der Kündigungsgrund klar davon unabhängig und belegt sein (Art. 336 Abs. 1 lit. d OR).'));
@@ -274,7 +275,7 @@
       if (has('schwanger')) add('Gültigkeit der Kündigung prüfen', T('Wurde während der Schwangerschaft gekündigt, ist die Kündigung nichtig (Art. 336c OR). Kläre das sofort und sprich sie allenfalls nach der Sperrfrist neu aus.'));
       if (S.art === '337c') add('Rechtfertigung kritisch prüfen', T('Ist der wichtige Grund nicht klar belegt, schuldet die Arbeitgeberin den Lohn bis zum Ende der ordentlichen Kündigungsfrist und allenfalls eine Entschädigung. Ein frühes Angebot kann einen Prozess vermeiden.'));
       if (gt || has('persoenlichkeit')) add('Konflikt abklären, Person schützen', T('Mobbing- oder Belästigungsvorwürfe untersuchen, etwa durch eine externe Stelle, und Schutzmassnahmen treffen (Art. 328 OR). Eine Kündigung ersetzt diese Pflicht nicht.'));
-      if (S.keine && S.grund === 'wirt' && S.nb === 'ja') add('Wahren Grund benennen', T('Wird die Stelle neu besetzt, trägt der wirtschaftliche Grund nicht. Benenne und dokumentiere den wahren Grund, etwa Leistung oder Verhalten, oder verzichte mindestens sechs Monate lang auf eine Neubesetzung.'));
+      if (S.keine && S.grund === 'wirt' && S.nb === 'ja') add('Wahren Grund benennen', T('Wird die Stelle neu besetzt, trägt der wirtschaftliche Grund nicht. Benenne und dokumentiere den wahren Grund, etwa Leistung oder Verhalten. Soll der wirtschaftliche Grund gelten, warte mindestens sechs Monate, bis du die Stelle neu ausschreibst.'));
       if (S.keine && S.grund === 'wirt' && S.nb !== 'ja') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung. Schreibe die Stelle mindestens sechs Monate lang nicht neu aus, sonst wirkt der Grund vorgeschoben.'));
       add('Unterlagen sichern', T('Gesprächsnotizen, Verwarnungen, E-Mails und Belege zum Kündigungsgrund jetzt zusammenstellen. Im Streitfall zählt, was dokumentiert ist.'));
       if (has('verdacht')) add('Beweise sichern', T('Stützt sich die Kündigung auf einen Verdacht, sichere jetzt die Beweise. Ein unbewiesener Vorwurf erhöht die Entschädigung deutlich.'));
@@ -297,10 +298,9 @@
     if (!L.length) return;
     var box = document.createElement('section'); box.id = 'es-empf'; box.className = 'es-empf';
     box.innerHTML = '<h3>' + (vor ? T('So minderst du das Risiko') : T('So milderst du die Folgen')) + '</h3>' +
-      '<ul class="es-check es-empf-l">' + L.map(function (x) { return '<li><label><input type="checkbox"> <span><b>' + esc(x.t) + '</b> ' + esc(x.d) + '</span></label></li>'; }).join('') + '</ul>' +
-      '<p class="es-vg-note">' + T('Die Empfehlungen richten sich nach deinen Angaben und ersetzen keine Beratung im Einzelfall.') + '</p>';
+      '<ul class="es-tipps es-tipps-kurz">' + L.map(function (x) { return '<li><span class="es-tipp-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg></span><span><b>' + esc(x.t) + '</b></span></li>'; }).join('') + '</ul>' +
+      '<p class="es-vg-note">' + T('Was zu jedem Punkt konkret zu tun ist, steht ausführlich im PDF-Bericht. Die Empfehlungen richten sich nach deinen Angaben und ersetzen keine Beratung im Einzelfall.') + '</p>';
     pe.insertBefore(box, pe.firstChild);
-    haken(box);
   }
 
   // Ampel: erwartete Kosten in Monatslöhnen (gewichtet mit der Erfolgschance), Sperrfrist übersteuert
@@ -343,6 +343,7 @@
     else k = ['OR 328', 'OR 49'];
     if (S.art !== 'gt' && (vor || (S.fac || []).indexOf('krankheit') >= 0 || (S.fac || []).indexOf('schwanger') >= 0)) k.push('OR 336c');
     if (vor && S.art !== 'gt') k.unshift('OR 335');
+    if (S.gt && S.art !== 'gt') k.push('OR 328', 'OR 49');
     if (S.al !== null && S.dj !== null && S.al >= 50 && S.dj >= 20) k.push('OR 339b', 'OR 339c');
     return k;
   }
@@ -395,7 +396,8 @@
       rows.push([T('Monatslohn brutto'), S.lohn ? chf(S.lohn) + (S.fak13 > 1 ? ' (13×)' : '') : '', 1]); rows.push([T('Mitverschulden'), MV[mvKey(S.mv)] || T('keines'), 1]);
       rows.push([T('Art'), S.keine ? (S.grund === 'wirt' ? T('Ordentliche Kündigung aus wirtschaftlichen Gründen') : (S.grund === 'pers' ? T('Ordentliche Kündigung aus persönlichen Gründen') : T('Ordentliche Kündigung ohne besonderen Grund'))) : (ARTK[S.art] || ''), 1]);
       if (S.keine && S.grund === 'wirt' && S.nb) rows.push([T('Stelle neu besetzt'), S.nb === 'ja' ? T('ja') : T('nein'), 1]);
-      if (S.keine && S.grund === 'pers' && S.dk) rows.push([T('Eskalation dokumentiert'), S.dk === 'ja' ? T('ja') : T('nein'), 1]); rows.push([T('Umstände'), (S.fac || []).map(function (k) { return FK[k] || k; }).join(', ') || T('keine'), 1]);
+      if (S.keine && S.grund === 'pers' && S.dk) rows.push([T('Eskalation dokumentiert'), S.dk === 'ja' ? T('ja') : T('nein'), 1]);
+      if (S.gt) rows.push([T('Persönlichkeitsverletzung'), GK[S.gt.k] || T('ja'), 1]); rows.push([T('Umstände'), (S.fac || []).map(function (k) { return FK[k] || k; }).join(', ') || T('keine'), 1]);
     } else {
       rows.push([T('Art'), T('Genugtuung'), 1]); rows.push([T('Verletzung'), GK[S.k] || '', 1]); rows.push([T('Mitverschulden'), MV[mvKey(S.mv)] || T('keines'), 1]);
     }
@@ -418,6 +420,10 @@
         S.au ? kpi(T('Gericht spricht nichts zu'), T('in rund {0} %', S.au.nichts), S.art === '336a' ? T('Kündigung nicht missbräuchlich') : T('Fristlose gerechtfertigt'), C.mint) : kpi(T('Maximum nach Gesetz'), T('6 Monatslöhne'), '')
       ));
     }
+
+    if (!gt && S.gt) c.push({ margin: [0, 6, 0, 0], stack: [row3(
+      kpi(T('Zusätzlich möglich: Genugtuung'), chfR(S.gt.lo, S.gt.hi), T('nur bei schwerer Persönlichkeitsverletzung'), C.sun),
+      kpi(T('Am häufigsten'), T('rund {0}', chf5(S.gt.med)), T('in Franken')))] });
 
     // 3. Vergleich
     if (!gt && vor && V) {
@@ -551,7 +557,7 @@
     var modi = document.querySelectorAll('input[name=es-modus]');
     var umschalten = function () {
       var vor = modus() === 'vor';
-      var h = $('es-b-h'); if (h) h.textContent = vor ? T('Risikoanalyse als PDF') : T('Risikoeinschätzung als PDF');
+      var h = $('es-b-h'); if (h) h.textContent = T('Empfehlung und Bericht');
       var l = $('es-b-datum-l'); if (l) l.textContent = vor ? T('Geplantes Kündigungsdatum') : T('Datum der Kündigung');
       var t = $('es-b-sv'); if (t) t.placeholder = vor ? T('Warum soll gekündigt werden, und was ist bisher passiert (Gespräche, Verwarnungen, Absenzen, Forderungen der Person)?') : T('Was ist passiert, warum wurde gekündigt, und wie lief die Kündigung ab (Gespräch, Verwarnungen, Fristen)?');
     };

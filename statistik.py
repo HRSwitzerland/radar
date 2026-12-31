@@ -624,7 +624,7 @@ n0:'Wie oft gab es gar nichts?',n1:'In rund',n336:'% der ausgewerteten Urteile z
 t1:'Treffsicherheit:',t2:'Rechnet man den Schätzer für jedes Urteil ohne dieses Urteil nach, lag der tatsächliche Betrag in',t3:'% der Fälle in der Spanne; der wahrscheinlichste Wert lag im Mittel',t4:'Monatslöhne daneben.',
 gk:{mobbing:'Mobbing oder sexuelle Belästigung',ruf:'Rufschädigung oder ungerechtfertigter Verdacht',diskrim:'Diskriminierung, z.B. wegen Schwangerschaft',andere:'Verletzende Kündigung oder andere Verletzung der Fürsorgepflicht'},
 ph1:'Zusätzliche Genugtuung:',ph2:'Nur bei einer schweren Verletzung der Persönlichkeit, die über die Kündigung hinausgeht. In den ausgewerteten Urteilen meist',ph3:'Wähle oben «Persönlichkeitsverletzung oder Mobbing», um sie für deinen Fall zu schätzen.',
-fv:'Kündigung geplant',fn:'Kündigung ausgesprochen',fa:{keine:'Ordentliche Kündigung ohne besondere Gründe','336a':'Ordentliche Kündigung, Vorwurf: missbräuchlich',glg:'Ordentliche Kündigung, Vorwurf: Diskriminierung',gt:'Persönlichkeitsverletzung oder Mobbing','337c':'Fristlose Kündigung'},fw0:'wirtschaftlich, Stelle fällt weg',fw1:'wirtschaftlich, Stelle wird neu besetzt',fp0:'persönlich, Eskalation dokumentiert',fp1:'persönlich, Eskalation nicht dokumentiert',lb336:'Entschädigung, falls ein Gericht die Kündigung als missbräuchlich beurteilt:',lb337:'Entschädigung, falls die fristlose Kündigung ungerechtfertigt war, zusätzlich zum Lohn bis Ende der Kündigungsfrist:',lbglg:'Entschädigung, falls ein Gericht eine Diskriminierung bejaht:',lbgt:'Genugtuung, falls ein Gericht eine schwere Verletzung bejaht:',z1:'Keine Entschädigung zu erwarten: Nach deinen Angaben ist die Kündigung nicht missbräuchlich.',zw1:'Wirtschaftliche Gründe, die Stelle fällt weg:',zw2:'Eine Kündigung aus wirtschaftlichen Gründen ist zulässig, wenn die Stelle tatsächlich wegfällt. Halte die Gründe fest, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und schreibe die Stelle mindestens sechs Monate lang nicht neu aus.',zp1:'Persönliche Gründe, Eskalation dokumentiert:',zp2:'Wurden die Mängel besprochen, schriftlich verwarnt und eine Frist zur Verbesserung gesetzt, ist die Kündigung in aller Regel nicht missbräuchlich.',zr:'Restrisiko: Missbräuchlich kann eine Kündigung trotzdem sein, wenn der wahre Grund ein anderer ist oder die Art der Kündigung verletzend war. Das muss die gekündigte Person beweisen.',zu:'Ist die Kündigung nicht missbräuchlich, spricht das Gericht keine Entschädigung zu. Vergleichbare Urteile mit Entschädigung zeigt der Schätzer, wenn die Stelle neu besetzt wird, die Eskalation nicht dokumentiert ist oder heikle Umstände vorliegen.',kw1:'Stelle wird neu besetzt:',kw2:'Wird die Stelle nach einer Kündigung aus wirtschaftlichen Gründen neu besetzt, wirkt der Grund vorgeschoben. Dann prüft das Gericht, ob der wahre Grund missbräuchlich war. Die Spanne zeigt, was Gerichte in solchen Fällen zusprachen.',kp1:'Eskalation nicht dokumentiert:',kp2:'Ohne Gespräche, schriftliche Verwarnung und Frist zur Verbesserung lässt sich der Grund schlecht belegen. Dann steigt das Risiko, dass ein Gericht einen anderen, missbräuchlichen Grund annimmt. Die Spanne zeigt, was Gerichte in solchen Fällen zusprachen.',kf1:'Der Grund ist sauber, aber:',kf2:'Die angekreuzten Umstände oder das Alter mit langer Dienstzeit bergen ein Risiko. Die Spanne zeigt, was Gerichte in vergleichbaren Fällen zusprachen.',k1:'Keine besonderen Gründe:',k2:'Eine ordentliche Kündigung braucht in der Schweiz keinen besonderen Grund. Die Spanne oben zeigt, was Gerichte zusprachen, wenn sie eine Kündigung doch als missbräuchlich beurteilten, etwa wegen des wahren Grundes oder der Art der Kündigung.',al1:'Ältere Mitarbeitende:',al2:'Bei Personen ab 55 sprachen die Gerichte im Mittel',al3:'Monatslöhne zu (mittlere Hälfte',al4:'über alle Altersgruppen',al6:'Fehlt die Anhörung oder die Suche nach milderen Lösungen, ist das Risiko einer missbräuchlichen Kündigung deutlich erhöht.',al5:'Für ältere Mitarbeitende mit langer Dienstzeit gilt eine erhöhte Fürsorgepflicht: vor der Kündigung anhören und mildere Lösungen prüfen. Das Alter allein macht eine Kündigung aber nicht missbräuchlich, massgebend sind alle Umstände.',
+fv:'Kündigung geplant',fn:'Kündigung ausgesprochen',fa:{keine:'Ordentliche Kündigung ohne besondere Gründe','336a':'Ordentliche Kündigung, Vorwurf: missbräuchlich',glg:'Ordentliche Kündigung, Vorwurf: Diskriminierung',gt:'Persönlichkeitsverletzung oder Mobbing','337c':'Fristlose Kündigung'},fw0:'wirtschaftlich, Stelle fällt weg',fw1:'wirtschaftlich, Stelle wird neu besetzt',fp0:'persönlich, Eskalation dokumentiert',fp1:'persönlich, Eskalation nicht dokumentiert',lb336:'Entschädigung, falls ein Gericht die Kündigung als missbräuchlich beurteilt:',lb337:'Entschädigung, falls die fristlose Kündigung ungerechtfertigt war, zusätzlich zum Lohn bis Ende der Kündigungsfrist:',lbglg:'Entschädigung, falls ein Gericht eine Diskriminierung bejaht:',lbgt:'Genugtuung, falls ein Gericht eine schwere Verletzung bejaht:',gz1:'Zusätzlich möglich: Genugtuung',gz2:'Nur bei einer schweren Verletzung der Persönlichkeit; in rund der Hälfte der Urteile wiesen die Gerichte sie ganz ab.',z1:'Keine Entschädigung zu erwarten: Nach deinen Angaben ist die Kündigung nicht missbräuchlich.',zw1:'Wirtschaftliche Gründe, die Stelle fällt weg:',zw2:'Eine Kündigung aus wirtschaftlichen Gründen ist zulässig, wenn die Stelle tatsächlich wegfällt. Halte die Gründe fest, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und schreibe die Stelle mindestens sechs Monate lang nicht neu aus.',zp1:'Persönliche Gründe, Eskalation dokumentiert:',zp2:'Wurden die Mängel besprochen, schriftlich verwarnt und eine Frist zur Verbesserung gesetzt, ist die Kündigung in aller Regel nicht missbräuchlich.',zr:'Restrisiko: Missbräuchlich kann eine Kündigung trotzdem sein, wenn der wahre Grund ein anderer ist oder die Art der Kündigung verletzend war. Das muss die gekündigte Person beweisen.',zu:'Ist die Kündigung nicht missbräuchlich, spricht das Gericht keine Entschädigung zu. Vergleichbare Urteile mit Entschädigung zeigt der Schätzer, wenn die Stelle neu besetzt wird, die Eskalation nicht dokumentiert ist oder heikle Umstände vorliegen.',kw1:'Stelle wird neu besetzt:',kw2:'Wird die Stelle nach einer Kündigung aus wirtschaftlichen Gründen neu besetzt, wirkt der Grund vorgeschoben. Dann prüft das Gericht, ob der wahre Grund missbräuchlich war. Die Spanne zeigt, was Gerichte in solchen Fällen zusprachen.',kp1:'Eskalation nicht dokumentiert:',kp2:'Ohne Gespräche, schriftliche Verwarnung und Frist zur Verbesserung lässt sich der Grund schlecht belegen. Dann steigt das Risiko, dass ein Gericht einen anderen, missbräuchlichen Grund annimmt. Die Spanne zeigt, was Gerichte in solchen Fällen zusprachen.',kf1:'Der Grund ist sauber, aber:',kf2:'Die angekreuzten Umstände oder das Alter mit langer Dienstzeit bergen ein Risiko. Die Spanne zeigt, was Gerichte in vergleichbaren Fällen zusprachen.',k1:'Keine besonderen Gründe:',k2:'Eine ordentliche Kündigung braucht in der Schweiz keinen besonderen Grund. Die Spanne oben zeigt, was Gerichte zusprachen, wenn sie eine Kündigung doch als missbräuchlich beurteilten, etwa wegen des wahren Grundes oder der Art der Kündigung.',al1:'Ältere Mitarbeitende:',al2:'Bei Personen ab 55 sprachen die Gerichte im Mittel',al3:'Monatslöhne zu (mittlere Hälfte',al4:'über alle Altersgruppen',al6:'Fehlt die Anhörung oder die Suche nach milderen Lösungen, ist das Risiko einer missbräuchlichen Kündigung deutlich erhöht.',al5:'Für ältere Mitarbeitende mit langer Dienstzeit gilt eine erhöhte Fürsorgepflicht: vor der Kündigung anhören und mildere Lösungen prüfen. Das Alter allein macht eine Kündigung aber nicht missbräuchlich, massgebend sind alle Umstände.',
 ab1:'Abgangsentschädigung prüfen:',ab2:'Endet das Arbeitsverhältnis ab 50 Jahren und nach 20 oder mehr Dienstjahren, schuldet der Arbeitgeber eine Abgangsentschädigung, auch wenn die Kündigung nicht missbräuchlich ist (Art. 339b OR). Vertraglich kann sie festgelegt werden, aber nicht unter 2 Monatslöhnen; sonst setzt sie das Gericht fest, höchstens auf 8 Monatslöhne (Art. 339c OR). Leistungen der Pensionskasse, die der Arbeitgeber finanziert hat, dürfen abgezogen werden (Art. 339d OR). Deshalb fällt sie in der Praxis oft ganz oder teilweise weg.',ab3:'Bei deinem Lohn entsprechen 2 bis 8 Monatslöhne',
 
 fk:{rache:'Rachekündigung',krankheit:'Krankheit',schwanger:'Schwangerschaft',gewerkschaft:'Gewerkschaft',persoenlichkeit:'Persönlichkeitsverletzung',verdacht:'Verdacht',anhoerung:'ohne Anhörung',mitverschulden:'Mitverschulden'},
@@ -638,8 +638,8 @@ function chf(x){return 'CHF '+(Math.round(x/100)*100).toString().replace(/\B(?=(
 var G=window.US_GT||[],GS=window.US_GTS||{},AS=window.US_ALT||{};
 function chf0(x){return 'CHF '+(Math.round(x/500)*500).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'’');}
 function artVal(){var t=f.querySelector('input[name=es-typ]:checked');if(t&&t.value==='frist')return '337c';if(!t)return '';var a=f.querySelector('input[name=art]:checked');return a?a.value:'';}
-function toggle(){var gt=artVal()==='gt';
- [].forEach.call(f.querySelectorAll('.es-kd'),function(x){x.hidden=gt;});var g=document.getElementById('es-gt');if(g)g.hidden=!gt;}
+function pvJa(){var x=f.querySelector('input[name=es-pv]:checked');return !!(x&&x.value==='ja');}
+function toggle(){}
 [].forEach.call(f.querySelectorAll('input[name=art],input[name=es-typ]'),function(r){r.addEventListener('change',toggle);});toggle();
 function mvb(){var x=f.querySelector('input[name=mv]:checked'),p=(x?x.value:'0').split('-');return {a:parseFloat(p[0])||0,b:parseFloat(p[1]||p[0])||0};}
 function mvtxt(m){return m.b>0?'<p class="es-mv">'+L.mv1+' '+Math.round(m.a*100)+'–'+Math.round(m.b*100)+' %, '+L.mv3+' '+L.mv2+'</p>':'';}
@@ -663,11 +663,18 @@ function runGt(mv){
  hu+='</ol>';
  window.ES_LAST={art:'gt',k:k,mv:mv,med:med,lo:lo,hi:hi,n:pos.length,top:pos.slice(0,6).map(function(c){return {r:c.r,g:c.g,y:c.y,b:c.b,k:c.k,u:c.u};})};
  zeigen(h,he,hu);}
+function gtCalc(mv){var kEl=f.querySelector('input[name=gtk]:checked'),k=kEl?kEl.value:'',Y=window.US_JAHR||new Date().getFullYear();
+ var pos=G.filter(function(c){return c.b>0;});if(!pos.length)return null;
+ pos.forEach(function(c){c._w=(k&&c.k!==k?0.25:1)*Math.pow(0.5,Math.max(0,Y-(+c.y))/10);});
+ var arr=pos.map(function(c){return {v:c.b,w:c._w};});
+ var r={k:k,n:pos.length,med:wq(arr,0.5)*(1-(mv.a+mv.b)/2),lo:wq(arr,0.25)*(1-mv.b),hi:wq(arr,0.75)*(1-mv.a)};
+ pos.sort(function(a,b){return b._w-a._w||(+b.y)-(+a.y);});r.top=pos.slice(0,4).map(function(c){return {r:c.r,g:c.g,y:c.y,b:c.b,k:c.k,u:c.u};});return r;}
+function gtBox(G0){return G0?'<div class="es-gtz"><b>'+L.gz1+'</b> '+chf0(G0.lo)+' – '+chf0(G0.hi)+' ('+L.oft+' '+chf0(G0.med)+'). '+L.gz2+'</div>':'';}
 function run(ev){if(ev&&ev.preventDefault)ev.preventDefault();
 var art=artVal()||'keine',keine=art==='keine';if(keine)art='336a';
 if(art==='gt'){runGt(mvb());nachLauf(ev);return;}
 var dj=num('es-dj'),al=num('es-alter'),lohn=num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
-var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
+var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});if(pvJa()&&fac.indexOf('persoenlichkeit')<0)fac.push('persoenlichkeit');
 var mv=mvb();
 var gEl=chk('es-grund'),g=keine&&gEl?gEl.value:'',nbEl=chk('es-neu'),dkEl=chk('es-doku'),nb=nbEl?nbEl.value:'',dk=dkEl?dkEl.value:'';
 var sauber=keine&&((g==='wirt'&&nb==='nein')||(g==='pers'&&dk==='ja')),risk=fac.length>0||(al!==null&&dj!==null&&al>=55&&dj>=10);
@@ -707,6 +714,7 @@ h+='<p class="es-med">'+L.oft+' <b>'+fm(med)+' '+mlw(med)+'</b>'+(lohn?' (≈ <b
 h+=skala(lo/6*100,hi/6*100,med/6*100,'0',L.max,fm(med),6);
 var AU=(window.US_AUS||{})[art],TR=(window.US_TREF||{})[art==='glg'?'336a':art];
 if(AU&&(art==='336a'||art==='337c'))h+='<div class="es-nb"><span class="es-nb-l">'+L.nbx+'</span><span class="es-nb-bar" aria-hidden="true"><span style="width:'+AU.nichts+'%"></span></span><span class="es-nb-k"><span><i class="k0"></i>'+L.nb0+': '+AU.nichts+' %</span><span><i class="k1"></i>'+L.nb1+': '+(100-AU.nichts)+' %</span></span></div>';
+var GZ=pvJa()?gtCalc(mv):null;h+=gtBox(GZ);
 if(keine){var kk=sauber?['kf1','kf2']:(g==='wirt'&&nb==='ja'?['kw1','kw2']:(g==='pers'&&dk==='nein'?['kp1','kp2']:['k1','k2']));h+='<p class="es-why"><b>'+L[kk[0]]+'</b> '+L[kk[1]]+'</p>';}
 h+=aktionen()+'</div>';
 var he='';
@@ -724,7 +732,7 @@ if(fac.indexOf('persoenlichkeit')>=0&&GS.n_pos)ex+='<p><b>'+L.ph1+'</b> '+L.ph2+
 if(al!==null&&al>=55&&AS.n&&art!=='337c')ex+='<p><b>'+L.al1+'</b> '+L.al2+' '+fm(AS.med)+' '+L.al3+' '+fm(AS.lo)+'–'+fm(AS.hi)+', '+L.al4+' '+fm(AS.med_alle)+'). '+L.al5+(fac.indexOf('anhoerung')>=0&&dj!==null&&dj>=10?' <b>'+L.al6+'</b>':'')+'</p>';
 if(al!==null&&dj!==null&&al>=50&&dj>=20)ex+='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?' '+L.ab3+' '+chf(2*lohn*fak13)+' – '+chf(8*lohn*fak13)+'.':'')+'</p>';
 if(ex)he+='<div class="es-extra">'+ex+'</div>';
-window.ES_LAST={art:art,keine:keine,grund:g,nb:nb,dk:dk,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
+window.ES_LAST={gt:GZ,art:art,keine:keine,grund:g,nb:nb,dk:dk,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
  top:pool.slice(0,6).map(function(c){return {a:c.a,m:c.m,v:c._v,d:c.d,al:c.al,f:c.f,r:c.r,g:c.g,y:c.y,u:c.u,b:c.b,z:c.z};})};
 zeigen(h,he+he2,hu);nachLauf(ev);}
 function skala(pl,ph,pd,t0,t1,mlab,tk){pl=Math.max(0,Math.min(100,pl));ph=Math.max(pl,Math.min(100,ph));pd=Math.max(0,Math.min(100,pd));
@@ -758,12 +766,12 @@ function zustand(){var p=new URLSearchParams(),av=artVal(),a=av?{value:av}:null;
  var x13=document.getElementById('es-13');if(x13&&x13.checked)p.set('x13','1');
  var fa=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;}).join('.');if(fa)p.set('f',fa);
  var mv=chk('mv');if(mv&&mv.value!=='0')p.set('mv',mv.value);
- var k=chk('gtk');if(a&&a.value==='gt'&&k)p.set('k',k.value);
+ var k=chk('gtk');if(pvJa()){p.set('pv','1');if(k)p.set('k',k.value);}
  if(a&&a.value==='keine'){var g=chk('es-grund'),n=chk('es-neu'),d=chk('es-doku');if(g)p.set('g',g.value);if(g&&g.value==='wirt'&&n)p.set('nb',n.value);if(g&&g.value==='pers'&&d)p.set('dk',d.value);}
  return p.toString();}
 function hashSchreiben(){if(!touched)return;try{history.replaceState(null,'',location.pathname+location.search+'#'+zustand());}catch(e){}}
 function hashLesen(){var h=location.hash.slice(1);if(h.indexOf('art=')<0)return false;var p=new URLSearchParams(h);
- var ha=p.get('art');if(ha==='337c')setR('es-typ','frist');else if(ha){setR('es-typ','ord');setR('art',ha);}setR('es-modus',p.get('m')||'vor');setR('mv',p.get('mv')||'0');setR('gtk',p.get('k'));setR('es-grund',p.get('g'));setR('es-neu',p.get('nb'));setR('es-doku',p.get('dk'));
+ var ha=p.get('art');if(ha==='337c')setR('es-typ','frist');else if(ha==='gt')setR('es-typ','ord');else if(ha){setR('es-typ','ord');setR('art',ha);}setR('es-modus',p.get('m')||'vor');setR('mv',p.get('mv')||'0');setR('gtk',p.get('k'));if(p.get('pv')==='1'||ha==='gt')setR('es-pv','ja');setR('es-grund',p.get('g'));setR('es-neu',p.get('nb'));setR('es-doku',p.get('dk'));
  [['es-dj','dj'],['es-alter','al'],['es-lohn','l']].forEach(function(x){var el=document.getElementById(x[0]);if(el&&p.get(x[1])!==null)el.value=p.get(x[1]);});
  var x13=document.getElementById('es-13');if(x13)x13.checked=p.get('x13')==='1';
  var fa=(p.get('f')||'').split('.');[].forEach.call(f.querySelectorAll('input[name=fak]'),function(x){x.checked=fa.indexOf(x.value)>=0;});
@@ -803,7 +811,9 @@ var KG=document.getElementById('es-kg'),KGW=document.getElementById('es-kg-w'),K
 function kgOk(){if(artVal()!=='keine')return true;var g=chk('es-grund');if(!g)return false;return g.value==='wirt'?!!chk('es-neu'):!!chk('es-doku');}
 function kgZeigen(){if(!KG)return;var av=artVal(),k=av==='keine',g=chk('es-grund');KG.hidden=!k;KGW.hidden=!(k&&g&&g.value==='wirt');KGP.hidden=!(k&&g&&g.value==='pers');if(KGE&&kgOk())KGE.hidden=true;
  var ty=chk('es-typ'),QA=document.getElementById('es-q-art'),RS=document.getElementById('es-rest'),PE2=document.getElementById('es-path-err');
- if(QA)QA.hidden=!(ty&&ty.value==='ord');f.dataset.art=av;if(RS)RS.hidden=!pathOk();if(PE2)PE2.hidden=true;}
+ if(QA)QA.hidden=!(ty&&ty.value==='ord');f.dataset.art=av;if(RS)RS.hidden=!pathOk();var GTF=document.getElementById('es-gt');if(GTF)GTF.hidden=!pvJa();
+ var fr=!!(ty&&ty.value==='frist');[].forEach.call(f.querySelectorAll('[data-nofrist]'),function(l){l.hidden=fr;var i=l.querySelector('input');if(fr&&i&&i.checked)i.checked=false;});
+ var IT=document.getElementById('es-inf-t');if(IT){var sel=fr?ty:chk('art'),lb=sel&&sel.closest('label'),bb=lb&&lb.querySelector('b');IT.textContent=bb?'«'+bb.textContent.trim()+'»':'das';}if(PE2)PE2.hidden=true;}
 /* Ablauf vollständig? Liefert das erste offene Element oder null */
 function pathFehlt(){var ty=chk('es-typ');if(!ty)return document.getElementById('es-q-typ');if(ty.value==='frist')return null;
  var a=chk('art');if(!a)return document.getElementById('es-q-art');if(a.value==='keine'&&!kgOk())return KG;return null;}
@@ -870,15 +880,18 @@ def art_ico(k):
     return f'<span class="es-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">{ART_ICO[k]}</svg></span>'
 
 
+ES_INFO_HTML = {
+ "keine": "<ul><li>In der Schweiz gilt die Kündigungsfreiheit: Eine ordentliche Kündigung braucht keinen besonderen Grund, etwa bei einer Reorganisation, ungenügender Leistung oder einfach, weil die Zusammenarbeit nicht passt.</li><li>Ein Risiko besteht nur, wenn die Person geltend macht, der wahre Grund sei verpönt, oder die Art der Kündigung sei missbräuchlich gewesen, etwa ohne Anhörung nach vielen Dienstjahren.</li></ul><p>Die Schätzung zeigt, was Gerichte in solchen Fällen zusprachen, wenn sie die Kündigung doch als missbräuchlich beurteilten. Meist ist das nicht der Fall.</p>",
+ "336a": "<ul><li>Rachekündigung: Die Person hat berechtigte Ansprüche geltend gemacht, etwa Lohn, Überstunden oder eine Beschwerde wegen Mobbing, und wird deshalb entlassen.</li><li>Wegen einer persönlichen Eigenschaft ohne Bezug zur Arbeit, etwa Alter, Herkunft, Religion, sexuelle Orientierung oder eine Krankheit, welche die Arbeit nicht beeinträchtigt.</li><li>Weil die Person ein verfassungsmässiges Recht ausübt, Militär- oder Zivildienst leistet, einer Gewerkschaft angehört oder gewählte Personalvertretung ist.</li><li>Um Ansprüche zu vereiteln, etwa kurz vor einer Treueprämie, einem Bonus oder einer Abgangsentschädigung.</li><li>Bei einer Massenentlassung ohne Konsultation der Arbeitnehmervertretung (hier höchstens 2 Monatslöhne).</li><li>Wegen der Art und Weise: zum Beispiel eine langjährige ältere Mitarbeiterin, die ohne Anhörung und ohne Suche nach milderen Lösungen entlassen wird, oder eine Kündigung, nachdem die Arbeitgeberin gegen Mobbing nichts unternommen hat.</li></ul><p>Die Person muss den Missbrauch beweisen; Gerichte lassen aber Indizien genügen, etwa einen vorgeschobenen oder schlecht belegten Grund.</p><p>Die Kündigung bleibt gültig. Die Person muss bis Ende der Kündigungsfrist schriftlich Einsprache erheben und kann dann eine Entschädigung von bis zu 6 Monatslöhnen verlangen (Art. 336 bis 336b OR).</p>",
+ "337c": "<ul><li>Fristlos darf nur kündigen, wem die Fortsetzung bis zum Ende der Kündigungsfrist nicht zuzumuten ist: bei einer schweren Verfehlung wie Diebstahl, Gewalt oder schwerer Beleidigung, sonst erst nach einer Verwarnung.</li><li>Ungerechtfertigt ist sie typischerweise, wenn der Vorwurf nicht bewiesen ist, die Verfehlung zu leicht war, keine Verwarnung vorausging oder die Arbeitgeberin mehr als ein paar Arbeitstage zugewartet hat.</li><li>Krankheit oder eine andere unverschuldete Verhinderung ist nie ein wichtiger Grund.</li></ul><p><b>Reicht in der Regel, auch ohne Verwarnung:</b></p><ul><li>Diebstahl, Veruntreuung oder Spesenbetrug, der nachgewiesen ist</li><li>Tätlichkeiten, Drohungen oder schwere Beleidigungen gegenüber Vorgesetzten, Mitarbeitenden oder Kundschaft</li><li>Schwere sexuelle Belästigung</li><li>Konkurrenzieren der Arbeitgeberin während der Anstellung, etwa Kundschaft abwerben</li><li>Vorgetäuschte Arbeitsunfähigkeit, wenn sie klar belegt ist</li></ul><p><b>Reicht in der Regel nicht:</b></p><ul><li>Ungenügende Leistung, Fehler bei der Arbeit oder fehlende Eignung</li><li>Gelegentliches Zuspätkommen, private Internetnutzung oder einzelne Pausenüberschreitungen</li><li>Konflikte im Team oder Kritik an Vorgesetzten im üblichen Rahmen</li><li>Leichtere Verfehlungen ohne vorherige schriftliche Verwarnung</li></ul><p><b>Heikel, je nach Umständen:</b></p><ul><li>Ein blosser Verdacht: Die Arbeitgeberin muss ihn sofort und sorgfältig abklären und die Person anhören. Erweist er sich als falsch, ist die Kündigung meist ungerechtfertigt.</li><li>Kleine Beträge, etwa Waren von geringem Wert: Bei Kaderleuten oder in Vertrauensstellungen eher genügend, sonst oft erst nach Verwarnung.</li><li>Wiederholte Verstösse trotz Verwarnung, etwa Arbeitsverweigerung oder unentschuldigtes Fernbleiben: genügend, wenn die Verwarnung klar mit der Kündigung gedroht hat.</li><li>Alkohol am Arbeitsplatz, Äusserungen in sozialen Medien oder Verhalten in der Freizeit: abhängig von Funktion, Schwere und Folgen für den Betrieb.</li><li>Zuwarten: Wer länger als zwei bis drei Arbeitstage nach Kenntnis wartet, verliert in der Regel das Recht zur fristlosen Kündigung.</li></ul><p>Folge: Lohn bis zum Ende der ordentlichen Kündigungsfrist und zusätzlich eine Entschädigung von bis zu 6 Monatslöhnen (Art. 337 und 337c OR).</p>",
+ "glg": "<ul><li>Kündigung wegen des Geschlechts, des Zivilstands, der familiären Situation oder einer Schwangerschaft, etwa nach Bekanntgabe der Schwangerschaft, nach dem Mutterschaftsurlaub oder wegen des Wunsches nach Teilzeit für die Kinderbetreuung.</li><li>Indirekte Diskriminierung: Eine neutral wirkende Regel trifft vor allem ein Geschlecht, zum Beispiel wenn bei einem Abbau zuerst Teilzeitstellen wegfallen.</li><li>Kündigung als Reaktion auf eine Beschwerde wegen Diskriminierung oder sexueller Belästigung: Während des Verfahrens und sechs Monate danach gilt ein besonderer Kündigungsschutz (Art. 10 GlG).</li></ul><p>Die Person muss die Diskriminierung nur glaubhaft machen; dann muss die Arbeitgeberin beweisen, dass die Kündigung andere Gründe hatte. Entschädigung bis 6 Monatslöhne (Art. 3, 5 und 6 GlG). Andere Merkmale wie Alter oder Herkunft fallen nicht unter das Gleichstellungsgesetz, sondern unter die missbräuchliche Kündigung.</p>"
+}
+
+
 def es_infos():
-    """Ein Aufklapper «Wann trifft das zu?»; gezeigt wird der Teil zur gewählten Fallart."""
-    teile = []
-    for k in ("keine", "336a", "337c", "glg", "gt"):
-        L = ES_INFO.get(k, [])
-        if L:
-            li = "".join(f"<li>{t}</li>" for t in L[:-1])
-            teile.append(f'<div class="es-inf" data-a="{k}"><ul>{li}</ul><p>{L[-1]}</p></div>')
-    return f'<details class="es-info"><summary>Wann trifft das zu?</summary>{"".join(teile)}</details>'
+    """Ein Aufklapper «Wann trifft … zu?»; gezeigt wird der Teil zur gewählten Kündigungsart (CSS über data-art)."""
+    teile = "".join(f'<div class="es-inf" data-a="{k}">{v}</div>' for k, v in ES_INFO_HTML.items())
+    return f'<details class="es-info"><summary>Wann trifft <span id="es-inf-t">das</span> zu?</summary>{teile}</details>'
 
 
 def es_info(k):
@@ -910,8 +923,10 @@ def bericht_teil(B_, up, R):
     doc_ico = '<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>'
     html_ = f"""<section id="es-s4" class="es-st es-st4" data-s="4" hidden aria-labelledby="es-b-h">
 <div class="es-b-kopf"><span class="es-b-ico">{doc_ico}</span><div><span class="es-st-nr">Letzter Schritt</span>
-<h2 id="es-b-h" tabindex="-1">Risikoanalyse als PDF</h2>
-<p class="es-st-lead">Dein Bericht auf zwei bis drei Seiten: Angaben zum Fall, Kostenrisiko, Begründung, die ähnlichsten Urteile und die Gesetzesartikel im Anhang. Kostenlos.</p></div></div>
+<h2 id="es-b-h" tabindex="-1">Empfehlung und Bericht</h2>
+<p class="es-st-lead">Die wichtigsten Empfehlungen für deinen Fall auf einen Blick. Ausführlich begründet stehen sie im PDF-Bericht, zusammen mit Angaben zum Fall, Kostenrisiko, den ähnlichsten Urteilen und den Gesetzesartikeln im Anhang. Kostenlos.</p></div></div>
+<div id="es-p-empf"></div>
+<h3 class="es-b-h3">Ausführlicher Bericht als PDF</h3>
 <form id="es-bf" class="calc es-bf" novalidate>
 <details class="es-bfeld"><summary>Angaben zum Fall ergänzen <small class="es-opt">optional</small></summary><small class="es-hint es-hint-top">Name, Funktion und Sachverhalt erscheinen nur im PDF und bleiben in deinem Browser.</small>
 <div class="calc-grid">
@@ -1019,13 +1034,13 @@ def build_rechner(B_, R, K):
          "Kündigungsgrund sauber dokumentieren, vorher anhören und bei Leistungsmängeln schriftlich verwarnen, Sperrfristen prüfen und nicht kurz nach einer berechtigten Forderung kündigen. Fristlos nur bei schwerer Verfehlung und innert weniger Arbeitstage. Im Streitfall ist ein Vergleich oft günstiger als ein Urteil; die geschätzte Spanne hilft als Verhandlungsbasis."),
     ]
     faq_html = "".join(f'<details class="faq-item"><summary>{e(qq)}</summary><p>{e(a)}</p></details>' for qq, a in faq)
-    fak = "".join(f'<label class="es-chk"><input type="checkbox" name="fak" value="{k}"> {e(v)}</label>' for k, v in FAKTOR_DE.items() if k != "mitverschulden")
+    fak = "".join(f'<label class="es-chk"{" data-nofrist" if k in ("schwanger", "gewerkschaft") else ""}><input type="checkbox" name="fak" value="{k}"> {e(v)}</label>' for k, v in FAKTOR_DE.items() if k not in ("mitverschulden", "persoenlichkeit"))
     gtw = "".join(f'<label class="es-seg"><input type="radio" name="gtk" value="{k}"{" checked" if k == "mobbing" else ""}> <span>{e(v)}</span></label>' for k, v in GT_KAT.items())
     mvw = "".join(f'<label class="es-seg"><input type="radio" name="mv" value="{v}"{" checked" if v == "0" else ""}> <span>{e(t)}</span></label>'
                   for v, t in (("0", "keines"), ("0-0.2", "leicht (0–20 %)"), ("0.2-0.5", "erheblich (20–50 %)"), ("0.5-1", "schwer (50–100 %)")))
     bericht_html, bericht_js, modus_html = bericht_teil(B_, up, R)
     warn_ico = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>'
-    schritte = ["Person", "Sachverhalt", "Ergebnis"] + (["Bericht"] if bericht_html else [])
+    schritte = ["Person", "Sachverhalt", "Ergebnis"] + (["Empfehlung und Bericht"] if bericht_html else [])
     cur1 = ' aria-current="step"'
     prog = '<ol class="es-prog" id="es-prog" aria-label="Schritte">' + "".join(
         f'<li><button type="button" data-go="{i}"{cur1 if i == 1 else " disabled"}><i>{i}</i><span>{t}</span></button></li>'
@@ -1050,12 +1065,11 @@ def build_rechner(B_, R, K):
 <label class="es-card"><input type="radio" name="es-typ" value="ord">{art_ico('ord')}<span><b>Ordentliche Kündigung</b><small>mit Kündigungsfrist</small></span></label>
 <label class="es-card"><input type="radio" name="es-typ" value="frist">{art_ico('337c')}<span><b>Fristlose Kündigung</b><small>sofortige Auflösung aus wichtigem Grund (Art. 337 OR)</small></span></label>
 </div></fieldset>
-<fieldset class="es-qb es-arts" id="es-q-art" hidden><legend>Liegen besondere Gründe vor? {qb("es-art-hint")}</legend><small class="es-hint" id="es-art-hint" hidden>Welchen Vorwurf könnte die betroffene Person gegen die Arbeitgeberin erheben? Wenn keiner im Raum steht, wähle «Keine besonderen Gründe».</small>
+<fieldset class="es-qb es-arts" id="es-q-art" hidden><legend>Liegen besondere Umstände vor?</legend><small class="es-hint es-hint-top" id="es-art-hint">Wähle, was die betroffene Person geltend machen könnte, also welches Risiko besteht. Steht nichts davon im Raum, wähle «Keine besonderen Umstände».</small>
 <div class="es-cards">
-<label class="es-card es-card-w"><input type="radio" name="art" value="keine">{art_ico('keine')}<span><b>Keine besonderen Gründe</b><small>wirtschaftliche oder persönliche Gründe, ohne besonderen Vorwurf</small></span></label>
+<label class="es-card es-card-w"><input type="radio" name="art" value="keine">{art_ico('keine')}<span><b>Keine besonderen Umstände</b><small>wirtschaftliche oder persönliche Gründe, ohne besonderen Vorwurf</small></span></label>
 <label class="es-card"><input type="radio" name="art" value="336a">{art_ico('336a')}<span><b>Missbräuchliche Kündigung</b><small>Vorwurf: Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>
 <label class="es-card"><input type="radio" name="art" value="glg">{art_ico('glg')}<span><b>Diskriminierende Kündigung</b><small>wegen des Geschlechts, z.B. Schwangerschaft (Art. 5 GlG)</small></span></label>
-<label class="es-card es-card-w"><input type="radio" name="art" value="gt">{art_ico('gt')}<span><b>Persönlichkeitsverletzung oder Mobbing</b><small>Genugtuung in Franken (Art. 328 und 49 OR), auch zusätzlich zur Kündigung</small></span></label>
 </div></fieldset>
 <div id="es-kg" class="es-kg es-qb" hidden>
 <fieldset><legend>Welcher Grund liegt der Kündigung zugrunde?</legend><div class="es-segs">
@@ -1072,17 +1086,22 @@ def build_rechner(B_, R, K):
 </div></fieldset>
 <p class="es-kg-err" id="es-kg-err" role="alert" hidden>Bitte beantworte noch die Fragen zum Grund der Kündigung.</p>
 </div>
-<fieldset id="es-gt" class="es-qb" hidden><legend>Was ist passiert? {qb("es-gt-hint")}</legend><small class="es-hint" id="es-gt-hint" hidden>Eine Genugtuung gibt es nur bei einer schweren Verletzung der Persönlichkeit. Wenn auch die Kündigung missbräuchlich war, gilt die Entschädigung dafür einen Teil schon ab.</small><div class="es-segs es-segs-col">{gtw}</div></fieldset>
+
 <div id="es-alt" class="es-alt" role="note" hidden>
 <div id="es-alt-f"><p class="es-alt-h">{warn_ico}<b>Erhöhtes Risiko: ältere Person mit langer Dienstzeit</b></p>
 <p>Bei älteren Mitarbeitenden mit vielen Dienstjahren verlangt das Bundesgericht eine erhöhte Fürsorgepflicht: die Person frühzeitig informieren und anhören und nach milderen Lösungen suchen, etwa einer anderen Stelle, einem tieferen Pensum oder einer Frühpensionierung. Fehlt das, kann die Kündigung missbräuchlich sein, und die Entschädigung fällt höher aus (BGE 132 III 115, BGer 4A_384/2014).</p>
 <label class="es-chk es-alt-chk"><input type="checkbox" id="es-alt-anh"> Anhörung oder Suche nach milderen Lösungen fehlt</label></div>
-<p id="es-alt-ab" hidden><b>Abgangsentschädigung:</b> Ab 50 Jahren und 20 Dienstjahren ist zudem eine Abgangsentschädigung von 2 bis 8 Monatslöhnen geschuldet, soweit sie nicht durch Pensionskassenleistungen des Arbeitgebers abgedeckt ist (Art. 339b bis 339d OR).</p>
+<p id="es-alt-ab" hidden><b>Abgangsentschädigung:</b> Ab 50 Jahren und 20 Dienstjahren sieht das Gesetz zudem eine Abgangsentschädigung von 2 bis 8 Monatslöhnen vor (Art. 339b bis 339d OR). In der Praxis kommt sie aber kaum vor: Die Pensionskassenleistungen, die der Arbeitgeber finanziert hat, dürfen angerechnet werden und decken sie fast immer ab. Zum Tragen kommen kann sie etwa, wenn die Person wegen eines tiefen Lohns oder eines kleinen Pensums lange nicht in der Pensionskasse versichert war, oder wenn Arbeitsvertrag, GAV oder Sozialplan ausdrücklich eine Abgangsentschädigung vorsehen.</p>
 </div>
 <div id="es-rest" hidden>
+<fieldset class="es-qb" id="es-q-pv"><legend>Steht zusätzlich eine Persönlichkeitsverletzung im Raum? {qb("es-pv-hint")}</legend><small class="es-hint" id="es-pv-hint" hidden>Zum Beispiel Mobbing über längere Zeit, sexuelle Belästigung, eine Rufschädigung wie ein unbewiesener Diebstahlvorwurf vor dem Team, oder eine verletzende Art der Kündigung. Dafür kann das Gericht zusätzlich zur Entschädigung eine Genugtuung in Franken zusprechen (Art. 328 und 49 OR), aber nur bei einer schweren Verletzung. Das kommt bei jeder Kündigungsart vor, muss aber nicht.</small><div class="es-segs">
+<label class="es-seg"><input type="radio" name="es-pv" value="nein" checked> <span>Nein</span></label>
+<label class="es-seg"><input type="radio" name="es-pv" value="ja"> <span>Ja, möglicherweise</span></label>
+</div></fieldset>
+<fieldset id="es-gt" class="es-qb" hidden><legend>Welche Verletzung steht im Raum? {qb("es-gt-hint")}</legend><small class="es-hint" id="es-gt-hint" hidden>Eine Genugtuung gibt es nur bei einer schweren Verletzung der Persönlichkeit. Wenn auch die Kündigung missbräuchlich war, gilt die Entschädigung dafür einen Teil schon ab.</small><div class="es-segs es-segs-col">{gtw}</div></fieldset>
 {es_infos()}
-<details class="es-more"><summary>Besondere Umstände und Mitverschulden <small class="es-opt">optional</small></summary>
-<fieldset class="es-kd"><legend>Was trifft auf den Fall zu? <small class="es-opt">leer lassen, wenn nichts davon zutrifft</small></legend><div class="es-chks">{fak}</div></fieldset>
+<details class="es-more"><summary>Weitere Risikopunkte und Mitverschulden <small class="es-opt">optional</small></summary>
+<fieldset class="es-kd"><legend>Was könnte die Person realistischerweise geltend machen?</legend><small class="es-hint es-hint-top">Kreuze an, was im Streitfall vorgebracht werden könnte oder wo du ein Risiko siehst, auch wenn du es selbst anders beurteilst. Leer lassen, wenn nichts davon zutrifft.</small><div class="es-chks">{fak}</div></fieldset>
 <fieldset><legend>Mitverschulden der gekündigten Person {qb("es-mv-hint")}</legend><div class="es-segs">{mvw}</div><small class="es-hint" id="es-mv-hint" hidden>Hat die gekündigte Person die Kündigung mitverursacht, etwa durch eigenes Fehlverhalten? Dann senken Gerichte die Entschädigung. Die Prozente geben den Abzug an.</small></fieldset>
 </details>
 </div>
@@ -1092,14 +1111,13 @@ def build_rechner(B_, R, K):
 </form>"""
     doc_svg = '<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>'
     cta = (f"""<div class="es-cta"><span class="es-b-ico" aria-hidden="true">{doc_svg}</span>
-<div><p class="es-cta-h">Umfassender Bericht als PDF</p><p>Hier siehst du die Kurzfassung. Der Bericht enthält alles ausführlich und eignet sich zum Weiterleiten, etwa an die Geschäftsleitung oder die Rechtsberatung: Angaben zum Fall, Kostenrisiko mit allen Annahmen, sämtliche Empfehlungen, die ähnlichsten Urteile und die Gesetzestexte im Anhang. Kostenlos.</p>
-<button type="button" class="btn" data-go="4">PDF-Bericht erstellen →</button></div></div>""" if bericht_html else
+<div><p class="es-cta-h">Empfehlung und umfassender Bericht</p><p>Im nächsten Schritt siehst du, wie du das Risiko minderst. Der PDF-Bericht enthält alles ausführlich und eignet sich für das Dossier oder zum Weiterleiten an Vorgesetzte oder die Geschäftsleitung: Angaben zum Fall, Kostenrisiko mit allen Annahmen, sämtliche Empfehlungen, die ähnlichsten Urteile und die Gesetzestexte im Anhang. Kostenlos.</p>
+<button type="button" class="btn" data-go="4">Zu Empfehlung und Bericht →</button></div></div>""" if bericht_html else
            f'<div id="es-nl" class="es-nl" hidden>{B_.nl_inline(up, "Neue Urteile zu Kündigung und Entschädigung", "Jeden Dienstag die neuen Entscheide zu Kündigungen, kurz eingeordnet aus Arbeitgebersicht, dazu die wichtigsten HR-News der Woche. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>')
     s3 = f"""<section id="es-s3" class="es-st es-st3" data-s="3" hidden aria-labelledby="es-s3-h">
 <div><span class="es-st-nr">Schritt 3</span><h2 id="es-s3-h" tabindex="-1">Das Ergebnis</h2></div>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
 {'<div id="es-p-vg" class="es-sec"></div>' if bericht_html else ''}
-<div id="es-p-empf"></div>
 {cta}
 <details class="es-mehr"><summary>Mehr Details: Einordnung, ähnlichste Urteile und Berechnung</summary>
 <div id="es-p-erg" class="es-panel"></div>
@@ -1110,7 +1128,7 @@ def build_rechner(B_, R, K):
     body = f"""<section class="cat-hero es-hero" style="{B_.cat_style('arbeitsrecht')}"><div class="wrap">
   <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="{up}tools.html">Tools</a> › <a href="index.html">Rechner</a></div>
   <h1>Kündigungscheck: Risiko und Entschädigung</h1>
-  <p class="lead">Was kostet eine Kündigung, und wie gross ist das Risiko? In wenigen Schritten zur Einschätzung, gestützt auf {n} Schweizer Urteile.</p></div>
+  <p class="lead">Was kostet eine Kündigung, und wie gross ist das Risiko? In wenigen Schritten zur Einschätzung, gestützt auf {n} Schweizer Urteile. Am Ende erhältst du die Risikoanalyse als PDF für HR oder die Geschäftsleitung, kostenlos.</p></div>
 </div></section>
 <div class="es-app es-wiz calc-page" id="es-app" style="{B_.cat_style('arbeitsrecht')}">
 {prog}
