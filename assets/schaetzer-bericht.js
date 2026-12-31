@@ -17,7 +17,7 @@
     'gt': T('Persönlichkeitsverletzung oder Mobbing: Genugtuung (Art. 328 und 49 OR)')
   };
   var ARTK = { '336a': T('Missbräuchliche Kündigung'), '337c': T('Ungerechtfertigte fristlose Kündigung'), 'glg': T('Diskriminierende Kündigung') };
-  var FK = { rache: T('Rachekündigung'), krankheit: T('Krankheit'), schwanger: T('Schwangerschaft'), gewerkschaft: T('Gewerkschaft oder Personalvertretung'),
+  var FK = { rache: T('Rachekündigung'), krankheit: T('Krankheit'), schwanger: T('Schwangerschaft'), gewerkschaft: T('Gewerkschaft oder Personalvertretung'), eigenschaft: T('persönliche Eigenschaft oder Grundrecht'), dienst: T('Militär-, Zivil- oder Schutzdienst'), vereitelung: T('Vereitelung von Ansprüchen'),
     persoenlichkeit: T('Persönlichkeitsverletzung'), verdacht: T('unbewiesener Verdacht'), anhoerung: T('ohne Anhörung oder Verwarnung'), mitverschulden: T('Mitverschulden') };
   var GK = { mobbing: T('Mobbing oder sexuelle Belästigung'), ruf: T('Rufschädigung oder ungerechtfertigter Verdacht'), diskrim: T('Diskriminierung'), andere: T('verletzende Kündigung oder andere Verletzung der Fürsorgepflicht') };
   var MV = { '0': T('keines'), '0-0.2': T('leicht (Abzug 0–20 %)'), '0.2-0.5': T('erheblich (Abzug 20–50 %)'), '0.5-1': T('schwer (Abzug 50–100 %)') };
@@ -48,14 +48,15 @@
     return { p: P_STUFE[st], nichts: 0, stufe: st, quelle: '' };
   }
   // Rechtliche Einstufung: 0 gering, 1 mittel, 2 hoch
-  var W_FAK = { rache: 2, gewerkschaft: 2, schwanger: 2, krankheit: 1, verdacht: 1, anhoerung: 1 };
+  var W_FAK = { rache: 2, gewerkschaft: 2, schwanger: 2, eigenschaft: 2, dienst: 2, vereitelung: 1, krankheit: 1, verdacht: 1, anhoerung: 1 };
   function stufe(S, vor) {
     if (!S || S.art === 'gt') return null;
     var facA = S.fac || [], pv = facA.indexOf('persoenlichkeit') >= 0;
     if (S.null0) return pv ? 1 : 0;
     var fac = S.facU || facA.filter(function (k) { return k !== 'persoenlichkeit'; }), st = 0, n = 0;
-    // Bei fristloser Kündigung sind Verwarnung und Zeitpunkt über die eigenen Fragen erfasst, «ohne Anhörung oder Verwarnung» zählt dort nicht zusätzlich
-    if (S.art === '337c') fac = fac.filter(function (k) { return k !== 'anhoerung'; });
+    // Bei fristloser Kündigung sind Verwarnung und Zeitpunkt über die eigenen Fragen erfasst, «ohne Anhörung oder Verwarnung» zählt dort nicht zusätzlich.
+    // Die Sperrfristen bei Krankheit (Art. 336c OR) gelten für die fristlose Kündigung nicht; die übrigen Umstände betreffen nur die ordentliche Kündigung.
+    if (S.art === '337c') fac = fac.filter(function (k) { return ['anhoerung', 'krankheit', 'schwanger', 'gewerkschaft', 'eigenschaft', 'dienst', 'vereitelung'].indexOf(k) < 0; });
     if (S.art === '337c' && S.fk) {
       // Fristlos: zu spät, ohne Verwarnung oder nur Verdacht = hoch; schwere Verfehlung oder Wiederholung trotz Verwarnung,
       // rasch umgesetzt = gering, bei einer einzelnen Verfehlung ab 5 Dienstjahren mittel, ab 15 hoch (vgl. BGer 4A_444/2026)
@@ -153,7 +154,7 @@
     if (S.art === 'gt') {
       box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + T('Für die Genugtuung gibt es keine Auswertung zur Erfolgschance vor Gericht. Die Vergleichsrechnung steht deshalb nur für Kündigungen zur Verfügung. Der PDF-Bericht enthält die Spanne und die ähnlichsten Urteile.') + '</p>';
     } else if (S.null0) {
-      box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + T('Nach deinen Angaben ist die Kündigung nicht missbräuchlich. Ein Vergleich drängt sich nicht auf; die Vergleichsrechnung entfällt.') + '</p>';
+      box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + ((S.fac || []).indexOf('persoenlichkeit') >= 0 ? T('Nach deinen Angaben ist die Kündigung nicht missbräuchlich; offen bleibt eine allfällige Genugtuung. Die Vergleichsrechnung für eine Entschädigung entfällt.') : T('Nach deinen Angaben ist die Kündigung nicht missbräuchlich. Ein Vergleich drängt sich nicht auf; die Vergleichsrechnung entfällt.')) + '</p>';
     } else if (!S.lohn) {
       box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + T('Gib in Schritt 1 den <b>Monatslohn</b> ein. Dann rechnet der Schätzer aus, bis zu welchem Betrag ein Vergleich wirtschaftlich günstiger ist als ein Prozess.') + '</p>';
     } else {
@@ -299,7 +300,8 @@
     var sperr = S.dj === null ? 90 : (S.dj < 1 ? 30 : (S.dj < 5 ? 90 : 180));
     if (vor) {
       if (has('schwanger')) add('Nicht während der Sperrfrist kündigen', T('Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung nichtig (Art. 336c OR). Warte das Ende der Sperrfrist ab.'));
-      if (has('krankheit')) add('Sperrfrist bei Krankheit beachten', T('Nach der Probezeit gilt: ist die Person krank oder verunfallt, ist eine Kündigung während {0} Tagen nichtig (Art. 336c OR). Kündige erst danach und halte den Zeitpunkt fest.', sperr));
+      if (has('dienst') && S.art !== '337c') add('Dienstpflicht ist kein Kündigungsgrund', T('Militär-, Zivil- oder Schutzdienst und andere gesetzliche Pflichten dürfen kein Kündigungsgrund sein (Art. 336 Abs. 1 lit. e OR). Während des Dienstes, bei mehr als elf Diensttagen auch vier Wochen davor und danach, ist eine Kündigung zudem nichtig (Art. 336c OR).'));
+      if (has('krankheit') && S.art !== '337c') add('Sperrfrist bei Krankheit beachten', T('Nach der Probezeit gilt: ist die Person krank oder verunfallt, ist eine Kündigung während {0} Tagen nichtig (Art. 336c OR). Kündige erst danach und halte den Zeitpunkt fest.', sperr));
       if (gt || has('persoenlichkeit')) add('Konflikt abklären, Person schützen', T('Mobbing- oder Belästigungsvorwürfe untersuchen, etwa durch eine externe Stelle, und Schutzmassnahmen treffen (Art. 328 OR). Eine Kündigung ersetzt diese Pflicht nicht.'));
       if (S.keine && S.grund === 'wirt' && S.nb === 'ja') add('Wahren Grund benennen', T('Wird die Stelle neu besetzt, trägt der wirtschaftliche Grund nicht. Benenne und dokumentiere den wahren Grund, etwa Leistung oder Verhalten. Soll der wirtschaftliche Grund gelten, warte mindestens sechs Monate, bis du die Stelle neu ausschreibst.'));
       if (S.keine && S.grund === 'wirt' && S.nb !== 'ja') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung. Schreibe die Stelle mindestens sechs Monate lang nicht neu aus, sonst wirkt der Grund vorgeschoben.'));
@@ -314,7 +316,10 @@
       if (abg) add('Abgangsentschädigung klären', T('Ab 50 Jahren und 20 Dienstjahren ist eine Abgangsentschädigung geschuldet, soweit Pensionskassenleistungen des Arbeitgebers sie nicht abdecken (Art. 339b bis 339d OR).'));
       if (has('verdacht')) add('Vorwürfe abklären und belegen', T('Sachverhalt untersuchen, Beweise sichern und die Person anhören, bevor du entscheidest. Ein unbewiesener Vorwurf erhöht die Entschädigung deutlich.'));
       if (has('rache')) add('Zeitlichen Abstand zu Forderungen wahren', T('Hat die Person kürzlich Ansprüche geltend gemacht oder sich beschwert, muss der Kündigungsgrund klar davon unabhängig und belegt sein (Art. 336 Abs. 1 lit. d OR).'));
+      if (has('eigenschaft')) add('Sachlichen Grund belegen', T('Persönliche Eigenschaften wie Herkunft, Religion, Alter oder sexuelle Orientierung und die Ausübung von Grundrechten dürfen kein Kündigungsgrund sein (Art. 336 Abs. 1 lit. a und b OR). Stütze die Kündigung auf einen davon unabhängigen, dokumentierten Grund.'));
+      if (has('vereitelung')) add('Zeitpunkt der Kündigung prüfen', T('Eine Kündigung kurz vor einem Anspruch, etwa einem Bonus, einem Dienstjubiläum oder einer Vorsorgeleistung, ist missbräuchlich, wenn sie diesen vereiteln soll (Art. 336 Abs. 1 lit. c OR). Halte den davon unabhängigen Grund fest.'));
       if (has('gewerkschaft')) add('Unabhängigen Grund belegen', T('Bei Gewerkschaftstätigkeit oder Personalvertretung nur mit klar dokumentiertem, davon unabhängigem Grund kündigen (Art. 336 Abs. 2 OR).'));
+      if (S.art === 'glg') add('Schutz nach einer Beschwerde beachten', T('Hat sich die Person über eine Diskriminierung oder Belästigung beschwert oder ein Verfahren eingeleitet, ist eine Kündigung ohne begründeten Anlass anfechtbar, während des Verfahrens und sechs Monate danach. Das Gericht kann die Wiedereinstellung anordnen (Art. 10 GlG).'));
       if (S.art === 'glg' || has('schwanger')) add('Geschlechtsneutral begründen', T('Kein Bezug zu Geschlecht, Schwangerschaft oder Familie. Macht die Person eine Diskriminierung glaubhaft, musst du den sachlichen Grund beweisen (Art. 6 GlG).'));
       if (!gt) add('Grund sauber dokumentieren', T('Kündigungsgrund sachlich festhalten: Gespräche, Zielvereinbarungen und Vorfälle mit Datum. Auf Verlangen musst du die Kündigung schriftlich begründen (Art. 335 Abs. 2 OR).'));
       if (!gt && S.art !== '337c' && !(S.keine && S.grund === 'wirt') && !(S.keine && S.dk)) add('Vorher verwarnen', T('Bei Leistungs- oder Verhaltensmängeln zuerst schriftlich verwarnen und eine Frist zur Verbesserung setzen. So ist der Grund belegt und die Kündigung nachvollziehbar.'));
@@ -325,6 +330,9 @@
       if (!gt) add('Respektvoll kündigen', T('Kündigungsgespräch vorbereiten und unter vier Augen sachlich führen. Freistellung, ein faires Zeugnis und Unterstützung bei der Stellensuche entschärfen Konflikte.'));
     } else {
       if (has('schwanger')) add('Gültigkeit der Kündigung prüfen', T('Wurde während der Schwangerschaft gekündigt, ist die Kündigung nichtig (Art. 336c OR). Kläre das sofort und sprich sie allenfalls nach der Sperrfrist neu aus.'));
+      if (has('krankheit') && S.art !== '337c') add('Sperrfrist prüfen', T('War die Person beim Aussprechen der Kündigung krank oder verunfallt und lief die Sperrfrist von {0} Tagen noch, ist die Kündigung nichtig (Art. 336c OR) und muss danach neu ausgesprochen werden. Wird sie erst während der Kündigungsfrist krank, verlängert sich die Frist um die Dauer der Arbeitsunfähigkeit, höchstens um die Sperrfrist.', sperr));
+      if (has('dienst') && S.art !== '337c') add('Gültigkeit der Kündigung prüfen', T('Wurde während des Dienstes gekündigt, bei mehr als elf Diensttagen auch in den vier Wochen davor oder danach, ist die Kündigung nichtig (Art. 336c OR).'));
+      if (S.art === 'glg') add('Kündigungsschutz nach Art. 10 GlG prüfen', T('Folgte die Kündigung auf eine Beschwerde oder ein Verfahren wegen Diskriminierung oder Belästigung, ist sie ohne begründeten Anlass anfechtbar, während des Verfahrens und sechs Monate danach. Das Gericht kann die Wiedereinstellung anordnen (Art. 10 GlG).'));
       if (S.art === '337c' && S.fk && S.fk.g === 'mittel') add('Grenzfall: Vergleich prüfen', T('Bei einem einmaligen, eher leichten Vorfall halten Gerichte eine fristlose Kündigung oft nicht für gerechtfertigt. Rechne mit Lohn bis Ende der ordentlichen Frist und einer Entschädigung, und prüfe einen Vergleich.'));
       if (S.art === '337c' && S.fk && S.fk.g === 'schwer' && S.dj !== null && S.dj >= 5) add('Dienstzeit mitbedenken', T('Nach langer Dienstzeit beurteilen Gerichte eine fristlose Kündigung wegen eines einmaligen Vorfalls streng. Nach über neun Dienstjahren reichte etwa ein Handywurf in Richtung des Vorgesetzten nicht (BGer 4A_444/2026). Rechne mit Lohn bis Ende der ordentlichen Frist und einer Entschädigung, und prüfe einen Vergleich.'));
       if (S.art === '337c') add('Rechtfertigung kritisch prüfen', T('Ist der wichtige Grund nicht klar belegt, schuldet die Arbeitgeberin den Lohn bis zum Ende der ordentlichen Kündigungsfrist und allenfalls eine Entschädigung. Ein frühes Angebot kann einen Prozess vermeiden.'));
@@ -336,7 +344,6 @@
       if (alt) add('Unterstützung anbieten', T('Bei älteren Mitarbeitenden mit langer Dienstzeit Unterstützung bei der Stellensuche, Outplacement oder eine Lösung mit der Pensionskasse anbieten. Das entschärft den Konflikt und zeigt, dass die Fürsorgepflicht ernst genommen wird.'));
       if (abg) add('Abgangsentschädigung klären', T('Ab 50 Jahren und 20 Dienstjahren ist eine Abgangsentschädigung geschuldet, soweit Pensionskassenleistungen des Arbeitgebers sie nicht abdecken (Art. 339b bis 339d OR).'));
       if (!gt) add('Begründung sachlich und einheitlich', T('Verlangt die Person eine schriftliche Begründung, gib sie sachlich und deckungsgleich mit den Unterlagen (Art. 335 Abs. 2 OR). Widersprüche schaden vor Gericht.'));
-      if (has('krankheit')) add('Kündigungsfrist kann stillstehen', T('Wird die Person während der Kündigungsfrist krank, verlängert sich die Frist um die Dauer der Arbeitsunfähigkeit, höchstens um die Sperrfrist (Art. 336c Abs. 2 OR). Plane den Austritt entsprechend.'));
       if (S.art === '336a' || S.art === 'glg') add('Fristen im Blick behalten', T('Eine Entschädigung wegen missbräuchlicher Kündigung setzt eine schriftliche Einsprache bis zum Ende der Kündigungsfrist voraus; die Klage muss innert 180 Tagen nach dem Austritt folgen (Art. 336b OR).'));
       if (S.mv && S.mv.b) add('Fehlverhalten festhalten', T('Ein Mitverschulden der Person senkt die Entschädigung, aber nur, wenn es belegt ist. Halte Vorfälle schriftlich fest.'));
       if (!S.null0) add('Vergleich prüfen', T('Ein Vergleich vor der Schlichtungsbehörde ist oft günstiger als ein Urteil. Weise die Entschädigung im Vergleich klar aus; dann fallen darauf keine Sozialversicherungsbeiträge an.'));
@@ -390,7 +397,7 @@
     else if (S.art === '337c') k = ['OR 337', 'OR 337c', 'OR 335c'];
     else if (S.art === 'glg') k = ['GlG 3', 'GlG 5', 'OR 336b'];
     else k = ['OR 328', 'OR 49'];
-    if (S.art !== 'gt' && (vor || (S.fac || []).indexOf('krankheit') >= 0 || (S.fac || []).indexOf('schwanger') >= 0)) k.push('OR 336c');
+    if (S.art !== 'gt' && S.art !== '337c' && (vor || ['krankheit', 'schwanger', 'dienst'].some(function (x) { return (S.fac || []).indexOf(x) >= 0; }))) k.push('OR 336c');
     if (vor && S.art !== 'gt') k.unshift('OR 335');
     if (S.gt && S.art !== 'gt') k.push('OR 328', 'OR 49');
     if (S.al !== null && S.dj !== null && S.al >= 50 && S.dj >= 20) k.push('OR 339b', 'OR 339c');
@@ -527,7 +534,7 @@
           kpi(T('Erwartete Kosten eines Prozesses'), chf5(V.oben), T('gewichtet mit dem geschätzten Verlustrisiko')),
           kpi(T('Falls der Prozess verloren geht'), chfR(V.verl.lo, V.verl.hi), T('inkl. Anwalts- und Gerichtskosten'), C.sun)));
         var ann = [];
-        if (S.art === '337c') ann.push(T('Lohn für {0} Monate Kündigungsfrist {1}', fm(V.frist), chf(V.rest)));
+        if (S.art === '337c') ann.push(V.frist === 1 ? T('Lohn für 1 Monat Kündigungsfrist {0}', chf(V.rest)) : T('Lohn für {0} Monate Kündigungsfrist {1}', fm(V.frist), chf(V.rest)));
         ann.push(T('Gerichtskosten {0}', V.gk ? chf(V.gk) : T('keine (bis CHF 30’000)')));
         ann.push(T('Parteientschädigung {0}', chf(V.partei)));
         ann.push(T('eigene Anwaltskosten {0}', chf(V.anwalt)));
