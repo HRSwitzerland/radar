@@ -390,4 +390,7 @@ TR = [
 ('Verwarnung statt fristloser Kündigung prüfen', 'Envisager un avertissement plutôt qu’un licenciement immédiat', 'Valutare un ammonimento invece del licenziamento immediato', 'Consider a warning instead of summary dismissal'),
 ('Grenzfall: Vergleich prüfen', 'Cas limite : examiner une transaction', 'Caso limite: valutare una transazione', 'Borderline case: consider a settlement'),
 ('Kader- oder Vertrauensstellung', 'Poste de cadre ou de confiance', 'Posizione di quadro o di fiducia', 'Management position or position of trust'),
+('Grenzfall trotz Verwarnung', 'Cas limite malgré un avertissement', 'Caso limite nonostante un ammonimento', 'Borderline case despite a warning'),
+('In dieser Konstellation rechtfertigt auch eine Verwarnung die fristlose Kündigung nur ausnahmsweise. Sicherer ist eine ordentliche Kündigung, allenfalls mit Freistellung.', 'Dans cette configuration, même un avertissement ne justifie un licenciement immédiat qu’exceptionnellement. Un licenciement ordinaire, le cas échéant avec libération de l’obligation de travailler, est plus sûr.', 'In questa costellazione anche un ammonimento giustifica il licenziamento immediato solo eccezionalmente. Più sicura è una disdetta ordinaria, eventualmente con esonero dal lavoro.', 'In this situation, even a warning justifies summary dismissal only exceptionally. Ordinary notice, if need be with release from work, is safer.'),
+('Ordentliche Kündigung prüfen', 'Envisager un licenciement ordinaire', 'Valutare una disdetta ordinaria', 'Consider ordinary notice'),
 ]

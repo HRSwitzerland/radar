@@ -1,0 +1,54 @@
+{
+ "stand": "2026-12-31",
+ "zweck": "Von Hand am Urteilstext geprüfte Korrekturen der Entschädigungen: null = Urteil enthält keine rechtskräftige Entschädigung (z. B. im Rechtsmittel aufgehoben, Rückweisung, Zwischenentscheid), mt = korrigierte Anzahl Monatslöhne, art = korrigierte Rechtsgrundlage.",
+ "urteile": {
+  "C/5464/2003": {
+   "mt": 0,
+   "grund": "Berufungsinstanz verweigert die Entschädigung wegen schwerer Mitschuld"
+  },
+  "C/3625/2004": {
+   "mt": 0,
+   "grund": "Berufungsinstanz verweigert die Entschädigung"
+  },
+  "C/6628/2001": null,
+  "4A_624/2018": null,
+  "CACI 15 janvier 2015/29": null,
+  "ZK2 2022 33": {
+   "art": "336a",
+   "grund": "Entschädigung nach Art. 336a OR (Kündigung eines Mitglieds der Personalkommission)"
+  },
+  "CCC.2009.162": {
+   "mt": 2,
+   "grund": "Kassationshof setzt die Entschädigung auf 12300 Franken (2 Monatslöhne) herab"
+  },
+  "CACI 10 novembre 2015/599": null,
+  "CACI 21 décembre 2012/593": null,
+  "C/10450/2016": null,
+  "CACI 18 mai 2022/287": null,
+  "C/10277/2017": {
+   "mt": 4,
+   "grund": "Berufungsinstanz erhöht auf 29000 Franken (4 Monatslöhne)"
+  },
+  "CACIV.2021.48": {
+   "mt": 0.9,
+   "grund": "2000 Franken bei rund 2212 Franken Monatslohn (erste Instanz: 737.50 = ein Drittel)"
+  },
+  "CACI 24 juin 2024/286": null,
+  "CACI 3 juillet 2024/316": null,
+  "CACI 6 décembre 2024/545": null,
+  "CACI 27 novembre 2025/547": null,
+  "12.2025.18": {
+   "mt": 2,
+   "grund": "Berufungsinstanz reduziert von vier auf zwei Monatslöhne (14666 Franken)"
+  },
+  "102 2026 22": null,
+  "C/23490/2002": {
+   "mt": 0,
+   "grund": "Berufungsinstanz streicht die Entschädigung"
+  },
+  "ZKBES.2022.58": {
+   "art": "337c",
+   "grund": "Entschädigung nach Art. 337c Abs. 3 OR, nicht nach GlG"
+  }
+ }
+}

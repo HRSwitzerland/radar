@@ -1458,7 +1458,7 @@ Bundesgericht;4A_206/2019;2019-08-29;fr;VD;abgewiesen;AG;fristlos|bonus;;;
 Bundesgericht;4A_216/2019;2019-08-29;de;FR;nicht_eingetreten;AN;missbraeuchlich;;;
 Bundesgericht;4A_544/2018;2019-08-29;fr;VD;abgewiesen;AG;lohnfortzahlung|persoenlichkeit|gleichstellung;;;
 Bundesgericht;4A_610/2018;2019-08-29;fr;GE;abgewiesen;AN;fristlos|persoenlichkeit;;;
-Bundesgericht;4A_624/2018;2019-09-02;fr;VD;gutgeheissen;AG;fristlos|zeugnis|lohn;337c;1;
+Bundesgericht;4A_624/2018;2019-09-02;fr;VD;gutgeheissen;AG;fristlos|zeugnis|lohn;;;
 Bundesgericht;4D_35/2019;2019-09-05;de;BE;nicht_eingetreten;;;;;
 Bundesgericht;4A_391/2019;2019-09-09;de;AG;nicht_eingetreten;AN;;;;
 Bundesgericht;4A_367/2019;2019-09-12;de;BS;nicht_eingetreten;AN;;;;
@@ -2576,7 +2576,7 @@ Cour de justice Genf;C/6706/2002;2004-01-20;fr;GE;abgewiesen;AN;bonus;;;
 Appellationsgericht Tessin;12.2003.102;2004-01-20;it;TI;teilweise;AG;lohnfortzahlung;;;
 Kantonsgericht Neuenburg;CCC.2003.154;2004-01-23;fr;NE;abgewiesen;;ueberstunden;;;
 Obergericht Schaffhausen;41/2003/1;2004-01-23;;SH;unklar;;;;;
-Cour de justice Genf;C/5464/2003;2004-01-26;fr;GE;gutgeheissen;;fristlos;337c;1;
+Cour de justice Genf;C/5464/2003;2004-01-26;fr;GE;gutgeheissen;;fristlos;337c;0;
 Cour de justice Genf;C/22522/2002;2004-02-04;fr;GE;teilweise;;fristlos|zeugnis|ferien;;;
 Appellationsgericht Tessin;12.2003.66;2004-02-04;it;TI;teilweise;AG;gav;;;
 Cour de justice Genf;C/15781/2001;2004-02-05;fr;GE;gutgeheissen;AN;ueberstunden|ferien;;;
@@ -2717,7 +2717,7 @@ Kantonsgericht Graubünden;ZF 2004 78;2005-01-31;;GR;abgewiesen;AG;ferien;;;
 Kantonsgericht Graubünden;ZB 2005 2;2005-01-31;;GR;abgewiesen;AG;bonus;;;
 Kantonsgericht Waadt;PE.2004.0313;2005-01-31;fr;VD;abgewiesen;AG;;;;
 Cour de justice Genf;C/19000/2002;2005-02-01;fr;GE;abgewiesen;AN;fristlos|konkurrenzverbot;;;
-Cour de justice Genf;C/3625/2004;2005-02-01;fr;GE;gutgeheissen;AN;fristlos;337c;1;
+Cour de justice Genf;C/3625/2004;2005-02-01;fr;GE;gutgeheissen;AN;fristlos;337c;0;
 Cour de justice Genf;C/20263/2003;2005-02-08;fr;GE;abgewiesen;;;;;
 Cour de justice Genf;C/2388/2003;2005-02-08;fr;GE;abgewiesen;;persoenlichkeit|gleichstellung;;;
 Cour de justice Genf;C/25143/2002;2005-02-09;fr;GE;abgewiesen;;missbraeuchlich;336a;1;bestaetigt
@@ -2856,7 +2856,7 @@ Cour de justice Genf;C/18482/2003;2006-01-31;fr;GE;teilweise;;fristlos|sperrfris
 Cour de justice Genf;C/27952/2002;2006-02-01;fr;GE;teilweise;AN;missbraeuchlich|bonus|lohn|persoenlichkeit;;;
 Kantonsgericht Neuenburg;CCC.2005.76;2006-02-02;fr;NE;unklar;;;;;bestaetigt
 Kantonsgericht Neuenburg;CCC.2005.18;2006-02-03;fr;NE;gutgeheissen;AG;;;;
-Cour de justice Genf;C/6628/2001;2006-02-07;fr;GE;gutgeheissen;;missbraeuchlich|gleichstellung;glg;3;
+Cour de justice Genf;C/6628/2001;2006-02-07;fr;GE;gutgeheissen;;missbraeuchlich|gleichstellung;;;
 Cour de justice Genf;C/25581/2004;2006-02-14;fr;GE;gutgeheissen;;;;;
 Cour de justice Genf;C/2827/2005;2006-02-16;fr;GE;abgewiesen;AG;;;;
 Kantonsgericht Graubünden;ZF 2005 72;2006-02-21;;GR;teilweise;AG;bonus;;;
@@ -3206,7 +3206,7 @@ Cour de justice Genf;C/29084/2006;2008-07-09;fr;GE;gutgeheissen;;;;;
 Cour de justice Genf;C/16650/2006;2008-07-11;fr;GE;unklar;;ueberstunden|lohnfortzahlung|ferien;;;bestaetigt
 Cour de justice Genf;C/3856/2007;2008-07-15;fr;GE;teilweise;;;;;
 Cour de justice Genf;C/8647/2007;2008-07-16;fr;GE;gutgeheissen;;ueberstunden;;;
-Cour de justice Genf;C/16261/2007;2008-07-17;fr;GE;teilweise;AG;fristlos|gav;337c;1;
+Cour de justice Genf;C/16261/2007;2008-07-17;fr;GE;teilweise;AG;fristlos|gav;;;
 Cour de justice Genf;C/31068/2006;2008-07-17;fr;GE;gutgeheissen;AN;missbraeuchlich|zeugnis|gav;;;
 Cour de justice Genf;C/7628/2007;2008-07-21;fr;GE;abgewiesen;AG;;;;
 Cour de justice Genf;C/27441/2007;2008-07-22;fr;GE;gutgeheissen;;;;;
@@ -3267,7 +3267,7 @@ Cour de justice Genf;C/9566/2007;2009-01-20;fr;GE;gutgeheissen;;ferien;;;
 Cour de justice Genf;C/21443/2007;2009-01-26;fr;GE;abgewiesen;AN;ueberstunden|ferien|gav;;;
 Kantonsgericht Graubünden;ZF 2008 82;2009-01-27;;GR;abgewiesen;AN;ferien|gav;;;
 Cour de justice Genf;C/23985/2007;2009-02-02;fr;GE;abgewiesen;AN;;;;
-Kantonsgericht Neuenburg;CCC.2008.66;2009-02-02;fr;NE;unklar;;fristlos;337c;2.5;bestaetigt
+Kantonsgericht Neuenburg;CCC.2008.66;2009-02-02;fr;NE;unklar;;fristlos;;;bestaetigt
 Cour de justice Genf;C/9939/2007;2009-02-03;fr;GE;abgewiesen;;;;;
 Cour de justice Genf;C/8510/2004;2009-02-04;fr;GE;gutgeheissen;;fristlos|bonus|ferien|gav;;;
 Cour de justice Genf;C/19675/2007;2009-02-05;fr;GE;teilweise;AG;bonus;;;
@@ -3441,7 +3441,7 @@ Appellationsgericht Tessin;12.2009.128;2010-02-10;it;TI;abgewiesen;;persoenlichk
 Kantonsgericht Basel-Landschaft;100 2009 1245;2010-02-16;de;BL;unklar;;persoenlichkeit|gleichstellung;;;
 Kantonsgericht Graubünden;ZK2 2009 44;2010-02-23;;GR;abgewiesen;AN;;;;
 Appellationsgericht Tessin;12.2010.42;2010-02-25;it;TI;nicht_eingetreten;AG;;;;
-Kantonsgericht Neuenburg;CCC.2009.162;2010-03-02;fr;NE;gutgeheissen;;fristlos;337c;3;
+Kantonsgericht Neuenburg;CCC.2009.162;2010-03-02;fr;NE;gutgeheissen;;fristlos;337c;2;
 Appellationsgericht Tessin;16.2000.00025;2010-03-09;it;TI;gutgeheissen;;fristlos;;;
 Appellationsgericht Tessin;16.2000.00050;2010-03-09;it;TI;gutgeheissen;;;;;
 Kantonsgericht Waadt;CREC 10 mars 2010/110/I;2010-03-10;;VD;abgewiesen;AG;fristlos;;;
@@ -3861,7 +3861,7 @@ Obergericht Zürich;LA120029;2012-12-14;;ZH;nicht_eingetreten;AN;;;;
 Obergericht Zürich;LB120077;2012-12-14;;ZH;abgewiesen;AG;;;;
 Obergericht Zürich;VO120166;2012-12-14;;ZH;unklar;;;;;
 Kantonsgericht Basel-Landschaft;400 12 152;2012-12-17;de;BL;unklar;AG;missbraeuchlich|ueberstunden|gleichstellung|massenentlassung|gav;336a;4;
-Kantonsgericht Waadt;CACI 21 décembre 2012/593;2012-12-21;;VD;teilweise;AG;fristlos|missbraeuchlich|bonus;glg;1;
+Kantonsgericht Waadt;CACI 21 décembre 2012/593;2012-12-21;;VD;teilweise;AG;fristlos|missbraeuchlich|bonus;;;
 Cour de justice Genf;C/4957/2010;2013-01-11;fr;GE;teilweise;AG;fristlos|bonus;;;
 Kantonsgericht Waadt;CACI 17 janvier 2013/38;2013-01-17;;VD;abgewiesen;AN;;;;
 Obergericht Zürich;RU120064;2013-01-18;;ZH;nicht_eingetreten;AN;;;;
@@ -4042,7 +4042,7 @@ Kantonsgericht Waadt;CACI 23 janvier 2014/43;2014-01-23;;VD;abgewiesen;;;;;
 Obergericht Zürich;LA130041;2014-01-23;;ZH;abgewiesen;AG;;;;
 Cour de justice Genf;C/7715/2011;2014-01-24;fr;GE;abgewiesen;AN;missbraeuchlich;;;
 Appellationsgericht Tessin;12.2013.157;2014-01-27;it;TI;teilweise;AG;gav;;;
-Kantonsgericht Waadt;CACI 29 janvier 2014/51;2014-01-29;;VD;teilweise;AG;fristlos|zeugnis;337c;1;bestaetigt
+Kantonsgericht Waadt;CACI 29 janvier 2014/51;2014-01-29;;VD;teilweise;AG;fristlos|zeugnis;;;bestaetigt
 Obergericht Zürich;VO140017;2014-01-30;;ZH;unklar;;;;;
 Obergericht Zürich;LA130035;2014-01-31;;ZH;unklar;AN;bonus;;;bestaetigt
 Cour de justice Genf;C/28548/2011;2014-02-03;fr;GE;gutgeheissen;AN;;;;
@@ -4231,7 +4231,7 @@ Appellationsgericht Tessin;12.2014.126;2015-01-12;it;TI;teilweise;;;;;
 Cour de justice Genf;C/6646/2013;2015-01-13;fr;GE;abgewiesen;AN;bonus;;;
 Cour de justice Genf;C/21226/2012;2015-01-14;fr;GE;teilweise;;missbraeuchlich|zeugnis|bonus;;;
 Cour de justice Genf;C/5638/2013;2015-01-14;fr;GE;abgewiesen;AN;missbraeuchlich|persoenlichkeit|gav;;;
-Kantonsgericht Waadt;CACI 15 janvier 2015/29;2015-01-15;;VD;teilweise;AG;fristlos;337c;1;
+Kantonsgericht Waadt;CACI 15 janvier 2015/29;2015-01-15;;VD;teilweise;AG;fristlos;;;
 Appellationsgericht Tessin;12.2014.193;2015-01-16;it;TI;unklar;AG;;;;
 Obergericht Zürich;RA150001;2015-01-16;;ZH;abgewiesen;AN;;;;
 Appellationsgericht Tessin;14.2014.171;2015-01-20;it;TI;abgewiesen;;;;;
@@ -4403,7 +4403,7 @@ Cour de justice Genf;C/12303/2014;2015-11-03;fr;GE;abgewiesen;;fristlos;;;
 Kantonsgericht Waadt;CACI 3 novembre 2015/588;2015-11-03;;VD;gutgeheissen;AN;lohnfortzahlung|ferien;;;
 Cour de justice Genf;C/17624/2012;2015-11-04;fr;GE;gutgeheissen;;;;;
 Cour de justice Genf;C/22642/2013;2015-11-09;fr;GE;gutgeheissen;AN;fristlos;;;
-Kantonsgericht Waadt;CACI 10 novembre 2015/599;2015-11-10;;VD;teilweise;AG;missbraeuchlich|gav;336a;3.5;
+Kantonsgericht Waadt;CACI 10 novembre 2015/599;2015-11-10;;VD;teilweise;AG;missbraeuchlich|gav;;;
 Kantonsgericht Waadt;CACI 13 novembre 2015/610;2015-11-13;;VD;abgewiesen;;missbraeuchlich|ueberstunden|zeugnis;;;
 Kantonsgericht Waadt;CACI 13 novembre 2015/603;2015-11-13;;VD;abgewiesen;;lohnfortzahlung|persoenlichkeit;;;
 Obergericht Zürich;LA150023;2015-11-13;;ZH;abgewiesen;AG;;;;
@@ -4947,7 +4947,7 @@ Appellationsgericht Basel-Stadt;ZB.2018.11;2018-09-27;de;BS;gutgeheissen;AG;miss
 Cour de justice Genf;C/8626/2016;2018-10-01;fr;GE;abgewiesen;AN;missbraeuchlich|zeugnis|bonus|persoenlichkeit;;;
 Obergericht Zürich;LA180008;2018-10-04;;ZH;abgewiesen;AN;;;;
 Obergericht Zürich;LA180006;2018-10-05;;ZH;abgewiesen;AG;bonus;;;bestaetigt
-Cour de justice Genf;C/10450/2016;2018-10-09;fr;GE;teilweise;;sperrfrist|gleichstellung;336a;1;bestaetigt
+Cour de justice Genf;C/10450/2016;2018-10-09;fr;GE;teilweise;;sperrfrist|gleichstellung;;;bestaetigt
 Obergericht Zürich;LA180011;2018-10-11;;ZH;unklar;AN;konkurrenzverbot;;;
 Obergericht Zürich;LA180012;2018-10-11;;ZH;unklar;AN;;;;
 Cour de justice Genf;C/9240/2013;2018-10-15;fr;GE;unklar;AN;fristlos|persoenlichkeit;;;bestaetigt
@@ -5203,7 +5203,7 @@ Appellationsgericht Tessin;12.2018.122;2020-01-07;it;TI;gutgeheissen;;;;;
 Appellationsgericht Tessin;12.2018.123;2020-01-07;it;TI;gutgeheissen;;;;;
 Cour de justice Genf;C/30038/2017;2020-01-09;fr;GE;abgewiesen;AN;missbraeuchlich;;;bestaetigt
 Appellationsgericht Tessin;14.2019.207;2020-01-10;it;TI;gutgeheissen;;;;;
-Cour de justice Genf;C/10277/2017;2020-01-13;fr;GE;teilweise;AN;missbraeuchlich|zeugnis|gav;336a;2;
+Cour de justice Genf;C/10277/2017;2020-01-13;fr;GE;teilweise;AN;missbraeuchlich|zeugnis|gav;336a;4;
 Cour de justice Genf;C/16486/2017;2020-01-13;fr;GE;abgewiesen;AN;lohnfortzahlung;;;
 Obergericht Zürich;LA190012;2020-01-14;;ZH;abgewiesen;AN;missbraeuchlich;;;
 Obergericht Zürich;LA190031;2020-01-14;;ZH;abgewiesen;AN;;;;
@@ -5292,7 +5292,7 @@ Cour de justice Genf;C/2969/2019;2020-06-26;fr;GE;abgewiesen;AG;;;;
 Appellationsgericht Basel-Stadt;BEZ.2020.31;2020-06-29;de;BS;nicht_eingetreten;;;;;
 Kantonsgericht Graubünden;ZK2 2019 14;2020-06-29;;GR;teilweise;;;;;
 Kantonsgericht Graubünden;ZK2 2019 16;2020-06-29;;GR;teilweise;;;;;
-Cour de justice Genf;C/30442/2018;2020-07-03;fr;GE;teilweise;AG;fristlos;337c;1;
+Cour de justice Genf;C/30442/2018;2020-07-03;fr;GE;teilweise;AG;fristlos;;;
 Kantonsgericht Freiburg;102 2020 44;2020-07-08;;FR;unklar;AG;;;;
 Cour de justice Genf;C/30398/2018;2020-07-09;fr;GE;nicht_eingetreten;;fristlos;;;
 Cour de justice Genf;C/21478/2017;2020-07-20;fr;GE;gutgeheissen;AG;;;;
@@ -5524,7 +5524,7 @@ Kantonsgericht Waadt;CACI 2 septembre 2021/438;2021-09-02;;VD;abgewiesen;AN;mass
 Obergericht Solothurn;SCBES.2021.30;2021-09-07;de;SO;abgewiesen;;lohnfortzahlung;;;
 Cour de justice Genf;C/14493/2019;2021-09-08;fr;GE;abgewiesen;AG;;;;bestaetigt
 Cour de justice Genf;C/14678/2019;2021-09-08;fr;GE;teilweise;AN;missbraeuchlich;336a;2;
-Kantonsgericht Neuenburg;CACIV.2021.48;2021-09-08;fr;NE;teilweise;;fristlos;337c;2;
+Kantonsgericht Neuenburg;CACIV.2021.48;2021-09-08;fr;NE;teilweise;;fristlos;337c;0.9;
 Kantonsgericht Waadt;CACI 8 septembre 2021/439;2021-09-08;;VD;abgewiesen;AN;ferien|gleichstellung;;;bestaetigt
 Cour de justice Genf;C/7779/2020;2021-09-10;fr;GE;gutgeheissen;AN;;;;
 Cour de justice Genf;C/30512/2018;2021-09-13;fr;GE;teilweise;AN;lohnfortzahlung|persoenlichkeit;;;
@@ -5668,7 +5668,7 @@ Obergericht Zug;Z1 2021 14;2022-05-12;;ZG;abgewiesen;AG;fristlos|zeugnis|lohnfor
 Kantonsgericht Waadt;CACI 13 mai 2022/260;2022-05-13;;VD;abgewiesen;AG;;;;
 Obergericht Aargau;ZVE.2022.29;2022-05-16;;AG;unklar;;;;;
 Kantonsgericht Waadt;CACI 18 mai 2022/266;2022-05-18;;VD;abgewiesen;AN;ueberstunden|zeugnis|bonus;;;
-Kantonsgericht Waadt;CACI 18 mai 2022/287;2022-05-18;;VD;gutgeheissen;AG;missbraeuchlich;336a;2;
+Kantonsgericht Waadt;CACI 18 mai 2022/287;2022-05-18;;VD;gutgeheissen;AG;missbraeuchlich;;;
 Kantonsgericht Wallis;C3 21 70;2022-05-20;;VS;unklar;AN;missbraeuchlich;;;bestaetigt
 Cour de justice Genf;C/27062/2019;2022-05-24;fr;GE;teilweise;;missbraeuchlich|lohnfortzahlung|ferien|persoenlichkeit;;;bestaetigt
 Kantonsgericht Wallis;TR 21 74;2022-05-24;;VS;erste_instanz;;fristlos|missbraeuchlich;;;
@@ -5829,7 +5829,7 @@ Kantonsgericht Waadt;CACI 1er mars 2023/94;2023-03-01;;VD;abgewiesen;AN;missbrae
 Appellationsgericht Tessin;12.2022.142;2023-03-02;it;TI;teilweise;AN;fristlos|zeugnis;;;
 Kantonsgericht Waadt;CACI 3 mars 2023/101;2023-03-03;;VD;abgewiesen;AN;missbraeuchlich;;;
 Cour de justice Genf;C/26884/2018;2023-03-07;fr;GE;teilweise;AN;missbraeuchlich|ueberstunden|persoenlichkeit;;;
-Kantonsgericht Graubünden;ZK2 2022 33;2023-03-08;;GR;teilweise;;fristlos|missbraeuchlich|ueberstunden|zeugnis;337c;2.5;
+Kantonsgericht Graubünden;ZK2 2022 33;2023-03-08;;GR;teilweise;;fristlos|missbraeuchlich|ueberstunden|zeugnis;336a;2.5;
 Kantonsgericht Freiburg;102 2022 204;2023-03-09;;FR;abgewiesen;AN;missbraeuchlich;;;
 Appellationsgericht Tessin;12.2022.164;2023-03-10;it;TI;gutgeheissen;AG;;;;
 Obergericht Solothurn;ZKBES.2023.18;2023-03-13;de;SO;abgeschrieben;;;;;
@@ -6055,12 +6055,12 @@ Kantonsgericht Wallis;C3 23 48;2024-06-20;;VS;unklar;AN;lohnfortzahlung;;;
 Kantonsgericht Wallis;C3 23 49;2024-06-20;;VS;unklar;AG;ueberstunden;;;
 Kantonsgericht Waadt;CACI 21 juin 2024/278;2024-06-21;;VD;teilweise;;ueberstunden|bonus|ferien|gav;;;
 Kantonsgericht Waadt;CREP 21 juin 2024/458;2024-06-21;;VD;abgewiesen;;;;;
-Kantonsgericht Waadt;CACI 24 juin 2024/286;2024-06-24;;VD;gutgeheissen;AG;missbraeuchlich|zeugnis;336a;3;
+Kantonsgericht Waadt;CACI 24 juin 2024/286;2024-06-24;;VD;gutgeheissen;AG;missbraeuchlich|zeugnis;;;
 Cour de justice Genf;C/6196/2022;2024-06-26;fr;GE;abgewiesen;AN;ueberstunden|persoenlichkeit;;;
 Cour de justice Genf;C/3144/2021;2024-06-27;fr;GE;teilweise;AG;missbraeuchlich|ueberstunden|zeugnis|gleichstellung;336a;4;
 Kantonsgericht Jura;ADM 2024 71;2024-06-28;;JU;unklar;;;;;
 Kantonsgericht Neuenburg;CACIV.2024.7;2024-07-02;fr;NE;unklar;;fristlos|lohnfortzahlung;;;
-Kantonsgericht Waadt;CACI 3 juillet 2024/316;2024-07-03;;VD;gutgeheissen;AG;sperrfrist|persoenlichkeit;336a;2;
+Kantonsgericht Waadt;CACI 3 juillet 2024/316;2024-07-03;;VD;gutgeheissen;AG;sperrfrist|persoenlichkeit;;;
 Obergericht Zürich;AH240008;2024-07-05;;ZH;unklar;;fristlos|missbraeuchlich|persoenlichkeit|gav;;;
 Obergericht Zürich;AN230001;2024-07-05;;ZH;unklar;;missbraeuchlich|persoenlichkeit|gav;;;
 Obergericht Zürich;AN230004;2024-07-05;;ZH;unklar;;missbraeuchlich|persoenlichkeit|gav;;;
@@ -6143,7 +6143,7 @@ Cour de justice Genf;C/16667/2021;2024-11-21;fr;GE;abgewiesen;;;;;
 Cour de justice Genf;C/2651/2022;2024-11-25;fr;GE;abgewiesen;AN;fristlos|zeugnis;;;
 Cour de justice Genf;C/27156/2020;2024-12-02;fr;GE;abgewiesen;AN;fristlos|ueberstunden|zeugnis|ferien;;;
 Kantonsgericht Freiburg;601 2024 70;2024-12-04;;FR;abgewiesen;;;;;
-Kantonsgericht Waadt;CACI 6 décembre 2024/545;2024-12-06;;VD;teilweise;AG;sperrfrist|zeugnis|lohnfortzahlung;336a;2;
+Kantonsgericht Waadt;CACI 6 décembre 2024/545;2024-12-06;;VD;teilweise;AG;sperrfrist|zeugnis|lohnfortzahlung;;;
 Kantonsgericht Waadt;CREC 6 décembre 2024/186;2024-12-06;;VD;abgewiesen;;sperrfrist|zeugnis|lohnfortzahlung;;;
 Cour de justice Genf;C/619/2023;2024-12-09;fr;GE;nicht_eingetreten;AN;missbraeuchlich;;;bestaetigt
 Obergericht Solothurn;ZKBES.2024.204;2024-12-09;de;SO;abgewiesen;;;;;
@@ -6255,7 +6255,7 @@ Kantonsgericht Wallis;C1 23 115;2025-06-16;;VS;teilweise;AN;ferien;;;
 Obergericht Zürich;LA250010;2025-06-17;;ZH;abgewiesen;AG;;;;
 Obergericht Zürich;AH250056-L;2025-06-17;;ZH;gutgeheissen;;;;;
 Obergericht Zürich;AH250057-L;2025-06-17;;ZH;gutgeheissen;;;;;
-Appellationsgericht Tessin;12.2025.18;2025-06-23;it;TI;teilweise;AG;missbraeuchlich|gleichstellung;glg;4;
+Appellationsgericht Tessin;12.2025.18;2025-06-23;it;TI;teilweise;AG;missbraeuchlich|gleichstellung;glg;2;
 Kantonsgericht Waadt;CACI 23 juin 2025/269;2025-06-23;;VD;teilweise;AG;;;;
 Cour de justice Genf;C/20785/2021;2025-06-24;fr;GE;teilweise;AN;zeugnis;;;
 Kantonsgericht Neuenburg;CACIV.2025.25;2025-06-24;fr;NE;abgewiesen;;fristlos|missbraeuchlich|bonus|persoenlichkeit;;;
@@ -6355,7 +6355,7 @@ Cour de justice Genf;C/27861/2024;2025-11-20;fr;GE;teilweise;AN;konkurrenzverbot
 Obergericht Zürich;LA250028;2025-11-20;;ZH;nicht_eingetreten;AG;fristlos;;;bestaetigt
 Kantonsgericht Neuenburg;CACIV.2025.51;2025-11-24;fr;NE;teilweise;AG;missbraeuchlich|lohnfortzahlung|persoenlichkeit;;;
 Kantonsgericht Neuenburg;ARMC.2025.81;2025-11-26;fr;NE;nicht_eingetreten;AG;;;;
-Kantonsgericht Waadt;CACI 27 novembre 2025/547;2025-11-27;;VD;gutgeheissen;AG;missbraeuchlich|lohnfortzahlung;336a;3;
+Kantonsgericht Waadt;CACI 27 novembre 2025/547;2025-11-27;;VD;gutgeheissen;AG;missbraeuchlich|lohnfortzahlung;;;
 Kantonsgericht Neuenburg;ARMC.2025.16;2025-11-28;fr;NE;teilweise;;gav;;;
 Kantonsgericht Neuenburg;CCIV.2025.6;2025-12-01;fr;NE;unklar;;;;;
 Obergericht Zürich;LA250016;2025-12-01;;ZH;abgewiesen;AN;;;;bestaetigt
@@ -6487,7 +6487,7 @@ Obergericht Zürich;AH260006;2026-06-09;;ZH;unklar;;bonus;;;
 Cour de justice Genf;C/12448/2023;2026-06-11;fr;GE;abgewiesen;AN;fristlos|zeugnis|persoenlichkeit;;;
 Kantonsgericht Waadt;CACI 11 juin 2026/387;2026-06-11;;VD;abgewiesen;;;;;
 Obergericht Zürich;AH260002;2026-06-16;;ZH;unklar;;;;;
-Kantonsgericht Freiburg;102 2026 22;2026-06-17;;FR;abgewiesen;;missbraeuchlich;336a;6;
+Kantonsgericht Freiburg;102 2026 22;2026-06-17;;FR;abgewiesen;;missbraeuchlich;;;
 Cour de justice Genf;C/18575/2023;2026-06-17;fr;GE;abgewiesen;AG;fristlos|zeugnis;337c;2.1;
 Obergericht Zürich;LA260009;2026-06-21;;ZH;abgeschrieben;AG;;;;
 Cour de justice Genf;C/3236/2025;2026-06-23;fr;GE;abgewiesen;AN;missbraeuchlich;;;
@@ -6701,7 +6701,7 @@ Cour de justice Genf;C/13016/2003;2004-09-01;de;GE;gutgeheissen;AG;fristlos;;;
 Cour de justice Genf;C/5160/2003;2004-08-27;de;GE;abgewiesen;AG;;;;
 Cour de justice Genf;C/9078/2002;2004-03-10;de;GE;gutgeheissen;;ueberstunden|ferien;;;
 Cour de justice Genf;C/2505/2003;2004-03-09;de;GE;abgewiesen;AG;;;;
-Cour de justice Genf;C/23490/2002;2004-01-30;de;GE;teilweise;;fristlos;337c;1;
+Cour de justice Genf;C/23490/2002;2004-01-30;de;GE;teilweise;;fristlos;337c;0;
 Cour de justice Genf;C/20027/2000;2003-12-15;de;GE;gutgeheissen;AG;;;;
 Cour de justice Genf;C/3899/2002;2003-11-26;de;GE;abgewiesen;AG;;;;
 Cour de justice Genf;C/18007/2002;2003-11-24;de;GE;abgewiesen;;missbraeuchlich;;;
@@ -6821,7 +6821,7 @@ Obergericht Schaffhausen;40/2024/23;2025-09-05;de;SH;unklar;;;;;
 Obergericht Schaffhausen;60/2014/4;2014-12-23;de;SH;unklar;;;;;
 Obergericht Solothurn;ZKBER.2024.28;2024-08-14;de;SO;abgewiesen;;;;;
 Obergericht Solothurn;ZKBER.2023.47;2023-12-12;de;SO;abgewiesen;;fristlos|zeugnis;;;
-Obergericht Solothurn;ZKBES.2022.58;2022-09-22;de;SO;teilweise;AG;fristlos;glg;2;
+Obergericht Solothurn;ZKBES.2022.58;2022-09-22;de;SO;teilweise;AG;fristlos;337c;2;
 Obergericht Solothurn;ZKBER.2021.29;2021-11-25;de;SO;teilweise;AG;zeugnis|ferien;;;
 Obergericht Solothurn;ZKBER.2021.32;2021-08-18;de;SO;abgewiesen;;fristlos;;;
 Obergericht Solothurn;ZKBER.2021.37;2021-08-16;de;SO;teilweise;AG;;;;

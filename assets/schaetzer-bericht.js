@@ -62,7 +62,8 @@
       if (S.fk.z === 'nein' || S.fk.g === 'ohne' || S.fk.g === 'verdacht') st = 2;
       else if (S.fk.g === 'schwer' && S.dj !== null) st = S.dj >= 15 ? 2 : (S.dj >= 5 ? 1 : 0);
       // Grenzfall (einmalig, eher leicht, ohne Verwarnung): mittel, nach zehn Dienstjahren hoch
-      else if (S.fk.g === 'mittel') st = S.dj !== null && S.dj >= 10 ? 2 : 1;
+      // Grenzfall trotz Verwarnung (Leistung, Krankschreibung): nur ausnahmsweise ein wichtiger Grund (vgl. BGer 4C.249/2003)
+      else if (S.fk.g === 'mittel' || S.fk.g === 'lverw') st = S.dj !== null && S.dj >= 10 ? 2 : 1;
       if (st > 0) n = 1;
     } else if (S.art === '337c') { st = 2; n = 1; }
     else if (S.art === 'glg') { st = 2; n = 1; } // Art. 6 GlG: Glaubhaftmachen genügt
@@ -304,6 +305,7 @@
       if (S.keine && S.grund === 'wirt' && S.nb !== 'ja') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung. Schreibe die Stelle mindestens sechs Monate lang nicht neu aus, sonst wirkt der Grund vorgeschoben.'));
       if (S.keine && S.grund === 'pers' && S.dk === 'nein') add('Eskalation nachholen', T('Bevor du kündigst: Mängel besprechen, schriftlich verwarnen und eine Frist zur Verbesserung setzen. So wird aus einem Risikofall meist ein sauberer Fall.'));
       if (S.art === '337c' && S.fk && S.fk.z === 'nein') add('Rasch handeln oder ordentlich kündigen', T('Fristlos kündigen kannst du nur innert zwei bis drei Arbeitstagen, nachdem der Grund bekannt ist. Ist diese Frist vorbei, kündige ordentlich und stelle die Person allenfalls frei.'));
+      if (S.art === '337c' && S.fk && S.fk.g === 'lverw') add('Ordentliche Kündigung prüfen', T('In dieser Konstellation rechtfertigt auch eine Verwarnung die fristlose Kündigung nur ausnahmsweise. Sicherer ist eine ordentliche Kündigung, allenfalls mit Freistellung.'));
       if (S.art === '337c' && S.fk && S.fk.g === 'mittel') add('Verwarnung statt fristloser Kündigung prüfen', T('Bei einem einmaligen, eher leichten Vorfall ist eine fristlose Kündigung ein Grenzfall. Sicherer ist eine schriftliche Verwarnung mit Androhung der fristlosen Kündigung im Wiederholungsfall oder eine ordentliche Kündigung mit Freistellung.'));
       if (S.art === '337c' && S.fk && S.fk.g === 'schwer' && S.dj !== null && S.dj >= 5) add('Dienstzeit mitbedenken', T('Je länger jemand angestellt ist, desto höher ist die Hürde für eine fristlose Kündigung wegen eines einmaligen Vorfalls. Nach über neun Dienstjahren reichte etwa ein Handywurf in Richtung des Vorgesetzten nicht (BGer 4A_444/2026). Prüfe, ob eine ordentliche Kündigung mit Freistellung genügt.'));
       if (S.art === '337c') add('Fristlos nur im Ausnahmefall', T('Nur bei schwerer Verfehlung oder wiederholtem Fehlverhalten trotz Verwarnung, und innert zwei bis drei Arbeitstagen nach Kenntnis.'));
@@ -460,7 +462,7 @@
       lr(rechts, T('Art'), S.keine ? (S.grund === 'wirt' ? T('Ordentliche Kündigung aus wirtschaftlichen Gründen') : (S.grund === 'pers' ? T('Ordentliche Kündigung aus persönlichen Gründen') : T('Ordentliche Kündigung ohne besonderen Grund'))) : (ARTK[S.art] || ''));
       if (S.keine && S.grund === 'wirt' && S.nb) lr(rechts, T('Stelle neu besetzt'), S.nb === 'ja' ? T('ja') : T('nein'));
       if (S.keine && S.grund === 'pers' && S.dk) lr(rechts, T('Eskalation dokumentiert'), S.dk === 'ja' ? T('ja') : T('nein'));
-      if (S.fk) { if (S.fk.cl) lr(rechts, T('Vorfall'), S.fk.cl + (S.fk.sl ? ' (' + S.fk.sl + ')' : '')); if (S.fk.c) { lr(rechts, T('Belegt'), S.fk.b === 'nein' ? T('nein, erst ein Verdacht') : T('ja')); if (S.fk.b === 'ja') lr(rechts, T('Vorher verwarnt'), S.fk.v === 'ja' ? T('ja') : T('nein')); if (S.fk.kd) lr(rechts, T('Kader- oder Vertrauensstellung'), S.fk.kd === 'ja' ? T('ja') : T('nein')); } lr(rechts, T('Einstufung'), { schwer: T('schwere Verfehlung'), mittel: T('Grenzfall ohne Verwarnung'), verw: T('Fehlverhalten trotz Verwarnung'), ohne: T('ohne vorherige Verwarnung'), verdacht: T('Verdacht') }[S.fk.g] || ''); lr(rechts, T('Innert 2–3 Arbeitstagen'), S.fk.z === 'ja' ? T('ja') : T('nein')); lr(rechts, T('Ordentliche Kündigungsfrist'), T('{0} Monate', fm(fristS(S)))); }
+      if (S.fk) { if (S.fk.cl) lr(rechts, T('Vorfall'), S.fk.cl + (S.fk.sl ? ' (' + S.fk.sl + ')' : '')); if (S.fk.c) { lr(rechts, T('Belegt'), S.fk.b === 'nein' ? T('nein, erst ein Verdacht') : T('ja')); if (S.fk.b === 'ja') lr(rechts, T('Vorher verwarnt'), S.fk.v === 'ja' ? T('ja') : T('nein')); if (S.fk.kd) lr(rechts, T('Kader- oder Vertrauensstellung'), S.fk.kd === 'ja' ? T('ja') : T('nein')); } lr(rechts, T('Einstufung'), { schwer: T('schwere Verfehlung'), mittel: T('Grenzfall ohne Verwarnung'), lverw: T('Grenzfall trotz Verwarnung'), verw: T('Fehlverhalten trotz Verwarnung'), ohne: T('ohne vorherige Verwarnung'), verdacht: T('Verdacht') }[S.fk.g] || ''); lr(rechts, T('Innert 2–3 Arbeitstagen'), S.fk.z === 'ja' ? T('ja') : T('nein')); lr(rechts, T('Ordentliche Kündigungsfrist'), T('{0} Monate', fm(fristS(S)))); }
       var umst = (S.facU || S.fac || []).filter(function (k) { return k !== 'persoenlichkeit'; }).map(function (k) { return FK[k] || k; }).join(', ');
       lr(rechts, T('Umstände'), umst || T('keine'));
       if (S.gt) lr(rechts, T('Persönlichkeitsverletzung'), GK[S.gt.k] || T('ja'));
