@@ -500,7 +500,7 @@ JOBS_ON = JOBS_N >= JOBS_MIN
 # Seiten (Hauptmenü-Bereiche), auf denen die Rubrikenleiste nicht erscheint,
 # damit sie nicht wie ein Untermenü dieser Bereiche wirkt.
 TOOLS_GROUP = {"rechner", "vorlagen", "software", "feiertage", "familienzulagen"}
-NO_CATS_BAR = {"vorlagen", "leitentscheide", "feiertage", "familienzulagen", "aenderungen", "tools", "rechner", "praxis", "urteile", "software", "karriere", "newsletter", "ueber"}
+NO_CATS_BAR = {"kcheck", "vorlagen", "leitentscheide", "feiertage", "familienzulagen", "aenderungen", "tools", "rechner", "praxis", "urteile", "software", "karriere", "newsletter", "ueber"}
 
 
 FOOT_LINKS = [("thema/arbeitsrecht-schweiz.html", "Arbeitsrecht Schweiz"), ("newsletter.html", "HR-Newsletter"), ("arbeitsrecht-newsletter.html", "Arbeitsrecht-Newsletter"), ("tools.html", "Tools"), ("thema/index.html", "Themen"), ("praxis/index.html", "Praxisfragen"), ("hintergrund.html", "Hintergrund"), ("woche/index.html", "Wochenrückblick"), ("archiv.html", "Archiv"),
@@ -527,9 +527,9 @@ def nav_menus(up):
                                      (f"thema/jahreswechsel-checkliste-{jahr}.html" if f"jahreswechsel-checkliste-{jahr}" in th else "", f"Jahreswechsel-Checkliste {jahr}"),
                                      ("thema/sozialversicherungen-lohn.html" if "sozialversicherungen-lohn" in th else "", "Sozialversicherungen: Werte"),
                                      ("familienzulagen.html", "Familienzulagen"), ("feiertage.html", "Feiertage")])
-    tools_ = col("Rechner", [(f"rechner/{k}.html", ("Kündigungskosten schätzen" + neu) if k == "entschaedigung" else e(t)) for k, t, _, _ in tools.RECHNER]) + \
+    tools_ = col("Rechner", [(f"rechner/{k}.html", ("Kündigungscheck" + neu) if k == "entschaedigung" else e(t)) for k, t, _, _ in tools.RECHNER]) + \
         col("Mehr", [("" if TR else "vorlagen/index.html", "Vorlagen"), ("praxis/index.html", "Praxisfragen"), ("software/index.html", "HR-Software"), ("tools.html", "Alle Tools")])
-    urt = col("Urteile", [("urteile/statistik.html", "Urteils-Statistik" + neu), ("rechner/entschaedigung.html", "Kündigungskosten schätzen"),
+    urt = col("Urteile", [("urteile/statistik.html", "Urteils-Statistik" + neu), ("rechner/entschaedigung.html", "Kündigungscheck"),
                           ("leitentscheide.html", "Leitentscheide"), ("urteile/index.html", "Alle Urteile"), ("arbeitsrecht-newsletter.html", "Arbeitsrecht-Newsletter")])
     kar = col("Karriere", [("karriere.html", "Karriere im HR"), ("stellen.html" if JOBS_ON else "", "HR-Jobs"),
                            ("weiterbildung.html", "HR-Weiterbildung"), ("ausbildung.html", "HR-Ausbildung und Studium")])
@@ -606,6 +606,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
     <nav class="main" aria-label="Hauptnavigation">
       {nav("index.html", "Home", "home", "nav-home")}
       {nav("news.html", "News", "news")}
+      {nav("rechner/entschaedigung.html", "Kündigungscheck", "kcheck", "nav-kc")}
       {nav("aenderungen.html", "Das ändert sich", "aenderungen")}
       {nav("tools.html", "Tools", "tools")}
       {nav("urteile/index.html", "Urteile", "urteile")}
@@ -1029,7 +1030,7 @@ def build_home():
   <div class="block-head"><div><span class="hand">Neu auf dem Radar</span><h2>Die neusten News</h2><p class="hn-sub">{d_day(newest_day)} · {today_count} {"neuer Beitrag" if today_count == 1 else "neue Beiträge"}</p></div><a class="more-link" href="news.html">Alle News →</a></div>
   <div class="hn-grid">{news_html}</div>
 </div></section>
-<section class="home-stat"><div class="wrap">{statistik.box("", "gericht")}</div></section>
+<section class="home-stat"><div class="wrap">{statistik.box("", "kuendigung")}</div></section>
 <section class="home-features"><div class="wrap">
   <div class="block-head"><div><span class="hand">Mehr auf HR Radar</span><h2>Alles für den HR-Alltag</h2></div></div>
   <div class="hf-grid">{tiles}</div>

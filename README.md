@@ -250,7 +250,7 @@ In Brevo (einmalig, von Hand):
   (mobbing, ruf, diskrim, andere). Wird nicht automatisch nachgeführt; neue Urteile von Hand ergänzen.
 - Abgangsentschädigung (Art. 339b–339d OR) und Hinweis für ältere Mitarbeitende (ab 55) erscheinen im Schätzer als
   Regeln; die Zahlen für ältere Mitarbeitende kommen aus den Urteilen zur missbräuchlichen Kündigung.
-- Kündigungskosten-Schätzer, Zusatzteil: `assets/schaetzer-bericht.js` (Wahl Schnell/Detailliert, vor/nach der Kündigung,
+- Kündigungscheck, Zusatzteil: `assets/schaetzer-bericht.js` (Wahl Schnell/Detailliert, vor/nach der Kündigung,
   Risikoanalyse, Vergleichsrechnung, PDF-Bericht mit pdfmake aus `assets/vendor/`). Das PDF entsteht im Browser; übermittelt
   wird nur die E-Mail an das Brevo-Newsletterformular. Texte in FR/IT/EN und die Gesetzestexte FR/IT stehen in
   `scripts/schaetzer_i18n/` (Texte mit `T('…')` markieren, dann `python3 scripts/schaetzer_i18n/erzeugen.py`).

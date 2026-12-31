@@ -5374,7 +5374,7 @@
     },
     {
      "h": "Compensation: usually two to four months' salary",
-     "p": "For abusive dismissal and unjustified summary dismissal, the law allows compensation of at most six months' salary (Art. 336a and Art. 337c para. 3 CO). In 128 judgments with quantified compensation for abusive dismissal, the median was three months' salary, the middle half between two and four. For unjustified summary dismissal, the median in 147 judgments was two months' salary, the middle half between one and three; on top comes salary until the end of the ordinary notice period (Art. 337c para. 1 CO). Courts rarely award the maximum of six months' salary: in about one case in ten for abusive dismissal, almost never for summary dismissal. What matters is the seriousness of the misconduct, the manner of dismissal, years of service, age, the economic consequences and any contributory fault. To see what it could be in your case, use the dismissal cost estimator."
+     "p": "For abusive dismissal and unjustified summary dismissal, the law allows compensation of at most six months' salary (Art. 336a and Art. 337c para. 3 CO). In 128 judgments with quantified compensation for abusive dismissal, the median was three months' salary, the middle half between two and four. For unjustified summary dismissal, the median in 147 judgments was two months' salary, the middle half between one and three; on top comes salary until the end of the ordinary notice period (Art. 337c para. 1 CO). Courts rarely award the maximum of six months' salary: in about one case in ten for abusive dismissal, almost never for summary dismissal. What matters is the seriousness of the misconduct, the manner of dismissal, years of service, age, the economic consequences and any contributory fault. To see what it could be in your case, use the dismissal check."
     },
     {
      "h": "Cantons: large differences in appeals",
@@ -5382,14 +5382,14 @@
     },
     {
      "h": "New: estimate compensation for your own case",
-     "p": "HR Radar's dismissal cost estimator lets you gauge how many months' salary courts have awarded in comparable cases. You enter the type of dismissal, years of service, age, optionally the monthly salary, and circumstances such as retaliatory dismissal, illness, pregnancy, an unproven suspicion or contributory fault. The estimator finds the most similar of 282 judgments with quantified compensation, weights them by similarity and recency, and shows the usual range in months' salary and francs, with links to the closest judgments. It runs in the browser, stores no data and does not replace advice on an individual case."
+     "p": "HR Radar's dismissal check lets you gauge how many months' salary courts have awarded in comparable cases. You enter the type of dismissal, years of service, age, optionally the monthly salary, and circumstances such as retaliatory dismissal, illness, pregnancy, an unproven suspicion or contributory fault. The estimator finds the most similar of 282 judgments with quantified compensation, weights them by similarity and recency, and shows the usual range in months' salary and francs, with links to the closest judgments. It runs in the browser, stores no data and does not replace advice on an individual case."
     }
    ],
    "takeaways": [
     "What this means for HR: a dismissal found to be abusive typically costs two to four months' salary on top of lawyers' fees and court costs. Factor in this risk for sensitive dismissals and document the objective reasons carefully.",
     "With a summary dismissal, the risk goes beyond the compensation: if it is unjustified, you also owe salary until the end of the ordinary notice period. When in doubt, an ordinary dismissal with garden leave is often cheaper.",
     "An appeal to the Federal Supreme Court rarely pays off when it concerns matters of discretion such as the amount of compensation. Assess the chances soberly before appealing after losing at cantonal level.",
-    "Use the dismissal cost estimator for an initial assessment in settlement negotiations, for example before the conciliation authority, and check the linked judgments yourself."
+    "Use the dismissal check for an initial assessment in settlement negotiations, for example before the conciliation authority, and check the linked judgments yourself."
    ],
    "_src": "95fa84d86bf5"
   },

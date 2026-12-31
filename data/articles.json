@@ -646,7 +646,7 @@
         },
         {
           "h": "Entschädigung: meist zwei bis vier Monatslöhne",
-          "p": "Das Gesetz erlaubt bei missbräuchlicher und bei ungerechtfertigter fristloser Kündigung eine Entschädigung von höchstens sechs Monatslöhnen (Art. 336a und Art. 337c Abs. 3 OR). In 128 Urteilen mit bezifferter Entschädigung wegen missbräuchlicher Kündigung lag sie im Median bei drei Monatslöhnen, die mittlere Hälfte zwischen zwei und vier. Alle Beträge, Dienstjahre und Altersangaben wurden von Hand geprüft. Bei der ungerechtfertigten fristlosen Kündigung waren es in 147 Urteilen im Median zwei Monatslöhne, die mittlere Hälfte zwischen einem und drei; dazu kommt der Lohn bis zum Ende der ordentlichen Kündigungsfrist (Art. 337c Abs. 1 OR). Das Maximum von sechs Monatslöhnen sprechen Gerichte selten zu, bei der missbräuchlichen Kündigung in etwa jedem zehnten Fall, bei der fristlosen fast nie. Entscheidend sind die Schwere des Fehlverhaltens, die Art der Kündigung, Dienstjahre, Alter, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden. Wie viel es in deinem Fall sein könnte, zeigt der Kündigungskosten-Schätzer."
+          "p": "Das Gesetz erlaubt bei missbräuchlicher und bei ungerechtfertigter fristloser Kündigung eine Entschädigung von höchstens sechs Monatslöhnen (Art. 336a und Art. 337c Abs. 3 OR). In 128 Urteilen mit bezifferter Entschädigung wegen missbräuchlicher Kündigung lag sie im Median bei drei Monatslöhnen, die mittlere Hälfte zwischen zwei und vier. Alle Beträge, Dienstjahre und Altersangaben wurden von Hand geprüft. Bei der ungerechtfertigten fristlosen Kündigung waren es in 147 Urteilen im Median zwei Monatslöhne, die mittlere Hälfte zwischen einem und drei; dazu kommt der Lohn bis zum Ende der ordentlichen Kündigungsfrist (Art. 337c Abs. 1 OR). Das Maximum von sechs Monatslöhnen sprechen Gerichte selten zu, bei der missbräuchlichen Kündigung in etwa jedem zehnten Fall, bei der fristlosen fast nie. Entscheidend sind die Schwere des Fehlverhaltens, die Art der Kündigung, Dienstjahre, Alter, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden. Wie viel es in deinem Fall sein könnte, zeigt der Kündigungscheck."
         },
         {
           "h": "Kantone: grosse Unterschiede bei den Rechtsmitteln",
@@ -654,14 +654,14 @@
         },
         {
           "h": "Neu: Entschädigung für den eigenen Fall schätzen",
-          "p": "Mit dem Kündigungskosten-Schätzer auf HR Radar lässt sich abschätzen, wie viele Monatslöhne Gerichte in vergleichbaren Fällen zugesprochen haben. Eingegeben werden die Art der Kündigung, Dienstjahre, Alter, auf Wunsch der Monatslohn und Umstände wie eine Rachekündigung, Krankheit, Schwangerschaft, ein unbewiesener Verdacht oder ein Mitverschulden. Der Schätzer sucht unter 282 Urteilen mit bezifferter Entschädigung die ähnlichsten, gewichtet sie nach Ähnlichkeit und Aktualität und zeigt die übliche Spanne in Monatslöhnen und Franken, zusammen mit Links auf die ähnlichsten Urteile. Er läuft im Browser, speichert keine Angaben und ersetzt keine Beratung im Einzelfall."
+          "p": "Mit dem Kündigungscheck auf HR Radar lässt sich abschätzen, wie viele Monatslöhne Gerichte in vergleichbaren Fällen zugesprochen haben. Eingegeben werden die Art der Kündigung, Dienstjahre, Alter, auf Wunsch der Monatslohn und Umstände wie eine Rachekündigung, Krankheit, Schwangerschaft, ein unbewiesener Verdacht oder ein Mitverschulden. Der Schätzer sucht unter 282 Urteilen mit bezifferter Entschädigung die ähnlichsten, gewichtet sie nach Ähnlichkeit und Aktualität und zeigt die übliche Spanne in Monatslöhnen und Franken, zusammen mit Links auf die ähnlichsten Urteile. Er läuft im Browser, speichert keine Angaben und ersetzt keine Beratung im Einzelfall."
         }
       ],
       "takeaways": [
         "Das heisst für HR: Eine Kündigung, die vor Gericht als missbräuchlich gilt, kostet typischerweise zwei bis vier Monatslöhne zusätzlich zu den Anwalts- und Verfahrenskosten. Rechne bei heiklen Kündigungen mit diesem Risiko und dokumentiere die sachlichen Gründe sorgfältig.",
         "Bei einer fristlosen Kündigung ist das Risiko höher als die Entschädigung allein: Ist sie ungerechtfertigt, schuldest du zusätzlich den Lohn bis zum Ende der ordentlichen Kündigungsfrist. Im Zweifel ist eine ordentliche Kündigung mit Freistellung oft günstiger.",
         "Ein Weiterzug ans Bundesgericht lohnt sich selten, wenn es um Ermessensfragen wie die Höhe einer Entschädigung geht. Prüfe die Chancen nüchtern, bevor du nach einem verlorenen kantonalen Verfahren weiterziehst.",
-        "Nutze den Kündigungskosten-Schätzer für eine erste Einschätzung bei Vergleichsverhandlungen, etwa vor der Schlichtungsbehörde, und prüfe die verlinkten Urteile selbst."
+        "Nutze den Kündigungscheck für eine erste Einschätzung bei Vergleichsverhandlungen, etwa vor der Schlichtungsbehörde, und prüfe die verlinkten Urteile selbst."
       ],
       "refs": [
         "Art. 336 OR",
@@ -678,7 +678,7 @@
           "url": "https://hr-radar.ch/urteile/statistik.html"
         },
         {
-          "label": "HR Radar: Kündigungskosten-Schätzer",
+          "label": "HR Radar: Kündigungscheck",
           "url": "https://hr-radar.ch/rechner/entschaedigung.html"
         },
         {
@@ -698,7 +698,7 @@
         {
           "href": "rechner/entschaedigung.html",
           "text": [
-            "Kündigungskosten-Schätzer",
+            "Kündigungscheck",
             "estimateur des coûts de licenciement",
             "stimatore dei costi di licenziamento",
             "dismissal cost estimator"
