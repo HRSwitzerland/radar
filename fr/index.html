@@ -36,7 +36,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="feed.xml">
 <link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/style.css?v=3a26a9e7">
+<link rel="stylesheet" href="../assets/style.css?v=f0e0d402">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -82,7 +82,7 @@
 <section class="home-stat"><div class="wrap"><aside class="stat-box" aria-label="Statistique des jugements en droit du travail">
 <div class="sb-head"><span class="sb-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><span class="sb-kicker">Nouveau sur HR Radar · 7’036 jugements analysés</span><h3 class="sb-h">Qui gagne devant le tribunal en droit du travail ?</h3></div></div>
 <ul class="sb-kpis"><li><b>3</b><span>mois de salaire d'indemnité en cas de licenciement abusif</span></li><li><b>2</b><span>mois de salaire en cas de licenciement immédiat injustifié</span></li><li><b>13 %</b><span>des recours au Tribunal fédéral admis</span></li></ul>
-<div class="sb-actions"><a class="btn sb-btn" href="rechner/entschaedigung.html">Estimer les coûts de licenciement pour ton cas</a><a class="sb-link" href="urteile/statistik.html">Vers la statistique des jugements →</a></div>
+<div class="sb-actions"><a class="btn sb-btn" href="rechner/entschaedigung.html">Estimer les coûts de licenciement pour ton cas</a><a class="sb-link" href="urteile/statistik.html">Vers la statistique des arrêts →</a></div>
 </aside></div></section>
 <section class="home-features"><div class="wrap">
   <div class="block-head"><div><span class="hand">Plus sur HR Radar</span><h2>Tout pour le quotidien RH</h2></div></div>
@@ -133,6 +133,7 @@
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
   window.addEventListener('resize', upd); upd();
 })();
+document.addEventListener('submit', function (ev) { var f = ev.target; if (f && /sibforms[.]com/.test(f.action || '') && f.id !== 'es-b-nlf') { try { localStorage.setItem('hrr_nl', '1'); } catch (e) {} } }, true);
 document.querySelectorAll('.nav-caret').forEach(function (b) {
   var item = b.parentNode;
   b.addEventListener('click', function (ev) {

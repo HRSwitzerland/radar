@@ -42,7 +42,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=3a26a9e7">
+<link rel="stylesheet" href="../../assets/style.css?v=f0e0d402">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -85,7 +85,7 @@
     <aside class="stat-box" aria-label="Employment law case statistics">
 <div class="sb-head"><span class="sb-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><span class="sb-kicker">New on HR Radar · 7’036 judgments analysed</span><h3 class="sb-h">What does an abusive dismissal cost in court?</h3></div></div>
 <ul class="sb-kpis"><li><b>3</b><span>months' salary compensation for abusive dismissal</span></li><li><b>2</b><span>months' salary for unjustified summary dismissal</span></li><li><b>13 %</b><span>of appeals to the Federal Supreme Court succeed</span></li></ul>
-<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimate dismissal costs for your case</a><a class="sb-link" href="../urteile/statistik.html">To the case statistics →</a></div>
+<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimate dismissal costs for your case</a><a class="sb-link" href="../urteile/statistik.html">To the judgment statistics →</a></div>
 </aside>
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Sources</h2><!--notr--><ol><li><a href="https://www.arbeitsrecht-aktuell.ch/de/2026/11/20/5-neue-entscheide-im-netz-aenderungskuendigung-fristlose-entlassung-krankentaggeld-zustaendigkeit-und-arbeitszeugnis/" rel="noopener">Arbeitsrecht-Aktuell, 20.11.2026</a></li></ol><!--/notr--><p class="refs-label">Legal basis and keywords</p><div class="refs"><span class="ref">FSC 4A_445/2025</span><span class="ref">Art. 336 CO</span><a class="ref" href="../urteile/bge-123-iii-246.html">BGE 123 III 246</a></div></section>
     <div class="post-foot"><div class="topics"><a class="topic theme-link" href="../thema/arbeitsrecht-schweiz.html">Topic page: Swiss employment law</a><a class="topic theme-link" href="../thema/kuendigung.html">Topic page: Dismissal in employment law</a><a class="topic theme-link" href="../thema/kuendigungsgespraech.html">Topic page: Dismissal meeting</a><a class="topic" href="../suche.html#Termination">Termination</a><a class="topic" href="../suche.html#Termination%20with%20altered%20terms">Termination with altered terms</a><a class="topic" href="../suche.html#Duty%20of%20care">Duty of care</a></div><button class="btn ghost" id="copy-link" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg><span>Copy link</span></button></div>
@@ -155,6 +155,7 @@
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
   window.addEventListener('resize', upd); upd();
 })();
+document.addEventListener('submit', function (ev) { var f = ev.target; if (f && /sibforms[.]com/.test(f.action || '') && f.id !== 'es-b-nlf') { try { localStorage.setItem('hrr_nl', '1'); } catch (e) {} } }, true);
 document.querySelectorAll('.nav-caret').forEach(function (b) {
   var item = b.parentNode;
   b.addEventListener('click', function (ev) {

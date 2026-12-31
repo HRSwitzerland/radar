@@ -624,7 +624,7 @@ n0:'Wie oft gab es gar nichts?',n1:'In rund',n336:'% der ausgewerteten Urteile z
 t1:'Treffsicherheit:',t2:'Rechnet man den Schätzer für jedes Urteil ohne dieses Urteil nach, lag der tatsächliche Betrag in',t3:'% der Fälle in der Spanne; der wahrscheinlichste Wert lag im Mittel',t4:'Monatslöhne daneben.',
 gk:{mobbing:'Mobbing oder sexuelle Belästigung',ruf:'Rufschädigung oder ungerechtfertigter Verdacht',diskrim:'Diskriminierung, z.B. wegen Schwangerschaft',andere:'Verletzende Kündigung oder andere Verletzung der Fürsorgepflicht'},
 ph1:'Zusätzliche Genugtuung:',ph2:'Nur bei einer schweren Verletzung der Persönlichkeit, die über die Kündigung hinausgeht. In den ausgewerteten Urteilen meist',ph3:'Wähle oben «Persönlichkeitsverletzung oder Mobbing», um sie für deinen Fall zu schätzen.',
-al1:'Ältere Mitarbeitende:',al2:'Bei Personen ab 55 sprachen die Gerichte im Mittel',al3:'Monatslöhne zu (mittlere Hälfte',al4:'über alle Altersgruppen',al6:'Fehlt die Anhörung oder die Suche nach milderen Lösungen, ist das Risiko einer missbräuchlichen Kündigung deutlich erhöht.',al5:'Für ältere Mitarbeitende mit langer Dienstzeit gilt eine erhöhte Fürsorgepflicht: vor der Kündigung anhören und mildere Lösungen prüfen. Das Alter allein macht eine Kündigung aber nicht missbräuchlich, massgebend sind alle Umstände.',
+k1:'Keine besonderen Gründe:',k2:'Eine ordentliche Kündigung braucht in der Schweiz keinen besonderen Grund. Die Spanne oben zeigt, was Gerichte zusprachen, wenn sie eine Kündigung doch als missbräuchlich beurteilten, etwa wegen des wahren Grundes oder der Art der Kündigung.',al1:'Ältere Mitarbeitende:',al2:'Bei Personen ab 55 sprachen die Gerichte im Mittel',al3:'Monatslöhne zu (mittlere Hälfte',al4:'über alle Altersgruppen',al6:'Fehlt die Anhörung oder die Suche nach milderen Lösungen, ist das Risiko einer missbräuchlichen Kündigung deutlich erhöht.',al5:'Für ältere Mitarbeitende mit langer Dienstzeit gilt eine erhöhte Fürsorgepflicht: vor der Kündigung anhören und mildere Lösungen prüfen. Das Alter allein macht eine Kündigung aber nicht missbräuchlich, massgebend sind alle Umstände.',
 ab1:'Abgangsentschädigung prüfen:',ab2:'Endet das Arbeitsverhältnis ab 50 Jahren und nach 20 oder mehr Dienstjahren, schuldet der Arbeitgeber eine Abgangsentschädigung, auch wenn die Kündigung nicht missbräuchlich ist (Art. 339b OR). Vertraglich kann sie festgelegt werden, aber nicht unter 2 Monatslöhnen; sonst setzt sie das Gericht fest, höchstens auf 8 Monatslöhne (Art. 339c OR). Leistungen der Pensionskasse, die der Arbeitgeber finanziert hat, dürfen abgezogen werden (Art. 339d OR). Deshalb fällt sie in der Praxis oft ganz oder teilweise weg.',ab3:'Bei deinem Lohn entsprechen 2 bis 8 Monatslöhne',
 
 fk:{rache:'Rachekündigung',krankheit:'Krankheit',schwanger:'Schwangerschaft',gewerkschaft:'Gewerkschaft',persoenlichkeit:'Persönlichkeitsverletzung',verdacht:'Verdacht',anhoerung:'ohne Anhörung',mitverschulden:'Mitverschulden'},
@@ -663,7 +663,7 @@ function runGt(mv){
  window.ES_LAST={art:'gt',k:k,mv:mv,med:med,lo:lo,hi:hi,n:pos.length,top:pos.slice(0,6).map(function(c){return {r:c.r,g:c.g,y:c.y,b:c.b,k:c.k,u:c.u};})};
  zeigen(h,he,hu);}
 function run(ev){if(ev&&ev.preventDefault)ev.preventDefault();
-var art=f.querySelector('input[name=art]:checked').value;
+var art=f.querySelector('input[name=art]:checked').value,keine=art==='keine';if(keine)art='336a';
 if(art==='gt'){runGt(mvb());nachLauf(ev);return;}
 var dj=num('es-dj'),al=num('es-alter'),lohn=num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
 var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
@@ -699,6 +699,7 @@ var AU=(window.US_AUS||{})[art],TR=(window.US_TREF||{})[art==='glg'?'336a':art];
 if(AU&&(art==='336a'||art==='337c'))h+='<div class="es-nb"><span class="es-nb-l">'+L.nbx+'</span><span class="es-nb-bar" aria-hidden="true"><span style="width:'+AU.nichts+'%"></span></span><span class="es-nb-k"><span><i class="k0"></i>'+L.nb0+': '+AU.nichts+' %</span><span><i class="k1"></i>'+L.nb1+': '+(100-AU.nichts)+' %</span></span></div>';
 h+=aktionen()+'</div>';
 var he='';
+if(keine)he+='<p class="es-risk"><b>'+L.k1+'</b> '+L.k2+'</p>';
 if(AU&&(art==='336a'||art==='337c')){var evm=r2(med*(1-AU.nichts/100));he+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
 var he2='<details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+(EN?String(TR.abw):String(TR.abw).replace('.',','))+' '+L.t4:'')+'</p></details>'+mvtxt(mv);
 var hu='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
@@ -713,7 +714,7 @@ if(fac.indexOf('persoenlichkeit')>=0&&GS.n_pos)ex+='<p><b>'+L.ph1+'</b> '+L.ph2+
 if(al!==null&&al>=55&&AS.n&&art!=='337c')ex+='<p><b>'+L.al1+'</b> '+L.al2+' '+fm(AS.med)+' '+L.al3+' '+fm(AS.lo)+'–'+fm(AS.hi)+', '+L.al4+' '+fm(AS.med_alle)+'). '+L.al5+(fac.indexOf('anhoerung')>=0&&dj!==null&&dj>=10?' <b>'+L.al6+'</b>':'')+'</p>';
 if(al!==null&&dj!==null&&al>=50&&dj>=20)ex+='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?' '+L.ab3+' '+chf(2*lohn*fak13)+' – '+chf(8*lohn*fak13)+'.':'')+'</p>';
 if(ex)he+='<div class="es-extra">'+ex+'</div>';
-window.ES_LAST={art:art,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
+window.ES_LAST={art:art,keine:keine,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
  top:pool.slice(0,6).map(function(c){return {a:c.a,m:c.m,v:c._v,d:c.d,al:c.al,f:c.f,r:c.r,g:c.g,y:c.y,u:c.u,b:c.b,z:c.z};})};
 zeigen(h,he+he2,hu);nachLauf(ev);}
 function skala(pl,ph,pd,t0,t1,mlab,tk){pl=Math.max(0,Math.min(100,pl));ph=Math.max(pl,Math.min(100,ph));pd=Math.max(0,Math.min(100,pd));
@@ -737,7 +738,7 @@ if(TB){TB.addEventListener('click',function(e){var b=e.target.closest('[role=tab
 window.esTab=tab;
 function chk(n){return f.querySelector('input[name="'+n+'"]:checked');}
 function setR(n,v){if(v===null||v===undefined)return;var x=f.querySelector('input[name="'+n+'"][value="'+v+'"]');if(x)x.checked=true;}
-function zustand(){var p=new URLSearchParams(),a=chk('art');p.set('art',a?a.value:'336a');
+function zustand(){var p=new URLSearchParams(),a=chk('art');p.set('art',a?a.value:'keine');
  var m=chk('es-modus');if(m&&m.value!=='vor')p.set('m',m.value);
  [['es-dj','dj'],['es-alter','al'],['es-lohn','l']].forEach(function(x){var el=document.getElementById(x[0]);if(el&&el.value!=='')p.set(x[1],el.value);});
  var x13=document.getElementById('es-13');if(x13&&x13.checked)p.set('x13','1');
@@ -793,6 +794,11 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 
 ES_INFO = {
+ "keine": [
+  "In der Schweiz gilt die Kündigungsfreiheit: Eine ordentliche Kündigung braucht keinen besonderen Grund, etwa bei einer Reorganisation, ungenügender Leistung oder einfach, weil die Zusammenarbeit nicht passt.",
+  "Ein Risiko besteht nur, wenn die Person geltend macht, der wahre Grund sei verpönt, oder die Art der Kündigung sei missbräuchlich gewesen, etwa ohne Anhörung nach vielen Dienstjahren.",
+  "Die Schätzung zeigt, was Gerichte in solchen Fällen zusprachen, wenn sie die Kündigung doch als missbräuchlich beurteilten. Meist ist das nicht der Fall."
+ ],
  "336a": [
   "Rachekündigung: Die Person hat berechtigte Ansprüche geltend gemacht, etwa Lohn, Überstunden oder eine Beschwerde wegen Mobbing, und wird deshalb entlassen.",
   "Wegen einer persönlichen Eigenschaft ohne Bezug zur Arbeit, etwa Alter, Herkunft, Religion, sexuelle Orientierung oder eine Krankheit, welche die Arbeit nicht beeinträchtigt.",
@@ -826,6 +832,7 @@ def qb(hid):
 
 
 ART_ICO = {
+    "keine": '<circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.7L16 9.8"/>',
     "336a": '<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/>',
     "337c": '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
     "glg": '<circle cx="12" cy="12" r="9"/><path d="M8 10h8M8 14h8"/>',
@@ -840,7 +847,7 @@ def art_ico(k):
 def es_infos():
     """Ein Aufklapper «Wann trifft das zu?»; gezeigt wird der Teil zur gewählten Fallart."""
     teile = []
-    for k in ("336a", "337c", "glg", "gt"):
+    for k in ("keine", "336a", "337c", "glg", "gt"):
         L = ES_INFO.get(k, [])
         if L:
             li = "".join(f"<li>{t}</li>" for t in L[:-1])
@@ -890,10 +897,14 @@ def bericht_teil(B_, up, R):
 </div>
 <div class="field"><label for="es-b-sv">Sachverhalt</label><textarea id="es-b-sv" rows="5" maxlength="3000" placeholder="Was ist passiert, warum wurde gekündigt, und wie lief die Kündigung ab (Gespräch, Verwarnungen, Fristen)?"></textarea><small><span id="es-b-svn">0</span> / 3000 Zeichen</small></div>
 </details>
-<div class="es-b-send"><div class="field"><label for="es-b-mail">Deine E-Mail-Adresse *</label><input id="es-b-mail" type="email" required autocomplete="email" placeholder="name@firma.ch"></div>
-<label class="consent"><input type="checkbox" id="es-b-nl" required><span>Ich melde mich damit für den kostenlosen HR-Radar-Newsletter an (jeden Dienstag, Abmelden jederzeit möglich). Meine E-Mail-Adresse wird vom Versanddienst Brevo verarbeitet.{dse}</span></label>
+<div class="es-b-send"><fieldset class="es-nlw"><legend>Der Bericht ist für Newsletter-Abonnentinnen und -Abonnenten kostenlos</legend><div class="es-segs">
+<label class="es-seg"><input type="radio" name="es-b-nlw" value="neu" checked> <span>Ich abonniere den Newsletter</span></label>
+<label class="es-seg"><input type="radio" name="es-b-nlw" value="schon"> <span>Ich erhalte den Newsletter bereits</span></label>
+</div></fieldset>
+<div class="field" id="es-b-mailf"><label for="es-b-mail">Deine E-Mail-Adresse *</label><input id="es-b-mail" type="email" required autocomplete="email" placeholder="name@firma.ch"></div>
+<label class="consent" id="es-b-nll"><input type="checkbox" id="es-b-nl" required><span>Ich melde mich damit für den kostenlosen HR-Radar-Newsletter an (jeden Dienstag, Abmelden jederzeit möglich). Meine E-Mail-Adresse wird vom Versanddienst Brevo verarbeitet.{dse}</span></label>
 <label class="consent"><input type="checkbox" id="es-b-ok" required><span>Mir ist klar, dass der Bericht eine statistische Schätzung anhand veröffentlichter Urteile ist und keine Rechtsberatung.</span></label>
-<p class="es-b-privat">Deine Falldaten bleiben bei dir: Das PDF entsteht direkt in deinem Browser. Name, Sachverhalt und alle anderen Angaben zum Fall werden nicht übermittelt und nicht gespeichert. An uns geht nur deine E-Mail-Adresse für den Newsletter.</p>
+<p class="es-b-privat"><span id="es-b-pv-neu">Deine Falldaten bleiben bei dir: Das PDF entsteht direkt in deinem Browser. Name, Sachverhalt und alle anderen Angaben zum Fall werden nicht übermittelt und nicht gespeichert. An uns geht nur deine E-Mail-Adresse für den Newsletter.</span><span id="es-b-pv-schon" hidden>Deine Falldaten bleiben bei dir: Das PDF entsteht direkt in deinem Browser, es wird nichts übermittelt. Eine erneute Anmeldung und Bestätigung ist nicht nötig.</span></p>
 <button class="btn es-b-go" type="submit">{doc_ico.replace('width="30" height="30"', 'width="18" height="18"')} PDF erstellen</button>
 <p id="es-b-status" class="es-b-status" role="status" aria-live="polite"></p>
 </div>
@@ -912,6 +923,30 @@ def bericht_teil(B_, up, R):
         js += f'<script src="{up}assets/schaetzer-bericht-i18n.js?v={ver("schaetzer-bericht-i18n.js")}" defer></script>'
     js += f'<script src="{up}assets/schaetzer-bericht.js?v={ver("schaetzer-bericht.js")}" defer></script>'
     return html_, js, modus_vn
+
+
+def build_danke(B_):
+    """Dankesseite nach dem PDF-Bericht des Schätzers (noindex), mit Weg zur Urteils-Statistik."""
+    up = "../"
+    body = f"""<div class="narrow page calc-page es-danke" style="{B_.cat_style('arbeitsrecht')}">
+<span class="eyebrow"><span class="pill">Kündigungskosten-Schätzer</span></span>
+<h1>Danke! Dein PDF-Bericht ist heruntergeladen.</h1>
+<p class="lead">Du findest ihn in deinem Download-Ordner.</p>
+<div class="es-danke-nl" id="es-danke-nl" hidden><p><b>Noch ein Schritt:</b> Bitte bestätige deine Newsletter-Anmeldung. Wir haben dir eine E-Mail mit einem Bestätigungslink geschickt. Du findest sie nicht? Schau im Spam- oder Werbeordner nach; sie kommt von newsletter@hr-radar.ch.</p></div>
+<div class="es-cta es-danke-cta"><span class="es-b-ico" aria-hidden="true">{CHART_ICO}</span><div><p class="es-cta-h">Wie entscheiden Schweizer Gerichte?</p>
+<p>Die Urteils-Statistik Arbeitsrecht zeigt, wie oft Kündigungen vor Gericht scheitern, welche Entschädigungen zugesprochen werden und wie sich die Rechtsprechung entwickelt.</p>
+<a class="btn" href="{up}urteile/statistik.html">Zur Urteils-Statistik →</a></div></div>
+<h2>Weiter geht's</h2>
+<ul class="es-danke-l">
+<li><a id="es-danke-zur" href="entschaedigung.html">Zurück zu deiner Schätzung</a>: mit deinen Angaben, etwa um ein zweites PDF zu erstellen</li>
+<li><a href="{up}urteile/index.html">Neue Urteile zum Arbeitsrecht</a>: kurz eingeordnet aus Arbeitgebersicht</li>
+<li><a href="{up}thema/kuendigung-aeltere-mitarbeitende.html">Kündigung älterer Mitarbeitender</a></li>
+<li><a href="index.html">Weitere Rechner</a>: Kündigungsfrist, Sperrfristen, Lohnfortzahlung und mehr</li>
+</ul>
+</div>
+<script>(function(){{var q=location.search,h=location.hash,a=document.getElementById('es-danke-zur');if(a&&h.indexOf('art=')>=0)a.href='entschaedigung.html'+h;
+if(/[?&]nl=1/.test(q)){{var n=document.getElementById('es-danke-nl');if(n)n.hidden=false;}}}})();</script>"""
+    B_.write("rechner/danke.html", B_.layout("Danke für deinen PDF-Bericht", body, 1, active="rechner", noindex=True))
 
 
 def build_rechner(B_, R, K):
@@ -986,7 +1021,8 @@ def build_rechner(B_, R, K):
 {modus_html}
 <fieldset class="es-arts"><legend>Was steht im Raum? {qb("es-art-hint")}</legend><small class="es-hint" id="es-art-hint" hidden>Welchen Vorwurf könnte die betroffene Person gegen die Arbeitgeberin erheben?</small>
 <div class="es-cards">
-<label class="es-card"><input type="radio" name="art" value="336a" checked>{art_ico('336a')}<span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>
+<label class="es-card es-card-w"><input type="radio" name="art" value="keine" checked>{art_ico('keine')}<span><b>Keine besonderen Gründe</b><small>ordentliche Kündigung ohne besonderen Vorwurf: Risiko, falls die Person sie trotzdem als missbräuchlich anficht</small></span></label>
+<label class="es-card"><input type="radio" name="art" value="336a">{art_ico('336a')}<span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>
 <label class="es-card"><input type="radio" name="art" value="337c">{art_ico('337c')}<span><b>Ungerechtfertigte fristlose Kündigung</b><small>ohne wichtigen Grund (Art. 337c OR)</small></span></label>
 <label class="es-card"><input type="radio" name="art" value="glg">{art_ico('glg')}<span><b>Diskriminierende Kündigung</b><small>wegen des Geschlechts, z.B. Schwangerschaft (Art. 5 GlG)</small></span></label>
 <label class="es-card"><input type="radio" name="art" value="gt">{art_ico('gt')}<span><b>Persönlichkeitsverletzung oder Mobbing</b><small>Genugtuung in Franken (Art. 328 und 49 OR), auch zusätzlich zur Kündigung</small></span></label>
@@ -1000,7 +1036,7 @@ def build_rechner(B_, R, K):
 <p id="es-alt-ab" hidden><b>Abgangsentschädigung:</b> Ab 50 Jahren und 20 Dienstjahren ist zudem eine Abgangsentschädigung von 2 bis 8 Monatslöhnen geschuldet, soweit sie nicht durch Pensionskassenleistungen des Arbeitgebers abgedeckt ist (Art. 339b bis 339d OR).</p>
 </div>
 <fieldset id="es-gt" hidden><legend>Was ist passiert? {qb("es-gt-hint")}</legend><small class="es-hint" id="es-gt-hint" hidden>Eine Genugtuung gibt es nur bei einer schweren Verletzung der Persönlichkeit. Wenn auch die Kündigung missbräuchlich war, gilt die Entschädigung dafür einen Teil schon ab.</small><div class="es-segs es-segs-col">{gtw}</div></fieldset>
-<fieldset class="es-kd"><legend>Was trifft auf den Fall zu? <small class="es-opt">optional</small></legend><div class="es-chks">{fak}</div></fieldset>
+<fieldset class="es-kd"><legend>Was trifft auf den Fall zu? <small class="es-opt">optional, leer lassen, wenn nichts davon zutrifft</small></legend><div class="es-chks">{fak}</div></fieldset>
 <fieldset><legend>Mitverschulden der gekündigten Person <small class="es-opt">optional</small> {qb("es-mv-hint")}</legend><div class="es-segs">{mvw}</div><small class="es-hint" id="es-mv-hint" hidden>Hat die gekündigte Person die Kündigung mitverursacht, etwa durch eigenes Fehlverhalten? Dann senken Gerichte die Entschädigung. Die Prozente geben den Abzug an.</small></fieldset>
 <div class="es-nav"><button type="button" class="es-back" data-go="1">← Zurück</button><button class="btn es-go" type="submit">Ergebnis anzeigen →</button></div>
 </section>
@@ -1100,6 +1136,7 @@ def build(B_):
         return
     build_page(B_, R, BG, K)
     build_rechner(B_, R, K)
+    build_danke(B_)
 
 
 # ---------- Infoboxen für andere Seiten ----------

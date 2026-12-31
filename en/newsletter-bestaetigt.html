@@ -31,7 +31,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="feed.xml">
 <link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/style.css?v=3a26a9e7">
+<link rel="stylesheet" href="../assets/style.css?v=f0e0d402">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -60,6 +60,7 @@
 <h1>Welcome to the HR Radar newsletter</h1><p class="lead">Your subscription is confirmed. Thank you for your interest!</p><p>The next issue arrives in your inbox on Tuesday morning, with the topics you chose. Until then you will find all current articles here on the site.</p>
 <div class="pdf-cta"><div><b>Your thank-you: year-end checklist 2027</b><p>Everything HR, payroll and Legal need to do at the turn of the year, to print and tick off.</p></div><a class="btn red" href="../assets/downloads/hr-radar-jahreswechsel-checkliste-2027-en.pdf" download rel="nofollow">Download PDF</a></div><div class="pdf-cta"><div><b>Your thank-you: HR deadline calendar 2027</b><p>All the key deadlines and dates of the year for HR, payroll and legal, month by month.</p></div><a class="btn red" href="../assets/downloads/hr-radar-hr-fristenkalender-2027-en.pdf" download rel="nofollow">Download PDF</a></div>
 <p><a class="btn" href="./">To the latest articles</a> <a class="btn ghost" href="thema/">Topics</a></p></div>
+<script>try{{localStorage.setItem("hrr_nl","1")}}catch(e){{}}</script>
 </main>
 <footer class="site-foot">
   <div class="wrap">
@@ -101,6 +102,7 @@
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
   window.addEventListener('resize', upd); upd();
 })();
+document.addEventListener('submit', function (ev) { var f = ev.target; if (f && /sibforms[.]com/.test(f.action || '') && f.id !== 'es-b-nlf') { try { localStorage.setItem('hrr_nl', '1'); } catch (e) {} } }, true);
 document.querySelectorAll('.nav-caret').forEach(function (b) {
   var item = b.parentNode;
   b.addEventListener('click', function (ev) {

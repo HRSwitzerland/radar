@@ -43,7 +43,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=3a26a9e7">
+<link rel="stylesheet" href="../../assets/style.css?v=f0e0d402">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -86,7 +86,7 @@
     <aside class="stat-box" aria-label="Employment law case statistics">
 <div class="sb-head"><span class="sb-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><span class="sb-kicker">New on HR Radar · 7’036 judgments analysed</span><h3 class="sb-h">What does an abusive dismissal cost in court?</h3></div></div>
 <ul class="sb-kpis"><li><b>3</b><span>months' salary compensation for abusive dismissal</span></li><li><b>2</b><span>months' salary for unjustified summary dismissal</span></li><li><b>13 %</b><span>of appeals to the Federal Supreme Court succeed</span></li></ul>
-<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimate dismissal costs for your case</a><a class="sb-link" href="../urteile/statistik.html">To the case statistics →</a></div>
+<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimate dismissal costs for your case</a><a class="sb-link" href="../urteile/statistik.html">To the judgment statistics →</a></div>
 </aside>
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Sources</h2><!--notr--><ol><li><a href="https://www.kleinreport.ch/news/sunrise-schliesst-konsultationsverfahren-ab-358-betriebsbedingte-kundigungen-108757/" rel="noopener">Klein Report: Sunrise schliesst Konsultationsverfahren ab, 23.10.2026</a></li><li><a href="https://www.nau.ch/news/schweiz/stellenabbau-bei-energy-schweiz-fallt-geringer-aus-67202758" rel="noopener">Nau.ch/Keystone-SDA: Stellenabbau bei Energy Schweiz fällt geringer aus, 16.11.2026</a></li><li><a href="https://www.bluewin.ch/de/news/wirtschaft/gucci-soll-abbau-von-rund-30-stellen-in-der-schweiz-planen-li.3677005" rel="noopener">Bluewin/Keystone-SDA: Gucci soll Abbau von rund 30 Stellen planen, 17.11.2026</a></li><li><a href="https://www.srgssr.ch/de/news-medien/news/konsultationsverfahren-abgeschlossen-umfang-des-stellenabbaus-unveraendert" rel="noopener">SRG SSR: Konsultationsverfahren abgeschlossen – Umfang unverändert</a></li><li><a href="https://www.zh.ch/de/wirtschaft-arbeit/leistungen-fuer-arbeitgeber/massenentlassungen-betriebsschliessungen.html" rel="noopener">Kanton Zürich: Massenentlassungen und Betriebsschliessungen</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de" rel="noopener">Fedlex: Obligationenrecht (Art. 335d ff.)</a></li></ol><!--/notr--><p class="refs-label">Legal basis and keywords</p><div class="refs"><span class="ref">Art. 335d CO</span><span class="ref">Art. 335f CO</span><span class="ref">Art. 335g CO</span><span class="ref">Art. 335i CO</span><span class="ref">Art. 336 para. 2 lit. c CO</span><span class="ref">Art. 336a para. 3 CO</span></div></section>
     <div class="post-foot"><div class="topics"><a class="topic theme-link" href="../thema/massenentlassung.html">Topic page: Mass redundancies</a><a class="topic" href="../suche.html#Mass%20redundancy">Mass redundancy</a><a class="topic" href="../suche.html#Consultation%20procedure">Consultation procedure</a><a class="topic" href="../suche.html#Job%20cuts">Job cuts</a><a class="topic" href="../suche.html#Art.%20335f%20CO">Art. 335f CO</a></div><button class="btn ghost" id="copy-link" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg><span>Copy link</span></button></div>
@@ -156,6 +156,7 @@
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
   window.addEventListener('resize', upd); upd();
 })();
+document.addEventListener('submit', function (ev) { var f = ev.target; if (f && /sibforms[.]com/.test(f.action || '') && f.id !== 'es-b-nlf') { try { localStorage.setItem('hrr_nl', '1'); } catch (e) {} } }, true);
 document.querySelectorAll('.nav-caret').forEach(function (b) {
   var item = b.parentNode;
   b.addEventListener('click', function (ev) {

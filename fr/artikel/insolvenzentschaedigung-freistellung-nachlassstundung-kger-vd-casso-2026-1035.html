@@ -44,7 +44,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=3a26a9e7">
+<link rel="stylesheet" href="../../assets/style.css?v=f0e0d402">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -87,7 +87,7 @@
     <aside class="stat-box" aria-label="Statistique des jugements en droit du travail">
 <div class="sb-head"><span class="sb-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><span class="sb-kicker">Nouveau sur HR Radar · 7’036 jugements analysés</span><h3 class="sb-h">Combien coûte un licenciement abusif devant le tribunal ?</h3></div></div>
 <ul class="sb-kpis"><li><b>3</b><span>mois de salaire d'indemnité en cas de licenciement abusif</span></li><li><b>2</b><span>mois de salaire en cas de licenciement immédiat injustifié</span></li><li><b>13 %</b><span>des recours au Tribunal fédéral admis</span></li></ul>
-<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimer les coûts de licenciement pour ton cas</a><a class="sb-link" href="../urteile/statistik.html">Vers la statistique des jugements →</a></div>
+<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimer les coûts de licenciement pour ton cas</a><a class="sb-link" href="../urteile/statistik.html">Vers la statistique des arrêts →</a></div>
 </aside>
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Sources</h2><!--notr--><ol><li><a href="https://prestations.vd.ch/pub/101623/" rel="noopener">Kantonsgericht Waadt, Cour des assurances sociales: Urteil CASSO 2026/1035 vom 30. November 2026</a></li><li><a href="https://mcp.opencaselaw.ch/entscheid/vd_gerichte_aac9a6d3-1767-4c8f-837c-8f2cf9a2ecf0" rel="noopener">opencaselaw: KGer VD CASSO 2026/1035 (Volltext)</a></li></ol><!--/notr--><p class="refs-label">Bases légales et mots-clés</p><div class="refs"><span class="ref">TC VD CASSO 2026/1035 du 30.11.2026</span><span class="ref">art. 51 LACI</span><span class="ref">art. 52 al. 1 et 1bis LACI</span><span class="ref">art. 53 al. 1 LACI</span><span class="ref">art. 58 LACI</span><span class="ref">art. 324 CO</span><span class="ref">ATF 132 V 82</span><span class="ref">ATF 137 V 96</span></div></section>
     <div class="post-foot"><div class="topics"><a class="topic theme-link" href="../thema/freistellung.html">Page thématique : Libération de l'obligation de travailler </a><a class="topic" href="../suche.html#Indemnit%C3%A9%20en%20cas%20d%27insolvabilit%C3%A9">Indemnité en cas d'insolvabilité</a><a class="topic" href="../suche.html#Sursis%20concordataire">Sursis concordataire</a><a class="topic" href="../suche.html#Lib%C3%A9ration%20de%20l%27obligation%20de%20travailler">Libération de l'obligation de travailler</a><a class="topic" href="../suche.html#Assurance-ch%C3%B4mage">Assurance-chômage</a><a class="topic" href="../suche.html#Salaire">Salaire</a></div><button class="btn ghost" id="copy-link" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg><span>Copier le lien</span></button></div>
@@ -157,6 +157,7 @@
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
   window.addEventListener('resize', upd); upd();
 })();
+document.addEventListener('submit', function (ev) { var f = ev.target; if (f && /sibforms[.]com/.test(f.action || '') && f.id !== 'es-b-nlf') { try { localStorage.setItem('hrr_nl', '1'); } catch (e) {} } }, true);
 document.querySelectorAll('.nav-caret').forEach(function (b) {
   var item = b.parentNode;
   b.addEventListener('click', function (ev) {

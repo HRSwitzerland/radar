@@ -181,11 +181,9 @@
       '<div><span>' + T('Gericht spricht nichts zu') + '</span><b>' + (V.nichts ? T('in rund {0} %', V.nichts) : '–') + '</b></div></div>';
     else h += '<p class="es-vg-note">' + T('Mit dem Monatslohn aus Schritt 1 siehst du das Kostenrisiko auch in Franken.') + '</p>';
     if ((S.fac || []).indexOf('schwanger') >= 0) h += '<p class="es-vg-urteil">' + T('<b>Achtung Sperrfrist:</b> Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung durch die Arbeitgeberin nichtig (Art. 336c OR).') + '</p>';
-    h += '<p class="es-vg-txt"><b>' + T('Vor der Kündigung prüfen:') + '</b></p><ul class="es-check">' + tipps(S, true).map(function (t) { return '<li><label><input type="checkbox"> <span>' + esc(t) + '</span></label></li>'; }).join('') + '</ul>';
     chip(A);
     h += '<p class="es-vg-note">' + (S.art === '337c' ? T('Die Einstufung beruht auf der geschätzten Entschädigung, gewichtet mit der Chance, dass ein Gericht nichts zuspricht, und dem Lohn für die Kündigungsfrist. Sie ist eine Orientierung, keine rechtliche Beurteilung.') : T('Die Einstufung beruht auf der geschätzten Entschädigung, gewichtet mit der Chance, dass ein Gericht nichts zuspricht. Sie ist eine Orientierung, keine rechtliche Beurteilung.')) + '</p>';
     el.innerHTML = h;
-    haken(el);
   }
   // Einstufung zusätzlich oben im Ergebnis und in der Kurzleiste zeigen
   function chip(A) {
@@ -198,11 +196,24 @@
 
   /* ---------- Formular Kurzbericht ---------- */
   function setStatus(t, ok) { var s = $('es-b-status'); if (s) { s.textContent = t; s.className = 'es-b-status' + (ok ? ' ok' : (t ? ' err' : '')); } }
+  // Newsletter-Anmeldung über das versteckte Brevo-Formular; erfüllt, sobald die Antwort im iframe da ist (spätestens nach 4 s)
   function nlAnmelden(mail) {
-    var f = $('es-b-nlf');
-    if (!f) return;
-    f.querySelector('input[name=EMAIL]').value = mail;
-    try { f.submit(); } catch (e) { /* Anmeldung ist optionaler Nebenschritt */ }
+    return new Promise(function (ok) {
+      var f = $('es-b-nlf'), fr = $('es-b-frame'), done = false;
+      function fin() { if (!done) { done = true; ok(); } }
+      if (!f) { fin(); return; }
+      if (fr) fr.addEventListener('load', fin, { once: true });
+      setTimeout(fin, 4000);
+      f.querySelector('input[name=EMAIL]').value = mail;
+      try { f.submit(); } catch (e) { fin(); }
+    });
+  }
+  function nlSchon() { var r = document.querySelector('input[name=es-b-nlw]:checked'); return !!(r && r.value === 'schon'); }
+  function nlWahl() {
+    var schon = nlSchon();
+    ['es-b-mailf', 'es-b-nll', 'es-b-pv-neu'].forEach(function (id) { var el = $(id); if (el) el.hidden = schon; });
+    var p = $('es-b-pv-schon'); if (p) p.hidden = !schon;
+    setStatus('');
   }
   var pdfLaden = null;
   function ladePdfmake() {
@@ -227,22 +238,61 @@
     return p.join(', ') || '–';
   }
 
-  // Prüfliste bzw. Tipps aus Arbeitgebersicht, passend zu den Angaben (höchstens 5)
-  function tipps(S, vor) {
-    var t = [], fac = S.fac || [];
-    if (vor) t.push(T('Kündigungsgrund sachlich und schriftlich dokumentiert, Ablauf und Zeitpunkt nachvollziehbar?'));
-    if (fac.indexOf('krankheit') >= 0 || vor) t.push(T('Sperrfristen geprüft: Krankheit, Unfall, Schwangerschaft, Militärdienst (Art. 336c OR)? Eine Kündigung während einer Sperrfrist ist nichtig.'));
-    if (S.art === '337c') t.push(T('Fristlos nur bei schwerer Verfehlung oder nach Verwarnung, innert weniger Arbeitstage nach Kenntnis des Grundes. Im Zweifel ordentlich kündigen und freistellen.'));
-    if (fac.indexOf('anhoerung') >= 0 || vor) t.push(T('Person vorher angehört und bei Leistungs- oder Verhaltensmängeln schriftlich verwarnt?'));
-    if (fac.indexOf('verdacht') >= 0) t.push(T('Vorwürfe abgeklärt und Beweise gesichert? Ein unbewiesener Verdacht erhöht die Entschädigung deutlich.'));
-    if (fac.indexOf('rache') >= 0) t.push(T('Keine zeitliche Nähe zu einer berechtigten Forderung oder Beschwerde der Person (Rachekündigung, Art. 336 Abs. 1 lit. d OR)?'));
-    if (fac.indexOf('schwanger') >= 0 || S.art === 'glg') t.push(T('Kein Bezug zu Geschlecht, Schwangerschaft oder Familiensituation (Art. 3 GlG)? Während der Schwangerschaft gilt eine Sperrfrist.'));
-    if (fac.indexOf('gewerkschaft') >= 0) t.push(T('Gewerkschaftliche Tätigkeit oder Personalvertretung? Nur mit klar dokumentiertem, davon unabhängigem Grund kündigen (Art. 336 Abs. 2 OR).'));
-    if (fac.indexOf('persoenlichkeit') >= 0 || S.art === 'gt') t.push(T('Konflikt- oder Mobbingvorwürfe abgeklärt, etwa mit einer internen Untersuchung (Art. 328 OR)?'));
-    if (S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10) t.unshift(T('Ältere Person mit langer Dienstzeit: erhöhte Fürsorgepflicht, frühzeitig informieren und mildere Lösungen prüfen.'));
-    if (S.al !== null && S.dj !== null && S.al >= 50 && S.dj >= 20) t.push(T('Abgangsentschädigung nach Art. 339b OR geprüft (ab 50 Jahren und 20 Dienstjahren)?'));
-    if (!vor) t.push(T('Ein Vergleich vor der Schlichtungsbehörde ist oft günstiger als ein Urteil.'));
-    return t.slice(0, 5);
+  // Empfehlungen aus Arbeitgebersicht, passend zu den Angaben: [{t: Titel, d: Erklärung}], wichtigste zuerst (höchstens 6)
+  function empf(S, vor) {
+    var e = [], fac = S.fac || [], gt = S.art === 'gt';
+    function has(k) { return fac.indexOf(k) >= 0; }
+    function add(t, d) { e.push({ t: T(t), d: d }); }
+    var alt = !gt && S.art !== '337c' && S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10;
+    var abg = !gt && S.al !== null && S.dj !== null && S.al >= 50 && S.dj >= 20;
+    var sperr = S.dj === null ? 90 : (S.dj < 1 ? 30 : (S.dj < 5 ? 90 : 180));
+    if (vor) {
+      if (has('schwanger')) add('Nicht während der Sperrfrist kündigen', T('Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung nichtig (Art. 336c OR). Warte das Ende der Sperrfrist ab.'));
+      if (has('krankheit')) add('Sperrfrist bei Krankheit beachten', T('Ist die Person krank oder verunfallt, ist eine Kündigung während {0} Tagen nichtig (Art. 336c OR). Kündige erst danach und halte den Zeitpunkt fest.', sperr));
+      if (gt || has('persoenlichkeit')) add('Konflikt abklären, Person schützen', T('Mobbing- oder Belästigungsvorwürfe untersuchen, etwa durch eine externe Stelle, und Schutzmassnahmen treffen (Art. 328 OR). Eine Kündigung ersetzt diese Pflicht nicht.'));
+      if (S.art === '337c') add('Fristlos nur im Ausnahmefall', T('Nur bei schwerer Verfehlung oder wiederholtem Fehlverhalten trotz Verwarnung, und innert zwei bis drei Arbeitstagen nach Kenntnis. Im Zweifel ordentlich kündigen und freistellen: Das kostet meist weniger.'));
+      if (alt) add('Alternativen im Unternehmen prüfen', T('Bei älteren Mitarbeitenden mit langer Dienstzeit frühzeitig informieren, anhören und mildere Lösungen prüfen und festhalten, etwa eine andere Stelle, ein tieferes Pensum, Weiterbildung oder eine Frühpensionierung.'));
+      if (has('verdacht')) add('Vorwürfe abklären und belegen', T('Sachverhalt untersuchen, Beweise sichern und die Person anhören, bevor du entscheidest. Ein unbewiesener Vorwurf erhöht die Entschädigung deutlich.'));
+      if (has('rache')) add('Zeitlichen Abstand zu Forderungen wahren', T('Hat die Person kürzlich Ansprüche geltend gemacht oder sich beschwert, muss der Kündigungsgrund klar davon unabhängig und belegt sein (Art. 336 Abs. 1 lit. d OR).'));
+      if (has('gewerkschaft')) add('Unabhängigen Grund belegen', T('Bei Gewerkschaftstätigkeit oder Personalvertretung nur mit klar dokumentiertem, davon unabhängigem Grund kündigen (Art. 336 Abs. 2 OR).'));
+      if (S.art === 'glg' || has('schwanger')) add('Geschlechtsneutral begründen', T('Kein Bezug zu Geschlecht, Schwangerschaft oder Familie. Macht die Person eine Diskriminierung glaubhaft, musst du den sachlichen Grund beweisen (Art. 6 GlG).'));
+      if (!gt) add('Grund sauber dokumentieren', T('Kündigungsgrund sachlich festhalten: Gespräche, Zielvereinbarungen und Vorfälle mit Datum. Auf Verlangen musst du die Kündigung schriftlich begründen (Art. 335 Abs. 2 OR).'));
+      if (!gt && S.art !== '337c') add('Vorher verwarnen', T('Bei Leistungs- oder Verhaltensmängeln zuerst schriftlich verwarnen und eine Frist zur Verbesserung setzen. So ist der Grund belegt und die Kündigung nachvollziehbar.'));
+      if (!gt && (has('anhoerung') || alt)) add('Anhören statt überrumpeln', T('Gib der Person Gelegenheit, Stellung zu nehmen, bevor du entscheidest. Eine brüske Kündigung ohne Anhörung kann missbräuchlich sein.'));
+      if (S.mv && S.mv.b) add('Fehlverhalten festhalten', T('Ein Mitverschulden der Person senkt die Entschädigung, aber nur, wenn es belegt ist. Halte Vorfälle schriftlich fest.'));
+      if (abg) add('Abgangsentschädigung klären', T('Ab 50 Jahren und 20 Dienstjahren ist eine Abgangsentschädigung geschuldet, soweit Pensionskassenleistungen des Arbeitgebers sie nicht abdecken (Art. 339b bis 339d OR).'));
+      var A = !gt ? ampel(S, S.lohn ? vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) : null, true) : null;
+      if (A && A.st === 2 && !has('schwanger')) add('Einvernehmliche Lösung prüfen', T('Bei hohem Risiko ist eine Aufhebungsvereinbarung mit Abgangszahlung oft günstiger als ein Rechtsstreit. Die geschätzte Spanne hilft als Verhandlungsbasis.'));
+      if (!gt) add('Respektvoll kündigen', T('Kündigungsgespräch vorbereiten und unter vier Augen sachlich führen. Freistellung, ein faires Zeugnis und Unterstützung bei der Stellensuche entschärfen Konflikte.'));
+    } else {
+      if (has('schwanger')) add('Gültigkeit der Kündigung prüfen', T('Wurde während der Schwangerschaft gekündigt, ist die Kündigung nichtig (Art. 336c OR). Kläre das sofort und sprich sie allenfalls nach der Sperrfrist neu aus.'));
+      if (S.art === '337c') add('Rechtfertigung kritisch prüfen', T('Ist der wichtige Grund nicht klar belegt, schuldet die Arbeitgeberin den Lohn bis zum Ende der ordentlichen Kündigungsfrist und allenfalls eine Entschädigung. Ein frühes Angebot kann einen Prozess vermeiden.'));
+      if (gt || has('persoenlichkeit')) add('Konflikt abklären, Person schützen', T('Mobbing- oder Belästigungsvorwürfe untersuchen, etwa durch eine externe Stelle, und Schutzmassnahmen treffen (Art. 328 OR). Eine Kündigung ersetzt diese Pflicht nicht.'));
+      add('Unterlagen sichern', T('Gesprächsnotizen, Verwarnungen, E-Mails und Belege zum Kündigungsgrund jetzt zusammenstellen. Im Streitfall zählt, was dokumentiert ist.'));
+      if (has('verdacht')) add('Beweise sichern', T('Stützt sich die Kündigung auf einen Verdacht, sichere jetzt die Beweise. Ein unbewiesener Vorwurf erhöht die Entschädigung deutlich.'));
+      if (alt) add('Unterstützung anbieten', T('Bei älteren Mitarbeitenden mit langer Dienstzeit Unterstützung bei der Stellensuche, Outplacement oder eine Lösung mit der Pensionskasse anbieten. Das entschärft den Konflikt und zeigt, dass die Fürsorgepflicht ernst genommen wird.'));
+      if (!gt) add('Begründung sachlich und einheitlich', T('Verlangt die Person eine schriftliche Begründung, gib sie sachlich und deckungsgleich mit den Unterlagen (Art. 335 Abs. 2 OR). Widersprüche schaden vor Gericht.'));
+      if (has('krankheit')) add('Kündigungsfrist kann stillstehen', T('Wird die Person während der Kündigungsfrist krank, verlängert sich die Frist um die Dauer der Arbeitsunfähigkeit, höchstens um die Sperrfrist (Art. 336c Abs. 2 OR). Plane den Austritt entsprechend.'));
+      if (S.art === '336a' || S.art === 'glg') add('Fristen im Blick behalten', T('Eine Entschädigung wegen missbräuchlicher Kündigung setzt eine schriftliche Einsprache bis zum Ende der Kündigungsfrist voraus; die Klage muss innert 180 Tagen nach dem Austritt folgen (Art. 336b OR).'));
+      if (S.mv && S.mv.b) add('Fehlverhalten festhalten', T('Ein Mitverschulden der Person senkt die Entschädigung, aber nur, wenn es belegt ist. Halte Vorfälle schriftlich fest.'));
+      if (abg) add('Abgangsentschädigung klären', T('Ab 50 Jahren und 20 Dienstjahren ist eine Abgangsentschädigung geschuldet, soweit Pensionskassenleistungen des Arbeitgebers sie nicht abdecken (Art. 339b bis 339d OR).'));
+      add('Vergleich prüfen', T('Ein Vergleich vor der Schlichtungsbehörde ist oft günstiger als ein Urteil. Weise die Entschädigung im Vergleich klar aus; dann fallen darauf keine Sozialversicherungsbeiträge an.'));
+      add('Fair abschliessen', T('Ein korrektes, wohlwollendes Arbeitszeugnis und ein respektvoller Austritt verhindern, dass sich der Streit ausweitet.'));
+    }
+    return e.slice(0, 6);
+  }
+  // Empfehlungen als abhakbare Liste oben im Reiter «Ergebnis»
+  function empfRender(S) {
+    var old = $('es-empf'); if (old) old.remove();
+    var pe = $('es-p-erg'); if (!pe || !S) return;
+    var vor = modus() === 'vor', L = empf(S, vor);
+    if (!L.length) return;
+    var box = document.createElement('section'); box.id = 'es-empf'; box.className = 'es-empf';
+    box.innerHTML = '<h3>' + T('Empfehlung') + '</h3><p class="es-empf-i">' + (vor ? T('So senkst du das Risiko und milderst die Folgen:') : T('So gehst du jetzt vor, um die Folgen zu mildern:')) + '</p>' +
+      '<ul class="es-check es-empf-l">' + L.map(function (x) { return '<li><label><input type="checkbox"> <span><b>' + esc(x.t) + '</b> ' + esc(x.d) + '</span></label></li>'; }).join('') + '</ul>' +
+      '<p class="es-vg-note">' + T('Die Empfehlungen richten sich nach deinen Angaben und ersetzen keine Beratung im Einzelfall.') + '</p>';
+    pe.insertBefore(box, pe.firstChild);
+    haken(box);
   }
 
   // Ampel: erwartete Kosten in Monatslöhnen (gewichtet mit der Erfolgschance), Sperrfrist übersteuert
@@ -251,10 +301,13 @@
     var ch = chanceP(S), fr = S.art === '337c' ? (V ? V.frist : fristDefault(S.dj)) : 0;
     var x = ch.p * (S.med + fr);
     var st = x < 1 ? 0 : (x <= 2 ? 1 : 2);
+    // Keine besonderen Gründe und keine heiklen Umstände: eine Stufe tiefer
+    if (S.keine && !(S.fac || []).length) st = Math.max(0, st - 1);
     // Ältere Person mit langer Dienstzeit: erhöhte Fürsorgepflicht; fehlt die Anhörung, ist das Risiko hoch
     if (S.art !== '337c' && S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10) st = Math.max(st, (S.fac || []).indexOf('anhoerung') >= 0 ? 2 : 1);
     if (vor && (S.fac || []).indexOf('schwanger') >= 0) st = 2;
-    return [{ t: T('Geringes Kostenrisiko'), c: '#1f8a62', b: '#e3f6ec' }, { t: T('Mittleres Kostenrisiko'), c: '#b9780a', b: '#fff3d6' }, { t: T('Hohes Kostenrisiko'), c: '#d9452f', b: '#ffece6' }][st];
+    var r = [{ t: T('Geringes Kostenrisiko'), c: '#1f8a62', b: '#e3f6ec' }, { t: T('Mittleres Kostenrisiko'), c: '#b9780a', b: '#fff3d6' }, { t: T('Hohes Kostenrisiko'), c: '#d9452f', b: '#ffece6' }][st];
+    r.st = st; return r;
   }
 
   // Gesetzestexte (Fedlex, OR Stand 1.10.2026, GlG Stand 1.7.2020); Auslassungen mit […]
@@ -334,7 +387,7 @@
     if (!gt) {
       rows.push([T('Dienstjahre'), S.dj !== null ? fm(S.dj) : '', 1]); rows.push([T('Alter'), S.al !== null ? T('{0} Jahre', S.al) : '', 1]);
       rows.push([T('Monatslohn brutto'), S.lohn ? chf(S.lohn) + (S.fak13 > 1 ? ' (13×)' : '') : '', 1]); rows.push([T('Mitverschulden'), MV[mvKey(S.mv)] || T('keines'), 1]);
-      rows.push([T('Art'), ARTK[S.art] || '', 1]); rows.push([T('Umstände'), (S.fac || []).map(function (k) { return FK[k] || k; }).join(', ') || T('keine'), 1]);
+      rows.push([T('Art'), S.keine ? T('Ordentliche Kündigung ohne besonderen Grund') : (ARTK[S.art] || ''), 1]); rows.push([T('Umstände'), (S.fac || []).map(function (k) { return FK[k] || k; }).join(', ') || T('keine'), 1]);
     } else {
       rows.push([T('Art'), T('Genugtuung'), 1]); rows.push([T('Verletzung'), GK[S.k] || '', 1]); rows.push([T('Mitverschulden'), MV[mvKey(S.mv)] || T('keines'), 1]);
     }
@@ -379,10 +432,10 @@
     }
 
     // 4. Prüfliste / Tipps (vor der Kündigung vor den Urteilen)
-    var tp = tipps(S, vor).slice(0, vor ? 5 : 3);
-    function tipBlock() { return [sec(vor ? T('Vor der Kündigung prüfen') : T('So senkt die Arbeitgeberin das Risiko')),
-      { ul: tp.map(function (t) { return { text: t, style: 'body', margin: [0, 0, 0, 2] }; }), markerColor: C.coral, type: vor ? 'square' : 'disc' }]; }
-    if (vor) c.push.apply(c, tipBlock());
+    var tp = empf(S, vor);
+    function tipBlock() { return [sec(vor ? T('Empfehlung: So senkst du das Risiko') : T('Empfehlung: So gehst du jetzt vor')),
+      { ul: tp.map(function (x) { return { text: [{ text: x.t + ': ', bold: true }, x.d], style: 'body', margin: [0, 0, 0, 3] }; }), markerColor: C.coral, type: 'square' }]; }
+    if (tp.length) c.push.apply(c, tipBlock());
 
     // Begründung und Urteile
     c.push(sec(T('Begründung und ähnlichste Urteile')));
@@ -399,7 +452,6 @@
     });
     c.push({ table: { headerRows: 1, widths: [98, 100, '*', 58], body: tb }, layout: LAY });
 
-    if (gt && !vor) c.push.apply(c, tipBlock());
 
 
     // Anhang: Rechtsgrundlagen
@@ -447,31 +499,41 @@
     if (!S) { setStatus(T('Bitte zuerst oben eine Schätzung berechnen.')); return; }
     function val(id) { var el = $(id); return el ? (el.value || '').trim() : ''; }
     var M = { name: val('es-b-name'), fkt: val('es-b-fkt'), firma: val('es-b-firma'), datum: val('es-b-datum'), von: val('es-b-von'), sv: val('es-b-sv'), modus: modus() };
-    var mail = ($('es-b-mail').value || '').trim();
+    var mail = ($('es-b-mail').value || '').trim(), schon = nlSchon();
     var fehl = [];
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) fehl.push(T('gültige E-Mail-Adresse'));
-    if (!$('es-b-nl').checked) fehl.push(T('Einverständnis zum Newsletter'));
+    if (!schon && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) fehl.push(T('gültige E-Mail-Adresse'));
+    if (!schon && !$('es-b-nl').checked) fehl.push(T('Einverständnis zum Newsletter'));
     if (!$('es-b-ok').checked) fehl.push(T('Bestätigung, dass es keine Rechtsberatung ist'));
     if (fehl.length) { setStatus(T('Bitte noch ergänzen: {0}.', fehl.join(', '))); return; }
     var V = S.art !== 'gt' ? vgCalc(S, $('es-vg-res') ? vgInputs() : { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) : null;
     setStatus(T('PDF wird erstellt …'), true);
-    nlAnmelden(mail);
+    var nl = schon ? Promise.resolve() : nlAnmelden(mail);
+    if (!schon) { try { localStorage.setItem('hrr_nl', '1'); } catch (e) { } }
     ladePdfmake().then(function () {
-      window.pdfMake.createPdf(baueDoc(S, V, M)).download(dateiname(M));
-      setStatus(T('Fertig: Das PDF wurde heruntergeladen. Bitte bestätige noch deine Newsletter-Anmeldung im E-Mail, das du gleich erhältst.'), true);
+      return new Promise(function (ok) { window.pdfMake.createPdf(baueDoc(S, V, M)).download(dateiname(M), ok); setTimeout(ok, 3000); });
+    }).then(function () {
+      setStatus(schon ? T('Fertig: Das PDF wurde heruntergeladen.') : T('Fertig: Das PDF wurde heruntergeladen. Bitte bestätige noch deine Newsletter-Anmeldung im E-Mail, das du gleich erhältst.'), true);
       if (window.goatcounter && window.goatcounter.count) { try { window.goatcounter.count({ path: 'schaetzer-pdf', title: 'PDF-Bericht', event: true }); } catch (e) { } }
+      return nl;
+    }).then(function () {
+      // Weiter zur Dankesseite; der Hash trägt die Schätzung mit, damit man zurückkommt
+      setTimeout(function () { location.href = UP + 'rechner/danke.html' + (schon ? '' : '?nl=1') + location.hash; }, 1200);
     }).catch(function () { setStatus(T('Das PDF konnte nicht erstellt werden. Bitte lade die Seite neu und versuche es nochmals.')); });
   }
 
   window.esNach = function () {
     var S = window.ES_LAST;
     if (modus() === 'vor') vorRender(S); else { vgRender(S); chip(null); }
+    empfRender(S);
     var tv = $('es-t-vg'); if (tv) tv.textContent = modus() === 'vor' ? T('Risikoanalyse') : T('Vergleich');
     if (window.esUmschalten) window.esUmschalten();
   };
   document.addEventListener('DOMContentLoaded', function () {
     var f = $('es-bf');
     if (f) f.addEventListener('submit', berichtSenden);
+    try { if (localStorage.getItem('hrr_nl') === '1') { var sr = document.querySelector('input[name=es-b-nlw][value=schon]'); if (sr) sr.checked = true; } } catch (e) { }
+    [].forEach.call(document.querySelectorAll('input[name=es-b-nlw]'), function (r) { r.addEventListener('change', nlWahl); });
+    nlWahl();
     var modi = document.querySelectorAll('input[name=es-modus]');
     var umschalten = function () {
       var vor = modus() === 'vor';

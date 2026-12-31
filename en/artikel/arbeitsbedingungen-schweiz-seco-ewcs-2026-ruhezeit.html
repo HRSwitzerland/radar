@@ -43,7 +43,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=3a26a9e7">
+<link rel="stylesheet" href="../../assets/style.css?v=f0e0d402">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -86,7 +86,7 @@
     <aside class="stat-box" aria-label="Employment law case statistics">
 <div class="sb-head"><span class="sb-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><span class="sb-kicker">New on HR Radar · 7’036 judgments analysed</span><h3 class="sb-h">What does an abusive dismissal cost in court?</h3></div></div>
 <ul class="sb-kpis"><li><b>3</b><span>months' salary compensation for abusive dismissal</span></li><li><b>2</b><span>months' salary for unjustified summary dismissal</span></li><li><b>13 %</b><span>of appeals to the Federal Supreme Court succeed</span></li></ul>
-<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimate dismissal costs for your case</a><a class="sb-link" href="../urteile/statistik.html">To the case statistics →</a></div>
+<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimate dismissal costs for your case</a><a class="sb-link" href="../urteile/statistik.html">To the judgment statistics →</a></div>
 </aside>
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Sources</h2><!--notr--><ol><li><a href="https://www.seco.admin.ch/de/newnsb/ZFYmFgfPVIb5" rel="noopener">SECO: Medienmitteilung «In der Schweiz wird viel gearbeitet, aber unter guten Bedingungen» (9.12.2026)</a></li><li><a href="https://www.cash.ch/news/schweizer-arbeitnehmende-schatzen-arbeitsbedingungen-gut-ein-991689" rel="noopener">cash.ch (AWP): Schweizer Arbeitnehmende schätzen Arbeitsbedingungen gut ein (9.12.2026)</a></li><li><a href="https://www.seco.admin.ch/de/arbeits-und-ruhezeiten" rel="noopener">SECO: Informationen zu Arbeits- und Ruhezeiten</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/1966/57_57_57/de" rel="noopener">Fedlex: Arbeitsgesetz (ArG, SR 822.11)</a></li></ol><!--/notr--><p class="refs-label">Legal basis and keywords</p><div class="refs"><span class="ref">Art. 15a ArG (daily rest period)</span><span class="ref">Art. 9 ArG (maximum weekly working hours)</span><span class="ref">Art. 6 ArG and Art. 328 CO (health protection, duty of care)</span><span class="ref">Art. 46 ArG and Art. 73 ArGV 1 (time recording)</span></div></section>
     <div class="post-foot"><div class="topics"><a class="topic theme-link" href="../thema/lohnfortzahlung-krankheit.html">Topic page: Continued pay during illness and accident</a><a class="topic theme-link" href="../thema/ueberstunden-ueberzeit.html">Topic page: Overtime and excess hours</a><a class="topic theme-link" href="../thema/arbeitszeiterfassung.html">Topic page: Working time recording</a><a class="topic" href="../suche.html#Working%20time">Working time</a><a class="topic" href="../suche.html#Extra%20hours">Extra hours</a><a class="topic" href="../suche.html#Mental%20health">Mental health</a><a class="topic" href="../suche.html#Bullying">Bullying</a></div><button class="btn ghost" id="copy-link" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg><span>Copy link</span></button></div>
@@ -156,6 +156,7 @@
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
   window.addEventListener('resize', upd); upd();
 })();
+document.addEventListener('submit', function (ev) { var f = ev.target; if (f && /sibforms[.]com/.test(f.action || '') && f.id !== 'es-b-nlf') { try { localStorage.setItem('hrr_nl', '1'); } catch (e) {} } }, true);
 document.querySelectorAll('.nav-caret').forEach(function (b) {
   var item = b.parentNode;
   b.addEventListener('click', function (ev) {

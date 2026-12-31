@@ -43,7 +43,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=3a26a9e7">
+<link rel="stylesheet" href="../../assets/style.css?v=f0e0d402">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -86,7 +86,7 @@
     <aside class="stat-box" aria-label="Statistique des jugements en droit du travail">
 <div class="sb-head"><span class="sb-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><span class="sb-kicker">Nouveau sur HR Radar · 7’036 jugements analysés</span><h3 class="sb-h">Combien coûte un licenciement abusif devant le tribunal ?</h3></div></div>
 <ul class="sb-kpis"><li><b>3</b><span>mois de salaire d'indemnité en cas de licenciement abusif</span></li><li><b>2</b><span>mois de salaire en cas de licenciement immédiat injustifié</span></li><li><b>13 %</b><span>des recours au Tribunal fédéral admis</span></li></ul>
-<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimer les coûts de licenciement pour ton cas</a><a class="sb-link" href="../urteile/statistik.html">Vers la statistique des jugements →</a></div>
+<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimer les coûts de licenciement pour ton cas</a><a class="sb-link" href="../urteile/statistik.html">Vers la statistique des arrêts →</a></div>
 </aside>
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Sources</h2><!--notr--><ol><li><a href="https://www.blick.ch/wirtschaft/winterthurer-volvo-tochter-designwerk-streicht-127-von-180-jobs/3j9tmkk" rel="noopener">Blick: Winterthurer Volvo-Tochter Designwerk streicht 127 von 180 Jobs (1.12.2026)</a></li><li><a href="https://www.bluewin.ch/de/news/wirtschaft/127-von-180-stellen-weg-schweizer-lastwagenbauer-baut-massiv-ab-li.3693836" rel="noopener">bluewin: 127 von 180 Stellen weg (1.12.2026)</a></li><li><a href="https://www.electrive.net/2026/12/01/volvo-tochter-designwerk-entlaesst-zweidrittel-ihrer-belegschaft/" rel="noopener">electrive: Volvo-Tochter Designwerk entlässt zwei Drittel ihrer Belegschaft (1.12.2026)</a></li><li><a href="https://www.20min.ch/story/lastwagenbauer-winterthurer-volvo-tochter-streicht-127-von-180-stellen-103676667" rel="noopener">20 Minuten: Designwerk streicht 127 von 180 Stellen in Winterthur und Seuzach</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de" rel="noopener">Fedlex: Obligationenrecht (SR 220), Art. 335d ff.</a></li></ol><!--/notr--><p class="refs-label">Bases légales et mots-clés</p><div class="refs"><span class="ref">art. 335d–335k CO</span><span class="ref">art. 336 al. 2 lit. c CO</span><span class="ref">art. 336a al. 3 CO</span></div></section>
     <div class="post-foot"><div class="topics"><a class="topic theme-link" href="../thema/massenentlassung.html">Page thématique : Licenciement collectif </a><a class="topic" href="../suche.html#Suppression%20de%20postes">Suppression de postes</a><a class="topic" href="../suche.html#Licenciement%20collectif">Licenciement collectif</a><a class="topic" href="../suche.html#Proc%C3%A9dure%20de%20consultation">Procédure de consultation</a><a class="topic" href="../suche.html#Plan%20social">Plan social</a></div><button class="btn ghost" id="copy-link" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg><span>Copier le lien</span></button></div>
@@ -156,6 +156,7 @@
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
   window.addEventListener('resize', upd); upd();
 })();
+document.addEventListener('submit', function (ev) { var f = ev.target; if (f && /sibforms[.]com/.test(f.action || '') && f.id !== 'es-b-nlf') { try { localStorage.setItem('hrr_nl', '1'); } catch (e) {} } }, true);
 document.querySelectorAll('.nav-caret').forEach(function (b) {
   var item = b.parentNode;
   b.addEventListener('click', function (ev) {

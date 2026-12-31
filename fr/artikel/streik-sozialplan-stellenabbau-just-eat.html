@@ -44,7 +44,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=3a26a9e7">
+<link rel="stylesheet" href="../../assets/style.css?v=f0e0d402">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -87,7 +87,7 @@
     <aside class="stat-box" aria-label="Statistique des jugements en droit du travail">
 <div class="sb-head"><span class="sb-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><span class="sb-kicker">Nouveau sur HR Radar · 7’036 jugements analysés</span><h3 class="sb-h">Combien coûte un licenciement abusif devant le tribunal ?</h3></div></div>
 <ul class="sb-kpis"><li><b>3</b><span>mois de salaire d'indemnité en cas de licenciement abusif</span></li><li><b>2</b><span>mois de salaire en cas de licenciement immédiat injustifié</span></li><li><b>13 %</b><span>des recours au Tribunal fédéral admis</span></li></ul>
-<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimer les coûts de licenciement pour ton cas</a><a class="sb-link" href="../urteile/statistik.html">Vers la statistique des jugements →</a></div>
+<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimer les coûts de licenciement pour ton cas</a><a class="sb-link" href="../urteile/statistik.html">Vers la statistique des arrêts →</a></div>
 </aside>
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Sources</h2><!--notr--><ol><li><a href="https://www.watson.ch/wirtschaft/zuerich/650088790-just-eat-kuriere-streiken-vor-mcdonald-s-in-zuerich-oerlikon" rel="noopener">watson/SDA: Just-Eat-Kuriere streiken vor McDonald&#x27;s in Zürich-Oerlikon (5.12.2026)</a></li><li><a href="https://www.tagesanzeiger.ch/just-eat-streik-kuriere-protestieren-bei-mcdonalds-zuerich-752353394532" rel="noopener">Tages-Anzeiger: Just-Eat-Streik, Kuriere protestieren bei McDonald&#x27;s Zürich (5.12.2026)</a></li><li><a href="https://www.swissinfo.ch/ger/just-eat-kuriere-streiken-erneut-in-z%C3%BCrich/92457198" rel="noopener">swissinfo/SDA: Just-Eat-Kuriere streiken erneut in Zürich (29.11.2026)</a></li><li><a href="https://www.srf.ch/news/schweiz/essenslieferant-zuercher-just-eat-kuriere-legen-ihre-arbeit-nieder" rel="noopener">SRF: Zürcher Just-Eat-Kuriere legen ihre Arbeit nieder (8.11.2026)</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de" rel="noopener">Fedlex: Obligationenrecht, Art. 335d–335k</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/1999/404/de" rel="noopener">Fedlex: Bundesverfassung, Art. 28</a></li></ol><!--/notr--><p class="refs-label">Bases légales et mots-clés</p><div class="refs"><span class="ref">art. 28 al. 3 Cst.</span><span class="ref">art. 335d–335g CO</span><span class="ref">art. 335h–335j CO</span><span class="ref">art. 336 CO</span></div></section>
     <div class="post-foot"><div class="topics"><a class="topic theme-link" href="../thema/massenentlassung.html">Page thématique : Licenciement collectif </a><a class="topic theme-link" href="../thema/scheinselbstaendigkeit.html">Page thématique : Faux indépendants </a><a class="topic" href="../suche.html#Plan%20social">Plan social</a><a class="topic" href="../suche.html#Licenciement%20collectif">Licenciement collectif</a><a class="topic" href="../suche.html#Gr%C3%A8ve">Grève</a><a class="topic" href="../suche.html#Suppression%20de%20postes">Suppression de postes</a><a class="topic" href="../suche.html#Travail%20de%20plateforme">Travail de plateforme</a></div><button class="btn ghost" id="copy-link" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg><span>Copier le lien</span></button></div>
@@ -157,6 +157,7 @@
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
   window.addEventListener('resize', upd); upd();
 })();
+document.addEventListener('submit', function (ev) { var f = ev.target; if (f && /sibforms[.]com/.test(f.action || '') && f.id !== 'es-b-nlf') { try { localStorage.setItem('hrr_nl', '1'); } catch (e) {} } }, true);
 document.querySelectorAll('.nav-caret').forEach(function (b) {
   var item = b.parentNode;
   b.addEventListener('click', function (ev) {

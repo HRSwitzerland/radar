@@ -44,7 +44,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=3a26a9e7">
+<link rel="stylesheet" href="../../assets/style.css?v=f0e0d402">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -87,7 +87,7 @@
     <aside class="stat-box" aria-label="Statistique des jugements en droit du travail">
 <div class="sb-head"><span class="sb-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><span class="sb-kicker">Nouveau sur HR Radar · 7’036 jugements analysés</span><h3 class="sb-h">Qui gagne devant le tribunal en droit du travail ?</h3></div></div>
 <ul class="sb-kpis"><li><b>3</b><span>mois de salaire d'indemnité en cas de licenciement abusif</span></li><li><b>2</b><span>mois de salaire en cas de licenciement immédiat injustifié</span></li><li><b>13 %</b><span>des recours au Tribunal fédéral admis</span></li></ul>
-<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimer les coûts de licenciement pour ton cas</a><a class="sb-link" href="../urteile/statistik.html">Vers la statistique des jugements →</a></div>
+<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimer les coûts de licenciement pour ton cas</a><a class="sb-link" href="../urteile/statistik.html">Vers la statistique des arrêts →</a></div>
 </aside>
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Sources</h2><!--notr--><ol><li><a href="https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&amp;type=show_document&amp;highlight_docid=aza%3A%2F%2F05-11-2026-8C_283-2026" rel="noopener">Bundesgericht: Urteil 8C_283/2026 vom 5. November 2026</a></li><li><a href="https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-283-2026_2026-11-05.html" rel="noopener">entscheidsuche.ch: Urteil 8C_283/2026 im Volltext</a></li><li><a href="https://www.zh.ch/de/wirtschaft-arbeit/stellensuche-arbeitslosigkeit/arbeitslosenentschaedigung/entschaedigung-insolvenz-arbeitgeber.html" rel="noopener">Kanton Zürich: Entschädigung bei Insolvenz des Arbeitgebers</a></li><li><a href="https://www.kmu.admin.ch/dam/kmu/de/dokumente/savoir-pratique/personnel/insolvenzentschaedigung-ein-leitfaden-fuer-versicherte.pdf.download.pdf/2021-SECO_716%20700_D_web.pdf" rel="noopener">SECO: Insolvenzentschädigung, ein Leitfaden für Versicherte (PDF)</a></li></ol><!--/notr--><p class="refs-label">Bases légales et mots-clés</p><div class="refs"><span class="ref">TF 8C_283/2026 du 5. novembre 2026</span><span class="ref">art. 51, 52 et 55 LACI</span><span class="ref">art. 88 al. 1 LP</span><span class="ref">ATF 131 V 196</span><span class="ref">ATF 114 V 56</span></div></section>
     <div class="post-foot"><div class="topics"><a class="topic theme-link" href="../thema/arbeitsrecht-schweiz.html">Page thématique : Droit du travail en Suisse</a><a class="topic" href="../suche.html#Indemnit%C3%A9%20en%20cas%20d%27insolvabilit%C3%A9">Indemnité en cas d'insolvabilité</a><a class="topic" href="../suche.html#Faillite">Faillite</a><a class="topic" href="../suche.html#Tribunal%20f%C3%A9d%C3%A9ral">Tribunal fédéral</a><a class="topic" href="../suche.html#Assurance-ch%C3%B4mage">Assurance-chômage</a><a class="topic" href="../suche.html#Salaire">Salaire</a></div><button class="btn ghost" id="copy-link" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg><span>Copier le lien</span></button></div>
@@ -157,6 +157,7 @@
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
   window.addEventListener('resize', upd); upd();
 })();
+document.addEventListener('submit', function (ev) { var f = ev.target; if (f && /sibforms[.]com/.test(f.action || '') && f.id !== 'es-b-nlf') { try { localStorage.setItem('hrr_nl', '1'); } catch (e) {} } }, true);
 document.querySelectorAll('.nav-caret').forEach(function (b) {
   var item = b.parentNode;
   b.addEventListener('click', function (ev) {

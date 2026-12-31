@@ -44,7 +44,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=3a26a9e7">
+<link rel="stylesheet" href="../../assets/style.css?v=f0e0d402">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -87,7 +87,7 @@
     <aside class="stat-box" aria-label="Statistique des jugements en droit du travail">
 <div class="sb-head"><span class="sb-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><span class="sb-kicker">Nouveau sur HR Radar · 7’036 jugements analysés</span><h3 class="sb-h">Combien coûte un licenciement abusif devant le tribunal ?</h3></div></div>
 <ul class="sb-kpis"><li><b>3</b><span>mois de salaire d'indemnité en cas de licenciement abusif</span></li><li><b>2</b><span>mois de salaire en cas de licenciement immédiat injustifié</span></li><li><b>13 %</b><span>des recours au Tribunal fédéral admis</span></li></ul>
-<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimer les coûts de licenciement pour ton cas</a><a class="sb-link" href="../urteile/statistik.html">Vers la statistique des jugements →</a></div>
+<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimer les coûts de licenciement pour ton cas</a><a class="sb-link" href="../urteile/statistik.html">Vers la statistique des arrêts →</a></div>
 </aside>
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Sources</h2><!--notr--><ol><li><a href="https://bgex.ch/bger/4a_31-2026" rel="noopener">Bundesgericht: Urteil 4A_31/2026 vom 8. September 2026</a></li><li><a href="https://www.arbeitsrecht-aktuell.ch/de/2026/11/28/kuendigung-nach-meldung-von-sicherheitsmaengeln-rachekuendigung-oder-konfliktkuendigung/" rel="noopener">Arbeitsrecht-Aktuell: Kündigung nach Meldung von Sicherheitsmängeln, 28.11.2026</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de" rel="noopener">Fedlex: Obligationenrecht (Art. 336 ff. OR)</a></li><li><a href="https://www.fedlex.admin.ch/eli/cc/1982/1676_1676_1676/de" rel="noopener">Fedlex: Unfallversicherungsgesetz (Art. 82 UVG)</a></li></ol><!--/notr--><p class="refs-label">Bases légales et mots-clés</p><div class="refs"><span class="ref">TF 4A_31/2026 du 8.9.2026</span><span class="ref">art. 336 al. 1 lit. d CO</span><span class="ref">art. 336a CO</span><span class="ref">art. 328 CO</span><span class="ref">art. 82 LAA</span><span class="ref">Art. 11 VUV</span><a class="ref" href="../urteile/bge-125-iii-70.html">ATF 125 III 70</a><a class="ref" href="../urteile/bge-132-iii-115.html">ATF 132 III 115</a></div></section>
     <div class="post-foot"><div class="topics"><a class="topic theme-link" href="../thema/arbeitsrecht-schweiz.html">Page thématique : Droit du travail en Suisse</a><a class="topic theme-link" href="../thema/kuendigung.html">Page thématique : Licenciement en droit du travail </a><a class="topic theme-link" href="../thema/kuendigungsgespraech.html">Page thématique : Entretien de licenciement</a><a class="topic" href="../suche.html#Licenciement">Licenciement</a><a class="topic" href="../suche.html#Licenciement%20abusif">Licenciement abusif</a><a class="topic" href="../suche.html#Cong%C3%A9-repr%C3%A9sailles">Congé-représailles</a><a class="topic" href="../suche.html#S%C3%A9curit%C3%A9%20au%20travail">Sécurité au travail</a><a class="topic" href="../suche.html#Conflit">Conflit</a></div><button class="btn ghost" id="copy-link" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg><span>Copier le lien</span></button></div>
@@ -157,6 +157,7 @@
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
   window.addEventListener('resize', upd); upd();
 })();
+document.addEventListener('submit', function (ev) { var f = ev.target; if (f && /sibforms[.]com/.test(f.action || '') && f.id !== 'es-b-nlf') { try { localStorage.setItem('hrr_nl', '1'); } catch (e) {} } }, true);
 document.querySelectorAll('.nav-caret').forEach(function (b) {
   var item = b.parentNode;
   b.addEventListener('click', function (ev) {

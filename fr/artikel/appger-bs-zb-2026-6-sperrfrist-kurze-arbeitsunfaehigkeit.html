@@ -44,7 +44,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=3a26a9e7">
+<link rel="stylesheet" href="../../assets/style.css?v=f0e0d402">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -87,7 +87,7 @@
     <aside class="stat-box" aria-label="Statistique des jugements en droit du travail">
 <div class="sb-head"><span class="sb-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><span class="sb-kicker">Nouveau sur HR Radar · 7’036 jugements analysés</span><h3 class="sb-h">Combien coûte un licenciement abusif devant le tribunal ?</h3></div></div>
 <ul class="sb-kpis"><li><b>3</b><span>mois de salaire d'indemnité en cas de licenciement abusif</span></li><li><b>2</b><span>mois de salaire en cas de licenciement immédiat injustifié</span></li><li><b>13 %</b><span>des recours au Tribunal fédéral admis</span></li></ul>
-<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimer les coûts de licenciement pour ton cas</a><a class="sb-link" href="../urteile/statistik.html">Vers la statistique des jugements →</a></div>
+<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimer les coûts de licenciement pour ton cas</a><a class="sb-link" href="../urteile/statistik.html">Vers la statistique des arrêts →</a></div>
 </aside>
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Sources</h2><!--notr--><ol><li><a href="https://rechtsprechung.gerichte.bs.ch/cgi-bin/nph-omniscgi.exe?OmnisPlatform=WINDOWS&amp;WebServerUrl=&amp;WebServerScript=/cgi-bin/nph-omniscgi.exe&amp;OmnisLibrary=JURISWEB&amp;OmnisClass=rtFindinfoWebHtmlService&amp;OmnisServer=JURISWEB,7000&amp;Parametername=WEB&amp;Schema=BS_FI_WEB&amp;Source=&amp;Aufruf=getMarkupDocument&amp;cSprache=DE&amp;nF30_KEY=79905&amp;W10_KEY=4981554&amp;nTrefferzeile=50&amp;Template=search_result_document.html" rel="noopener">Appellationsgericht Basel-Stadt, Entscheid ZB.2026.6 vom 15.07.2026</a></li><li><a href="https://www.arbeitsrecht-aktuell.ch/de/2026/12/19/keine-sperrwirkung-von-kurzfristiger-arbeitsunfaehigkeit/" rel="noopener">Arbeitsrecht-Aktuell: Keine Sperrwirkung von kurzfristiger Arbeitsunfähigkeit?, 19.12.2026</a></li></ol><!--/notr--><p class="refs-label">Bases légales et mots-clés</p><div class="refs"><span class="ref">AppGer BS ZB.2026.6</span><span class="ref">art. 336c CO</span><span class="ref">art. 336 CO</span><span class="ref">art. 336a CO</span><span class="ref">art. 2 CC</span><span class="ref">ATF 115 V 437</span><span class="ref">ATF 128 III 212</span><span class="ref">TF 4D_6/2009</span></div></section>
     <div class="post-foot"><div class="topics"><a class="topic theme-link" href="../thema/arbeitsrecht-schweiz.html">Page thématique : Droit du travail en Suisse</a><a class="topic theme-link" href="../thema/kuendigung.html">Page thématique : Licenciement en droit du travail </a><a class="topic theme-link" href="../thema/kuendigungsgespraech.html">Page thématique : Entretien de licenciement</a><a class="topic" href="../suche.html#P%C3%A9riode%20de%20protection">Période de protection</a><a class="topic" href="../suche.html#Maladie">Maladie</a><a class="topic" href="../suche.html#Certificat%20m%C3%A9dical">Certificat médical</a><a class="topic" href="../suche.html#D%C3%A9lai%20de%20cong%C3%A9">Délai de congé</a><a class="topic" href="../suche.html#Licenciement">Licenciement</a></div><button class="btn ghost" id="copy-link" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg><span>Copier le lien</span></button></div>
@@ -157,6 +157,7 @@
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
   window.addEventListener('resize', upd); upd();
 })();
+document.addEventListener('submit', function (ev) { var f = ev.target; if (f && /sibforms[.]com/.test(f.action || '') && f.id !== 'es-b-nlf') { try { localStorage.setItem('hrr_nl', '1'); } catch (e) {} } }, true);
 document.querySelectorAll('.nav-caret').forEach(function (b) {
   var item = b.parentNode;
   b.addEventListener('click', function (ev) {

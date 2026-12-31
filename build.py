@@ -661,6 +661,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
   window.addEventListener('scroll', function () {{ if (!ticking) {{ ticking = true; requestAnimationFrame(upd); }} }}, {{ passive: true }});
   window.addEventListener('resize', upd); upd();
 }})();
+document.addEventListener('submit', function (ev) {{ var f = ev.target; if (f && /sibforms[.]com/.test(f.action || '') && f.id !== 'es-b-nlf') {{ try {{ localStorage.setItem('hrr_nl', '1'); }} catch (e) {{}} }} }}, true);
 document.querySelectorAll('.nav-caret').forEach(function (b) {{
   var item = b.parentNode;
   b.addEventListener('click', function (ev) {{
@@ -2004,7 +2005,8 @@ def build_newsletter():
         page = f"""<div class="narrow page"><span class="eyebrow"><span class="pill">Newsletter</span></span>
 <h1>{e(title)}</h1><p class="lead">{e(lead)}</p><p>{e(text)}</p>
 {GIFT if slug == "newsletter-bestaetigt" else ""}
-<p><a class="btn" href="index.html">Zu den aktuellen Beiträgen</a> <a class="btn ghost" href="thema/index.html">Themen</a></p></div>"""
+<p><a class="btn" href="index.html">Zu den aktuellen Beiträgen</a> <a class="btn ghost" href="thema/index.html">Themen</a></p></div>
+{'<script>try{{localStorage.setItem("hrr_nl","1")}}catch(e){{}}</script>' if slug == "newsletter-bestaetigt" else ""}"""
         write(f"{slug}.html", layout(title, page, 0, active="newsletter", noindex=True))
 
 

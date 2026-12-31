@@ -44,7 +44,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=3a26a9e7">
+<link rel="stylesheet" href="../../assets/style.css?v=f0e0d402">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -87,7 +87,7 @@
     <aside class="stat-box" aria-label="Employment law case statistics">
 <div class="sb-head"><span class="sb-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><span class="sb-kicker">New on HR Radar · 7’036 judgments analysed</span><h3 class="sb-h">What does an abusive dismissal cost in court?</h3></div></div>
 <ul class="sb-kpis"><li><b>3</b><span>months' salary compensation for abusive dismissal</span></li><li><b>2</b><span>months' salary for unjustified summary dismissal</span></li><li><b>13 %</b><span>of appeals to the Federal Supreme Court succeed</span></li></ul>
-<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimate dismissal costs for your case</a><a class="sb-link" href="../urteile/statistik.html">To the case statistics →</a></div>
+<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimate dismissal costs for your case</a><a class="sb-link" href="../urteile/statistik.html">To the judgment statistics →</a></div>
 </aside>
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Sources</h2><!--notr--><ol><li><a href="https://www.admin.ch/de/newnsb/f2A2CQS2D4b4311v7cWK3" rel="noopener">Bundesrat: Belästigung in der Arbeitswelt und Arbeitssicherheit, Bundesrat will zwei IAO-Übereinkommen ratifizieren, 05.06.2026</a></li><li><a href="https://www.nau.ch/news/schweiz/standerat-ist-fur-beitritt-zu-ilo-abkommen-gegen-belastigung-67210686" rel="noopener">nau.ch / Keystone-SDA: Ständerat ist für Beitritt zu ILO-Abkommen gegen Belästigung, 03.12.2026</a></li><li><a href="https://www.srf.ch/news/schweiz/wintersession-des-parlaments-millionen-fuer-sportanlaesse-budgetdebatte-zieht-sich-hin" rel="noopener">SRF: Wintersession des Parlaments (Ticker), 2026</a></li><li><a href="https://www.presseportal-schweiz.ch/pressemeldungen/ein-klares-signal-gewalt-und-belaestigung-am-arbeitsplatz" rel="noopener">SGB: Ein klares Signal gegen Gewalt und Belästigung am Arbeitsplatz, 03.12.2026</a></li><li><a href="https://law.ch/lawnews/2026/06/arbeitnehmer-belaestigung-arbeitssicherheit-bundesrat-will-zwei-iao-uebereinkommen-ratifizieren/" rel="noopener">law.ch: Bundesrat will zwei IAO-Übereinkommen ratifizieren, 08.06.2026</a></li></ol><!--/notr--><p class="refs-label">Legal basis and keywords</p><div class="refs"><span class="ref">ILO Convention No. 190</span><span class="ref">ILO Convention No. 191</span><span class="ref">Art. 328 CO</span><span class="ref">Art. 4 and 5 GEA</span><span class="ref">Art. 6 ArG</span></div></section>
     <div class="post-foot"><div class="topics"><a class="topic theme-link" href="../thema/mobbing-sexuelle-belaestigung.html">Topic page: Bullying and sexual harassment</a><a class="topic" href="../suche.html#Harassment">Harassment</a><a class="topic" href="../suche.html#Bullying">Bullying</a><a class="topic" href="../suche.html#Personality%20protection">Personality protection</a><a class="topic" href="../suche.html#ILO">ILO</a><a class="topic" href="../suche.html#Parliament">Parliament</a></div><button class="btn ghost" id="copy-link" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg><span>Copy link</span></button></div>
@@ -157,6 +157,7 @@
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
   window.addEventListener('resize', upd); upd();
 })();
+document.addEventListener('submit', function (ev) { var f = ev.target; if (f && /sibforms[.]com/.test(f.action || '') && f.id !== 'es-b-nlf') { try { localStorage.setItem('hrr_nl', '1'); } catch (e) {} } }, true);
 document.querySelectorAll('.nav-caret').forEach(function (b) {
   var item = b.parentNode;
   b.addEventListener('click', function (ev) {

@@ -1561,3 +1561,18 @@ table.cmp th, table.cmp td { hyphens: auto; -webkit-hyphens: auto; hyphenate-lim
 :root[data-theme="dark"] .es-cta { background: #2f2766; color: #fff; }
 :root[data-theme="dark"] .es-cta .es-cta-h { color: #fff; } :root[data-theme="dark"] .es-cta p { color: rgba(255,255,255,.82); }
 @media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .es-cta { background: #2f2766; color: #fff; } :root:where(:not([data-theme="light"])) .es-cta .es-cta-h { color: #fff; } :root:where(:not([data-theme="light"])) .es-cta p { color: rgba(255,255,255,.82); } }
+.es-form:has(input[name="art"][value="keine"]:checked) .es-inf[data-a="keine"] { display: block; }
+.es-card-w { grid-column: 1 / -1; }
+.es-empf { margin: 0 0 14px; padding: 16px 18px 12px; border-radius: 18px; border: 1.5px solid color-mix(in srgb, #1f8a62 45%, var(--line)); background: color-mix(in srgb, #e3f6ec 70%, var(--paper)); }
+.es-empf h3 { margin: 0 0 2px; font-family: var(--font-display); font-size: 1.15rem; display: flex; align-items: center; gap: 8px; }
+.es-empf h3::before { content: ""; width: 22px; height: 22px; border-radius: 50%; background: #1f8a62 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4L18 8'/%3E%3C/svg%3E") center / 14px no-repeat; flex: none; }
+.es-empf-i { margin: 0 0 6px; color: var(--muted); font-size: .92rem; }
+.es-empf-l li { margin: 9px 0; }
+.es-empf-l b { color: var(--ink); }
+:root[data-theme="dark"] .es-empf { background: #1d3a2f; border-color: #2f6a52; }
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .es-empf { background: #1d3a2f; border-color: #2f6a52; } }
+.es-nlw legend { font-size: .95rem; }
+.es-danke-nl { margin: 14px 0; padding: 12px 16px; border-radius: 14px; background: var(--sun-soft); }
+.es-danke-nl[hidden] { display: none; }
+.es-danke-l li { margin: 6px 0; }
+.es-bf [hidden], .es-st4 [hidden] { display: none !important; }

@@ -43,7 +43,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=3a26a9e7">
+<link rel="stylesheet" href="../../assets/style.css?v=f0e0d402">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -86,7 +86,7 @@
     <aside class="stat-box" aria-label="Employment law case statistics">
 <div class="sb-head"><span class="sb-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><span class="sb-kicker">New on HR Radar · 7’036 judgments analysed</span><h3 class="sb-h">Who wins in court in employment law?</h3></div></div>
 <ul class="sb-kpis"><li><b>3</b><span>months' salary compensation for abusive dismissal</span></li><li><b>2</b><span>months' salary for unjustified summary dismissal</span></li><li><b>13 %</b><span>of appeals to the Federal Supreme Court succeed</span></li></ul>
-<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimate dismissal costs for your case</a><a class="sb-link" href="../urteile/statistik.html">To the case statistics →</a></div>
+<div class="sb-actions"><a class="btn sb-btn" href="../rechner/entschaedigung.html">Estimate dismissal costs for your case</a><a class="sb-link" href="../urteile/statistik.html">To the judgment statistics →</a></div>
 </aside>
     <section class="sources" aria-labelledby="q-h"><h2 id="q-h">Sources</h2><!--notr--><ol><li><a href="https://www.bger.ch/ext/eurospider/live/fr/php/aza/http/index.php?docid=2002-03-19-C_373-00&amp;highlight_docid=2026-11-05-8C_731-2024&amp;lang=fr" rel="noopener">Bundesgericht: Urteil 8C_731/2024 vom 5. November 2026</a></li><li><a href="https://www.arbeitsrecht-aktuell.ch/de/2026/11/30/kurzarbeitsentschaedigung-arbeitgeberaehnliche-stellung-trotz-unternehmensuebertragung/" rel="noopener">Arbeitsrecht-Aktuell: Kurzarbeitsentschädigung, arbeitgeberähnliche Stellung trotz Unternehmensübertragung, 30.11.2026</a></li><li><a href="https://www.arbeit.swiss/dam/secoalv/de/dokumente/publikationen/kreisschreiben/kreisschreiben2/Weisung%20AVIG%20KAE.pdf.download.pdf/Weisung%20AVIG%20KAE.pdf" rel="noopener">SECO: AVIG-Praxis Kurzarbeitsentschädigung (Weisung)</a></li><li><a href="https://www.kmu.admin.ch/de/die-kurzarbeitsentschaedigung-kae" rel="noopener">KMU-Portal des Bundes: Die Kurzarbeitsentschädigung (KAE)</a></li></ol><!--/notr--><p class="refs-label">Legal basis and keywords</p><div class="refs"><span class="ref">FSC 8C_731/2024 of 5.11.2026</span><span class="ref">Art. 31 para. 3 lit. c AVIG</span><span class="ref">Art. 95 para. 1 AVIG</span><span class="ref">Art. 25 and 53 ATSG</span><span class="ref">Art. 109 BGG</span></div></section>
     <div class="post-foot"><div class="topics"><a class="topic theme-link" href="../thema/arbeitsrecht-schweiz.html">Topic page: Swiss employment law</a><a class="topic theme-link" href="../thema/sozialversicherungen-lohn.html">Topic page: Social insurance 2027</a><a class="topic theme-link" href="../thema/kurzarbeit.html">Topic page: Short-time work</a><a class="topic" href="../suche.html#Short-time%20work">Short-time work</a><a class="topic" href="../suche.html#Federal%20Supreme%20Court">Federal Supreme Court</a><a class="topic" href="../suche.html#Family%20business">Family business</a><a class="topic" href="../suche.html#AVIG">AVIG</a></div><button class="btn ghost" id="copy-link" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg><span>Copy link</span></button></div>
@@ -156,6 +156,7 @@
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
   window.addEventListener('resize', upd); upd();
 })();
+document.addEventListener('submit', function (ev) { var f = ev.target; if (f && /sibforms[.]com/.test(f.action || '') && f.id !== 'es-b-nlf') { try { localStorage.setItem('hrr_nl', '1'); } catch (e) {} } }, true);
 document.querySelectorAll('.nav-caret').forEach(function (b) {
   var item = b.parentNode;
   b.addEventListener('click', function (ev) {
