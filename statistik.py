@@ -337,7 +337,7 @@ def build_page(B_, R, BG, K):
 <div class="narrow page us-page">
 {kpis}
 <p class="us-note us-gew"><b>Gewichtung:</b> Quoten, Mediane und Spannen sind nach Aktualität gewichtet. Ein zehn Jahre altes Urteil zählt halb so viel wie ein aktuelles, ein zwanzig Jahre altes einen Viertel. So prägen neuere Urteile das Bild stärker, ältere fallen aber nicht weg. Anzahlen sind ungewichtet.</p>
-<p class="us-cta"><a class="btn" href="{up}rechner/entschaedigung.html">Entschädigung für deinen Fall schätzen →</a></p>
+<p class="us-cta"><a class="btn" href="{up}rechner/entschaedigung.html">Kündigungskosten für deinen Fall schätzen →</a></p>
 
 <h2 id="ausgang">Wie Beschwerden am Bundesgericht ausgehen</h2>
 <p>Das Bundesgericht ist die letzte Instanz. Es prüft nur Rechtsfragen und greift in die Beweiswürdigung und das Ermessen der Kantone nur ein, wenn diese offensichtlich falsch sind. Entsprechend selten hat eine Beschwerde Erfolg. {fmt(100 * oc.get("nicht_eingetreten", 0) / tot, 0)} % scheitern schon an formellen Hürden, etwa am Mindeststreitwert von CHF 15’000 oder an einer ungenügenden Begründung.</p>
@@ -1109,7 +1109,7 @@ def box(up, variante="kuendigung"):
     return f"""<aside class="stat-box" aria-label="Urteils-Statistik Arbeitsrecht">
 <div class="sb-head"><span class="sb-ico">{CHART_ICO}</span><div><span class="sb-kicker">Neu auf HR Radar · {n} Urteile ausgewertet</span><h3 class="sb-h">{BOX_TITEL.get(variante, BOX_TITEL["kuendigung"])}</h3></div></div>
 <ul class="sb-kpis"><li><b>{fmt(k['m336'])}</b><span>Monatslöhne Entschädigung bei missbräuchlicher Kündigung</span></li><li><b>{fmt(k['m337'])}</b><span>Monatslöhne bei ungerechtfertigter fristloser Kündigung</span></li><li><b>{fmt(k['erfolg'], 0)} %</b><span>der Beschwerden ans Bundesgericht erfolgreich</span></li></ul>
-<div class="sb-actions"><a class="btn sb-btn" href="{up}rechner/entschaedigung.html">Entschädigung für deinen Fall schätzen</a><a class="sb-link" href="{up}urteile/statistik.html">Zur Urteils-Statistik →</a></div>
+<div class="sb-actions"><a class="btn sb-btn" href="{up}rechner/entschaedigung.html">Kündigungskosten für deinen Fall schätzen</a><a class="sb-link" href="{up}urteile/statistik.html">Zur Urteils-Statistik →</a></div>
 </aside>"""
 
 
@@ -1119,6 +1119,17 @@ def strip(up):
     if not k.get("ok"):
         return ""
     return f"""<a class="stat-strip" href="{up}urteile/statistik.html"><span class="sb-ico">{CHART_ICO}</span><span><b>Urteils-Statistik Arbeitsrecht:</b> Wer gewinnt vor Gericht und wie hoch sind Entschädigungen? Ausgewertet aus allen veröffentlichten Urteilen, mit Schätzer für deinen Fall.</span><span class="ss-more">Ansehen →</span></a>"""
+
+
+def schaetzer_strip(up, fristlos=False):
+    """Hinweiszeile zum Kündigungskosten-Schätzer für Urteilsseiten zu Kündigungen."""
+    if not kpis().get("ok"):
+        return ""
+    href = f"{up}rechner/entschaedigung.html" + ("#art=337c" if fristlos else "")
+    satz = ("Was hätte ein Gericht in einem ähnlichen Fall zugesprochen? Eckdaten eingeben und die Schätzung aus vergleichbaren Urteilen sofort sehen."
+            if not fristlos else
+            "Was kostet eine ungerechtfertigte fristlose Kündigung? Eckdaten eingeben und die Schätzung aus vergleichbaren Urteilen sofort sehen.")
+    return f"""<a class="stat-strip ss-calc" href="{href}"><span class="sb-ico">{CHART_ICO}</span><span><b>Kündigungskosten-Schätzer:</b> {satz}</span><span class="ss-more">Jetzt schätzen →</span></a>"""
 
 
 STAT_THEMEN = {"kuendigung": "kuendigung", "kuendigungsgespraech": "kuendigung", "sperrfristen": "kuendigung", "fristlose-kuendigung": "fristlos",

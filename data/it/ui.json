@@ -2214,7 +2214,13 @@
   "Neu schätzen": "Nuova stima",
   "Link teilen": "Condividi il link",
   "Link kopiert": "Link copiato",
-  "Link zu dieser Schätzung:": "Link a questa stima:"
+  "Link zu dieser Schätzung:": "Link a questa stima:",
+  "Kündigungskosten für deinen Fall schätzen": "Stima i costi di licenziamento per il tuo caso",
+  "Kündigungskosten für deinen Fall schätzen →": "Stima i costi di licenziamento per il tuo caso →",
+  "Kündigungskosten-Schätzer:": "Stimatore dei costi di licenziamento:",
+  "Was hätte ein Gericht in einem ähnlichen Fall zugesprochen? Eckdaten eingeben und die Schätzung aus vergleichbaren Urteilen sofort sehen.": "Che cosa avrebbe riconosciuto un tribunale in un caso simile? Inserisci i dati principali e vedi subito la stima basata su sentenze comparabili.",
+  "Was kostet eine ungerechtfertigte fristlose Kündigung? Eckdaten eingeben und die Schätzung aus vergleichbaren Urteilen sofort sehen.": "Quanto costa un licenziamento immediato ingiustificato? Inserisci i dati principali e vedi subito la stima basata su sentenze comparabili.",
+  "Jetzt schätzen →": "Stima ora →"
  },
  "sub": {
   "Ereignis vom ": "Evento del ",

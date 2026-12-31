@@ -5,6 +5,7 @@ import os
 import re
 from urllib.parse import quote
 
+KUENDIGUNG_THEMEN = {"Kündigung und Kündigungsschutz", "Fristlose Kündigung", "Probezeit, Fristen und Zugang", "Sperrfristen, Krankheit und Schwangerschaft", "Massenentlassung"}
 THEMEN_ORDER = [
     "Kündigung und Kündigungsschutz", "Fristlose Kündigung", "Probezeit, Fristen und Zugang", "Sperrfristen, Krankheit und Schwangerschaft",
     "Lohn, Bonus und Spesen", "Arbeitszeit, Ferien und Freistellung", "Persönlichkeitsschutz und Überwachung",
@@ -65,10 +66,12 @@ def bger_url(az):
 def all_items(B):
     path = os.path.join(B.ROOT, "data", "urteile.json")
     cur = json.load(open(path, encoding="utf-8")).get("items", []) if os.path.exists(path) else []
+    thema_de = {it["az"]: it.get("thema", "") for it in cur}
     cur = B.i18n.overlay(cur, B.i18n._load("urteile.json", {}).get("items", {}), "az") if B.TR else cur
     out = []
     for it in cur:
         d = dict(it)
+        d["thema_de"] = thema_de.get(d["az"], d.get("thema", ""))
         d["slug"] = slugify(d["az"])
         d["href"] = f"urteile/{d['slug']}.html"
         d["url"] = d.get("url") or bger_url(d["az"])
@@ -201,6 +204,7 @@ def build(B):
 <h1>{e(d["az"])}: {e(d["titel"])}</h1>
 <div class="pf-short"><span class="pf-label">{"Das hat das Bundesgericht entschieden" if d["gericht"] == "Bundesgericht" else "Das hat das Gericht entschieden"}</span><p>{e(d["kern"])}</p></div>
 {f'<div class="pf-box pf-do"><h2>Das heisst für HR</h2><p>{e(d["praxis"])}</p></div>' if d.get("praxis") else ''}
+{__import__("statistik").schaetzer_strip(up, d["thema_de"] == "Fristlose Kündigung") if d["thema_de"] in KUENDIGUNG_THEMEN else ''}
 <p><a class="btn ghost" href="{d['url']}" target="_blank" rel="noopener">{"Originalentscheid auf bger.ch" if d["gericht"] == "Bundesgericht" else "Zum Entscheid"}</a></p>
 {f'<h2>Beiträge zu diesem Urteil</h2><ul class="ur-theme">{arts_html}</ul>' if arts_html else ''}
 {f'<h2>Mehr zum Thema</h2><div class="tool-chips">{themes}</div>' if themes else ''}

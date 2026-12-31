@@ -151,6 +151,14 @@ def tag_q(t):
     return quote(i18n._tr_text(t) if TR else t, safe="")
 
 
+def job_meta(j):
+    """Firma · Ort · Datum, leere Teile weglassen (kein führendes « · »)."""
+    teile = []
+    if j.get("c"): teile.append(f"<b>{e(j['c'])}</b>")
+    if j.get("o"): teile.append(e(j["o"]))
+    if j.get("d"): teile.append(d_short(j["d"]))
+    return " · ".join(teile)
+
 def d_short(iso):
     y, m, d = iso.split("-")
     return f"{d}.{m}.{y}"
@@ -1106,10 +1114,10 @@ def build_jobs():
     path = os.path.join(ROOT, "data", "stellen.json")
     data = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {"jobs": []}
     jobs = data.get("jobs", [])
-    firms = sorted({j["c"] for j in jobs})
+    firms = sorted({j["c"] for j in jobs if j.get("c")})
     rows = "".join(
         f'<!--notr--><li class="job" data-q="{e((j["t"] + " " + j["c"] + " " + j["o"]).lower())}"><a href="{e(j["u"])}" target="_blank" rel="noopener nofollow{' sponsored' if j.get('s') == 'Jooble' else ''}">'
-        f'<span class="job-t">{e(j["t"])}</span><span class="job-m"><b>{e(j["c"])}</b>{(" · " + e(j["o"])) if j["o"] else ""}{(" · " + d_short(j["d"])) if j.get("d") else ""}</span></a></li><!--/notr-->'
+        f'<span class="job-t">{e(j["t"])}</span><span class="job-m">{job_meta(j)}</span></a></li><!--/notr-->'
         for j in jobs)
     empty = '<p class="job-empty">Im Moment sind keine passenden HR-Stellen erfasst. Die Liste wird täglich aktualisiert.</p>'
     upd = f' Stand: {d_short(data["updated"])}.' if data.get("updated") else ""
@@ -1161,7 +1169,7 @@ def build_career():
     jobs = data.get("jobs", [])
     top = "".join(
         f'<li class="job"><a href="{e(j["u"])}" target="_blank" rel="noopener nofollow{" sponsored" if j.get("s") == "Jooble" else ""}"><span class="job-t">{e(j["t"])}</span>'
-        f'<span class="job-m"><b>{e(j["c"])}</b>{(" · " + e(j["o"])) if j["o"] else ""}{(" · " + d_short(j["d"])) if j.get("d") else ""}</span></a></li>'
+        f'<span class="job-m">{job_meta(j)}</span></a></li>'
         for j in jobs[:4])
     chips = "".join(f'<a class="topic" href="stellen.html#{e(x)}">{e(x)}</a>' for x in ("Zürich", "Basel", "Bern", "Luzern", "Genf", "HR Business Partner", "Leiter HR", "Payroll", "Recruit", "Generalist"))
     jobs_block = (f"""<p class="job-count">{len(jobs)} offene HR-Stellen in der ganzen Schweiz, täglich aktualisiert.</p>
