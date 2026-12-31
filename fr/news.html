@@ -36,7 +36,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="feed.xml">
 <link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/style.css?v=6961576a">
+<link rel="stylesheet" href="../assets/style.css?v=3a26a9e7">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Actualités RH Suisse : l'actualité des ressources humaines · HR Radar", "description": "Actualités RH en Suisse, chaque jour : droit du travail et arrêts du Tribunal fédéral, nouvelles lois, salaires et assurances sociales, marché du travail, santé et …", "url": "https://hr-radar.ch/fr/news.html", "inLanguage": "fr-CH", "isPartOf": {"@type": "WebSite", "name": "HR Radar", "url": "https://hr-radar.ch/fr/"}}</script></head>
 <body>
@@ -505,7 +505,7 @@
   var mq = window.matchMedia('(max-width: 760px)'), last = window.scrollY, ticking = false;
   function upd() {
     var y = window.scrollY, down = y > last;
-    h.classList.toggle('is-scrolled', y > 40);
+    if (y > 64) h.classList.add('is-scrolled'); else if (y < 16) h.classList.remove('is-scrolled'); // Abstand verhindert Flackern, weil der Kopf beim Schrumpfen die Seite verschiebt
     var hide = mq.matches && down && y > h.offsetHeight + 60 && !h.contains(document.activeElement);
     if (mq.matches && !down && last - y > 4) hide = false;
     if (Math.abs(y - last) > 4 || y < 10) { h.classList.toggle('is-hidden', y >= 10 && hide); last = y; }

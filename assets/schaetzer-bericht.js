@@ -108,7 +108,7 @@
     if (S.art === 'gt') {
       box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + T('Für die Genugtuung gibt es keine Auswertung zur Erfolgschance vor Gericht. Die Vergleichsrechnung steht deshalb nur für Kündigungen zur Verfügung. Der PDF-Bericht enthält die Spanne und die ähnlichsten Urteile.') + '</p>';
     } else if (!S.lohn) {
-      box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + (schnell() ? T('Wähle oben «Detailliert» und gib den <b>Monatslohn</b> ein. Dann rechnet der Schätzer aus, bis zu welchem Betrag ein Vergleich wirtschaftlich günstiger ist als ein Prozess.') : T('Gib oben den <b>Monatslohn</b> ein. Dann rechnet der Schätzer aus, bis zu welchem Betrag ein Vergleich wirtschaftlich günstiger ist als ein Prozess.')) + '</p>';
+      box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + T('Gib in Schritt 1 den <b>Monatslohn</b> ein. Dann rechnet der Schätzer aus, bis zu welchem Betrag ein Vergleich wirtschaftlich günstiger ist als ein Prozess.') + '</p>';
     } else {
       var d = vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null });
       box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3>' +
@@ -179,7 +179,7 @@
     if (V) h += '<div class="es-vg-kpis"><div><span>' + T('Falls angefochten und verloren: Kosten total') + '</span><b>' + chfR(V.verl.lo, V.verl.hi) + '</b></div>' +
       '<div><span>' + T('Davon Entschädigung') + '</span><b>' + chfR(V.komp.lo, V.komp.hi) + '</b></div>' +
       '<div><span>' + T('Gericht spricht nichts zu') + '</span><b>' + (V.nichts ? T('in rund {0} %', V.nichts) : '–') + '</b></div></div>';
-    else h += '<p class="es-vg-note">' + (schnell() ? T('Mit «Detailliert» und dem Monatslohn siehst du das Kostenrisiko auch in Franken.') : T('Mit dem Monatslohn oben siehst du das Kostenrisiko auch in Franken.')) + '</p>';
+    else h += '<p class="es-vg-note">' + T('Mit dem Monatslohn aus Schritt 1 siehst du das Kostenrisiko auch in Franken.') + '</p>';
     if ((S.fac || []).indexOf('schwanger') >= 0) h += '<p class="es-vg-urteil">' + T('<b>Achtung Sperrfrist:</b> Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung durch die Arbeitgeberin nichtig (Art. 336c OR).') + '</p>';
     h += '<p class="es-vg-txt"><b>' + T('Vor der Kündigung prüfen:') + '</b></p><ul class="es-check">' + tipps(S, true).map(function (t) { return '<li><label><input type="checkbox"> <span>' + esc(t) + '</span></label></li>'; }).join('') + '</ul>';
     chip(A);
@@ -239,7 +239,7 @@
     if (fac.indexOf('schwanger') >= 0 || S.art === 'glg') t.push(T('Kein Bezug zu Geschlecht, Schwangerschaft oder Familiensituation (Art. 3 GlG)? Während der Schwangerschaft gilt eine Sperrfrist.'));
     if (fac.indexOf('gewerkschaft') >= 0) t.push(T('Gewerkschaftliche Tätigkeit oder Personalvertretung? Nur mit klar dokumentiertem, davon unabhängigem Grund kündigen (Art. 336 Abs. 2 OR).'));
     if (fac.indexOf('persoenlichkeit') >= 0 || S.art === 'gt') t.push(T('Konflikt- oder Mobbingvorwürfe abgeklärt, etwa mit einer internen Untersuchung (Art. 328 OR)?'));
-    if (S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10) t.push(T('Ältere Person mit langer Dienstzeit: erhöhte Fürsorgepflicht, frühzeitig informieren und mildere Lösungen prüfen.'));
+    if (S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10) t.unshift(T('Ältere Person mit langer Dienstzeit: erhöhte Fürsorgepflicht, frühzeitig informieren und mildere Lösungen prüfen.'));
     if (S.al !== null && S.dj !== null && S.al >= 50 && S.dj >= 20) t.push(T('Abgangsentschädigung nach Art. 339b OR geprüft (ab 50 Jahren und 20 Dienstjahren)?'));
     if (!vor) t.push(T('Ein Vergleich vor der Schlichtungsbehörde ist oft günstiger als ein Urteil.'));
     return t.slice(0, 5);
@@ -251,6 +251,8 @@
     var ch = chanceP(S), fr = S.art === '337c' ? (V ? V.frist : fristDefault(S.dj)) : 0;
     var x = ch.p * (S.med + fr);
     var st = x < 1 ? 0 : (x <= 2 ? 1 : 2);
+    // Ältere Person mit langer Dienstzeit: erhöhte Fürsorgepflicht; fehlt die Anhörung, ist das Risiko hoch
+    if (S.art !== '337c' && S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10) st = Math.max(st, (S.fac || []).indexOf('anhoerung') >= 0 ? 2 : 1);
     if (vor && (S.fac || []).indexOf('schwanger') >= 0) st = 2;
     return [{ t: T('Geringes Kostenrisiko'), c: '#1f8a62', b: '#e3f6ec' }, { t: T('Mittleres Kostenrisiko'), c: '#b9780a', b: '#fff3d6' }, { t: T('Hohes Kostenrisiko'), c: '#d9452f', b: '#ffece6' }][st];
   }
@@ -466,24 +468,10 @@
     if (modus() === 'vor') vorRender(S); else { vgRender(S); chip(null); }
     var tv = $('es-t-vg'); if (tv) tv.textContent = modus() === 'vor' ? T('Risikoanalyse') : T('Vergleich');
     if (window.esUmschalten) window.esUmschalten();
-    var b = $('es-bericht');
-    if (b) b.hidden = false;
-    var nl = $('es-nl');
-    if (nl && b) nl.hidden = true;
-    tiefeZeigen();
   };
-  function schnell() { var f = $('es-form'); return !!(f && f.classList.contains('es-schnell')); }
-  // Schnell: Teaser statt PDF-Formular; Detailliert: PDF-Formular
-  function tiefeZeigen() {
-    var t = $('es-b-teaser'), f = $('es-bf'), s = schnell();
-    if (t) t.hidden = !s;
-    if (f) f.hidden = s;
-  }
   document.addEventListener('DOMContentLoaded', function () {
     var f = $('es-bf');
     if (f) f.addEventListener('submit', berichtSenden);
-    var zd = $('es-b-zudetail');
-    if (zd) zd.addEventListener('click', function () { if (window.esDetail) window.esDetail(); });
     var modi = document.querySelectorAll('input[name=es-modus]');
     var umschalten = function () {
       var vor = modus() === 'vor';

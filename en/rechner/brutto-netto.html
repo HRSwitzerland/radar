@@ -36,7 +36,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=6961576a">
+<link rel="stylesheet" href="../../assets/style.css?v=3a26a9e7">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Gross-to-net calculator Switzerland 2027: pay and employer costs", "description": "Calculate net pay and payroll costs: AHV/IV/EO, unemployment insurance, accident, sickness benefit, FAC by canton and BVG, with the figures 2026 and 2027. Free, without …", "url": "https://hr-radar.ch/en/rechner/brutto-netto.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "HR Radar", "url": "https://hr-radar.ch/en/"}}</script></head>
 <body>
@@ -184,7 +184,7 @@ $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var mq = window.matchMedia('(max-width: 760px)'), last = window.scrollY, ticking = false;
   function upd() {
     var y = window.scrollY, down = y > last;
-    h.classList.toggle('is-scrolled', y > 40);
+    if (y > 64) h.classList.add('is-scrolled'); else if (y < 16) h.classList.remove('is-scrolled'); // Abstand verhindert Flackern, weil der Kopf beim Schrumpfen die Seite verschiebt
     var hide = mq.matches && down && y > h.offsetHeight + 60 && !h.contains(document.activeElement);
     if (mq.matches && !down && last - y > 4) hide = false;
     if (Math.abs(y - last) > 4 || y < 10) { h.classList.toggle('is-hidden', y >= 10 && hide); last = y; }

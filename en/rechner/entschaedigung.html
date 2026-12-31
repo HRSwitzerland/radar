@@ -36,7 +36,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=6961576a">
+<link rel="stylesheet" href="../../assets/style.css?v=3a26a9e7">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -64,14 +64,24 @@
 <section class="cat-hero es-hero" style="--catc:var(--cc-arbeitsrecht);--catb:var(--cb-arbeitsrecht);"><div class="wrap">
   <div><div class="crumbs"><a href="../">Home</a> › <a href="../tools.html">Tools</a> › <a href="./">Calculators</a></div>
   <h1>What does a dismissal cost? Dismissal cost estimator</h1>
-  <p class="lead">Enter the key facts and see the result instantly: what courts awarded in the most similar of 282 Swiss judgments.</p></div>
+  <p class="lead">An estimate in a few steps: what courts awarded in the most similar of 282 Swiss judgments.</p></div>
 </div></section>
-<div class="es-app calc-page" style="--catc:var(--cc-arbeitsrecht);--catb:var(--cb-arbeitsrecht);">
-<div class="es-main"><form id="es-form" class="calc es-form es-schnell" novalidate>
-<fieldset class="es-tiefe"><legend>How detailed? <button type="button" class="es-q" aria-expanded="false" aria-controls="es-tiefe-hint" aria-label="Explanation" title="Explanation">?</button></legend><div class="es-segs">
-<label class="es-seg"><input type="radio" name="es-tiefe" value="schnell" checked> <span>Quick</span></label>
-<label class="es-seg"><input type="radio" name="es-tiefe" value="detail"> <span>Detailed</span></label>
-</div><small class="es-hint" id="es-tiefe-hint" hidden>Quick: a few details, instant result. Detailed: a more precise estimate with circumstances, costs in francs and a PDF report; all additional details are optional.</small></fieldset>
+<div class="es-app es-wiz calc-page" id="es-app" style="--catc:var(--cc-arbeitsrecht);--catb:var(--cb-arbeitsrecht);">
+<ol class="es-prog" id="es-prog" aria-label="Steps"><li><button type="button" data-go="1" aria-current="step"><i>1</i><span>Person</span></button></li><li><button type="button" data-go="2" disabled><i>2</i><span>Facts</span></button></li><li><button type="button" data-go="3" disabled><i>3</i><span>Result</span></button></li><li><button type="button" data-go="4" disabled><i>4</i><span>Report</span></button></li></ol>
+<form id="es-form" class="es-form" novalidate>
+<section id="es-s1" class="calc es-st" data-s="1" aria-labelledby="es-s1-h">
+<div><span class="es-st-nr">Step 1</span><h2 id="es-s1-h" tabindex="-1">Who is it about?</h2>
+<p class="es-st-lead">The key facts about the person who is to be dismissed or has been dismissed. Age and years of service have the greatest effect on compensation.</p></div>
+<div class="calc-grid">
+<div class="field"><label for="es-alter">Age at dismissal</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-alter" data-d="-1" aria-label="1 less">−</button><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="e.g. 48"><button type="button" class="es-stepb" data-for="es-alter" data-d="1" aria-label="1 more">+</button></div></div>
+<div class="field"><label for="es-dj">Years of service</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-dj" data-d="-1" aria-label="1 less">−</button><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="e.g. 6"><button type="button" class="es-stepb" data-for="es-dj" data-d="1" aria-label="1 more">+</button></div></div>
+<div class="field"><label for="es-lohn">Gross monthly salary in CHF <small class="es-opt">optional</small></label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="e.g. 7500"><small>for amounts in francs and the settlement calculation</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13th month's salary agreed</label></div>
+</div>
+<div class="es-nav"><span></span><button type="button" class="btn" data-go="2">Continue to the facts →</button></div>
+</section>
+<section id="es-s2" class="calc es-st" data-s="2" hidden aria-labelledby="es-s2-h">
+<div><span class="es-st-nr">Step 2</span><h2 id="es-s2-h" tabindex="-1">What is the background?</h2>
+<p class="es-st-lead">Where the case stands and what claim is at stake. You can skip anything marked “optional”.</p></div>
 <fieldset class="es-modus"><legend>Where does the case stand? <button type="button" class="es-q" aria-expanded="false" aria-controls="es-modus-hint" aria-label="Explanation" title="Explanation">?</button></legend><div class="es-segs">
 <label class="es-seg"><input type="radio" name="es-modus" value="vor" checked> <span>Dismissal planned: check the risk</span></label>
 <label class="es-seg"><input type="radio" name="es-modus" value="nach"> <span>Dismissal already given</span></label>
@@ -85,65 +95,61 @@
 </div>
 <details class="es-info"><summary>When does this apply?</summary><div class="es-inf" data-a="336a"><ul><li>Retaliatory dismissal: the person asserted legitimate claims, such as pay, overtime or a complaint about bullying, and is dismissed for that reason.</li><li>Because of a personal characteristic unrelated to the job, such as age, origin, religion, sexual orientation or an illness that does not affect the work.</li><li>Because the person exercises a constitutional right, performs military or civilian service, belongs to a union or is an elected employee representative.</li><li>To defeat entitlements, for example shortly before a loyalty bonus or a severance payment, or in a mass redundancy without consultation.</li><li>Because of the manner: for example a long-serving older employee dismissed without a hearing and without looking for milder solutions.</li></ul><p>The dismissal remains valid. The person must object in writing by the end of the notice period and can then claim compensation of up to 6 months' salary (Art. 336 to 336b CO).</p></div><div class="es-inf" data-a="337c"><ul><li>Summary dismissal is only allowed if continuing until the end of the notice period cannot reasonably be expected: for serious misconduct such as theft, violence or a serious insult, otherwise only after a warning.</li><li>It is typically unjustified if the allegation is not proven, the misconduct was too minor, there was no prior warning, or the employer waited more than a few working days.</li><li>Illness or any other inability to work through no fault of the employee is never valid cause.</li></ul><p>Consequence: pay until the end of the ordinary notice period plus compensation of up to 6 months' salary (Art. 337 and 337c CO).</p></div><div class="es-inf" data-a="glg"><ul><li>Dismissal because of sex, marital status, family situation or pregnancy, for example after announcing a pregnancy, after maternity leave or because of a wish to work part-time for childcare.</li><li>Dismissal in response to a complaint about discrimination or sexual harassment: special protection against dismissal also applies (Art. 10 GEA).</li></ul><p>The person only has to show that discrimination is likely; the employer must then prove that the dismissal had other reasons. Compensation of up to 6 months' salary (Art. 3, 5 and 6 GEA).</p></div><div class="es-inf" data-a="gt"><ul><li>Bullying: systematic harassment, hostility or exclusion over a longer period that the employer does not stop.</li><li>Sexual harassment at work or damage to reputation, such as an unproven theft accusation in front of the team or public humiliation.</li></ul><p>Moral damages are only awarded for a serious violation of personality rights, usually a few thousand francs, possibly on top of compensation for the dismissal (Art. 328 and 49 CO).</p></div></details>
 </fieldset>
+<div id="es-alt" class="es-alt" role="note" hidden>
+<div id="es-alt-f"><p class="es-alt-h"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg><b>Increased risk: older person with long service</b></p>
+<p>For older employees with many years of service, the Federal Supreme Court requires an increased duty of care: inform and hear the person early and look for less drastic solutions, such as another position, a lower workload or early retirement. Without this, the dismissal may be unfair, and the compensation is higher (BGE 132 III 115, FSC 4A_384/2014).</p>
+<label class="es-chk es-alt-chk"><input type="checkbox" id="es-alt-anh"> No hearing or search for less drastic solutions</label></div>
+<p id="es-alt-ab" hidden><b>Severance pay:</b> From age 50 and 20 years of service, severance pay of 2 to 8 monthly salaries is also owed, unless it is covered by pension fund benefits financed by the employer (Art. 339b to 339d CO).</p>
+</div>
 <fieldset id="es-gt" hidden><legend>What happened? <button type="button" class="es-q" aria-expanded="false" aria-controls="es-gt-hint" aria-label="Explanation" title="Explanation">?</button></legend><small class="es-hint" id="es-gt-hint" hidden>Compensation for non-material damage is only awarded for a serious violation of personality rights. If the dismissal was also abusive, the compensation for it already covers part of this.</small><div class="es-segs es-segs-col"><label class="es-seg"><input type="radio" name="gtk" value="mobbing" checked> <span>Bullying or sexual harassment</span></label><label class="es-seg"><input type="radio" name="gtk" value="ruf"> <span>Damage to reputation or unfounded suspicion</span></label><label class="es-seg"><input type="radio" name="gtk" value="diskrim"> <span>Discrimination, e.g. because of pregnancy</span></label><label class="es-seg"><input type="radio" name="gtk" value="andere"> <span>Hurtful dismissal or other breach of the duty of care</span></label></div></fieldset>
-<div class="calc-grid es-kd">
-<div class="field"><label for="es-dj">Years of service</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-dj" data-d="-1" aria-label="1 less">−</button><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="e.g. 6"><button type="button" class="es-stepb" data-for="es-dj" data-d="1" aria-label="1 more">+</button></div></div>
-<div class="field"><label for="es-alter">Age at dismissal</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-alter" data-d="-1" aria-label="1 less">−</button><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="e.g. 48"><button type="button" class="es-stepb" data-for="es-alter" data-d="1" aria-label="1 more">+</button></div></div>
-<div class="field es-det"><label for="es-lohn">Gross monthly salary in CHF <small class="es-opt">optional</small></label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="e.g. 7500"><small>for the amount in francs</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13th month's salary agreed</label></div>
-</div>
-<fieldset class="es-kd es-det"><legend>What applies to the case? <small class="es-opt">optional</small></legend><div class="es-chks"><label class="es-chk"><input type="checkbox" name="fak" value="rache"> Retaliatory dismissal (after asserting claims)</label><label class="es-chk"><input type="checkbox" name="fak" value="krankheit"> Illness or incapacity for work involved</label><label class="es-chk"><input type="checkbox" name="fak" value="schwanger"> Pregnancy or maternity</label><label class="es-chk"><input type="checkbox" name="fak" value="gewerkschaft"> Trade union or staff representation</label><label class="es-chk"><input type="checkbox" name="fak" value="persoenlichkeit"> Violation of personality, bullying, humiliating manner</label><label class="es-chk"><input type="checkbox" name="fak" value="verdacht"> Unproven suspicion or accusation</label><label class="es-chk"><input type="checkbox" name="fak" value="anhoerung"> Without hearing or warning, abruptly</label></div></fieldset>
-<fieldset class="es-det"><legend>Contributory fault of the dismissed person <small class="es-opt">optional</small> <button type="button" class="es-q" aria-expanded="false" aria-controls="es-mv-hint" aria-label="Explanation" title="Explanation">?</button></legend><div class="es-segs"><label class="es-seg"><input type="radio" name="mv" value="0" checked> <span>none</span></label><label class="es-seg"><input type="radio" name="mv" value="0-0.2"> <span>minor (0–20 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.2-0.5"> <span>considerable (20–50 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.5-1"> <span>serious (50–100 %)</span></label></div><small class="es-hint" id="es-mv-hint" hidden>Did the dismissed person contribute to the termination, for example through their own misconduct? Courts then reduce the compensation. The percentages show the deduction.</small></fieldset>
-<fieldset class="es-det es-bfeld"><legend>Details for the PDF report <small class="es-opt">optional</small></legend><small class="es-hint es-hint-top">Not needed for the estimate. These details stay in your browser and only appear in the PDF.</small>
-<div class="calc-grid">
-<div class="field"><label for="es-b-name">Name of the person concerned <small class="es-opt">optional</small></label><input id="es-b-name" type="text" maxlength="120" autocomplete="off" placeholder="e.g. Anna Example"></div>
-<div class="field"><label for="es-b-fkt">Position <small class="es-opt">optional</small></label><input id="es-b-fkt" type="text" maxlength="120" autocomplete="off" placeholder="e.g. accounting clerk"></div>
-<div class="field"><label for="es-b-firma">Employer <small class="es-opt">optional</small></label><input id="es-b-firma" type="text" maxlength="120" autocomplete="organization" placeholder="e.g. Example Ltd"></div>
-<div class="field"><label for="es-b-datum"><span id="es-b-datum-l">Date of dismissal</span> <small class="es-opt">optional</small></label><input id="es-b-datum" type="date"></div>
-<div class="field"><label for="es-b-von">Prepared by <small class="es-opt">optional</small></label><input id="es-b-von" type="text" maxlength="120" autocomplete="name" placeholder="e.g. Max Example, HR"></div>
-</div>
-<div class="field"><label for="es-b-sv">Facts <small class="es-opt">optional</small></label><textarea id="es-b-sv" rows="5" maxlength="3000" placeholder="What happened, why was the person dismissed, and how did the dismissal go (meeting, warnings, deadlines)?"></textarea><small><span id="es-b-svn">0</span> / 3000 characters</small></div>
-</fieldset>
-<button class="btn es-go" type="submit">Show result</button>
-</form></div>
-<aside id="es-side" class="es-side" aria-label="Result"><div class="es-stick">
+<fieldset class="es-kd"><legend>What applies to the case? <small class="es-opt">optional</small></legend><div class="es-chks"><label class="es-chk"><input type="checkbox" name="fak" value="rache"> Retaliatory dismissal (after asserting claims)</label><label class="es-chk"><input type="checkbox" name="fak" value="krankheit"> Illness or incapacity for work involved</label><label class="es-chk"><input type="checkbox" name="fak" value="schwanger"> Pregnancy or maternity</label><label class="es-chk"><input type="checkbox" name="fak" value="gewerkschaft"> Trade union or staff representation</label><label class="es-chk"><input type="checkbox" name="fak" value="persoenlichkeit"> Violation of personality, bullying, humiliating manner</label><label class="es-chk"><input type="checkbox" name="fak" value="verdacht"> Unproven suspicion or accusation</label><label class="es-chk"><input type="checkbox" name="fak" value="anhoerung"> Without hearing or warning, abruptly</label></div></fieldset>
+<fieldset><legend>Contributory fault of the dismissed person <small class="es-opt">optional</small> <button type="button" class="es-q" aria-expanded="false" aria-controls="es-mv-hint" aria-label="Explanation" title="Explanation">?</button></legend><div class="es-segs"><label class="es-seg"><input type="radio" name="mv" value="0" checked> <span>none</span></label><label class="es-seg"><input type="radio" name="mv" value="0-0.2"> <span>minor (0–20 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.2-0.5"> <span>considerable (20–50 %)</span></label><label class="es-seg"><input type="radio" name="mv" value="0.5-1"> <span>serious (50–100 %)</span></label></div><small class="es-hint" id="es-mv-hint" hidden>Did the dismissed person contribute to the termination, for example through their own misconduct? Courts then reduce the compensation. The percentages show the deduction.</small></fieldset>
+<div class="es-nav"><button type="button" class="es-back" data-go="1">← Back</button><button class="btn es-go" type="submit">Show result →</button></div>
+</section>
+</form>
+<section id="es-s3" class="es-st es-st3" data-s="3" hidden aria-labelledby="es-s3-h">
+<div><span class="es-st-nr">Step 3</span><h2 id="es-s3-h" tabindex="-1">The result</h2></div>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
-<div id="es-tabs" class="es-tabs" role="tablist" aria-label="Result" hidden><button type="button" role="tab" id="es-t-erg" aria-controls="es-p-erg" aria-selected="true">Result</button><button type="button" role="tab" id="es-t-urt" aria-controls="es-p-urt" aria-selected="false" tabindex="-1">Judgments</button><button type="button" role="tab" id="es-t-vg" aria-controls="es-p-vg" aria-selected="false" tabindex="-1">Risk analysis</button><button type="button" role="tab" id="es-t-pdf" aria-controls="es-p-pdf" aria-selected="false" tabindex="-1">PDF</button></div>
+<div id="es-tabs" class="es-tabs" role="tablist" aria-label="Result" hidden><button type="button" role="tab" id="es-t-erg" aria-controls="es-p-erg" aria-selected="true">Result</button><button type="button" role="tab" id="es-t-urt" aria-controls="es-p-urt" aria-selected="false" tabindex="-1">Judgments</button><button type="button" role="tab" id="es-t-vg" aria-controls="es-p-vg" aria-selected="false" tabindex="-1">Risk analysis</button></div>
 <div id="es-p-erg" class="es-panel" role="tabpanel" aria-labelledby="es-t-erg"></div>
 <div id="es-p-urt" class="es-panel" role="tabpanel" aria-labelledby="es-t-urt" hidden></div>
-<div id="es-p-vg" class="es-panel" role="tabpanel" aria-labelledby="es-t-vg" hidden></div><div id="es-p-pdf" class="es-panel" role="tabpanel" aria-labelledby="es-t-pdf" hidden><section id="es-bericht" class="es-bericht" hidden aria-labelledby="es-b-h">
-<span class="hand">PDF report</span>
-<h2 id="es-b-h">Risk assessment as PDF</h2>
-<div id="es-b-teaser"><p>More details make the estimate more precise: circumstances of the case, contributory fault and salary for costs in francs. You also get a PDF report with the case details, reasoning, most similar judgments and the statutory provisions.</p>
-<button class="btn" type="button" id="es-b-zudetail">Detailed estimate and PDF</button></div>
-<form id="es-bf" class="calc es-bf" novalidate hidden>
-<p>The report contains the case details, the cost risk, the reasoning, the most similar judgments and the statutory provisions in an annex. You enter the name and facts in the form above.</p>
-<div class="field"><label for="es-b-mail">Your email address *</label><input id="es-b-mail" type="email" required autocomplete="email" placeholder="name@company.ch"></div>
+<div id="es-p-vg" class="es-panel" role="tabpanel" aria-labelledby="es-t-vg" hidden></div>
+<div class="es-cta"><span class="es-b-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+<div><p class="es-cta-h">Get the report as a PDF</p><p>The estimate on two to three pages: case details, cost risk, reasoning, the most similar judgments and the statutory provisions. Free, for example for the personnel file or management.</p>
+<button type="button" class="btn" data-go="4">Continue to the PDF report →</button></div></div>
+<div class="es-nav"><button type="button" class="es-back" data-go="2">← Change details</button></div>
+</section>
+<section id="es-s4" class="es-st es-st4" data-s="4" hidden aria-labelledby="es-b-h">
+<div class="es-b-kopf"><span class="es-b-ico"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><div><span class="es-st-nr">Final step</span>
+<h2 id="es-b-h" tabindex="-1">Risk analysis as a PDF</h2>
+<p class="es-st-lead">Your report on two to three pages: case details, cost risk, reasoning, the most similar judgments and the statutory provisions in the appendix. Free.</p></div></div>
+<form id="es-bf" class="calc es-bf" novalidate>
+<details class="es-bfeld"><summary>Add case details <small class="es-opt">optional</small></summary><small class="es-hint es-hint-top">Name, role and facts appear only in the PDF and stay in your browser.</small>
+<div class="calc-grid">
+<div class="field"><label for="es-b-name">Name of the person concerned</label><input id="es-b-name" type="text" maxlength="120" autocomplete="off" placeholder="e.g. Anna Example"></div>
+<div class="field"><label for="es-b-fkt">Position</label><input id="es-b-fkt" type="text" maxlength="120" autocomplete="off" placeholder="e.g. accounting clerk"></div>
+<div class="field"><label for="es-b-firma">Employer</label><input id="es-b-firma" type="text" maxlength="120" autocomplete="organization" placeholder="e.g. Example Ltd"></div>
+<div class="field"><label for="es-b-datum"><span id="es-b-datum-l">Date of dismissal</span></label><input id="es-b-datum" type="date"></div>
+<div class="field"><label for="es-b-von">Prepared by</label><input id="es-b-von" type="text" maxlength="120" autocomplete="name" placeholder="e.g. Max Example, HR"></div>
+</div>
+<div class="field"><label for="es-b-sv">Facts</label><textarea id="es-b-sv" rows="5" maxlength="3000" placeholder="What happened, why was the person dismissed, and how did the dismissal go (meeting, warnings, deadlines)?"></textarea><small><span id="es-b-svn">0</span> / 3000 characters</small></div>
+</details>
+<div class="es-b-send"><div class="field"><label for="es-b-mail">Your email address *</label><input id="es-b-mail" type="email" required autocomplete="email" placeholder="name@company.ch"></div>
 <label class="consent"><input type="checkbox" id="es-b-nl" required><span>I hereby sign up for the free HR Radar newsletter (every Tuesday, unsubscribe at any time). My email address is processed by the mailing service Brevo. <a href="../datenschutz.html">Data protection</a></span></label>
 <label class="consent"><input type="checkbox" id="es-b-ok" required><span>I understand that the report is a statistical estimate based on published judgments and not legal advice.</span></label>
 <p class="es-b-privat">Your case data stays with you: the PDF is created directly in your browser. The name, facts and all other case details are neither transmitted nor stored. Only your email address reaches us, for the newsletter.</p>
-<button class="btn" type="submit">Create PDF</button>
+<button class="btn es-b-go" type="submit"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg> Create PDF</button>
 <p id="es-b-status" class="es-b-status" role="status" aria-live="polite"></p>
+</div>
 </form>
+<div class="es-nav"><button type="button" class="es-back" data-go="3">← Back to result</button></div>
 <iframe name="es-b-frame" id="es-b-frame" title="Newsletter" hidden></iframe>
 <form id="es-b-nlf" action="https://80169828.sibforms.com/serve/MUIFAMJJQElbNDBHB0w6KEcxqv_rhrdwHa2-Xpkk_PMSgEnQ3TixUy4TqVgLu23uWwSqgc1h4TixvHMKVhAM-sDPo7TpdeoabIix9iaEgLKJ8jCjCyNsoYpY-ZbhuTrGJQVbcsGvuJ-xzlj_ueKzrGuOirlA_JJfP9XfPAScGiJPeWl2Gxz3S9llm4ovuv4d-uWMTZgf_fUBjVzndw==" method="post" target="es-b-frame" hidden>
 <input type="hidden" name="EMAIL" value=""><input type="hidden" name="OPT_IN" value="1"><input type="hidden" name="THEMA_ARBEITSRECHT" value="1"><input type="hidden" name="THEMA_GESETZE" value="1"><input type="hidden" name="THEMA_LOHN" value="1"><input type="hidden" name="THEMA_ARBEITSMARKT" value="1"><input type="hidden" name="THEMA_GESUNDHEIT" value="1"><input type="hidden" name="THEMA_DIGITAL" value="1"><input type="hidden" name="THEMA_PRAXIS" value="1"><input type="hidden" name="THEMA_LEGAL" value="1"><input type="hidden" name="EILMELDUNG" value="1">
 <input type="hidden" name="email_address_check" value=""><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">
 </form>
 </section>
-<div id="es-nl" class="es-nl" hidden><div class="nl-box nl-box-narrow" id="newsletter">
-  <div><span class="hand">Newsletter · every Tuesday</span><h2>New judgments on dismissal and compensation</h2><p>Every Tuesday the new decisions on dismissals, briefly explained from the employer's perspective, plus the week's key HR news. Free and you can unsubscribe at any time.</p></div>
-  <form class="nl-inline" action="https://80169828.sibforms.com/serve/MUIFAMJJQElbNDBHB0w6KEcxqv_rhrdwHa2-Xpkk_PMSgEnQ3TixUy4TqVgLu23uWwSqgc1h4TixvHMKVhAM-sDPo7TpdeoabIix9iaEgLKJ8jCjCyNsoYpY-ZbhuTrGJQVbcsGvuJ-xzlj_ueKzrGuOirlA_JJfP9XfPAScGiJPeWl2Gxz3S9llm4ovuv4d-uWMTZgf_fUBjVzndw==" method="post">
-    <div class="nl-row"><label class="sr-only" for="nl-email-inline">Email address</label><input type="email" id="nl-email-inline" name="EMAIL" required autocomplete="email" placeholder="name@company.ch"><button class="btn" type="submit">Subscribe</button></div>
-    <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required><span>I agree that my email address is stored for the newsletter and processed by the mailing service Brevo. I can unsubscribe at any time. <a href='../datenschutz.html'>Data protection</a></span></label>
-    <input type="hidden" name="THEMA_ARBEITSRECHT" value="1"><input type="hidden" name="THEMA_GESETZE" value="1"><input type="hidden" name="THEMA_LOHN" value="1"><input type="hidden" name="THEMA_ARBEITSMARKT" value="1"><input type="hidden" name="THEMA_GESUNDHEIT" value="1"><input type="hidden" name="THEMA_DIGITAL" value="1"><input type="hidden" name="THEMA_PRAXIS" value="1"><input type="hidden" name="THEMA_LEGAL" value="1"><input type="hidden" name="EILMELDUNG" value="1">
-    <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-    <input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple">
-    <p class="nl-small">You receive all sections and occasional breaking news. <a href="../newsletter.html#anmelden">Choose your topics</a></p>
-  </form>
-</div></div></div>
-</div></aside>
 </div>
-<button type="button" id="es-bar" class="es-bar" hidden><span class="es-chip" id="es-bar-chip" hidden></span><span class="es-bar-l">Result</span><b id="es-bar-t"></b><span class="es-bar-go" aria-hidden="true">↓</span></button>
 <div class="narrow page calc-page" style="--catc:var(--cc-arbeitsrecht);--catb:var(--cb-arbeitsrecht);">
 <p class="es-kurz">In short: for abusive dismissal, courts usually award 2 to 4 months' pay, for unjustified summary dismissal 1 to 3. The maximum of six months' pay is rare. In around 65 per cent of judgments on abusive dismissal, however, nothing was awarded.</p>
 <div class="calc-note"><p><b>Important:</b> The estimate is based on published judgments (128 on abusive, 147 on summary dismissals) and shows what courts have awarded in similar cases. Every case is different, and most disputes end in a settlement. Not legal advice: for your case, it is worth getting advice, for example from an employment law specialist, your association or a trade union.</p>
@@ -199,7 +205,7 @@ n0:'How often was nothing awarded?',n1:'In around',n336:'% of the judgments anal
 t1:'Accuracy:',t2:'If the estimator is recalculated for each judgment without that judgment, the actual amount was within the range in',t3:'% of cases; the most likely value was off by an average of',t4:'months\' pay.',
 gk:{mobbing:'Bullying or sexual harassment',ruf:'Damage to reputation or unfounded suspicion',diskrim:'Discrimination, e.g. because of pregnancy',andere:'Hurtful dismissal or other breach of the duty of care'},
 ph1:'Additional compensation:',ph2:'Only for a serious violation of personality rights that goes beyond the dismissal. In the judgments analysed, usually',ph3:'Choose «Violation of personality rights or bullying» above to estimate it for your case.',
-al1:'Older employees:',al2:'For people aged 55 and over, courts awarded a median of',al3:'months\' pay (middle half',al4:'across all age groups',al5:'Older employees with long service are owed a heightened duty of care: hear them before the dismissal and consider milder solutions. Age alone does not make a dismissal abusive, however; all the circumstances are decisive.',
+al1:'Older employees:',al2:'For people aged 55 and over, courts awarded a median of',al3:'months\' pay (middle half',al4:'across all age groups',al6:'Without a hearing or a search for less drastic solutions, the risk of an unfair dismissal is significantly higher.',al5:'Older employees with long service are owed a heightened duty of care: hear them before the dismissal and consider milder solutions. Age alone does not make a dismissal abusive, however; all the circumstances are decisive.',
 ab1:'Check severance pay:',ab2:'If employment ends at age 50 or over and after 20 or more years of service, the employer owes severance pay, even if the dismissal is not abusive (Art. 339b CO). It can be set by contract, but not below 2 months\' pay; otherwise the court sets it, at most 8 months\' pay (Art. 339c CO). Pension fund benefits financed by the employer may be deducted (Art. 339d CO). This is why in practice it often falls away in whole or in part.',ab3:'With your pay, 2 to 8 months\' pay corresponds to',
 
 fk:{rache:'Retaliation',krankheit:'Illness',schwanger:'Pregnancy',gewerkschaft:'Trade union',persoenlichkeit:'Violation of personality',verdacht:'Suspicion',anhoerung:'without hearing',mitverschulden:'Contributory fault'},
@@ -207,7 +213,7 @@ aehnlich:'The most similar judgments',how:'How is the estimate calculated?',nb0:
 var out=document.getElementById('es-out'),PE=document.getElementById('es-p-erg')||out,PU=document.getElementById('es-p-urt')||out,TB=document.getElementById('es-tabs');
 function num(id){var v=parseFloat((document.getElementById(id).value||'').replace(/[’' ]/g,'').replace(',','.'));return isNaN(v)?null:v;}
 function wq(arr,p){var s=arr.slice().sort(function(a,b){return a.v-b.v;});var tot=0;s.forEach(function(x){tot+=x.w;});var acc=0;for(var i=0;i<s.length;i++){acc+=s[i].w;if(acc>=tot*p)return s[i].v;}return s.length?s[s.length-1].v:null;}
-function fm(x){return (Math.round(x*2)/2).toString().replace('.',',');}
+var EN=(document.documentElement.lang||'').slice(0,2)==='en';function fm(x){var t=(Math.round(x*2)/2).toString();return EN?t:t.replace('.',',');}
 function mlw(x){return Math.round(x*2)/2===1?L.ml1:L.ml;}
 function chf(x){return 'CHF '+(Math.round(x/100)*100).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'’');}
 var G=window.US_GT||[],GS=window.US_GTS||{},AS=window.US_ALT||{};
@@ -215,7 +221,7 @@ function chf0(x){return 'CHF '+(Math.round(x/500)*500).toString().replace(/\B(?=
 function toggle(){var gt=f.querySelector('input[name=art]:checked').value==='gt';
  [].forEach.call(f.querySelectorAll('.es-kd'),function(x){x.hidden=gt;});var g=document.getElementById('es-gt');if(g)g.hidden=!gt;}
 [].forEach.call(f.querySelectorAll('input[name=art]'),function(r){r.addEventListener('change',toggle);});toggle();
-function mvb(){if(f.classList.contains('es-schnell'))return {a:0,b:0};var x=f.querySelector('input[name=mv]:checked'),p=(x?x.value:'0').split('-');return {a:parseFloat(p[0])||0,b:parseFloat(p[1]||p[0])||0};}
+function mvb(){var x=f.querySelector('input[name=mv]:checked'),p=(x?x.value:'0').split('-');return {a:parseFloat(p[0])||0,b:parseFloat(p[1]||p[0])||0};}
 function mvtxt(m){return m.b>0?'<p class="es-mv">'+L.mv1+' '+Math.round(m.a*100)+'–'+Math.round(m.b*100)+' %, '+L.mv3+' '+L.mv2+'</p>':'';}
 function runGt(mv){
  var kEl=f.querySelector('input[name=gtk]:checked'),k=kEl?kEl.value:'',Y=window.US_JAHR||new Date().getFullYear();
@@ -240,8 +246,8 @@ function runGt(mv){
 function run(ev){if(ev&&ev.preventDefault)ev.preventDefault();
 var art=f.querySelector('input[name=art]:checked').value;
 if(art==='gt'){runGt(mvb());nachLauf(ev);return;}
-var schnell=f.classList.contains('es-schnell');var dj=num('es-dj'),al=num('es-alter'),lohn=schnell?null:num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
-var fac=schnell?[]:[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
+var dj=num('es-dj'),al=num('es-alter'),lohn=num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
+var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
 var mv=mvb();
 var pool=D.filter(function(c){return c.a===art||(art==='glg'&&c.a==='336a');});
 var Y=window.US_JAHR||new Date().getFullYear();
@@ -275,7 +281,7 @@ if(AU&&(art==='336a'||art==='337c'))h+='<div class="es-nb"><span class="es-nb-l"
 h+=aktionen()+'</div>';
 var he='';
 if(AU&&(art==='336a'||art==='337c')){var evm=r2(med*(1-AU.nichts/100));he+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
-var he2='<details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+String(TR.abw).replace('.',',')+' '+L.t4:'')+'</p></details>'+mvtxt(mv);
+var he2='<details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+(EN?String(TR.abw):String(TR.abw).replace('.',','))+' '+L.t4:'')+'</p></details>'+mvtxt(mv);
 var hu='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
 var wmax=pool.length?pool[0]._w:1;
 pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)info.push(fm(c.d)+' '+(c.d===1?L.dj1:L.dj));if(c.al)info.push(c.al+' '+L.alt);
@@ -285,7 +291,7 @@ pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)i
 hu+='</ol>';
 var ex='';
 if(fac.indexOf('persoenlichkeit')>=0&&GS.n_pos)ex+='<p><b>'+L.ph1+'</b> '+L.ph2+' '+chf0(GS.lo)+' – '+chf0(GS.hi)+'. '+L.ph3+'</p>';
-if(al!==null&&al>=55&&AS.n&&art!=='337c')ex+='<p><b>'+L.al1+'</b> '+L.al2+' '+fm(AS.med)+' '+L.al3+' '+fm(AS.lo)+'–'+fm(AS.hi)+', '+L.al4+' '+fm(AS.med_alle)+'). '+L.al5+'</p>';
+if(al!==null&&al>=55&&AS.n&&art!=='337c')ex+='<p><b>'+L.al1+'</b> '+L.al2+' '+fm(AS.med)+' '+L.al3+' '+fm(AS.lo)+'–'+fm(AS.hi)+', '+L.al4+' '+fm(AS.med_alle)+'). '+L.al5+(fac.indexOf('anhoerung')>=0&&dj!==null&&dj>=10?' <b>'+L.al6+'</b>':'')+'</p>';
 if(al!==null&&dj!==null&&al>=50&&dj>=20)ex+='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?' '+L.ab3+' '+chf(2*lohn*fak13)+' – '+chf(8*lohn*fak13)+'.':'')+'</p>';
 if(ex)he+='<div class="es-extra">'+ex+'</div>';
 window.ES_LAST={art:art,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
@@ -301,11 +307,9 @@ function zeigen(h,he,hu){
  if(PE===out){out.innerHTML=h+he+hu;}else{out.innerHTML=h;PE.innerHTML=he;PU.innerHTML=hu;}
  out.hidden=false;if(TB)TB.hidden=false;
  var nlb=document.getElementById('es-nl');if(nlb)nlb.hidden=false;
- if(window.esNach)window.esNach();
- leiste();}
+ if(window.esNach)window.esNach();}
 var touched=false;
-function nachLauf(ev){hashSchreiben();
- if(ev&&ev.type==='submit'){var sd=document.getElementById('es-side')||out;sd.scrollIntoView({behavior:'smooth',block:'start'});}}
+function nachLauf(ev){hashSchreiben();}
 function tab(id,fokus){if(!TB)return;[].forEach.call(TB.querySelectorAll('[role=tab]'),function(b){var on=b.id===id;b.setAttribute('aria-selected',on?'true':'false');b.tabIndex=on?0:-1;
  var p=document.getElementById(b.getAttribute('aria-controls'));if(p)p.hidden=!on;if(on&&fokus)b.focus();});}
 if(TB){TB.addEventListener('click',function(e){var b=e.target.closest('[role=tab]');if(b)tab(b.id);});
@@ -315,7 +319,6 @@ window.esTab=tab;
 function chk(n){return f.querySelector('input[name="'+n+'"]:checked');}
 function setR(n,v){if(v===null||v===undefined)return;var x=f.querySelector('input[name="'+n+'"][value="'+v+'"]');if(x)x.checked=true;}
 function zustand(){var p=new URLSearchParams(),a=chk('art');p.set('art',a?a.value:'336a');
- var t=chk('es-tiefe');if(t&&t.value!=='schnell')p.set('t',t.value);
  var m=chk('es-modus');if(m&&m.value!=='vor')p.set('m',m.value);
  [['es-dj','dj'],['es-alter','al'],['es-lohn','l']].forEach(function(x){var el=document.getElementById(x[0]);if(el&&el.value!=='')p.set(x[1],el.value);});
  var x13=document.getElementById('es-13');if(x13&&x13.checked)p.set('x13','1');
@@ -325,26 +328,20 @@ function zustand(){var p=new URLSearchParams(),a=chk('art');p.set('art',a?a.valu
  return p.toString();}
 function hashSchreiben(){if(!touched)return;try{history.replaceState(null,'',location.pathname+location.search+'#'+zustand());}catch(e){}}
 function hashLesen(){var h=location.hash.slice(1);if(h.indexOf('art=')<0)return false;var p=new URLSearchParams(h);
- setR('art',p.get('art'));setR('es-tiefe',p.get('t')||'schnell');setR('es-modus',p.get('m')||'vor');setR('mv',p.get('mv')||'0');setR('gtk',p.get('k'));
+ setR('art',p.get('art'));setR('es-modus',p.get('m')||'vor');setR('mv',p.get('mv')||'0');setR('gtk',p.get('k'));
  [['es-dj','dj'],['es-alter','al'],['es-lohn','l']].forEach(function(x){var el=document.getElementById(x[0]);if(el&&p.get(x[1])!==null)el.value=p.get(x[1]);});
  var x13=document.getElementById('es-13');if(x13)x13.checked=p.get('x13')==='1';
  var fa=(p.get('f')||'').split('.');[].forEach.call(f.querySelectorAll('input[name=fak]'),function(x){x.checked=fa.indexOf(x.value)>=0;});
- return true;}
-function nachSetzen(){toggle();tiefe();var mr=chk('es-modus');if(mr)mr.dispatchEvent(new Event('change'));}
+ return (p.get('dj')!==null||p.get('al')!==null||p.get('l')!==null)?3:1;}
+function nachSetzen(){toggle();altHinweis();if(AHC&&FAN)AHC.checked=FAN.checked;var mr=chk('es-modus');if(mr)mr.dispatchEvent(new Event('change'));}
 function neu(){f.reset();touched=false;try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}nachSetzen();run();
- var t=document.getElementById('es-t-erg');if(t)tab(t.id);f.scrollIntoView({behavior:'smooth',block:'start'});}
+ var t=document.getElementById('es-t-erg');if(t)tab(t.id);maxs=1;geh(1);}
 function teilen(btn){touched=true;hashSchreiben();var u=location.href,sp=btn.querySelector('span');
  function ok(){if(!sp)return;var a=sp.textContent;sp.textContent=L.kopiert+' ✓';setTimeout(function(){sp.textContent=a;},2200);}
  if(navigator.share&&window.matchMedia&&matchMedia('(pointer: coarse)').matches){navigator.share({title:document.title,url:u}).catch(function(){});return;}
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(ok,function(){window.prompt(L.lnk,u);});}else window.prompt(L.lnk,u);}
 out.addEventListener('click',function(e){var b=e.target.closest('.es-a');if(!b)return;if(b.dataset.a==='neu')neu();else teilen(b);});
-var BAR=document.getElementById('es-bar'),sichtbar=true;
-function leiste(){if(!BAR)return;var b=out.querySelector('.es-big'),t=document.getElementById('es-bar-t');if(t)t.textContent=b?b.textContent:'';
- BAR.hidden=!(b&&!sichtbar&&window.innerWidth<1000&&BAR.dataset.unten==='1');}
-if(BAR&&'IntersectionObserver' in window){new IntersectionObserver(function(en){en.forEach(function(x){sichtbar=x.isIntersecting;BAR.dataset.unten=x.boundingClientRect.top>0?'1':'0';leiste();});}).observe(out);
- BAR.addEventListener('click',function(){(document.getElementById('es-side')||out).scrollIntoView({behavior:'smooth',block:'start'});});
- window.addEventListener('resize',leiste);}
-var tmr=null;function live(e){var t=e.target;if(!t||(t.id&&t.id.indexOf('es-b-')===0))return;touched=true;clearTimeout(tmr);tmr=setTimeout(function(){run();},220);}
+var tmr=null;function live(e){var t=e.target;if(!t||(t.id&&t.id.indexOf('es-b-')===0))return;touched=true;altHinweis();clearTimeout(tmr);tmr=setTimeout(function(){run();},220);}
 f.addEventListener('input',live);f.addEventListener('change',live);
 f.addEventListener('click',function(e){var b=e.target.closest('.es-stepb');if(!b)return;var i=document.getElementById(b.dataset.for);if(!i)return;
  var v=parseFloat((i.value||'').replace(',','.')),d=+b.dataset.d,mn=parseFloat(i.min),mx=parseFloat(i.max);
@@ -352,14 +349,28 @@ f.addEventListener('click',function(e){var b=e.target.closest('.es-stepb');if(!b
  i.value=v;i.dispatchEvent(new Event('input',{bubbles:true}));});
 document.addEventListener('click',function(e){var q=e.target.closest('.es-q');if(!q)return;e.preventDefault();var h=document.getElementById(q.getAttribute('aria-controls'));if(!h)return;
  var o=q.getAttribute('aria-expanded')==='true';q.setAttribute('aria-expanded',o?'false':'true');h.hidden=o;});
-f.addEventListener('submit',run);
-function tiefe(){var x=f.querySelector('input[name=es-tiefe]:checked');f.classList.toggle('es-schnell',!x||x.value==='schnell');}
-[].forEach.call(f.querySelectorAll('input[name=es-tiefe]'),function(r){r.addEventListener('change',tiefe);});tiefe();
-function init(){var g=hashLesen();if(g){touched=true;nachSetzen();}run();}
+/* Assistent: Schritte 1 Person, 2 Sachverhalt, 3 Ergebnis, 4 Bericht */
+var APP=document.getElementById('es-app'),ST=[].slice.call(document.querySelectorAll('.es-st')),PR=document.getElementById('es-prog'),cur=1,maxs=1;
+function geh(n,still){n=Math.max(1,Math.min(ST.length,n));if(n>=3){run();maxs=Math.max(maxs,3);}cur=n;maxs=Math.max(maxs,n);
+ ST.forEach(function(s){s.hidden=+s.dataset.s!==n;});
+ if(PR)[].forEach.call(PR.querySelectorAll('button'),function(b){var i=+b.dataset.go;b.disabled=i>maxs;b.classList.toggle('es-done',i<n);if(i===n)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});
+ if(APP)APP.dataset.s=n;
+ if(!still){var top=APP?APP.getBoundingClientRect().top:0;if(top<0||top>window.innerHeight*0.4)(APP||f).scrollIntoView({behavior:'smooth',block:'start'});
+  var h=ST[n-1]&&ST[n-1].querySelector('h2');if(h)try{h.focus({preventScroll:true});}catch(e){}}
+ if(window.goatcounter&&window.goatcounter.count&&!still){try{window.goatcounter.count({path:'schaetzer-schritt-'+n,title:'Schätzer Schritt '+n,event:true});}catch(e){}}}
+window.esGeh=geh;
+document.addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(!b||!APP||!APP.contains(b)||b.disabled)return;e.preventDefault();geh(+b.dataset.go);});
+f.addEventListener('submit',function(ev){ev.preventDefault();touched=true;geh(cur<2?2:3);});
+/* Hinweis bei älteren Personen mit langer Dienstzeit */
+var AH=document.getElementById('es-alt'),AHF=document.getElementById('es-alt-f'),AHA=document.getElementById('es-alt-ab'),AHC=document.getElementById('es-alt-anh'),FAN=f.querySelector('input[name=fak][value=anhoerung]');
+function altHinweis(){if(!AH)return;var a=chk('art'),art=a?a.value:'336a',al=num('es-alter'),dj=num('es-dj');
+ var x=art!=='gt'&&art!=='337c'&&al!==null&&dj!==null&&al>=55&&dj>=10,y=art!=='gt'&&al!==null&&dj!==null&&al>=50&&dj>=20;
+ AHF.hidden=!x;AHA.hidden=!y;AH.hidden=!(x||y);}
+if(AHC&&FAN){AHC.addEventListener('change',function(){FAN.checked=AHC.checked;});FAN.addEventListener('change',function(){AHC.checked=FAN.checked;});}
+function init(){var g=hashLesen();if(g){touched=true;}nachSetzen();run();if(g===3)maxs=3;geh(g===3?3:1,true);}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,0);});else setTimeout(init,0);
-window.esDetail=function(){var d=f.querySelector('input[name=es-tiefe][value=detail]');if(!d)return;d.checked=true;d.dispatchEvent(new Event('change'));var l=document.getElementById('es-lohn');if(l){l.scrollIntoView({behavior:'smooth',block:'center'});try{l.focus({preventScroll:true});}catch(e){}}};
 })();
-</script><script>window.ES_UP="../";window.ES_LANG="en";window.ES_STAND="2026-12-30";window.ES_LOGO="<svg viewBox=\"0 0 40 40\"><rect x=\"5\" y=\"6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#5a46d6\"/><rect x=\"8.5\" y=\"8.3\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"31\" cy=\"10.25\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"3\" y=\"15.8\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#217b5d\"/><rect x=\"6.5\" y=\"18.1\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"29\" cy=\"20.05\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"6\" y=\"25.6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#ff6f59\"/><rect x=\"9.5\" y=\"27.9\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"32\" cy=\"29.85\" r=\"1.7\" fill=\"#fbf8f1\"/></svg>";</script><script src="../../assets/schaetzer-bericht-i18n.js?v=63e7515a" defer></script><script src="../../assets/schaetzer-bericht.js?v=e84de922" defer></script>
+</script><script>window.ES_UP="../";window.ES_LANG="en";window.ES_STAND="2026-12-30";window.ES_LOGO="<svg viewBox=\"0 0 40 40\"><rect x=\"5\" y=\"6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#5a46d6\"/><rect x=\"8.5\" y=\"8.3\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"31\" cy=\"10.25\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"3\" y=\"15.8\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#217b5d\"/><rect x=\"6.5\" y=\"18.1\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"29\" cy=\"20.05\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"6\" y=\"25.6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#ff6f59\"/><rect x=\"9.5\" y=\"27.9\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"32\" cy=\"29.85\" r=\"1.7\" fill=\"#fbf8f1\"/></svg>";</script><script src="../../assets/schaetzer-bericht-i18n.js?v=6bc7a673" defer></script><script src="../../assets/schaetzer-bericht.js?v=87553528" defer></script>
 </main>
 <footer class="site-foot">
   <div class="wrap">
@@ -391,7 +402,7 @@ window.esDetail=function(){var d=f.querySelector('input[name=es-tiefe][value=det
   var mq = window.matchMedia('(max-width: 760px)'), last = window.scrollY, ticking = false;
   function upd() {
     var y = window.scrollY, down = y > last;
-    h.classList.toggle('is-scrolled', y > 40);
+    if (y > 64) h.classList.add('is-scrolled'); else if (y < 16) h.classList.remove('is-scrolled'); // Abstand verhindert Flackern, weil der Kopf beim Schrumpfen die Seite verschiebt
     var hide = mq.matches && down && y > h.offsetHeight + 60 && !h.contains(document.activeElement);
     if (mq.matches && !down && last - y > 4) hide = false;
     if (Math.abs(y - last) > 4 || y < 10) { h.classList.toggle('is-hidden', y >= 10 && hide); last = y; }
