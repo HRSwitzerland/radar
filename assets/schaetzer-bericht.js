@@ -280,7 +280,7 @@
     var sperr = S.dj === null ? 90 : (S.dj < 1 ? 30 : (S.dj < 5 ? 90 : 180));
     if (vor) {
       if (has('schwanger')) add('Nicht während der Sperrfrist kündigen', T('Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung nichtig (Art. 336c OR). Warte das Ende der Sperrfrist ab.'));
-      if (has('krankheit')) add('Sperrfrist bei Krankheit beachten', T('Ist die Person krank oder verunfallt, ist eine Kündigung während {0} Tagen nichtig (Art. 336c OR). Kündige erst danach und halte den Zeitpunkt fest.', sperr));
+      if (has('krankheit')) add('Sperrfrist bei Krankheit beachten', T('Nach der Probezeit gilt: ist die Person krank oder verunfallt, ist eine Kündigung während {0} Tagen nichtig (Art. 336c OR). Kündige erst danach und halte den Zeitpunkt fest.', sperr));
       if (gt || has('persoenlichkeit')) add('Konflikt abklären, Person schützen', T('Mobbing- oder Belästigungsvorwürfe untersuchen, etwa durch eine externe Stelle, und Schutzmassnahmen treffen (Art. 328 OR). Eine Kündigung ersetzt diese Pflicht nicht.'));
       if (S.keine && S.grund === 'wirt' && S.nb === 'ja') add('Wahren Grund benennen', T('Wird die Stelle neu besetzt, trägt der wirtschaftliche Grund nicht. Benenne und dokumentiere den wahren Grund, etwa Leistung oder Verhalten. Soll der wirtschaftliche Grund gelten, warte mindestens sechs Monate, bis du die Stelle neu ausschreibst.'));
       if (S.keine && S.grund === 'wirt' && S.nb !== 'ja') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung. Schreibe die Stelle mindestens sechs Monate lang nicht neu aus, sonst wirkt der Grund vorgeschoben.'));
@@ -290,6 +290,7 @@
       if (S.art === '337c') add('Fristlos nur im Ausnahmefall', T('Nur bei schwerer Verfehlung oder wiederholtem Fehlverhalten trotz Verwarnung, und innert zwei bis drei Arbeitstagen nach Kenntnis.'));
       if (S.art === '337c') add('Lieber ordentlich kündigen und freistellen', T('Reicht der Grund für eine fristlose Kündigung nicht klar aus, kündige ordentlich und stelle die Person frei: Das kostet meist weniger. Ist das Fehlverhalten noch nicht schwer genug für eine Kündigung, sprich zuerst eine schriftliche Verwarnung aus.'));
       if (alt) add('Alternativen im Unternehmen prüfen', T('Bei älteren Mitarbeitenden mit langer Dienstzeit frühzeitig informieren, anhören und mildere Lösungen prüfen und festhalten, etwa eine andere Stelle, ein tieferes Pensum, Weiterbildung oder eine Frühpensionierung.'));
+      if (abg) add('Abgangsentschädigung klären', T('Ab 50 Jahren und 20 Dienstjahren ist eine Abgangsentschädigung geschuldet, soweit Pensionskassenleistungen des Arbeitgebers sie nicht abdecken (Art. 339b bis 339d OR).'));
       if (has('verdacht')) add('Vorwürfe abklären und belegen', T('Sachverhalt untersuchen, Beweise sichern und die Person anhören, bevor du entscheidest. Ein unbewiesener Vorwurf erhöht die Entschädigung deutlich.'));
       if (has('rache')) add('Zeitlichen Abstand zu Forderungen wahren', T('Hat die Person kürzlich Ansprüche geltend gemacht oder sich beschwert, muss der Kündigungsgrund klar davon unabhängig und belegt sein (Art. 336 Abs. 1 lit. d OR).'));
       if (has('gewerkschaft')) add('Unabhängigen Grund belegen', T('Bei Gewerkschaftstätigkeit oder Personalvertretung nur mit klar dokumentiertem, davon unabhängigem Grund kündigen (Art. 336 Abs. 2 OR).'));
@@ -298,7 +299,6 @@
       if (!gt && S.art !== '337c' && !(S.keine && S.grund === 'wirt') && !(S.keine && S.dk)) add('Vorher verwarnen', T('Bei Leistungs- oder Verhaltensmängeln zuerst schriftlich verwarnen und eine Frist zur Verbesserung setzen. So ist der Grund belegt und die Kündigung nachvollziehbar.'));
       if (!gt && (has('anhoerung') || alt)) add('Anhören statt überrumpeln', T('Gib der Person Gelegenheit, Stellung zu nehmen, bevor du entscheidest. Eine brüske Kündigung ohne Anhörung kann missbräuchlich sein.'));
       if (S.mv && S.mv.b) add('Fehlverhalten festhalten', T('Ein Mitverschulden der Person senkt die Entschädigung, aber nur, wenn es belegt ist. Halte Vorfälle schriftlich fest.'));
-      if (abg) add('Abgangsentschädigung klären', T('Ab 50 Jahren und 20 Dienstjahren ist eine Abgangsentschädigung geschuldet, soweit Pensionskassenleistungen des Arbeitgebers sie nicht abdecken (Art. 339b bis 339d OR).'));
       var A = !gt ? ampel(S, S.lohn ? vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) : null, true) : null;
       if (A && A.st === 2 && !has('schwanger') && !S.null0) add('Einvernehmliche Lösung prüfen', T('Bei hohem Risiko ist eine Aufhebungsvereinbarung mit Abgangszahlung oft günstiger als ein Rechtsstreit. Die geschätzte Spanne hilft als Verhandlungsbasis.'));
       if (!gt) add('Respektvoll kündigen', T('Kündigungsgespräch vorbereiten und unter vier Augen sachlich führen. Freistellung, ein faires Zeugnis und Unterstützung bei der Stellensuche entschärfen Konflikte.'));
@@ -312,11 +312,11 @@
       add('Unterlagen sichern', T('Gesprächsnotizen, Verwarnungen, E-Mails und Belege zum Kündigungsgrund jetzt zusammenstellen. Im Streitfall zählt, was dokumentiert ist.'));
       if (has('verdacht')) add('Beweise sichern', T('Stützt sich die Kündigung auf einen Verdacht, sichere jetzt die Beweise. Ein unbewiesener Vorwurf erhöht die Entschädigung deutlich.'));
       if (alt) add('Unterstützung anbieten', T('Bei älteren Mitarbeitenden mit langer Dienstzeit Unterstützung bei der Stellensuche, Outplacement oder eine Lösung mit der Pensionskasse anbieten. Das entschärft den Konflikt und zeigt, dass die Fürsorgepflicht ernst genommen wird.'));
+      if (abg) add('Abgangsentschädigung klären', T('Ab 50 Jahren und 20 Dienstjahren ist eine Abgangsentschädigung geschuldet, soweit Pensionskassenleistungen des Arbeitgebers sie nicht abdecken (Art. 339b bis 339d OR).'));
       if (!gt) add('Begründung sachlich und einheitlich', T('Verlangt die Person eine schriftliche Begründung, gib sie sachlich und deckungsgleich mit den Unterlagen (Art. 335 Abs. 2 OR). Widersprüche schaden vor Gericht.'));
       if (has('krankheit')) add('Kündigungsfrist kann stillstehen', T('Wird die Person während der Kündigungsfrist krank, verlängert sich die Frist um die Dauer der Arbeitsunfähigkeit, höchstens um die Sperrfrist (Art. 336c Abs. 2 OR). Plane den Austritt entsprechend.'));
       if (S.art === '336a' || S.art === 'glg') add('Fristen im Blick behalten', T('Eine Entschädigung wegen missbräuchlicher Kündigung setzt eine schriftliche Einsprache bis zum Ende der Kündigungsfrist voraus; die Klage muss innert 180 Tagen nach dem Austritt folgen (Art. 336b OR).'));
       if (S.mv && S.mv.b) add('Fehlverhalten festhalten', T('Ein Mitverschulden der Person senkt die Entschädigung, aber nur, wenn es belegt ist. Halte Vorfälle schriftlich fest.'));
-      if (abg) add('Abgangsentschädigung klären', T('Ab 50 Jahren und 20 Dienstjahren ist eine Abgangsentschädigung geschuldet, soweit Pensionskassenleistungen des Arbeitgebers sie nicht abdecken (Art. 339b bis 339d OR).'));
       if (!S.null0) add('Vergleich prüfen', T('Ein Vergleich vor der Schlichtungsbehörde ist oft günstiger als ein Urteil. Weise die Entschädigung im Vergleich klar aus; dann fallen darauf keine Sozialversicherungsbeiträge an.'));
       add('Fair abschliessen', T('Ein korrektes, wohlwollendes Arbeitszeugnis und ein respektvoller Austritt verhindern, dass sich der Streit ausweitet.'));
     }
@@ -455,6 +455,18 @@
       ));
     }
 
+    if (S.art === '337c' && !S.null0) {
+      // Fristlos: woher die Kosten kommen
+      var frK = V ? V.frist : fristDefault(S.dj), mK = S.lohn ? S.lohn * (S.fak13 || 1) : 0;
+      var rgK = function (a, b) { return (a === b ? fm(a) : fm(a) + '–' + fm(b)) + ' ' + ml(b); };
+      var cfK = function (a, b) { return mK ? (a === b ? chf(a * mK) : chf(a * mK) + ' – ' + chf(b * mK)) : ''; };
+      var bK = [[{ text: T('So setzen sich die Kosten zusammen, falls die fristlose Kündigung nicht hält'), style: 'small', bold: true, colSpan: 3 }, '', ''],
+        [{ text: [{ text: T('Lohn bis zum Ende der ordentlichen Kündigungsfrist'), bold: true }, ' ' + T('(Art. 337c Abs. 1 OR), abzüglich dessen, was die Person in dieser Zeit anderswo verdient')], style: 'small' }, { text: rgK(frK, frK), style: 'small', bold: true }, { text: cfK(frK, frK), style: 'small' }],
+        [{ text: [{ text: T('Zusätzlich eine Entschädigung'), bold: true }, ' ' + T('(Art. 337c Abs. 3 OR), höchstens 6 Monatslöhne')], style: 'small' }, { text: rgK(S.lo, S.hi), style: 'small', bold: true }, { text: cfK(S.lo, S.hi), style: 'small' }]];
+      if (V) bK.push([{ text: [{ text: T('Anwalts- und Gerichtskosten'), bold: true }, ' ' + T('(Annahmen)')], style: 'small' }, { text: '', style: 'small' }, { text: chf(V.anwalt + V.partei + V.gk), style: 'small' }]);
+      bK.push([{ text: T('Zusammen'), style: 'small', bold: true }, { text: rgK(frK + S.lo, frK + S.hi), style: 'small', bold: true }, { text: V ? chf(V.verl.lo) + ' – ' + chf(V.verl.hi) : '', style: 'small', bold: true }]);
+      c.push({ margin: [0, 8, 0, 0], table: { widths: ['*', 92, 110], body: bK }, layout: LAY });
+    }
     if (!gt && S.gt) c.push({ margin: [0, 6, 0, 0], stack: [row3(
       kpi(T('Zusätzlich möglich: Genugtuung'), chfR(S.gt.lo, S.gt.hi), T('nur bei schwerer Persönlichkeitsverletzung'), C.sun),
       kpi(T('Am häufigsten'), T('rund {0}', chf5(S.gt.med)), T('in Franken')))] });
@@ -612,5 +624,5 @@
     if (sv && cnt) sv.addEventListener('input', function () { cnt.textContent = sv.value.length; });
   });
   window.esMerken = merken;
-  window.esBericht = { vgCalc: vgCalc, baueDoc: baueDoc };
+  window.esBericht = { vgCalc: vgCalc, baueDoc: baueDoc, stufe: stufe, empf: empf };
 })();

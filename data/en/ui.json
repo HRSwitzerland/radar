@@ -2323,7 +2323,18 @@
   "Zum Beispiel ein vermuteter Diebstahl oder Betrug, der noch nicht abgeklärt ist. Die Arbeitgeberin muss ihn sofort und sorgfältig abklären und die Person anhören.": "For example a suspected theft or fraud that has not yet been investigated. The employer must investigate it immediately and carefully and hear the person.",
   "Wiederholtes Fehlverhalten trotz schriftlicher Verwarnung": "Repeated misconduct despite a written warning",
   "Ausgang in veröffentlichten Urteilen": "Outcome in published judgments",
-  "Vor Gericht kommen aber vor allem Grenzfälle: Klare Fälle enden meist mit einem Vergleich oder werden gar nicht eingeklagt. Die Ampel stützt sich deshalb nicht auf diese Quote, sondern auf eine rechtliche Einstufung deines Sachverhalts.": "But mostly borderline cases reach the courts: clear cases usually end in a settlement or are never taken to court. The traffic light is therefore not based on this rate but on a legal assessment of your facts."
+  "Vor Gericht kommen aber vor allem Grenzfälle: Klare Fälle enden meist mit einem Vergleich oder werden gar nicht eingeklagt. Die Ampel stützt sich deshalb nicht auf diese Quote, sondern auf eine rechtliche Einstufung deines Sachverhalts.": "But mostly borderline cases reach the courts: clear cases usually end in a settlement or are never taken to court. The traffic light is therefore not based on this rate but on a legal assessment of your facts.",
+  "passendsten: Je besser die Umstände übereinstimmen und je neuer ein Urteil ist, desto mehr Gewicht hat es.": "most relevant: the better the circumstances match and the more recent a judgment, the more weight it carries.",
+  "So setzen sich die Kosten zusammen, falls die fristlose Kündigung nicht hält": "How the costs add up if the summary dismissal does not stand",
+  "Lohn bis zum Ende der ordentlichen Kündigungsfrist": "Salary until the end of the ordinary notice period",
+  "(Art. 337c Abs. 1 OR):": "(Art. 337c para. 1 CO):",
+  "Bei {0} Dienstjahren beträgt die gesetzliche Kündigungsfrist {1} Monate (Art. 335c OR).": "With {0} years of service, the statutory notice period is {1} months (Art. 335c CO).",
+  "Die gesetzliche Kündigungsfrist beträgt je nach Dienstjahren 1 bis 3 Monate (Art. 335c OR), gerechnet ist mit 2.": "The statutory notice period is 1 to 3 months depending on years of service (Art. 335c CO); the calculation uses 2.",
+  "Abgezogen wird, was die Person in dieser Zeit anderswo verdient.": "What the person earns elsewhere during this time is deducted.",
+  "Zusätzlich eine Entschädigung": "Plus compensation",
+  "(Art. 337c Abs. 3 OR): die Spanne oben, höchstens 6 Monatslöhne.": "(Art. 337c para. 3 CO): the range above, at most 6 monthly salaries.",
+  "Zusammen": "Total",
+  "dazu Anwalts- und allenfalls Gerichtskosten, siehe unten.": "plus legal and possibly court costs, see below."
  },
  "sub": {
   "Ereignis vom ": "Event of ",

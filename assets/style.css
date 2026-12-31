@@ -1690,3 +1690,15 @@ table.cmp th, table.cmp td { hyphens: auto; -webkit-hyphens: auto; hyphenate-lim
 #es-app .es-fgo b { font-weight: 650; font-size: .93rem; }
 #es-app .es-fgo small { font-size: .8rem; line-height: 1.4; color: var(--muted); font-weight: 400; }
 #es-app .es-fgo input:checked + span b { font-weight: 750; }
+/* Fristlos: Zusammensetzung der Kosten */
+.es-kz { margin: 14px 0 4px; padding: 12px 14px; border-radius: 12px; background: color-mix(in srgb, var(--paper) 70%, transparent); border: 1px solid var(--line); }
+.es-kz-h { margin: 0 0 8px; font-weight: 700; font-size: .92rem; }
+.es-kz ol { margin: 0; padding: 0; list-style: none; counter-reset: kz; display: grid; gap: 8px; }
+.es-kz li { display: grid; grid-template-columns: 1fr auto; gap: 4px 14px; align-items: baseline; font-size: .86rem; line-height: 1.45; color: var(--muted); }
+.es-kz li b { color: var(--ink); }
+.es-kz li > span::before { counter-increment: kz; content: counter(kz) ". "; font-weight: 700; color: var(--ink); }
+.es-kz li.es-kz-sum { border-top: 1px solid var(--line); padding-top: 8px; }
+.es-kz li.es-kz-sum > span::before { content: "= "; }
+.es-kz-v { white-space: nowrap; text-align: right; font-size: .92rem; }
+.es-kz-chf { display: block; font-weight: 500; color: var(--muted); font-size: .8rem; }
+@media (max-width: 560px) { .es-kz li { grid-template-columns: 1fr; } .es-kz-v { text-align: left; white-space: normal; } }

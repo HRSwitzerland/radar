@@ -2323,7 +2323,18 @@
   "Zum Beispiel ein vermuteter Diebstahl oder Betrug, der noch nicht abgeklärt ist. Die Arbeitgeberin muss ihn sofort und sorgfältig abklären und die Person anhören.": "Ad esempio un furto o una frode presunti, non ancora chiariti. Il datore di lavoro deve chiarirli subito e con cura e sentire la persona.",
   "Wiederholtes Fehlverhalten trotz schriftlicher Verwarnung": "Comportamento scorretto ripetuto nonostante un ammonimento scritto",
   "Ausgang in veröffentlichten Urteilen": "Esito nelle sentenze pubblicate",
-  "Vor Gericht kommen aber vor allem Grenzfälle: Klare Fälle enden meist mit einem Vergleich oder werden gar nicht eingeklagt. Die Ampel stützt sich deshalb nicht auf diese Quote, sondern auf eine rechtliche Einstufung deines Sachverhalts.": "In tribunale arrivano però soprattutto i casi limite: i casi chiari finiscono perlopiù con una transazione o non vengono nemmeno portati in giudizio. Il semaforo non si basa quindi su questa quota, ma su una valutazione giuridica della tua fattispecie."
+  "Vor Gericht kommen aber vor allem Grenzfälle: Klare Fälle enden meist mit einem Vergleich oder werden gar nicht eingeklagt. Die Ampel stützt sich deshalb nicht auf diese Quote, sondern auf eine rechtliche Einstufung deines Sachverhalts.": "In tribunale arrivano però soprattutto i casi limite: i casi chiari finiscono perlopiù con una transazione o non vengono nemmeno portati in giudizio. Il semaforo non si basa quindi su questa quota, ma su una valutazione giuridica della tua fattispecie.",
+  "passendsten: Je besser die Umstände übereinstimmen und je neuer ein Urteil ist, desto mehr Gewicht hat es.": "più pertinenti: quanto più le circostanze coincidono e quanto più recente è una sentenza, tanto più conta.",
+  "So setzen sich die Kosten zusammen, falls die fristlose Kündigung nicht hält": "Così si compongono i costi se il licenziamento immediato non regge",
+  "Lohn bis zum Ende der ordentlichen Kündigungsfrist": "Salario fino alla fine del termine di disdetta ordinario",
+  "(Art. 337c Abs. 1 OR):": "(art. 337c cpv. 1 CO):",
+  "Bei {0} Dienstjahren beträgt die gesetzliche Kündigungsfrist {1} Monate (Art. 335c OR).": "Con {0} anni di servizio il termine di disdetta legale è di {1} mesi (art. 335c CO).",
+  "Die gesetzliche Kündigungsfrist beträgt je nach Dienstjahren 1 bis 3 Monate (Art. 335c OR), gerechnet ist mit 2.": "Il termine di disdetta legale va da 1 a 3 mesi secondo gli anni di servizio (art. 335c CO); il calcolo considera 2 mesi.",
+  "Abgezogen wird, was die Person in dieser Zeit anderswo verdient.": "Viene dedotto quanto la persona guadagna altrove in questo periodo.",
+  "Zusätzlich eine Entschädigung": "In più un’indennità",
+  "(Art. 337c Abs. 3 OR): die Spanne oben, höchstens 6 Monatslöhne.": "(art. 337c cpv. 3 CO): la forchetta sopra, al massimo 6 salari mensili.",
+  "Zusammen": "Totale",
+  "dazu Anwalts- und allenfalls Gerichtskosten, siehe unten.": "più spese legali ed eventualmente giudiziarie, vedi sotto."
  },
  "sub": {
   "Ereignis vom ": "Evento del ",

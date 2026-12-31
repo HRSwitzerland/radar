@@ -2322,7 +2322,18 @@
   "Zum Beispiel ein vermuteter Diebstahl oder Betrug, der noch nicht abgeklärt ist. Die Arbeitgeberin muss ihn sofort und sorgfältig abklären und die Person anhören.": "Par exemple un vol ou une fraude présumés, pas encore éclaircis. L’employeur doit les examiner immédiatement et soigneusement et entendre la personne.",
   "Wiederholtes Fehlverhalten trotz schriftlicher Verwarnung": "Manquements répétés malgré un avertissement écrit",
   "Ausgang in veröffentlichten Urteilen": "Issue dans les jugements publiés",
-  "Vor Gericht kommen aber vor allem Grenzfälle: Klare Fälle enden meist mit einem Vergleich oder werden gar nicht eingeklagt. Die Ampel stützt sich deshalb nicht auf diese Quote, sondern auf eine rechtliche Einstufung deines Sachverhalts.": "Mais ce sont surtout les cas limites qui arrivent devant les tribunaux : les cas clairs se terminent le plus souvent par une transaction ou ne sont pas portés en justice. Le feu tricolore ne repose donc pas sur ce taux, mais sur une appréciation juridique de ta situation."
+  "Vor Gericht kommen aber vor allem Grenzfälle: Klare Fälle enden meist mit einem Vergleich oder werden gar nicht eingeklagt. Die Ampel stützt sich deshalb nicht auf diese Quote, sondern auf eine rechtliche Einstufung deines Sachverhalts.": "Mais ce sont surtout les cas limites qui arrivent devant les tribunaux : les cas clairs se terminent le plus souvent par une transaction ou ne sont pas portés en justice. Le feu tricolore ne repose donc pas sur ce taux, mais sur une appréciation juridique de ta situation.",
+  "passendsten: Je besser die Umstände übereinstimmen und je neuer ein Urteil ist, desto mehr Gewicht hat es.": "plus pertinents : plus les circonstances concordent et plus un jugement est récent, plus il pèse.",
+  "So setzen sich die Kosten zusammen, falls die fristlose Kündigung nicht hält": "Composition des coûts si le licenciement immédiat n’est pas valable",
+  "Lohn bis zum Ende der ordentlichen Kündigungsfrist": "Salaire jusqu’à la fin du délai de congé ordinaire",
+  "(Art. 337c Abs. 1 OR):": "(art. 337c al. 1 CO) :",
+  "Bei {0} Dienstjahren beträgt die gesetzliche Kündigungsfrist {1} Monate (Art. 335c OR).": "Avec {0} années de service, le délai de congé légal est de {1} mois (art. 335c CO).",
+  "Die gesetzliche Kündigungsfrist beträgt je nach Dienstjahren 1 bis 3 Monate (Art. 335c OR), gerechnet ist mit 2.": "Le délai de congé légal est de 1 à 3 mois selon les années de service (art. 335c CO) ; le calcul retient 2 mois.",
+  "Abgezogen wird, was die Person in dieser Zeit anderswo verdient.": "Est déduit ce que la personne gagne ailleurs pendant ce temps.",
+  "Zusätzlich eine Entschädigung": "En plus, une indemnité",
+  "(Art. 337c Abs. 3 OR): die Spanne oben, höchstens 6 Monatslöhne.": "(art. 337c al. 3 CO) : la fourchette ci-dessus, au maximum 6 salaires mensuels.",
+  "Zusammen": "Total",
+  "dazu Anwalts- und allenfalls Gerichtskosten, siehe unten.": "plus les frais d’avocat et, le cas échéant, de justice, voir ci-dessous."
  },
  "sub": {
   "Ereignis vom ": "Événement du ",
