@@ -290,8 +290,8 @@ def build_page(B_, R, BG, K):
     al_rows = [(lab, bucket("alter", lo, hi, "336a"), bucket("alter", lo, hi, "337c"))
                for lab, lo, hi in (("unter 35 Jahre", 0, 35), ("35 bis 49 Jahre", 35, 50), ("50 bis 57 Jahre", 50, 58), ("58 Jahre und älter", 58, 99))]
     plus20 = ko["dj"] * (math.log(21) - math.log(3))
-    dj_bsp = (f"20 statt 2 Jahre im Betrieb war, erhielt bei sonst gleichen Umständen rund {fmt(plus20)} Monatslöhne mehr. "
-              f"Das Alter wirkt zusätzlich, aber schwächer, weil ältere Personen meist auch mehr Dienstjahre haben: rund {fmt(ko['al'], 2)} Monatslöhne pro zehn Jahre über 45. "
+    dj_bsp = (f"20 statt 2 Jahre im Betrieb war, erhielt bei sonst gleichen Umständen rund <span>{fmt(plus20)}</span> Monatslöhne mehr. "
+              f"Das Alter wirkt zusätzlich, aber schwächer, weil ältere Personen meist auch mehr Dienstjahre haben: rund <span>{fmt(ko['al'], 2)}</span> Monatslöhne pro zehn Jahre über 45. "
               f"Diese Werte rechnet der Kündigungscheck in jede Schätzung ein.")
     # Kantone (BGer nach Vorinstanz)
     bk = [(f"{KANTON_NAME.get(k, k)}", fmt(v[2], 0) + " %", v[0]) for k, v in R["bger_kanton"] if v[0] >= 10]
@@ -1179,7 +1179,7 @@ def build_rechner(B_, R, K):
     body = f"""<section class="cat-hero es-hero" style="{B_.cat_style('arbeitsrecht')}"><div class="wrap">
   <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="{up}tools.html">Tools</a> › <a href="index.html">Rechner</a></div>
   <h1>Kündigungscheck: Risiko und Entschädigung</h1>
-  <p class="lead">Was kostet eine Kündigung, und wie gross ist das Risiko? In wenigen Schritten zur Einschätzung, gestützt auf {n} Schweizer Urteile. Am Ende erhältst du die Risikoanalyse als PDF für HR oder die Geschäftsleitung, kostenlos.</p></div>
+  <p class="lead">Was kostet eine Kündigung, und wie gross ist das Risiko? In wenigen Schritten zur Einschätzung, gestützt auf <span>{n}</span> Schweizer Urteile. Am Ende erhältst du die Risikoanalyse als PDF für HR oder die Geschäftsleitung, kostenlos.</p></div>
 </div></section>
 <div class="es-app es-wiz calc-page" id="es-app" style="{B_.cat_style('arbeitsrecht')}">
 {prog}
@@ -1298,7 +1298,7 @@ def box(up, variante="kuendigung"):
         return f"""<aside class="stat-box kc-box" aria-label="Kündigungscheck">
 <div class="sb-head"><span class="sb-ico">{KC_ICO}</span><div><span class="sb-kicker">Kündigungscheck · kostenlos</span><h3 class="sb-h">{KC_TITEL[variante]}</h3>
 <p class="kc-sub">Eckdaten eingeben und sofort sehen: rechtliche Einschätzung des Risikos, Entschädigung aus vergleichbaren Schweizer Urteilen und was du tun kannst, um die Folgen zu mildern.</p></div></div>
-<ul class="sb-kpis kc-steps"><li><b>Risiko</b><span>Ampel gering, mittel oder hoch, je nach Sachverhalt</span></li><li><b>Kosten</b><span>Entschädigung und Gesamtkosten, gestützt auf {n} ausgewertete Urteile</span></li><li><b>Empfehlung</b><span>Konkrete Tipps und ein PDF-Bericht für HR oder die Geschäftsleitung</span></li></ul>
+<ul class="sb-kpis kc-steps"><li><b>Risiko</b><span>Ampel gering, mittel oder hoch, je nach Sachverhalt</span></li><li><b>Kosten</b><span>Entschädigung und Gesamtkosten, gestützt auf <span>{n}</span> ausgewertete Urteile</span></li><li><b>Empfehlung</b><span>Konkrete Tipps und ein PDF-Bericht für HR oder die Geschäftsleitung</span></li></ul>
 <div class="sb-actions"><a class="btn sb-btn" href="{href}">Kündigungscheck starten →</a><a class="sb-link" href="{up}urteile/statistik.html">Zur Urteils-Statistik</a></div>
 </aside>"""
     return f"""<aside class="stat-box" aria-label="Urteils-Statistik Arbeitsrecht">

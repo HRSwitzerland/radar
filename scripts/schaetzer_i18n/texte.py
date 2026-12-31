@@ -367,4 +367,6 @@ TR = [
 ('ohne vorherige Verwarnung', 'sans avertissement préalable', 'senza ammonimento preliminare', 'without prior warning'),
 ('schwere Verfehlung', 'faute grave', 'mancanza grave', 'serious misconduct'),
 ('{0} Monate', '{0} mois', '{0} mesi', '{0} months'),
+('Rasch handeln oder ordentlich kündigen', 'Agir vite ou licencier de manière ordinaire', 'Agire rapidamente o disdire in via ordinaria', 'Act quickly or give ordinary notice'),
+('Lieber ordentlich kündigen und freistellen', 'Plutôt licencier de manière ordinaire et libérer de l’obligation de travailler', 'Meglio disdire in via ordinaria ed esonerare dal lavoro', 'Better give ordinary notice and garden leave'),
 ]
