@@ -37,11 +37,40 @@
 
   /* ---------- Vergleichsrechnung ---------- */
   function fristDefault(dj) { if (dj === null || dj === undefined) return 2; return dj < 1 ? 1 : (dj < 9 ? 2 : 3); }
+  // Verlustrisiko nach rechtlicher Einstufung des Sachverhalts (nicht nach der Quote in publizierten Urteilen:
+  // vor Gericht kommen vor allem Grenzfälle, klare Fälle enden mit Vergleich oder werden nicht eingeklagt)
+  var P_STUFE = [0.2, 0.5, 0.75];
   function chanceP(S) {
-    var A = window.US_AUS || {};
-    if (S.art === '336a' || S.art === '337c') return S.au ? { p: 1 - S.au.nichts / 100, nichts: S.au.nichts, quelle: '' } : { p: 1, nichts: 0, quelle: 'keine' };
-    if (S.art === 'glg' && A['336a']) return { p: 1 - A['336a'].nichts / 100, nichts: A['336a'].nichts, quelle: T('Für diskriminierende Kündigungen wird ersatzweise der Wert für missbräuchliche Kündigungen verwendet.') };
-    return { p: 1, nichts: 0, quelle: 'keine' };
+    var st = stufe(S, modus() === 'vor');
+    if (st === null) return { p: 1, nichts: 0, quelle: 'keine' };
+    return { p: P_STUFE[st], nichts: 0, stufe: st, quelle: '' };
+  }
+  // Rechtliche Einstufung: 0 gering, 1 mittel, 2 hoch
+  var W_FAK = { rache: 2, gewerkschaft: 2, schwanger: 2, krankheit: 1, verdacht: 1, anhoerung: 1 };
+  function stufe(S, vor) {
+    if (!S || S.art === 'gt') return null;
+    var facA = S.fac || [], pv = facA.indexOf('persoenlichkeit') >= 0;
+    if (S.null0) return pv ? 1 : 0;
+    var fac = S.facU || facA.filter(function (k) { return k !== 'persoenlichkeit'; }), st = 0, n = 0;
+    if (S.art === '337c' && S.fk) {
+      // Fristlos: zu spät, ohne Verwarnung oder nur Verdacht = hoch; schwere Verfehlung oder Wiederholung trotz Verwarnung,
+      // rasch umgesetzt = gering, bei einer einzelnen Verfehlung ab 5 Dienstjahren mittel, ab 15 hoch (vgl. BGer 4A_444/2026)
+      if (S.fk.z === 'nein' || S.fk.g === 'ohne' || S.fk.g === 'verdacht') st = 2;
+      else if (S.fk.g === 'schwer' && S.dj !== null) st = S.dj >= 15 ? 2 : (S.dj >= 5 ? 1 : 0);
+      if (st > 0) n = 1;
+    } else if (S.art === '337c') { st = 2; n = 1; }
+    else if (S.art === 'glg') { st = 2; n = 1; } // Art. 6 GlG: Glaubhaftmachen genügt
+    else if (S.keine) { if ((S.grund === 'wirt' && S.nb === 'ja') || (S.grund === 'pers' && S.dk === 'nein')) { st = 1; n = 1; } }
+    fac.forEach(function (k) { if (W_FAK[k] !== undefined) { st = Math.max(st, W_FAK[k]); n++; } });
+    var alt = S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10;
+    if (alt && fac.indexOf('anhoerung') >= 0) st = 2;
+    else if (alt && S.art !== '337c') st = Math.max(st, 1);
+    if (n >= 2) st = Math.min(2, st + 1); // mehrere Vorwürfe zugleich
+    var mva = S.mv ? (S.mv.a || 0) : 0;
+    st = Math.max(0, st - (mva >= 0.5 ? 2 : (mva >= 0.2 ? 1 : 0)));
+    if (pv) st = Math.max(st, 1);
+    if (vor && fac.indexOf('schwanger') >= 0) st = 2;
+    return st;
   }
   function vgCalc(S, inp) {
     if (!S || S.art === 'gt' || !S.lohn || S.null0) return null;
@@ -143,7 +172,7 @@
       '<div><span>' + T('Erwartete Kosten eines Prozesses') + '</span><b>' + chf5(d.oben) + '</b></div>' +
       '<div><span>' + T('Falls der Prozess verloren geht') + '</span><b>' + chfR(d.verl.lo, d.verl.hi) + '</b></div></div>';
     h += '<p class="es-vg-txt">' + T('Bis rund <b>{0}</b> ist ein Vergleich für die Arbeitgeberin im Mittel günstiger als ein Prozess.', chf5(d.oben)) + ' ' +
-      (d.nichts ? T('Eingerechnet ist, dass Gerichte in rund {0} % der vergleichbaren Fälle nichts zusprechen.', d.nichts) + ' ' : '') +
+      (d.p < 1 ? T('Eingerechnet ist das geschätzte Verlustrisiko von rund {0} % nach der rechtlichen Einstufung deines Falls.', Math.round(d.p * 100)) + ' ' : '') +
       T('Die eigenen Anwaltskosten fallen bei einem Prozess in jedem Fall an. Ein Einstieg in die Verhandlung im unteren Bereich, um {0}, ist realistisch.', chf5(d.unten)) + '</p>';
     if (d.urteil) h += '<p class="es-vg-urteil">' + esc(d.urteil) + '</p>';
     h += '<p class="es-vg-note">' + T('Nicht eingerechnet: Zeitaufwand, Verfahrensdauer und Reputation. Lohn für die Kündigungsfrist unterliegt den Sozialversicherungsbeiträgen, eine gerichtlich festgesetzte Entschädigung nach Art. 336a oder 337c Abs. 3 OR nicht. Bei einem Vergleich gilt das nur, wenn die Entschädigung klar ausgewiesen ist.') + '</p>';
@@ -179,13 +208,13 @@
     var el = $('es-vg-res'); if (!el) return;
     var V = S.lohn ? vgCalc(S, vgInputs()) : null, A = ampel(S, V, true);
     var h = '';
-    if (S.null0) { el.innerHTML = h + '<p class="es-vg-txt">' + T('Nach deinen Angaben ist kein Kostenrisiko aus einer missbräuchlichen Kündigung zu erwarten. Bleib bei der sauberen Dokumentation, damit das so bleibt.') + '</p>'; chip(A); return; }
+    if (S.null0) { el.innerHTML = h + '<p class="es-vg-txt">' + ((S.fac || []).indexOf('persoenlichkeit') >= 0 ? T('Aus der Kündigung selbst ist nach deinen Angaben keine Entschädigung zu erwarten. Wegen der möglichen Persönlichkeitsverletzung bleibt aber das Risiko einer Genugtuung.') : T('Nach deinen Angaben ist kein Kostenrisiko aus einer missbräuchlichen Kündigung zu erwarten. Bleib bei der sauberen Dokumentation, damit das so bleibt.')) + '</p>'; chip(A); return; }
     if (V) h += '<div class="es-vg-kpis"><div><span>' + T('Falls angefochten und verloren: Kosten total') + '</span><b>' + chfR(V.verl.lo, V.verl.hi) + '</b></div>' +
-      '<div><span>' + T('Gericht spricht nichts zu') + '</span><b>' + (V.nichts ? T('in rund {0} %', V.nichts) : '–') + '</b></div></div>';
+      '<div><span>' + T('Geschätztes Verlustrisiko') + '</span><b>' + T('rund {0} %', Math.round(V.p * 100)) + '</b></div></div>';
     else h += '<p class="es-vg-note">' + T('Mit dem Monatslohn aus Schritt 1 siehst du das Kostenrisiko auch in Franken.') + '</p>';
     if ((S.fac || []).indexOf('schwanger') >= 0) h += '<p class="es-vg-urteil">' + T('<b>Achtung Sperrfrist:</b> Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung durch die Arbeitgeberin nichtig (Art. 336c OR).') + '</p>';
     chip(A);
-    h += '<p class="es-vg-note">' + (S.art === '337c' ? T('Die Einstufung beruht auf der geschätzten Entschädigung, gewichtet mit der Chance, dass ein Gericht nichts zuspricht, und dem Lohn für die Kündigungsfrist. Sie ist eine Orientierung, keine rechtliche Beurteilung.') : T('Die Einstufung beruht auf der geschätzten Entschädigung, gewichtet mit der Chance, dass ein Gericht nichts zuspricht. Sie ist eine Orientierung, keine rechtliche Beurteilung.')) + '</p>';
+    h += '<p class="es-vg-note">' + T('Die Einstufung beruht auf einer rechtlichen Beurteilung deiner Angaben, etwa Grund, Belege, Zeitpunkt, Alter und Dienstjahre, nicht auf der Quote in veröffentlichten Urteilen: Vor Gericht kommen vor allem Grenzfälle. Sie ist eine Orientierung und ersetzt keine Beratung im Einzelfall.') + '</p>';
     el.innerHTML = h;
   }
   // Einstufung zusätzlich oben im Ergebnis und in der Kurzleiste zeigen
@@ -306,25 +335,10 @@
     pe.insertBefore(box, pe.firstChild);
   }
 
-  // Ampel: erwartete Kosten in Monatslöhnen (gewichtet mit der Erfolgschance), Sperrfrist übersteuert
+  // Ampel: rechtliche Einstufung des Sachverhalts (siehe stufe)
   function ampel(S, V, vor) {
-    if (S.art === 'gt') return null;
-    var ch = chanceP(S), fr = S.art === '337c' ? (V ? V.frist : fristDefault(S.dj)) : 0;
-    var x = ch.p * (S.med + fr);
-    var st = x < 1 ? 0 : (x <= 2 ? 1 : 2);
-    // Fristlos: zu spät, ohne Verwarnung oder nur Verdacht = hoch; schwere Verfehlung oder Wiederholung trotz Verwarnung,
-    // rasch umgesetzt = gering, bei einer einzelnen Verfehlung ab 5 Dienstjahren mittel, ab 15 hoch. Weitere Risikopunkte = eine Stufe höher
-    if (S.art === '337c' && S.fk) {
-      if (S.fk.z === 'nein' || S.fk.g === 'ohne' || S.fk.g === 'verdacht') st = 2;
-      else if (S.fk.z === 'ja' && (S.fk.g === 'schwer' || S.fk.g === 'verw')) {
-        // Einmaliger Vorfall: Je mehr Dienstjahre, desto höher die Hürde (vgl. BGer 4A_444/2026, Handywurf nach über 9 Dienstjahren)
-        st = (S.fk.g === 'schwer' && S.dj !== null) ? (S.dj >= 15 ? 2 : (S.dj >= 5 ? 1 : 0)) : 0;
-        if ((S.facU || []).length || (S.fac || []).indexOf('persoenlichkeit') >= 0) st = Math.min(2, st + 1);
-      }
-    }
-    // Ältere Person mit langer Dienstzeit: erhöhte Fürsorgepflicht; fehlt die Anhörung, ist das Risiko hoch
-    if (!S.null0 && S.art !== '337c' && S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10) st = Math.max(st, (S.fac || []).indexOf('anhoerung') >= 0 ? 2 : 1);
-    if (vor && (S.fac || []).indexOf('schwanger') >= 0) st = 2;
+    var st = stufe(S, vor);
+    if (st === null) return null;
     var r = [{ t: T('Geringes Kostenrisiko'), c: '#1f8a62', b: '#e3f6ec' }, { t: T('Mittleres Kostenrisiko'), c: '#b9780a', b: '#fff3d6' }, { t: T('Hohes Kostenrisiko'), c: '#d9452f', b: '#ffece6' }][st];
     r.st = st; return r;
   }
@@ -437,7 +451,7 @@
       c.push(row3(
         kpi(T('Übliche Entschädigung'), fm(S.lo) + '–' + fm(S.hi) + ' ' + ml(S.hi), m ? chf(S.lo * m) + ' – ' + chf(S.hi * m) : T('mittlere Hälfte der ähnlichsten Urteile')),
         kpi(T('Am häufigsten'), T('rund {0}', fm(S.med) + ' ' + ml(S.med)), m ? '≈ ' + chf(S.med * m) : ''),
-        S.au ? kpi(T('Gericht spricht nichts zu'), T('in rund {0} %', S.au.nichts), S.art === '336a' ? T('Kündigung nicht missbräuchlich') : T('Fristlose gerechtfertigt'), C.mint) : kpi(T('Maximum nach Gesetz'), T('6 Monatslöhne'), '')
+        (function () { var cp = chanceP(S); return cp.stufe !== undefined ? kpi(T('Geschätztes Verlustrisiko'), T('rund {0} %', Math.round(cp.p * 100)), T('rechtliche Einstufung des Falls'), C.mint) : kpi(T('Maximum nach Gesetz'), T('6 Monatslöhne'), ''); })()
       ));
     }
 
@@ -456,14 +470,14 @@
       } else {
         c.push(row3(
           kpi(T('Wirtschaftlich sinnvoller Vergleich'), chfR(V.unten, V.oben), T('Einstieg im unteren Bereich'), C.mint),
-          kpi(T('Erwartete Kosten eines Prozesses'), chf5(V.oben), T('gewichtet mit der Erfolgschance')),
+          kpi(T('Erwartete Kosten eines Prozesses'), chf5(V.oben), T('gewichtet mit dem geschätzten Verlustrisiko')),
           kpi(T('Falls der Prozess verloren geht'), chfR(V.verl.lo, V.verl.hi), T('inkl. Anwalts- und Gerichtskosten'), C.sun)));
         var ann = [];
         if (S.art === '337c') ann.push(T('Lohn für {0} Monate Kündigungsfrist {1}', fm(V.frist), chf(V.rest)));
         ann.push(T('Gerichtskosten {0}', V.gk ? chf(V.gk) : T('keine (bis CHF 30’000)')));
         ann.push(T('Parteientschädigung {0}', chf(V.partei)));
         ann.push(T('eigene Anwaltskosten {0}', chf(V.anwalt)));
-        if (V.nichts) ann.push(T('Gericht spricht in rund {0} % nichts zu', V.nichts));
+        if (V.p < 1) ann.push(T('geschätztes Verlustrisiko rund {0} %', Math.round(V.p * 100)));
         c.push({ text: T('Ein Vergleich bis rund {0} ist für die Arbeitgeberin im Mittel günstiger als ein Prozess.', chf5(V.oben)) + ' ' + (V.urteil ? V.urteil : ''), style: 'body', margin: [0, 6, 0, 2] });
         c.push({ text: T('Annahmen:') + ' ' + ann.join('; ') + '. ' + T('Lohn ist sozialversicherungspflichtig, eine gerichtlich festgesetzte Entschädigung nach Art. 336a bzw. 337c Abs. 3 OR nicht.'), style: 'small', color: C.muted });
       }

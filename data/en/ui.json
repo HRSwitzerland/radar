@@ -2321,7 +2321,9 @@
   "Reicht in der Regel nicht: ungenügende Leistung, Fehler bei der Arbeit oder fehlende Eignung; gelegentliches Zuspätkommen, private Internetnutzung oder einzelne Pausenüberschreitungen; Konflikte im Team oder Kritik an Vorgesetzten im üblichen Rahmen": "Usually not sufficient: poor performance, mistakes at work or lack of suitability; occasional lateness, private internet use or overrunning breaks now and then; team conflicts or criticism of supervisors within normal limits",
   "Ein Verdacht, der noch nicht bewiesen ist": "A suspicion that has not yet been proven",
   "Zum Beispiel ein vermuteter Diebstahl oder Betrug, der noch nicht abgeklärt ist. Die Arbeitgeberin muss ihn sofort und sorgfältig abklären und die Person anhören.": "For example a suspected theft or fraud that has not yet been investigated. The employer must investigate it immediately and carefully and hear the person.",
-  "Wiederholtes Fehlverhalten trotz schriftlicher Verwarnung": "Repeated misconduct despite a written warning"
+  "Wiederholtes Fehlverhalten trotz schriftlicher Verwarnung": "Repeated misconduct despite a written warning",
+  "Ausgang in veröffentlichten Urteilen": "Outcome in published judgments",
+  "Vor Gericht kommen aber vor allem Grenzfälle: Klare Fälle enden meist mit einem Vergleich oder werden gar nicht eingeklagt. Die Ampel stützt sich deshalb nicht auf diese Quote, sondern auf eine rechtliche Einstufung deines Sachverhalts.": "But mostly borderline cases reach the courts: clear cases usually end in a settlement or are never taken to court. The traffic light is therefore not based on this rate but on a legal assessment of your facts."
  },
  "sub": {
   "Ereignis vom ": "Event of ",
