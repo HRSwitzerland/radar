@@ -2292,7 +2292,6 @@
   "Bitte beantworte noch die Fragen zum Grund der Kündigung.": "Please answer the questions about the reason for the dismissal.",
   "Keine Entschädigung zu erwarten: Nach deinen Angaben ist die Kündigung nicht missbräuchlich.": "No compensation to be expected: based on your input, the dismissal is not unfair.",
   "Wirtschaftliche Gründe, die Stelle fällt weg:": "Economic reasons, the position is eliminated:",
-  "Eine Kündigung aus wirtschaftlichen Gründen ist zulässig, wenn die Stelle tatsächlich wegfällt. Halte die Gründe fest, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und besetze die Stelle nicht kurz darauf neu.": "A dismissal for economic reasons is permissible if the position really is eliminated. Record the reasons, such as a reorganisation, falling revenue or a new allocation of tasks, and do not refill the position shortly afterwards.",
   "Persönliche Gründe, Eskalation dokumentiert:": "Personal reasons, escalation documented:",
   "Wurden die Mängel besprochen, schriftlich verwarnt und eine Frist zur Verbesserung gesetzt, ist die Kündigung in aller Regel nicht missbräuchlich.": "If the shortcomings were discussed, a written warning given and a deadline set for improvement, the dismissal is as a rule not unfair.",
   "Restrisiko: Missbräuchlich kann eine Kündigung trotzdem sein, wenn der wahre Grund ein anderer ist oder die Art der Kündigung verletzend war. Das muss die gekündigte Person beweisen.": "Residual risk: a dismissal can still be unfair if the real reason is different or the manner of dismissal was hurtful. The dismissed person must prove this.",
@@ -2302,7 +2301,8 @@
   "Eskalation nicht dokumentiert:": "Escalation not documented:",
   "Ohne Gespräche, schriftliche Verwarnung und Frist zur Verbesserung lässt sich der Grund schlecht belegen. Dann steigt das Risiko, dass ein Gericht einen anderen, missbräuchlichen Grund annimmt. Die Spanne zeigt, was Gerichte in solchen Fällen zusprachen.": "Without meetings, a written warning and a deadline for improvement, the reason is hard to prove. This increases the risk that a court will assume another, unfair reason. The range shows what courts awarded in such cases.",
   "Der Grund ist sauber, aber:": "The reason is sound, but:",
-  "Die angekreuzten Umstände oder das Alter mit langer Dienstzeit bergen ein Risiko. Die Spanne zeigt, was Gerichte in vergleichbaren Fällen zusprachen.": "The circumstances ticked or the age combined with long service carry a risk. The range shows what courts awarded in comparable cases."
+  "Die angekreuzten Umstände oder das Alter mit langer Dienstzeit bergen ein Risiko. Die Spanne zeigt, was Gerichte in vergleichbaren Fällen zusprachen.": "The circumstances ticked or the age combined with long service carry a risk. The range shows what courts awarded in comparable cases.",
+  "Eine Kündigung aus wirtschaftlichen Gründen ist zulässig, wenn die Stelle tatsächlich wegfällt. Halte die Gründe fest, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und schreibe die Stelle mindestens sechs Monate lang nicht neu aus.": "A dismissal for economic reasons is permissible if the position really is eliminated. Record the reasons, such as a reorganisation, falling revenue or a new allocation of tasks, and do not advertise the position again for at least six months."
  },
  "sub": {
   "Ereignis vom ": "Event of ",

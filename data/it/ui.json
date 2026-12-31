@@ -2292,7 +2292,6 @@
   "Bitte beantworte noch die Fragen zum Grund der Kündigung.": "Rispondi ancora alle domande sul motivo della disdetta.",
   "Keine Entschädigung zu erwarten: Nach deinen Angaben ist die Kündigung nicht missbräuchlich.": "Nessuna indennità da attendersi: secondo i tuoi dati la disdetta non è abusiva.",
   "Wirtschaftliche Gründe, die Stelle fällt weg:": "Motivi economici, il posto viene soppresso:",
-  "Eine Kündigung aus wirtschaftlichen Gründen ist zulässig, wenn die Stelle tatsächlich wegfällt. Halte die Gründe fest, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und besetze die Stelle nicht kurz darauf neu.": "Una disdetta per motivi economici è ammissibile se il posto viene davvero soppresso. Registra i motivi, ad esempio riorganizzazione, calo del fatturato o nuova ripartizione dei compiti, e non rioccupare il posto poco dopo.",
   "Persönliche Gründe, Eskalation dokumentiert:": "Motivi personali, escalation documentata:",
   "Wurden die Mängel besprochen, schriftlich verwarnt und eine Frist zur Verbesserung gesetzt, ist die Kündigung in aller Regel nicht missbräuchlich.": "Se le carenze sono state discusse, è stato dato un ammonimento scritto e fissato un termine per migliorare, la disdetta di regola non è abusiva.",
   "Restrisiko: Missbräuchlich kann eine Kündigung trotzdem sein, wenn der wahre Grund ein anderer ist oder die Art der Kündigung verletzend war. Das muss die gekündigte Person beweisen.": "Rischio residuo: una disdetta può comunque essere abusiva se il vero motivo è un altro o se il modo della disdetta è stato offensivo. Spetta alla persona licenziata provarlo.",
@@ -2302,7 +2301,8 @@
   "Eskalation nicht dokumentiert:": "Escalation non documentata:",
   "Ohne Gespräche, schriftliche Verwarnung und Frist zur Verbesserung lässt sich der Grund schlecht belegen. Dann steigt das Risiko, dass ein Gericht einen anderen, missbräuchlichen Grund annimmt. Die Spanne zeigt, was Gerichte in solchen Fällen zusprachen.": "Senza colloqui, ammonimento scritto e termine per migliorare, il motivo è difficile da provare. Aumenta allora il rischio che un tribunale ritenga un altro motivo, abusivo. La forchetta mostra quanto hanno riconosciuto i tribunali in casi simili.",
   "Der Grund ist sauber, aber:": "Il motivo è pulito, ma:",
-  "Die angekreuzten Umstände oder das Alter mit langer Dienstzeit bergen ein Risiko. Die Spanne zeigt, was Gerichte in vergleichbaren Fällen zusprachen.": "Le circostanze selezionate o l’età con lunga anzianità comportano un rischio. La forchetta mostra quanto hanno riconosciuto i tribunali in casi comparabili."
+  "Die angekreuzten Umstände oder das Alter mit langer Dienstzeit bergen ein Risiko. Die Spanne zeigt, was Gerichte in vergleichbaren Fällen zusprachen.": "Le circostanze selezionate o l’età con lunga anzianità comportano un rischio. La forchetta mostra quanto hanno riconosciuto i tribunali in casi comparabili.",
+  "Eine Kündigung aus wirtschaftlichen Gründen ist zulässig, wenn die Stelle tatsächlich wegfällt. Halte die Gründe fest, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und schreibe die Stelle mindestens sechs Monate lang nicht neu aus.": "Una disdetta per motivi economici è ammissibile se il posto viene davvero soppresso. Registra i motivi, ad esempio riorganizzazione, calo del fatturato o nuova ripartizione dei compiti, e non rimettere a concorso il posto per almeno sei mesi."
  },
  "sub": {
   "Ereignis vom ": "Evento del ",
