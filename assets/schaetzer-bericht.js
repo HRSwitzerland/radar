@@ -49,7 +49,7 @@
   }
   // Rechtliche Einstufung: 0 gering, 1 mittel, 2 hoch
   function djVertrauen(S) { return !!(S && S.fk && ['dieb', 'konk', 'sex'].indexOf(S.fk.c) >= 0); }
-  function djSchwelle(S) { return djVertrauen(S) ? 15 : 5; }
+  function djSchwelle(S) { return S && S.fk && S.fk.c === 'gew' ? 999 : (djVertrauen(S) ? 15 : 5); }
   var W_FAK = { rache: 2, gewerkschaft: 2, schwanger: 2, eigenschaft: 2, dienst: 2, vereitelung: 1, krankheit: 1, verdacht: 1, anhoerung: 1 };
   function stufe(S, vor) {
     if (!S || S.art === 'gt') return null;
@@ -65,8 +65,9 @@
       // Fristlos: zu spät, ohne Verwarnung oder nur Verdacht = hoch; schwere Verfehlung oder Wiederholung trotz Verwarnung,
       // rasch umgesetzt = gering, bei einer einzelnen Verfehlung ab 5 Dienstjahren mittel, ab 15 hoch (vgl. BGer 4A_444/2026).
       // Bei Diebstahl, Treuebruch und sexueller Belästigung wiegt die Dienstzeit wenig: erst ab 15 Dienstjahren mittel.
+      // Bei einem tätlichen Angriff oder einer ernsthaften Drohung zählt die Dienstzeit nicht (ein Wutausbruch wie der Handywurf ist «eher leicht»).
       if (S.fk.z === 'nein' || S.fk.g === 'ohne' || S.fk.g === 'verdacht') st = 2;
-      else if (S.fk.g === 'schwer' && S.dj !== null) st = djVertrauen(S) ? (S.dj >= 15 ? 1 : 0) : (S.dj >= 15 ? 2 : (S.dj >= 5 ? 1 : 0));
+      else if (S.fk.g === 'schwer' && S.dj !== null) st = S.dj >= djSchwelle(S) ? (djVertrauen(S) || S.dj < 15 ? 1 : 2) : 0;
       // Grenzfall (einmalig, eher leicht, ohne Verwarnung): mittel, nach zehn Dienstjahren hoch
       // Grenzfall trotz Verwarnung (Leistung, Krankschreibung): nur ausnahmsweise ein wichtiger Grund (vgl. BGer 4C.249/2003)
       else if (S.fk.g === 'mittel' || S.fk.g === 'lverw') st = S.dj !== null && S.dj >= 10 ? 2 : 1;
