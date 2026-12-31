@@ -1702,3 +1702,14 @@ table.cmp th, table.cmp td { hyphens: auto; -webkit-hyphens: auto; hyphenate-lim
 .es-kz-v { white-space: nowrap; text-align: right; font-size: .92rem; }
 .es-kz-chf { display: block; font-weight: 500; color: var(--muted); font-size: .8rem; }
 @media (max-width: 560px) { .es-kz li { grid-template-columns: 1fr; } .es-kz-v { text-align: left; white-space: normal; } }
+/* Schwangerschaft vor der Kündigung: nichtig in der Sperrfrist */
+.es-sperr { margin: 10px 0 12px; padding: 12px 14px; border-radius: 12px; background: #ffece6; border: 1.5px solid #f0a08f; color: #5a1a10; }
+.es-sperr p { margin: 0; font-size: .9rem; line-height: 1.5; }
+.es-sperr-h { font-weight: 800; font-size: 1.02rem !important; color: #b3261e; margin-bottom: 4px !important; }
+.es-lbl2 { margin-top: 6px; }
+.es-big-s { font-size: 1.6rem !important; }
+:root[data-theme="dark"] .es-sperr { background: #3a1d18; border-color: #8a3a2e; color: #f6dcd6; }
+:root[data-theme="dark"] .es-sperr-h { color: #ff9b8a; }
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .es-sperr { background: #3a1d18; border-color: #8a3a2e; color: #f6dcd6; } :root:where(:not([data-theme="light"])) .es-sperr-h { color: #ff9b8a; } }
+.es-kfr-f { margin-top: 14px; max-width: 420px; }
+.es-kfr-f small { display: block; margin-top: 6px; }

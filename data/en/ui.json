@@ -2334,7 +2334,13 @@
   "Zusätzlich eine Entschädigung": "Plus compensation",
   "(Art. 337c Abs. 3 OR): die Spanne oben, höchstens 6 Monatslöhne.": "(Art. 337c para. 3 CO): the range above, at most 6 monthly salaries.",
   "Zusammen": "Total",
-  "dazu Anwalts- und allenfalls Gerichtskosten, siehe unten.": "plus legal and possibly court costs, see below."
+  "dazu Anwalts- und allenfalls Gerichtskosten, siehe unten.": "plus legal and possibly court costs, see below.",
+  "Achtung: Diese Kündigung wäre nichtig": "Warning: this dismissal would be void",
+  "Nach der Probezeit darf während der Schwangerschaft und bis 16 Wochen nach der Geburt nicht gekündigt werden (Art. 336c Abs. 1 lit. c OR). Eine Kündigung in dieser Zeit hat keine Wirkung: Das Arbeitsverhältnis läuft weiter, samt Lohn. Kündige erst nach Ablauf der Sperrfrist, und nur aus einem Grund ohne Bezug zur Schwangerschaft.": "After the probation period, dismissal is not allowed during pregnancy and up to 16 weeks after birth (Art. 336c para. 1 let. c CO). A dismissal during this period has no effect: the employment continues, including salary. Only give notice after the protection period has ended, and only for a reason unrelated to the pregnancy.",
+  "Falls nach der Sperrfrist gekündigt wird und die Person einen Zusammenhang mit der Schwangerschaft geltend macht, Entschädigung:": "If notice is given after the protection period and the person claims a link to the pregnancy, compensation:",
+  "Ordentliche Kündigungsfrist in Monaten": "Ordinary notice period in months",
+  "Vorgeschlagen nach Gesetz (Art. 335c OR): 1 Monat im 1. Dienstjahr, 2 Monate bis zum 9., danach 3. Passe sie an, wenn Vertrag oder GAV eine andere Frist vorsehen. Bis zum Ende dieser Frist ist der Lohn geschuldet, falls die fristlose Kündigung nicht hält.": "Suggested by law (Art. 335c CO): 1 month in the 1st year of service, 2 months up to the 9th, then 3. Adjust it if the contract or CLA provides for a different period. Salary is owed until the end of this period if the summary dismissal does not stand.",
+  "Gerechnet ist mit der angegebenen Kündigungsfrist von {0} Monaten.": "The calculation uses the notice period entered of {0} months."
  },
  "sub": {
   "Ereignis vom ": "Event of ",

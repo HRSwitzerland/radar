@@ -37,6 +37,8 @@
 
   /* ---------- Vergleichsrechnung ---------- */
   function fristDefault(dj) { if (dj === null || dj === undefined) return 2; return dj < 1 ? 1 : (dj < 9 ? 2 : 3); }
+  // ordentliche Kündigungsfrist: Eingabe in Schritt 2, sonst nach Dienstjahren (Art. 335c OR)
+  function fristS(S) { return (S && S.kfr !== null && S.kfr !== undefined) ? S.kfr : fristDefault(S ? S.dj : null); }
   // Verlustrisiko nach rechtlicher Einstufung des Sachverhalts (nicht nach der Quote in publizierten Urteilen:
   // vor Gericht kommen vor allem Grenzfälle, klare Fälle enden mit Vergleich oder werden nicht eingeklagt)
   var P_STUFE = [0.2, 0.5, 0.75];
@@ -52,6 +54,8 @@
     var facA = S.fac || [], pv = facA.indexOf('persoenlichkeit') >= 0;
     if (S.null0) return pv ? 1 : 0;
     var fac = S.facU || facA.filter(function (k) { return k !== 'persoenlichkeit'; }), st = 0, n = 0;
+    // Bei fristloser Kündigung sind Verwarnung und Zeitpunkt über die eigenen Fragen erfasst, «ohne Anhörung oder Verwarnung» zählt dort nicht zusätzlich
+    if (S.art === '337c') fac = fac.filter(function (k) { return k !== 'anhoerung'; });
     if (S.art === '337c' && S.fk) {
       // Fristlos: zu spät, ohne Verwarnung oder nur Verdacht = hoch; schwere Verfehlung oder Wiederholung trotz Verwarnung,
       // rasch umgesetzt = gering, bei einer einzelnen Verfehlung ab 5 Dienstjahren mittel, ab 15 hoch (vgl. BGer 4A_444/2026)
@@ -66,8 +70,7 @@
     if (alt && fac.indexOf('anhoerung') >= 0) st = 2;
     else if (alt && S.art !== '337c') st = Math.max(st, 1);
     if (n >= 2) st = Math.min(2, st + 1); // mehrere Vorwürfe zugleich
-    var mva = S.mv ? (S.mv.a || 0) : 0;
-    st = Math.max(0, st - (mva >= 0.5 ? 2 : (mva >= 0.2 ? 1 : 0)));
+    // Mitverschulden senkt die Höhe der Entschädigung, nicht die Wahrscheinlichkeit, dass die Kündigung nicht hält
     if (pv) st = Math.max(st, 1);
     if (vor && fac.indexOf('schwanger') >= 0) st = 2;
     return st;
@@ -75,7 +78,7 @@
   function vgCalc(S, inp) {
     if (!S || S.art === 'gt' || !S.lohn || S.null0) return null;
     var mlohn = S.lohn * (S.fak13 || 1);
-    var frist = S.art === '337c' ? (inp.frist === null ? fristDefault(S.dj) : inp.frist) : 0;
+    var frist = S.art === '337c' ? (inp.frist === null || inp.frist === undefined ? fristS(S) : inp.frist) : 0;
     var rest = frist * mlohn;
     var sw = 6 * mlohn + rest;
     var gk = inp.gk === null ? (sw > 30000 ? 3000 : 0) : inp.gk;
@@ -148,7 +151,6 @@
         '<div id="es-vg-res" class="es-vg-res"></div>' +
         '<details class="es-vg-ann"><summary>' + T('Annahmen anpassen und Angebot prüfen') + '</summary>' +
         '<div class="calc-grid es-vg-grid">' +
-        (S.art === '337c' ? '<div class="field"><label for="vg-frist">' + T('Nicht eingehaltene Kündigungsfrist (Monate)') + '</label><input id="vg-frist" type="number" min="0" max="12" step="0.5" value="' + d.frist + '"><small>' + T('Lohn bis zum Ende der ordentlichen Frist (Art. 337c Abs. 1 OR)') + '</small></div>' : '') +
         '<div class="field"><label for="vg-anwalt">' + T('Eigene Anwaltskosten bis zum Urteil (CHF)') + '</label><input id="vg-anwalt" type="number" min="0" step="500" value="' + d.anwalt + '"><small>' + T('Annahme, bitte anpassen') + '</small></div>' +
         '<div class="field"><label for="vg-partei">' + T('Parteientschädigung an die Gegenseite, falls verloren (CHF)') + '</label><input id="vg-partei" type="number" min="0" step="500" value="' + d.partei + '"><small>' + T('je nach Kanton und Aufwand') + '</small></div>' +
         '<div class="field"><label for="vg-gk">' + T('Gerichtskosten, falls verloren (CHF)') + '</label><input id="vg-gk" type="number" min="0" step="500" value="' + d.gk + '"><small>' + T('bis CHF 30’000 Streitwert keine (Art. 114 ZPO)') + '</small></div>' +
@@ -185,13 +187,13 @@
     var box = $('es-vg'); if (box) box.remove();
     var out = $('es-out'); if (!out || !S) return;
     box = document.createElement('section'); box.id = 'es-vg'; box.className = 'es-vg es-vor';
-    var h = '<h3>' + T('Kosten, falls die Kündigung angefochten wird') + '</h3>';
+    var sperrK = S.art !== 'gt' && S.art !== '337c' && (S.fac || []).indexOf('schwanger') >= 0;
+    var h = '<h3>' + (sperrK ? T('Kosten') : T('Kosten, falls die Kündigung angefochten wird')) + '</h3>';
     if (S.art === 'gt') {
       h += '<p class="es-vg-note">' + T('Bei einer Persönlichkeitsverletzung geht es um die Genugtuung oben. Kläre die Vorwürfe ab und nimm die Fürsorgepflicht wahr, bevor du über eine Kündigung entscheidest.') + '</p>';
     } else {
       h += '<div id="es-vg-res"></div>';
-      if (S.lohn && !S.null0) h += '<details class="es-vg-ann"><summary>' + T('Annahmen zu den Kosten anpassen') + '</summary><div class="calc-grid es-vg-grid">' +
-        (S.art === '337c' ? '<div class="field"><label for="vg-frist">' + T('Kündigungsfrist, die bei fristloser Kündigung wegfällt (Monate)') + '</label><input id="vg-frist" type="number" min="0" max="12" step="0.5" value="' + fristDefault(S.dj) + '"></div>' : '') +
+      if (S.lohn && !S.null0 && !sperrK) h += '<details class="es-vg-ann"><summary>' + T('Annahmen zu den Kosten anpassen') + '</summary><div class="calc-grid es-vg-grid">' +
         '<div class="field"><label for="vg-anwalt">' + T('Eigene Anwaltskosten bis zum Urteil (CHF)') + '</label><input id="vg-anwalt" type="number" min="0" step="500" value="8000"></div>' +
         '<div class="field"><label for="vg-partei">' + T('Parteientschädigung, falls verloren (CHF)') + '</label><input id="vg-partei" type="number" min="0" step="500" value="5000"></div>' +
         '<div class="field"><label for="vg-gk">' + T('Gerichtskosten, falls verloren (CHF)') + '</label><input id="vg-gk" type="number" min="0" step="500" value="' + (vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) || { gk: 0 }).gk + '"></div></div></details>';
@@ -212,6 +214,7 @@
     if (V) h += '<div class="es-vg-kpis"><div><span>' + T('Falls angefochten und verloren: Kosten total') + '</span><b>' + chfR(V.verl.lo, V.verl.hi) + '</b></div>' +
       '<div><span>' + T('Geschätztes Verlustrisiko') + '</span><b>' + T('rund {0} %', Math.round(V.p * 100)) + '</b></div></div>';
     else h += '<p class="es-vg-note">' + T('Mit dem Monatslohn aus Schritt 1 siehst du das Kostenrisiko auch in Franken.') + '</p>';
+    if ((S.fac || []).indexOf('schwanger') >= 0 && S.art !== '337c') { el.innerHTML = '<p class="es-vg-urteil">' + T('<b>Kein Prozessrisiko, sondern ein Lohnrisiko:</b> Eine nichtige Kündigung muss nicht angefochten werden. Sie beendet das Arbeitsverhältnis nicht, der Lohn ist weiter geschuldet, bis gültig gekündigt wird.') + '</p>'; chip(A); return; }
     if ((S.fac || []).indexOf('schwanger') >= 0) h += '<p class="es-vg-urteil">' + T('<b>Achtung Sperrfrist:</b> Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung durch die Arbeitgeberin nichtig (Art. 336c OR).') + '</p>';
     chip(A);
     h += '<p class="es-vg-note">' + T('Die Einstufung beruht auf einer rechtlichen Beurteilung deiner Angaben, etwa Grund, Belege, Zeitpunkt, Alter und Dienstjahre, nicht auf der Quote in veröffentlichten Urteilen: Vor Gericht kommen vor allem Grenzfälle. Sie ist eine Orientierung und ersetzt keine Beratung im Einzelfall.') + '</p>';
@@ -448,6 +451,7 @@
         kpi(T('Grund'), S.grund === 'wirt' ? T('Stelle fällt weg') : T('Eskalation dokumentiert'), S.grund === 'wirt' ? T('wirtschaftliche Gründe') : T('persönliche Gründe'))));
       c.push({ text: T('Restrisiko: Missbräuchlich kann eine Kündigung trotzdem sein, wenn der wahre Grund ein anderer ist oder die Art der Kündigung verletzend war. Das muss die gekündigte Person beweisen.'), style: 'body', margin: [0, 6, 0, 0] });
     } else {
+      if (vor && S.art !== '337c' && (S.fac || []).indexOf('schwanger') >= 0) c.push({ margin: [0, 0, 0, 8], table: { widths: ['*'], body: [[{ stack: [{ text: T('Achtung: Diese Kündigung wäre nichtig'), bold: true, color: '#b3261e', fontSize: 10.5 }, { text: T('Nach der Probezeit darf während der Schwangerschaft und bis 16 Wochen nach der Geburt nicht gekündigt werden (Art. 336c Abs. 1 lit. c OR). Eine Kündigung in dieser Zeit hat keine Wirkung: Das Arbeitsverhältnis läuft weiter, samt Lohn. Kündige erst nach Ablauf der Sperrfrist, und nur aus einem Grund ohne Bezug zur Schwangerschaft.'), style: 'small', margin: [0, 3, 0, 0] }, { text: T('Die Beträge unten gelten für eine Kündigung nach der Sperrfrist, falls die Person einen Zusammenhang mit der Schwangerschaft geltend macht.'), style: 'small', italics: true, margin: [0, 3, 0, 0] }], fillColor: '#ffece6', margin: [9, 7, 9, 7] }]] }, layout: 'noBorders' });
       c.push(row3(
         kpi(T('Übliche Entschädigung'), fm(S.lo) + '–' + fm(S.hi) + ' ' + ml(S.hi), m ? chf(S.lo * m) + ' – ' + chf(S.hi * m) : T('mittlere Hälfte der ähnlichsten Urteile')),
         kpi(T('Am häufigsten'), T('rund {0}', fm(S.med) + ' ' + ml(S.med)), m ? '≈ ' + chf(S.med * m) : ''),
@@ -457,7 +461,7 @@
 
     if (S.art === '337c' && !S.null0) {
       // Fristlos: woher die Kosten kommen
-      var frK = V ? V.frist : fristDefault(S.dj), mK = S.lohn ? S.lohn * (S.fak13 || 1) : 0;
+      var frK = V ? V.frist : fristS(S), mK = S.lohn ? S.lohn * (S.fak13 || 1) : 0;
       var rgK = function (a, b) { return (a === b ? fm(a) : fm(a) + '–' + fm(b)) + ' ' + ml(b); };
       var cfK = function (a, b) { return mK ? (a === b ? chf(a * mK) : chf(a * mK) + ' – ' + chf(b * mK)) : ''; };
       var bK = [[{ text: T('So setzen sich die Kosten zusammen, falls die fristlose Kündigung nicht hält'), style: 'small', bold: true, colSpan: 3 }, '', ''],

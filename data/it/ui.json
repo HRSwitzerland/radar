@@ -2334,7 +2334,13 @@
   "Zusätzlich eine Entschädigung": "In più un’indennità",
   "(Art. 337c Abs. 3 OR): die Spanne oben, höchstens 6 Monatslöhne.": "(art. 337c cpv. 3 CO): la forchetta sopra, al massimo 6 salari mensili.",
   "Zusammen": "Totale",
-  "dazu Anwalts- und allenfalls Gerichtskosten, siehe unten.": "più spese legali ed eventualmente giudiziarie, vedi sotto."
+  "dazu Anwalts- und allenfalls Gerichtskosten, siehe unten.": "più spese legali ed eventualmente giudiziarie, vedi sotto.",
+  "Achtung: Diese Kündigung wäre nichtig": "Attenzione: questa disdetta sarebbe nulla",
+  "Nach der Probezeit darf während der Schwangerschaft und bis 16 Wochen nach der Geburt nicht gekündigt werden (Art. 336c Abs. 1 lit. c OR). Eine Kündigung in dieser Zeit hat keine Wirkung: Das Arbeitsverhältnis läuft weiter, samt Lohn. Kündige erst nach Ablauf der Sperrfrist, und nur aus einem Grund ohne Bezug zur Schwangerschaft.": "Dopo il periodo di prova non si può disdire durante la gravidanza e fino a 16 settimane dopo il parto (art. 336c cpv. 1 lett. c CO). Una disdetta in questo periodo non ha effetto: il rapporto di lavoro continua, salario compreso. Disdici solo dopo la fine del periodo di protezione e solo per un motivo senza legame con la gravidanza.",
+  "Falls nach der Sperrfrist gekündigt wird und die Person einen Zusammenhang mit der Schwangerschaft geltend macht, Entschädigung:": "Se si disdice dopo il periodo di protezione e la persona fa valere un legame con la gravidanza, indennità:",
+  "Ordentliche Kündigungsfrist in Monaten": "Termine di disdetta ordinario in mesi",
+  "Vorgeschlagen nach Gesetz (Art. 335c OR): 1 Monat im 1. Dienstjahr, 2 Monate bis zum 9., danach 3. Passe sie an, wenn Vertrag oder GAV eine andere Frist vorsehen. Bis zum Ende dieser Frist ist der Lohn geschuldet, falls die fristlose Kündigung nicht hält.": "Proposto secondo la legge (art. 335c CO): 1 mese nel 1° anno di servizio, 2 mesi fino al 9°, poi 3. Adattalo se il contratto o il CCL prevedono un altro termine. Fino alla fine di questo termine il salario è dovuto se il licenziamento immediato non regge.",
+  "Gerechnet ist mit der angegebenen Kündigungsfrist von {0} Monaten.": "Il calcolo considera il termine di disdetta indicato di {0} mesi."
  },
  "sub": {
   "Ereignis vom ": "Evento del ",

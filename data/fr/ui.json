@@ -2333,7 +2333,13 @@
   "Zusätzlich eine Entschädigung": "En plus, une indemnité",
   "(Art. 337c Abs. 3 OR): die Spanne oben, höchstens 6 Monatslöhne.": "(art. 337c al. 3 CO) : la fourchette ci-dessus, au maximum 6 salaires mensuels.",
   "Zusammen": "Total",
-  "dazu Anwalts- und allenfalls Gerichtskosten, siehe unten.": "plus les frais d’avocat et, le cas échéant, de justice, voir ci-dessous."
+  "dazu Anwalts- und allenfalls Gerichtskosten, siehe unten.": "plus les frais d’avocat et, le cas échéant, de justice, voir ci-dessous.",
+  "Achtung: Diese Kündigung wäre nichtig": "Attention : ce licenciement serait nul",
+  "Nach der Probezeit darf während der Schwangerschaft und bis 16 Wochen nach der Geburt nicht gekündigt werden (Art. 336c Abs. 1 lit. c OR). Eine Kündigung in dieser Zeit hat keine Wirkung: Das Arbeitsverhältnis läuft weiter, samt Lohn. Kündige erst nach Ablauf der Sperrfrist, und nur aus einem Grund ohne Bezug zur Schwangerschaft.": "Après le temps d’essai, il est interdit de licencier pendant la grossesse et jusqu’à 16 semaines après l’accouchement (art. 336c al. 1 let. c CO). Un licenciement pendant cette période n’a aucun effet : les rapports de travail continuent, salaire compris. Ne licencie qu’après la fin de la période de protection, et seulement pour un motif sans lien avec la grossesse.",
+  "Falls nach der Sperrfrist gekündigt wird und die Person einen Zusammenhang mit der Schwangerschaft geltend macht, Entschädigung:": "Si le licenciement intervient après la période de protection et que la personne invoque un lien avec la grossesse, indemnité :",
+  "Ordentliche Kündigungsfrist in Monaten": "Délai de congé ordinaire en mois",
+  "Vorgeschlagen nach Gesetz (Art. 335c OR): 1 Monat im 1. Dienstjahr, 2 Monate bis zum 9., danach 3. Passe sie an, wenn Vertrag oder GAV eine andere Frist vorsehen. Bis zum Ende dieser Frist ist der Lohn geschuldet, falls die fristlose Kündigung nicht hält.": "Proposé selon la loi (art. 335c CO) : 1 mois la 1re année de service, 2 mois jusqu’à la 9e, ensuite 3. Adapte-le si le contrat ou la CCT prévoit un autre délai. Le salaire est dû jusqu’à la fin de ce délai si le licenciement immédiat n’est pas valable.",
+  "Gerechnet ist mit der angegebenen Kündigungsfrist von {0} Monaten.": "Le calcul retient le délai de congé indiqué de {0} mois."
  },
  "sub": {
   "Ereignis vom ": "Événement du ",
