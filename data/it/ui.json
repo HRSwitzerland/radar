@@ -2313,7 +2313,15 @@
   "Zurück zu Schritt 1": "Torna al passo 1",
   "Zurück zu Schritt 2": "Torna al passo 2",
   "Zurück zu Schritt 3": "Torna al passo 3",
-  "Prüfe Alter und Dienstjahre: So viele Dienstjahre sind in diesem Alter kaum möglich. Gerechnet wird mit höchstens Alter minus 14 Jahren.": "Verifica età e anni di servizio: così tanti anni di servizio sono difficilmente possibili a questa età. Il calcolo considera al massimo l'età meno 14 anni."
+  "Prüfe Alter und Dienstjahre: So viele Dienstjahre sind in diesem Alter kaum möglich. Gerechnet wird mit höchstens Alter minus 14 Jahren.": "Verifica età e anni di servizio: così tanti anni di servizio sono difficilmente possibili a questa età. Il calcolo considera al massimo l'età meno 14 anni.",
+  "Schwere Verfehlung": "Mancanza grave",
+  "Reicht in der Regel auch ohne Verwarnung: nachgewiesener Diebstahl, Veruntreuung oder Spesenbetrug; Tätlichkeiten, Drohungen oder schwere Beleidigungen gegenüber Vorgesetzten, Mitarbeitenden oder Kundschaft; schwere sexuelle Belästigung; Konkurrenzieren der Arbeitgeberin, etwa Kundschaft abwerben; klar belegte vorgetäuschte Arbeitsunfähigkeit": "Di regola basta anche senza ammonimento: furto, appropriazione indebita o frode sulle spese comprovati; vie di fatto, minacce o gravi insulti verso superiori, colleghi o clienti; molestie sessuali gravi; concorrenza al datore di lavoro, ad esempio sottrarre clienti; incapacità lavorativa simulata chiaramente provata",
+  "Zum Beispiel Arbeitsverweigerung oder unentschuldigtes Fernbleiben, nachdem eine Verwarnung klar mit der Kündigung gedroht hat": "Ad esempio rifiuto di lavorare o assenza ingiustificata, dopo un ammonimento che minacciava chiaramente il licenziamento",
+  "Anderes Fehlverhalten, ohne vorherige Verwarnung": "Altro comportamento scorretto, senza ammonimento preliminare",
+  "Reicht in der Regel nicht: ungenügende Leistung, Fehler bei der Arbeit oder fehlende Eignung; gelegentliches Zuspätkommen, private Internetnutzung oder einzelne Pausenüberschreitungen; Konflikte im Team oder Kritik an Vorgesetzten im üblichen Rahmen": "Di regola non basta: prestazioni insufficienti, errori sul lavoro o mancanza di idoneità; ritardi occasionali, uso privato di internet o singoli sforamenti delle pause; conflitti nel team o critiche ai superiori nei limiti abituali",
+  "Ein Verdacht, der noch nicht bewiesen ist": "Un sospetto non ancora provato",
+  "Zum Beispiel ein vermuteter Diebstahl oder Betrug, der noch nicht abgeklärt ist. Die Arbeitgeberin muss ihn sofort und sorgfältig abklären und die Person anhören.": "Ad esempio un furto o una frode presunti, non ancora chiariti. Il datore di lavoro deve chiarirli subito e con cura e sentire la persona.",
+  "Wiederholtes Fehlverhalten trotz schriftlicher Verwarnung": "Comportamento scorretto ripetuto nonostante un ammonimento scritto"
  },
  "sub": {
   "Ereignis vom ": "Evento del ",

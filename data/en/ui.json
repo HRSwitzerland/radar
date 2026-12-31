@@ -2313,7 +2313,15 @@
   "Zurück zu Schritt 1": "Back to step 1",
   "Zurück zu Schritt 2": "Back to step 2",
   "Zurück zu Schritt 3": "Back to step 3",
-  "Prüfe Alter und Dienstjahre: So viele Dienstjahre sind in diesem Alter kaum möglich. Gerechnet wird mit höchstens Alter minus 14 Jahren.": "Check age and years of service: that many years of service are hardly possible at this age. The calculation uses at most age minus 14 years."
+  "Prüfe Alter und Dienstjahre: So viele Dienstjahre sind in diesem Alter kaum möglich. Gerechnet wird mit höchstens Alter minus 14 Jahren.": "Check age and years of service: that many years of service are hardly possible at this age. The calculation uses at most age minus 14 years.",
+  "Schwere Verfehlung": "Serious misconduct",
+  "Reicht in der Regel auch ohne Verwarnung: nachgewiesener Diebstahl, Veruntreuung oder Spesenbetrug; Tätlichkeiten, Drohungen oder schwere Beleidigungen gegenüber Vorgesetzten, Mitarbeitenden oder Kundschaft; schwere sexuelle Belästigung; Konkurrenzieren der Arbeitgeberin, etwa Kundschaft abwerben; klar belegte vorgetäuschte Arbeitsunfähigkeit": "Usually sufficient even without a warning: proven theft, embezzlement or expense fraud; assault, threats or serious insults towards supervisors, colleagues or customers; serious sexual harassment; competing with the employer, e.g. poaching customers; clearly proven faked incapacity for work",
+  "Zum Beispiel Arbeitsverweigerung oder unentschuldigtes Fernbleiben, nachdem eine Verwarnung klar mit der Kündigung gedroht hat": "For example refusal to work or unexcused absence, after a warning that clearly threatened dismissal",
+  "Anderes Fehlverhalten, ohne vorherige Verwarnung": "Other misconduct, without prior warning",
+  "Reicht in der Regel nicht: ungenügende Leistung, Fehler bei der Arbeit oder fehlende Eignung; gelegentliches Zuspätkommen, private Internetnutzung oder einzelne Pausenüberschreitungen; Konflikte im Team oder Kritik an Vorgesetzten im üblichen Rahmen": "Usually not sufficient: poor performance, mistakes at work or lack of suitability; occasional lateness, private internet use or overrunning breaks now and then; team conflicts or criticism of supervisors within normal limits",
+  "Ein Verdacht, der noch nicht bewiesen ist": "A suspicion that has not yet been proven",
+  "Zum Beispiel ein vermuteter Diebstahl oder Betrug, der noch nicht abgeklärt ist. Die Arbeitgeberin muss ihn sofort und sorgfältig abklären und die Person anhören.": "For example a suspected theft or fraud that has not yet been investigated. The employer must investigate it immediately and carefully and hear the person.",
+  "Wiederholtes Fehlverhalten trotz schriftlicher Verwarnung": "Repeated misconduct despite a written warning"
  },
  "sub": {
   "Ereignis vom ": "Event of ",

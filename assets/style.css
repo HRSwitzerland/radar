@@ -1684,3 +1684,9 @@ table.cmp th, table.cmp td { hyphens: auto; -webkit-hyphens: auto; hyphenate-lim
   #es-app .es-chk { min-height: 40px; align-items: center; padding: 4px 0; }
   #es-app .es-chk input { margin-top: 0; width: 20px; height: 20px; flex: none; }
 }
+/* Gründe der fristlosen Kündigung mit Beispielen */
+#es-app .es-fgo { display: block; }
+#es-app .es-fgo span { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 3px; width: 100%; padding: 10px 14px; text-align: left; }
+#es-app .es-fgo b { font-weight: 650; font-size: .93rem; }
+#es-app .es-fgo small { font-size: .8rem; line-height: 1.4; color: var(--muted); font-weight: 400; }
+#es-app .es-fgo input:checked + span b { font-weight: 750; }

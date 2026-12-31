@@ -2312,7 +2312,15 @@
   "Zurück zu Schritt 1": "Retour à l'étape 1",
   "Zurück zu Schritt 2": "Retour à l'étape 2",
   "Zurück zu Schritt 3": "Retour à l'étape 3",
-  "Prüfe Alter und Dienstjahre: So viele Dienstjahre sind in diesem Alter kaum möglich. Gerechnet wird mit höchstens Alter minus 14 Jahren.": "Vérifie l'âge et les années de service : autant d'années de service sont à peine possibles à cet âge. Le calcul retient au maximum l'âge moins 14 ans."
+  "Prüfe Alter und Dienstjahre: So viele Dienstjahre sind in diesem Alter kaum möglich. Gerechnet wird mit höchstens Alter minus 14 Jahren.": "Vérifie l'âge et les années de service : autant d'années de service sont à peine possibles à cet âge. Le calcul retient au maximum l'âge moins 14 ans.",
+  "Schwere Verfehlung": "Faute grave",
+  "Reicht in der Regel auch ohne Verwarnung: nachgewiesener Diebstahl, Veruntreuung oder Spesenbetrug; Tätlichkeiten, Drohungen oder schwere Beleidigungen gegenüber Vorgesetzten, Mitarbeitenden oder Kundschaft; schwere sexuelle Belästigung; Konkurrenzieren der Arbeitgeberin, etwa Kundschaft abwerben; klar belegte vorgetäuschte Arbeitsunfähigkeit": "Suffit en général même sans avertissement : vol, détournement ou fraude aux frais prouvés ; voies de fait, menaces ou insultes graves envers des supérieurs, collègues ou clients ; harcèlement sexuel grave ; concurrence à l’employeur, par exemple débauchage de clients ; incapacité de travail simulée clairement établie",
+  "Zum Beispiel Arbeitsverweigerung oder unentschuldigtes Fernbleiben, nachdem eine Verwarnung klar mit der Kündigung gedroht hat": "Par exemple refus de travailler ou absence injustifiée, après un avertissement menaçant clairement de licenciement",
+  "Anderes Fehlverhalten, ohne vorherige Verwarnung": "Autre manquement, sans avertissement préalable",
+  "Reicht in der Regel nicht: ungenügende Leistung, Fehler bei der Arbeit oder fehlende Eignung; gelegentliches Zuspätkommen, private Internetnutzung oder einzelne Pausenüberschreitungen; Konflikte im Team oder Kritik an Vorgesetzten im üblichen Rahmen": "En général insuffisant : prestations insuffisantes, erreurs ou manque d’aptitude ; retards occasionnels, usage privé d’internet ou pauses dépassées ponctuellement ; conflits d’équipe ou critiques envers les supérieurs dans le cadre habituel",
+  "Ein Verdacht, der noch nicht bewiesen ist": "Un soupçon qui n’est pas encore prouvé",
+  "Zum Beispiel ein vermuteter Diebstahl oder Betrug, der noch nicht abgeklärt ist. Die Arbeitgeberin muss ihn sofort und sorgfältig abklären und die Person anhören.": "Par exemple un vol ou une fraude présumés, pas encore éclaircis. L’employeur doit les examiner immédiatement et soigneusement et entendre la personne.",
+  "Wiederholtes Fehlverhalten trotz schriftlicher Verwarnung": "Manquements répétés malgré un avertissement écrit"
  },
  "sub": {
   "Ereignis vom ": "Événement du ",
