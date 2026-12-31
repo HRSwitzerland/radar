@@ -257,6 +257,7 @@
       if (S.keine && S.grund === 'wirt' && S.nb !== 'ja') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung. Schreibe die Stelle mindestens sechs Monate lang nicht neu aus, sonst wirkt der Grund vorgeschoben.'));
       if (S.keine && S.grund === 'pers' && S.dk === 'nein') add('Eskalation nachholen', T('Bevor du kündigst: Mängel besprechen, schriftlich verwarnen und eine Frist zur Verbesserung setzen. So wird aus einem Risikofall meist ein sauberer Fall.'));
       if (S.art === '337c' && S.fk && S.fk.z === 'nein') add('Rasch handeln oder ordentlich kündigen', T('Fristlos kündigen kannst du nur innert zwei bis drei Arbeitstagen, nachdem der Grund bekannt ist. Ist diese Frist vorbei, kündige ordentlich und stelle die Person allenfalls frei.'));
+      if (S.art === '337c' && S.fk && S.fk.g === 'schwer' && S.dj !== null && S.dj >= 5) add('Dienstzeit mitbedenken', T('Je länger jemand angestellt ist, desto höher ist die Hürde für eine fristlose Kündigung wegen eines einmaligen Vorfalls. Nach über neun Dienstjahren reichte etwa ein Handywurf in Richtung des Vorgesetzten nicht (BGer 4A_444/2026). Prüfe, ob eine ordentliche Kündigung mit Freistellung genügt.'));
       if (S.art === '337c') add('Fristlos nur im Ausnahmefall', T('Nur bei schwerer Verfehlung oder wiederholtem Fehlverhalten trotz Verwarnung, und innert zwei bis drei Arbeitstagen nach Kenntnis.'));
       if (S.art === '337c') add('Lieber ordentlich kündigen und freistellen', T('Reicht der Grund für eine fristlose Kündigung nicht klar aus, kündige ordentlich und stelle die Person frei: Das kostet meist weniger. Ist das Fehlverhalten noch nicht schwer genug für eine Kündigung, sprich zuerst eine schriftliche Verwarnung aus.'));
       if (alt) add('Alternativen im Unternehmen prüfen', T('Bei älteren Mitarbeitenden mit langer Dienstzeit frühzeitig informieren, anhören und mildere Lösungen prüfen und festhalten, etwa eine andere Stelle, ein tieferes Pensum, Weiterbildung oder eine Frühpensionierung.'));
@@ -274,6 +275,7 @@
       if (!gt) add('Respektvoll kündigen', T('Kündigungsgespräch vorbereiten und unter vier Augen sachlich führen. Freistellung, ein faires Zeugnis und Unterstützung bei der Stellensuche entschärfen Konflikte.'));
     } else {
       if (has('schwanger')) add('Gültigkeit der Kündigung prüfen', T('Wurde während der Schwangerschaft gekündigt, ist die Kündigung nichtig (Art. 336c OR). Kläre das sofort und sprich sie allenfalls nach der Sperrfrist neu aus.'));
+      if (S.art === '337c' && S.fk && S.fk.g === 'schwer' && S.dj !== null && S.dj >= 5) add('Dienstzeit mitbedenken', T('Nach langer Dienstzeit beurteilen Gerichte eine fristlose Kündigung wegen eines einmaligen Vorfalls streng. Nach über neun Dienstjahren reichte etwa ein Handywurf in Richtung des Vorgesetzten nicht (BGer 4A_444/2026). Rechne mit Lohn bis Ende der ordentlichen Frist und einer Entschädigung, und prüfe einen Vergleich.'));
       if (S.art === '337c') add('Rechtfertigung kritisch prüfen', T('Ist der wichtige Grund nicht klar belegt, schuldet die Arbeitgeberin den Lohn bis zum Ende der ordentlichen Kündigungsfrist und allenfalls eine Entschädigung. Ein frühes Angebot kann einen Prozess vermeiden.'));
       if (gt || has('persoenlichkeit')) add('Konflikt abklären, Person schützen', T('Mobbing- oder Belästigungsvorwürfe untersuchen, etwa durch eine externe Stelle, und Schutzmassnahmen treffen (Art. 328 OR). Eine Kündigung ersetzt diese Pflicht nicht.'));
       if (S.keine && S.grund === 'wirt' && S.nb === 'ja') add('Wahren Grund benennen', T('Wird die Stelle neu besetzt, trägt der wirtschaftliche Grund nicht. Benenne und dokumentiere den wahren Grund, etwa Leistung oder Verhalten. Soll der wirtschaftliche Grund gelten, warte mindestens sechs Monate, bis du die Stelle neu ausschreibst.'));
@@ -310,8 +312,16 @@
     var ch = chanceP(S), fr = S.art === '337c' ? (V ? V.frist : fristDefault(S.dj)) : 0;
     var x = ch.p * (S.med + fr);
     var st = x < 1 ? 0 : (x <= 2 ? 1 : 2);
-    // Fristlos: zu spät, ohne Verwarnung oder nur Verdacht = hoch; schwerer Grund rasch umgesetzt = eine Stufe tiefer
-    if (S.art === '337c' && S.fk) { if (S.fk.z === 'nein' || S.fk.g === 'ohne' || S.fk.g === 'verdacht') st = 2; else if (S.fk.z === 'ja') st = Math.max(0, st - 1); }
+    // Fristlos: zu spät, ohne Verwarnung oder nur Verdacht = hoch; schwere Verfehlung oder Wiederholung trotz Verwarnung,
+    // rasch umgesetzt = gering, bei einer einzelnen Verfehlung ab 5 Dienstjahren mittel, ab 15 hoch. Weitere Risikopunkte = eine Stufe höher
+    if (S.art === '337c' && S.fk) {
+      if (S.fk.z === 'nein' || S.fk.g === 'ohne' || S.fk.g === 'verdacht') st = 2;
+      else if (S.fk.z === 'ja' && (S.fk.g === 'schwer' || S.fk.g === 'verw')) {
+        // Einmaliger Vorfall: Je mehr Dienstjahre, desto höher die Hürde (vgl. BGer 4A_444/2026, Handywurf nach über 9 Dienstjahren)
+        st = (S.fk.g === 'schwer' && S.dj !== null) ? (S.dj >= 15 ? 2 : (S.dj >= 5 ? 1 : 0)) : 0;
+        if ((S.facU || []).length || (S.fac || []).indexOf('persoenlichkeit') >= 0) st = Math.min(2, st + 1);
+      }
+    }
     // Ältere Person mit langer Dienstzeit: erhöhte Fürsorgepflicht; fehlt die Anhörung, ist das Risiko hoch
     if (!S.null0 && S.art !== '337c' && S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10) st = Math.max(st, (S.fac || []).indexOf('anhoerung') >= 0 ? 2 : 1);
     if (vor && (S.fac || []).indexOf('schwanger') >= 0) st = 2;
