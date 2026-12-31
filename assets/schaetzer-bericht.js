@@ -75,15 +75,22 @@
     if (vor && fac.indexOf('schwanger') >= 0) st = 2;
     return st;
   }
+  // Prozesskosten nach Streitwert (6 Monatslöhne Entschädigung plus allenfalls Lohn für die Kündigungsfrist):
+  // eigene Anwaltskosten rund 18 %, Parteientschädigung rund 12 %, Gerichtskosten ab CHF 30’000 rund 6 % (Art. 114 ZPO), jeweils mit Unter- und Obergrenze
+  function kostenDef(sw) {
+    var r5 = function (x) { return Math.round(x / 500) * 500; }, lim = function (x, a, b) { return Math.min(b, Math.max(a, x)); };
+    return { anwalt: lim(r5(0.18 * sw), 4000, 15000), partei: lim(r5(0.12 * sw), 2000, 10000), gk: sw > 30000 ? lim(r5(0.06 * sw), 2000, 8000) : 0 };
+  }
   function vgCalc(S, inp) {
     if (!S || S.art === 'gt' || !S.lohn || S.null0) return null;
     var mlohn = S.lohn * (S.fak13 || 1);
     var frist = S.art === '337c' ? (inp.frist === null || inp.frist === undefined ? fristS(S) : inp.frist) : 0;
     var rest = frist * mlohn;
     var sw = 6 * mlohn + rest;
-    var gk = inp.gk === null ? (sw > 30000 ? 3000 : 0) : inp.gk;
-    var anwalt = inp.anwalt === null ? 8000 : inp.anwalt;
-    var partei = inp.partei === null ? 5000 : inp.partei;
+    var kd = kostenDef(sw);
+    var gk = inp.gk === null ? kd.gk : inp.gk;
+    var anwalt = inp.anwalt === null ? kd.anwalt : inp.anwalt;
+    var partei = inp.partei === null ? kd.partei : inp.partei;
     var ch = chanceP(S);
     var komp = { lo: S.lo * mlohn, med: S.med * mlohn, hi: S.hi * mlohn };
     var verl = {}, erw = {};
@@ -100,7 +107,9 @@
     return res;
   }
   function vgInputs() {
-    return { frist: numv('vg-frist'), anwalt: numv('vg-anwalt'), partei: numv('vg-partei'), gk: numv('vg-gk'), angebot: numv('vg-angebot') };
+    // nur selbst geänderte Annahmen zählen; sonst gelten die nach Streitwert abgestuften Standardwerte
+    function nd(id) { var el = $(id); return el && el.dataset.dirty ? numv(id) : null; }
+    return { frist: nd('vg-frist'), anwalt: nd('vg-anwalt'), partei: nd('vg-partei'), gk: nd('vg-gk'), angebot: numv('vg-angebot') };
   }
 
   // Box in den Reiter «Risikoanalyse/Vergleich» setzen (sonst wie früher unter das Ergebnis)
@@ -151,7 +160,7 @@
         '<div id="es-vg-res" class="es-vg-res"></div>' +
         '<details class="es-vg-ann"><summary>' + T('Annahmen anpassen und Angebot prüfen') + '</summary>' +
         '<div class="calc-grid es-vg-grid">' +
-        '<div class="field"><label for="vg-anwalt">' + T('Eigene Anwaltskosten bis zum Urteil (CHF)') + '</label><input id="vg-anwalt" type="number" min="0" step="500" value="' + d.anwalt + '"><small>' + T('Annahme, bitte anpassen') + '</small></div>' +
+        '<div class="field"><label for="vg-anwalt">' + T('Eigene Anwaltskosten bis zum Urteil (CHF)') + '</label><input id="vg-anwalt" type="number" min="0" step="500" value="' + d.anwalt + '"><small>' + T('abgestuft nach Streitwert, bitte anpassen') + '</small></div>' +
         '<div class="field"><label for="vg-partei">' + T('Parteientschädigung an die Gegenseite, falls verloren (CHF)') + '</label><input id="vg-partei" type="number" min="0" step="500" value="' + d.partei + '"><small>' + T('je nach Kanton und Aufwand') + '</small></div>' +
         '<div class="field"><label for="vg-gk">' + T('Gerichtskosten, falls verloren (CHF)') + '</label><input id="vg-gk" type="number" min="0" step="500" value="' + d.gk + '"><small>' + T('bis CHF 30’000 Streitwert keine (Art. 114 ZPO)') + '</small></div>' +
         '<div class="field"><label for="vg-angebot">' + T('Angebot oder Forderung prüfen (CHF)') + '</label><input id="vg-angebot" type="number" min="0" step="500" placeholder="' + T('freiwillig') + '"><small>' + T('z.B. die Forderung der Gegenseite') + '</small></div>' +
@@ -194,8 +203,8 @@
     } else {
       h += '<div id="es-vg-res"></div>';
       if (S.lohn && !S.null0 && !sperrK) h += '<details class="es-vg-ann"><summary>' + T('Annahmen zu den Kosten anpassen') + '</summary><div class="calc-grid es-vg-grid">' +
-        '<div class="field"><label for="vg-anwalt">' + T('Eigene Anwaltskosten bis zum Urteil (CHF)') + '</label><input id="vg-anwalt" type="number" min="0" step="500" value="8000"></div>' +
-        '<div class="field"><label for="vg-partei">' + T('Parteientschädigung, falls verloren (CHF)') + '</label><input id="vg-partei" type="number" min="0" step="500" value="5000"></div>' +
+        '<div class="field"><label for="vg-anwalt">' + T('Eigene Anwaltskosten bis zum Urteil (CHF)') + '</label><input id="vg-anwalt" type="number" min="0" step="500" value="' + (vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) || { anwalt: 8000, partei: 5000, gk: 0 }).anwalt + '"><small>' + T('abgestuft nach Streitwert, bitte anpassen') + '</small></div>' +
+        '<div class="field"><label for="vg-partei">' + T('Parteientschädigung, falls verloren (CHF)') + '</label><input id="vg-partei" type="number" min="0" step="500" value="' + (vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) || { anwalt: 8000, partei: 5000, gk: 0 }).partei + '"></div>' +
         '<div class="field"><label for="vg-gk">' + T('Gerichtskosten, falls verloren (CHF)') + '</label><input id="vg-gk" type="number" min="0" step="500" value="' + (vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) || { gk: 0 }).gk + '"></div></div></details>';
     }
     box.innerHTML = h;
