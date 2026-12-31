@@ -840,7 +840,7 @@ function kgOk(){if(artVal()!=='keine')return true;var g=chk('es-grund');if(!g)re
 function kgZeigen(){if(!KG)return;var av=artVal(),k=av==='keine',g=chk('es-grund');KG.hidden=!k;KGW.hidden=!(k&&g&&g.value==='wirt');KGP.hidden=!(k&&g&&g.value==='pers');if(KGE&&kgOk())KGE.hidden=true;
  var ty=chk('es-typ'),QA=document.getElementById('es-q-art'),RS=document.getElementById('es-rest'),PE2=document.getElementById('es-path-err');
  if(QA)QA.hidden=!(ty&&ty.value==='ord');f.dataset.art=av;if(RS)RS.hidden=!pathOk();var GTF=document.getElementById('es-gt');if(GTF)GTF.hidden=!pvJa();
- var fr=!!(ty&&ty.value==='frist');[].forEach.call(f.querySelectorAll('[data-nofrist]'),function(l){l.hidden=fr;var i=l.querySelector('input');if(fr&&i&&i.checked)i.checked=false;});
+ var fr=!!(ty&&ty.value==='frist');[].forEach.call(f.querySelectorAll('[data-nofrist]'),function(l){l.hidden=fr;var i=l.querySelector('input');if(fr&&i&&i.checked)i.checked=false;});if(fr&&AHC&&FAN)AHC.checked=FAN.checked;
  var IT=document.getElementById('es-inf-t');if(IT){var sel=fr?ty:chk('art'),lb=sel&&sel.closest('label'),bb=lb&&lb.querySelector('b');IT.textContent=bb?'«'+bb.textContent.trim()+'»':'das';}if(PE2)PE2.hidden=true;
  var KF=document.getElementById('es-kf'),KV=document.getElementById('es-kv'),KDF=document.getElementById('es-kd-f'),KDH=document.getElementById('es-kd-home'),KVS=document.getElementById('es-kv-slot'),mis=av==='336a';
  if(KF)KF.hidden=!fr;var FGD=document.getElementById('es-fg-dj'),fgv=chk('es-fg');if(FGD)FGD.hidden=!(fr&&fgv&&fgv.value==='schwer');if(KV)KV.hidden=!mis;

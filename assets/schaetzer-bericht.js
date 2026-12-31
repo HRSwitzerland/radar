@@ -255,12 +255,16 @@
     if (window.pdfMake && window.pdfMake.vfs) return Promise.resolve();
     if (pdfLaden) return pdfLaden;
     function sc(src) { return new Promise(function (ok, no) { var s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); }
-    pdfLaden = sc(ASSETS + 'vendor/pdfmake.min.js').then(function () { return sc(ASSETS + 'vendor/vfs_fonts.js'); });
+    pdfLaden = sc(ASSETS + 'vendor/pdfmake.min.js').then(function () { return sc(ASSETS + 'vendor/vfs_inter.js'); });
     return pdfLaden;
   }
 
   /* ---------- PDF ---------- */
-  var C = { ink: '#2b2540', muted: '#6b6580', line: '#e6e1ef', lila: '#5a46d6', lilab: '#efebff', coral: '#ff6f59', sun: '#fff4d1', mint: '#e3f6ec', green: '#1f8a62' };
+  var C = { ink: '#211c33', muted: '#6b6580', line: '#e6e1ef', lila: '#5a46d6', lilab: '#f4f1fd', coral: '#ff6f59', sun: '#fff7df', mint: '#eef8f2', green: '#1f8a62', soft: '#f7f6fa' };
+  var PDF_FONTS = { Inter: { normal: 'Inter-Regular.ttf', bold: 'Inter-SemiBold.ttf', italics: 'Inter-Italic.ttf', bolditalics: 'Inter-SemiBoldItalic.ttf' },
+    Display: { normal: 'InterDisplay-SemiBold.ttf', bold: 'InterDisplay-Bold.ttf', italics: 'InterDisplay-SemiBold.ttf', bolditalics: 'InterDisplay-Bold.ttf' } };
+  var ICO_INFO = '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2" fill="none" stroke="#6b6580" stroke-width="1.7"/><path d="M12 10.6v6" stroke="#6b6580" stroke-width="1.9" stroke-linecap="round"/><circle cx="12" cy="7.4" r="1.2" fill="#6b6580"/></svg>';
+  var ICO_WARN = '<svg viewBox="0 0 24 24"><path d="M12 3.5 2.8 19.5h18.4z" fill="none" stroke="#b3261e" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9.5v4.6" stroke="#b3261e" stroke-width="1.9" stroke-linecap="round"/><circle cx="12" cy="16.8" r="1.1" fill="#b3261e"/></svg>';
   function dstr(d) { return ('0' + d.getDate()).slice(-2) + '.' + ('0' + (d.getMonth() + 1)).slice(-2) + '.' + d.getFullYear(); }
   function iso2ch(v) { if (!v) return ''; var p = v.split('-'); return p.length === 3 ? p[2] + '.' + p[1] + '.' + p[0] : v; }
   function plain(html) { var t = document.createElement('div'); t.innerHTML = (html || '').replace(/<\/p>/g, '\n'); return (t.textContent || '').trim(); }
@@ -378,8 +382,11 @@
     return k;
   }
 
-  function h2(t) { return { text: t, style: 'h2', margin: [0, 8, 0, 3], headlineLevel: 1 }; }
-  var LAY = { hLineWidth: function () { return 0.5; }, vLineWidth: function () { return 0; }, hLineColor: function () { return C.line; }, paddingTop: function () { return 3; }, paddingBottom: function () { return 3; } };
+  function h2(t, n) { return { margin: [0, 16, 0, 6], headlineLevel: 1, stack: [{ text: n ? [{ text: n + '   ', color: C.lila }, t] : t, style: 'h2' }, { canvas: [{ type: 'line', x1: 0, y1: 3, x2: 495, y2: 3, lineWidth: 0.6, lineColor: C.line }] }] }; }
+  var LAY = { hLineWidth: function (i, node) { return (i === 0 || i === node.table.body.length) ? 0 : 0.5; }, vLineWidth: function () { return 0; }, hLineColor: function () { return C.line; }, paddingLeft: function (i) { return i === 0 ? 0 : 6; }, paddingRight: function () { return 6; }, paddingTop: function () { return 4.5; }, paddingBottom: function () { return 4.5; } };
+  function kvList(rows) { // Liste Bezeichnung / Wert
+    return { table: { widths: [104, '*'], body: rows.map(function (r) { return [{ text: r[0], style: 'k' }, { text: r[1] || '–', style: 'v' }]; }) }, layout: LAY };
+  }
   function kv4(rows) { // zweispaltige Angaben: Label, Wert, Label, Wert
     var body = [];
     for (var i = 0; i < rows.length; i += 2) {
@@ -389,9 +396,9 @@
     return { table: { widths: [78, '*', 78, '*'], body: body }, layout: LAY };
   }
   function kpi(label, value, sub, fill) {
-    return { table: { dontBreakRows: true, widths: ['*'], body: [[{ stack: [{ text: label, style: 'kpil' }, { text: value, style: 'kpiv' }, sub ? { text: sub, style: 'kpis' } : ''], fillColor: fill || C.lilab, margin: [8, 5, 8, 5] }]] }, layout: 'noBorders' };
+    return { table: { dontBreakRows: true, widths: ['*'], body: [[{ stack: [{ text: label, style: 'kpil' }, { text: value, style: 'kpiv' }, sub ? { text: sub, style: 'kpis' } : ''], fillColor: fill || C.soft, margin: [10, 8, 10, 8] }]] }, layout: 'noBorders' };
   }
-  function row3(a, b, c) { return { columns: [a, { width: 8, text: '' }, b].concat(c ? [{ width: 8, text: '' }, c] : []) }; }
+  function row3(a, b, c) { return { columns: [a, { width: 9, text: '' }, b].concat(c ? [{ width: 9, text: '' }, c] : []) }; }
 
   function linkZurSchaetzung() {
     var h = location.hash || ''; if (h.indexOf('art=') < 0) return '';
@@ -407,43 +414,59 @@
     var m = S.lohn ? S.lohn * (S.fak13 || 1) : 0;
     var A = ampel(S, V, vor);
     var c = [], nr = 0;
-    function sec(t) { nr += 1; return h2(nr + '. ' + t); }
+    function sec(t) { nr += 1; return h2(t, String(nr)); }
+    var titel = gt ? T('Risikoeinschätzung Genugtuung') : (vor ? T('Risikoeinschätzung vor einer Kündigung') : T('Risikoeinschätzung nach einer Kündigung'));
+    var wer = [M.name, M.fkt].filter(Boolean).join(', ') + (M.firma ? ' · ' + M.firma : '');
 
+    // Kopf
     c.push({ columns: [
-      { width: 30, svg: window.ES_LOGO || '<svg viewBox="0 0 40 40"></svg>', fit: [30, 30] },
-      { width: '*', stack: [{ text: 'HR Radar', style: 'brand' }, { text: T('Kündigungscheck') + ' · hr-radar.ch', style: 'brandsub' }], margin: [7, 1, 0, 0] },
-      { width: 'auto', stack: [{ text: T('Abfrage vom {0}', zeit), style: 'meta', alignment: 'right' }, { text: T('Referenz {0}', ref), style: 'meta', alignment: 'right' }].concat(M.von ? [{ text: T('Erstellt von {0}', M.von), style: 'meta', alignment: 'right' }] : []), margin: [0, 1, 0, 0] }
+      { width: 24, svg: window.ES_LOGO || '<svg viewBox="0 0 40 40"></svg>', fit: [24, 24] },
+      { width: '*', stack: [{ text: 'HR Radar', style: 'brand' }, { text: 'hr-radar.ch', style: 'brandsub' }], margin: [7, 1, 0, 0] },
+      { width: 190, stack: [{ text: zeit, style: 'meta', alignment: 'right' }, { text: T('Referenz {0}', ref), style: 'meta', alignment: 'right', noWrap: true }].concat(M.von ? [{ text: T('Erstellt von {0}', M.von), style: 'meta', alignment: 'right' }] : []), margin: [0, 2, 0, 0] }
     ] });
-    c.push({ canvas: [{ type: 'rect', x: 0, y: 0, w: 495, h: 3, color: C.lila }], margin: [0, 8, 0, 10] });
-    c.push({ columns: [
-      { width: '*', stack: [
-        { text: gt ? T('Risikoeinschätzung Genugtuung') : (vor ? T('Risikoeinschätzung vor einer Kündigung') : T('Risikoeinschätzung nach einer Kündigung')), style: 'h1' },
-        { text: [M.name, M.fkt].filter(Boolean).join(', ') + (M.firma ? ' · ' + M.firma : ''), style: 'sub', margin: [0, 1, 0, 0] }] },
-      A ? { width: 'auto', table: { body: [[{ text: A.t, color: A.c, bold: true, fontSize: 10, fillColor: A.b, margin: [10, 6, 10, 6] }]] }, layout: 'noBorders', margin: [8, 4, 0, 0] } : { width: 0, text: '' }
-    ] });
-    c.push({ table: { widths: ['*'], body: [[{ text: [{ text: T('Statistische Schätzung, keine Rechtsberatung.') + ' ', bold: true }, T('Grundlage sind veröffentlichte Schweizer Gerichtsurteile. Gerichte entscheiden nach Ermessen; im Einzelfall kann das Ergebnis deutlich abweichen.')], fillColor: C.sun, margin: [9, 6, 9, 6], style: 'small' }]] }, layout: 'noBorders', margin: [0, 8, 0, 0] });
+    c.push({ canvas: [{ type: 'line', x1: 0, y1: 0, x2: 495, y2: 0, lineWidth: 0.6, lineColor: C.line }], margin: [0, 10, 0, 18] });
+    c.push({ text: T('Kündigungscheck').toUpperCase(), style: 'eyebrow' });
+    c.push({ text: titel, style: 'h1', margin: [0, 3, 0, 0] });
+    if (wer) c.push({ text: wer, style: 'sub', margin: [0, 4, 0, 0] });
 
-    // 1. Angaben und Sachverhalt
-    c.push(sec(T('Fall')));
-    // dritter Eintrag: Zeile bleibt auch leer stehen
-    var rows = [[T('Person'), M.name, 1], [T('Funktion'), M.fkt], [T('Arbeitgeber'), M.firma], [vor ? T('Geplante Kündigung') : T('Kündigung vom'), iso2ch(M.datum)]];
+    // Hinweis: neutral, mit Symbol
+    c.push({ margin: [0, 14, 0, 0], table: { widths: ['*'], body: [[{ border: [true, true, true, true], margin: [8, 7, 10, 7], columns: [
+      { width: 15, svg: ICO_INFO, fit: [13, 13], margin: [0, 0.5, 0, 0] },
+      { width: '*', text: [{ text: T('Statistische Schätzung, keine Rechtsberatung.') + ' ', bold: true }, T('Grundlage sind veröffentlichte Schweizer Gerichtsurteile. Gerichte entscheiden nach Ermessen; im Einzelfall kann das Ergebnis deutlich abweichen.')], style: 'small', color: C.muted, margin: [4, 0, 0, 0] }] }]] },
+      layout: { hLineWidth: function () { return 0.7; }, vLineWidth: function () { return 0.7; }, hLineColor: function () { return C.line; }, vLineColor: function () { return C.line; } } });
+
+    // 1. Sachverhalt
+    c.push(sec(T('Sachverhalt')));
+    var links = [], rechts = [];
+    function lr(arr, k, v) { if (v) arr.push([k, v]); }
+    lr(links, T('Person'), M.name); lr(links, T('Funktion'), M.fkt); lr(links, T('Arbeitgeber'), M.firma);
     if (!gt) {
-      rows.push([T('Dienstjahre'), S.dj !== null ? fm(S.dj) : '', 1]); rows.push([T('Alter'), S.al !== null ? T('{0} Jahre', S.al) : '', 1]);
-      rows.push([T('Monatslohn brutto'), S.lohn ? chf(S.lohn) + (S.fak13 > 1 ? ' (13×)' : '') : '', 1]); rows.push([T('Mitverschulden'), MV[mvKey(S.mv)] || T('keines'), 1]);
-      rows.push([T('Art'), S.keine ? (S.grund === 'wirt' ? T('Ordentliche Kündigung aus wirtschaftlichen Gründen') : (S.grund === 'pers' ? T('Ordentliche Kündigung aus persönlichen Gründen') : T('Ordentliche Kündigung ohne besonderen Grund'))) : (ARTK[S.art] || ''), 1]);
-      if (S.keine && S.grund === 'wirt' && S.nb) rows.push([T('Stelle neu besetzt'), S.nb === 'ja' ? T('ja') : T('nein'), 1]);
-      if (S.keine && S.grund === 'pers' && S.dk) rows.push([T('Eskalation dokumentiert'), S.dk === 'ja' ? T('ja') : T('nein'), 1]);
-      if (S.gt) rows.push([T('Persönlichkeitsverletzung'), GK[S.gt.k] || T('ja'), 1]);
-      if (S.fk) { rows.push([T('Grund der fristlosen Kündigung'), { schwer: T('schwere Verfehlung'), verw: T('Fehlverhalten trotz Verwarnung'), ohne: T('ohne vorherige Verwarnung'), verdacht: T('Verdacht') }[S.fk.g] || '', 1]); rows.push([T('Innert 2–3 Arbeitstagen'), S.fk.z === 'ja' ? T('ja') : T('nein'), 1]); } rows.push([T('Umstände'), (S.fac || []).map(function (k) { return FK[k] || k; }).join(', ') || T('keine'), 1]);
+      lr(links, T('Alter'), S.al !== null ? T('{0} Jahre', S.al) : ''); lr(links, T('Dienstjahre'), S.dj !== null ? fm(S.dj) : '');
+      lr(links, T('Monatslohn brutto'), S.lohn ? chf(S.lohn) + (S.fak13 > 1 ? ' (13×)' : '') : '');
+      lr(rechts, vor ? T('Geplante Kündigung') : T('Kündigung vom'), iso2ch(M.datum));
+      lr(rechts, T('Art'), S.keine ? (S.grund === 'wirt' ? T('Ordentliche Kündigung aus wirtschaftlichen Gründen') : (S.grund === 'pers' ? T('Ordentliche Kündigung aus persönlichen Gründen') : T('Ordentliche Kündigung ohne besonderen Grund'))) : (ARTK[S.art] || ''));
+      if (S.keine && S.grund === 'wirt' && S.nb) lr(rechts, T('Stelle neu besetzt'), S.nb === 'ja' ? T('ja') : T('nein'));
+      if (S.keine && S.grund === 'pers' && S.dk) lr(rechts, T('Eskalation dokumentiert'), S.dk === 'ja' ? T('ja') : T('nein'));
+      if (S.fk) { lr(rechts, T('Grund der fristlosen Kündigung'), { schwer: T('schwere Verfehlung'), verw: T('Fehlverhalten trotz Verwarnung'), ohne: T('ohne vorherige Verwarnung'), verdacht: T('Verdacht') }[S.fk.g] || ''); lr(rechts, T('Innert 2–3 Arbeitstagen'), S.fk.z === 'ja' ? T('ja') : T('nein')); lr(rechts, T('Ordentliche Kündigungsfrist'), T('{0} Monate', fm(fristS(S)))); }
+      var umst = (S.facU || S.fac || []).filter(function (k) { return k !== 'persoenlichkeit'; }).map(function (k) { return FK[k] || k; }).join(', ');
+      lr(rechts, T('Umstände'), umst || T('keine'));
+      if (S.gt) lr(rechts, T('Persönlichkeitsverletzung'), GK[S.gt.k] || T('ja'));
+      lr(rechts, T('Mitverschulden'), MV[mvKey(S.mv)] || T('keines'));
     } else {
-      rows.push([T('Art'), T('Genugtuung'), 1]); rows.push([T('Verletzung'), GK[S.k] || '', 1]); rows.push([T('Mitverschulden'), MV[mvKey(S.mv)] || T('keines'), 1]);
+      lr(rechts, T('Art'), T('Genugtuung')); lr(rechts, T('Verletzung'), GK[S.k] || ''); lr(rechts, T('Mitverschulden'), MV[mvKey(S.mv)] || T('keines'));
     }
-    rows = rows.filter(function (r) { return r[1] || r[2]; });
-    c.push(kv4(rows));
-    if (M.sv) c.push({ text: [{ text: T('Sachverhalt:') + ' ', bold: true }, M.sv], style: 'body', margin: [0, 6, 0, 0] });
+    if (!links.length) { links = rechts; rechts = []; }
+    c.push(rechts.length ? { columns: [{ width: '*', stack: [{ text: T('Person').toUpperCase(), style: 'colh' }, kvList(links)] }, { width: 18, text: '' }, { width: '*', stack: [{ text: T('Kündigung').toUpperCase(), style: 'colh' }, kvList(rechts)] }] } : kvList(links));
+    if (M.sv) c.push({ margin: [0, 10, 0, 0], table: { widths: [2.5, '*'], body: [[{ text: '', fillColor: C.lila }, { stack: [{ text: T('Sachverhalt').toUpperCase(), style: 'colh' }, { text: M.sv, style: 'body' }], margin: [8, 1, 0, 1] }]] }, layout: 'noBorders' });
+
+    // Einschätzung: Ampel
+    if (A) c.push(sec(vor ? T('Einschätzung: Kostenrisiko, falls die Kündigung angefochten wird') : T('Einschätzung: Kostenrisiko')));
+    if (A) c.push({ margin: [0, 2, 0, 10], columns: [
+      { width: 'auto', table: { body: [[{ text: [{ text: '●  ', color: A.c }, A.t], bold: true, fontSize: 10.5, color: A.c, fillColor: A.b, margin: [10, 5, 12, 5] }]] }, layout: 'noBorders' },
+      { width: '*', text: (function () { var cp = chanceP(S); return S.null0 ? T('Nach den Angaben ist keine Entschädigung aus der Kündigung zu erwarten.') : (cp.stufe !== undefined ? T('Rechtliche Einstufung des Sachverhalts; geschätztes Verlustrisiko vor Gericht rund {0} %.', Math.round(cp.p * 100)) : ''); })(), style: 'small', color: C.muted, margin: [10, 5, 0, 0] }] });
 
     // 2. Ergebnis
-    c.push(sec(vor ? T('Kostenrisiko, falls die Kündigung angefochten wird') : T('Ergebnis')));
+    if (!A) c.push(sec(T('Ergebnis')));
     if (gt) {
       c.push(row3(kpi(T('Übliche Genugtuung'), chfR(S.lo, S.hi), T('mittlere Hälfte der Urteile')), kpi(T('Am häufigsten'), T('rund {0}', chf5(S.med)), T('in Franken'))));
     } else if (S.null0) {
@@ -451,7 +474,7 @@
         kpi(T('Grund'), S.grund === 'wirt' ? T('Stelle fällt weg') : T('Eskalation dokumentiert'), S.grund === 'wirt' ? T('wirtschaftliche Gründe') : T('persönliche Gründe'))));
       c.push({ text: T('Restrisiko: Missbräuchlich kann eine Kündigung trotzdem sein, wenn der wahre Grund ein anderer ist oder die Art der Kündigung verletzend war. Das muss die gekündigte Person beweisen.'), style: 'body', margin: [0, 6, 0, 0] });
     } else {
-      if (vor && S.art !== '337c' && (S.fac || []).indexOf('schwanger') >= 0) c.push({ margin: [0, 0, 0, 8], table: { widths: ['*'], body: [[{ stack: [{ text: T('Achtung: Diese Kündigung wäre nichtig'), bold: true, color: '#b3261e', fontSize: 10.5 }, { text: T('Nach der Probezeit darf während der Schwangerschaft und bis 16 Wochen nach der Geburt nicht gekündigt werden (Art. 336c Abs. 1 lit. c OR). Eine Kündigung in dieser Zeit hat keine Wirkung: Das Arbeitsverhältnis läuft weiter, samt Lohn. Kündige erst nach Ablauf der Sperrfrist, und nur aus einem Grund ohne Bezug zur Schwangerschaft.'), style: 'small', margin: [0, 3, 0, 0] }, { text: T('Die Beträge unten gelten für eine Kündigung nach der Sperrfrist, falls die Person einen Zusammenhang mit der Schwangerschaft geltend macht.'), style: 'small', italics: true, margin: [0, 3, 0, 0] }], fillColor: '#ffece6', margin: [9, 7, 9, 7] }]] }, layout: 'noBorders' });
+      if (vor && S.art !== '337c' && (S.fac || []).indexOf('schwanger') >= 0) c.push({ margin: [0, 0, 0, 10], table: { widths: ['*'], body: [[{ stack: [{ columns: [{ width: 16, svg: ICO_WARN, fit: [13, 13] }, { width: '*', text: T('Achtung: Diese Kündigung wäre nichtig'), bold: true, color: '#b3261e', fontSize: 10.5 }] }, { text: T('Nach der Probezeit darf während der Schwangerschaft und bis 16 Wochen nach der Geburt nicht gekündigt werden (Art. 336c Abs. 1 lit. c OR). Eine Kündigung in dieser Zeit hat keine Wirkung: Das Arbeitsverhältnis läuft weiter, samt Lohn. Kündige erst nach Ablauf der Sperrfrist, und nur aus einem Grund ohne Bezug zur Schwangerschaft.'), style: 'small', margin: [0, 3, 0, 0] }, { text: T('Die Beträge unten gelten für eine Kündigung nach der Sperrfrist, falls die Person einen Zusammenhang mit der Schwangerschaft geltend macht.'), style: 'small', italics: true, margin: [0, 3, 0, 0] }], fillColor: '#fff3f0', margin: [10, 8, 10, 8] }]] }, layout: 'noBorders' });
       c.push(row3(
         kpi(T('Übliche Entschädigung'), fm(S.lo) + '–' + fm(S.hi) + ' ' + ml(S.hi), m ? chf(S.lo * m) + ' – ' + chf(S.hi * m) : T('mittlere Hälfte der ähnlichsten Urteile')),
         kpi(T('Am häufigsten'), T('rund {0}', fm(S.med) + ' ' + ml(S.med)), m ? '≈ ' + chf(S.med * m) : ''),
@@ -476,7 +499,7 @@
       kpi(T('Am häufigsten'), T('rund {0}', chf5(S.gt.med)), T('in Franken')))] });
 
     // 3. Vergleich
-    if (!gt && vor && V) {
+    if (!gt && vor && V && !(S.art !== '337c' && (S.fac || []).indexOf('schwanger') >= 0)) {
       c.push({ text: (S.art === '337c' ? T('Falls die Kündigung angefochten wird und das Gericht der Person recht gibt, kostet das die Arbeitgeberin insgesamt rund {0}, inklusive Lohn für die Kündigungsfrist, Anwalts- und Gerichtskosten (Annahmen: eigene Anwaltskosten {1}, Parteientschädigung {2}, Gerichtskosten {3}).', chfR(V.verl.lo, V.verl.hi), chf(V.anwalt), chf(V.partei), V.gk ? chf(V.gk) : T('keine')) : T('Falls die Kündigung angefochten wird und das Gericht der Person recht gibt, kostet das die Arbeitgeberin insgesamt rund {0}, inklusive Anwalts- und Gerichtskosten (Annahmen: eigene Anwaltskosten {1}, Parteientschädigung {2}, Gerichtskosten {3}).', chfR(V.verl.lo, V.verl.hi), chf(V.anwalt), chf(V.partei), V.gk ? chf(V.gk) : T('keine'))), style: 'body', margin: [0, 6, 0, 0] });
     }
     if (!gt && !vor && !S.null0) {
@@ -511,7 +534,7 @@
     // 4. Prüfliste / Tipps (vor der Kündigung vor den Urteilen)
     var tp = empf(S, vor);
     function tipBlock() { return [sec(vor ? T('Empfehlung: So senkst du das Risiko') : T('Empfehlung: So gehst du jetzt vor')),
-      { ul: tp.map(function (x) { return { text: [{ text: x.t + ': ', bold: true }, x.d], style: 'body', margin: [0, 0, 0, 3] }; }), markerColor: C.coral, type: 'square' }]; }
+      { ul: tp.map(function (x) { return { text: [{ text: x.t + ': ', bold: true }, x.d], style: 'body', margin: [0, 0, 0, 5] }; }), markerColor: C.lila }]; }
     if (tp.length) c.push.apply(c, tipBlock());
 
     // Begründung und Urteile
@@ -519,7 +542,7 @@
     c.push(sec(T('Begründung und ähnlichste Urteile')));
     var beg = gt
       ? T('Grundlage sind {0} von Hand geprüfte Urteile mit zugesprochener Genugtuung; Urteile zur gleichen Art der Verletzung und neuere Urteile zählen stärker.', S.n)
-      : T('Der Schätzer vergleicht den Fall mit {0} Urteilen mit bezifferter Entschädigung; am stärksten zählen die rund {1} ähnlichsten nach Dienstjahren, Alter, Umständen und Aktualität.', S.n, S.eff) +
+      : T('Der Kündigungscheck vergleicht den Fall mit {0} Urteilen mit bezifferter Entschädigung; am stärksten zählen die rund {1} Urteile mit den passendsten Umständen, neuere stärker als ältere.', S.n, S.eff) +
         (S.dj !== null || S.al !== null ? ' ' + T('Dienstjahre und Alter sind umgerechnet.') : '') + (S.tr ? ' ' + T('Treffsicherheit: {0} % der nachgerechneten Urteile lagen in der Spanne.', S.tr.spanne) : '');
     if (S.mv && S.mv.b) beg += ' ' + T('Mitverschulden: Abzug {0} % (Erfahrungswert).', Math.round(S.mv.a * 100) + '–' + Math.round(S.mv.b * 100));
     c.push({ text: beg, style: 'body', margin: [0, 0, 0, 5] });
@@ -554,14 +577,17 @@
           { text: 'HR Radar · ' + T('Kündigungscheck') + ' · ' + T('Statistische Schätzung, keine Rechtsberatung'), style: 'foot' },
           { text: T('Seite {0} von {1}', cur, tot), style: 'foot', alignment: 'right', width: 80 }] };
       },
-      defaultStyle: { font: 'Roboto', fontSize: 8.7, color: C.ink, lineHeight: 1.18 },
+      defaultStyle: { font: 'Inter', fontSize: 9, color: C.ink, lineHeight: 1.28 },
       styles: {
-        brand: { fontSize: 14, bold: true }, brandsub: { fontSize: 8, color: C.muted }, meta: { fontSize: 7.8, color: C.muted },
-        h1: { fontSize: 16, bold: true }, sub: { fontSize: 9.5, color: C.muted }, h2: { fontSize: 10.8, bold: true, color: C.lila },
-        k: { fontSize: 8, color: C.muted }, v: { fontSize: 8.8 }, body: { fontSize: 8.7 }, small: { fontSize: 7.6, lineHeight: 1.2 },
-        th: { fontSize: 7.8, color: C.muted, bold: true }, td: { fontSize: 8.2 },
-        kpil: { fontSize: 7.5, color: C.muted }, kpiv: { fontSize: 11.5, bold: true, margin: [0, 1, 0, 0] }, kpis: { fontSize: 7.5, color: C.muted },
-        law: { fontSize: 8.4, margin: [0, 0, 0, 2] }, foot: { fontSize: 7.2, color: C.muted }
+        brand: { font: 'Display', fontSize: 12.5, bold: true }, brandsub: { fontSize: 7.6, color: C.muted }, meta: { fontSize: 7.6, color: C.muted },
+        eyebrow: { fontSize: 7.4, bold: true, color: C.lila, characterSpacing: 1.2 },
+        h1: { font: 'Display', fontSize: 21, bold: true, lineHeight: 1.1 }, sub: { fontSize: 10, color: C.muted },
+        h2: { font: 'Display', fontSize: 12.5, bold: false, color: C.ink },
+        colh: { fontSize: 7.2, bold: true, color: C.muted, characterSpacing: 0.6, margin: [0, 0, 0, 2] },
+        k: { fontSize: 8.2, color: C.muted }, v: { fontSize: 8.8 }, body: { fontSize: 9 }, small: { fontSize: 7.8, lineHeight: 1.3 },
+        th: { fontSize: 7.6, color: C.muted, bold: true }, td: { fontSize: 8.3 },
+        kpil: { fontSize: 7.6, color: C.muted }, kpiv: { font: 'Display', fontSize: 13, bold: true, margin: [0, 2, 0, 1] }, kpis: { fontSize: 7.4, color: C.muted },
+        law: { fontSize: 8.4, margin: [0, 0, 0, 2] }, foot: { fontSize: 7, color: C.muted }
       }
     };
   }
@@ -590,7 +616,7 @@
     var nl = schon ? Promise.resolve() : nlAnmelden(mail);
     if (!schon) { try { localStorage.setItem('hrr_nl', '1'); } catch (e) { } }
     ladePdfmake().then(function () {
-      return new Promise(function (ok) { window.pdfMake.createPdf(baueDoc(S, V, M)).download(dateiname(M), ok); setTimeout(ok, 3000); });
+      return new Promise(function (ok) { window.pdfMake.createPdf(baueDoc(S, V, M), null, PDF_FONTS).download(dateiname(M), ok); setTimeout(ok, 3000); });
     }).then(function () {
       setStatus(schon ? T('Fertig: Das PDF wurde heruntergeladen.') : T('Fertig: Das PDF wurde heruntergeladen. Bitte bestätige noch deine Newsletter-Anmeldung im E-Mail, das du gleich erhältst.'), true);
       if (window.goatcounter && window.goatcounter.count) { try { window.goatcounter.count({ path: 'schaetzer-pdf', title: 'PDF-Bericht', event: true }); } catch (e) { } }
