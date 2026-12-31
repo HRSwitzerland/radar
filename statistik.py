@@ -624,7 +624,7 @@ n0:'Wie oft gab es gar nichts?',n1:'In rund',n336:'% der ausgewerteten Urteile z
 t1:'Treffsicherheit:',t2:'Rechnet man den Schätzer für jedes Urteil ohne dieses Urteil nach, lag der tatsächliche Betrag in',t3:'% der Fälle in der Spanne; der wahrscheinlichste Wert lag im Mittel',t4:'Monatslöhne daneben.',
 gk:{mobbing:'Mobbing oder sexuelle Belästigung',ruf:'Rufschädigung oder ungerechtfertigter Verdacht',diskrim:'Diskriminierung, z.B. wegen Schwangerschaft',andere:'Verletzende Kündigung oder andere Verletzung der Fürsorgepflicht'},
 ph1:'Zusätzliche Genugtuung:',ph2:'Nur bei einer schweren Verletzung der Persönlichkeit, die über die Kündigung hinausgeht. In den ausgewerteten Urteilen meist',ph3:'Wähle oben «Persönlichkeitsverletzung oder Mobbing», um sie für deinen Fall zu schätzen.',
-k1:'Keine besonderen Gründe:',k2:'Eine ordentliche Kündigung braucht in der Schweiz keinen besonderen Grund. Die Spanne oben zeigt, was Gerichte zusprachen, wenn sie eine Kündigung doch als missbräuchlich beurteilten, etwa wegen des wahren Grundes oder der Art der Kündigung.',al1:'Ältere Mitarbeitende:',al2:'Bei Personen ab 55 sprachen die Gerichte im Mittel',al3:'Monatslöhne zu (mittlere Hälfte',al4:'über alle Altersgruppen',al6:'Fehlt die Anhörung oder die Suche nach milderen Lösungen, ist das Risiko einer missbräuchlichen Kündigung deutlich erhöht.',al5:'Für ältere Mitarbeitende mit langer Dienstzeit gilt eine erhöhte Fürsorgepflicht: vor der Kündigung anhören und mildere Lösungen prüfen. Das Alter allein macht eine Kündigung aber nicht missbräuchlich, massgebend sind alle Umstände.',
+z1:'Keine Entschädigung zu erwarten: Nach deinen Angaben ist die Kündigung nicht missbräuchlich.',zw1:'Wirtschaftliche Gründe, die Stelle fällt weg:',zw2:'Eine Kündigung aus wirtschaftlichen Gründen ist zulässig, wenn die Stelle tatsächlich wegfällt. Halte die Gründe fest, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und besetze die Stelle nicht kurz darauf neu.',zp1:'Persönliche Gründe, Eskalation dokumentiert:',zp2:'Wurden die Mängel besprochen, schriftlich verwarnt und eine Frist zur Verbesserung gesetzt, ist die Kündigung in aller Regel nicht missbräuchlich.',zr:'Restrisiko: Missbräuchlich kann eine Kündigung trotzdem sein, wenn der wahre Grund ein anderer ist oder die Art der Kündigung verletzend war. Das muss die gekündigte Person beweisen.',zu:'Ist die Kündigung nicht missbräuchlich, spricht das Gericht keine Entschädigung zu. Vergleichbare Urteile mit Entschädigung zeigt der Schätzer, wenn die Stelle neu besetzt wird, die Eskalation nicht dokumentiert ist oder heikle Umstände vorliegen.',kw1:'Stelle wird neu besetzt:',kw2:'Wird die Stelle nach einer Kündigung aus wirtschaftlichen Gründen neu besetzt, wirkt der Grund vorgeschoben. Dann prüft das Gericht, ob der wahre Grund missbräuchlich war. Die Spanne zeigt, was Gerichte in solchen Fällen zusprachen.',kp1:'Eskalation nicht dokumentiert:',kp2:'Ohne Gespräche, schriftliche Verwarnung und Frist zur Verbesserung lässt sich der Grund schlecht belegen. Dann steigt das Risiko, dass ein Gericht einen anderen, missbräuchlichen Grund annimmt. Die Spanne zeigt, was Gerichte in solchen Fällen zusprachen.',kf1:'Der Grund ist sauber, aber:',kf2:'Die angekreuzten Umstände oder das Alter mit langer Dienstzeit bergen ein Risiko. Die Spanne zeigt, was Gerichte in vergleichbaren Fällen zusprachen.',k1:'Keine besonderen Gründe:',k2:'Eine ordentliche Kündigung braucht in der Schweiz keinen besonderen Grund. Die Spanne oben zeigt, was Gerichte zusprachen, wenn sie eine Kündigung doch als missbräuchlich beurteilten, etwa wegen des wahren Grundes oder der Art der Kündigung.',al1:'Ältere Mitarbeitende:',al2:'Bei Personen ab 55 sprachen die Gerichte im Mittel',al3:'Monatslöhne zu (mittlere Hälfte',al4:'über alle Altersgruppen',al6:'Fehlt die Anhörung oder die Suche nach milderen Lösungen, ist das Risiko einer missbräuchlichen Kündigung deutlich erhöht.',al5:'Für ältere Mitarbeitende mit langer Dienstzeit gilt eine erhöhte Fürsorgepflicht: vor der Kündigung anhören und mildere Lösungen prüfen. Das Alter allein macht eine Kündigung aber nicht missbräuchlich, massgebend sind alle Umstände.',
 ab1:'Abgangsentschädigung prüfen:',ab2:'Endet das Arbeitsverhältnis ab 50 Jahren und nach 20 oder mehr Dienstjahren, schuldet der Arbeitgeber eine Abgangsentschädigung, auch wenn die Kündigung nicht missbräuchlich ist (Art. 339b OR). Vertraglich kann sie festgelegt werden, aber nicht unter 2 Monatslöhnen; sonst setzt sie das Gericht fest, höchstens auf 8 Monatslöhne (Art. 339c OR). Leistungen der Pensionskasse, die der Arbeitgeber finanziert hat, dürfen abgezogen werden (Art. 339d OR). Deshalb fällt sie in der Praxis oft ganz oder teilweise weg.',ab3:'Bei deinem Lohn entsprechen 2 bis 8 Monatslöhne',
 
 fk:{rache:'Rachekündigung',krankheit:'Krankheit',schwanger:'Schwangerschaft',gewerkschaft:'Gewerkschaft',persoenlichkeit:'Persönlichkeitsverletzung',verdacht:'Verdacht',anhoerung:'ohne Anhörung',mitverschulden:'Mitverschulden'},
@@ -668,6 +668,15 @@ if(art==='gt'){runGt(mvb());nachLauf(ev);return;}
 var dj=num('es-dj'),al=num('es-alter'),lohn=num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
 var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
 var mv=mvb();
+var gEl=chk('es-grund'),g=keine&&gEl?gEl.value:'',nbEl=chk('es-neu'),dkEl=chk('es-doku'),nb=nbEl?nbEl.value:'',dk=dkEl?dkEl.value:'';
+var sauber=keine&&((g==='wirt'&&nb==='nein')||(g==='pers'&&dk==='ja')),risk=fac.length>0||(al!==null&&dj!==null&&al>=55&&dj>=10);
+if(sauber&&!risk){
+ var h0='<div class="es-result"><p class="es-big">0 <span>'+L.ml+'</span></p><p class="es-med">'+L.z1+'</p>'+aktionen()+'</div>';
+ var he0='<p class="es-risk"><b>'+(g==='wirt'?L.zw1:L.zp1)+'</b> '+(g==='wirt'?L.zw2:L.zp2)+'</p><p class="es-basis">'+L.zr+'</p>';
+ var ex0='';if(al!==null&&dj!==null&&al>=50&&dj>=20)ex0='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?' '+L.ab3+' '+chf(2*lohn*fak13)+' – '+chf(8*lohn*fak13)+'.':'')+'</p>';
+ if(ex0)he0+='<div class="es-extra">'+ex0+'</div>';
+ window.ES_LAST={art:'336a',keine:true,grund:g,nb:nb,dk:dk,null0:true,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:0,lo:0,hi:0,au:null,tr:null,n:0,eff:0,ex:ex0,top:[]};
+ zeigen(h0,he0,'<p class="es-basis">'+L.zu+'</p>');nachLauf(ev);return;}
 var pool=D.filter(function(c){return c.a===art||(art==='glg'&&c.a==='336a');});
 var Y=window.US_JAHR||new Date().getFullYear();
 var KEY=['rache','schwanger','gewerkschaft','verdacht'];
@@ -699,7 +708,7 @@ var AU=(window.US_AUS||{})[art],TR=(window.US_TREF||{})[art==='glg'?'336a':art];
 if(AU&&(art==='336a'||art==='337c'))h+='<div class="es-nb"><span class="es-nb-l">'+L.nbx+'</span><span class="es-nb-bar" aria-hidden="true"><span style="width:'+AU.nichts+'%"></span></span><span class="es-nb-k"><span><i class="k0"></i>'+L.nb0+': '+AU.nichts+' %</span><span><i class="k1"></i>'+L.nb1+': '+(100-AU.nichts)+' %</span></span></div>';
 h+=aktionen()+'</div>';
 var he='';
-if(keine)he+='<p class="es-risk"><b>'+L.k1+'</b> '+L.k2+'</p>';
+if(keine){var kk=sauber?['kf1','kf2']:(g==='wirt'&&nb==='ja'?['kw1','kw2']:(g==='pers'&&dk==='nein'?['kp1','kp2']:['k1','k2']));he+='<p class="es-risk"><b>'+L[kk[0]]+'</b> '+L[kk[1]]+'</p>';}
 if(AU&&(art==='336a'||art==='337c')){var evm=r2(med*(1-AU.nichts/100));he+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
 var he2='<details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+(EN?String(TR.abw):String(TR.abw).replace('.',','))+' '+L.t4:'')+'</p></details>'+mvtxt(mv);
 var hu='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
@@ -714,7 +723,7 @@ if(fac.indexOf('persoenlichkeit')>=0&&GS.n_pos)ex+='<p><b>'+L.ph1+'</b> '+L.ph2+
 if(al!==null&&al>=55&&AS.n&&art!=='337c')ex+='<p><b>'+L.al1+'</b> '+L.al2+' '+fm(AS.med)+' '+L.al3+' '+fm(AS.lo)+'–'+fm(AS.hi)+', '+L.al4+' '+fm(AS.med_alle)+'). '+L.al5+(fac.indexOf('anhoerung')>=0&&dj!==null&&dj>=10?' <b>'+L.al6+'</b>':'')+'</p>';
 if(al!==null&&dj!==null&&al>=50&&dj>=20)ex+='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?' '+L.ab3+' '+chf(2*lohn*fak13)+' – '+chf(8*lohn*fak13)+'.':'')+'</p>';
 if(ex)he+='<div class="es-extra">'+ex+'</div>';
-window.ES_LAST={art:art,keine:keine,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
+window.ES_LAST={art:art,keine:keine,grund:g,nb:nb,dk:dk,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
  top:pool.slice(0,6).map(function(c){return {a:c.a,m:c.m,v:c._v,d:c.d,al:c.al,f:c.f,r:c.r,g:c.g,y:c.y,u:c.u,b:c.b,z:c.z};})};
 zeigen(h,he+he2,hu);nachLauf(ev);}
 function skala(pl,ph,pd,t0,t1,mlab,tk){pl=Math.max(0,Math.min(100,pl));ph=Math.max(pl,Math.min(100,ph));pd=Math.max(0,Math.min(100,pd));
@@ -745,10 +754,11 @@ function zustand(){var p=new URLSearchParams(),a=chk('art');p.set('art',a?a.valu
  var fa=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;}).join('.');if(fa)p.set('f',fa);
  var mv=chk('mv');if(mv&&mv.value!=='0')p.set('mv',mv.value);
  var k=chk('gtk');if(a&&a.value==='gt'&&k)p.set('k',k.value);
+ if(a&&a.value==='keine'){var g=chk('es-grund'),n=chk('es-neu'),d=chk('es-doku');if(g)p.set('g',g.value);if(g&&g.value==='wirt'&&n)p.set('nb',n.value);if(g&&g.value==='pers'&&d)p.set('dk',d.value);}
  return p.toString();}
 function hashSchreiben(){if(!touched)return;try{history.replaceState(null,'',location.pathname+location.search+'#'+zustand());}catch(e){}}
 function hashLesen(){var h=location.hash.slice(1);if(h.indexOf('art=')<0)return false;var p=new URLSearchParams(h);
- setR('art',p.get('art'));setR('es-modus',p.get('m')||'vor');setR('mv',p.get('mv')||'0');setR('gtk',p.get('k'));
+ setR('art',p.get('art'));setR('es-modus',p.get('m')||'vor');setR('mv',p.get('mv')||'0');setR('gtk',p.get('k'));setR('es-grund',p.get('g'));setR('es-neu',p.get('nb'));setR('es-doku',p.get('dk'));
  [['es-dj','dj'],['es-alter','al'],['es-lohn','l']].forEach(function(x){var el=document.getElementById(x[0]);if(el&&p.get(x[1])!==null)el.value=p.get(x[1]);});
  var x13=document.getElementById('es-13');if(x13)x13.checked=p.get('x13')==='1';
  var fa=(p.get('f')||'').split('.');[].forEach.call(f.querySelectorAll('input[name=fak]'),function(x){x.checked=fa.indexOf(x.value)>=0;});
@@ -771,19 +781,23 @@ document.addEventListener('click',function(e){var q=e.target.closest('.es-q');if
  var o=q.getAttribute('aria-expanded')==='true';q.setAttribute('aria-expanded',o?'false':'true');h.hidden=o;});
 /* Assistent: Schritte 1 Person, 2 Sachverhalt, 3 Ergebnis, 4 Bericht */
 var APP=document.getElementById('es-app'),ST=[].slice.call(document.querySelectorAll('.es-st')),PR=document.getElementById('es-prog'),cur=1,maxs=1;
-function geh(n,still){n=Math.max(1,Math.min(ST.length,n));if(n>=3){run();maxs=Math.max(maxs,3);}cur=n;maxs=Math.max(maxs,n);
+function geh(n,still){n=Math.max(1,Math.min(ST.length,n));var kgf=false;if(n>=3&&!kgOk()){n=2;kgf=!still;}if(n>=3){run();maxs=Math.max(maxs,3);}cur=n;maxs=Math.max(maxs,n);
  ST.forEach(function(s){s.hidden=+s.dataset.s!==n;});
  if(PR)[].forEach.call(PR.querySelectorAll('button'),function(b){var i=+b.dataset.go;b.disabled=i>maxs;b.classList.toggle('es-done',i<n);if(i===n)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});
  if(APP)APP.dataset.s=n;
  if(!still){var top=APP?APP.getBoundingClientRect().top:0;if(top<0||top>window.innerHeight*0.4)(APP||f).scrollIntoView({behavior:'smooth',block:'start'});
   var h=ST[n-1]&&ST[n-1].querySelector('h2');if(h)try{h.focus({preventScroll:true});}catch(e){}}
+ if(kgf&&KGE){KGE.hidden=false;setTimeout(function(){KG.scrollIntoView({behavior:'smooth',block:'center'});},60);}
  if(window.goatcounter&&window.goatcounter.count&&!still){try{window.goatcounter.count({path:'schaetzer-schritt-'+n,title:'Schätzer Schritt '+n,event:true});}catch(e){}}}
 window.esGeh=geh;
 document.addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(!b||!APP||!APP.contains(b)||b.disabled)return;e.preventDefault();geh(+b.dataset.go);});
 f.addEventListener('submit',function(ev){ev.preventDefault();touched=true;geh(cur<2?2:3);});
 /* Hinweis bei älteren Personen mit langer Dienstzeit */
 var AH=document.getElementById('es-alt'),AHF=document.getElementById('es-alt-f'),AHA=document.getElementById('es-alt-ab'),AHC=document.getElementById('es-alt-anh'),FAN=f.querySelector('input[name=fak][value=anhoerung]');
-function altHinweis(){if(!AH)return;var a=chk('art'),art=a?a.value:'336a',al=num('es-alter'),dj=num('es-dj');
+var KG=document.getElementById('es-kg'),KGW=document.getElementById('es-kg-w'),KGP=document.getElementById('es-kg-p'),KGE=document.getElementById('es-kg-err');
+function kgOk(){var a=chk('art');if(!a||a.value!=='keine')return true;var g=chk('es-grund');if(!g)return false;return g.value==='wirt'?!!chk('es-neu'):!!chk('es-doku');}
+function kgZeigen(){if(!KG)return;var a=chk('art'),k=a&&a.value==='keine',g=chk('es-grund');KG.hidden=!k;KGW.hidden=!(k&&g&&g.value==='wirt');KGP.hidden=!(k&&g&&g.value==='pers');if(KGE&&kgOk())KGE.hidden=true;}
+function altHinweis(){kgZeigen();if(!AH)return;var a=chk('art'),art=a?a.value:'336a',al=num('es-alter'),dj=num('es-dj');
  var x=art!=='gt'&&art!=='337c'&&al!==null&&dj!==null&&al>=55&&dj>=10,y=art!=='gt'&&al!==null&&dj!==null&&al>=50&&dj>=20;
  AHF.hidden=!x;AHA.hidden=!y;AH.hidden=!(x||y);}
 if(AHC&&FAN){AHC.addEventListener('change',function(){FAN.checked=AHC.checked;});FAN.addEventListener('change',function(){AHC.checked=FAN.checked;});}
@@ -1021,11 +1035,26 @@ def build_rechner(B_, R, K):
 {modus_html}
 <fieldset class="es-arts"><legend>Was steht im Raum? {qb("es-art-hint")}</legend><small class="es-hint" id="es-art-hint" hidden>Welchen Vorwurf könnte die betroffene Person gegen die Arbeitgeberin erheben?</small>
 <div class="es-cards">
-<label class="es-card es-card-w"><input type="radio" name="art" value="keine" checked>{art_ico('keine')}<span><b>Keine besonderen Gründe</b><small>ordentliche Kündigung ohne besonderen Vorwurf: Risiko, falls die Person sie trotzdem als missbräuchlich anficht</small></span></label>
+<label class="es-card es-card-w"><input type="radio" name="art" value="keine" checked>{art_ico('keine')}<span><b>Keine besonderen Gründe</b><small>ordentliche Kündigung aus wirtschaftlichen oder persönlichen Gründen, ohne besonderen Vorwurf</small></span></label>
 <label class="es-card"><input type="radio" name="art" value="336a">{art_ico('336a')}<span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>
 <label class="es-card"><input type="radio" name="art" value="337c">{art_ico('337c')}<span><b>Ungerechtfertigte fristlose Kündigung</b><small>ohne wichtigen Grund (Art. 337c OR)</small></span></label>
 <label class="es-card"><input type="radio" name="art" value="glg">{art_ico('glg')}<span><b>Diskriminierende Kündigung</b><small>wegen des Geschlechts, z.B. Schwangerschaft (Art. 5 GlG)</small></span></label>
 <label class="es-card"><input type="radio" name="art" value="gt">{art_ico('gt')}<span><b>Persönlichkeitsverletzung oder Mobbing</b><small>Genugtuung in Franken (Art. 328 und 49 OR), auch zusätzlich zur Kündigung</small></span></label>
+</div>
+<div id="es-kg" class="es-kg" hidden>
+<fieldset><legend>Welcher Grund liegt der Kündigung zugrunde?</legend><div class="es-segs">
+<label class="es-seg"><input type="radio" name="es-grund" value="wirt"> <span>Wirtschaftliche Gründe</span></label>
+<label class="es-seg"><input type="radio" name="es-grund" value="pers"> <span>Persönliche Gründe (Leistung, Verhalten)</span></label>
+</div></fieldset>
+<fieldset id="es-kg-w" hidden><legend>Wird die Stelle neu besetzt?</legend><div class="es-segs">
+<label class="es-seg"><input type="radio" name="es-neu" value="nein"> <span>Nein, die Stelle fällt weg</span></label>
+<label class="es-seg"><input type="radio" name="es-neu" value="ja"> <span>Ja, oder es ist geplant</span></label>
+</div></fieldset>
+<fieldset id="es-kg-p" hidden><legend>Wurde der Eskalationsprozess eingehalten und dokumentiert?</legend><small class="es-hint es-hint-top">Mängel besprochen, schriftlich verwarnt und eine Frist zur Verbesserung gesetzt</small><div class="es-segs">
+<label class="es-seg"><input type="radio" name="es-doku" value="ja"> <span>Ja, sauber dokumentiert</span></label>
+<label class="es-seg"><input type="radio" name="es-doku" value="nein"> <span>Nein oder nur teilweise</span></label>
+</div></fieldset>
+<p class="es-kg-err" id="es-kg-err" role="alert" hidden>Bitte beantworte noch die Fragen zum Grund der Kündigung.</p>
 </div>
 {es_infos()}
 </fieldset>

@@ -316,7 +316,11 @@ def translate_html(content):
         elif p.startswith("<style"):
             out.append(p)
         elif p.startswith("<"):
-            out.append(_ATTR.sub(_tr_attr, p))
+            if p.startswith("<input") and re.search(r'type="(radio|checkbox|hidden)"', p):
+                # Werte von Auswahlfeldern sind Codes (z.B. «keine», «nach»), die das Skript liest: nie übersetzen
+                out.append(_ATTR.sub(lambda m: m.group(0) if m.group(1) == "value" else _tr_attr(m), p))
+            else:
+                out.append(_ATTR.sub(_tr_attr, p))
         else:
             raw = _h.unescape(p)
             if re.search(r"[A-Za-zÄÖÜäöü]{2}", raw):

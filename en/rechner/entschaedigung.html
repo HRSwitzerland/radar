@@ -36,7 +36,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=f0e0d402">
+<link rel="stylesheet" href="../../assets/style.css?v=fd7639b9">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -88,11 +88,26 @@
 </div><small class="es-hint" id="es-modus-hint" hidden>Before a dismissal, the estimator shows the cost risk and what you should check first; afterwards, whether a settlement is worth it.</small></fieldset>
 <fieldset class="es-arts"><legend>What is at stake? <button type="button" class="es-q" aria-expanded="false" aria-controls="es-art-hint" aria-label="Explanation" title="Explanation">?</button></legend><small class="es-hint" id="es-art-hint" hidden>What claim could the person concerned bring against the employer?</small>
 <div class="es-cards">
-<label class="es-card es-card-w"><input type="radio" name="art" value="none" checked><span class="es-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.7L16 9.8"/></svg></span><span><b>No specific reasons</b><small>ordinary dismissal without a specific allegation: risk that the person still challenges it as unfair</small></span></label>
+<label class="es-card es-card-w"><input type="radio" name="art" value="keine" checked><span class="es-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.7L16 9.8"/></svg></span><span><b>No specific reasons</b><small>ordinary dismissal for economic or personal reasons, without a specific allegation</small></span></label>
 <label class="es-card"><input type="radio" name="art" value="336a"><span class="es-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg></span><span><b>Abusive dismissal</b><small>ordinary dismissal for a prohibited reason (Art. 336 CO)</small></span></label>
 <label class="es-card"><input type="radio" name="art" value="337c"><span class="es-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span><b>Unjustified summary dismissal</b><small>without good cause (Art. 337c CO)</small></span></label>
 <label class="es-card"><input type="radio" name="art" value="glg"><span class="es-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 10h8M8 14h8"/></svg></span><span><b>Discriminatory dismissal</b><small>on grounds of sex, e.g. pregnancy (Art. 5 GEA)</small></span></label>
 <label class="es-card"><input type="radio" name="art" value="gt"><span class="es-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 8l4 4M21 8l-4 4"/></svg></span><span><b>Violation of personality rights or bullying</b><small>Compensation for non-material damage in francs (Art. 328 and 49 CO), also in addition to the dismissal</small></span></label>
+</div>
+<div id="es-kg" class="es-kg" hidden>
+<fieldset><legend>What is the reason for the dismissal?</legend><div class="es-segs">
+<label class="es-seg"><input type="radio" name="es-grund" value="wirt"> <span>Economic reasons</span></label>
+<label class="es-seg"><input type="radio" name="es-grund" value="pers"> <span>Personal reasons (performance, conduct)</span></label>
+</div></fieldset>
+<fieldset id="es-kg-w" hidden><legend>Will the position be refilled?</legend><div class="es-segs">
+<label class="es-seg"><input type="radio" name="es-neu" value="nein"> <span>No, the position is eliminated</span></label>
+<label class="es-seg"><input type="radio" name="es-neu" value="ja"> <span>Yes, or it is planned</span></label>
+</div></fieldset>
+<fieldset id="es-kg-p" hidden><legend>Was the escalation process followed and documented?</legend><small class="es-hint es-hint-top">Shortcomings discussed, written warning given and a deadline set for improvement</small><div class="es-segs">
+<label class="es-seg"><input type="radio" name="es-doku" value="ja"> <span>Yes, properly documented</span></label>
+<label class="es-seg"><input type="radio" name="es-doku" value="nein"> <span>No or only partly</span></label>
+</div></fieldset>
+<p class="es-kg-err" id="es-kg-err" role="alert" hidden>Please answer the questions about the reason for the dismissal.</p>
 </div>
 <details class="es-info"><summary>When does this apply?</summary><div class="es-inf" data-a="keine"><ul><li>Switzerland has freedom of termination: an ordinary dismissal does not need a specific reason, for example a reorganisation, poor performance or simply because the working relationship does not fit.</li><li>There is only a risk if the person claims that the real reason was prohibited or that the manner of dismissal was unfair, for example without a hearing after many years of service.</li></ul><p>The estimate shows what courts awarded in such cases when they did find the dismissal unfair. Usually they do not.</p></div><div class="es-inf" data-a="336a"><ul><li>Retaliatory dismissal: the person asserted legitimate claims, such as pay, overtime or a complaint about bullying, and is dismissed for that reason.</li><li>Because of a personal characteristic unrelated to the job, such as age, origin, religion, sexual orientation or an illness that does not affect the work.</li><li>Because the person exercises a constitutional right, performs military or civilian service, belongs to a union or is an elected employee representative.</li><li>To defeat entitlements, for example shortly before a loyalty bonus or a severance payment, or in a mass redundancy without consultation.</li><li>Because of the manner: for example a long-serving older employee dismissed without a hearing and without looking for milder solutions.</li></ul><p>The dismissal remains valid. The person must object in writing by the end of the notice period and can then claim compensation of up to 6 months' salary (Art. 336 to 336b CO).</p></div><div class="es-inf" data-a="337c"><ul><li>Summary dismissal is only allowed if continuing until the end of the notice period cannot reasonably be expected: for serious misconduct such as theft, violence or a serious insult, otherwise only after a warning.</li><li>It is typically unjustified if the allegation is not proven, the misconduct was too minor, there was no prior warning, or the employer waited more than a few working days.</li><li>Illness or any other inability to work through no fault of the employee is never valid cause.</li></ul><p>Consequence: pay until the end of the ordinary notice period plus compensation of up to 6 months' salary (Art. 337 and 337c CO).</p></div><div class="es-inf" data-a="glg"><ul><li>Dismissal because of sex, marital status, family situation or pregnancy, for example after announcing a pregnancy, after maternity leave or because of a wish to work part-time for childcare.</li><li>Dismissal in response to a complaint about discrimination or sexual harassment: special protection against dismissal also applies (Art. 10 GEA).</li></ul><p>The person only has to show that discrimination is likely; the employer must then prove that the dismissal had other reasons. Compensation of up to 6 months' salary (Art. 3, 5 and 6 GEA).</p></div><div class="es-inf" data-a="gt"><ul><li>Bullying: systematic harassment, hostility or exclusion over a longer period that the employer does not stop.</li><li>Sexual harassment at work or damage to reputation, such as an unproven theft accusation in front of the team or public humiliation.</li></ul><p>Moral damages are only awarded for a serious violation of personality rights, usually a few thousand francs, possibly on top of compensation for the dismissal (Art. 328 and 49 CO).</p></div></details>
 </fieldset>
@@ -210,7 +225,7 @@ n0:'How often was nothing awarded?',n1:'In around',n336:'% of the judgments anal
 t1:'Accuracy:',t2:'If the estimator is recalculated for each judgment without that judgment, the actual amount was within the range in',t3:'% of cases; the most likely value was off by an average of',t4:'months\' pay.',
 gk:{mobbing:'Bullying or sexual harassment',ruf:'Damage to reputation or unfounded suspicion',diskrim:'Discrimination, e.g. because of pregnancy',andere:'Hurtful dismissal or other breach of the duty of care'},
 ph1:'Additional compensation:',ph2:'Only for a serious violation of personality rights that goes beyond the dismissal. In the judgments analysed, usually',ph3:'Choose «Violation of personality rights or bullying» above to estimate it for your case.',
-k1:'No specific reasons:',k2:'In Switzerland, an ordinary dismissal does not need a specific reason. The range above shows what courts awarded when they did find a dismissal unfair, for example because of the real reason or the manner of dismissal.',al1:'Older employees:',al2:'For people aged 55 and over, courts awarded a median of',al3:'months\' pay (middle half',al4:'across all age groups',al6:'Without a hearing or a search for less drastic solutions, the risk of an unfair dismissal is significantly higher.',al5:'Older employees with long service are owed a heightened duty of care: hear them before the dismissal and consider milder solutions. Age alone does not make a dismissal abusive, however; all the circumstances are decisive.',
+z1:'No compensation to be expected: based on your input, the dismissal is not unfair.',zw1:'Economic reasons, the position is eliminated:',zw2:'A dismissal for economic reasons is permissible if the position really is eliminated. Record the reasons, such as a reorganisation, falling revenue or a new allocation of tasks, and do not refill the position shortly afterwards.',zp1:'Personal reasons, escalation documented:',zp2:'If the shortcomings were discussed, a written warning given and a deadline set for improvement, the dismissal is as a rule not unfair.',zr:'Residual risk: a dismissal can still be unfair if the real reason is different or the manner of dismissal was hurtful. The dismissed person must prove this.',zu:'If the dismissal is not unfair, the court awards no compensation. The estimator shows comparable judgments with compensation if the position is refilled, the escalation is not documented or there are sensitive circumstances.',kw1:'The position is being refilled:',kw2:'If the position is refilled after a dismissal for economic reasons, the reason looks like a pretext. The court then examines whether the real reason was unfair. The range shows what courts awarded in such cases.',kp1:'Escalation not documented:',kp2:'Without meetings, a written warning and a deadline for improvement, the reason is hard to prove. This increases the risk that a court will assume another, unfair reason. The range shows what courts awarded in such cases.',kf1:'The reason is sound, but:',kf2:'The circumstances ticked or the age combined with long service carry a risk. The range shows what courts awarded in comparable cases.',k1:'No specific reasons:',k2:'In Switzerland, an ordinary dismissal does not need a specific reason. The range above shows what courts awarded when they did find a dismissal unfair, for example because of the real reason or the manner of dismissal.',al1:'Older employees:',al2:'For people aged 55 and over, courts awarded a median of',al3:'months\' pay (middle half',al4:'across all age groups',al6:'Without a hearing or a search for less drastic solutions, the risk of an unfair dismissal is significantly higher.',al5:'Older employees with long service are owed a heightened duty of care: hear them before the dismissal and consider milder solutions. Age alone does not make a dismissal abusive, however; all the circumstances are decisive.',
 ab1:'Check severance pay:',ab2:'If employment ends at age 50 or over and after 20 or more years of service, the employer owes severance pay, even if the dismissal is not abusive (Art. 339b CO). It can be set by contract, but not below 2 months\' pay; otherwise the court sets it, at most 8 months\' pay (Art. 339c CO). Pension fund benefits financed by the employer may be deducted (Art. 339d CO). This is why in practice it often falls away in whole or in part.',ab3:'With your pay, 2 to 8 months\' pay corresponds to',
 
 fk:{rache:'Retaliation',krankheit:'Illness',schwanger:'Pregnancy',gewerkschaft:'Trade union',persoenlichkeit:'Violation of personality',verdacht:'Suspicion',anhoerung:'without hearing',mitverschulden:'Contributory fault'},
@@ -254,6 +269,15 @@ if(art==='gt'){runGt(mvb());nachLauf(ev);return;}
 var dj=num('es-dj'),al=num('es-alter'),lohn=num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
 var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
 var mv=mvb();
+var gEl=chk('es-grund'),g=keine&&gEl?gEl.value:'',nbEl=chk('es-neu'),dkEl=chk('es-doku'),nb=nbEl?nbEl.value:'',dk=dkEl?dkEl.value:'';
+var sauber=keine&&((g==='wirt'&&nb==='nein')||(g==='pers'&&dk==='ja')),risk=fac.length>0||(al!==null&&dj!==null&&al>=55&&dj>=10);
+if(sauber&&!risk){
+ var h0='<div class="es-result"><p class="es-big">0 <span>'+L.ml+'</span></p><p class="es-med">'+L.z1+'</p>'+aktionen()+'</div>';
+ var he0='<p class="es-risk"><b>'+(g==='wirt'?L.zw1:L.zp1)+'</b> '+(g==='wirt'?L.zw2:L.zp2)+'</p><p class="es-basis">'+L.zr+'</p>';
+ var ex0='';if(al!==null&&dj!==null&&al>=50&&dj>=20)ex0='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?' '+L.ab3+' '+chf(2*lohn*fak13)+' – '+chf(8*lohn*fak13)+'.':'')+'</p>';
+ if(ex0)he0+='<div class="es-extra">'+ex0+'</div>';
+ window.ES_LAST={art:'336a',keine:true,grund:g,nb:nb,dk:dk,null0:true,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:0,lo:0,hi:0,au:null,tr:null,n:0,eff:0,ex:ex0,top:[]};
+ zeigen(h0,he0,'<p class="es-basis">'+L.zu+'</p>');nachLauf(ev);return;}
 var pool=D.filter(function(c){return c.a===art||(art==='glg'&&c.a==='336a');});
 var Y=window.US_JAHR||new Date().getFullYear();
 var KEY=['rache','schwanger','gewerkschaft','verdacht'];
@@ -285,7 +309,7 @@ var AU=(window.US_AUS||{})[art],TR=(window.US_TREF||{})[art==='glg'?'336a':art];
 if(AU&&(art==='336a'||art==='337c'))h+='<div class="es-nb"><span class="es-nb-l">'+L.nbx+'</span><span class="es-nb-bar" aria-hidden="true"><span style="width:'+AU.nichts+'%"></span></span><span class="es-nb-k"><span><i class="k0"></i>'+L.nb0+': '+AU.nichts+' %</span><span><i class="k1"></i>'+L.nb1+': '+(100-AU.nichts)+' %</span></span></div>';
 h+=aktionen()+'</div>';
 var he='';
-if(keine)he+='<p class="es-risk"><b>'+L.k1+'</b> '+L.k2+'</p>';
+if(keine){var kk=sauber?['kf1','kf2']:(g==='wirt'&&nb==='ja'?['kw1','kw2']:(g==='pers'&&dk==='nein'?['kp1','kp2']:['k1','k2']));he+='<p class="es-risk"><b>'+L[kk[0]]+'</b> '+L[kk[1]]+'</p>';}
 if(AU&&(art==='336a'||art==='337c')){var evm=r2(med*(1-AU.nichts/100));he+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
 var he2='<details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+(EN?String(TR.abw):String(TR.abw).replace('.',','))+' '+L.t4:'')+'</p></details>'+mvtxt(mv);
 var hu='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
@@ -300,7 +324,7 @@ if(fac.indexOf('persoenlichkeit')>=0&&GS.n_pos)ex+='<p><b>'+L.ph1+'</b> '+L.ph2+
 if(al!==null&&al>=55&&AS.n&&art!=='337c')ex+='<p><b>'+L.al1+'</b> '+L.al2+' '+fm(AS.med)+' '+L.al3+' '+fm(AS.lo)+'–'+fm(AS.hi)+', '+L.al4+' '+fm(AS.med_alle)+'). '+L.al5+(fac.indexOf('anhoerung')>=0&&dj!==null&&dj>=10?' <b>'+L.al6+'</b>':'')+'</p>';
 if(al!==null&&dj!==null&&al>=50&&dj>=20)ex+='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?' '+L.ab3+' '+chf(2*lohn*fak13)+' – '+chf(8*lohn*fak13)+'.':'')+'</p>';
 if(ex)he+='<div class="es-extra">'+ex+'</div>';
-window.ES_LAST={art:art,keine:keine,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
+window.ES_LAST={art:art,keine:keine,grund:g,nb:nb,dk:dk,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
  top:pool.slice(0,6).map(function(c){return {a:c.a,m:c.m,v:c._v,d:c.d,al:c.al,f:c.f,r:c.r,g:c.g,y:c.y,u:c.u,b:c.b,z:c.z};})};
 zeigen(h,he+he2,hu);nachLauf(ev);}
 function skala(pl,ph,pd,t0,t1,mlab,tk){pl=Math.max(0,Math.min(100,pl));ph=Math.max(pl,Math.min(100,ph));pd=Math.max(0,Math.min(100,pd));
@@ -331,10 +355,11 @@ function zustand(){var p=new URLSearchParams(),a=chk('art');p.set('art',a?a.valu
  var fa=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;}).join('.');if(fa)p.set('f',fa);
  var mv=chk('mv');if(mv&&mv.value!=='0')p.set('mv',mv.value);
  var k=chk('gtk');if(a&&a.value==='gt'&&k)p.set('k',k.value);
+ if(a&&a.value==='keine'){var g=chk('es-grund'),n=chk('es-neu'),d=chk('es-doku');if(g)p.set('g',g.value);if(g&&g.value==='wirt'&&n)p.set('nb',n.value);if(g&&g.value==='pers'&&d)p.set('dk',d.value);}
  return p.toString();}
 function hashSchreiben(){if(!touched)return;try{history.replaceState(null,'',location.pathname+location.search+'#'+zustand());}catch(e){}}
 function hashLesen(){var h=location.hash.slice(1);if(h.indexOf('art=')<0)return false;var p=new URLSearchParams(h);
- setR('art',p.get('art'));setR('es-modus',p.get('m')||'vor');setR('mv',p.get('mv')||'0');setR('gtk',p.get('k'));
+ setR('art',p.get('art'));setR('es-modus',p.get('m')||'vor');setR('mv',p.get('mv')||'0');setR('gtk',p.get('k'));setR('es-grund',p.get('g'));setR('es-neu',p.get('nb'));setR('es-doku',p.get('dk'));
  [['es-dj','dj'],['es-alter','al'],['es-lohn','l']].forEach(function(x){var el=document.getElementById(x[0]);if(el&&p.get(x[1])!==null)el.value=p.get(x[1]);});
  var x13=document.getElementById('es-13');if(x13)x13.checked=p.get('x13')==='1';
  var fa=(p.get('f')||'').split('.');[].forEach.call(f.querySelectorAll('input[name=fak]'),function(x){x.checked=fa.indexOf(x.value)>=0;});
@@ -357,26 +382,30 @@ document.addEventListener('click',function(e){var q=e.target.closest('.es-q');if
  var o=q.getAttribute('aria-expanded')==='true';q.setAttribute('aria-expanded',o?'false':'true');h.hidden=o;});
 /* Assistent: Schritte 1 Person, 2 Sachverhalt, 3 Ergebnis, 4 Bericht */
 var APP=document.getElementById('es-app'),ST=[].slice.call(document.querySelectorAll('.es-st')),PR=document.getElementById('es-prog'),cur=1,maxs=1;
-function geh(n,still){n=Math.max(1,Math.min(ST.length,n));if(n>=3){run();maxs=Math.max(maxs,3);}cur=n;maxs=Math.max(maxs,n);
+function geh(n,still){n=Math.max(1,Math.min(ST.length,n));var kgf=false;if(n>=3&&!kgOk()){n=2;kgf=!still;}if(n>=3){run();maxs=Math.max(maxs,3);}cur=n;maxs=Math.max(maxs,n);
  ST.forEach(function(s){s.hidden=+s.dataset.s!==n;});
  if(PR)[].forEach.call(PR.querySelectorAll('button'),function(b){var i=+b.dataset.go;b.disabled=i>maxs;b.classList.toggle('es-done',i<n);if(i===n)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});
  if(APP)APP.dataset.s=n;
  if(!still){var top=APP?APP.getBoundingClientRect().top:0;if(top<0||top>window.innerHeight*0.4)(APP||f).scrollIntoView({behavior:'smooth',block:'start'});
   var h=ST[n-1]&&ST[n-1].querySelector('h2');if(h)try{h.focus({preventScroll:true});}catch(e){}}
+ if(kgf&&KGE){KGE.hidden=false;setTimeout(function(){KG.scrollIntoView({behavior:'smooth',block:'center'});},60);}
  if(window.goatcounter&&window.goatcounter.count&&!still){try{window.goatcounter.count({path:'schaetzer-schritt-'+n,title:'Schätzer Schritt '+n,event:true});}catch(e){}}}
 window.esGeh=geh;
 document.addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(!b||!APP||!APP.contains(b)||b.disabled)return;e.preventDefault();geh(+b.dataset.go);});
 f.addEventListener('submit',function(ev){ev.preventDefault();touched=true;geh(cur<2?2:3);});
 /* Hinweis bei älteren Personen mit langer Dienstzeit */
 var AH=document.getElementById('es-alt'),AHF=document.getElementById('es-alt-f'),AHA=document.getElementById('es-alt-ab'),AHC=document.getElementById('es-alt-anh'),FAN=f.querySelector('input[name=fak][value=anhoerung]');
-function altHinweis(){if(!AH)return;var a=chk('art'),art=a?a.value:'336a',al=num('es-alter'),dj=num('es-dj');
+var KG=document.getElementById('es-kg'),KGW=document.getElementById('es-kg-w'),KGP=document.getElementById('es-kg-p'),KGE=document.getElementById('es-kg-err');
+function kgOk(){var a=chk('art');if(!a||a.value!=='keine')return true;var g=chk('es-grund');if(!g)return false;return g.value==='wirt'?!!chk('es-neu'):!!chk('es-doku');}
+function kgZeigen(){if(!KG)return;var a=chk('art'),k=a&&a.value==='keine',g=chk('es-grund');KG.hidden=!k;KGW.hidden=!(k&&g&&g.value==='wirt');KGP.hidden=!(k&&g&&g.value==='pers');if(KGE&&kgOk())KGE.hidden=true;}
+function altHinweis(){kgZeigen();if(!AH)return;var a=chk('art'),art=a?a.value:'336a',al=num('es-alter'),dj=num('es-dj');
  var x=art!=='gt'&&art!=='337c'&&al!==null&&dj!==null&&al>=55&&dj>=10,y=art!=='gt'&&al!==null&&dj!==null&&al>=50&&dj>=20;
  AHF.hidden=!x;AHA.hidden=!y;AH.hidden=!(x||y);}
 if(AHC&&FAN){AHC.addEventListener('change',function(){FAN.checked=AHC.checked;});FAN.addEventListener('change',function(){AHC.checked=FAN.checked;});}
 function init(){var g=hashLesen();if(g){touched=true;}nachSetzen();run();if(g===3)maxs=3;geh(g===3?3:1,true);}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,0);});else setTimeout(init,0);
 })();
-</script><script>window.ES_UP="../";window.ES_LANG="en";window.ES_STAND="2026-12-30";window.ES_LOGO="<svg viewBox=\"0 0 40 40\"><rect x=\"5\" y=\"6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#5a46d6\"/><rect x=\"8.5\" y=\"8.3\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"31\" cy=\"10.25\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"3\" y=\"15.8\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#217b5d\"/><rect x=\"6.5\" y=\"18.1\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"29\" cy=\"20.05\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"6\" y=\"25.6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#ff6f59\"/><rect x=\"9.5\" y=\"27.9\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"32\" cy=\"29.85\" r=\"1.7\" fill=\"#fbf8f1\"/></svg>";</script><script src="../../assets/schaetzer-bericht-i18n.js?v=50001158" defer></script><script src="../../assets/schaetzer-bericht.js?v=17e9f4fd" defer></script>
+</script><script>window.ES_UP="../";window.ES_LANG="en";window.ES_STAND="2026-12-30";window.ES_LOGO="<svg viewBox=\"0 0 40 40\"><rect x=\"5\" y=\"6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#5a46d6\"/><rect x=\"8.5\" y=\"8.3\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"31\" cy=\"10.25\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"3\" y=\"15.8\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#217b5d\"/><rect x=\"6.5\" y=\"18.1\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"29\" cy=\"20.05\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"6\" y=\"25.6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#ff6f59\"/><rect x=\"9.5\" y=\"27.9\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"32\" cy=\"29.85\" r=\"1.7\" fill=\"#fbf8f1\"/></svg>";</script><script src="../../assets/schaetzer-bericht-i18n.js?v=c53c0da9" defer></script><script src="../../assets/schaetzer-bericht.js?v=1c0bfe98" defer></script>
 </main>
 <footer class="site-foot">
   <div class="wrap">

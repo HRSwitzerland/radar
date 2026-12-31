@@ -1576,3 +1576,7 @@ table.cmp th, table.cmp td { hyphens: auto; -webkit-hyphens: auto; hyphenate-lim
 .es-danke-nl[hidden] { display: none; }
 .es-danke-l li { margin: 6px 0; }
 .es-bf [hidden], .es-st4 [hidden] { display: none !important; }
+.es-kg { margin-top: 12px; padding: 14px 16px; border-radius: 16px; background: var(--catb); display: grid; gap: 12px; }
+.es-kg[hidden], .es-kg [hidden] { display: none !important; }
+.es-kg legend { font-weight: 800; font-size: .95rem; margin-bottom: 6px; }
+.es-kg-err { margin: 0; color: var(--accent-ink); font-weight: 700; font-size: .9rem; }

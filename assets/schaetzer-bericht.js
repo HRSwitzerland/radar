@@ -44,7 +44,7 @@
     return { p: 1, nichts: 0, quelle: 'keine' };
   }
   function vgCalc(S, inp) {
-    if (!S || S.art === 'gt' || !S.lohn) return null;
+    if (!S || S.art === 'gt' || !S.lohn || S.null0) return null;
     var mlohn = S.lohn * (S.fak13 || 1);
     var frist = S.art === '337c' ? (inp.frist === null ? fristDefault(S.dj) : inp.frist) : 0;
     var rest = frist * mlohn;
@@ -107,6 +107,8 @@
     box.className = 'es-vg';
     if (S.art === 'gt') {
       box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + T('Für die Genugtuung gibt es keine Auswertung zur Erfolgschance vor Gericht. Die Vergleichsrechnung steht deshalb nur für Kündigungen zur Verfügung. Der PDF-Bericht enthält die Spanne und die ähnlichsten Urteile.') + '</p>';
+    } else if (S.null0) {
+      box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + T('Nach deinen Angaben ist die Kündigung nicht missbräuchlich. Ein Vergleich drängt sich nicht auf; die Vergleichsrechnung entfällt.') + '</p>';
     } else if (!S.lohn) {
       box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + T('Gib in Schritt 1 den <b>Monatslohn</b> ein. Dann rechnet der Schätzer aus, bis zu welchem Betrag ein Vergleich wirtschaftlich günstiger ist als ein Prozess.') + '</p>';
     } else {
@@ -125,7 +127,7 @@
     }
     setzeBox(box);
     zurueck(box);
-    if (S.art !== 'gt' && S.lohn) {
+    if (S.art !== 'gt' && S.lohn && !S.null0) {
       var upd = function () { vgShow(S); };
       [].forEach.call(box.querySelectorAll('input'), function (i) { i.addEventListener('input', upd); });
       vgShow(S);
@@ -176,6 +178,7 @@
     var el = $('es-vg-res'); if (!el) return;
     var V = S.lohn ? vgCalc(S, vgInputs()) : null, A = ampel(S, V, true);
     var h = '<p class="es-ampel" style="color:' + A.c + ';background:' + A.b + '">' + A.t + '</p>';
+    if (S.null0) { el.innerHTML = h + '<p class="es-vg-txt">' + T('Nach deinen Angaben ist kein Kostenrisiko aus einer missbräuchlichen Kündigung zu erwarten. Bleib bei der sauberen Dokumentation, damit das so bleibt.') + '</p>'; chip(A); return; }
     if (V) h += '<div class="es-vg-kpis"><div><span>' + T('Falls angefochten und verloren: Kosten total') + '</span><b>' + chfR(V.verl.lo, V.verl.hi) + '</b></div>' +
       '<div><span>' + T('Davon Entschädigung') + '</span><b>' + chfR(V.komp.lo, V.komp.hi) + '</b></div>' +
       '<div><span>' + T('Gericht spricht nichts zu') + '</span><b>' + (V.nichts ? T('in rund {0} %', V.nichts) : '–') + '</b></div></div>';
@@ -250,6 +253,8 @@
       if (has('schwanger')) add('Nicht während der Sperrfrist kündigen', T('Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung nichtig (Art. 336c OR). Warte das Ende der Sperrfrist ab.'));
       if (has('krankheit')) add('Sperrfrist bei Krankheit beachten', T('Ist die Person krank oder verunfallt, ist eine Kündigung während {0} Tagen nichtig (Art. 336c OR). Kündige erst danach und halte den Zeitpunkt fest.', sperr));
       if (gt || has('persoenlichkeit')) add('Konflikt abklären, Person schützen', T('Mobbing- oder Belästigungsvorwürfe untersuchen, etwa durch eine externe Stelle, und Schutzmassnahmen treffen (Art. 328 OR). Eine Kündigung ersetzt diese Pflicht nicht.'));
+      if (S.keine && S.grund === 'wirt') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und besetze sie nicht kurz darauf neu. Sonst wirkt der Grund vorgeschoben.'));
+      if (S.keine && S.grund === 'pers' && S.dk === 'nein') add('Eskalation nachholen', T('Bevor du kündigst: Mängel besprechen, schriftlich verwarnen und eine Frist zur Verbesserung setzen. So wird aus einem Risikofall meist ein sauberer Fall.'));
       if (S.art === '337c') add('Fristlos nur im Ausnahmefall', T('Nur bei schwerer Verfehlung oder wiederholtem Fehlverhalten trotz Verwarnung, und innert zwei bis drei Arbeitstagen nach Kenntnis. Im Zweifel ordentlich kündigen und freistellen: Das kostet meist weniger.'));
       if (alt) add('Alternativen im Unternehmen prüfen', T('Bei älteren Mitarbeitenden mit langer Dienstzeit frühzeitig informieren, anhören und mildere Lösungen prüfen und festhalten, etwa eine andere Stelle, ein tieferes Pensum, Weiterbildung oder eine Frühpensionierung.'));
       if (has('verdacht')) add('Vorwürfe abklären und belegen', T('Sachverhalt untersuchen, Beweise sichern und die Person anhören, bevor du entscheidest. Ein unbewiesener Vorwurf erhöht die Entschädigung deutlich.'));
@@ -257,17 +262,18 @@
       if (has('gewerkschaft')) add('Unabhängigen Grund belegen', T('Bei Gewerkschaftstätigkeit oder Personalvertretung nur mit klar dokumentiertem, davon unabhängigem Grund kündigen (Art. 336 Abs. 2 OR).'));
       if (S.art === 'glg' || has('schwanger')) add('Geschlechtsneutral begründen', T('Kein Bezug zu Geschlecht, Schwangerschaft oder Familie. Macht die Person eine Diskriminierung glaubhaft, musst du den sachlichen Grund beweisen (Art. 6 GlG).'));
       if (!gt) add('Grund sauber dokumentieren', T('Kündigungsgrund sachlich festhalten: Gespräche, Zielvereinbarungen und Vorfälle mit Datum. Auf Verlangen musst du die Kündigung schriftlich begründen (Art. 335 Abs. 2 OR).'));
-      if (!gt && S.art !== '337c') add('Vorher verwarnen', T('Bei Leistungs- oder Verhaltensmängeln zuerst schriftlich verwarnen und eine Frist zur Verbesserung setzen. So ist der Grund belegt und die Kündigung nachvollziehbar.'));
+      if (!gt && S.art !== '337c' && !(S.keine && S.grund === 'wirt') && !(S.keine && S.dk === 'nein')) add('Vorher verwarnen', T('Bei Leistungs- oder Verhaltensmängeln zuerst schriftlich verwarnen und eine Frist zur Verbesserung setzen. So ist der Grund belegt und die Kündigung nachvollziehbar.'));
       if (!gt && (has('anhoerung') || alt)) add('Anhören statt überrumpeln', T('Gib der Person Gelegenheit, Stellung zu nehmen, bevor du entscheidest. Eine brüske Kündigung ohne Anhörung kann missbräuchlich sein.'));
       if (S.mv && S.mv.b) add('Fehlverhalten festhalten', T('Ein Mitverschulden der Person senkt die Entschädigung, aber nur, wenn es belegt ist. Halte Vorfälle schriftlich fest.'));
       if (abg) add('Abgangsentschädigung klären', T('Ab 50 Jahren und 20 Dienstjahren ist eine Abgangsentschädigung geschuldet, soweit Pensionskassenleistungen des Arbeitgebers sie nicht abdecken (Art. 339b bis 339d OR).'));
       var A = !gt ? ampel(S, S.lohn ? vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) : null, true) : null;
-      if (A && A.st === 2 && !has('schwanger')) add('Einvernehmliche Lösung prüfen', T('Bei hohem Risiko ist eine Aufhebungsvereinbarung mit Abgangszahlung oft günstiger als ein Rechtsstreit. Die geschätzte Spanne hilft als Verhandlungsbasis.'));
+      if (A && A.st === 2 && !has('schwanger') && !S.null0) add('Einvernehmliche Lösung prüfen', T('Bei hohem Risiko ist eine Aufhebungsvereinbarung mit Abgangszahlung oft günstiger als ein Rechtsstreit. Die geschätzte Spanne hilft als Verhandlungsbasis.'));
       if (!gt) add('Respektvoll kündigen', T('Kündigungsgespräch vorbereiten und unter vier Augen sachlich führen. Freistellung, ein faires Zeugnis und Unterstützung bei der Stellensuche entschärfen Konflikte.'));
     } else {
       if (has('schwanger')) add('Gültigkeit der Kündigung prüfen', T('Wurde während der Schwangerschaft gekündigt, ist die Kündigung nichtig (Art. 336c OR). Kläre das sofort und sprich sie allenfalls nach der Sperrfrist neu aus.'));
       if (S.art === '337c') add('Rechtfertigung kritisch prüfen', T('Ist der wichtige Grund nicht klar belegt, schuldet die Arbeitgeberin den Lohn bis zum Ende der ordentlichen Kündigungsfrist und allenfalls eine Entschädigung. Ein frühes Angebot kann einen Prozess vermeiden.'));
       if (gt || has('persoenlichkeit')) add('Konflikt abklären, Person schützen', T('Mobbing- oder Belästigungsvorwürfe untersuchen, etwa durch eine externe Stelle, und Schutzmassnahmen treffen (Art. 328 OR). Eine Kündigung ersetzt diese Pflicht nicht.'));
+      if (S.keine && S.grund === 'wirt') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und besetze sie nicht kurz darauf neu. Sonst wirkt der Grund vorgeschoben.'));
       add('Unterlagen sichern', T('Gesprächsnotizen, Verwarnungen, E-Mails und Belege zum Kündigungsgrund jetzt zusammenstellen. Im Streitfall zählt, was dokumentiert ist.'));
       if (has('verdacht')) add('Beweise sichern', T('Stützt sich die Kündigung auf einen Verdacht, sichere jetzt die Beweise. Ein unbewiesener Vorwurf erhöht die Entschädigung deutlich.'));
       if (alt) add('Unterstützung anbieten', T('Bei älteren Mitarbeitenden mit langer Dienstzeit Unterstützung bei der Stellensuche, Outplacement oder eine Lösung mit der Pensionskasse anbieten. Das entschärft den Konflikt und zeigt, dass die Fürsorgepflicht ernst genommen wird.'));
@@ -276,7 +282,7 @@
       if (S.art === '336a' || S.art === 'glg') add('Fristen im Blick behalten', T('Eine Entschädigung wegen missbräuchlicher Kündigung setzt eine schriftliche Einsprache bis zum Ende der Kündigungsfrist voraus; die Klage muss innert 180 Tagen nach dem Austritt folgen (Art. 336b OR).'));
       if (S.mv && S.mv.b) add('Fehlverhalten festhalten', T('Ein Mitverschulden der Person senkt die Entschädigung, aber nur, wenn es belegt ist. Halte Vorfälle schriftlich fest.'));
       if (abg) add('Abgangsentschädigung klären', T('Ab 50 Jahren und 20 Dienstjahren ist eine Abgangsentschädigung geschuldet, soweit Pensionskassenleistungen des Arbeitgebers sie nicht abdecken (Art. 339b bis 339d OR).'));
-      add('Vergleich prüfen', T('Ein Vergleich vor der Schlichtungsbehörde ist oft günstiger als ein Urteil. Weise die Entschädigung im Vergleich klar aus; dann fallen darauf keine Sozialversicherungsbeiträge an.'));
+      if (!S.null0) add('Vergleich prüfen', T('Ein Vergleich vor der Schlichtungsbehörde ist oft günstiger als ein Urteil. Weise die Entschädigung im Vergleich klar aus; dann fallen darauf keine Sozialversicherungsbeiträge an.'));
       add('Fair abschliessen', T('Ein korrektes, wohlwollendes Arbeitszeugnis und ein respektvoller Austritt verhindern, dass sich der Streit ausweitet.'));
     }
     return e.slice(0, 6);
@@ -301,8 +307,6 @@
     var ch = chanceP(S), fr = S.art === '337c' ? (V ? V.frist : fristDefault(S.dj)) : 0;
     var x = ch.p * (S.med + fr);
     var st = x < 1 ? 0 : (x <= 2 ? 1 : 2);
-    // Keine besonderen Gründe und keine heiklen Umstände: eine Stufe tiefer
-    if (S.keine && !(S.fac || []).length) st = Math.max(0, st - 1);
     // Ältere Person mit langer Dienstzeit: erhöhte Fürsorgepflicht; fehlt die Anhörung, ist das Risiko hoch
     if (S.art !== '337c' && S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10) st = Math.max(st, (S.fac || []).indexOf('anhoerung') >= 0 ? 2 : 1);
     if (vor && (S.fac || []).indexOf('schwanger') >= 0) st = 2;
@@ -387,7 +391,9 @@
     if (!gt) {
       rows.push([T('Dienstjahre'), S.dj !== null ? fm(S.dj) : '', 1]); rows.push([T('Alter'), S.al !== null ? T('{0} Jahre', S.al) : '', 1]);
       rows.push([T('Monatslohn brutto'), S.lohn ? chf(S.lohn) + (S.fak13 > 1 ? ' (13×)' : '') : '', 1]); rows.push([T('Mitverschulden'), MV[mvKey(S.mv)] || T('keines'), 1]);
-      rows.push([T('Art'), S.keine ? T('Ordentliche Kündigung ohne besonderen Grund') : (ARTK[S.art] || ''), 1]); rows.push([T('Umstände'), (S.fac || []).map(function (k) { return FK[k] || k; }).join(', ') || T('keine'), 1]);
+      rows.push([T('Art'), S.keine ? (S.grund === 'wirt' ? T('Ordentliche Kündigung aus wirtschaftlichen Gründen') : (S.grund === 'pers' ? T('Ordentliche Kündigung aus persönlichen Gründen') : T('Ordentliche Kündigung ohne besonderen Grund'))) : (ARTK[S.art] || ''), 1]);
+      if (S.keine && S.grund === 'wirt' && S.nb) rows.push([T('Stelle neu besetzt'), S.nb === 'ja' ? T('ja') : T('nein'), 1]);
+      if (S.keine && S.grund === 'pers' && S.dk) rows.push([T('Eskalation dokumentiert'), S.dk === 'ja' ? T('ja') : T('nein'), 1]); rows.push([T('Umstände'), (S.fac || []).map(function (k) { return FK[k] || k; }).join(', ') || T('keine'), 1]);
     } else {
       rows.push([T('Art'), T('Genugtuung'), 1]); rows.push([T('Verletzung'), GK[S.k] || '', 1]); rows.push([T('Mitverschulden'), MV[mvKey(S.mv)] || T('keines'), 1]);
     }
@@ -399,6 +405,10 @@
     c.push(sec(vor ? T('Kostenrisiko, falls die Kündigung angefochten wird') : T('Ergebnis')));
     if (gt) {
       c.push(row3(kpi(T('Übliche Genugtuung'), chfR(S.lo, S.hi), T('mittlere Hälfte der Urteile')), kpi(T('Am häufigsten'), T('rund {0}', chf5(S.med)), T('in Franken'))));
+    } else if (S.null0) {
+      c.push(row3(kpi(T('Erwartete Entschädigung'), T('keine'), T('Kündigung nach den Angaben nicht missbräuchlich'), C.mint),
+        kpi(T('Grund'), S.grund === 'wirt' ? T('Stelle fällt weg') : T('Eskalation dokumentiert'), S.grund === 'wirt' ? T('wirtschaftliche Gründe') : T('persönliche Gründe'))));
+      c.push({ text: T('Restrisiko: Missbräuchlich kann eine Kündigung trotzdem sein, wenn der wahre Grund ein anderer ist oder die Art der Kündigung verletzend war. Das muss die gekündigte Person beweisen.'), style: 'body', margin: [0, 6, 0, 0] });
     } else {
       c.push(row3(
         kpi(T('Übliche Entschädigung'), fm(S.lo) + '–' + fm(S.hi) + ' ' + ml(S.hi), m ? chf(S.lo * m) + ' – ' + chf(S.hi * m) : T('mittlere Hälfte der ähnlichsten Urteile')),
@@ -411,7 +421,7 @@
     if (!gt && vor && V) {
       c.push({ text: (S.art === '337c' ? T('Falls die Kündigung angefochten wird und das Gericht der Person recht gibt, kostet das die Arbeitgeberin insgesamt rund {0}, inklusive Lohn für die Kündigungsfrist, Anwalts- und Gerichtskosten (Annahmen: eigene Anwaltskosten {1}, Parteientschädigung {2}, Gerichtskosten {3}).', chfR(V.verl.lo, V.verl.hi), chf(V.anwalt), chf(V.partei), V.gk ? chf(V.gk) : T('keine')) : T('Falls die Kündigung angefochten wird und das Gericht der Person recht gibt, kostet das die Arbeitgeberin insgesamt rund {0}, inklusive Anwalts- und Gerichtskosten (Annahmen: eigene Anwaltskosten {1}, Parteientschädigung {2}, Gerichtskosten {3}).', chfR(V.verl.lo, V.verl.hi), chf(V.anwalt), chf(V.partei), V.gk ? chf(V.gk) : T('keine'))), style: 'body', margin: [0, 6, 0, 0] });
     }
-    if (!gt && !vor) {
+    if (!gt && !vor && !S.null0) {
       c.push(sec(T('Vergleich oder Prozess?')));
       if (!V) {
         c.push({ text: T('Für die Rechnung in Franken im Schätzer den Monatslohn eingeben.'), style: 'body' });
@@ -438,6 +448,7 @@
     if (tp.length) c.push.apply(c, tipBlock());
 
     // Begründung und Urteile
+    if (!S.null0) {
     c.push(sec(T('Begründung und ähnlichste Urteile')));
     var beg = gt
       ? T('Grundlage sind {0} von Hand geprüfte Urteile mit zugesprochener Genugtuung; Urteile zur gleichen Art der Verletzung und neuere Urteile zählen stärker.', S.n)
@@ -451,6 +462,7 @@
         { text: gt ? (GK[u.k] || '–') : merkmale(u), style: 'td' }, { text: gt ? chf(u.b) : fm(u.m) + ' ' + ml(u.m), style: 'td', alignment: 'right', noWrap: true }]);
     });
     c.push({ table: { headerRows: 1, widths: [98, 100, '*', 58], body: tb }, layout: LAY });
+    }
 
 
 
