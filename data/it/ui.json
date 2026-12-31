@@ -2308,7 +2308,12 @@
   "Kündigungscheck:": "Check disdetta:",
   "Statistik und Kündigungscheck →": "Statistica e check disdetta →",
   "Kündigungscheck: Risiko und Entschädigung bei Kündigung": "Check disdetta: rischio e indennità in caso di disdetta",
-  "Diese Werte rechnet der Kündigungscheck in jede Schätzung ein.": "Il check disdetta integra questi valori in ogni stima."
+  "Diese Werte rechnet der Kündigungscheck in jede Schätzung ein.": "Il check disdetta integra questi valori in ogni stima.",
+  "← Zurück zur Person": "← Torna alla persona",
+  "Zurück zu Schritt 1": "Torna al passo 1",
+  "Zurück zu Schritt 2": "Torna al passo 2",
+  "Zurück zu Schritt 3": "Torna al passo 3",
+  "Prüfe Alter und Dienstjahre: So viele Dienstjahre sind in diesem Alter kaum möglich. Gerechnet wird mit höchstens Alter minus 14 Jahren.": "Verifica età e anni di servizio: così tanti anni di servizio sono difficilmente possibili a questa età. Il calcolo considera al massimo l'età meno 14 anni."
  },
  "sub": {
   "Ereignis vom ": "Evento del ",

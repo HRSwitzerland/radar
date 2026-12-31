@@ -2307,7 +2307,12 @@
   "Kündigungscheck:": "Check licenciement :",
   "Statistik und Kündigungscheck →": "Statistique et check licenciement →",
   "Kündigungscheck: Risiko und Entschädigung bei Kündigung": "Check licenciement : risque et indemnité en cas de licenciement",
-  "Diese Werte rechnet der Kündigungscheck in jede Schätzung ein.": "Le check licenciement intègre ces valeurs dans chaque estimation."
+  "Diese Werte rechnet der Kündigungscheck in jede Schätzung ein.": "Le check licenciement intègre ces valeurs dans chaque estimation.",
+  "← Zurück zur Person": "← Retour à la personne",
+  "Zurück zu Schritt 1": "Retour à l'étape 1",
+  "Zurück zu Schritt 2": "Retour à l'étape 2",
+  "Zurück zu Schritt 3": "Retour à l'étape 3",
+  "Prüfe Alter und Dienstjahre: So viele Dienstjahre sind in diesem Alter kaum möglich. Gerechnet wird mit höchstens Alter minus 14 Jahren.": "Vérifie l'âge et les années de service : autant d'années de service sont à peine possibles à cet âge. Le calcul retient au maximum l'âge moins 14 ans."
  },
  "sub": {
   "Ereignis vom ": "Événement du ",

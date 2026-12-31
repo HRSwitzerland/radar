@@ -1665,3 +1665,22 @@ table.cmp th, table.cmp td { hyphens: auto; -webkit-hyphens: auto; hyphenate-lim
 #es-p1-warn { color: #8a5a00; font-weight: 500; background: #fff6e0; border-radius: 10px; padding: 10px 12px; font-size: .92rem; }
 :root[data-theme="dark"] #es-p1-warn { color: #f3d28a; background: #3a2f14; }
 @media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) #es-p1-warn { color: #f3d28a; background: #3a2f14; } }
+/* Zurück-Navigation im Kündigungscheck */
+.es-back { display: inline-flex; align-items: center; gap: 6px; border: 1.5px solid var(--line, #d9d4c7); background: transparent; border-radius: 999px; padding: 11px 20px; color: var(--ink); font: 700 .95rem var(--font-body); cursor: pointer; min-height: 46px; }
+.es-back:hover { border-color: var(--ink); color: var(--ink); background: rgba(0,0,0,.03); }
+.es-back-top { display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; padding: 6px 0; margin: 0 0 6px; color: var(--muted); font: 600 .9rem var(--font-body); cursor: pointer; }
+.es-back-top:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.es-back-top + .es-st-nr, .es-back-top + .es-b-kopf { margin-top: 0; }
+.es-st-nr { display: block; }
+.es-back:focus-visible, .es-back-top:focus-visible { outline: 3px solid var(--accent, #5a46d6); outline-offset: 2px; }
+@media (max-width: 560px) { .es-nav { gap: 10px; } .es-nav .es-back { padding: 11px 14px; font-size: .9rem; } }
+/* Grössere Tippflächen im Kündigungscheck */
+.es-q { position: relative; }
+.es-q::after { content: ""; position: absolute; inset: -12px; }
+.es-back-top { min-height: 40px; padding: 8px 0; }
+.es-info summary { padding: 8px 0; }
+@media (pointer: coarse), (max-width: 560px) {
+  #es-app .es-seg span { min-height: 44px; display: inline-flex; align-items: center; }
+  #es-app .es-chk { min-height: 40px; align-items: center; padding: 4px 0; }
+  #es-app .es-chk input { margin-top: 0; width: 20px; height: 20px; flex: none; }
+}

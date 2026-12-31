@@ -36,7 +36,7 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=df17757d">
+<link rel="stylesheet" href="../../assets/style.css?v=748bb35d">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
 </head>
 <body>
@@ -73,15 +73,15 @@
 <div><span class="es-st-nr">Étape 1</span><h2 id="es-s1-h" tabindex="-1">De qui s'agit-il ?</h2>
 <p class="es-st-lead">Les données clés de la personne qui doit être licenciée ou qui l'a été. L'âge et les années de service influencent le plus l'indemnité.</p></div>
 <div class="calc-grid">
-<div class="field"><label for="es-alter">Âge au moment du licenciement</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-alter" data-d="-1" aria-label="1 de moins">−</button><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="p. ex. 48"><button type="button" class="es-stepb" data-for="es-alter" data-d="1" aria-label="1 de plus">+</button></div></div>
-<div class="field"><label for="es-dj">Années de service</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-dj" data-d="-1" aria-label="1 de moins">−</button><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="p. ex. 6"><button type="button" class="es-stepb" data-for="es-dj" data-d="1" aria-label="1 de plus">+</button></div></div>
+<div class="field"><label for="es-alter">Âge au moment du licenciement</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-alter" data-d="-1" aria-label="1 de moins">−</button><input id="es-alter" type="number" min="16" max="75" inputmode="numeric" placeholder="p. ex. 48"><button type="button" class="es-stepb" data-for="es-alter" data-d="1" aria-label="1 de plus">+</button></div></div>
+<div class="field"><label for="es-dj">Années de service</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-dj" data-d="-1" aria-label="1 de moins">−</button><input id="es-dj" type="number" min="0" max="50" step="0.5" inputmode="decimal" placeholder="p. ex. 6"><button type="button" class="es-stepb" data-for="es-dj" data-d="1" aria-label="1 de plus">+</button></div></div>
 <div class="field"><label for="es-lohn">Salaire mensuel brut en CHF</label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="p. ex. 7500"><small>Optional, für Beträge in Franken und die Vergleichsrechnung</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13e salaire convenu</label></div>
 </div>
-<p class="es-kg-err" id="es-p1-warn" role="status" hidden>Prüfe Alter und Dienstjahre: So viele Dienstjahre sind in diesem Alter kaum möglich. Gerechnet wird mit höchstens Alter minus 14 Jahren.</p>
+<p class="es-kg-err" id="es-p1-warn" role="status" hidden>Vérifie l'âge et les années de service : autant d'années de service sont à peine possibles à cet âge. Le calcul retient au maximum l'âge moins 14 ans.</p>
 <div class="es-nav"><span></span><button type="button" class="btn" data-go="2">Continuer vers les faits →</button></div>
 </section>
 <section id="es-s2" class="calc es-st" data-s="2" hidden aria-labelledby="es-s2-h">
-<div><span class="es-st-nr">Étape 2</span><h2 id="es-s2-h" tabindex="-1">Que s'est-il passé ?</h2>
+<div><button type="button" class="es-back-top" data-go="1" aria-label="Retour à l&#x27;étape 1">← Retour</button><span class="es-st-nr">Étape 2</span><h2 id="es-s2-h" tabindex="-1">Que s'est-il passé ?</h2>
 <p class="es-st-lead">Beantworte die Fragen der Reihe nach. Es erscheinen nur die Fragen, die für deinen Fall wichtig sind.</p></div>
 <fieldset class="es-modus"><legend>Où en est le cas ? <button type="button" class="es-q" aria-expanded="false" aria-controls="es-modus-hint" aria-label="Explication" title="Explication">?</button></legend><div class="es-segs">
 <label class="es-seg"><input type="radio" name="es-modus" value="vor" checked> <span>Licenciement prévu : vérifier le risque</span></label>
@@ -146,11 +146,11 @@
 </details>
 </div>
 <p class="es-kg-err" id="es-path-err" role="alert" hidden>Bitte beantworte noch die offenen Fragen.</p>
-<div class="es-nav"><button type="button" class="es-back" data-go="1">← Retour</button><button class="btn es-go" type="submit">Afficher le résultat →</button></div>
+<div class="es-nav"><button type="button" class="es-back" data-go="1">← Retour à la personne</button><button class="btn es-go" type="submit">Afficher le résultat →</button></div>
 </section>
 </form>
 <section id="es-s3" class="es-st es-st3" data-s="3" hidden aria-labelledby="es-s3-h">
-<div><span class="es-st-nr">Étape 3</span><h2 id="es-s3-h" tabindex="-1">Le résultat</h2></div>
+<div><button type="button" class="es-back-top" data-go="2" aria-label="Retour à l&#x27;étape 2">← Retour</button><span class="es-st-nr">Étape 3</span><h2 id="es-s3-h" tabindex="-1">Le résultat</h2></div>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
 <div class="es-cta"><span class="es-b-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
 <div><p class="es-cta-h">Empfehlung und umfassender Bericht</p><p>Im nächsten Schritt siehst du, wie du das Risiko minderst. Der PDF-Bericht enthält alles ausführlich und eignet sich für das Dossier oder zum Weiterleiten an Vorgesetzte oder die Geschäftsleitung: Angaben zum Fall, Kostenrisiko mit allen Annahmen, sämtliche Empfehlungen, die ähnlichsten Urteile und die Gesetzestexte im Anhang. Kostenlos.</p>
@@ -162,6 +162,7 @@
 <div class="es-nav"><button type="button" class="es-back" data-go="2">← Modifier les données</button></div>
 </section>
 <section id="es-s4" class="es-st es-st4" data-s="4" hidden aria-labelledby="es-b-h">
+<button type="button" class="es-back-top" data-go="3" aria-label="Retour à l&#x27;étape 3">← Retour</button>
 <div class="es-b-kopf"><span class="es-b-ico"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><div><span class="es-st-nr">Dernière étape</span>
 <h2 id="es-b-h" tabindex="-1">Empfehlung und Bericht</h2>
 <p class="es-st-lead">Die wichtigsten Empfehlungen für deinen Fall auf einen Blick. Ausführlich begründet stehen sie im PDF-Bericht, zusammen mit Angaben zum Fall, Kostenrisiko, den ähnlichsten Urteilen und den Gesetzesartikeln im Anhang. Kostenlos.</p></div></div>
@@ -405,7 +406,7 @@ function zustand(){var p=new URLSearchParams(),av=artVal(),a=av?{value:av}:null;
  var k=chk('gtk');if(pvJa()){p.set('pv','1');if(k)p.set('k',k.value);}
  if(a&&a.value==='keine'){var g=chk('es-grund'),n=chk('es-neu'),d=chk('es-doku');if(g)p.set('g',g.value);if(g&&g.value==='wirt'&&n)p.set('nb',n.value);if(g&&g.value==='pers'&&d)p.set('dk',d.value);}
  return p.toString();}
-function hashSchreiben(){if(!touched)return;try{history.replaceState(null,'',location.pathname+location.search+'#'+zustand());}catch(e){}}
+function hashSchreiben(){if(!touched)return;try{history.replaceState(history.state,'',location.pathname+location.search+'#'+zustand());}catch(e){}}
 function hashLesen(){var h=location.hash.slice(1);if(h.indexOf('art=')<0)return false;var p=new URLSearchParams(h);
  var ha=p.get('art');if(ha==='337c')setR('es-typ','frist');else if(ha==='gt')setR('es-typ','ord');else if(ha){setR('es-typ','ord');setR('art',ha);}setR('es-modus',p.get('m')||'vor');setR('mv',p.get('mv')||'0');setR('gtk',p.get('k'));if(p.get('pv')==='1'||ha==='gt')setR('es-pv','ja');setR('es-grund',p.get('g'));setR('es-fg',p.get('fg'));setR('es-fz',p.get('fz'));setR('es-neu',p.get('nb'));setR('es-doku',p.get('dk'));
  [['es-dj','dj'],['es-alter','al'],['es-lohn','l']].forEach(function(x){var el=document.getElementById(x[0]);if(el&&p.get(x[1])!==null)el.value=p.get(x[1]);});
@@ -413,7 +414,7 @@ function hashLesen(){var h=location.hash.slice(1);if(h.indexOf('art=')<0)return 
  var fa=(p.get('f')||'').split('.');[].forEach.call(f.querySelectorAll('input[name=fak]'),function(x){x.checked=fa.indexOf(x.value)>=0;});
  var n=0;p.forEach(function(v,k){if(k!=='art')n++;});return n?3:1;}
 function nachSetzen(){toggle();altHinweis();if(AHC&&FAN)AHC.checked=FAN.checked;var mr=chk('es-modus');if(mr)mr.dispatchEvent(new Event('change'));}
-function neu(){f.reset();touched=false;try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}nachSetzen();run();
+function neu(){f.reset();touched=false;try{history.replaceState({esS:1},'',location.pathname+location.search);}catch(e){}nachSetzen();run();
  var t=document.getElementById('es-t-erg');if(t)tab(t.id);maxs=1;geh(1);}
 window.esHashJetzt=function(){touched=true;hashSchreiben();};
 function teilen(btn){touched=true;hashSchreiben();var u=location.href,sp=btn.querySelector('span');
@@ -431,7 +432,8 @@ document.addEventListener('click',function(e){var q=e.target.closest('.es-q');if
  var o=q.getAttribute('aria-expanded')==='true';q.setAttribute('aria-expanded',o?'false':'true');h.hidden=o;});
 /* Assistent: Schritte 1 Person, 2 Sachverhalt, 3 Ergebnis, 4 Bericht */
 var APP=document.getElementById('es-app'),ST=[].slice.call(document.querySelectorAll('.es-st')),PR=document.getElementById('es-prog'),cur=1,maxs=1;
-function geh(n,still){n=Math.max(1,Math.min(ST.length,n));var kgf=null;if(n>=3&&!pathOk()){kgf=still?null:pathFehlt();n=2;}if(n>=3){run();maxs=Math.max(maxs,ST.length);}cur=n;maxs=Math.max(maxs,n);
+function geh(n,still,pop){n=Math.max(1,Math.min(ST.length,n));var alt=cur;var kgf=null;if(n>=3&&!pathOk()){kgf=still?null:pathFehlt();n=2;}if(n>=3){run();maxs=Math.max(maxs,ST.length);}cur=n;maxs=Math.max(maxs,n);
+ if(!still&&!pop&&n!==alt){try{history.pushState({esS:n},'',location.href);}catch(e){}}
  ST.forEach(function(s){s.hidden=+s.dataset.s!==n;});
  if(PR)[].forEach.call(PR.querySelectorAll('button'),function(b){var i=+b.dataset.go;b.disabled=i>maxs;b.classList.toggle('es-done',i<n);if(i===n)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});
  if(APP)APP.dataset.s=n;
@@ -441,6 +443,9 @@ function geh(n,still){n=Math.max(1,Math.min(ST.length,n));var kgf=null;if(n>=3&&
  if(window.goatcounter&&window.goatcounter.count&&!still){try{window.goatcounter.count({path:'schaetzer-schritt-'+n,title:'Schätzer Schritt '+n,event:true});}catch(e){}}}
 window.esGeh=geh;
 document.addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(!b||!APP||!APP.contains(b)||b.disabled)return;e.preventDefault();geh(+b.dataset.go);});
+/* Vorwürfe der missbräuchlichen Kündigung gelten nicht weiter, wenn der Weg wechselt */
+var artVor=null;f.addEventListener('change',function(e){var n=e.target&&e.target.name;if(n!=='art'&&n!=='es-typ')return;var neu_=artVal();
+ if(artVor==='336a'&&neu_!=='336a')[].forEach.call(f.querySelectorAll('input[name=fak]:checked'),function(i){if(i.value!=='anhoerung')i.checked=false;});artVor=neu_;},true);
 f.addEventListener('submit',function(ev){ev.preventDefault();touched=true;geh(cur<2?2:3);});
 /* Hinweis bei älteren Personen mit langer Dienstzeit */
 var AH=document.getElementById('es-alt'),AHF=document.getElementById('es-alt-f'),AHA=document.getElementById('es-alt-ab'),AHC=document.getElementById('es-alt-anh'),FAN=f.querySelector('input[name=fak][value=anhoerung]');
@@ -463,7 +468,8 @@ function altHinweis(){kgZeigen();p1Warn();if(!AH)return;var art=artVal(),al=num(
  var x=art!==''&&art!=='gt'&&art!=='337c'&&al!==null&&dj!==null&&al>=55&&dj>=10,y=art!==''&&art!=='gt'&&al!==null&&dj!==null&&al>=50&&dj>=20;
  AHF.hidden=!x;AHA.hidden=!y;AH.hidden=!(x||y);}
 if(AHC&&FAN){AHC.addEventListener('change',function(){FAN.checked=AHC.checked;});FAN.addEventListener('change',function(){AHC.checked=FAN.checked;});}
-function init(){var g=hashLesen();if(g){touched=true;}nachSetzen();run();if(g===3)maxs=ST.length;geh(g===3?3:1,true);}
+function init(){var g=hashLesen();if(g){touched=true;}nachSetzen();run();artVor=artVal();if(g===3)maxs=ST.length;geh(g===3?3:1,true);try{history.replaceState({esS:cur},'',location.href);}catch(e){}}
+window.addEventListener('popstate',function(e){if(e.state&&e.state.esS)geh(e.state.esS,false,true);});
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,0);});else setTimeout(init,0);
 })();
 </script><script>window.ES_UP="../";window.ES_LANG="fr";window.ES_STAND="2026-12-30";window.ES_LOGO="<svg viewBox=\"0 0 40 40\"><rect x=\"5\" y=\"6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#5a46d6\"/><rect x=\"8.5\" y=\"8.3\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"31\" cy=\"10.25\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"3\" y=\"15.8\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#217b5d\"/><rect x=\"6.5\" y=\"18.1\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"29\" cy=\"20.05\" r=\"1.7\" fill=\"#fbf8f1\"/><rect x=\"6\" y=\"25.6\" width=\"31\" height=\"8.5\" rx=\"2\" fill=\"#ff6f59\"/><rect x=\"9.5\" y=\"27.9\" width=\"12\" height=\"3.9\" rx=\"1\" fill=\"#fbf8f1\"/><circle cx=\"32\" cy=\"29.85\" r=\"1.7\" fill=\"#fbf8f1\"/></svg>";</script><script src="../../assets/schaetzer-bericht-i18n.js?v=532d4f93" defer></script><script src="../../assets/schaetzer-bericht.js?v=4b33e747" defer></script>

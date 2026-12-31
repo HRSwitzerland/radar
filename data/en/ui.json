@@ -2308,7 +2308,12 @@
   "Kündigungscheck:": "Dismissal check:",
   "Statistik und Kündigungscheck →": "Statistics and dismissal check →",
   "Kündigungscheck: Risiko und Entschädigung bei Kündigung": "Dismissal check: risk and compensation for dismissals",
-  "Diese Werte rechnet der Kündigungscheck in jede Schätzung ein.": "The dismissal check factors these values into every estimate."
+  "Diese Werte rechnet der Kündigungscheck in jede Schätzung ein.": "The dismissal check factors these values into every estimate.",
+  "← Zurück zur Person": "← Back to the person",
+  "Zurück zu Schritt 1": "Back to step 1",
+  "Zurück zu Schritt 2": "Back to step 2",
+  "Zurück zu Schritt 3": "Back to step 3",
+  "Prüfe Alter und Dienstjahre: So viele Dienstjahre sind in diesem Alter kaum möglich. Gerechnet wird mit höchstens Alter minus 14 Jahren.": "Check age and years of service: that many years of service are hardly possible at this age. The calculation uses at most age minus 14 years."
  },
  "sub": {
   "Ereignis vom ": "Event of ",

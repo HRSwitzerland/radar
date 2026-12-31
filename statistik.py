@@ -776,7 +776,7 @@ function zustand(){var p=new URLSearchParams(),av=artVal(),a=av?{value:av}:null;
  var k=chk('gtk');if(pvJa()){p.set('pv','1');if(k)p.set('k',k.value);}
  if(a&&a.value==='keine'){var g=chk('es-grund'),n=chk('es-neu'),d=chk('es-doku');if(g)p.set('g',g.value);if(g&&g.value==='wirt'&&n)p.set('nb',n.value);if(g&&g.value==='pers'&&d)p.set('dk',d.value);}
  return p.toString();}
-function hashSchreiben(){if(!touched)return;try{history.replaceState(null,'',location.pathname+location.search+'#'+zustand());}catch(e){}}
+function hashSchreiben(){if(!touched)return;try{history.replaceState(history.state,'',location.pathname+location.search+'#'+zustand());}catch(e){}}
 function hashLesen(){var h=location.hash.slice(1);if(h.indexOf('art=')<0)return false;var p=new URLSearchParams(h);
  var ha=p.get('art');if(ha==='337c')setR('es-typ','frist');else if(ha==='gt')setR('es-typ','ord');else if(ha){setR('es-typ','ord');setR('art',ha);}setR('es-modus',p.get('m')||'vor');setR('mv',p.get('mv')||'0');setR('gtk',p.get('k'));if(p.get('pv')==='1'||ha==='gt')setR('es-pv','ja');setR('es-grund',p.get('g'));setR('es-fg',p.get('fg'));setR('es-fz',p.get('fz'));setR('es-neu',p.get('nb'));setR('es-doku',p.get('dk'));
  [['es-dj','dj'],['es-alter','al'],['es-lohn','l']].forEach(function(x){var el=document.getElementById(x[0]);if(el&&p.get(x[1])!==null)el.value=p.get(x[1]);});
@@ -784,7 +784,7 @@ function hashLesen(){var h=location.hash.slice(1);if(h.indexOf('art=')<0)return 
  var fa=(p.get('f')||'').split('.');[].forEach.call(f.querySelectorAll('input[name=fak]'),function(x){x.checked=fa.indexOf(x.value)>=0;});
  var n=0;p.forEach(function(v,k){if(k!=='art')n++;});return n?3:1;}
 function nachSetzen(){toggle();altHinweis();if(AHC&&FAN)AHC.checked=FAN.checked;var mr=chk('es-modus');if(mr)mr.dispatchEvent(new Event('change'));}
-function neu(){f.reset();touched=false;try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}nachSetzen();run();
+function neu(){f.reset();touched=false;try{history.replaceState({esS:1},'',location.pathname+location.search);}catch(e){}nachSetzen();run();
  var t=document.getElementById('es-t-erg');if(t)tab(t.id);maxs=1;geh(1);}
 window.esHashJetzt=function(){touched=true;hashSchreiben();};
 function teilen(btn){touched=true;hashSchreiben();var u=location.href,sp=btn.querySelector('span');
@@ -802,7 +802,8 @@ document.addEventListener('click',function(e){var q=e.target.closest('.es-q');if
  var o=q.getAttribute('aria-expanded')==='true';q.setAttribute('aria-expanded',o?'false':'true');h.hidden=o;});
 /* Assistent: Schritte 1 Person, 2 Sachverhalt, 3 Ergebnis, 4 Bericht */
 var APP=document.getElementById('es-app'),ST=[].slice.call(document.querySelectorAll('.es-st')),PR=document.getElementById('es-prog'),cur=1,maxs=1;
-function geh(n,still){n=Math.max(1,Math.min(ST.length,n));var kgf=null;if(n>=3&&!pathOk()){kgf=still?null:pathFehlt();n=2;}if(n>=3){run();maxs=Math.max(maxs,ST.length);}cur=n;maxs=Math.max(maxs,n);
+function geh(n,still,pop){n=Math.max(1,Math.min(ST.length,n));var alt=cur;var kgf=null;if(n>=3&&!pathOk()){kgf=still?null:pathFehlt();n=2;}if(n>=3){run();maxs=Math.max(maxs,ST.length);}cur=n;maxs=Math.max(maxs,n);
+ if(!still&&!pop&&n!==alt){try{history.pushState({esS:n},'',location.href);}catch(e){}}
  ST.forEach(function(s){s.hidden=+s.dataset.s!==n;});
  if(PR)[].forEach.call(PR.querySelectorAll('button'),function(b){var i=+b.dataset.go;b.disabled=i>maxs;b.classList.toggle('es-done',i<n);if(i===n)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});
  if(APP)APP.dataset.s=n;
@@ -812,6 +813,9 @@ function geh(n,still){n=Math.max(1,Math.min(ST.length,n));var kgf=null;if(n>=3&&
  if(window.goatcounter&&window.goatcounter.count&&!still){try{window.goatcounter.count({path:'schaetzer-schritt-'+n,title:'Schätzer Schritt '+n,event:true});}catch(e){}}}
 window.esGeh=geh;
 document.addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(!b||!APP||!APP.contains(b)||b.disabled)return;e.preventDefault();geh(+b.dataset.go);});
+/* Vorwürfe der missbräuchlichen Kündigung gelten nicht weiter, wenn der Weg wechselt */
+var artVor=null;f.addEventListener('change',function(e){var n=e.target&&e.target.name;if(n!=='art'&&n!=='es-typ')return;var neu_=artVal();
+ if(artVor==='336a'&&neu_!=='336a')[].forEach.call(f.querySelectorAll('input[name=fak]:checked'),function(i){if(i.value!=='anhoerung')i.checked=false;});artVor=neu_;},true);
 f.addEventListener('submit',function(ev){ev.preventDefault();touched=true;geh(cur<2?2:3);});
 /* Hinweis bei älteren Personen mit langer Dienstzeit */
 var AH=document.getElementById('es-alt'),AHF=document.getElementById('es-alt-f'),AHA=document.getElementById('es-alt-ab'),AHC=document.getElementById('es-alt-anh'),FAN=f.querySelector('input[name=fak][value=anhoerung]');
@@ -834,7 +838,8 @@ function altHinweis(){kgZeigen();p1Warn();if(!AH)return;var art=artVal(),al=num(
  var x=art!==''&&art!=='gt'&&art!=='337c'&&al!==null&&dj!==null&&al>=55&&dj>=10,y=art!==''&&art!=='gt'&&al!==null&&dj!==null&&al>=50&&dj>=20;
  AHF.hidden=!x;AHA.hidden=!y;AH.hidden=!(x||y);}
 if(AHC&&FAN){AHC.addEventListener('change',function(){FAN.checked=AHC.checked;});FAN.addEventListener('change',function(){AHC.checked=FAN.checked;});}
-function init(){var g=hashLesen();if(g){touched=true;}nachSetzen();run();if(g===3)maxs=ST.length;geh(g===3?3:1,true);}
+function init(){var g=hashLesen();if(g){touched=true;}nachSetzen();run();artVor=artVal();if(g===3)maxs=ST.length;geh(g===3?3:1,true);try{history.replaceState({esS:cur},'',location.href);}catch(e){}}
+window.addEventListener('popstate',function(e){if(e.state&&e.state.esS)geh(e.state.esS,false,true);});
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,0);});else setTimeout(init,0);
 })();
 """
@@ -934,6 +939,7 @@ def bericht_teil(B_, up, R):
     dse = f' <a href="{up}datenschutz.html">Datenschutz</a>' if B_.HAS_PUBLISHER else ""
     doc_ico = '<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>'
     html_ = f"""<section id="es-s4" class="es-st es-st4" data-s="4" hidden aria-labelledby="es-b-h">
+<button type="button" class="es-back-top" data-go="3" aria-label="Zurück zu Schritt 3">← Zurück</button>
 <div class="es-b-kopf"><span class="es-b-ico">{doc_ico}</span><div><span class="es-st-nr">Letzter Schritt</span>
 <h2 id="es-b-h" tabindex="-1">Empfehlung und Bericht</h2>
 <p class="es-st-lead">Die wichtigsten Empfehlungen für deinen Fall auf einen Blick. Ausführlich begründet stehen sie im PDF-Bericht, zusammen mit Angaben zum Fall, Kostenrisiko, den ähnlichsten Urteilen und den Gesetzesartikeln im Anhang. Kostenlos.</p></div></div>
@@ -1062,15 +1068,15 @@ def build_rechner(B_, R, K):
 <div><span class="es-st-nr">Schritt 1</span><h2 id="es-s1-h" tabindex="-1">Um wen geht es?</h2>
 <p class="es-st-lead">Die Eckdaten der Person, der gekündigt werden soll oder gekündigt wurde. Alter und Dienstjahre beeinflussen die Entschädigung am stärksten.</p></div>
 <div class="calc-grid">
-<div class="field"><label for="es-alter">Alter bei der Kündigung</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-alter" data-d="-1" aria-label="1 weniger">−</button><input id="es-alter" type="number" min="16" max="70" inputmode="numeric" placeholder="z.B. 48"><button type="button" class="es-stepb" data-for="es-alter" data-d="1" aria-label="1 mehr">+</button></div></div>
-<div class="field"><label for="es-dj">Dienstjahre</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-dj" data-d="-1" aria-label="1 weniger">−</button><input id="es-dj" type="number" min="0" max="45" step="0.5" inputmode="decimal" placeholder="z.B. 6"><button type="button" class="es-stepb" data-for="es-dj" data-d="1" aria-label="1 mehr">+</button></div></div>
+<div class="field"><label for="es-alter">Alter bei der Kündigung</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-alter" data-d="-1" aria-label="1 weniger">−</button><input id="es-alter" type="number" min="16" max="75" inputmode="numeric" placeholder="z.B. 48"><button type="button" class="es-stepb" data-for="es-alter" data-d="1" aria-label="1 mehr">+</button></div></div>
+<div class="field"><label for="es-dj">Dienstjahre</label><div class="es-step"><button type="button" class="es-stepb" data-for="es-dj" data-d="-1" aria-label="1 weniger">−</button><input id="es-dj" type="number" min="0" max="50" step="0.5" inputmode="decimal" placeholder="z.B. 6"><button type="button" class="es-stepb" data-for="es-dj" data-d="1" aria-label="1 mehr">+</button></div></div>
 <div class="field"><label for="es-lohn">Monatslohn brutto in CHF</label><input id="es-lohn" type="number" min="0" step="100" inputmode="decimal" placeholder="z.B. 7500"><small>Optional, für Beträge in Franken und die Vergleichsrechnung</small><label class="es-chk es-13"><input type="checkbox" id="es-13"> 13. Monatslohn vereinbart</label></div>
 </div>
 <p class="es-kg-err" id="es-p1-warn" role="status" hidden>Prüfe Alter und Dienstjahre: So viele Dienstjahre sind in diesem Alter kaum möglich. Gerechnet wird mit höchstens Alter minus 14 Jahren.</p>
 <div class="es-nav"><span></span><button type="button" class="btn" data-go="2">Weiter zum Sachverhalt →</button></div>
 </section>
 <section id="es-s2" class="calc es-st" data-s="2" hidden aria-labelledby="es-s2-h">
-<div><span class="es-st-nr">Schritt 2</span><h2 id="es-s2-h" tabindex="-1">Was ist passiert?</h2>
+<div><button type="button" class="es-back-top" data-go="1" aria-label="Zurück zu Schritt 1">← Zurück</button><span class="es-st-nr">Schritt 2</span><h2 id="es-s2-h" tabindex="-1">Was ist passiert?</h2>
 <p class="es-st-lead">Beantworte die Fragen der Reihe nach. Es erscheinen nur die Fragen, die für deinen Fall wichtig sind.</p></div>
 {modus_html}
 <fieldset class="es-qb" id="es-q-typ"><legend>Welche Kündigung?</legend>
@@ -1132,7 +1138,7 @@ def build_rechner(B_, R, K):
 </details>
 </div>
 <p class="es-kg-err" id="es-path-err" role="alert" hidden>Bitte beantworte noch die offenen Fragen.</p>
-<div class="es-nav"><button type="button" class="es-back" data-go="1">← Zurück</button><button class="btn es-go" type="submit">Ergebnis anzeigen →</button></div>
+<div class="es-nav"><button type="button" class="es-back" data-go="1">← Zurück zur Person</button><button class="btn es-go" type="submit">Ergebnis anzeigen →</button></div>
 </section>
 </form>"""
     doc_svg = '<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>'
@@ -1141,7 +1147,7 @@ def build_rechner(B_, R, K):
 <button type="button" class="btn" data-go="4">Zu Empfehlung und Bericht →</button></div></div>""" if bericht_html else
            f'<div id="es-nl" class="es-nl" hidden>{B_.nl_inline(up, "Neue Urteile zu Kündigung und Entschädigung", "Jeden Dienstag die neuen Entscheide zu Kündigungen, kurz eingeordnet aus Arbeitgebersicht, dazu die wichtigsten HR-News der Woche. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>')
     s3 = f"""<section id="es-s3" class="es-st es-st3" data-s="3" hidden aria-labelledby="es-s3-h">
-<div><span class="es-st-nr">Schritt 3</span><h2 id="es-s3-h" tabindex="-1">Das Ergebnis</h2></div>
+<div><button type="button" class="es-back-top" data-go="2" aria-label="Zurück zu Schritt 2">← Zurück</button><span class="es-st-nr">Schritt 3</span><h2 id="es-s3-h" tabindex="-1">Das Ergebnis</h2></div>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
 {cta}
 <details class="es-mehr"><summary>Mehr Details: Einordnung, ähnlichste Urteile und Berechnung</summary>
