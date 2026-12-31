@@ -1657,3 +1657,11 @@ table.cmp th, table.cmp td { hyphens: auto; -webkit-hyphens: auto; hyphenate-lim
 .es-qb > .es-info { margin: 10px 0 0 2px; }
 .es-info[hidden] { display: none !important; }
 .es-segs-col .es-seg span { border-radius: 14px; }
+/* Feinschliff nach Testlauf */
+.es-prog span { white-space: normal; line-height: 1.2; overflow: visible; text-overflow: clip; }
+.es-more #es-kd-home + fieldset, .es-more fieldset + fieldset { margin-top: 18px; }
+:root[data-theme="dark"] .es-b-privat { background: #1d3a2f; color: #e3f6ec; }
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .es-b-privat { background: #1d3a2f; color: #e3f6ec; } }
+#es-p1-warn { color: #8a5a00; font-weight: 500; background: #fff6e0; border-radius: 10px; padding: 10px 12px; font-size: .92rem; }
+:root[data-theme="dark"] #es-p1-warn { color: #f3d28a; background: #3a2f14; }
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) #es-p1-warn { color: #f3d28a; background: #3a2f14; } }

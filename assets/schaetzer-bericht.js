@@ -161,7 +161,7 @@
       h += '<p class="es-vg-note">' + T('Bei einer Persönlichkeitsverletzung geht es um die Genugtuung oben. Kläre die Vorwürfe ab und nimm die Fürsorgepflicht wahr, bevor du über eine Kündigung entscheidest.') + '</p>';
     } else {
       h += '<div id="es-vg-res"></div>';
-      if (S.lohn) h += '<details class="es-vg-ann"><summary>' + T('Annahmen zu den Kosten anpassen') + '</summary><div class="calc-grid es-vg-grid">' +
+      if (S.lohn && !S.null0) h += '<details class="es-vg-ann"><summary>' + T('Annahmen zu den Kosten anpassen') + '</summary><div class="calc-grid es-vg-grid">' +
         (S.art === '337c' ? '<div class="field"><label for="vg-frist">' + T('Kündigungsfrist, die bei fristloser Kündigung wegfällt (Monate)') + '</label><input id="vg-frist" type="number" min="0" max="12" step="0.5" value="' + fristDefault(S.dj) + '"></div>' : '') +
         '<div class="field"><label for="vg-anwalt">' + T('Eigene Anwaltskosten bis zum Urteil (CHF)') + '</label><input id="vg-anwalt" type="number" min="0" step="500" value="8000"></div>' +
         '<div class="field"><label for="vg-partei">' + T('Parteientschädigung, falls verloren (CHF)') + '</label><input id="vg-partei" type="number" min="0" step="500" value="5000"></div>' +
@@ -265,7 +265,7 @@
       if (has('gewerkschaft')) add('Unabhängigen Grund belegen', T('Bei Gewerkschaftstätigkeit oder Personalvertretung nur mit klar dokumentiertem, davon unabhängigem Grund kündigen (Art. 336 Abs. 2 OR).'));
       if (S.art === 'glg' || has('schwanger')) add('Geschlechtsneutral begründen', T('Kein Bezug zu Geschlecht, Schwangerschaft oder Familie. Macht die Person eine Diskriminierung glaubhaft, musst du den sachlichen Grund beweisen (Art. 6 GlG).'));
       if (!gt) add('Grund sauber dokumentieren', T('Kündigungsgrund sachlich festhalten: Gespräche, Zielvereinbarungen und Vorfälle mit Datum. Auf Verlangen musst du die Kündigung schriftlich begründen (Art. 335 Abs. 2 OR).'));
-      if (!gt && S.art !== '337c' && !(S.keine && S.grund === 'wirt') && !(S.keine && S.dk === 'nein')) add('Vorher verwarnen', T('Bei Leistungs- oder Verhaltensmängeln zuerst schriftlich verwarnen und eine Frist zur Verbesserung setzen. So ist der Grund belegt und die Kündigung nachvollziehbar.'));
+      if (!gt && S.art !== '337c' && !(S.keine && S.grund === 'wirt') && !(S.keine && S.dk)) add('Vorher verwarnen', T('Bei Leistungs- oder Verhaltensmängeln zuerst schriftlich verwarnen und eine Frist zur Verbesserung setzen. So ist der Grund belegt und die Kündigung nachvollziehbar.'));
       if (!gt && (has('anhoerung') || alt)) add('Anhören statt überrumpeln', T('Gib der Person Gelegenheit, Stellung zu nehmen, bevor du entscheidest. Eine brüske Kündigung ohne Anhörung kann missbräuchlich sein.'));
       if (S.mv && S.mv.b) add('Fehlverhalten festhalten', T('Ein Mitverschulden der Person senkt die Entschädigung, aber nur, wenn es belegt ist. Halte Vorfälle schriftlich fest.'));
       if (abg) add('Abgangsentschädigung klären', T('Ab 50 Jahren und 20 Dienstjahren ist eine Abgangsentschädigung geschuldet, soweit Pensionskassenleistungen des Arbeitgebers sie nicht abdecken (Art. 339b bis 339d OR).'));
@@ -313,7 +313,7 @@
     // Fristlos: zu spät, ohne Verwarnung oder nur Verdacht = hoch; schwerer Grund rasch umgesetzt = eine Stufe tiefer
     if (S.art === '337c' && S.fk) { if (S.fk.z === 'nein' || S.fk.g === 'ohne' || S.fk.g === 'verdacht') st = 2; else if (S.fk.z === 'ja') st = Math.max(0, st - 1); }
     // Ältere Person mit langer Dienstzeit: erhöhte Fürsorgepflicht; fehlt die Anhörung, ist das Risiko hoch
-    if (S.art !== '337c' && S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10) st = Math.max(st, (S.fac || []).indexOf('anhoerung') >= 0 ? 2 : 1);
+    if (!S.null0 && S.art !== '337c' && S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10) st = Math.max(st, (S.fac || []).indexOf('anhoerung') >= 0 ? 2 : 1);
     if (vor && (S.fac || []).indexOf('schwanger') >= 0) st = 2;
     var r = [{ t: T('Geringes Kostenrisiko'), c: '#1f8a62', b: '#e3f6ec' }, { t: T('Mittleres Kostenrisiko'), c: '#b9780a', b: '#fff3d6' }, { t: T('Hohes Kostenrisiko'), c: '#d9452f', b: '#ffece6' }][st];
     r.st = st; return r;
@@ -435,15 +435,6 @@
       kpi(T('Zusätzlich möglich: Genugtuung'), chfR(S.gt.lo, S.gt.hi), T('nur bei schwerer Persönlichkeitsverletzung'), C.sun),
       kpi(T('Am häufigsten'), T('rund {0}', chf5(S.gt.med)), T('in Franken')))] });
 
-    // Link zur Schätzung als QR-Code: Die Angaben stecken im Teil hinter «#», der nicht an den Server geht; Name und Sachverhalt sind nicht dabei
-    var lnk = linkZurSchaetzung();
-    if (lnk) c.push({ margin: [0, 8, 0, 0], columns: [
-      { width: 62, qr: lnk, fit: 62, foreground: C.ink },
-      { width: '*', margin: [8, 4, 0, 0], stack: [
-        { text: T('Schätzung online öffnen und Angaben ändern'), bold: true, fontSize: 9.2 },
-        { text: T('QR-Code scannen oder Link öffnen: Die Angaben zum Fall stecken im Link selbst und werden nicht bei HR Radar gespeichert. Name und Sachverhalt sind nicht enthalten.'), style: 'small', color: C.muted, margin: [0, 2, 0, 2] },
-        { text: T('Zur Schätzung'), link: lnk, color: C.lila, fontSize: 8.5 }] }] });
-
     // 3. Vergleich
     if (!gt && vor && V) {
       c.push({ text: (S.art === '337c' ? T('Falls die Kündigung angefochten wird und das Gericht der Person recht gibt, kostet das die Arbeitgeberin insgesamt rund {0}, inklusive Lohn für die Kündigungsfrist, Anwalts- und Gerichtskosten (Annahmen: eigene Anwaltskosten {1}, Parteientschädigung {2}, Gerichtskosten {3}).', chfR(V.verl.lo, V.verl.hi), chf(V.anwalt), chf(V.partei), V.gk ? chf(V.gk) : T('keine')) : T('Falls die Kündigung angefochten wird und das Gericht der Person recht gibt, kostet das die Arbeitgeberin insgesamt rund {0}, inklusive Anwalts- und Gerichtskosten (Annahmen: eigene Anwaltskosten {1}, Parteientschädigung {2}, Gerichtskosten {3}).', chfR(V.verl.lo, V.verl.hi), chf(V.anwalt), chf(V.partei), V.gk ? chf(V.gk) : T('keine'))), style: 'body', margin: [0, 6, 0, 0] });
@@ -467,6 +458,15 @@
         c.push({ text: T('Annahmen:') + ' ' + ann.join('; ') + '. ' + T('Lohn ist sozialversicherungspflichtig, eine gerichtlich festgesetzte Entschädigung nach Art. 336a bzw. 337c Abs. 3 OR nicht.'), style: 'small', color: C.muted });
       }
     }
+
+    // Link zur Schätzung als QR-Code: Die Angaben stecken im Teil hinter «#», der nicht an den Server geht; Name und Sachverhalt sind nicht dabei
+    var lnk = linkZurSchaetzung();
+    if (lnk) c.push({ margin: [0, 8, 0, 0], columns: [
+      { width: 62, qr: lnk, fit: 62, foreground: C.ink },
+      { width: '*', margin: [8, 4, 0, 0], stack: [
+        { text: T('Schätzung online öffnen und Angaben ändern'), bold: true, fontSize: 9.2 },
+        { text: T('QR-Code scannen oder Link öffnen: Die Angaben zum Fall stecken im Link selbst und werden nicht bei HR Radar gespeichert. Name und Sachverhalt sind nicht enthalten.'), style: 'small', color: C.muted, margin: [0, 2, 0, 2] },
+        { text: T('Zur Schätzung'), link: lnk, color: C.lila, fontSize: 8.5 }] }] });
 
     // 4. Prüfliste / Tipps (vor der Kündigung vor den Urteilen)
     var tp = empf(S, vor);
@@ -563,7 +563,7 @@
 
   window.esNach = function () {
     var S = window.ES_LAST;
-    if (modus() === 'vor') vorRender(S); else { vgRender(S); chip(null); }
+    if (modus() === 'vor') vorRender(S); else { vgRender(S); chip(S && S.art !== 'gt' ? ampel(S, S.lohn ? vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) : null, false) : null); }
     empfRender(S);
     var tv = $('es-t-vg'); if (tv) tv.textContent = modus() === 'vor' ? T('Risikoanalyse') : T('Vergleich');
     if (window.esUmschalten) window.esUmschalten();
