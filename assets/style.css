@@ -1725,3 +1725,12 @@ table.cmp th, table.cmp td { hyphens: auto; -webkit-hyphens: auto; hyphenate-lim
 .nav-kc::after { content: ""; position: absolute; top: 6px; right: -2px; width: 7px; height: 7px; border-radius: 50%; background: #8b5cf6; }
 /* Hauptnavigation mit Kündigungscheck: auf mittleren Breiten kompakter, Home über das Logo */
 @media (min-width: 521px) { nav.main { gap: 0; } nav.main a.nav-home { display: none; } nav.main a { padding: 9px 8px; } nav.main a.cta { padding: 10px 16px; } }
+/* Kündigungscheck: Vergleich fristloser Kündigungen nach Grund */
+.es-fe { margin: 2px 0 12px; }
+.es-fe-t { margin: 10px 0 4px; font-size: .82rem; font-weight: 700; color: var(--muted); }
+.es-fe-a { display: inline-block; font-size: .72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; vertical-align: 1px; }
+.es-fe-a.h1 { background: rgba(90,70,214,.16); color: #4a38c0; }
+:root[data-theme="dark"] .es-fe-a.h1 { color: #c9c0ff; }
+.es-fe-a.h0 { background: var(--us-track, #f1eef7); color: var(--muted); }
+.es-fg-h[hidden] { display: none !important; }
+#es-fs-f .es-seg span { font-weight: 500; }

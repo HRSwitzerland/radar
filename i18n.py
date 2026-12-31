@@ -201,11 +201,17 @@ def _tr_ldjson(block):
     return m.group(1) + json.dumps(walk(data), ensure_ascii=False) + m.group(3)
 
 
+# Einzelwörter, die in JSON-Daten (z.B. Gerichtsnamen) trotzdem übersetzt werden
+_JS_WORDS = {"Bundesgericht"}
+
+
 def _tr_script(block):
     if 'type="application/ld+json"' in block[:80]:
         return _tr_ldjson(block)
     def rep(m):
         q, s = m.group(1), m.group(2)
+        if s in _JS_WORDS and s in _EXACT:
+            return q + _EXACT[s] + q
         if not re.search(r"[A-Za-zÄÖÜäöü]{3}", s) or s.startswith(("http", ".", "#", "/")) or re.fullmatch(r"[\w.\-/:]+", s):
             return m.group(0)
         out = s

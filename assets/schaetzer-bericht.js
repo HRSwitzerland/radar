@@ -61,6 +61,8 @@
       // rasch umgesetzt = gering, bei einer einzelnen Verfehlung ab 5 Dienstjahren mittel, ab 15 hoch (vgl. BGer 4A_444/2026)
       if (S.fk.z === 'nein' || S.fk.g === 'ohne' || S.fk.g === 'verdacht') st = 2;
       else if (S.fk.g === 'schwer' && S.dj !== null) st = S.dj >= 15 ? 2 : (S.dj >= 5 ? 1 : 0);
+      // Grenzfall (einmalig, eher leicht, ohne Verwarnung): mittel, nach zehn Dienstjahren hoch
+      else if (S.fk.g === 'mittel') st = S.dj !== null && S.dj >= 10 ? 2 : 1;
       if (st > 0) n = 1;
     } else if (S.art === '337c') { st = 2; n = 1; }
     else if (S.art === 'glg') { st = 2; n = 1; } // Art. 6 GlG: Glaubhaftmachen genügt
@@ -302,6 +304,7 @@
       if (S.keine && S.grund === 'wirt' && S.nb !== 'ja') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung. Schreibe die Stelle mindestens sechs Monate lang nicht neu aus, sonst wirkt der Grund vorgeschoben.'));
       if (S.keine && S.grund === 'pers' && S.dk === 'nein') add('Eskalation nachholen', T('Bevor du kündigst: Mängel besprechen, schriftlich verwarnen und eine Frist zur Verbesserung setzen. So wird aus einem Risikofall meist ein sauberer Fall.'));
       if (S.art === '337c' && S.fk && S.fk.z === 'nein') add('Rasch handeln oder ordentlich kündigen', T('Fristlos kündigen kannst du nur innert zwei bis drei Arbeitstagen, nachdem der Grund bekannt ist. Ist diese Frist vorbei, kündige ordentlich und stelle die Person allenfalls frei.'));
+      if (S.art === '337c' && S.fk && S.fk.g === 'mittel') add('Verwarnung statt fristloser Kündigung prüfen', T('Bei einem einmaligen, eher leichten Vorfall ist eine fristlose Kündigung ein Grenzfall. Sicherer ist eine schriftliche Verwarnung mit Androhung der fristlosen Kündigung im Wiederholungsfall oder eine ordentliche Kündigung mit Freistellung.'));
       if (S.art === '337c' && S.fk && S.fk.g === 'schwer' && S.dj !== null && S.dj >= 5) add('Dienstzeit mitbedenken', T('Je länger jemand angestellt ist, desto höher ist die Hürde für eine fristlose Kündigung wegen eines einmaligen Vorfalls. Nach über neun Dienstjahren reichte etwa ein Handywurf in Richtung des Vorgesetzten nicht (BGer 4A_444/2026). Prüfe, ob eine ordentliche Kündigung mit Freistellung genügt.'));
       if (S.art === '337c') add('Fristlos nur im Ausnahmefall', T('Nur bei schwerer Verfehlung oder wiederholtem Fehlverhalten trotz Verwarnung, und innert zwei bis drei Arbeitstagen nach Kenntnis.'));
       if (S.art === '337c') add('Lieber ordentlich kündigen und freistellen', T('Reicht der Grund für eine fristlose Kündigung nicht klar aus, kündige ordentlich und stelle die Person frei: Das kostet meist weniger. Ist das Fehlverhalten noch nicht schwer genug für eine Kündigung, sprich zuerst eine schriftliche Verwarnung aus.'));
@@ -320,6 +323,7 @@
       if (!gt) add('Respektvoll kündigen', T('Kündigungsgespräch vorbereiten und unter vier Augen sachlich führen. Freistellung, ein faires Zeugnis und Unterstützung bei der Stellensuche entschärfen Konflikte.'));
     } else {
       if (has('schwanger')) add('Gültigkeit der Kündigung prüfen', T('Wurde während der Schwangerschaft gekündigt, ist die Kündigung nichtig (Art. 336c OR). Kläre das sofort und sprich sie allenfalls nach der Sperrfrist neu aus.'));
+      if (S.art === '337c' && S.fk && S.fk.g === 'mittel') add('Grenzfall: Vergleich prüfen', T('Bei einem einmaligen, eher leichten Vorfall halten Gerichte eine fristlose Kündigung oft nicht für gerechtfertigt. Rechne mit Lohn bis Ende der ordentlichen Frist und einer Entschädigung, und prüfe einen Vergleich.'));
       if (S.art === '337c' && S.fk && S.fk.g === 'schwer' && S.dj !== null && S.dj >= 5) add('Dienstzeit mitbedenken', T('Nach langer Dienstzeit beurteilen Gerichte eine fristlose Kündigung wegen eines einmaligen Vorfalls streng. Nach über neun Dienstjahren reichte etwa ein Handywurf in Richtung des Vorgesetzten nicht (BGer 4A_444/2026). Rechne mit Lohn bis Ende der ordentlichen Frist und einer Entschädigung, und prüfe einen Vergleich.'));
       if (S.art === '337c') add('Rechtfertigung kritisch prüfen', T('Ist der wichtige Grund nicht klar belegt, schuldet die Arbeitgeberin den Lohn bis zum Ende der ordentlichen Kündigungsfrist und allenfalls eine Entschädigung. Ein frühes Angebot kann einen Prozess vermeiden.'));
       if (gt || has('persoenlichkeit')) add('Konflikt abklären, Person schützen', T('Mobbing- oder Belästigungsvorwürfe untersuchen, etwa durch eine externe Stelle, und Schutzmassnahmen treffen (Art. 328 OR). Eine Kündigung ersetzt diese Pflicht nicht.'));
@@ -456,7 +460,7 @@
       lr(rechts, T('Art'), S.keine ? (S.grund === 'wirt' ? T('Ordentliche Kündigung aus wirtschaftlichen Gründen') : (S.grund === 'pers' ? T('Ordentliche Kündigung aus persönlichen Gründen') : T('Ordentliche Kündigung ohne besonderen Grund'))) : (ARTK[S.art] || ''));
       if (S.keine && S.grund === 'wirt' && S.nb) lr(rechts, T('Stelle neu besetzt'), S.nb === 'ja' ? T('ja') : T('nein'));
       if (S.keine && S.grund === 'pers' && S.dk) lr(rechts, T('Eskalation dokumentiert'), S.dk === 'ja' ? T('ja') : T('nein'));
-      if (S.fk) { lr(rechts, T('Grund der fristlosen Kündigung'), { schwer: T('schwere Verfehlung'), verw: T('Fehlverhalten trotz Verwarnung'), ohne: T('ohne vorherige Verwarnung'), verdacht: T('Verdacht') }[S.fk.g] || ''); lr(rechts, T('Innert 2–3 Arbeitstagen'), S.fk.z === 'ja' ? T('ja') : T('nein')); lr(rechts, T('Ordentliche Kündigungsfrist'), T('{0} Monate', fm(fristS(S)))); }
+      if (S.fk) { if (S.fk.cl) lr(rechts, T('Vorfall'), S.fk.cl + (S.fk.sl ? ' (' + S.fk.sl + ')' : '')); if (S.fk.c) { lr(rechts, T('Belegt'), S.fk.b === 'nein' ? T('nein, erst ein Verdacht') : T('ja')); if (S.fk.b === 'ja') lr(rechts, T('Vorher verwarnt'), S.fk.v === 'ja' ? T('ja') : T('nein')); if (S.fk.kd) lr(rechts, T('Kader- oder Vertrauensstellung'), S.fk.kd === 'ja' ? T('ja') : T('nein')); } lr(rechts, T('Einstufung'), { schwer: T('schwere Verfehlung'), mittel: T('Grenzfall ohne Verwarnung'), verw: T('Fehlverhalten trotz Verwarnung'), ohne: T('ohne vorherige Verwarnung'), verdacht: T('Verdacht') }[S.fk.g] || ''); lr(rechts, T('Innert 2–3 Arbeitstagen'), S.fk.z === 'ja' ? T('ja') : T('nein')); lr(rechts, T('Ordentliche Kündigungsfrist'), T('{0} Monate', fm(fristS(S)))); }
       var umst = (S.facU || S.fac || []).filter(function (k) { return k !== 'persoenlichkeit'; }).map(function (k) { return FK[k] || k; }).join(', ');
       lr(rechts, T('Umstände'), umst || T('keine'));
       if (S.gt) lr(rechts, T('Persönlichkeitsverletzung'), GK[S.gt.k] || T('ja'));
@@ -561,6 +565,20 @@
         { text: gt ? (GK[u.k] || '–') : merkmale(u), style: 'td' }, { text: gt ? chf(u.b) : fm(u.m) + ' ' + ml(u.m), style: 'td', alignment: 'right', noWrap: true }]);
     });
     c.push({ table: { headerRows: 1, widths: [98, 100, '*', 58], body: tb }, layout: LAY });
+    if (S.fe && S.fe.n) {
+      var fe = S.fe, ft = T('In {0} veröffentlichten Urteilen zum Grund «{1}» hielt die fristlose Kündigung in {2} % der Fälle, über alle Gründe in {3} %.', fe.n, fe.lab, fe.p, fe.tp);
+      if (fe.sub) ft += ' ' + T('{0}: {1} % ({2} Urteile).', fe.sub.lab, fe.sub.p, fe.sub.n);
+      ft += ' ' + T('Die Quoten vergleichen die Gründe untereinander; vor Gericht kommen vor allem Grenzfälle. Die Ampel stützt sich auf die rechtliche Einstufung.');
+      c.push({ text: T('Vergleichbare Urteile zur fristlosen Kündigung'), bold: true, fontSize: 10, margin: [0, 10, 0, 3] });
+      c.push({ text: ft, style: 'body', margin: [0, 0, 0, 5] });
+      var tf = [[{ text: T('Urteil'), style: 'th' }, { text: T('Gericht, Jahr'), style: 'th' }, { text: T('Merkmale'), style: 'th' }, { text: T('Ergebnis'), style: 'th', alignment: 'right' }]];
+      (fe.top || []).slice(0, 4).forEach(function (x) {
+        var mk = []; if (x[4] >= 0) mk.push(T('{0} Dienstjahre', fm(x[4]))); if (x[1] === 1) mk.push(T('vorher verwarnt')); if (x[2] === 0) mk.push(T('nur Verdacht')); if (x[3] === 1) mk.push(T('Kader oder Vertrauensstellung'));
+        var url = x[9] ? 'https://entscheidsuche.ch/docs/' + x[9] : 'https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=simple_query&query_words=' + encodeURIComponent(x[7]) + '&top_subcollection_aza=all&from_date=&to_date=&x=0&y=0';
+        tf.push([{ text: x[7], link: url, color: C.lila, style: 'td' }, { text: x[8] + ', ' + x[6], style: 'td' }, { text: mk.join(', ') || '–', style: 'td' }, { text: x[5] ? T('hielt') : T('hielt nicht'), style: 'td', alignment: 'right', noWrap: true }]);
+      });
+      c.push({ table: { headerRows: 1, widths: [98, 100, '*', 58], body: tf }, layout: LAY });
+    }
     }
 
 
