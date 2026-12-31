@@ -2301,7 +2301,13 @@
   "Ohne Gespräche, schriftliche Verwarnung und Frist zur Verbesserung lässt sich der Grund schlecht belegen. Dann steigt das Risiko, dass ein Gericht einen anderen, missbräuchlichen Grund annimmt. Die Spanne zeigt, was Gerichte in solchen Fällen zusprachen.": "Sans entretiens, avertissement écrit et délai pour s’améliorer, le motif est difficile à prouver. Le risque augmente alors qu’un tribunal retienne un autre motif, abusif. La fourchette montre ce que les tribunaux ont accordé dans de tels cas.",
   "Der Grund ist sauber, aber:": "Le motif est propre, mais :",
   "Die angekreuzten Umstände oder das Alter mit langer Dienstzeit bergen ein Risiko. Die Spanne zeigt, was Gerichte in vergleichbaren Fällen zusprachen.": "Les circonstances cochées ou l’âge avec de longues années de service comportent un risque. La fourchette montre ce que les tribunaux ont accordé dans des cas comparables.",
-  "Eine Kündigung aus wirtschaftlichen Gründen ist zulässig, wenn die Stelle tatsächlich wegfällt. Halte die Gründe fest, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und schreibe die Stelle mindestens sechs Monate lang nicht neu aus.": "Un licenciement pour motifs économiques est admissible si le poste est réellement supprimé. Consigne les motifs, par exemple réorganisation, baisse du chiffre d’affaires ou nouvelle répartition des tâches, et ne remets pas le poste au concours pendant au moins six mois."
+  "Eine Kündigung aus wirtschaftlichen Gründen ist zulässig, wenn die Stelle tatsächlich wegfällt. Halte die Gründe fest, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und schreibe die Stelle mindestens sechs Monate lang nicht neu aus.": "Un licenciement pour motifs économiques est admissible si le poste est réellement supprimé. Consigne les motifs, par exemple réorganisation, baisse du chiffre d’affaires ou nouvelle répartition des tâches, et ne remets pas le poste au concours pendant au moins six mois.",
+  "Kündigungscheck": "Check licenciement",
+  "Kündigungscheck: Risiko und Entschädigung": "Check licenciement : risque et indemnité",
+  "Kündigungscheck:": "Check licenciement :",
+  "Statistik und Kündigungscheck →": "Statistique et check licenciement →",
+  "Kündigungscheck: Risiko und Entschädigung bei Kündigung": "Check licenciement : risque et indemnité en cas de licenciement",
+  "Diese Werte rechnet der Kündigungscheck in jede Schätzung ein.": "Le check licenciement intègre ces valeurs dans chaque estimation."
  },
  "sub": {
   "Ereignis vom ": "Événement du ",

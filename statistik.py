@@ -292,7 +292,7 @@ def build_page(B_, R, BG, K):
     plus20 = ko["dj"] * (math.log(21) - math.log(3))
     dj_bsp = (f"20 statt 2 Jahre im Betrieb war, erhielt bei sonst gleichen Umständen rund {fmt(plus20)} Monatslöhne mehr. "
               f"Das Alter wirkt zusätzlich, aber schwächer, weil ältere Personen meist auch mehr Dienstjahre haben: rund {fmt(ko['al'], 2)} Monatslöhne pro zehn Jahre über 45. "
-              f"Diese Werte rechnet der Kündigungskosten-Schätzer in jede Schätzung ein.")
+              f"Diese Werte rechnet der Kündigungscheck in jede Schätzung ein.")
     # Kantone (BGer nach Vorinstanz)
     bk = [(f"{KANTON_NAME.get(k, k)}", fmt(v[2], 0) + " %", v[0]) for k, v in R["bger_kanton"] if v[0] >= 10]
     kant_rows = []
@@ -355,7 +355,7 @@ def build_page(B_, R, BG, K):
 <div class="us-ents">{ent_html}</div>
 <p class="us-note">Anzahl Urteile nach zugesprochener Entschädigung in Monatslöhnen; «1–2» heisst mehr als 1 bis und mit 2 Monatslöhne.</p>
 {ent_tab}
-<p>Was die Höhe bestimmt, hat das Bundesgericht immer wieder festgehalten: die Schwere des Fehlverhaltens der kündigenden Partei, die Art, wie gekündigt wurde, die Dauer des Arbeitsverhältnisses, das Alter und die Chancen auf dem Arbeitsmarkt, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden. Genau diese Merkmale kannst du im <a href="{up}rechner/entschaedigung.html">Kündigungskosten-Schätzer</a> eingeben.</p>
+<p>Was die Höhe bestimmt, hat das Bundesgericht immer wieder festgehalten: die Schwere des Fehlverhaltens der kündigenden Partei, die Art, wie gekündigt wurde, die Dauer des Arbeitsverhältnisses, das Alter und die Chancen auf dem Arbeitsmarkt, die wirtschaftlichen Folgen und ein allfälliges Mitverschulden. Genau diese Merkmale kannst du im <a href="{up}rechner/entschaedigung.html">Kündigungscheck</a> eingeben.</p>
 
 <h2 id="dienstjahre">Was Dienstjahre und Alter ausmachen</h2>
 <p>Je länger jemand im Betrieb war und je älter die Person ist, desto höher fällt die Entschädigung aus. Das Bundesgericht nennt beides ausdrücklich als Kriterien, und die Urteile zeigen es deutlich: Wer {dj_bsp}</p>
@@ -624,7 +624,7 @@ n0:'Wie oft gab es gar nichts?',n1:'In rund',n336:'% der ausgewerteten Urteile z
 t1:'Treffsicherheit:',t2:'Rechnet man den Schätzer für jedes Urteil ohne dieses Urteil nach, lag der tatsächliche Betrag in',t3:'% der Fälle in der Spanne; der wahrscheinlichste Wert lag im Mittel',t4:'Monatslöhne daneben.',
 gk:{mobbing:'Mobbing oder sexuelle Belästigung',ruf:'Rufschädigung oder ungerechtfertigter Verdacht',diskrim:'Diskriminierung, z.B. wegen Schwangerschaft',andere:'Verletzende Kündigung oder andere Verletzung der Fürsorgepflicht'},
 ph1:'Zusätzliche Genugtuung:',ph2:'Nur bei einer schweren Verletzung der Persönlichkeit, die über die Kündigung hinausgeht. In den ausgewerteten Urteilen meist',ph3:'Wähle oben «Persönlichkeitsverletzung oder Mobbing», um sie für deinen Fall zu schätzen.',
-z1:'Keine Entschädigung zu erwarten: Nach deinen Angaben ist die Kündigung nicht missbräuchlich.',zw1:'Wirtschaftliche Gründe, die Stelle fällt weg:',zw2:'Eine Kündigung aus wirtschaftlichen Gründen ist zulässig, wenn die Stelle tatsächlich wegfällt. Halte die Gründe fest, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und schreibe die Stelle mindestens sechs Monate lang nicht neu aus.',zp1:'Persönliche Gründe, Eskalation dokumentiert:',zp2:'Wurden die Mängel besprochen, schriftlich verwarnt und eine Frist zur Verbesserung gesetzt, ist die Kündigung in aller Regel nicht missbräuchlich.',zr:'Restrisiko: Missbräuchlich kann eine Kündigung trotzdem sein, wenn der wahre Grund ein anderer ist oder die Art der Kündigung verletzend war. Das muss die gekündigte Person beweisen.',zu:'Ist die Kündigung nicht missbräuchlich, spricht das Gericht keine Entschädigung zu. Vergleichbare Urteile mit Entschädigung zeigt der Schätzer, wenn die Stelle neu besetzt wird, die Eskalation nicht dokumentiert ist oder heikle Umstände vorliegen.',kw1:'Stelle wird neu besetzt:',kw2:'Wird die Stelle nach einer Kündigung aus wirtschaftlichen Gründen neu besetzt, wirkt der Grund vorgeschoben. Dann prüft das Gericht, ob der wahre Grund missbräuchlich war. Die Spanne zeigt, was Gerichte in solchen Fällen zusprachen.',kp1:'Eskalation nicht dokumentiert:',kp2:'Ohne Gespräche, schriftliche Verwarnung und Frist zur Verbesserung lässt sich der Grund schlecht belegen. Dann steigt das Risiko, dass ein Gericht einen anderen, missbräuchlichen Grund annimmt. Die Spanne zeigt, was Gerichte in solchen Fällen zusprachen.',kf1:'Der Grund ist sauber, aber:',kf2:'Die angekreuzten Umstände oder das Alter mit langer Dienstzeit bergen ein Risiko. Die Spanne zeigt, was Gerichte in vergleichbaren Fällen zusprachen.',k1:'Keine besonderen Gründe:',k2:'Eine ordentliche Kündigung braucht in der Schweiz keinen besonderen Grund. Die Spanne oben zeigt, was Gerichte zusprachen, wenn sie eine Kündigung doch als missbräuchlich beurteilten, etwa wegen des wahren Grundes oder der Art der Kündigung.',al1:'Ältere Mitarbeitende:',al2:'Bei Personen ab 55 sprachen die Gerichte im Mittel',al3:'Monatslöhne zu (mittlere Hälfte',al4:'über alle Altersgruppen',al6:'Fehlt die Anhörung oder die Suche nach milderen Lösungen, ist das Risiko einer missbräuchlichen Kündigung deutlich erhöht.',al5:'Für ältere Mitarbeitende mit langer Dienstzeit gilt eine erhöhte Fürsorgepflicht: vor der Kündigung anhören und mildere Lösungen prüfen. Das Alter allein macht eine Kündigung aber nicht missbräuchlich, massgebend sind alle Umstände.',
+fv:'Kündigung geplant',fn:'Kündigung ausgesprochen',fa:{keine:'Ordentliche Kündigung ohne besondere Gründe','336a':'Ordentliche Kündigung, Vorwurf: missbräuchlich',glg:'Ordentliche Kündigung, Vorwurf: Diskriminierung',gt:'Persönlichkeitsverletzung oder Mobbing','337c':'Fristlose Kündigung'},fw0:'wirtschaftlich, Stelle fällt weg',fw1:'wirtschaftlich, Stelle wird neu besetzt',fp0:'persönlich, Eskalation dokumentiert',fp1:'persönlich, Eskalation nicht dokumentiert',lb336:'Entschädigung, falls ein Gericht die Kündigung als missbräuchlich beurteilt:',lb337:'Entschädigung, falls die fristlose Kündigung ungerechtfertigt war, zusätzlich zum Lohn bis Ende der Kündigungsfrist:',lbglg:'Entschädigung, falls ein Gericht eine Diskriminierung bejaht:',lbgt:'Genugtuung, falls ein Gericht eine schwere Verletzung bejaht:',z1:'Keine Entschädigung zu erwarten: Nach deinen Angaben ist die Kündigung nicht missbräuchlich.',zw1:'Wirtschaftliche Gründe, die Stelle fällt weg:',zw2:'Eine Kündigung aus wirtschaftlichen Gründen ist zulässig, wenn die Stelle tatsächlich wegfällt. Halte die Gründe fest, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und schreibe die Stelle mindestens sechs Monate lang nicht neu aus.',zp1:'Persönliche Gründe, Eskalation dokumentiert:',zp2:'Wurden die Mängel besprochen, schriftlich verwarnt und eine Frist zur Verbesserung gesetzt, ist die Kündigung in aller Regel nicht missbräuchlich.',zr:'Restrisiko: Missbräuchlich kann eine Kündigung trotzdem sein, wenn der wahre Grund ein anderer ist oder die Art der Kündigung verletzend war. Das muss die gekündigte Person beweisen.',zu:'Ist die Kündigung nicht missbräuchlich, spricht das Gericht keine Entschädigung zu. Vergleichbare Urteile mit Entschädigung zeigt der Schätzer, wenn die Stelle neu besetzt wird, die Eskalation nicht dokumentiert ist oder heikle Umstände vorliegen.',kw1:'Stelle wird neu besetzt:',kw2:'Wird die Stelle nach einer Kündigung aus wirtschaftlichen Gründen neu besetzt, wirkt der Grund vorgeschoben. Dann prüft das Gericht, ob der wahre Grund missbräuchlich war. Die Spanne zeigt, was Gerichte in solchen Fällen zusprachen.',kp1:'Eskalation nicht dokumentiert:',kp2:'Ohne Gespräche, schriftliche Verwarnung und Frist zur Verbesserung lässt sich der Grund schlecht belegen. Dann steigt das Risiko, dass ein Gericht einen anderen, missbräuchlichen Grund annimmt. Die Spanne zeigt, was Gerichte in solchen Fällen zusprachen.',kf1:'Der Grund ist sauber, aber:',kf2:'Die angekreuzten Umstände oder das Alter mit langer Dienstzeit bergen ein Risiko. Die Spanne zeigt, was Gerichte in vergleichbaren Fällen zusprachen.',k1:'Keine besonderen Gründe:',k2:'Eine ordentliche Kündigung braucht in der Schweiz keinen besonderen Grund. Die Spanne oben zeigt, was Gerichte zusprachen, wenn sie eine Kündigung doch als missbräuchlich beurteilten, etwa wegen des wahren Grundes oder der Art der Kündigung.',al1:'Ältere Mitarbeitende:',al2:'Bei Personen ab 55 sprachen die Gerichte im Mittel',al3:'Monatslöhne zu (mittlere Hälfte',al4:'über alle Altersgruppen',al6:'Fehlt die Anhörung oder die Suche nach milderen Lösungen, ist das Risiko einer missbräuchlichen Kündigung deutlich erhöht.',al5:'Für ältere Mitarbeitende mit langer Dienstzeit gilt eine erhöhte Fürsorgepflicht: vor der Kündigung anhören und mildere Lösungen prüfen. Das Alter allein macht eine Kündigung aber nicht missbräuchlich, massgebend sind alle Umstände.',
 ab1:'Abgangsentschädigung prüfen:',ab2:'Endet das Arbeitsverhältnis ab 50 Jahren und nach 20 oder mehr Dienstjahren, schuldet der Arbeitgeber eine Abgangsentschädigung, auch wenn die Kündigung nicht missbräuchlich ist (Art. 339b OR). Vertraglich kann sie festgelegt werden, aber nicht unter 2 Monatslöhnen; sonst setzt sie das Gericht fest, höchstens auf 8 Monatslöhne (Art. 339c OR). Leistungen der Pensionskasse, die der Arbeitgeber finanziert hat, dürfen abgezogen werden (Art. 339d OR). Deshalb fällt sie in der Praxis oft ganz oder teilweise weg.',ab3:'Bei deinem Lohn entsprechen 2 bis 8 Monatslöhne',
 
 fk:{rache:'Rachekündigung',krankheit:'Krankheit',schwanger:'Schwangerschaft',gewerkschaft:'Gewerkschaft',persoenlichkeit:'Persönlichkeitsverletzung',verdacht:'Verdacht',anhoerung:'ohne Anhörung',mitverschulden:'Mitverschulden'},
@@ -637,9 +637,10 @@ function mlw(x){return Math.round(x*2)/2===1?L.ml1:L.ml;}
 function chf(x){return 'CHF '+(Math.round(x/100)*100).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'’');}
 var G=window.US_GT||[],GS=window.US_GTS||{},AS=window.US_ALT||{};
 function chf0(x){return 'CHF '+(Math.round(x/500)*500).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'’');}
-function toggle(){var gt=f.querySelector('input[name=art]:checked').value==='gt';
+function artVal(){var t=f.querySelector('input[name=es-typ]:checked');if(t&&t.value==='frist')return '337c';if(!t)return '';var a=f.querySelector('input[name=art]:checked');return a?a.value:'';}
+function toggle(){var gt=artVal()==='gt';
  [].forEach.call(f.querySelectorAll('.es-kd'),function(x){x.hidden=gt;});var g=document.getElementById('es-gt');if(g)g.hidden=!gt;}
-[].forEach.call(f.querySelectorAll('input[name=art]'),function(r){r.addEventListener('change',toggle);});toggle();
+[].forEach.call(f.querySelectorAll('input[name=art],input[name=es-typ]'),function(r){r.addEventListener('change',toggle);});toggle();
 function mvb(){var x=f.querySelector('input[name=mv]:checked'),p=(x?x.value:'0').split('-');return {a:parseFloat(p[0])||0,b:parseFloat(p[1]||p[0])||0};}
 function mvtxt(m){return m.b>0?'<p class="es-mv">'+L.mv1+' '+Math.round(m.a*100)+'–'+Math.round(m.b*100)+' %, '+L.mv3+' '+L.mv2+'</p>':'';}
 function runGt(mv){
@@ -650,7 +651,7 @@ function runGt(mv){
  if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
  var med=wq(arr,0.5)*(1-(mv.a+mv.b)/2),lo=wq(arr,0.25)*(1-mv.b),hi=wq(arr,0.75)*(1-mv.a),nk=pos.filter(function(c){return c.k===k;}).length;
  var mx=Math.max(GS.max||hi,hi)||1;
- var h='<div class="es-result"><p class="es-big">'+(lo===hi?chf0(lo):chf0(lo)+' – '+chf0(hi))+'</p>';
+ var h='<div class="es-result">'+kopf(L.lbgt)+'<p class="es-big">'+(lo===hi?chf0(lo):chf0(lo)+' – '+chf0(hi))+'</p>';
  h+='<p class="es-med">'+L.oft+' <b>'+chf0(med)+'</b></p>';
  h+=skala(lo/mx*100,hi/mx*100,med/mx*100,'CHF 0',chf0(mx),chf0(med));
  h+=aktionen()+'</div>';
@@ -663,7 +664,7 @@ function runGt(mv){
  window.ES_LAST={art:'gt',k:k,mv:mv,med:med,lo:lo,hi:hi,n:pos.length,top:pos.slice(0,6).map(function(c){return {r:c.r,g:c.g,y:c.y,b:c.b,k:c.k,u:c.u};})};
  zeigen(h,he,hu);}
 function run(ev){if(ev&&ev.preventDefault)ev.preventDefault();
-var art=f.querySelector('input[name=art]:checked').value,keine=art==='keine';if(keine)art='336a';
+var art=artVal()||'keine',keine=art==='keine';if(keine)art='336a';
 if(art==='gt'){runGt(mvb());nachLauf(ev);return;}
 var dj=num('es-dj'),al=num('es-alter'),lohn=num('es-lohn');var fak13=document.getElementById('es-13').checked?13/12:1;
 var fac=[].slice.call(f.querySelectorAll('input[name=fak]:checked')).map(function(x){return x.value;});
@@ -671,8 +672,8 @@ var mv=mvb();
 var gEl=chk('es-grund'),g=keine&&gEl?gEl.value:'',nbEl=chk('es-neu'),dkEl=chk('es-doku'),nb=nbEl?nbEl.value:'',dk=dkEl?dkEl.value:'';
 var sauber=keine&&((g==='wirt'&&nb==='nein')||(g==='pers'&&dk==='ja')),risk=fac.length>0||(al!==null&&dj!==null&&al>=55&&dj>=10);
 if(sauber&&!risk){
- var h0='<div class="es-result"><p class="es-big">0 <span>'+L.ml+'</span></p><p class="es-med">'+L.z1+'</p>'+aktionen()+'</div>';
- var he0='<p class="es-risk"><b>'+(g==='wirt'?L.zw1:L.zp1)+'</b> '+(g==='wirt'?L.zw2:L.zp2)+'</p><p class="es-basis">'+L.zr+'</p>';
+ var h0='<div class="es-result">'+kopf('')+'<p class="es-big">0 <span>'+L.ml+'</span></p><p class="es-med">'+L.z1+'</p><p class="es-why"><b>'+(g==='wirt'?L.zw1:L.zp1)+'</b> '+(g==='wirt'?L.zw2:L.zp2)+'</p><p class="es-why es-why2">'+L.zr+'</p>'+aktionen()+'</div>';
+ var he0='';
  var ex0='';if(al!==null&&dj!==null&&al>=50&&dj>=20)ex0='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?' '+L.ab3+' '+chf(2*lohn*fak13)+' – '+chf(8*lohn*fak13)+'.':'')+'</p>';
  if(ex0)he0+='<div class="es-extra">'+ex0+'</div>';
  window.ES_LAST={art:'336a',keine:true,grund:g,nb:nb,dk:dk,null0:true,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:0,lo:0,hi:0,au:null,tr:null,n:0,eff:0,ex:ex0,top:[]};
@@ -701,14 +702,14 @@ pool.forEach(function(c){var v=c.m;
 var arr=pool.filter(function(c){return c._w>1e-4;}).map(function(c){return {v:c._v,w:c._w};});
 if(!arr.length){out.innerHTML='<p>'+L.wenig+'</p>';out.hidden=false;return;}
 var r2=function(x){return Math.round(x*2)/2;};var med=r2(wq(arr,0.5)*(1-(mv.a+mv.b)/2)),lo=r2(wq(arr,0.25)*(1-mv.b)),hi=r2(wq(arr,0.75)*(1-mv.a));
-var h='<div class="es-result"><p class="es-big">'+(lo===hi?fm(lo):fm(lo)+'–'+fm(hi))+' <span>'+mlw(hi)+'</span></p>';
+var h='<div class="es-result">'+kopf(art==='337c'?L.lb337:(art==='glg'?L.lbglg:L.lb336))+'<p class="es-big">'+(lo===hi?fm(lo):fm(lo)+'–'+fm(hi))+' <span>'+mlw(hi)+'</span></p>';
 h+='<p class="es-med">'+L.oft+' <b>'+fm(med)+' '+mlw(med)+'</b>'+(lohn?' (≈ <b>'+chf(med*lohn*fak13)+'</b>, '+L.spanne+' '+chf(lo*lohn*fak13)+' – '+chf(hi*lohn*fak13)+')':'')+'</p>';
 h+=skala(lo/6*100,hi/6*100,med/6*100,'0',L.max,fm(med),6);
 var AU=(window.US_AUS||{})[art],TR=(window.US_TREF||{})[art==='glg'?'336a':art];
 if(AU&&(art==='336a'||art==='337c'))h+='<div class="es-nb"><span class="es-nb-l">'+L.nbx+'</span><span class="es-nb-bar" aria-hidden="true"><span style="width:'+AU.nichts+'%"></span></span><span class="es-nb-k"><span><i class="k0"></i>'+L.nb0+': '+AU.nichts+' %</span><span><i class="k1"></i>'+L.nb1+': '+(100-AU.nichts)+' %</span></span></div>';
+if(keine){var kk=sauber?['kf1','kf2']:(g==='wirt'&&nb==='ja'?['kw1','kw2']:(g==='pers'&&dk==='nein'?['kp1','kp2']:['k1','k2']));h+='<p class="es-why"><b>'+L[kk[0]]+'</b> '+L[kk[1]]+'</p>';}
 h+=aktionen()+'</div>';
 var he='';
-if(keine){var kk=sauber?['kf1','kf2']:(g==='wirt'&&nb==='ja'?['kw1','kw2']:(g==='pers'&&dk==='nein'?['kp1','kp2']:['k1','k2']));he+='<p class="es-risk"><b>'+L[kk[0]]+'</b> '+L[kk[1]]+'</p>';}
 if(AU&&(art==='336a'||art==='337c')){var evm=r2(med*(1-AU.nichts/100));he+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.ev1+' <b>'+fm(evm)+' '+mlw(evm)+'</b>'+(lohn?' (≈ '+chf(evm*lohn*fak13)+')':'')+', '+L.ev2+'</p>';}
 var he2='<details class="es-how"><summary>'+L.how+'</summary><p class="es-basis">'+L.g1+' '+pool.length+' '+L.g2+' '+Math.max(1,Math.round(eff))+' '+L.g3+((dj!==null||al!==null)?' '+L.angepasst:'')+(TR?' '+L.t1+' '+L.t2+' '+TR.spanne+' '+L.t3+' '+(EN?String(TR.abw):String(TR.abw).replace('.',','))+' '+L.t4:'')+'</p></details>'+mvtxt(mv);
 var hu='<h3>'+L.aehnlich+'</h3><ol class="es-cases">';
@@ -731,7 +732,11 @@ function skala(pl,ph,pd,t0,t1,mlab,tk){pl=Math.max(0,Math.min(100,pl));ph=Math.m
  return s+'<span class="es-range" style="left:'+pl+'%;width:'+Math.max(2,ph-pl)+'%"></span><span class="es-dot" style="left:'+pd+'%"><b>'+mlab+'</b></span><span class="es-t0">'+t0+'</span><span class="es-t6">'+t1+'</span></div>';}
 var ICO_NEU='<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
  ICO_LINK='<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>';
-function aktionen(){return '<div class="es-akt"><span class="es-chip" id="es-chip" hidden></span><span class="es-akt-b"><button type="button" class="es-a" data-a="neu">'+ICO_NEU+' '+L.neu+'</button><button type="button" class="es-a" data-a="teilen">'+ICO_LINK+' <span>'+L.teilen+'</span></button></span></div>';}
+function fall(){var p=[],m=chk('es-modus'),av=artVal();if(m)p.push(m.value==='nach'?L.fn:L.fv);p.push(L.fa[av]||'');
+ if(av==='keine'){var g=chk('es-grund'),nb=chk('es-neu'),dk=chk('es-doku');if(g&&g.value==='wirt'&&nb)p.push(nb.value==='nein'?L.fw0:L.fw1);if(g&&g.value==='pers'&&dk)p.push(dk.value==='ja'?L.fp0:L.fp1);}
+ return p.filter(Boolean).join(' · ');}
+function kopf(lbl){return '<div class="es-top"><span class="es-chip" id="es-chip" hidden></span><span class="es-fall">'+fall()+'</span></div>'+(lbl?'<p class="es-lbl">'+lbl+'</p>':'');}
+function aktionen(){return '<div class="es-akt"><span class="es-akt-b"><button type="button" class="es-a" data-a="neu">'+ICO_NEU+' '+L.neu+'</button><button type="button" class="es-a" data-a="teilen">'+ICO_LINK+' <span>'+L.teilen+'</span></button></span></div>';}
 function zeigen(h,he,hu){
  if(PE===out){out.innerHTML=h+he+hu;}else{out.innerHTML=h;PE.innerHTML=he;PU.innerHTML=hu;}
  out.hidden=false;if(TB)TB.hidden=false;
@@ -747,7 +752,7 @@ if(TB){TB.addEventListener('click',function(e){var b=e.target.closest('[role=tab
 window.esTab=tab;
 function chk(n){return f.querySelector('input[name="'+n+'"]:checked');}
 function setR(n,v){if(v===null||v===undefined)return;var x=f.querySelector('input[name="'+n+'"][value="'+v+'"]');if(x)x.checked=true;}
-function zustand(){var p=new URLSearchParams(),a=chk('art');p.set('art',a?a.value:'keine');
+function zustand(){var p=new URLSearchParams(),av=artVal(),a=av?{value:av}:null;if(av)p.set('art',av);
  var m=chk('es-modus');if(m&&m.value!=='vor')p.set('m',m.value);
  [['es-dj','dj'],['es-alter','al'],['es-lohn','l']].forEach(function(x){var el=document.getElementById(x[0]);if(el&&el.value!=='')p.set(x[1],el.value);});
  var x13=document.getElementById('es-13');if(x13&&x13.checked)p.set('x13','1');
@@ -758,7 +763,7 @@ function zustand(){var p=new URLSearchParams(),a=chk('art');p.set('art',a?a.valu
  return p.toString();}
 function hashSchreiben(){if(!touched)return;try{history.replaceState(null,'',location.pathname+location.search+'#'+zustand());}catch(e){}}
 function hashLesen(){var h=location.hash.slice(1);if(h.indexOf('art=')<0)return false;var p=new URLSearchParams(h);
- setR('art',p.get('art'));setR('es-modus',p.get('m')||'vor');setR('mv',p.get('mv')||'0');setR('gtk',p.get('k'));setR('es-grund',p.get('g'));setR('es-neu',p.get('nb'));setR('es-doku',p.get('dk'));
+ var ha=p.get('art');if(ha==='337c')setR('es-typ','frist');else if(ha){setR('es-typ','ord');setR('art',ha);}setR('es-modus',p.get('m')||'vor');setR('mv',p.get('mv')||'0');setR('gtk',p.get('k'));setR('es-grund',p.get('g'));setR('es-neu',p.get('nb'));setR('es-doku',p.get('dk'));
  [['es-dj','dj'],['es-alter','al'],['es-lohn','l']].forEach(function(x){var el=document.getElementById(x[0]);if(el&&p.get(x[1])!==null)el.value=p.get(x[1]);});
  var x13=document.getElementById('es-13');if(x13)x13.checked=p.get('x13')==='1';
  var fa=(p.get('f')||'').split('.');[].forEach.call(f.querySelectorAll('input[name=fak]'),function(x){x.checked=fa.indexOf(x.value)>=0;});
@@ -781,13 +786,13 @@ document.addEventListener('click',function(e){var q=e.target.closest('.es-q');if
  var o=q.getAttribute('aria-expanded')==='true';q.setAttribute('aria-expanded',o?'false':'true');h.hidden=o;});
 /* Assistent: Schritte 1 Person, 2 Sachverhalt, 3 Ergebnis, 4 Bericht */
 var APP=document.getElementById('es-app'),ST=[].slice.call(document.querySelectorAll('.es-st')),PR=document.getElementById('es-prog'),cur=1,maxs=1;
-function geh(n,still){n=Math.max(1,Math.min(ST.length,n));var kgf=false;if(n>=3&&!kgOk()){n=2;kgf=!still;}if(n>=3){run();maxs=Math.max(maxs,3);}cur=n;maxs=Math.max(maxs,n);
+function geh(n,still){n=Math.max(1,Math.min(ST.length,n));var kgf=null;if(n>=3&&!pathOk()){kgf=still?null:pathFehlt();n=2;}if(n>=3){run();maxs=Math.max(maxs,3);}cur=n;maxs=Math.max(maxs,n);
  ST.forEach(function(s){s.hidden=+s.dataset.s!==n;});
  if(PR)[].forEach.call(PR.querySelectorAll('button'),function(b){var i=+b.dataset.go;b.disabled=i>maxs;b.classList.toggle('es-done',i<n);if(i===n)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});
  if(APP)APP.dataset.s=n;
  if(!still){var top=APP?APP.getBoundingClientRect().top:0;if(top<0||top>window.innerHeight*0.4)(APP||f).scrollIntoView({behavior:'smooth',block:'start'});
   var h=ST[n-1]&&ST[n-1].querySelector('h2');if(h)try{h.focus({preventScroll:true});}catch(e){}}
- if(kgf&&KGE){KGE.hidden=false;setTimeout(function(){KG.scrollIntoView({behavior:'smooth',block:'center'});},60);}
+ if(kgf){var pe=document.getElementById('es-path-err');if(kgf===KG&&KGE)KGE.hidden=false;else if(pe)pe.hidden=false;setTimeout(function(){kgf.scrollIntoView({behavior:'smooth',block:'center'});},60);}
  if(window.goatcounter&&window.goatcounter.count&&!still){try{window.goatcounter.count({path:'schaetzer-schritt-'+n,title:'Schätzer Schritt '+n,event:true});}catch(e){}}}
 window.esGeh=geh;
 document.addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(!b||!APP||!APP.contains(b)||b.disabled)return;e.preventDefault();geh(+b.dataset.go);});
@@ -795,10 +800,16 @@ f.addEventListener('submit',function(ev){ev.preventDefault();touched=true;geh(cu
 /* Hinweis bei älteren Personen mit langer Dienstzeit */
 var AH=document.getElementById('es-alt'),AHF=document.getElementById('es-alt-f'),AHA=document.getElementById('es-alt-ab'),AHC=document.getElementById('es-alt-anh'),FAN=f.querySelector('input[name=fak][value=anhoerung]');
 var KG=document.getElementById('es-kg'),KGW=document.getElementById('es-kg-w'),KGP=document.getElementById('es-kg-p'),KGE=document.getElementById('es-kg-err');
-function kgOk(){var a=chk('art');if(!a||a.value!=='keine')return true;var g=chk('es-grund');if(!g)return false;return g.value==='wirt'?!!chk('es-neu'):!!chk('es-doku');}
-function kgZeigen(){if(!KG)return;var a=chk('art'),k=a&&a.value==='keine',g=chk('es-grund');KG.hidden=!k;KGW.hidden=!(k&&g&&g.value==='wirt');KGP.hidden=!(k&&g&&g.value==='pers');if(KGE&&kgOk())KGE.hidden=true;}
-function altHinweis(){kgZeigen();if(!AH)return;var a=chk('art'),art=a?a.value:'336a',al=num('es-alter'),dj=num('es-dj');
- var x=art!=='gt'&&art!=='337c'&&al!==null&&dj!==null&&al>=55&&dj>=10,y=art!=='gt'&&al!==null&&dj!==null&&al>=50&&dj>=20;
+function kgOk(){if(artVal()!=='keine')return true;var g=chk('es-grund');if(!g)return false;return g.value==='wirt'?!!chk('es-neu'):!!chk('es-doku');}
+function kgZeigen(){if(!KG)return;var av=artVal(),k=av==='keine',g=chk('es-grund');KG.hidden=!k;KGW.hidden=!(k&&g&&g.value==='wirt');KGP.hidden=!(k&&g&&g.value==='pers');if(KGE&&kgOk())KGE.hidden=true;
+ var ty=chk('es-typ'),QA=document.getElementById('es-q-art'),RS=document.getElementById('es-rest'),PE2=document.getElementById('es-path-err');
+ if(QA)QA.hidden=!(ty&&ty.value==='ord');f.dataset.art=av;if(RS)RS.hidden=!pathOk();if(PE2)PE2.hidden=true;}
+/* Ablauf vollständig? Liefert das erste offene Element oder null */
+function pathFehlt(){var ty=chk('es-typ');if(!ty)return document.getElementById('es-q-typ');if(ty.value==='frist')return null;
+ var a=chk('art');if(!a)return document.getElementById('es-q-art');if(a.value==='keine'&&!kgOk())return KG;return null;}
+function pathOk(){return !pathFehlt();}
+function altHinweis(){kgZeigen();if(!AH)return;var art=artVal(),al=num('es-alter'),dj=num('es-dj');
+ var x=art!==''&&art!=='gt'&&art!=='337c'&&al!==null&&dj!==null&&al>=55&&dj>=10,y=art!==''&&art!=='gt'&&al!==null&&dj!==null&&al>=50&&dj>=20;
  AHF.hidden=!x;AHA.hidden=!y;AH.hidden=!(x||y);}
 if(AHC&&FAN){AHC.addEventListener('change',function(){FAN.checked=AHC.checked;});FAN.addEventListener('change',function(){AHC.checked=FAN.checked;});}
 function init(){var g=hashLesen();if(g){touched=true;}nachSetzen();run();if(g===3)maxs=3;geh(g===3?3:1,true);}
@@ -846,6 +857,7 @@ def qb(hid):
 
 
 ART_ICO = {
+    "ord": '<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M8 14h3"/>',
     "keine": '<circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.7L16 9.8"/>',
     "336a": '<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/>',
     "337c": '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
@@ -943,7 +955,7 @@ def build_danke(B_):
     """Dankesseite nach dem PDF-Bericht des Schätzers (noindex), mit Weg zur Urteils-Statistik."""
     up = "../"
     body = f"""<div class="narrow page calc-page es-danke" style="{B_.cat_style('arbeitsrecht')}">
-<span class="eyebrow"><span class="pill">Kündigungskosten-Schätzer</span></span>
+<span class="eyebrow"><span class="pill">Kündigungscheck</span></span>
 <h1>Danke! Dein PDF-Bericht ist heruntergeladen.</h1>
 <p class="lead">Du findest ihn in deinem Download-Ordner.</p>
 <div class="es-danke-nl" id="es-danke-nl" hidden><p><b>Noch ein Schritt:</b> Bitte bestätige deine Newsletter-Anmeldung. Wir haben dir eine E-Mail mit einem Bestätigungslink geschickt. Du findest sie nicht? Schau im Spam- oder Werbeordner nach; sie kommt von newsletter@hr-radar.ch.</p></div>
@@ -1030,18 +1042,22 @@ def build_rechner(B_, R, K):
 <div class="es-nav"><span></span><button type="button" class="btn" data-go="2">Weiter zum Sachverhalt →</button></div>
 </section>
 <section id="es-s2" class="calc es-st" data-s="2" hidden aria-labelledby="es-s2-h">
-<div><span class="es-st-nr">Schritt 2</span><h2 id="es-s2-h" tabindex="-1">Was ist der Hintergrund?</h2>
-<p class="es-st-lead">Wo der Fall steht und welcher Vorwurf im Raum steht. Was mit «optional» markiert ist, kannst du überspringen.</p></div>
+<div><span class="es-st-nr">Schritt 2</span><h2 id="es-s2-h" tabindex="-1">Was ist passiert?</h2>
+<p class="es-st-lead">Beantworte die Fragen der Reihe nach. Es erscheinen nur die Fragen, die für deinen Fall wichtig sind.</p></div>
 {modus_html}
-<fieldset class="es-arts"><legend>Was steht im Raum? {qb("es-art-hint")}</legend><small class="es-hint" id="es-art-hint" hidden>Welchen Vorwurf könnte die betroffene Person gegen die Arbeitgeberin erheben?</small>
+<fieldset class="es-qb" id="es-q-typ"><legend>Welche Kündigung?</legend>
 <div class="es-cards">
-<label class="es-card es-card-w"><input type="radio" name="art" value="keine" checked>{art_ico('keine')}<span><b>Keine besonderen Gründe</b><small>ordentliche Kündigung aus wirtschaftlichen oder persönlichen Gründen, ohne besonderen Vorwurf</small></span></label>
-<label class="es-card"><input type="radio" name="art" value="336a">{art_ico('336a')}<span><b>Missbräuchliche Kündigung</b><small>ordentliche Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>
-<label class="es-card"><input type="radio" name="art" value="337c">{art_ico('337c')}<span><b>Ungerechtfertigte fristlose Kündigung</b><small>ohne wichtigen Grund (Art. 337c OR)</small></span></label>
+<label class="es-card"><input type="radio" name="es-typ" value="ord">{art_ico('ord')}<span><b>Ordentliche Kündigung</b><small>mit Kündigungsfrist</small></span></label>
+<label class="es-card"><input type="radio" name="es-typ" value="frist">{art_ico('337c')}<span><b>Fristlose Kündigung</b><small>sofortige Auflösung aus wichtigem Grund (Art. 337 OR)</small></span></label>
+</div></fieldset>
+<fieldset class="es-qb es-arts" id="es-q-art" hidden><legend>Liegen besondere Gründe vor? {qb("es-art-hint")}</legend><small class="es-hint" id="es-art-hint" hidden>Welchen Vorwurf könnte die betroffene Person gegen die Arbeitgeberin erheben? Wenn keiner im Raum steht, wähle «Keine besonderen Gründe».</small>
+<div class="es-cards">
+<label class="es-card es-card-w"><input type="radio" name="art" value="keine">{art_ico('keine')}<span><b>Keine besonderen Gründe</b><small>wirtschaftliche oder persönliche Gründe, ohne besonderen Vorwurf</small></span></label>
+<label class="es-card"><input type="radio" name="art" value="336a">{art_ico('336a')}<span><b>Missbräuchliche Kündigung</b><small>Vorwurf: Kündigung aus einem verpönten Grund (Art. 336 OR)</small></span></label>
 <label class="es-card"><input type="radio" name="art" value="glg">{art_ico('glg')}<span><b>Diskriminierende Kündigung</b><small>wegen des Geschlechts, z.B. Schwangerschaft (Art. 5 GlG)</small></span></label>
-<label class="es-card"><input type="radio" name="art" value="gt">{art_ico('gt')}<span><b>Persönlichkeitsverletzung oder Mobbing</b><small>Genugtuung in Franken (Art. 328 und 49 OR), auch zusätzlich zur Kündigung</small></span></label>
-</div>
-<div id="es-kg" class="es-kg" hidden>
+<label class="es-card es-card-w"><input type="radio" name="art" value="gt">{art_ico('gt')}<span><b>Persönlichkeitsverletzung oder Mobbing</b><small>Genugtuung in Franken (Art. 328 und 49 OR), auch zusätzlich zur Kündigung</small></span></label>
+</div></fieldset>
+<div id="es-kg" class="es-kg es-qb" hidden>
 <fieldset><legend>Welcher Grund liegt der Kündigung zugrunde?</legend><div class="es-segs">
 <label class="es-seg"><input type="radio" name="es-grund" value="wirt"> <span>Wirtschaftliche Gründe</span></label>
 <label class="es-seg"><input type="radio" name="es-grund" value="pers"> <span>Persönliche Gründe (Leistung, Verhalten)</span></label>
@@ -1056,43 +1072,45 @@ def build_rechner(B_, R, K):
 </div></fieldset>
 <p class="es-kg-err" id="es-kg-err" role="alert" hidden>Bitte beantworte noch die Fragen zum Grund der Kündigung.</p>
 </div>
-{es_infos()}
-</fieldset>
+<fieldset id="es-gt" class="es-qb" hidden><legend>Was ist passiert? {qb("es-gt-hint")}</legend><small class="es-hint" id="es-gt-hint" hidden>Eine Genugtuung gibt es nur bei einer schweren Verletzung der Persönlichkeit. Wenn auch die Kündigung missbräuchlich war, gilt die Entschädigung dafür einen Teil schon ab.</small><div class="es-segs es-segs-col">{gtw}</div></fieldset>
 <div id="es-alt" class="es-alt" role="note" hidden>
 <div id="es-alt-f"><p class="es-alt-h">{warn_ico}<b>Erhöhtes Risiko: ältere Person mit langer Dienstzeit</b></p>
 <p>Bei älteren Mitarbeitenden mit vielen Dienstjahren verlangt das Bundesgericht eine erhöhte Fürsorgepflicht: die Person frühzeitig informieren und anhören und nach milderen Lösungen suchen, etwa einer anderen Stelle, einem tieferen Pensum oder einer Frühpensionierung. Fehlt das, kann die Kündigung missbräuchlich sein, und die Entschädigung fällt höher aus (BGE 132 III 115, BGer 4A_384/2014).</p>
 <label class="es-chk es-alt-chk"><input type="checkbox" id="es-alt-anh"> Anhörung oder Suche nach milderen Lösungen fehlt</label></div>
 <p id="es-alt-ab" hidden><b>Abgangsentschädigung:</b> Ab 50 Jahren und 20 Dienstjahren ist zudem eine Abgangsentschädigung von 2 bis 8 Monatslöhnen geschuldet, soweit sie nicht durch Pensionskassenleistungen des Arbeitgebers abgedeckt ist (Art. 339b bis 339d OR).</p>
 </div>
-<fieldset id="es-gt" hidden><legend>Was ist passiert? {qb("es-gt-hint")}</legend><small class="es-hint" id="es-gt-hint" hidden>Eine Genugtuung gibt es nur bei einer schweren Verletzung der Persönlichkeit. Wenn auch die Kündigung missbräuchlich war, gilt die Entschädigung dafür einen Teil schon ab.</small><div class="es-segs es-segs-col">{gtw}</div></fieldset>
-<fieldset class="es-kd"><legend>Was trifft auf den Fall zu? <small class="es-opt">optional, leer lassen, wenn nichts davon zutrifft</small></legend><div class="es-chks">{fak}</div></fieldset>
-<fieldset><legend>Mitverschulden der gekündigten Person <small class="es-opt">optional</small> {qb("es-mv-hint")}</legend><div class="es-segs">{mvw}</div><small class="es-hint" id="es-mv-hint" hidden>Hat die gekündigte Person die Kündigung mitverursacht, etwa durch eigenes Fehlverhalten? Dann senken Gerichte die Entschädigung. Die Prozente geben den Abzug an.</small></fieldset>
+<div id="es-rest" hidden>
+{es_infos()}
+<details class="es-more"><summary>Besondere Umstände und Mitverschulden <small class="es-opt">optional</small></summary>
+<fieldset class="es-kd"><legend>Was trifft auf den Fall zu? <small class="es-opt">leer lassen, wenn nichts davon zutrifft</small></legend><div class="es-chks">{fak}</div></fieldset>
+<fieldset><legend>Mitverschulden der gekündigten Person {qb("es-mv-hint")}</legend><div class="es-segs">{mvw}</div><small class="es-hint" id="es-mv-hint" hidden>Hat die gekündigte Person die Kündigung mitverursacht, etwa durch eigenes Fehlverhalten? Dann senken Gerichte die Entschädigung. Die Prozente geben den Abzug an.</small></fieldset>
+</details>
+</div>
+<p class="es-kg-err" id="es-path-err" role="alert" hidden>Bitte beantworte noch die offenen Fragen.</p>
 <div class="es-nav"><button type="button" class="es-back" data-go="1">← Zurück</button><button class="btn es-go" type="submit">Ergebnis anzeigen →</button></div>
 </section>
 </form>"""
-    tabs = ('<div id="es-tabs" class="es-tabs" role="tablist" aria-label="Ergebnis" hidden>'
-            '<button type="button" role="tab" id="es-t-erg" aria-controls="es-p-erg" aria-selected="true">Ergebnis</button>'
-            '<button type="button" role="tab" id="es-t-urt" aria-controls="es-p-urt" aria-selected="false" tabindex="-1">Urteile</button>'
-            + ('<button type="button" role="tab" id="es-t-vg" aria-controls="es-p-vg" aria-selected="false" tabindex="-1">Risikoanalyse</button>' if bericht_html else "")
-            + '</div>')
-    cta = ("""<div class="es-cta"><span class="es-b-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
-<div><p class="es-cta-h">Bericht als PDF erhalten</p><p>Die Schätzung auf zwei bis drei Seiten: Angaben zum Fall, Kostenrisiko, Begründung, die ähnlichsten Urteile und die Gesetzesartikel. Kostenlos, etwa für das Personaldossier oder die Geschäftsleitung.</p>
-<button type="button" class="btn" data-go="4">Weiter zum PDF-Bericht →</button></div></div>""" if bericht_html else
+    doc_svg = '<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>'
+    cta = (f"""<div class="es-cta"><span class="es-b-ico" aria-hidden="true">{doc_svg}</span>
+<div><p class="es-cta-h">Umfassender Bericht als PDF</p><p>Hier siehst du die Kurzfassung. Der Bericht enthält alles ausführlich und eignet sich zum Weiterleiten, etwa an die Geschäftsleitung oder die Rechtsberatung: Angaben zum Fall, Kostenrisiko mit allen Annahmen, sämtliche Empfehlungen, die ähnlichsten Urteile und die Gesetzestexte im Anhang. Kostenlos.</p>
+<button type="button" class="btn" data-go="4">PDF-Bericht erstellen →</button></div></div>""" if bericht_html else
            f'<div id="es-nl" class="es-nl" hidden>{B_.nl_inline(up, "Neue Urteile zu Kündigung und Entschädigung", "Jeden Dienstag die neuen Entscheide zu Kündigungen, kurz eingeordnet aus Arbeitgebersicht, dazu die wichtigsten HR-News der Woche. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>')
     s3 = f"""<section id="es-s3" class="es-st es-st3" data-s="3" hidden aria-labelledby="es-s3-h">
 <div><span class="es-st-nr">Schritt 3</span><h2 id="es-s3-h" tabindex="-1">Das Ergebnis</h2></div>
 <div id="es-out" class="calc-result es-out" aria-live="polite" hidden></div>
-{tabs}
-<div id="es-p-erg" class="es-panel" role="tabpanel" aria-labelledby="es-t-erg"></div>
-<div id="es-p-urt" class="es-panel" role="tabpanel" aria-labelledby="es-t-urt" hidden></div>
-{'<div id="es-p-vg" class="es-panel" role="tabpanel" aria-labelledby="es-t-vg" hidden></div>' if bericht_html else ''}
+{'<div id="es-p-vg" class="es-sec"></div>' if bericht_html else ''}
+<div id="es-p-empf"></div>
 {cta}
+<details class="es-mehr"><summary>Mehr Details: Einordnung, ähnlichste Urteile und Berechnung</summary>
+<div id="es-p-erg" class="es-panel"></div>
+<div id="es-p-urt" class="es-panel"></div>
+</details>
 <div class="es-nav"><button type="button" class="es-back" data-go="2">← Angaben ändern</button></div>
 </section>"""
     body = f"""<section class="cat-hero es-hero" style="{B_.cat_style('arbeitsrecht')}"><div class="wrap">
   <div><div class="crumbs"><a href="{up}index.html">Home</a> › <a href="{up}tools.html">Tools</a> › <a href="index.html">Rechner</a></div>
-  <h1>Was kostet eine Kündigung? Kündigungskosten-Schätzer</h1>
-  <p class="lead">In wenigen Schritten zur Schätzung: So viel sprachen Gerichte in den ähnlichsten von {n} Schweizer Urteilen zu.</p></div>
+  <h1>Kündigungscheck: Risiko und Entschädigung</h1>
+  <p class="lead">Was kostet eine Kündigung, und wie gross ist das Risiko? In wenigen Schritten zur Einschätzung, gestützt auf {n} Schweizer Urteile.</p></div>
 </div></section>
 <div class="es-app es-wiz calc-page" id="es-app" style="{B_.cat_style('arbeitsrecht')}">
 {prog}
@@ -1146,7 +1164,7 @@ def build_rechner(B_, R, K):
 </div>
 <script>window.US_GT={json.dumps([{k: v for k, v in x.items() if k != "date"} for x in gtd], ensure_ascii=False, separators=(",", ":"))};window.US_GTS={json.dumps({k: (round(v) if isinstance(v, float) else v) for k, v in gts.items() if k != "kat"})};window.US_ALT={json.dumps({k: round(v, 2) for k, v in alts.items()})};window.US_AUS={json.dumps(aus)};window.US_TREF={json.dumps(tref)};window.US_KOEF={json.dumps({k: round(v, 3) for k, v in ko.items() if k in ("dj", "al")})};window.US_JAHR={(R.get("stand") or "2026")[:4]};window.US_DATA={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>
 <script>{RECHNER_JS}</script>{bericht_js}"""
-    ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Kündigungskosten-Schätzer: Entschädigung und Genugtuung bei Kündigung", "applicationCategory": "BusinessApplication",
+    ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Kündigungscheck: Risiko und Entschädigung bei Kündigung", "applicationCategory": "BusinessApplication",
            "operatingSystem": "Web", "url": B_.SITE_URL + "rechner/entschaedigung.html", "inLanguage": "de-CH", "isAccessibleForFree": True,
            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF"}, "publisher": B_.PUBLISHER_LD,
            "description": f"Schätzt die Entschädigung bei missbräuchlicher und ungerechtfertigter fristloser Kündigung in der Schweiz anhand von {n} Gerichtsurteilen.",
@@ -1154,7 +1172,7 @@ def build_rechner(B_, R, K):
                            "PDF-Bericht mit Gesetzestexten", "Genugtuung bei Mobbing und Persönlichkeitsverletzung"],
            "isBasedOn": B_.SITE_URL + "urteile/statistik.html", "dateModified": (R.get("stand") or "")[:10] or None},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": qq, "acceptedAnswer": {"@type": "Answer", "text": a}} for qq, a in faq]},
-          B_.breadcrumb([("Home", B_.SITE_URL), ("Tools", B_.SITE_URL + "tools.html"), ("Rechner", B_.SITE_URL + "rechner/"), ("Kündigungskosten-Schätzer", B_.SITE_URL + "rechner/entschaedigung.html")])]
+          B_.breadcrumb([("Home", B_.SITE_URL), ("Tools", B_.SITE_URL + "tools.html"), ("Rechner", B_.SITE_URL + "rechner/"), ("Kündigungscheck", B_.SITE_URL + "rechner/entschaedigung.html")])]
     B_.write("rechner/entschaedigung.html", B_.layout("Missbräuchliche Kündigung: Entschädigung und Kosten schätzen", body, 1, active="rechner", ld=ld,
              desc=f"Was kostet eine Kündigung? Bei missbräuchlicher Kündigung sprechen Gerichte meist {l6} bis {h6} Monatslöhne zu, bei fristloser {l7} bis {h7}. Schätzer nach {n} Urteilen."))
 
@@ -1215,14 +1233,14 @@ def strip(up):
 
 
 def schaetzer_strip(up, fristlos=False):
-    """Hinweiszeile zum Kündigungskosten-Schätzer für Urteilsseiten zu Kündigungen."""
+    """Hinweiszeile zum Kündigungscheck für Urteilsseiten zu Kündigungen."""
     if not kpis().get("ok"):
         return ""
     href = f"{up}rechner/entschaedigung.html" + ("#art=337c" if fristlos else "")
     satz = ("Was hätte ein Gericht in einem ähnlichen Fall zugesprochen? Eckdaten eingeben und die Schätzung aus vergleichbaren Urteilen sofort sehen."
             if not fristlos else
             "Was kostet eine ungerechtfertigte fristlose Kündigung? Eckdaten eingeben und die Schätzung aus vergleichbaren Urteilen sofort sehen.")
-    return f"""<a class="stat-strip ss-calc" href="{href}"><span class="sb-ico">{CHART_ICO}</span><span><b>Kündigungskosten-Schätzer:</b> {satz}</span><span class="ss-more">Jetzt schätzen →</span></a>"""
+    return f"""<a class="stat-strip ss-calc" href="{href}"><span class="sb-ico">{CHART_ICO}</span><span><b>Kündigungscheck:</b> {satz}</span><span class="ss-more">Jetzt schätzen →</span></a>"""
 
 
 STAT_THEMEN = {"kuendigung": "kuendigung", "kuendigungsgespraech": "kuendigung", "sperrfristen": "kuendigung", "fristlose-kuendigung": "fristlos",
@@ -1256,4 +1274,4 @@ def news_card(up):
         return ""
     n = f"{k['n']:,}".replace(",", "’")
     return (f'<a class="np-week np-stat" href="{up}urteile/statistik.html"><span class="hand"><span class="nps-ico">{CHART_ICO}</span>Neu: {n} Urteile ausgewertet</span>'
-            f'<b>Was kostet eine Kündigung vor Gericht?</b><span>Statistik und Kündigungskosten-Schätzer →</span></a>')
+            f'<b>Was kostet eine Kündigung vor Gericht?</b><span>Statistik und Kündigungscheck →</span></a>')

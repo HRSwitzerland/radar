@@ -1432,10 +1432,6 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 .es-card small { display: block; color: var(--muted); font-size: .8rem; line-height: 1.35; margin-top: 3px; }
 @media (max-width: 560px) { .es-cards { grid-template-columns: 1fr; } .es-card { padding: 12px; } .es-ico { width: 36px; height: 36px; } }
 .es-inf { display: none; }
-.es-form:has(input[name="art"][value="336a"]:checked) .es-inf[data-a="336a"],
-.es-form:has(input[name="art"][value="337c"]:checked) .es-inf[data-a="337c"],
-.es-form:has(input[name="art"][value="glg"]:checked) .es-inf[data-a="glg"],
-.es-form:has(input[name="art"][value="gt"]:checked) .es-inf[data-a="gt"] { display: block; }
 .es-arts .es-info { margin-top: 2px; }
 .es-step { display: flex; align-items: stretch; }
 .calc .es-step input[type="number"] { border-radius: 0; text-align: center; min-width: 0; flex: 1; -moz-appearance: textfield; }
@@ -1561,7 +1557,6 @@ table.cmp th, table.cmp td { hyphens: auto; -webkit-hyphens: auto; hyphenate-lim
 :root[data-theme="dark"] .es-cta { background: #2f2766; color: #fff; }
 :root[data-theme="dark"] .es-cta .es-cta-h { color: #fff; } :root[data-theme="dark"] .es-cta p { color: rgba(255,255,255,.82); }
 @media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .es-cta { background: #2f2766; color: #fff; } :root:where(:not([data-theme="light"])) .es-cta .es-cta-h { color: #fff; } :root:where(:not([data-theme="light"])) .es-cta p { color: rgba(255,255,255,.82); } }
-.es-form:has(input[name="art"][value="keine"]:checked) .es-inf[data-a="keine"] { display: block; }
 .es-card-w { grid-column: 1 / -1; }
 .es-empf { margin: 0 0 14px; padding: 16px 18px 12px; border-radius: 18px; border: 1.5px solid color-mix(in srgb, #1f8a62 45%, var(--line)); background: color-mix(in srgb, #e3f6ec 70%, var(--paper)); }
 .es-empf h3 { margin: 0 0 2px; font-family: var(--font-display); font-size: 1.15rem; display: flex; align-items: center; gap: 8px; }
@@ -1580,3 +1575,28 @@ table.cmp th, table.cmp td { hyphens: auto; -webkit-hyphens: auto; hyphenate-lim
 .es-kg[hidden], .es-kg [hidden] { display: none !important; }
 .es-kg legend { font-weight: 800; font-size: .95rem; margin-bottom: 6px; }
 .es-kg-err { margin: 0; color: var(--accent-ink); font-weight: 700; font-size: .9rem; }
+.es-form[data-art="keine"] .es-inf[data-a="keine"], .es-form[data-art="336a"] .es-inf[data-a="336a"], .es-form[data-art="337c"] .es-inf[data-a="337c"], .es-form[data-art="glg"] .es-inf[data-a="glg"], .es-form[data-art="gt"] .es-inf[data-a="gt"] { display: block; }
+.es-qb { animation: es-ein .25s ease-out; }
+@keyframes es-ein { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .es-qb { animation: none; } }
+#es-rest[hidden] { display: none !important; }
+#es-rest .es-info { margin-left: 0; }
+.es-more { border: 1px solid var(--line); border-radius: 16px; padding: 0 16px; }
+.es-more > summary { cursor: pointer; padding: 13px 0; font-weight: 800; }
+.es-more[open] { padding-bottom: 14px; }
+.es-more[open] > summary { margin-bottom: 8px; border-bottom: 1px solid var(--line); }
+.es-more fieldset + fieldset { margin-top: 14px; }
+.es-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-bottom: 10px; }
+.es-top .es-chip { font-size: .86rem; padding: 5px 12px; }
+.es-fall { font-size: .86rem; font-weight: 700; color: var(--muted); }
+.es-lbl { margin: 4px 0 0; font-size: .9rem; color: var(--muted); }
+.es-sec { margin: 14px 0 0; }
+.es-sec .es-vg { margin: 0; }
+.es-st3 #es-p-empf .es-empf { margin-top: 14px; }
+.es-mehr { margin: 16px 0 4px; border: 1px solid var(--line); border-radius: 16px; padding: 0 16px; background: var(--paper); }
+.es-mehr > summary { cursor: pointer; padding: 13px 0; font-weight: 800; color: var(--muted); }
+.es-mehr > summary:hover { color: var(--ink); }
+.es-mehr[open] { padding-bottom: 12px; }
+.es-mehr .es-panel { padding: 0; }
+.es-why { margin: 10px 0 2px; padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--paper) 70%, transparent); font-size: .92rem; }
+.es-why2 { margin-top: 6px; color: var(--muted); font-size: .85rem; }

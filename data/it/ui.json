@@ -2302,7 +2302,13 @@
   "Ohne Gespräche, schriftliche Verwarnung und Frist zur Verbesserung lässt sich der Grund schlecht belegen. Dann steigt das Risiko, dass ein Gericht einen anderen, missbräuchlichen Grund annimmt. Die Spanne zeigt, was Gerichte in solchen Fällen zusprachen.": "Senza colloqui, ammonimento scritto e termine per migliorare, il motivo è difficile da provare. Aumenta allora il rischio che un tribunale ritenga un altro motivo, abusivo. La forchetta mostra quanto hanno riconosciuto i tribunali in casi simili.",
   "Der Grund ist sauber, aber:": "Il motivo è pulito, ma:",
   "Die angekreuzten Umstände oder das Alter mit langer Dienstzeit bergen ein Risiko. Die Spanne zeigt, was Gerichte in vergleichbaren Fällen zusprachen.": "Le circostanze selezionate o l’età con lunga anzianità comportano un rischio. La forchetta mostra quanto hanno riconosciuto i tribunali in casi comparabili.",
-  "Eine Kündigung aus wirtschaftlichen Gründen ist zulässig, wenn die Stelle tatsächlich wegfällt. Halte die Gründe fest, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und schreibe die Stelle mindestens sechs Monate lang nicht neu aus.": "Una disdetta per motivi economici è ammissibile se il posto viene davvero soppresso. Registra i motivi, ad esempio riorganizzazione, calo del fatturato o nuova ripartizione dei compiti, e non rimettere a concorso il posto per almeno sei mesi."
+  "Eine Kündigung aus wirtschaftlichen Gründen ist zulässig, wenn die Stelle tatsächlich wegfällt. Halte die Gründe fest, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung, und schreibe die Stelle mindestens sechs Monate lang nicht neu aus.": "Una disdetta per motivi economici è ammissibile se il posto viene davvero soppresso. Registra i motivi, ad esempio riorganizzazione, calo del fatturato o nuova ripartizione dei compiti, e non rimettere a concorso il posto per almeno sei mesi.",
+  "Kündigungscheck": "Check disdetta",
+  "Kündigungscheck: Risiko und Entschädigung": "Check disdetta: rischio e indennità",
+  "Kündigungscheck:": "Check disdetta:",
+  "Statistik und Kündigungscheck →": "Statistica e check disdetta →",
+  "Kündigungscheck: Risiko und Entschädigung bei Kündigung": "Check disdetta: rischio e indennità in caso di disdetta",
+  "Diese Werte rechnet der Kündigungscheck in jede Schätzung ein.": "Il check disdetta integra questi valori in ogni stima."
  },
  "sub": {
   "Ereignis vom ": "Evento del ",

@@ -155,7 +155,7 @@
     var box = $('es-vg'); if (box) box.remove();
     var out = $('es-out'); if (!out || !S) return;
     box = document.createElement('section'); box.id = 'es-vg'; box.className = 'es-vg es-vor';
-    var h = '<h3>' + T('Soll gekündigt werden? Risikoanalyse') + '</h3>';
+    var h = '<h3>' + T('Kosten, falls die Kündigung angefochten wird') + '</h3>';
     if (S.art === 'gt') {
       h += '<p class="es-vg-note">' + T('Bei einer Persönlichkeitsverletzung geht es um die Genugtuung oben. Kläre die Vorwürfe ab und nimm die Fürsorgepflicht wahr, bevor du über eine Kündigung entscheidest.') + '</p>';
     } else {
@@ -177,7 +177,7 @@
   function vorShow(S) {
     var el = $('es-vg-res'); if (!el) return;
     var V = S.lohn ? vgCalc(S, vgInputs()) : null, A = ampel(S, V, true);
-    var h = '<p class="es-ampel" style="color:' + A.c + ';background:' + A.b + '">' + A.t + '</p>';
+    var h = '';
     if (S.null0) { el.innerHTML = h + '<p class="es-vg-txt">' + T('Nach deinen Angaben ist kein Kostenrisiko aus einer missbräuchlichen Kündigung zu erwarten. Bleib bei der sauberen Dokumentation, damit das so bleibt.') + '</p>'; chip(A); return; }
     if (V) h += '<div class="es-vg-kpis"><div><span>' + T('Falls angefochten und verloren: Kosten total') + '</span><b>' + chfR(V.verl.lo, V.verl.hi) + '</b></div>' +
       '<div><span>' + T('Davon Entschädigung') + '</span><b>' + chfR(V.komp.lo, V.komp.hi) + '</b></div>' +
@@ -253,7 +253,8 @@
       if (has('schwanger')) add('Nicht während der Sperrfrist kündigen', T('Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung nichtig (Art. 336c OR). Warte das Ende der Sperrfrist ab.'));
       if (has('krankheit')) add('Sperrfrist bei Krankheit beachten', T('Ist die Person krank oder verunfallt, ist eine Kündigung während {0} Tagen nichtig (Art. 336c OR). Kündige erst danach und halte den Zeitpunkt fest.', sperr));
       if (gt || has('persoenlichkeit')) add('Konflikt abklären, Person schützen', T('Mobbing- oder Belästigungsvorwürfe untersuchen, etwa durch eine externe Stelle, und Schutzmassnahmen treffen (Art. 328 OR). Eine Kündigung ersetzt diese Pflicht nicht.'));
-      if (S.keine && S.grund === 'wirt') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung. Schreibe die Stelle mindestens sechs Monate lang nicht neu aus, sonst wirkt der Grund vorgeschoben.'));
+      if (S.keine && S.grund === 'wirt' && S.nb === 'ja') add('Wahren Grund benennen', T('Wird die Stelle neu besetzt, trägt der wirtschaftliche Grund nicht. Benenne und dokumentiere den wahren Grund, etwa Leistung oder Verhalten, oder verzichte mindestens sechs Monate lang auf eine Neubesetzung.'));
+      if (S.keine && S.grund === 'wirt' && S.nb !== 'ja') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung. Schreibe die Stelle mindestens sechs Monate lang nicht neu aus, sonst wirkt der Grund vorgeschoben.'));
       if (S.keine && S.grund === 'pers' && S.dk === 'nein') add('Eskalation nachholen', T('Bevor du kündigst: Mängel besprechen, schriftlich verwarnen und eine Frist zur Verbesserung setzen. So wird aus einem Risikofall meist ein sauberer Fall.'));
       if (S.art === '337c') add('Fristlos nur im Ausnahmefall', T('Nur bei schwerer Verfehlung oder wiederholtem Fehlverhalten trotz Verwarnung, und innert zwei bis drei Arbeitstagen nach Kenntnis. Im Zweifel ordentlich kündigen und freistellen: Das kostet meist weniger.'));
       if (alt) add('Alternativen im Unternehmen prüfen', T('Bei älteren Mitarbeitenden mit langer Dienstzeit frühzeitig informieren, anhören und mildere Lösungen prüfen und festhalten, etwa eine andere Stelle, ein tieferes Pensum, Weiterbildung oder eine Frühpensionierung.'));
@@ -273,7 +274,8 @@
       if (has('schwanger')) add('Gültigkeit der Kündigung prüfen', T('Wurde während der Schwangerschaft gekündigt, ist die Kündigung nichtig (Art. 336c OR). Kläre das sofort und sprich sie allenfalls nach der Sperrfrist neu aus.'));
       if (S.art === '337c') add('Rechtfertigung kritisch prüfen', T('Ist der wichtige Grund nicht klar belegt, schuldet die Arbeitgeberin den Lohn bis zum Ende der ordentlichen Kündigungsfrist und allenfalls eine Entschädigung. Ein frühes Angebot kann einen Prozess vermeiden.'));
       if (gt || has('persoenlichkeit')) add('Konflikt abklären, Person schützen', T('Mobbing- oder Belästigungsvorwürfe untersuchen, etwa durch eine externe Stelle, und Schutzmassnahmen treffen (Art. 328 OR). Eine Kündigung ersetzt diese Pflicht nicht.'));
-      if (S.keine && S.grund === 'wirt') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung. Schreibe die Stelle mindestens sechs Monate lang nicht neu aus, sonst wirkt der Grund vorgeschoben.'));
+      if (S.keine && S.grund === 'wirt' && S.nb === 'ja') add('Wahren Grund benennen', T('Wird die Stelle neu besetzt, trägt der wirtschaftliche Grund nicht. Benenne und dokumentiere den wahren Grund, etwa Leistung oder Verhalten, oder verzichte mindestens sechs Monate lang auf eine Neubesetzung.'));
+      if (S.keine && S.grund === 'wirt' && S.nb !== 'ja') add('Wegfall der Stelle belegen', T('Halte fest, warum die Stelle wegfällt, etwa Reorganisation, Umsatzrückgang oder neue Aufgabenverteilung. Schreibe die Stelle mindestens sechs Monate lang nicht neu aus, sonst wirkt der Grund vorgeschoben.'));
       add('Unterlagen sichern', T('Gesprächsnotizen, Verwarnungen, E-Mails und Belege zum Kündigungsgrund jetzt zusammenstellen. Im Streitfall zählt, was dokumentiert ist.'));
       if (has('verdacht')) add('Beweise sichern', T('Stützt sich die Kündigung auf einen Verdacht, sichere jetzt die Beweise. Ein unbewiesener Vorwurf erhöht die Entschädigung deutlich.'));
       if (alt) add('Unterstützung anbieten', T('Bei älteren Mitarbeitenden mit langer Dienstzeit Unterstützung bei der Stellensuche, Outplacement oder eine Lösung mit der Pensionskasse anbieten. Das entschärft den Konflikt und zeigt, dass die Fürsorgepflicht ernst genommen wird.'));
@@ -290,11 +292,11 @@
   // Empfehlungen als abhakbare Liste oben im Reiter «Ergebnis»
   function empfRender(S) {
     var old = $('es-empf'); if (old) old.remove();
-    var pe = $('es-p-erg'); if (!pe || !S) return;
+    var pe = $('es-p-empf') || $('es-p-erg'); if (!pe || !S) return;
     var vor = modus() === 'vor', L = empf(S, vor);
     if (!L.length) return;
     var box = document.createElement('section'); box.id = 'es-empf'; box.className = 'es-empf';
-    box.innerHTML = '<h3>' + T('Empfehlung') + '</h3><p class="es-empf-i">' + (vor ? T('So senkst du das Risiko und milderst die Folgen:') : T('So gehst du jetzt vor, um die Folgen zu mildern:')) + '</p>' +
+    box.innerHTML = '<h3>' + (vor ? T('So minderst du das Risiko') : T('So milderst du die Folgen')) + '</h3>' +
       '<ul class="es-check es-empf-l">' + L.map(function (x) { return '<li><label><input type="checkbox"> <span><b>' + esc(x.t) + '</b> ' + esc(x.d) + '</span></label></li>'; }).join('') + '</ul>' +
       '<p class="es-vg-note">' + T('Die Empfehlungen richten sich nach deinen Angaben und ersetzen keine Beratung im Einzelfall.') + '</p>';
     pe.insertBefore(box, pe.firstChild);
@@ -372,7 +374,7 @@
 
     c.push({ columns: [
       { width: 30, svg: window.ES_LOGO || '<svg viewBox="0 0 40 40"></svg>', fit: [30, 30] },
-      { width: '*', stack: [{ text: 'HR Radar', style: 'brand' }, { text: T('Kündigungskosten-Schätzer') + ' · hr-radar.ch', style: 'brandsub' }], margin: [7, 1, 0, 0] },
+      { width: '*', stack: [{ text: 'HR Radar', style: 'brand' }, { text: T('Kündigungscheck') + ' · hr-radar.ch', style: 'brandsub' }], margin: [7, 1, 0, 0] },
       { width: 'auto', stack: [{ text: T('Abfrage vom {0}', zeit), style: 'meta', alignment: 'right' }, { text: T('Referenz {0}', ref), style: 'meta', alignment: 'right' }].concat(M.von ? [{ text: T('Erstellt von {0}', M.von), style: 'meta', alignment: 'right' }] : []), margin: [0, 1, 0, 0] }
     ] });
     c.push({ canvas: [{ type: 'rect', x: 0, y: 0, w: 495, h: 3, color: C.lila }], margin: [0, 8, 0, 10] });
@@ -480,11 +482,11 @@
     return {
       pageSize: 'A4', pageMargins: [50, 40, 50, 50],
       pageBreakBefore: function (node) { return node.headlineLevel === 1 && node.startPosition && node.startPosition.top > 841 - 50 - 110; },
-      info: { title: T('Risikoeinschätzung') + (M.name ? ' ' + M.name : ''), author: 'HR Radar', subject: T('Kündigungskosten-Schätzer'), creator: 'hr-radar.ch' },
+      info: { title: T('Risikoeinschätzung') + (M.name ? ' ' + M.name : ''), author: 'HR Radar', subject: T('Kündigungscheck'), creator: 'hr-radar.ch' },
       content: c,
       footer: function (cur, tot) {
         return { margin: [50, 16, 50, 0], columns: [
-          { text: 'HR Radar · ' + T('Kündigungskosten-Schätzer') + ' · ' + T('Statistische Schätzung, keine Rechtsberatung'), style: 'foot' },
+          { text: 'HR Radar · ' + T('Kündigungscheck') + ' · ' + T('Statistische Schätzung, keine Rechtsberatung'), style: 'foot' },
           { text: T('Seite {0} von {1}', cur, tot), style: 'foot', alignment: 'right', width: 80 }] };
       },
       defaultStyle: { font: 'Roboto', fontSize: 8.7, color: C.ink, lineHeight: 1.18 },

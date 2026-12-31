@@ -2,7 +2,7 @@
 from datetime import date, datetime, timedelta
 
 RECHNER = [
-    ("entschaedigung", "Kündigungskosten-Schätzer", "Was kostet eine Kündigung vor Gericht? Entschädigung bei missbräuchlicher, fristloser oder diskriminierender Kündigung und Genugtuung bei Persönlichkeitsverletzung, geschätzt anhand ähnlicher Schweizer Urteile.", "arbeitsrecht"),
+    ("entschaedigung", "Kündigungscheck", "Was kostet eine Kündigung vor Gericht? Entschädigung bei missbräuchlicher, fristloser oder diskriminierender Kündigung und Genugtuung bei Persönlichkeitsverletzung, geschätzt anhand ähnlicher Schweizer Urteile.", "arbeitsrecht"),
     ("brutto-netto", "Brutto-Netto-Lohnrechner", "Vom Bruttolohn zum Nettolohn und zu den Arbeitgeberkosten: AHV/IV/EO, ALV, Unfall, Krankentaggeld, FAK und BVG, mit den Werten 2026 und 2027.", "lohn"),
     ("kuendigung", "Kündigungsfrist & Sperrfrist", "Wann endet das Arbeitsverhältnis? Mit Probezeit, Dienstjahren und Verlängerung durch Krankheit oder Unfall (Art. 335b, 335c, 336c OR).", "arbeitsrecht"),
     ("lohnfortzahlung", "Lohnfortzahlung bei Krankheit", "Wie lange muss der Lohn weiterbezahlt werden? Nach Berner, Zürcher oder Basler Skala (Art. 324a OR).", "lohn"),
