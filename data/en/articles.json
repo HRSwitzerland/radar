@@ -5596,6 +5596,68 @@
     "Outside the VAB, the statutory minimum applies (14 weeks of maternity leave with 80 per cent income compensation, two weeks of adoption leave). Set out voluntary additional benefits clearly in the regulations, including whether they depend on years of service."
    ],
    "_src": "17aacb113e5a"
+  },
+  "vger-sg-b-2026-41-fristlose-kuendigung-zeiterfassung-verwarnung": {
+   "title": "Summary dismissal for false time recording: when a warning is needed first (St. Gallen Administrative Court B 2026/41)",
+   "seo_title": "Summary dismissal over time recording: SG ruling B 2026/41",
+   "teaser": "A municipal employee had recorded her working time incorrectly in her own favour on ten days, a little over six hours in total. The St. Gallen Administrative Court calls this a serious breach of the duty of loyalty, but finds the summary dismissal without a prior warning disproportionate in this specific case. The circumstances were decisive: no management role, four years of good work and an incomplete investigation by the employer.",
+   "summary": "In decision B 2026/41 of 21 October 2026, the St. Gallen Administrative Court dismissed the appeal of a town that had summarily dismissed a facilities officer at a school complex. It was established that the employee had entered incorrect times in her favour twelve times, totalling 6 hours and 7 minutes; the town could not, however, prove systematic manipulation over eight months. The court regards knowingly false time entries as a serious breach of loyalty regardless of the loss, but requires all circumstances to be weighed. Because the woman held no management position, had behaved correctly for four years and the town had not followed up indications of health and family problems, a warning would have been needed first. The case concerns municipal staff law, which here relies on Art. 337 CO (Code of Obligations); the publication does not say whether the decision was appealed.",
+   "takeaways": [
+    "Set out the rules on time recording in writing (e.g. real-time recording, exceptions for manual entries after the fact) and make clear on hiring that knowingly false entries can have consequences up to summary dismissal.",
+    "If you suspect manipulation, secure and document the evidence carefully (who observed what and when); inferences drawn from patterns in time data alone are often not enough in court.",
+    "Before a summary dismissal, establish all the circumstances: the person's position, length of service and past conduct, any earlier warnings and indications of health or personal problems raised at the hearing.",
+    "Where the extent is smaller and no warning has been given, a written warning threatening summary dismissal or an ordinary dismissal may be the safer route; under private law, decide quickly, as the time limit for a summary dismissal is short."
+   ],
+   "sections": [
+    {
+     "h": "The case: early-morning checks",
+     "p": "The woman had worked for a town in St. Gallen since 2020, first as an hourly-paid cleaner and from 2024 at 90 % as a facilities officer responsible for a school complex. She started work before five in the morning, alone in the school building, and recorded her time herself in a digital system, from early 2024 mostly by hand and after the fact. In September 2024, supervisors and an HR specialist carried out on-site checks on four days: each time the woman arrived later than the time entered in the system, and one morning she was found asleep in her darkened office. After the checks, she retrospectively corrected several earlier entries to later times. The town gave her the opportunity to comment and dismissed her summarily the next day; a doctor certified her unfit for work retroactively from the day of the hearing."
+    },
+    {
+     "h": "What was proven and what was not",
+     "p": "The court found it established that the employee had recorded incorrect times twelve times on ten days, totalling 6 hours and 7 minutes, and had slept once during working hours. The town also claimed she had obtained around 45 hours over eight months, because from January 2024 she had suddenly switched to manual recording with an ever earlier start time. That was not enough for the court: without checks during that period, without an express ban on recording after the fact and given the simultaneous increase in her working hours, systematic manipulation could not be proven. The burden of proving good cause lies with the dismissing employer. The court classed the single instance of sleeping in the office as poor performance, which on its own cannot justify a summary dismissal without a warning."
+    },
+    {
+     "h": "Serious breach of loyalty, but no automatic dismissal",
+     "p": "According to the case law cited, including that of the Federal Supreme Court, knowingly false entries in time recording are a serious breach of the duty of loyalty (Art. 321a CO), regardless of the size of the loss. Whether they justify a summary dismissal without a warning, however, depends on the individual case: length of employment, position in the organisation, repetition and whether the person knew such breaches would not be tolerated. Here, much spoke in the employee's favour: the promotion to officer responsible for the complex was not a management role, her reference attested careful work and there had been no previous reprimands. The town also could not show that it always punishes time manipulation with summary dismissal and informs all employees of this when they start. Finally, the employee had mentioned family and health problems in her statement; under its duty of care, the town should have asked further or given her the chance to provide a medical certificate before dismissing her summarily."
+    },
+    {
+     "h": "Consequences and relevance for private employers",
+     "p": "The town must pay the salary until the end of the ordinary three-month notice period and pay compensation of half a month's salary, as the lower instance had ruled. The Administrative Court applied municipal staff law, which refers to Art. 337 CO for summary dismissal and takes civil-law practice into account, while respecting the particularities of public service. For private employers the decision is therefore not a precedent, but it shows which criteria courts also examine under the CO. Unlike public staff law, under private law a summary dismissal must as a rule be given within a few working days of learning of the reason. The court left open whether the town should have considered an internal transfer."
+    }
+   ],
+   "_src": "c034d629c587"
+  },
+  "heimliche-tonaufnahme-mitarbeitergespraech-179ter-kuendigung": {
+   "title": "Secretly recording an employee meeting: what is a criminal offence, what counts in court and how HR should respond",
+   "seo_title": "Secret recordings of employee meetings: the legal position",
+   "teaser": "More and more meetings between HR, managers and employees are being recorded on mobile phones, often without the others knowing. As a rule this is a criminal offence, but it does not automatically make the recording worthless, nor does it justify summary dismissal in every case. An overview with practical rules for difficult conversations.",
+   "summary": "Anyone who records a non-public conversation in which they take part without the consent of the other participants commits an offence under Art. 179ter of the Swiss Criminal Code (SCC); it is prosecuted only on complaint. In civil court, such a recording may nevertheless be taken into account if the interest in establishing the truth prevails (Art. 152 para. 2 of the Civil Procedure Code, CPC), and the Federal Administrative Court admitted a secret recording of a separation meeting after weighing the interests. According to a ruling by the Solothurn High Court, summary dismissal over a secret recording is not automatically justified but depends on the purpose and circumstances. For HR this means: regulate recordings openly, keep proper minutes of meetings and respond with care if a breach occurs.",
+   "takeaways": [
+    "Secret recordings of non-public conversations are an offence under Art. 179ter SCC, including for managers and HR; open recordings only with the consent of everyone involved.",
+    "Do not rely on a secret recording being disregarded in court: under Art. 152 para. 2 CPC it can be taken into account if the interest in establishing the truth prevails.",
+    "Do not react to a discovered secret recording with a knee-jerk summary dismissal; clarify the purpose, use and circumstances and hear the person concerned.",
+    "Prepare difficult conversations well: minutes for review, time to consider any agreement and calm, factual conduct of the meeting."
+   ],
+   "sections": [
+    {
+     "h": "What the Criminal Code prohibits",
+     "p": "Art. 179ter SCC punishes anyone who, as a participant, records a non-public conversation on an audio device without the consent of the other participants. It is also an offence to keep, use or make available to a third party a recording made in this way, knowing or having to assume that it was made unlawfully. The penalty is a custodial sentence of up to one year or a monetary penalty, but prosecution takes place only on complaint by those affected; the right to file a complaint lapses after three months (Art. 31 SCC). A one-to-one or small meeting in the office, such as an appraisal, conflict or dismissal meeting, is as a rule non-public. The rule applies both ways: managers and HR may not secretly record employees either."
+    },
+    {
+     "h": "Does a secret recording count in court?",
+     "p": "In civil proceedings, including before the labour court, unlawfully obtained evidence is taken into account only if the interest in establishing the truth prevails (Art. 152 para. 2 CPC). The court decides this case by case. In a staff case involving ETH Zurich (A-5697/2018 of 11 June 2019), the Federal Administrative Court admitted as evidence the secret recording of a meeting about a termination agreement: there was no other evidence of exactly how the meeting went, the meeting was official in nature and no personal matters were discussed. The court left open whether the recording was unlawful; in the end the recording showed that there had been no threat, and the termination agreement remained valid. The case concerned public staff law, but shows that employers cannot count on a secret recording being ignored."
+    },
+    {
+     "h": "Is a secret recording grounds for summary dismissal?",
+     "p": "Criminal acts in the workplace are often good cause for summary dismissal, but the courts require an assessment of each case. The Solothurn High Court (ZKBER.2016.71 of 7 June 2017) found no good cause in the case of an employee who had secretly recorded a heated meeting with the managing director on his mobile phone. The court pointed out that the offence is prosecuted only on complaint and carries a comparatively low penalty, and that above all the purpose of the recording matters: the employee wanted to protect himself, had told a police officer about it of his own accord and deleted the recording immediately on the officer's instruction; there was no indication of other intentions. The situation may be different if a recording is used deliberately against the employer, passed on to third parties or combined with a threat. An ordinary dismissal or a warning usually carries less risk for the employer."
+    },
+    {
+     "h": "In practice: how to handle difficult conversations",
+     "p": "If you want to make sure nobody records secretly, create transparency: at the start of a difficult meeting, clarify whether anyone wants to record and allow any recording only openly and with everyone's consent. Written minutes that the employee can review and add their own comments to reduce the mistrust that often lies behind secret recordings. In dismissal or separation meetings, it helps to allow time for reflection and hand over a draft agreement rather than demand an immediate signature; pressure situations are exactly what employees later want to prove with a recording. If a secret recording is discovered, first clarify the circumstances and purpose and hear the person concerned before deciding on any employment-law measures. Recordings submitted by employees are personal data; they must not be circulated and may be processed, in line with the principles of Art. 328b CO and the FADP, only to the extent necessary for the employment relationship or proceedings."
+    }
+   ],
+   "_src": "1b5011a5bab5"
   }
  },
  "termine": {
