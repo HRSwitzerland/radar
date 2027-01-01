@@ -53,6 +53,11 @@ def preview(lines):
     return "".join(out)
 
 
+def dl_suffix():
+    """Dateiendung der Vorlagen-Downloads je Sprache: <slug>.docx (de), <slug>-fr.docx usw."""
+    return ("-" + B.i18n.LANG) if B.TR else ""
+
+
 def build_vorlagen():
     up = "../"
     V = _load("vorlagen.json")["vorlagen"]
@@ -68,7 +73,7 @@ def build_vorlagen():
         refs = "".join(f'<span class="ref">{B.e(r)}</span>' for r in v.get("refs", []))
         wann = f'<ul class="edu-list">{"".join(f"<li>{B.e(x)}</li>" for x in v["wann"])}</ul>' if isinstance(v["wann"], list) else f"<p>{B.e(v['wann'])}</p>"
         hinw = "".join(f"<li>{B.e(x)}</li>" for x in v.get("hinweise", []))
-        dl = f"{up}assets/downloads/vorlagen/{v['slug']}"
+        dl = f"{up}assets/downloads/vorlagen/{v['slug']}{dl_suffix()}"
         tool = ""
         if v.get("tool"):
             import tools
@@ -232,7 +237,7 @@ def build_urteile():
 def build_all(b):
     global B
     B = b
-    if not B.TR:
-        build_vorlagen()  # Vorlagen (Word/PDF) gibt es vorerst nur auf Deutsch
+    if B.VORLAGEN_ON:
+        build_vorlagen()  # Vorlagen (Word/PDF) je Sprache aus data/(<lang>/)vorlagen.json
     build_feiertage()
     build_zulagen()

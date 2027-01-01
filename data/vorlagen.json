@@ -6,15 +6,16 @@
    "title": "Kündigung durch den Arbeitgeber",
    "short": "Kündigung Arbeitgeber",
    "seo_title": "Kündigung Vorlage Arbeitgeber Schweiz (Word, PDF)",
-   "description": "Kostenlose Vorlage für die ordentliche Kündigung durch den Arbeitgeber nach Schweizer Recht, als Word und PDF, mit Hinweisen zu Fristen, Sperrfristen und Zustellung.",
+   "description": "Kostenlose Vorlage für die ordentliche Kündigung durch den Arbeitgeber (Schweiz), als Word und PDF, mit Hinweisen zu Fristen, Sperrfristen und Zustellung.",
    "intro": "Muster für die ordentliche Kündigung eines Arbeitsverhältnisses durch den Arbeitgeber, mit optionaler Freistellung. Für fristlose Kündigungen ist diese Vorlage nicht geeignet.",
    "wann": "Wenn der Arbeitgeber ein unbefristetes Arbeitsverhältnis unter Einhaltung der Kündigungsfrist beenden will, zum Beispiel aus wirtschaftlichen Gründen, wegen ungenügender Leistung oder nach gescheiterten Gesprächen.",
    "hinweise": [
-    "Sperrfristen prüfen: Ist die Person krank, verunfallt, schwanger oder im Militärdienst, ist eine Kündigung nach der Probezeit nichtig (Art. 336c OR).",
-    "Die Kündigung muss vor Beginn der Kündigungsfrist beim Empfänger eintreffen. Am sichersten ist die persönliche Übergabe mit Empfangsbestätigung oder ein eingeschriebener Brief.",
+    "Sperrfristen prüfen: Nach der Probezeit ist eine Kündigung nichtig, wenn sie während einer Sperrfrist zugeht, etwa bei Krankheit oder Unfall (30, 90 oder 180 Tage je nach Dienstjahr), während der Schwangerschaft und 16 Wochen nach der Geburt oder während Militär-, Zivil- oder Schutzdienst (Art. 336c OR).",
+    "Die Kündigung muss vor Beginn der Kündigungsfrist beim Empfänger eintreffen; massgebend ist der Zugang, nicht das Datum des Briefes. Am sichersten ist die persönliche Übergabe mit Empfangsbestätigung oder ein eingeschriebener Brief.",
     "Kündigungsfrist und Endtermin aus Vertrag, GAV oder Gesetz bestimmen (Art. 335c OR); der Kündigungsfrist-Rechner hilft.",
     "Ein Grund muss nicht genannt werden; verlangt die Person eine Begründung, ist sie schriftlich zu geben (Art. 335 Abs. 2 OR). Missbräuchliche Motive vermeiden (Art. 336 OR).",
-    "Bei mehreren Kündigungen aus wirtschaftlichen Gründen die Schwellenwerte der Massenentlassung prüfen (Art. 335d OR)."
+    "Bei mehreren Kündigungen aus wirtschaftlichen Gründen die Schwellenwerte der Massenentlassung prüfen (Art. 335d OR).",
+    "Mit einer Freistellung gelten Ferien nur als bezogen, wenn die Freistellung deutlich länger dauert als das Feriensaldo und genug Zeit für die Stellensuche bleibt. Überstunden können ohne Einverständnis der Person nur mit vertraglicher Grundlage durch Freizeit ausgeglichen werden (Art. 321c Abs. 2 OR)."
    ],
    "text": [
     "[Firma]",
@@ -27,12 +28,12 @@
     "[Ort], [Datum]",
     "|",
     "# Kündigung Ihres Arbeitsverhältnisses",
-    "Sehr geehrte/r [Frau/Herr Name]",
-    "Hiermit kündigen wir das mit Ihnen bestehende Arbeitsverhältnis unter Einhaltung der Kündigungsfrist von [Anzahl] Monaten auf den [Datum, in der Regel Monatsende].",
-    "(Optional) Wir stellen Sie ab [Datum] bis zum Ende des Arbeitsverhältnisses unter Fortzahlung des Lohnes von der Arbeitspflicht frei. Ihr Ferien- und allfälliges Überstundenguthaben gilt mit der Freistellung als bezogen.",
+    "[Sehr geehrte Frau Name / Sehr geehrter Herr Name]",
+    "Hiermit kündigen wir das mit Ihnen bestehende Arbeitsverhältnis unter Einhaltung der Kündigungsfrist von [Anzahl] Monaten auf den [Datum, in der Regel Monatsende], eventualiter auf den nächstmöglichen Termin.",
+    "(Optional) Wir stellen Sie ab [Datum] bis zum Ende des Arbeitsverhältnisses unter Fortzahlung des Lohnes von der Arbeitspflicht frei. Ihr Ferienguthaben gilt mit der Freistellung als bezogen. (Optional, nur wenn vertraglich vereinbart) Ebenso gilt Ihr Überstundenguthaben als kompensiert.",
     "Ihr Lohn wird bis zum Ende des Arbeitsverhältnisses ordentlich ausgerichtet. (Optional) Ihr restliches Ferienguthaben von [Anzahl] Tagen beziehen Sie bitte bis zum Austritt in Absprache mit Ihrer vorgesetzten Person.",
     "Bitte geben Sie spätestens am letzten Arbeitstag sämtliche Arbeitsmittel, Schlüssel, Badges und Unterlagen des Unternehmens zurück.",
-    "Ihr Arbeitszeugnis erhalten Sie auf das Austrittsdatum. Über das Ende der Unfallversicherungsdeckung, die Möglichkeit einer Abredeversicherung und die Freizügigkeitsleistung der Pensionskasse informieren wir Sie separat. Wir empfehlen Ihnen, sich frühzeitig beim RAV zu melden.",
+    "Ihr Arbeitszeugnis erhalten Sie auf das Austrittsdatum. Über das Ende der Unfallversicherungsdeckung, die Möglichkeit einer Abredeversicherung, das Übertrittsrecht in die Einzel-Krankentaggeldversicherung und die Freizügigkeitsleistung der Pensionskasse informieren wir Sie separat. Wir empfehlen Ihnen, sich frühzeitig beim RAV zu melden.",
     "Wir danken Ihnen für Ihren Einsatz und wünschen Ihnen für Ihre berufliche und private Zukunft alles Gute.",
     "Freundliche Grüsse",
     "[Firma]",
@@ -60,7 +61,7 @@
    "title": "Gesprächsleitfaden Kündigungsgespräch",
    "short": "Leitfaden Kündigungsgespräch",
    "seo_title": "Kündigungsgespräch Leitfaden Vorlage (Word, PDF)",
-   "description": "Kostenloser Leitfaden für das Kündigungsgespräch als Word und PDF: Vorbereitung, Ablauf, Formulierungen, Merkblatt für die betroffene Person und Gesprächsprotokoll.",
+   "description": "Kostenloser Leitfaden für das Kündigungsgespräch als Word und PDF: Vorbereitung, Ablauf, Formulierungen, Merkblatt für Betroffene und Gesprächsprotokoll.",
    "intro": "Leitfaden zum Ausdrucken und Mitnehmen ins Kündigungsgespräch: Prüfpunkte vorab, Ablauf mit Formulierungen, die wichtigsten Informationen für die betroffene Person und ein Protokoll für das Personaldossier.",
    "wann": "Zur Vorbereitung und Durchführung jedes Kündigungsgesprächs durch Führungskräfte und HR, zusammen mit dem Kündigungsschreiben.",
    "hinweise": [
@@ -88,7 +89,7 @@
     "Gesprächsführung: [Name, Funktion]; HR: [Name]",
     "## 1. Vor dem Gespräch prüfen",
     "- Probezeit abgelaufen? [ja/nein]  Kündigungsfrist: [Anzahl] Monate, Endtermin: [Datum]",
-    "- Keine Sperrfrist: nicht krank oder verunfallt, nicht schwanger, kein Militär-, Zivil- oder Schutzdienst, kein Betreuungsurlaub",
+    "- Keine Sperrfrist: keine laufende Sperrfrist wegen Krankheit oder Unfall, keine Schwangerschaft und nicht innert 16 Wochen nach der Geburt, kein Militär-, Zivil- oder Schutzdienst, kein Betreuungsurlaub",
     "- Kein Hinweis auf ein missbräuchliches Motiv (z.B. kürzlich geltend gemachte Ansprüche, Meldung von Missständen, Arbeitnehmervertretung)",
     "- Bei älteren oder langjährigen Mitarbeitenden: vorher informiert, angehört und Alternativen geprüft",
     "- Dokumentation vorhanden: Gespräche, Ziele, Verwarnungen",
@@ -108,11 +109,11 @@
     "Vermeiden: Smalltalk vor der Nachricht, Distanzierung vom Entscheid, neue Vorwürfe, Bemerkungen zu Alter, Gesundheit, Familie oder Herkunft, Versprechen zum Zeugnis oder zu Zahlungen.",
     "## 3. Informationen für die Mitarbeiterin / den Mitarbeiter",
     "- Letzter Arbeitstag: [Datum]; Ende des Arbeitsverhältnisses: [Datum]",
-    "- (Optional) Freistellung ab [Datum]; Ferien- und Überstundensaldo gelten damit als bezogen",
+    "- (Optional) Freistellung ab [Datum]; das Feriensaldo gilt damit als bezogen, Überstunden [werden ausbezahlt / gelten gemäss Vertrag als kompensiert]",
     "- Lohn wird bis zum Ende des Arbeitsverhältnisses ausgerichtet; 13. Monatslohn [pro rata]",
     "- Arbeitszeugnis: Zwischenzeugnis auf Wunsch, Schlusszeugnis zum Austritt",
     "- Rückgabe von Laptop, Telefon, Schlüssel und Badge bis [Datum]",
-    "- Unfallversicherung: Deckung endet 31 Tage nach Ende des Lohnanspruchs; Abredeversicherung möglich",
+    "- Unfallversicherung: Deckung endet 31 Tage nach Ende des Lohnanspruchs; Abredeversicherung möglich. Krankentaggeld: Übertritt in die Einzelversicherung möglich",
     "- Pensionskasse: Informationen zur Freizügigkeitsleistung folgen",
     "- RAV: Anmeldung so früh wie möglich, Arbeitsbemühungen schon während der Kündigungsfrist",
     "- Ansprechperson HR: [Name, Telefon, E-Mail]",
@@ -138,7 +139,7 @@
     "Die Kündigung muss vor Beginn der Kündigungsfrist beim Arbeitgeber eintreffen; massgebend ist der Zugang, nicht das Datum des Briefes.",
     "Frist und Endtermin aus Arbeitsvertrag, GAV oder Gesetz entnehmen (Art. 335c OR). Während der Probezeit gilt in der Regel eine Frist von sieben Tagen.",
     "Ein Grund muss nicht angegeben werden.",
-    "Die Sperrfristen bei Krankheit schützen nur vor Kündigungen durch den Arbeitgeber; Arbeitnehmende dürfen jederzeit kündigen.",
+    "Die Sperrfristen bei Krankheit, Schwangerschaft oder Dienst schützen nur vor Kündigungen durch den Arbeitgeber; Arbeitnehmende dürfen auch dann kündigen (eine seltene Ausnahme regelt Art. 336d OR).",
     "Ein vertragliches Konkurrenzverbot prüfen, bevor du bei der Konkurrenz unterschreibst."
    ],
    "text": [
@@ -152,7 +153,7 @@
     "[Ort], [Datum]",
     "|",
     "# Kündigung meines Arbeitsverhältnisses",
-    "Sehr geehrte/r [Frau/Herr Name]",
+    "[Sehr geehrte Frau Name / Sehr geehrter Herr Name]",
     "Hiermit kündige ich mein Arbeitsverhältnis unter Einhaltung der Kündigungsfrist von [Anzahl] Monaten auf den [Datum].",
     "Mein restliches Ferienguthaben möchte ich gerne [bis zum Austritt beziehen / nach Absprache planen]. Für eine geordnete Übergabe meiner Aufgaben stehe ich selbstverständlich zur Verfügung.",
     "Ich bitte Sie, mir auf das Austrittsdatum ein Arbeitszeugnis auszustellen [und mir bereits jetzt ein Zwischenzeugnis zuzustellen].",
@@ -177,7 +178,7 @@
    "slug": "verwarnung",
    "title": "Verwarnung (Abmahnung)",
    "short": "Verwarnung",
-   "seo_title": "Verwarnung Vorlage Arbeitnehmer Schweiz (Word, PDF)",
+   "seo_title": "Verwarnung Vorlage Schweiz: Muster Abmahnung (Word, PDF)",
    "description": "Kostenlose Vorlage für eine schriftliche Verwarnung im Arbeitsverhältnis nach Schweizer Recht, als Word und PDF, mit Hinweisen zu Inhalt und Androhung.",
    "intro": "Muster für eine schriftliche Verwarnung bei Pflichtverletzungen. Eine klare Verwarnung ist oft Voraussetzung, damit bei einer Wiederholung später eine fristlose Kündigung gerechtfertigt sein kann.",
    "wann": "Bei weniger schweren, aber wiederholten oder klaren Pflichtverletzungen, etwa unentschuldigten Absenzen, Verspätungen, Missachtung von Weisungen oder ungebührlichem Verhalten.",
@@ -186,7 +187,8 @@
     "Die verletzte Pflicht oder Weisung benennen und klar sagen, welches Verhalten künftig erwartet wird.",
     "Die Konsequenzen ausdrücklich androhen, bei schweren Fällen bis hin zur fristlosen Kündigung. Ohne Androhung entfaltet die Verwarnung kaum Wirkung.",
     "Der Person Gelegenheit zur Stellungnahme geben und die Verwarnung ins Personaldossier legen.",
-    "Rasch reagieren: Eine Verwarnung Wochen nach dem Vorfall wirkt unglaubwürdig."
+    "Rasch reagieren: Eine Verwarnung Wochen nach dem Vorfall wirkt unglaubwürdig.",
+    "Eine Verwarnung wirkt vor allem für gleichartige Verfehlungen. Wiederholt die Person ein anderes Fehlverhalten, reicht sie für eine fristlose Kündigung oft nicht."
    ],
    "text": [
     "[Firma]",
@@ -198,7 +200,7 @@
     "[Ort], [Datum]",
     "|",
     "# Verwarnung",
-    "Sehr geehrte/r [Frau/Herr Name]",
+    "[Sehr geehrte Frau Name / Sehr geehrter Herr Name]",
     "Am [Datum] haben wir mit Ihnen über folgenden Vorfall gesprochen: [konkrete Beschreibung des Vorfalls mit Datum, Uhrzeit und Ort].",
     "Damit haben Sie gegen Ihre Pflichten aus dem Arbeitsvertrag verstossen, namentlich gegen [verletzte Pflicht, z.B. Ziffer X des Arbeitsvertrags / Weisung vom Datum / Personalreglement]. (Optional) Bereits am [Datum] haben wir Sie auf ein ähnliches Verhalten hingewiesen.",
     "Wir fordern Sie auf, dieses Verhalten ab sofort zu unterlassen und künftig [erwartetes Verhalten konkret beschreiben].",
@@ -233,7 +235,7 @@
    "wann": "Wenn der Arbeitgeber nach einer Kündigung auf die Arbeitsleistung verzichten will, etwa zum Schutz von Kundenbeziehungen oder um eine belastete Situation zu entschärfen.",
    "hinweise": [
     "Klar festhalten, ob die Freistellung widerruflich oder unwiderruflich ist. Bei einer widerruflichen Freistellung können Ferien in der Regel nicht als bezogen gelten.",
-    "Ausdrücklich regeln, dass Ferien und Überstunden mit der Freistellung kompensiert werden, sofern die Freistellung dafür lang genug ist.",
+    "Ausdrücklich regeln, dass die Ferien mit der Freistellung bezogen sind; das gilt nur, wenn die Freistellung deutlich länger dauert als das Feriensaldo und genug Zeit für die Stellensuche bleibt. Überstunden lassen sich ohne Einverständnis der Person nur mit vertraglicher Grundlage durch Freizeit ausgleichen (Art. 321c Abs. 2 OR); sonst sind sie auszuzahlen.",
     "Die Anrechnung eines anderweitigen Verdienstes regeln (Art. 324 Abs. 2 OR) und eine Meldepflicht für neue Stellen vorsehen.",
     "Treuepflicht und Geheimhaltung gelten bis zum Ende des Arbeitsverhältnisses weiter.",
     "Die Freistellung ändert nichts an Kündigungsfrist und Sperrfristen."
@@ -248,9 +250,9 @@
     "[Ort], [Datum]",
     "|",
     "# Freistellung",
-    "Sehr geehrte/r [Frau/Herr Name]",
+    "[Sehr geehrte Frau Name / Sehr geehrter Herr Name]",
     "Wie mit Schreiben vom [Datum] mitgeteilt, endet Ihr Arbeitsverhältnis am [Datum]. Wir stellen Sie ab dem [Datum] bis zum Ende des Arbeitsverhältnisses [unwiderruflich] von Ihrer Arbeitspflicht frei.",
-    "Während der Freistellung erhalten Sie weiterhin Ihren vertraglichen Lohn [inkl. anteiligem 13. Monatslohn]. Ihr Ferienguthaben von [Anzahl] Tagen sowie allfällige Überstunden und Gleitzeitguthaben gelten mit der Freistellung als bezogen bzw. kompensiert.",
+    "Während der Freistellung erhalten Sie weiterhin Ihren vertraglichen Lohn [inkl. anteiligem 13. Monatslohn]. Ihr Ferienguthaben von [Anzahl] Tagen sowie Ihr Gleitzeitguthaben gelten mit der Freistellung als bezogen. (Optional, nur wenn vertraglich vereinbart) Ebenso gelten Ihre Überstunden als kompensiert.",
     "Nehmen Sie während der Freistellung eine andere Erwerbstätigkeit auf, teilen Sie uns dies bitte umgehend mit. Ein anderweitiger Verdienst wird gemäss Art. 324 Abs. 2 OR an den Lohn angerechnet. Eine Tätigkeit für ein Konkurrenzunternehmen ist bis zum Ende des Arbeitsverhältnisses nicht gestattet.",
     "Ihre Treuepflicht und die Pflicht zur Verschwiegenheit über Geschäfts- und Personendaten gelten unverändert weiter. Bitte geben Sie bis zum [Datum] sämtliche Arbeitsmittel, Schlüssel und Unterlagen zurück.",
     "[Optional bei widerruflicher Freistellung: Wir behalten uns vor, Sie bei Bedarf für die Übergabe einzelner Aufgaben kurzfristig beizuziehen. Bitte bleiben Sie zu diesem Zweck telefonisch erreichbar.]",
@@ -311,7 +313,7 @@
    "title": "Aufhebungsvereinbarung",
    "short": "Aufhebungsvereinbarung",
    "seo_title": "Aufhebungsvereinbarung Vorlage Schweiz (Word, PDF)",
-   "description": "Kostenlose Vorlage für eine Aufhebungsvereinbarung (Aufhebungsvertrag) nach Schweizer Recht, als Word und PDF, mit Hinweisen zu Art. 341 OR und Arbeitslosenkasse.",
+   "description": "Kostenlose Vorlage für eine Aufhebungsvereinbarung (Aufhebungsvertrag) nach Schweizer Recht, als Word und PDF, mit Hinweisen zu Art. 341 OR und zur ALV.",
    "intro": "Muster für die einvernehmliche Beendigung eines Arbeitsverhältnisses mit den üblichen Regelungspunkten von Lohn und Ferien bis Zeugnis und Abgangsentschädigung.",
    "wann": "Wenn Arbeitgeber und Arbeitnehmende das Arbeitsverhältnis einvernehmlich beenden und alle offenen Punkte abschliessend regeln wollen.",
    "hinweise": [
@@ -319,18 +321,20 @@
     "Ausreichend Bedenkzeit gewähren, idealerweise einige Tage, und das in der Vereinbarung festhalten.",
     "Auf mögliche Einstelltage bei der Arbeitslosenkasse hinweisen, wenn die Initiative vom Arbeitnehmer ausgeht oder er ohne triftigen Grund zustimmt.",
     "Bei Abgangsentschädigungen die Sozialversicherungs- und Steuerfolgen klären (brutto oder netto).",
-    "Bei mehreren gleichzeitigen Aufhebungen aus wirtschaftlichen Gründen die Regeln zur Massenentlassung prüfen."
+    "Bei mehreren gleichzeitigen Aufhebungen aus wirtschaftlichen Gründen die Regeln zur Massenentlassung prüfen.",
+    "Endet das Arbeitsverhältnis vor Ablauf der ordentlichen Kündigungsfrist, kann die Arbeitslosenkasse Leistungen kürzen oder aufschieben; eine Abgangsentschädigung kann angerechnet werden.",
+    "Die Vorlage ist für eine Arbeitnehmerin formuliert. Bei einem Arbeitnehmer die Bezeichnung und die Pronomen anpassen."
    ],
    "text": [
     "# Aufhebungsvereinbarung",
     "zwischen [Firma, Adresse] (nachfolgend «Arbeitgeberin»)",
-    "und [Vorname Name, Adresse] (nachfolgend «Arbeitnehmer/in»)",
+    "und [Vorname Name, Adresse] (nachfolgend «Arbeitnehmerin»)",
     "## 1. Beendigung",
     "Die Parteien heben das Arbeitsverhältnis vom [Eintrittsdatum] im gegenseitigen Einvernehmen per [Datum] auf.",
     "## 2. Lohn",
     "Die Arbeitgeberin richtet den Lohn bis zum Beendigungsdatum aus, einschliesslich des anteiligen 13. Monatslohns von CHF [Betrag]. (Optional) Ein Bonus für das Jahr [Jahr] wird in der Höhe von CHF [Betrag] ausgerichtet / ist nicht geschuldet.",
     "## 3. Freistellung, Ferien und Überstunden",
-    "(Optional) Die Arbeitnehmerin wird ab [Datum] unwiderruflich freigestellt. Ferien- und Überstundenguthaben gelten (Optional) mit der Freistellung als bezogen / werden mit CHF [Betrag] abgegolten.",
+    "(Optional) Die Arbeitnehmerin wird ab [Datum] unwiderruflich freigestellt. Ferien- und Überstundenguthaben [gelten mit der Freistellung als bezogen / werden mit CHF Betrag abgegolten].",
     "## 4. Abgangsentschädigung",
     "Die Arbeitgeberin bezahlt eine Abgangsentschädigung von CHF [Betrag] [brutto, abzüglich der Sozialversicherungsbeiträge / netto]. Sie ist zahlbar mit dem letzten Lohn.",
     "## 5. Arbeitszeugnis",
@@ -345,7 +349,7 @@
     "Mit Erfüllung dieser Vereinbarung sind die Parteien aus dem Arbeitsverhältnis per Saldo aller Ansprüche auseinandergesetzt.",
     "|",
     "[Ort], [Datum]",
-    "=SIG:Arbeitgeberin: [Name, Funktion];Arbeitnehmer/in: [Vorname Name]"
+    "=SIG:Arbeitgeberin: [Name, Funktion];Arbeitnehmerin: [Vorname Name]"
    ],
    "refs": [
     "Art. 115 OR",
@@ -372,12 +376,13 @@
     "Die Rückzahlung sollte zeitlich abgestuft abnehmen, üblich sind zwei bis drei Jahre. Zu lange Bindungen oder volle Rückzahlung bis zum Schluss sind angreifbar.",
     "Keine Rückzahlung vorsehen, wenn der Arbeitgeber ohne begründeten Anlass in der Person des Arbeitnehmers kündigt.",
     "Bundesbeiträge an vorbereitende Kurse berücksichtigen, die an die Teilnehmenden zurückfliessen.",
-    "Eine Verrechnung mit dem Lohn ist nur im Rahmen des pfändbaren Lohnanteils zulässig (Art. 323b Abs. 2 OR)."
+    "Eine Verrechnung mit dem Lohn ist nur im Rahmen des pfändbaren Lohnanteils zulässig (Art. 323b Abs. 2 OR).",
+    "Die Vorlage ist für eine Arbeitnehmerin formuliert. Bei einem Arbeitnehmer die Bezeichnung und die Pronomen anpassen."
    ],
    "text": [
     "# Weiterbildungsvereinbarung",
     "zwischen [Firma, Adresse] (nachfolgend «Arbeitgeberin»)",
-    "und [Vorname Name, Adresse] (nachfolgend «Arbeitnehmer/in»)",
+    "und [Vorname Name, Adresse] (nachfolgend «Arbeitnehmerin»)",
     "## 1. Weiterbildung",
     "Die Arbeitnehmerin besucht vom [Datum] bis [Datum] die Weiterbildung [Bezeichnung, Anbieter, Abschluss].",
     "## 2. Kostenbeteiligung",
@@ -392,7 +397,7 @@
     "Der Rückzahlungsbetrag wird mit Ende des Arbeitsverhältnisses fällig. Eine Verrechnung mit dem Lohn erfolgt nur im Rahmen von Art. 323b Abs. 2 OR.",
     "|",
     "[Ort], [Datum]",
-    "=SIG:Arbeitgeberin: [Name, Funktion];Arbeitnehmer/in: [Vorname Name]"
+    "=SIG:Arbeitgeberin: [Name, Funktion];Arbeitnehmerin: [Vorname Name]"
    ],
    "refs": [
     "Art. 323b OR",

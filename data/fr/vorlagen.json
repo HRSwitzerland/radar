@@ -1,0 +1,417 @@
+{
+ "vorlagen": [
+  {
+   "slug": "kuendigung-arbeitgeber",
+   "title": "Licenciement par l’employeur",
+   "short": "Licenciement par l’employeur",
+   "seo_title": "Modèle de lettre de licenciement Suisse (Word, PDF)",
+   "description": "Modèle gratuit de licenciement ordinaire par l’employeur (droit suisse), en Word et PDF, avec remarques sur délais, périodes de protection et remise.",
+   "intro": "Modèle pour la résiliation ordinaire des rapports de travail par l’employeur, avec libération facultative de l’obligation de travailler. Ce modèle ne convient pas pour un licenciement avec effet immédiat.",
+   "wann": "Lorsque l’employeur veut mettre fin à des rapports de travail de durée indéterminée en respectant le délai de congé, par exemple pour des motifs économiques, pour des prestations insuffisantes ou après des entretiens sans succès.",
+   "hinweise": [
+    "Vérifier les périodes de protection : après le temps d’essai, un congé est nul s’il est reçu pendant une période de protection, par exemple en cas de maladie ou d’accident (30, 90 ou 180 jours selon l’année de service), pendant la grossesse et les 16 semaines suivant l’accouchement ou pendant un service militaire, civil ou de protection civile (art. 336c CO).",
+    "Le congé doit parvenir au destinataire avant le début du délai de congé ; la réception est déterminante, pas la date de la lettre. Le plus sûr est la remise en mains propres contre accusé de réception ou l’envoi recommandé.",
+    "Déterminer le délai de congé et le terme selon le contrat, la CCT ou la loi (art. 335c CO) ; le calculateur du délai de congé t’aide.",
+    "Il n’est pas nécessaire d’indiquer un motif ; si la personne le demande, il doit être donné par écrit (art. 335 al. 2 CO). Éviter les motifs abusifs (art. 336 CO).",
+    "En cas de plusieurs licenciements pour des motifs économiques, vérifier les seuils du licenciement collectif (art. 335d CO).",
+    "Avec une libération de l’obligation de travailler, les vacances ne sont réputées prises que si la libération dure nettement plus longtemps que le solde de vacances et laisse assez de temps pour chercher un emploi. Sans l’accord de la personne, les heures supplémentaires ne peuvent être compensées par du temps libre que si le contrat le prévoit (art. 321c al. 2 CO)."
+   ],
+   "text": [
+    "[Entreprise]",
+    "[Adresse]",
+    "|",
+    "Remis en mains propres / Recommandé",
+    "[Prénom Nom]",
+    "[Adresse]",
+    "|",
+    "[Lieu], le [date]",
+    "|",
+    "# Résiliation de vos rapports de travail",
+    "[Madame, / Monsieur,]",
+    "Par la présente, nous résilions les rapports de travail qui nous lient en respectant le délai de congé de [nombre] mois pour le [date, en règle générale fin du mois], subsidiairement pour le prochain terme possible.",
+    "(Facultatif) Nous vous libérons de l’obligation de travailler dès le [date] et jusqu’à la fin des rapports de travail, avec maintien du salaire. Votre solde de vacances est réputé pris pendant la libération. (Facultatif, seulement si le contrat le prévoit) Votre solde d’heures supplémentaires est également réputé compensé.",
+    "Votre salaire sera versé normalement jusqu’à la fin des rapports de travail. (Facultatif) Nous vous prions de prendre votre solde de [nombre] jours de vacances d’ici votre départ, d’entente avec votre supérieur·e.",
+    "Nous vous prions de restituer au plus tard le dernier jour de travail l’ensemble du matériel, des clés, des badges et des documents de l’entreprise.",
+    "Vous recevrez votre certificat de travail à la date de votre départ. Nous vous informerons séparément de la fin de la couverture de l’assurance-accidents, de la possibilité de conclure une assurance par convention, du droit de passage dans l’assurance individuelle d’indemnités journalières en cas de maladie et de la prestation de libre passage de la caisse de pension. Nous vous recommandons de vous annoncer rapidement à l’ORP.",
+    "Nous vous remercions de votre engagement et vous souhaitons plein succès pour votre avenir professionnel et personnel.",
+    "Veuillez agréer, [Madame / Monsieur], nos salutations distinguées.",
+    "[Entreprise]",
+    "=SIG:[Nom, fonction];[Nom, fonction]",
+    "## Accusé de réception",
+    "Je confirme avoir reçu la présente lettre le [date].",
+    "=SIG:[Prénom Nom];"
+   ],
+   "refs": [
+    "Art. 335 CO",
+    "Art. 335c CO",
+    "Art. 336 CO",
+    "Art. 336c CO"
+   ],
+   "related": [
+    "kuendigungsgespraech",
+    "unterschied-ordentliche-fristlose-kuendigung",
+    "sperrfristen",
+    "missbraeuchliche-kuendigung"
+   ],
+   "tool": "kuendigung"
+  },
+  {
+   "slug": "gespraechsleitfaden-kuendigung",
+   "title": "Guide pour l’entretien de licenciement",
+   "short": "Guide entretien de licenciement",
+   "seo_title": "Entretien de licenciement : guide et modèle (Word, PDF)",
+   "description": "Guide gratuit pour l’entretien de licenciement en Word et PDF : préparation, déroulement, formulations, fiche pour la personne concernée et procès-verbal.",
+   "intro": "Guide à imprimer et à emporter à l’entretien de licenciement : points à vérifier avant, déroulement avec formulations, informations essentielles pour la personne concernée et procès-verbal pour le dossier personnel.",
+   "wann": "Pour préparer et mener chaque entretien de licenciement par les cadres et les RH, avec la lettre de licenciement.",
+   "hinweise": [
+    "Parcourir le guide avec le ou la responsable avant l’entretien et clarifier les rôles : qui dit quoi ?",
+    "Adapter les formulations à son propre style, mais toujours communiquer la décision clairement et dès le début.",
+    "Remplir le procès-verbal immédiatement après l’entretien et le classer dans le dossier personnel.",
+    "La section « Informations pour la collaboratrice / le collaborateur » peut être remise à la personne comme fiche d’information."
+   ],
+   "refs": [
+    "Art. 335 CO",
+    "Art. 335c CO",
+    "Art. 336c CO",
+    "Art. 330a CO"
+   ],
+   "related": [
+    "kuendigungsgespraech",
+    "sperrfristen",
+    "missbraeuchliche-kuendigung"
+   ],
+   "tool": "kuendigung",
+   "text": [
+    "# Guide pour l’entretien de licenciement",
+    "Collaborateur·trice : [Prénom Nom], fonction : [fonction], entrée : [date]",
+    "Entretien le : [date], [heure], salle : [salle]",
+    "Conduite de l’entretien : [nom, fonction] ; RH : [nom]",
+    "## 1. À vérifier avant l’entretien",
+    "- Temps d’essai terminé ? [oui/non]  Délai de congé : [nombre] mois, terme : [date]",
+    "- Pas de période de protection : pas de période de protection en cours pour maladie ou accident, pas de grossesse et pas dans les 16 semaines suivant l’accouchement, pas de service militaire, civil ou de protection civile, pas de congé de prise en charge",
+    "- Aucun indice de motif abusif (p. ex. prétentions récemment invoquées, signalement d’irrégularités, représentation du personnel)",
+    "- Collaborateurs âgés ou de longue date : informés, entendus et alternatives examinées au préalable",
+    "- Documentation disponible : entretiens, objectifs, avertissements",
+    "- CCT et seuils du licenciement collectif vérifiés",
+    "- Droits aux vacances, aux heures supplémentaires et au bonus calculés",
+    "- Libération de l’obligation de travailler décidée : [oui dès le / non]",
+    "- Moment approprié : pas d’anniversaire, pas de jubilé, pas juste avant des vacances",
+    "- Lettre de licenciement signée, deux exemplaires, fiche d’information prête",
+    "## 2. Déroulement et formulations",
+    "Introduction (1 minute) : « Merci d’avoir pris le temps. J’ai malheureusement une nouvelle difficile à vous annoncer aujourd’hui. »",
+    "Décision (1 minute) : « Nous avons décidé de résilier les rapports de travail avec vous pour le [date]. »",
+    "Motif (1 minute) : « Le motif est [motif bref et factuel]. Cette décision est définitive. »",
+    "Pause : attendre la réaction, écouter, ne pas se justifier ni discuter.",
+    "Faits (5 minutes) : terme du congé, libération de l’obligation de travailler, vacances et heures supplémentaires, salaire jusqu’à la fin, certificat de travail, restitution du matériel.",
+    "Remise : remettre la lettre de licenciement et faire confirmer la réception. « Votre signature confirme uniquement la réception, pas votre accord. »",
+    "Conclusion : « Pour toute question, [nom] est votre interlocuteur ou interlocutrice. Nous nous reverrons le [date] pour un deuxième entretien. »",
+    "À éviter : bavardage avant l’annonce, prise de distance par rapport à la décision, nouveaux reproches, remarques sur l’âge, la santé, la famille ou l’origine, promesses concernant le certificat ou des paiements.",
+    "## 3. Informations pour la collaboratrice / le collaborateur",
+    "- Dernier jour de travail : [date] ; fin des rapports de travail : [date]",
+    "- (Facultatif) Libération de l’obligation de travailler dès le [date] ; le solde de vacances est ainsi réputé pris, les heures supplémentaires [sont payées / sont réputées compensées selon le contrat]",
+    "- Le salaire est versé jusqu’à la fin des rapports de travail ; 13e salaire [au prorata]",
+    "- Certificat de travail : certificat intermédiaire sur demande, certificat final au départ",
+    "- Restitution de l’ordinateur portable, du téléphone, des clés et du badge d’ici le [date]",
+    "- Assurance-accidents : la couverture prend fin 31 jours après la fin du droit au salaire ; assurance par convention possible. Indemnités journalières maladie : passage dans l’assurance individuelle possible",
+    "- Caisse de pension : les informations sur la prestation de libre passage suivront",
+    "- ORP : s’annoncer le plus tôt possible, recherches d’emploi déjà pendant le délai de congé",
+    "- Personne de contact RH : [nom, téléphone, e-mail]",
+    "## 4. Procès-verbal de l’entretien",
+    "Date et durée : [date], de [heure] à [heure]",
+    "Présents : [noms]",
+    "Lettre de licenciement remise à [heure] ; réception confirmée : [oui / refusée]",
+    "Réaction et questions de la collaboratrice / du collaborateur : [mots-clés]",
+    "Accords et prochaines étapes : [mots-clés]",
+    "|",
+    "=SIG:Conduite de l’entretien : [nom];RH : [nom]"
+   ]
+  },
+  {
+   "slug": "kuendigung-arbeitnehmer",
+   "title": "Résiliation par le travailleur",
+   "short": "Résiliation par le travailleur",
+   "seo_title": "Modèle de lettre de démission Suisse (Word, PDF)",
+   "description": "Modèle gratuit de lettre de démission pour les travailleuses et travailleurs en Suisse, en Word et PDF, avec remarques sur les délais et la remise.",
+   "intro": "Modèle pour résilier soi-même son contrat de travail, formulé de manière brève, correcte et aimable.",
+   "wann": "Lorsque tu souhaites quitter ton emploi en respectant le délai de congé, par exemple pour changer de poste.",
+   "hinweise": [
+    "La résiliation doit parvenir à l’employeur avant le début du délai de congé ; la réception est déterminante, pas la date de la lettre.",
+    "Reprendre le délai et le terme du contrat de travail, de la CCT ou de la loi (art. 335c CO). Pendant le temps d’essai, le délai est en règle générale de sept jours.",
+    "Il n’est pas nécessaire d’indiquer un motif.",
+    "Les périodes de protection en cas de maladie, de grossesse ou de service ne protègent que contre le congé donné par l’employeur ; les travailleurs peuvent aussi résilier pendant ces périodes (l’art. 336d CO prévoit une exception rare).",
+    "Vérifier une éventuelle clause de non-concurrence avant de signer chez un concurrent."
+   ],
+   "text": [
+    "[Prénom Nom]",
+    "[Adresse]",
+    "|",
+    "[Entreprise]",
+    "[À l’attention de nom, fonction]",
+    "[Adresse]",
+    "|",
+    "[Lieu], le [date]",
+    "|",
+    "# Résiliation de mon contrat de travail",
+    "[Madame, / Monsieur,]",
+    "Par la présente, je résilie mon contrat de travail en respectant le délai de congé de [nombre] mois pour le [date].",
+    "Je souhaite [prendre mon solde de vacances d’ici mon départ / planifier mon solde de vacances d’entente avec vous]. Je reste bien entendu à disposition pour une remise ordonnée de mes tâches.",
+    "Je vous prie de m’établir un certificat de travail à la date de mon départ [et de me remettre dès maintenant un certificat intermédiaire].",
+    "Je vous remercie de l’excellente collaboration et des expériences que j’ai pu acquérir chez [entreprise].",
+    "Veuillez agréer, [Madame / Monsieur], mes salutations distinguées.",
+    "=SIG:[Prénom Nom];"
+   ],
+   "refs": [
+    "Art. 335 CO",
+    "Art. 335b CO",
+    "Art. 335c CO",
+    "Art. 330a CO"
+   ],
+   "related": [
+    "probezeit",
+    "konkurrenzverbot",
+    "arbeitszeugnis"
+   ],
+   "tool": "kuendigung"
+  },
+  {
+   "slug": "verwarnung",
+   "title": "Avertissement",
+   "short": "Avertissement",
+   "seo_title": "Modèle d’avertissement au travailleur Suisse (Word, PDF)",
+   "description": "Modèle gratuit d’avertissement écrit au travail selon le droit suisse, en Word et PDF, avec remarques sur le contenu et la menace de sanctions.",
+   "intro": "Modèle d’avertissement écrit en cas de violation des obligations. Un avertissement clair est souvent la condition pour qu’un licenciement avec effet immédiat soit justifié en cas de récidive.",
+   "wann": "En cas de violations des obligations moins graves mais répétées ou claires, par exemple absences injustifiées, retards, non-respect des instructions ou comportement inconvenant.",
+   "hinweise": [
+    "Décrire l’incident concrètement : date, lieu, ce qui s’est passé exactement. Des reproches généraux affaiblissent l’avertissement.",
+    "Nommer l’obligation ou l’instruction violée et dire clairement quel comportement est attendu à l’avenir.",
+    "Menacer expressément des conséquences, dans les cas graves jusqu’au licenciement avec effet immédiat. Sans menace, l’avertissement n’a guère d’effet.",
+    "Donner à la personne l’occasion de prendre position et classer l’avertissement dans le dossier personnel.",
+    "Réagir rapidement : un avertissement donné des semaines après l’incident n’est pas crédible.",
+    "Un avertissement vaut surtout pour des manquements de même nature. Si la personne commet un autre type de faute, il ne suffit souvent pas pour un licenciement avec effet immédiat."
+   ],
+   "text": [
+    "[Entreprise]",
+    "[Adresse]",
+    "|",
+    "Remis en mains propres",
+    "[Prénom Nom]",
+    "|",
+    "[Lieu], le [date]",
+    "|",
+    "# Avertissement",
+    "[Madame, / Monsieur,]",
+    "Le [date], nous avons discuté avec vous de l’incident suivant : [description concrète de l’incident avec date, heure et lieu].",
+    "Vous avez ainsi violé vos obligations découlant du contrat de travail, notamment [obligation violée, p. ex. chiffre X du contrat de travail / instruction du date / règlement du personnel]. (Facultatif) Le [date], nous avions déjà attiré votre attention sur un comportement semblable.",
+    "Nous vous invitons à cesser immédiatement ce comportement et à l’avenir à [décrire concrètement le comportement attendu].",
+    "Nous attirons expressément votre attention sur le fait qu’en cas de nouvelle violation de vos obligations, nous prendrons des mesures pouvant aller jusqu’à la résiliation ordinaire ou avec effet immédiat des rapports de travail.",
+    "Vous avez la possibilité de prendre position par écrit d’ici le [date]. Nous classerons votre prise de position avec le présent avertissement dans votre dossier personnel.",
+    "Veuillez agréer, [Madame / Monsieur], nos salutations distinguées.",
+    "[Entreprise]",
+    "=SIG:[Nom, fonction];[Nom, fonction]",
+    "## Prise de connaissance",
+    "J’ai reçu le présent avertissement le [date] et en ai pris connaissance. Ma signature ne signifie pas que je suis d’accord avec son contenu.",
+    "=SIG:[Prénom Nom];"
+   ],
+   "refs": [
+    "Art. 321a CO",
+    "Art. 321d CO",
+    "Art. 337 CO"
+   ],
+   "related": [
+    "kuendigungsgespraech",
+    "fristlose-kuendigung",
+    "unterschied-ordentliche-fristlose-kuendigung"
+   ],
+   "tool": ""
+  },
+  {
+   "slug": "freistellung",
+   "title": "Libération de l’obligation de travailler",
+   "short": "Libération de l’obligation de travailler",
+   "seo_title": "Libération de l’obligation de travailler : modèle Suisse (Word, PDF)",
+   "description": "Modèle gratuit de libération de l’obligation de travailler après un licenciement, en Word et PDF : vacances, heures supplémentaires, autre gain.",
+   "intro": "Modèle pour libérer une collaboratrice ou un collaborateur de l’obligation de travailler pendant le délai de congé, avec les règles principales sur les vacances, les heures supplémentaires et les autres revenus.",
+   "wann": "Lorsque l’employeur renonce à la prestation de travail après un licenciement, par exemple pour protéger les relations avec la clientèle ou désamorcer une situation tendue.",
+   "hinweise": [
+    "Indiquer clairement si la libération est révocable ou irrévocable. En cas de libération révocable, les vacances ne peuvent en règle générale pas être réputées prises.",
+    "Régler expressément que les vacances sont prises pendant la libération ; cela ne vaut que si la libération dure nettement plus longtemps que le solde de vacances et laisse assez de temps pour chercher un emploi. Sans l’accord de la personne, les heures supplémentaires ne peuvent être compensées par du temps libre que si le contrat le prévoit (art. 321c al. 2 CO) ; sinon elles doivent être payées.",
+    "Régler l’imputation d’un autre revenu (art. 324 al. 2 CO) et prévoir une obligation d’annoncer un nouvel emploi.",
+    "Le devoir de fidélité et la confidentialité continuent de s’appliquer jusqu’à la fin des rapports de travail.",
+    "La libération ne change rien au délai de congé ni aux périodes de protection."
+   ],
+   "text": [
+    "[Entreprise]",
+    "[Adresse]",
+    "|",
+    "[Prénom Nom]",
+    "[Adresse]",
+    "|",
+    "[Lieu], le [date]",
+    "|",
+    "# Libération de l’obligation de travailler",
+    "[Madame, / Monsieur,]",
+    "Comme communiqué par lettre du [date], vos rapports de travail prennent fin le [date]. Nous vous libérons [irrévocablement] de votre obligation de travailler dès le [date] et jusqu’à la fin des rapports de travail.",
+    "Pendant la libération, vous continuez de percevoir votre salaire contractuel [y compris le 13e salaire au prorata]. Votre solde de [nombre] jours de vacances ainsi que votre solde d’horaire variable sont réputés pris pendant la libération. (Facultatif, seulement si le contrat le prévoit) Vos heures supplémentaires sont également réputées compensées.",
+    "Si vous prenez une autre activité lucrative pendant la libération, veuillez nous en informer immédiatement. Tout autre revenu est imputé sur le salaire conformément à l’art. 324 al. 2 CO. Une activité pour une entreprise concurrente n’est pas autorisée jusqu’à la fin des rapports de travail.",
+    "Votre devoir de fidélité et l’obligation de confidentialité concernant les données commerciales et personnelles restent inchangés. Veuillez restituer d’ici le [date] l’ensemble du matériel, des clés et des documents.",
+    "[Facultatif en cas de libération révocable : nous nous réservons le droit de faire appel à vous à bref délai si nécessaire pour la remise de certaines tâches. Veuillez rester joignable par téléphone à cet effet.]",
+    "Veuillez agréer, [Madame / Monsieur], nos salutations distinguées.",
+    "[Entreprise]",
+    "=SIG:[Nom, fonction];[Nom, fonction]",
+    "## Accusé de réception",
+    "=SIG:[Prénom Nom, date];"
+   ],
+   "refs": [
+    "Art. 321a CO",
+    "Art. 324 CO",
+    "Art. 329d CO",
+    "Art. 321c CO"
+   ],
+   "related": [
+    "freistellung",
+    "unterschied-freistellung-ferien"
+   ],
+   "tool": "ferien"
+  },
+  {
+   "slug": "arbeitsbestaetigung",
+   "title": "Attestation de travail",
+   "short": "Attestation de travail",
+   "seo_title": "Modèle d’attestation de travail Suisse (Word, PDF)",
+   "description": "Modèle gratuit d’attestation de travail selon l’art. 330a al. 2 CO, en Word et PDF : uniquement la nature et la durée de l’activité, sans appréciation.",
+   "intro": "Modèle d’attestation de travail simple. Elle ne mentionne que la nature et la durée des rapports de travail et aucune appréciation des prestations ni du comportement.",
+   "wann": "Uniquement si la travailleuse ou le travailleur demande expressément une attestation de travail au lieu d’un certificat de travail.",
+   "hinweise": [
+    "L’employeur ne peut pas établir de son propre chef une attestation de travail au lieu d’un certificat complet.",
+    "N’inclure aucune appréciation, aucun motif de départ et aucune indication codée.",
+    "La fonction, le taux d’occupation et la durée doivent être exacts."
+   ],
+   "text": [
+    "[Entreprise]",
+    "[Adresse]",
+    "|",
+    "# Attestation de travail",
+    "Nous attestons que [Madame/Monsieur Prénom Nom], né·e le [date de naissance], a travaillé dans notre entreprise du [date d’entrée] au [date de départ] en qualité de [fonction] à un taux d’occupation de [pourcentage].",
+    "(Facultatif) Ses tâches comprenaient notamment [énumération brève et factuelle des tâches principales].",
+    "La présente attestation est établie à la demande de [Madame/Monsieur Nom].",
+    "[Lieu], le [date]",
+    "[Entreprise]",
+    "=SIG:[Nom, fonction];"
+   ],
+   "refs": [
+    "Art. 330a CO"
+   ],
+   "related": [
+    "unterschied-arbeitszeugnis-arbeitsbestaetigung",
+    "arbeitszeugnis"
+   ],
+   "tool": ""
+  },
+  {
+   "slug": "aufhebungsvereinbarung",
+   "title": "Convention de résiliation",
+   "short": "Convention de résiliation",
+   "seo_title": "Modèle de convention de résiliation Suisse (Word, PDF)",
+   "description": "Modèle gratuit de convention de résiliation d’un commun accord (droit suisse), en Word et PDF, avec remarques sur l’art. 341 CO et le chômage.",
+   "intro": "Modèle pour mettre fin aux rapports de travail d’un commun accord, avec les points usuels, du salaire et des vacances jusqu’au certificat et à l’indemnité de départ.",
+   "wann": "Lorsque l’employeur et la personne employée veulent mettre fin aux rapports de travail d’un commun accord et régler définitivement tous les points ouverts.",
+   "hinweise": [
+    "Il faut des concessions réciproques. Si la travailleuse renonce unilatéralement à des prétentions impératives, par exemple à la protection d’une période de protection en cours, la convention peut être nulle (art. 341 CO).",
+    "Accorder un délai de réflexion suffisant, idéalement quelques jours, et le mentionner dans la convention.",
+    "Signaler d’éventuels jours de suspension par la caisse de chômage si l’initiative vient du travailleur ou s’il donne son accord sans motif valable.",
+    "En cas d’indemnité de départ, clarifier les conséquences en matière d’assurances sociales et d’impôts (brut ou net).",
+    "En cas de plusieurs résiliations simultanées pour des motifs économiques, vérifier les règles du licenciement collectif.",
+    "Si les rapports de travail prennent fin avant l’échéance du délai de congé ordinaire, la caisse de chômage peut réduire ou différer ses prestations ; une indemnité de départ peut être prise en compte.",
+    "Le modèle est rédigé pour une travailleuse. Pour un travailleur, adapter la désignation et les pronoms."
+   ],
+   "text": [
+    "# Convention de résiliation",
+    "entre [entreprise, adresse] (ci-après « l’employeur »)",
+    "et [prénom nom, adresse] (ci-après « la travailleuse »)",
+    "## 1. Fin des rapports de travail",
+    "Les parties mettent fin d’un commun accord, avec effet au [date], aux rapports de travail qui ont débuté le [date d’entrée].",
+    "## 2. Salaire",
+    "L’employeur verse le salaire jusqu’à la date de fin, y compris le 13e salaire au prorata de CHF [montant]. (Facultatif) Un bonus pour l’année [année] est versé à hauteur de CHF [montant] / n’est pas dû.",
+    "## 3. Libération, vacances et heures supplémentaires",
+    "(Facultatif) La travailleuse est libérée irrévocablement de l’obligation de travailler dès le [date]. Les soldes de vacances et d’heures supplémentaires [sont réputés pris pendant la libération / sont indemnisés par CHF montant].",
+    "## 4. Indemnité de départ",
+    "L’employeur verse une indemnité de départ de CHF [montant] [brut, sous déduction des cotisations sociales / net]. Elle est payable avec le dernier salaire.",
+    "## 5. Certificat de travail",
+    "La travailleuse reçoit un certificat de travail conforme au projet ci-joint, approuvé par les deux parties.",
+    "## 6. Restitution et confidentialité",
+    "La travailleuse restitue d’ici le [date] l’ensemble du matériel et des documents. L’obligation de confidentialité subsiste après la fin des rapports de travail. [La clause de non-concurrence contractuelle est maintenue / est levée.]",
+    "## 7. Assurances sociales",
+    "La travailleuse prend acte que l’assurance contre les accidents non professionnels prend fin 31 jours après la fin du droit au salaire et qu’une assurance par convention est possible, que la prestation de libre passage de la caisse de pension est transférée à une nouvelle institution de prévoyance ou sur un compte de libre passage et que l’acceptation de la présente convention peut entraîner des jours de suspension dans l’assurance-chômage.",
+    "## 8. Délai de réflexion",
+    "La travailleuse confirme avoir reçu le projet le [date] et avoir disposé de suffisamment de temps pour l’examiner et se faire conseiller.",
+    "## 9. Clause de solde de tout compte",
+    "Après exécution de la présente convention, les parties n’ont plus aucune prétention l’une envers l’autre découlant des rapports de travail.",
+    "|",
+    "[Lieu], le [date]",
+    "=SIG:Employeur : [nom, fonction];Travailleuse : [prénom nom]"
+   ],
+   "refs": [
+    "Art. 115 CO",
+    "Art. 341 CO",
+    "Art. 3 LAA",
+    "Art. 30 LACI"
+   ],
+   "related": [
+    "aufhebungsvertrag",
+    "unterschied-kuendigung-aufhebungsvertrag"
+   ],
+   "tool": ""
+  },
+  {
+   "slug": "rueckzahlungsvereinbarung-weiterbildung",
+   "title": "Convention de remboursement pour une formation continue",
+   "short": "Remboursement formation continue",
+   "seo_title": "Convention de formation continue avec remboursement : modèle Suisse",
+   "description": "Modèle gratuit de convention de formation continue avec clause de remboursement selon le droit suisse, en Word et PDF, avec remboursement dégressif.",
+   "intro": "Modèle de convention sur la prise en charge d’une formation continue par l’employeur, avec une obligation de remboursement équitable et dégressive dans le temps.",
+   "wann": "Lorsque l’employeur paie tout ou partie d’une formation continue et veut se réserver un remboursement en cas de départ rapide.",
+   "hinweise": [
+    "Conclure la convention par écrit avant le début de la formation. Un remboursement exigé après coup sans convention n’est pas possible.",
+    "Le remboursement devrait diminuer progressivement ; deux à trois ans sont usuels. Des engagements trop longs ou un remboursement intégral jusqu’à la fin sont attaquables.",
+    "Ne prévoir aucun remboursement si l’employeur résilie sans motif justifié lié à la personne du travailleur.",
+    "Tenir compte des subventions fédérales pour les cours préparatoires, qui sont versées aux participants.",
+    "La compensation avec le salaire n’est admise que dans la limite de la part saisissable du salaire (art. 323b al. 2 CO).",
+    "Le modèle est rédigé pour une travailleuse. Pour un travailleur, adapter la désignation et les pronoms."
+   ],
+   "text": [
+    "# Convention de formation continue",
+    "entre [entreprise, adresse] (ci-après « l’employeur »)",
+    "et [prénom nom, adresse] (ci-après « la travailleuse »)",
+    "## 1. Formation continue",
+    "La travailleuse suit du [date] au [date] la formation continue [désignation, prestataire, diplôme].",
+    "## 2. Participation aux frais",
+    "L’employeur prend en charge [pourcentage] pour cent des frais de cours, au maximum CHF [montant], ainsi que [nombre] jours de travail pour les cours et les examens. Les taxes d’examen et le matériel didactique sont [pris en charge / non pris en charge].",
+    "## 3. Subventions fédérales",
+    "Si la travailleuse reçoit des subventions fédérales pour les frais de cours payés par l’employeur, elle les reverse à l’employeur dans la mesure correspondante. Le montant à rembourser selon le chiffre 4 est réduit d’autant.",
+    "## 4. Remboursement",
+    "Si les rapports de travail prennent fin dans les [24] mois suivant la fin de la formation continue par résiliation de la travailleuse ou par résiliation de l’employeur pour des motifs imputables à la travailleuse, celle-ci rembourse au prorata les frais de cours pris en charge par l’employeur. Le montant à rembourser diminue de [1/24] pour chaque mois complet après la fin de la formation continue.",
+    "Si la travailleuse interrompt la formation continue sans motif important, elle rembourse les frais encourus jusque-là.",
+    "Aucun remboursement n’est dû en cas de résiliation par l’employeur sans motif justifié lié à la personne de la travailleuse, en cas d’échec à l’examen malgré une préparation sérieuse ainsi qu’en cas d’interruption pour des raisons de santé ou d’autres motifs importants.",
+    "## 5. Exigibilité",
+    "Le montant à rembourser est exigible à la fin des rapports de travail. Une compensation avec le salaire n’a lieu que dans les limites de l’art. 323b al. 2 CO.",
+    "|",
+    "[Lieu], le [date]",
+    "=SIG:Employeur : [nom, fonction];Travailleuse : [prénom nom]"
+   ],
+   "refs": [
+    "Art. 323b CO",
+    "Art. 56a LFPr"
+   ],
+   "related": [
+    "weiterbildung-hr",
+    "karriere"
+   ],
+   "tool": ""
+  }
+ ],
+ "ui": {
+  "hdr": "Modèle : {t}  ·  Modèle de HR Radar, hr-radar.ch  ·  sans garantie",
+  "ftr": "Sans garantie. Ce modèle ne remplace pas un conseil juridique et doit être adapté au cas d’espèce, au contrat de travail et à une éventuelle CCT avant utilisation. Compléter les passages surlignés en jaune et biffer les options.",
+  "desc": "Modèle de HR Radar (hr-radar.ch). Sans garantie."
+ }
+}

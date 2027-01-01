@@ -275,7 +275,7 @@ SEO_OVERRIDES.update({
     "stellen.html": ("HR-Jobs Schweiz: aktuelle HR-Stellen · HR Radar",
                      "Aktuelle HR-Jobs in der Schweiz: HR Business Partner, HR-Leitung, Payroll, Recruiting und People & Culture, direkt von den Karriereseiten der Arbeitgeber."),
     "vorlagen/index.html": ("HR-Vorlagen kostenlos: Kündigung, Verwarnung (Word, PDF)",
-                            "Kostenlose HR-Vorlagen für die Schweiz als Word und PDF: Kündigung, Verwarnung, Freistellung, Arbeitsbestätigung, Aufhebungsvereinbarung und Gesprächsleitfaden."),
+                            "Kostenlose HR-Vorlagen als Word und PDF: Kündigung, Verwarnung, Freistellung, Arbeitsbestätigung, Aufhebungsvereinbarung, Gesprächsleitfaden (Schweiz)."),
     "hintergrund.html": ("Arbeitsrecht und HR erklärt: Hintergrund und Analysen · HR Radar",
                          "Ausführliche Hintergrundartikel zu Arbeitsrecht, HR-Praxis und Legal in der Schweiz: Rechtslage, Rechtsprechung, Praxisbeispiele, typische Fehler und Checklisten."),
     "arbeitsrecht-newsletter.html": ("Arbeitsrecht-Newsletter Schweiz: kostenlos, jeden Dienstag",
@@ -508,7 +508,9 @@ FOOT_LINKS = [("thema/arbeitsrecht-schweiz.html", "Arbeitsrecht Schweiz"), ("new
               ("karriere.html", "Karriere im HR")] + ([("stellen.html", "HR-Jobs")] if JOBS_ON else []) + [("weiterbildung.html", "HR-Weiterbildung"), ("ausbildung.html", "HR-Studium")] + \
              [("suche.html", "Suche"), ("feed.xml", "RSS-Feed"), ("ueber.html", "Über"), ("redaktion.html", "Redaktion")] + ([("unterstuetzen.html", "Unterstützen")] if SUPPORT_URL else []) + \
              ([("impressum.html", "Impressum"), ("datenschutz.html", "Datenschutz")] if HAS_PUBLISHER else [])
-if TR:  # Vorlagen gibt es nur auf Deutsch
+# Vorlagen gibt es auf Deutsch und in jeder Sprache mit data/<lang>/vorlagen.json
+VORLAGEN_ON = not TR or os.path.exists(os.path.join(i18n.LANG_DIR, "vorlagen.json"))
+if not VORLAGEN_ON:
     FOOT_LINKS = [x for x in FOOT_LINKS if not x[0].startswith("vorlagen/")]
 
 
@@ -528,7 +530,7 @@ def nav_menus(up):
                                      ("thema/sozialversicherungen-lohn.html" if "sozialversicherungen-lohn" in th else "", "Sozialversicherungen: Werte"),
                                      ("familienzulagen.html", "Familienzulagen"), ("feiertage.html", "Feiertage")])
     tools_ = col("Rechner", [(f"rechner/{k}.html", ("Kündigungscheck" + neu) if k == "entschaedigung" else e(t)) for k, t, _, _ in tools.RECHNER]) + \
-        col("Mehr", [("" if TR else "vorlagen/index.html", "Vorlagen"), ("praxis/index.html", "Praxisfragen"), ("software/index.html", "HR-Software"), ("tools.html", "Alle Tools")])
+        col("Mehr", [("vorlagen/index.html" if VORLAGEN_ON else "", "Vorlagen"), ("praxis/index.html", "Praxisfragen"), ("software/index.html", "HR-Software"), ("tools.html", "Alle Tools")])
     urt = col("Urteile", [("urteile/statistik.html", "Urteils-Statistik" + neu), ("rechner/entschaedigung.html", "Kündigungscheck"),
                           ("leitentscheide.html", "Leitentscheide"), ("urteile/index.html", "Alle Urteile"), ("arbeitsrecht-newsletter.html", "Arbeitsrecht-Newsletter")])
     kar = col("Karriere", [("karriere.html", "Karriere im HR"), ("stellen.html" if JOBS_ON else "", "HR-Jobs"),
@@ -1701,7 +1703,7 @@ def search_pages():
         add(theme_href(t), t.get("seo_title") or t["title"], t.get("description"), t.get("category", "praxis"), "Thema", t.get("match", [])[:8] if isinstance(t.get("match"), list) else [])
     for k, t, d, c in tools.RECHNER:
         add(f"rechner/{k}.html", t, d, c, "Rechner", ["Rechner"])
-    for v in ([] if i18n.TR else json.load(open(i18n.data_path("vorlagen.json"), encoding="utf-8"))["vorlagen"]):
+    for v in (json.load(open(i18n.data_path("vorlagen.json"), encoding="utf-8"))["vorlagen"] if VORLAGEN_ON else []):
         add(f"vorlagen/{v['slug']}.html", v["title"], v.get("description"), "praxis", "Vorlage", ["Vorlage", "Muster"])
     for u in urteile.all_items(me):
         if u.get("auto"):
@@ -2302,7 +2304,8 @@ def build_themes():
             secs = f"""<div class="pdf-cta"><div><b>{"Der Fristenkalender als PDF" if t["slug"] == "hr-fristenkalender-2027" else "Die Checkliste als PDF"}</b><p>Zum Ausdrucken und Abhaken im Team. Du erhältst das PDF als Dankeschön, wenn du den HR Radar Newsletter abonnierst – jeden Dienstag die wichtigsten News für HR und Legal.</p></div><a class="btn red" href="{up}newsletter.html#anmelden">Newsletter abonnieren und PDF erhalten</a></div>""" + secs
         if t.get("vorlage"):
             vs = t["vorlage"]
-            secs = f"""<div class="dl-box"><div><b>Leitfaden als Word und PDF</b><p>Checkliste, Ablauf mit Formulierungen, Merkblatt für die betroffene Person und Gesprächsprotokoll. Ohne Gewähr.</p></div><div class="dl-btns"><a class="btn red" href="{up}assets/downloads/vorlagen/{vs}.docx" download>Word</a><a class="btn ghost" href="{up}assets/downloads/vorlagen/{vs}.pdf" download>PDF</a></div></div><p class="theme-note" style="margin-top:-14px">Mehr dazu: <a href="{up}vorlagen/{vs}.html">Vorschau und Hinweise zum Leitfaden</a> · <a href="{up}vorlagen/kuendigung-arbeitgeber.html">Vorlage Kündigungsschreiben</a></p>""" + secs
+            dls = ("-" + i18n.LANG) if (i18n.TR and VORLAGEN_ON) else ""
+            secs = f"""<div class="dl-box"><div><b>Leitfaden als Word und PDF</b><p>Checkliste, Ablauf mit Formulierungen, Merkblatt für die betroffene Person und Gesprächsprotokoll. Ohne Gewähr.</p></div><div class="dl-btns"><a class="btn red" href="{up}assets/downloads/vorlagen/{vs}{dls}.docx" download>Word</a><a class="btn ghost" href="{up}assets/downloads/vorlagen/{vs}{dls}.pdf" download>PDF</a></div></div><p class="theme-note" style="margin-top:-14px">Mehr dazu: <a href="{up}vorlagen/{vs}.html">Vorschau und Hinweise zum Leitfaden</a> · <a href="{up}vorlagen/kuendigung-arbeitgeber.html">Vorlage Kündigungsschreiben</a></p>""" + secs
         faq = "".join(f'<details class="faq-item"><summary>{e(f["q"])}</summary><p>{e(f["a"])}</p></details>' for f in t.get("faq", []))
         tools_html = "".join(f'<a class="tool-card" href="{up}rechner/{c}.html" style="{cat_style(calc[c][3])}"><span class="mini-ico" aria-hidden="true">{ICONS[calc[c][3]]}</span><h3>{e(calc[c][1])}</h3><p>{e(calc[c][2])}</p><span class="more">Rechner öffnen</span></a>' for c in t.get("tools", []) if c in calc)
         refs = "".join(f'<span class="ref">{e(r)}</span>' for r in t.get("refs", []))
