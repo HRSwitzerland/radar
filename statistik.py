@@ -930,7 +930,7 @@ pool.slice(0,8).forEach(function(c){var info=[];if(c.d!==null&&c.d!==undefined)i
 hu+='</ol>';
 var ex='';
 if(fac.indexOf('persoenlichkeit')>=0&&GS.n_pos)ex+='<p><b>'+L.ph1+'</b> '+L.ph2+' '+chf0(GS.lo)+' – '+chf0(GS.hi)+'. '+L.ph3+'</p>';
-if(al!==null&&al>=55&&AS.n&&art!=='337c')ex+='<p><b>'+L.al1+'</b> '+L.al2+' '+fm(AS.med)+' '+L.al3+' '+fm(AS.lo)+'–'+fm(AS.hi)+', '+L.al4+' '+fm(AS.med_alle)+'). '+L.al5+(fac.indexOf('anhoerung')>=0&&dj!==null&&dj>=10?' <b>'+L.al6+'</b>':'')+'</p>';
+if(al!==null&&al>=55&&AS.n&&art!=='337c')ex+='<p><b>'+L.al1+'</b> '+L.al2+' '+fm(AS.med)+' '+L.al3+' '+fm(AS.lo)+'–'+fm(AS.hi)+', '+L.al4+' '+fm(AS.med_alle)+'). '+L.al5+(fac.indexOf('anhoerung')>=0&&dj!==null&&(dj>=10||(al>=60&&dj>=5))?' <b>'+L.al6+'</b>':'')+'</p>';
 if(al!==null&&dj!==null&&al>=50&&dj>=20)ex+='<p><b>'+L.ab1+'</b> '+L.ab2+(lohn?' '+L.ab3+' '+chf(2*lohn*fak13)+' – '+chf(8*lohn*fak13)+'.':'')+'</p>';
 if(ex)he+='<div class="es-extra">'+ex+'</div>';
 window.ES_LAST={pz:pz,fk:fg?{g:fg,z:fz,c:FKA&&FKA.c||'',cl:FKA&&FKA.c?FK_LAB[FKA.c]:'',sl:FKA&&FK_SEV[FKA.c]&&FKA.s?FK_SEV[FKA.c][FKA.s==='schwer'?0:1]:'',b:FKA?FKA.b:'',v:FKA?FKA.v:'',kd:FKA?FKA.kd:''}:null,fe:FE,kfr:kfr,facU:facU,gt:GZ,art:art,keine:keine,grund:g,nb:nb,dk:dk,dj:dj,al:al,lohn:lohn,fak13:fak13,fac:fac,mv:mv,med:med,lo:lo,hi:hi,au:AU||null,tr:TR||null,n:pool.length,eff:Math.max(1,Math.round(eff)),ex:ex,
@@ -1068,7 +1068,7 @@ function fkBox(E){if(!E)return '';var h='<div class="es-fe"><div class="es-nb"><
 (function(){var K=document.getElementById('es-kfr');if(K)K.addEventListener('input',function(){K.dataset.dirty='1';});})();
 function pzZeigen(){var PL=document.getElementById('es-pz-l'),P=document.getElementById('es-pz'),d=num('es-dj'),z=d!==null&&d<1;if(PL)PL.hidden=!z;if(!z&&P)P.checked=false;var KF=f.querySelector('.es-kfr-f');if(KF)KF.classList.toggle('es-pz-aus',pzJa());}
 function altHinweis(){fkSync();kgZeigen();p1Warn();kfrSetzen();pzZeigen();if(!AH)return;var art=artVal(),al=num('es-alter'),dj=num('es-dj');
- var x=art!==''&&art!=='gt'&&art!=='337c'&&al!==null&&dj!==null&&al>=55&&dj>=10,y=art!==''&&art!=='gt'&&al!==null&&dj!==null&&al>=50&&dj>=20;
+ var x=art!==''&&art!=='gt'&&art!=='337c'&&al!==null&&dj!==null&&((al>=55&&dj>=10)||(al>=60&&dj>=5)),y=art!==''&&art!=='gt'&&al!==null&&dj!==null&&al>=50&&dj>=20;
  AHF.hidden=!x;AHA.hidden=!y;AH.hidden=!(x||y);}
 if(AHC&&FAN){AHC.addEventListener('change',function(){FAN.checked=AHC.checked;});FAN.addEventListener('change',function(){AHC.checked=FAN.checked;});}
 function init(){var g=hashLesen();if(g){touched=true;}nachSetzen();run();artVor=artVal();if(g===3)maxs=ST.length;geh(g===3?3:1,true);try{history.replaceState({esS:cur},'',location.href);}catch(e){}}
@@ -1413,8 +1413,8 @@ def build_rechner(B_, R, K):
 </div>
 <div id="es-kv" class="es-kg es-qb" hidden><div id="es-kv-slot"></div></div>
 <div id="es-alt" class="es-alt" role="note" hidden>
-<div id="es-alt-f"><p class="es-alt-h">{warn_ico}<b>Erhöhtes Risiko: ältere Person mit langer Dienstzeit</b></p>
-<p>Bei älteren Mitarbeitenden mit vielen Dienstjahren verlangt das Bundesgericht eine erhöhte Fürsorgepflicht: die Person frühzeitig informieren und anhören und nach milderen Lösungen suchen, etwa einer anderen Stelle, einem tieferen Pensum oder einer Frühpensionierung. Fehlt das, kann die Kündigung missbräuchlich sein, und die Entschädigung fällt höher aus (BGE 132 III 115, BGer 4A_384/2014).</p>
+<div id="es-alt-f"><p class="es-alt-h">{warn_ico}<b>Erhöhtes Risiko: ältere Person</b></p>
+<p>Bei älteren Mitarbeitenden mit vielen Dienstjahren verlangt das Bundesgericht eine erhöhte Fürsorgepflicht: die Person frühzeitig informieren und anhören und nach milderen Lösungen suchen, etwa einer anderen Stelle, einem tieferen Pensum oder einer Frühpensionierung. Fehlt das, kann die Kündigung missbräuchlich sein, und die Entschädigung fällt höher aus (BGE 132 III 115, BGer 4A_384/2014). Auch bei kürzerer Dienstzeit achten Gerichte bei älteren Mitarbeitenden besonders auf die Art der Kündigung (BGer 4A_117/2023).</p>
 <label class="es-chk es-alt-chk"><input type="checkbox" id="es-alt-anh"> Anhörung oder Suche nach milderen Lösungen fehlt</label></div>
 <p id="es-alt-ab" hidden><b>Abgangsentschädigung:</b> Ab 50 Jahren und 20 Dienstjahren sieht das Gesetz zudem eine Abgangsentschädigung von 2 bis 8 Monatslöhnen vor (Art. 339b bis 339d OR). In der Praxis kommt sie aber kaum vor: Die Pensionskassenleistungen, die der Arbeitgeber finanziert hat, dürfen angerechnet werden und decken sie fast immer ab. Zum Tragen kommen kann sie etwa, wenn die Person wegen eines tiefen Lohns oder eines kleinen Pensums lange nicht in der Pensionskasse versichert war, oder wenn Arbeitsvertrag, GAV oder Sozialplan ausdrücklich eine Abgangsentschädigung vorsehen.</p>
 </div>

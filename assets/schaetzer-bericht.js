@@ -51,6 +51,8 @@
   function djVertrauen(S) { return !!(S && S.fk && ['dieb', 'konk', 'sex'].indexOf(S.fk.c) >= 0); }
   function djSchwelle(S) { return S && S.fk && S.fk.c === 'gew' ? 999 : (djVertrauen(S) ? 15 : 5); }
   var W_FAK = { rache: 2, gewerkschaft: 2, schwanger: 2, eigenschaft: 2, dienst: 2, vereitelung: 1, krankheit: 1, verdacht: 1, anhoerung: 1 };
+  // ältere Person mit erhöhter Fürsorgepflicht der Arbeitgeberin
+  function altFp(S) { return S.al !== null && S.dj !== null && ((S.al >= 55 && S.dj >= 10) || (S.al >= 60 && S.dj >= 5)); }
   function stufe(S, vor) {
     if (!S || S.art === 'gt') return null;
     var facA = S.fac || [], pv = facA.indexOf('persoenlichkeit') >= 0;
@@ -76,9 +78,12 @@
     else if (S.art === 'glg') { st = 2; n = 1; } // Art. 6 GlG: Glaubhaftmachen genügt
     else if (S.keine && !S.pz) { if ((S.grund === 'wirt' && S.nb === 'ja') || (S.grund === 'pers' && S.dk === 'nein')) { st = 1; n = 1; } }
     fac.forEach(function (k) { if (W_FAK[k] !== undefined) { st = Math.max(st, W_FAK[k]); n++; } });
-    var alt = S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10;
-    if (alt && fac.indexOf('anhoerung') >= 0) st = 2;
-    else if (alt && S.art !== '337c') st = Math.max(st, 1);
+    // Erhöhte Fürsorgepflicht bei älteren Mitarbeitenden (BGE 132 III 115, BGer 4A_384/2014, 4A_117/2023): ab 55 Jahren und 10 Dienstjahren,
+    // kurz vor der Pensionierung (ab 60) schon ab 5 Dienstjahren. Ohne Anhörung oder ohne dokumentierte Eskalation bei persönlichen Gründen: hoch.
+    var alt = altFp(S);
+    var ohneVerfahren = fac.indexOf('anhoerung') >= 0 || (S.keine && S.grund === 'pers' && S.dk === 'nein');
+    if (alt && S.art !== '337c' && !S.pz && ohneVerfahren) st = 2;
+    else if (alt && S.al >= 55 && S.dj >= 10 && S.art !== '337c') st = Math.max(st, 1);
     if (n >= 2) st = Math.min(2, st + 1); // mehrere Vorwürfe zugleich
     // Mitverschulden senkt die Höhe der Entschädigung, nicht die Wahrscheinlichkeit, dass die Kündigung nicht hält
     if (pv) st = Math.max(st, 1);
@@ -302,7 +307,7 @@
     var e = [], fac = S.fac || [], gt = S.art === 'gt';
     function has(k) { return fac.indexOf(k) >= 0; }
     function add(t, d) { e.push({ t: T(t), d: d }); }
-    var alt = !gt && S.art !== '337c' && S.al !== null && S.al >= 55 && S.dj !== null && S.dj >= 10;
+    var alt = !gt && S.art !== '337c' && altFp(S);
     var abg = !gt && S.al !== null && S.dj !== null && S.al >= 50 && S.dj >= 20;
     var sperr = S.dj === null ? 90 : (S.dj < 1 ? 30 : (S.dj < 5 ? 90 : 180));
     var pz = !!S.pz;
@@ -323,7 +328,7 @@
       if (S.art === '337c' && S.fk && S.fk.g === 'schwer' && S.dj !== null && S.dj >= djSchwelle(S)) add('Dienstzeit mitbedenken', T('Je länger jemand angestellt ist, desto höher ist die Hürde für eine fristlose Kündigung wegen eines einmaligen Vorfalls. Nach über neun Dienstjahren reichte etwa ein Handywurf in Richtung des Vorgesetzten nicht (BGer 4A_444/2026). Prüfe, ob eine ordentliche Kündigung mit Freistellung genügt.'));
       if (S.art === '337c') add('Fristlos nur im Ausnahmefall', T('Nur bei schwerer Verfehlung oder wiederholtem Fehlverhalten trotz Verwarnung, und innert zwei bis drei Arbeitstagen nach Kenntnis.'));
       if (S.art === '337c' && !pz) add('Lieber ordentlich kündigen und freistellen', T('Reicht der Grund für eine fristlose Kündigung nicht klar aus, kündige ordentlich und stelle die Person frei: Das kostet meist weniger. Ist das Fehlverhalten noch nicht schwer genug für eine Kündigung, sprich zuerst eine schriftliche Verwarnung aus.'));
-      if (alt) add('Alternativen im Unternehmen prüfen', T('Bei älteren Mitarbeitenden mit langer Dienstzeit frühzeitig informieren, anhören und mildere Lösungen prüfen und festhalten, etwa eine andere Stelle, ein tieferes Pensum, Weiterbildung oder eine Frühpensionierung.'));
+      if (alt) add('Alternativen im Unternehmen prüfen', S.dj >= 10 ? T('Bei älteren Mitarbeitenden mit langer Dienstzeit frühzeitig informieren, anhören und mildere Lösungen prüfen und festhalten, etwa eine andere Stelle, ein tieferes Pensum, Weiterbildung oder eine Frühpensionierung.') : T('Bei Mitarbeitenden kurz vor der Pensionierung frühzeitig informieren, anhören und mildere Lösungen prüfen und festhalten, etwa eine andere Stelle, ein tieferes Pensum oder eine Frühpensionierung.'));
       if (abg) add('Abgangsentschädigung klären', T('Ab 50 Jahren und 20 Dienstjahren ist eine Abgangsentschädigung geschuldet, soweit Pensionskassenleistungen des Arbeitgebers sie nicht abdecken (Art. 339b bis 339d OR).'));
       if (has('verdacht')) add('Vorwürfe abklären und belegen', T('Sachverhalt untersuchen, Beweise sichern und die Person anhören, bevor du entscheidest. Ein unbewiesener Vorwurf erhöht die Entschädigung deutlich.'));
       if (has('rache')) add('Zeitlichen Abstand zu Forderungen wahren', T('Hat die Person kürzlich Ansprüche geltend gemacht oder sich beschwert, muss der Kündigungsgrund klar davon unabhängig und belegt sein (Art. 336 Abs. 1 lit. d OR).'));

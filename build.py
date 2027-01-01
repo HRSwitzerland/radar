@@ -2416,6 +2416,15 @@ def praxisfragen():
     return [f for f in fs if f.get("date", "") <= date.today().isoformat()]
 
 
+def iso_ch(d):
+    """Datum als ISO 8601 mit Uhrzeit und Schweizer Zeitzone (für strukturierte Daten), z.B. 2026-12-05T08:00:00+01:00."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    if not d or "T" in d:
+        return d
+    return datetime.fromisoformat(d[:10] + "T08:00:00").replace(tzinfo=ZoneInfo("Europe/Zurich")).isoformat()
+
+
 def build_praxis():
     import tools
     from urllib.parse import quote
@@ -2459,9 +2468,11 @@ def build_praxis():
 {f'<h2>Weitere Praxisfragen</h2><ul class="pf-more">{others}</ul>' if others else ''}
 {nl_inline(up, "Jede Woche eine neue Praxisfrage", "Die Frage der Woche und die wichtigsten HR-News jeden Dienstag im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}
 </div>"""
-        ld = [{"@context": "https://schema.org", "@type": "QAPage", "mainEntity": {"@type": "Question", "name": f["title"], "text": f["title"], "answerCount": 1,
-               "datePublished": f["date"], "author": PUBLISHER_LD,
-               "acceptedAnswer": {"@type": "Answer", "text": f["kurz"] + " " + " ".join(s["p"] for s in f.get("sections", [])), "datePublished": f["date"], "url": url, "author": PUBLISHER_LD}}},
+        # Redaktionelle Frage mit Antwort: Article (QAPage ist laut Google nur für Foren, in denen Nutzer antworten können)
+        ld = [{"@context": "https://schema.org", "@type": "Article", "headline": f["title"] if len(f["title"]) <= 110 else f["title"][:110].rsplit(" ", 1)[0],
+               "description": f["kurz"][:300], "datePublished": iso_ch(f["date"]), "dateModified": iso_ch(f.get("updated") or f["date"]),
+               "inLanguage": "de-CH", "mainEntityOfPage": url, "image": [SITE_URL + "assets/og/logo.png"],
+               "author": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL}, "publisher": PUBLISHER_LD, "isAccessibleForFree": True},
               breadcrumb([("Home", SITE_URL), ("Praxisfragen", SITE_URL + "praxis/"), (f["title"], url)])]
         write(f"praxis/{f['id']}.html", layout(f.get("seo_title", f["title"]), body, 1, desc=f["kurz"][:158], active="praxis", ld=ld, cat=k))
     rows = "".join(
