@@ -1294,6 +1294,8 @@ def build_rechner(B_, R, K):
     (m6, l6, h6, x6), (m7, l7, h7, x7) = st["336a"], st["337c"]
     bsp_lo, bsp_hi = 24000 + 8000 * q(w["337c"], 0.25), 24000 + 8000 * q(w["337c"], 0.75)
     faq = [
+        ("Gibt es einen kostenlosen Rechner für die Entschädigung bei einer Kündigung?",
+         f"Ja. Der Kündigungscheck von HR Radar schätzt kostenlos und anonym, was eine missbräuchliche oder ungerechtfertigte fristlose Kündigung in der Schweiz kosten kann. Er vergleicht den Fall mit {n} Urteilen mit bezifferter Entschädigung und zeigt das Risiko als Ampel, die übliche Entschädigung in Monatslöhnen, eine Vergleichsrechnung und auf Wunsch einen PDF-Bericht. Die Falldaten bleiben im Browser."),
         ("Was kostet eine missbräuchliche Kündigung den Arbeitgeber?",
          f"Das Gericht kann eine Entschädigung von höchstens sechs Monatslöhnen zusprechen (Art. 336a OR). In den ausgewerteten Urteilen lag sie meist bei {l6} bis {h6} Monatslöhnen, im Mittel bei {m6}. Das Maximum gab es nur in rund {x6} Prozent der Fälle. Die Kündigung bleibt gültig; dazu kommen allenfalls Anwaltskosten."),
         ("Was kostet eine ungerechtfertigte fristlose Kündigung?",
@@ -1506,7 +1508,12 @@ def build_rechner(B_, R, K):
 </div>
 <script>window.US_GT={json.dumps([{k: v for k, v in x.items() if k != "date"} for x in gtd], ensure_ascii=False, separators=(",", ":"))};window.US_GTS={json.dumps({k: (round(v) if isinstance(v, float) else v) for k, v in gts.items() if k != "kat"})};window.US_ALT={json.dumps({k: round(v, 2) for k, v in alts.items()})};window.US_AUS={json.dumps(aus)};window.US_TREF={json.dumps(tref)};window.US_KOEF={json.dumps({k: round(v, 3) for k, v in ko.items() if k in ("dj", "al")})};window.US_JAHR={(R.get("stand") or "2026")[:4]};window.US_DATA={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};window.US_FK={json.dumps(fristlos_daten(), ensure_ascii=False, separators=(",", ":"))};</script>
 <script>{RECHNER_JS}</script>{bericht_js}"""
-    ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Kündigungscheck: Risiko und Entschädigung bei Kündigung", "applicationCategory": "BusinessApplication",
+    ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Kündigungscheck", "applicationCategory": "BusinessApplication",
+           "alternateName": ["Kündigungscheck: Risiko und Entschädigung bei Kündigung", "Rechner für die Entschädigung bei missbräuchlicher Kündigung",
+                             "Kündigungskosten-Rechner", "Rechner für die Kosten einer fristlosen Kündigung"],
+           "keywords": "Kündigung Kosten Arbeitgeber, Entschädigung missbräuchliche Kündigung berechnen, fristlose Kündigung Kosten, Art. 336a OR, Art. 337c OR, Genugtuung Mobbing, Schweiz",
+           "audience": {"@type": "Audience", "audienceType": "HR-Verantwortliche, Arbeitgeber und Führungskräfte in der Schweiz"},
+           "browserRequirements": "Moderner Browser mit JavaScript",
            "operatingSystem": "Web", "url": B_.SITE_URL + "rechner/entschaedigung.html", "inLanguage": "de-CH", "isAccessibleForFree": True,
            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CHF"}, "publisher": B_.PUBLISHER_LD,
            "description": f"Schätzt die Entschädigung bei missbräuchlicher und ungerechtfertigter fristloser Kündigung in der Schweiz anhand von {n} Gerichtsurteilen.",
@@ -1515,7 +1522,7 @@ def build_rechner(B_, R, K):
            "isBasedOn": B_.SITE_URL + "urteile/statistik.html", "dateModified": (R.get("stand") or "")[:10] or None},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": qq, "acceptedAnswer": {"@type": "Answer", "text": a}} for qq, a in faq]},
           B_.breadcrumb([("Home", B_.SITE_URL), ("Tools", B_.SITE_URL + "tools.html"), ("Rechner", B_.SITE_URL + "rechner/"), ("Kündigungscheck", B_.SITE_URL + "rechner/entschaedigung.html")])]
-    B_.write("rechner/entschaedigung.html", B_.layout("Kündigungscheck: Risiko und Entschädigung bei Kündigung", body, 1, active="kcheck", ld=ld,
+    B_.write("rechner/entschaedigung.html", B_.layout("Kündigungscheck: Entschädigung und Kosten einer Kündigung berechnen", body, 1, active="kcheck", ld=ld,
              desc=f"Kündigungscheck: Was kostet eine Kündigung? Gerichte sprechen bei missbräuchlicher Kündigung meist {l6} bis {h6} Monatslöhne zu, bei fristloser {l7} bis {h7}."))
 
 
@@ -1618,6 +1625,24 @@ HINT_THEMEN = {**{k: v for k, v in STAT_THEMEN.items() if v in ("kuendigung", "f
                "mobbing-sexuelle-belaestigung": "beschwerde", "arbeitsrecht-schweiz": "kuendigung"}
 VORLAGE_KC = {"kuendigung-arbeitgeber": "kuendigung", "gespraechsleitfaden-kuendigung": "kuendigung", "verwarnung": "fristlos",
               "freistellung": "kuendigung", "aufhebungsvereinbarung": "kuendigung"}
+
+
+KC_FAQ = {
+    "kuendigung": ("Wie lässt sich das Kostenrisiko einer Kündigung abschätzen?",
+                   "Mit dem kostenlosen Kündigungscheck von HR Radar: Eckdaten der Person und den Sachverhalt eingeben, und der Check zeigt in drei Minuten das Risiko als Ampel, die Entschädigung aus vergleichbaren Schweizer Urteilen und was du vor der Kündigung prüfen solltest. Die Falldaten bleiben im Browser."),
+    "fristlos": ("Wie lässt sich prüfen, ob eine fristlose Kündigung hält und was sie kostet?",
+                 "Mit dem kostenlosen Kündigungscheck von HR Radar: Er vergleicht den Sachverhalt mit Schweizer Urteilen zur fristlosen Kündigung, zeigt das Risiko als Ampel und schätzt, was eine ungerechtfertigte fristlose Kündigung kosten kann (Lohn bis zum Ende der Kündigungsfrist plus Entschädigung nach Art. 337c OR). Die Falldaten bleiben im Browser."),
+    "beschwerde": ("Wie lässt sich abschätzen, was Mobbing oder eine Kündigung nach einer Beschwerde kosten kann?",
+                   "Mit dem kostenlosen Kündigungscheck von HR Radar: Er schätzt die Genugtuung bei Mobbing und Persönlichkeitsverletzung in Franken und das Risiko einer missbräuchlichen Kündigung, gestützt auf Schweizer Urteile. Die Falldaten bleiben im Browser."),
+}
+
+
+def kc_faq(variante):
+    """Zusätzliche FAQ (Frage, Antwort) zum Kündigungscheck für Themenseiten, sonst None."""
+    if variante not in KC_FAQ or not kpis().get("ok"):
+        return None
+    q, a = KC_FAQ[variante]
+    return {"q": q, "a": a}
 
 
 def hinweis(up, variante):

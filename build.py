@@ -2311,7 +2311,9 @@ def build_themes():
             vs = t["vorlage"]
             dls = ("-" + i18n.LANG) if (i18n.TR and VORLAGEN_ON) else ""
             secs = f"""<div class="dl-box"><div><b>Leitfaden als Word und PDF</b><p>Checkliste, Ablauf mit Formulierungen, Merkblatt für die betroffene Person und Gesprächsprotokoll. Ohne Gewähr.</p></div><div class="dl-btns"><a class="btn red" href="{up}assets/downloads/vorlagen/{vs}{dls}.docx" download>Word</a><a class="btn ghost" href="{up}assets/downloads/vorlagen/{vs}{dls}.pdf" download>PDF</a></div></div><p class="theme-note" style="margin-top:-14px">Mehr dazu: <a href="{up}vorlagen/{vs}.html">Vorschau und Hinweise zum Leitfaden</a> · <a href="{up}vorlagen/kuendigung-arbeitgeber.html">Vorlage Kündigungsschreiben</a></p>""" + secs
-        faq = "".join(f'<details class="faq-item"><summary>{e(f["q"])}</summary><p>{e(f["a"])}</p></details>' for f in t.get("faq", []))
+        _kf = statistik.kc_faq(statistik.HINT_THEMEN.get(t["slug"])) if not root else None
+        faq_list = t.get("faq", []) + ([_kf] if _kf else [])
+        faq = "".join(f'<details class="faq-item"><summary>{e(f["q"])}</summary><p>{e(f["a"])}</p></details>' for f in faq_list)
         tools_html = "".join(f'<a class="tool-card" href="{up}rechner/{c}.html" style="{cat_style(calc[c][3])}"><span class="mini-ico" aria-hidden="true">{ICONS[calc[c][3]]}</span><h3>{e(calc[c][1])}</h3><p>{e(calc[c][2])}</p><span class="more">Rechner öffnen</span></a>' for c in t.get("tools", []) if c in calc)
         refs = "".join(f'<span class="ref">{e(r)}</span>' for r in t.get("refs", []))
         others = "".join(f'<a class="topic" href="{(up + THEME_ROOT_PAGES[x["slug"]]) if x["slug"] in THEME_ROOT_PAGES else tp + x["slug"] + ".html"}">{e(x.get("short") or x["title"].split(":")[0])}</a>' for x in THEMEN if x is not t and not x["slug"].startswith("unterschied-"))
@@ -2341,8 +2343,8 @@ def build_themes():
 <div class="topics more-themes"><b>Weitere Themen:</b> {others}</div></div></section>"""
         ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": t["title"], "description": t["description"], "url": url, "inLanguage": "de-CH",
                "dateModified": t.get("stand") or DATA["updated"], "publisher": PUBLISHER_LD, "about": t.get("refs", [])}, breadcrumb([("Aktuell", SITE_URL), ("Themen", SITE_URL + "thema/"), (t["title"], url)])]
-        if t.get("faq"):
-            ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in t["faq"]]})
+        if faq_list:
+            ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faq_list]})
         if root:
             ld[1] = breadcrumb([("Home", SITE_URL), ("Karriere", SITE_URL + "karriere.html"), (t["title"], url)])
             write(root, layout(t.get("seo_title", t["title"]), body, 0, desc=t["description"], active="karriere", ld=ld, cat=k))
@@ -2551,7 +2553,7 @@ def build_sitemap():
     _ph = {"m336": statistik.fmt(_k["m336"]) if _k.get("ok") else "–", "m337": statistik.fmt(_k["m337"]) if _k.get("ok") else "–",
            "nichts": statistik.ausgang_stats().get("336a", {}).get("nichts", "–")}
     _llms = [f"# {SITE_NAME}", "", LX["intro"], "", LX["h_over"]]
-    _llms += [f"- [{lbl}]({LU}{href}): {d.format(**_ph)}" for href, lbl, d in LX["over"]]
+    _llms += [f"- [{lbl}]({LU}{href}): {d.format(**_ph)}" for href, lbl, d in sorted(LX["over"], key=lambda x: x[0] != "rechner/entschaedigung.html")]
     _llms += ["", LX["h_themen"]]
     _llms += [f"- [{t['title']}]({LU}thema/{t['slug']}.html): {t.get('description', '')}" for t in THEMEN if t['slug'] != 'arbeitsrecht-schweiz']
     _llms += ["", LX["h_neu"]]

@@ -169,7 +169,7 @@ def _tr_attr(m):
 
 
 _LD_KEYS = {"name", "description", "text", "knowsAbout", "about", "keywords", "alternateName", "headline",
-            "articleSection", "genre", "jobTitle", "disambiguatingDescription", "abstract", "educationalLevel", "featureList"}
+            "articleSection", "genre", "jobTitle", "disambiguatingDescription", "abstract", "educationalLevel", "featureList", "audienceType"}
 
 
 def _tr_ldjson(block):
