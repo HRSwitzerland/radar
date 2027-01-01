@@ -167,9 +167,9 @@
       box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + T('Gib in Schritt 1 den <b>Monatslohn</b> ein. Dann rechnet der Kündigungscheck aus, bis zu welchem Betrag ein Vergleich wirtschaftlich günstiger ist als ein Prozess.') + '</p>';
     } else {
       box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3>' +
-        '<p class="es-vg-note">' + T('Die Rechnung vergleicht einen Vergleich mit den erwarteten Kosten eines Prozesses.') + '</p>' +
         '<div id="es-vg-res" class="es-vg-res"></div>' +
-        '<details class="es-vg-ann"><summary>' + T('Annahmen anpassen und Angebot prüfen') + '</summary>' +
+        '<details class="es-vg-ann"><summary>' + T('Berechnung, Annahmen und Angebot prüfen') + '</summary>' +
+        '<div id="es-vg-so" class="es-vg-so"></div>' +
         '<div class="calc-grid es-vg-grid">' +
         kostenFelder(true) +
         '<div class="field"><label for="vg-angebot">' + T('Angebot oder Forderung prüfen (CHF)') + '</label><input id="vg-angebot" type="number" min="0" step="500" placeholder="' + T('freiwillig') + '"><small>' + T('z.B. die Forderung der Gegenseite') + '</small></div>' +
@@ -192,19 +192,19 @@
   }
   function vgShow(S) {
     var d = vgCalc(S, vgInputs());
-    var el = $('es-vg-res');
+    var el = $('es-vg-res'), so = $('es-vg-so');
     if (!el || !d) return;
-    var h = '<div class="es-vg-kpis">' +
-      '<div><span>' + T('Wirtschaftlich sinnvoller Vergleich') + '</span><b>' + chfR(d.unten, d.oben) + '</b></div>' +
-      '<div><span>' + T('Erwartete Kosten eines Prozesses') + '</span><b>' + chf5(d.oben) + '</b></div>' +
+    var h = '<div class="es-vg-kpis es-vg-kpis2">' +
+      '<div class="es-vg-gut"><span>' + T('Wirtschaftlich sinnvoller Vergleich') + '</span><b>' + chfR(d.unten, d.oben) + '</b></div>' +
       '<div><span>' + T('Falls der Prozess verloren geht') + '</span><b>' + chfR(d.verl.lo, d.verl.hi) + '</b></div></div>';
-    h += '<p class="es-vg-txt">' + T('Bis rund <b>{0}</b> ist ein Vergleich für die Arbeitgeberin im Mittel günstiger als ein Prozess.', chf5(d.oben)) + ' ' +
-      (d.p < 1 ? T('Eingerechnet ist das geschätzte Verlustrisiko von rund {0} % nach der rechtlichen Einstufung deines Falls.', Math.round(d.p * 100)) + ' ' : '') +
-      (d.anwalt ? T('Die eigenen Anwaltskosten fallen bei einem Prozess in jedem Fall an. Ein Einstieg in die Verhandlung im unteren Bereich, um {0}, ist realistisch.', chf5(d.unten)) : T('Ein Einstieg in die Verhandlung im unteren Bereich, um {0}, ist realistisch.', chf5(d.unten))) + '</p>';
+    h += '<p class="es-vg-txt">' + T('Bis rund <b>{0}</b> ist ein Vergleich günstiger als ein Prozess. Ein Einstieg in die Verhandlung um {1} ist realistisch.', chf5(d.oben), chf5(d.unten)) + '</p>';
     if (d.urteil) h += '<p class="es-vg-urteil">' + esc(d.urteil) + '</p>';
-    h += '<p class="es-vg-note">' + (d.kosten ? T('Eingerechnet sind deine Annahmen zu Anwalts- und Gerichtskosten.') : T(KOSTEN_HINWEIS) + ' ' + T('Mit eigenen Anwaltskosten lohnt sich ein Vergleich auch noch bei einem entsprechend höheren Betrag.')) + '</p>';
-    h += '<p class="es-vg-note">' + T('Nicht eingerechnet: Zeitaufwand, Verfahrensdauer und Reputation. Lohn für die Kündigungsfrist unterliegt den Sozialversicherungsbeiträgen, eine gerichtlich festgesetzte Entschädigung nach Art. 336a oder 337c Abs. 3 OR nicht. Bei einem Vergleich gilt das nur, wenn die Entschädigung klar ausgewiesen ist.') + '</p>';
     el.innerHTML = h;
+    if (so) so.innerHTML = '<p class="es-vg-note">' + T('Die Rechnung vergleicht einen Vergleich mit den erwarteten Kosten eines Prozesses ({0}).', chf5(d.oben)) + ' ' +
+      (d.p < 1 ? T('Eingerechnet ist das geschätzte Verlustrisiko von rund {0} % nach der rechtlichen Einstufung deines Falls.', Math.round(d.p * 100)) + ' ' : '') +
+      (d.anwalt ? T('Die eigenen Anwaltskosten fallen bei einem Prozess in jedem Fall an.') : '') + '</p>' +
+      '<p class="es-vg-note">' + (d.kosten ? T('Eingerechnet sind deine Annahmen zu Anwalts- und Gerichtskosten.') : T(KOSTEN_HINWEIS) + ' ' + T('Mit eigenen Anwaltskosten lohnt sich ein Vergleich auch noch bei einem entsprechend höheren Betrag.')) + '</p>' +
+      '<p class="es-vg-note">' + T('Nicht eingerechnet: Zeitaufwand, Verfahrensdauer und Reputation. Lohn für die Kündigungsfrist unterliegt den Sozialversicherungsbeiträgen, eine gerichtlich festgesetzte Entschädigung nach Art. 336a oder 337c Abs. 3 OR nicht. Bei einem Vergleich gilt das nur, wenn die Entschädigung klar ausgewiesen ist.') + '</p>';
   }
 
   /* ---------- Vor der Kündigung: Risikoanalyse ---------- */
@@ -219,7 +219,7 @@
       h += '<p class="es-vg-note">' + T('Bei einer Persönlichkeitsverletzung geht es um die Genugtuung oben. Kläre die Vorwürfe ab und nimm die Fürsorgepflicht wahr, bevor du über eine Kündigung entscheidest.') + '</p>';
     } else {
       h += '<div id="es-vg-res"></div>';
-      if (S.lohn && !S.null0 && !sperrK) h += '<details class="es-vg-ann"><summary>' + T('Annahmen zu den Kosten anpassen') + '</summary><div class="calc-grid es-vg-grid">' +
+      if (S.lohn && !S.null0 && !sperrK) h += '<details class="es-vg-ann"><summary>' + T('Berechnung und Annahmen zu den Kosten') + '</summary><div id="es-vg-so" class="es-vg-so"></div><div class="calc-grid es-vg-grid">' +
         kostenFelder(false) + '</div></details>';
     }
     box.innerHTML = h;
@@ -235,14 +235,15 @@
     var V = S.lohn ? vgCalc(S, vgInputs()) : null, A = ampel(S, V, true);
     var h = '';
     if (S.null0) { el.innerHTML = h + '<p class="es-vg-txt">' + ((S.fac || []).indexOf('persoenlichkeit') >= 0 ? T('Aus der Kündigung selbst ist nach deinen Angaben keine Entschädigung zu erwarten. Wegen der möglichen Persönlichkeitsverletzung bleibt aber das Risiko einer Genugtuung.') : T('Nach deinen Angaben ist kein Kostenrisiko aus einer missbräuchlichen Kündigung zu erwarten. Bleib bei der sauberen Dokumentation, damit das so bleibt.')) + '</p>'; chip(A); return; }
-    if (V) h += '<div class="es-vg-kpis"><div><span>' + (V.kosten ? T('Falls angefochten und verloren: Kosten total') : T('Falls angefochten und verloren: Kosten ohne Anwalt und Gericht')) + '</span><b>' + chfR(V.verl.lo, V.verl.hi) + '</b></div>' +
+    if (V) h += '<div class="es-vg-kpis es-vg-kpis2"><div><span>' + (V.kosten ? T('Falls angefochten und verloren: Kosten total') : T('Falls angefochten und verloren: Kosten ohne Anwalt und Gericht')) + '</span><b>' + chfR(V.verl.lo, V.verl.hi) + '</b></div>' +
       '<div><span>' + T('Geschätztes Verlustrisiko') + '</span><b>' + T('rund {0} %', Math.round(V.p * 100)) + '</b></div></div>';
     else h += '<p class="es-vg-note">' + T('Mit dem Monatslohn aus Schritt 1 siehst du das Kostenrisiko auch in Franken.') + '</p>';
     if ((S.fac || []).indexOf('schwanger') >= 0 && S.art !== '337c' && !S.pz) { el.innerHTML = '<p class="es-vg-urteil">' + T('<b>Kein Prozessrisiko, sondern ein Lohnrisiko:</b> Eine nichtige Kündigung muss nicht angefochten werden. Sie beendet das Arbeitsverhältnis nicht, der Lohn ist weiter geschuldet, bis gültig gekündigt wird.') + '</p>'; chip(A); return; }
     if ((S.fac || []).indexOf('schwanger') >= 0 && !S.pz) h += '<p class="es-vg-urteil">' + T('<b>Achtung Sperrfrist:</b> Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung durch die Arbeitgeberin nichtig (Art. 336c OR).') + '</p>';
     chip(A);
-    if (V) h += '<p class="es-vg-note">' + (V.kosten ? T('Eingerechnet sind deine Annahmen zu Anwalts- und Gerichtskosten.') : T(KOSTEN_HINWEIS)) + '</p>';
-    h += '<p class="es-vg-note">' + T('Die Einstufung beruht auf einer rechtlichen Beurteilung deiner Angaben, etwa Grund, Belege, Zeitpunkt, Alter und Dienstjahre, nicht auf der Quote in veröffentlichten Urteilen: Vor Gericht kommen vor allem Grenzfälle. Sie ist eine Orientierung und ersetzt keine Beratung im Einzelfall.') + '</p>';
+    var so = $('es-vg-so'), sn = (V ? '<p class="es-vg-note">' + (V.kosten ? T('Eingerechnet sind deine Annahmen zu Anwalts- und Gerichtskosten.') : T(KOSTEN_HINWEIS)) + '</p>' : '') +
+      '<p class="es-vg-note">' + T('Die Einstufung beruht auf einer rechtlichen Beurteilung deiner Angaben, etwa Grund, Belege, Zeitpunkt, Alter und Dienstjahre, nicht auf der Quote in veröffentlichten Urteilen: Vor Gericht kommen vor allem Grenzfälle. Sie ist eine Orientierung und ersetzt keine Beratung im Einzelfall.') + '</p>';
+    if (so) so.innerHTML = sn; else h += sn;
     el.innerHTML = h;
   }
   // Einstufung zusätzlich oben im Ergebnis und in der Kurzleiste zeigen
@@ -373,12 +374,12 @@
   function empfRender(S) {
     var old = $('es-empf'); if (old) old.remove();
     var pe = $('es-p-empf') || $('es-p-erg'); if (!pe || !S) return;
-    var vor = modus() === 'vor', L = empf(S, vor);
+    var vor = modus() === 'vor', L = empf(S, vor), eigen = pe.id === 'es-p-empf';
     if (!L.length) return;
-    var box = document.createElement('section'); box.id = 'es-empf'; box.className = 'es-empf';
-    box.innerHTML = '<h3>' + (vor ? T('So minderst du das Risiko') : T('So milderst du die Folgen')) + '</h3>' +
-      '<ul class="es-tipps es-tipps-auf">' + L.map(function (x) { return '<li><details><summary><span class="es-tipp-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg></span><b>' + esc(x.t) + '</b></summary><p>' + esc(x.d) + '</p></details></li>'; }).join('') + '</ul>' +
-      '<p class="es-vg-note">' + T('Tippe auf einen Punkt für die Erklärung. Im PDF-Bericht stehen alle Empfehlungen zusammen mit der Begründung. Die Empfehlungen richten sich nach deinen Angaben und ersetzen keine Beratung im Einzelfall.') + '</p>';
+    var box = document.createElement('section'); box.id = 'es-empf'; box.className = 'es-empf' + (eigen ? ' es-empf-num' : '');
+    box.innerHTML = (eigen ? '' : '<h3>' + (vor ? T('So minderst du das Risiko') : T('So milderst du die Folgen')) + '</h3>') +
+      '<ol class="es-schritte">' + L.map(function (x) { return '<li><b>' + esc(x.t) + '</b><p>' + esc(x.d) + '</p></li>'; }).join('') + '</ol>' +
+      '<p class="es-vg-note">' + T('Die Empfehlungen richten sich nach deinen Angaben und ersetzen keine Beratung im Einzelfall.') + '</p>';
     pe.insertBefore(box, pe.firstChild);
   }
 
@@ -701,7 +702,7 @@
     var modi = document.querySelectorAll('input[name=es-modus]');
     var umschalten = function () {
       var vor = modus() === 'vor';
-      var h = $('es-b-h'); if (h) h.textContent = T('Empfehlung und Bericht');
+      var h = $('es-e-h'); if (h) h.textContent = vor ? T('So minderst du das Risiko') : T('So milderst du die Folgen');
       var l = $('es-b-datum-l'); if (l) l.textContent = vor ? T('Geplantes Kündigungsdatum') : T('Datum der Kündigung');
       var t = $('es-b-sv'); if (t) t.placeholder = vor ? T('Warum soll gekündigt werden, und was ist bisher passiert (Gespräche, Verwarnungen, Absenzen, Forderungen der Person)?') : T('Was ist passiert, warum wurde gekündigt, und wie lief die Kündigung ab (Gespräch, Verwarnungen, Fristen)?');
     };

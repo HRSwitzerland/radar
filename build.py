@@ -33,7 +33,8 @@ GOATCOUNTER = SITE.get("goatcounter", "")  # z.B. "hrradar" fuer https://hrradar
 # GoatCounter nur laden, wenn der Browser nicht ausgeschlossen ist (nicht-zaehlen.html setzt localStorage "skipgc").
 GC_LOADER = ("<script>(function(){try{if(localStorage.getItem('skipgc')==='t')return}catch(e){}var s=document.createElement('script');"
              f"s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://{GOATCOUNTER}.goatcounter.com/count');"
-             "document.head.appendChild(s)})();</script>")
+             "document.head.appendChild(s);document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-kafi]');"
+             "if(a&&window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'kafi-'+a.getAttribute('data-kafi'),title:'Kaffee spendieren ('+a.getAttribute('data-kafi')+')',event:true})}catch(x){}}})})();</script>")
 PUBLISHER = SITE.get("publisher", "[Name, Adresse und E-Mail ergänzen]")
 HAS_PUBLISHER = bool(PUBLISHER.strip()) and not PUBLISHER.strip().startswith("[")
 CONTACT_EMAIL = SITE.get("contact_email", "")
@@ -1095,11 +1096,11 @@ def nl_nudge(up="", href=None, text="Jeden Dienstag die wichtigsten HR-News der 
             f'<span>{e(text)}</span></div><a class="btn" href="{href}">Newsletter abonnieren</a></aside>')
 
 
-def support_box(up, heading="Hat dir dieser Beitrag geholfen?"):
+def support_box(up, heading="Hat dir dieser Beitrag geholfen?", stelle="beitrag"):
     """Dezenter Unterstuetzen-Kasten. Erscheint erst, wenn site.support_url gesetzt ist."""
     if not SUPPORT_URL:
         return ""
-    return f"""<aside class="support-box" aria-label="HR Radar unterstützen"><span class="icon">{COFFEE}</span><div><h2>{e(heading)}</h2><p>{e(SITE_NAME)} ist kostenlos, werbefrei und unabhängig. Wenn du die Arbeit daran unterstützen möchtest, freuen wir uns über einen Kaffee.</p></div><a class="btn" href="{e(SUPPORT_URL)}" target="_blank" rel="noopener">Einen Kaffee spendieren</a></aside>"""
+    return f"""<aside class="support-box" aria-label="HR Radar unterstützen"><span class="icon">{COFFEE}</span><div><h2>{e(heading)}</h2><p>{e(SITE_NAME)} ist kostenlos, werbefrei und unabhängig. Wenn du die Arbeit daran unterstützen möchtest, freuen wir uns über einen Kaffee.</p></div><a class="btn" href="{e(SUPPORT_URL)}" target="_blank" rel="noopener" data-kafi="{stelle}">Einen Kaffee spendieren</a></aside>"""
 
 
 def build_support():
@@ -1110,7 +1111,7 @@ def build_support():
 <h1>{e(SITE_NAME)} unterstützen</h1>
 <p class="lead">{e(SITE_NAME)} ist kostenlos, ohne Werbung und ohne Paywall. Jeden Werktag fassen wir zusammen, was HR- und Legal-Verantwortliche in der Schweiz wissen müssen, immer mit Quellen.</p>
 <p>Recherche, Hosting, Newsletter-Versand und die Pflege der Themenseiten und Rechner kosten Zeit und etwas Geld. Wenn dir {e(SITE_NAME)} im Arbeitsalltag hilft, kannst du die Arbeit mit einem freiwilligen Beitrag unterstützen. Jeder Betrag hilft, auch ein einzelner Kaffee.</p>
-<p><a class="btn red" href="{e(SUPPORT_URL)}" target="_blank" rel="noopener">Einen Kaffee spendieren</a></p>
+<p><a class="btn red" href="{e(SUPPORT_URL)}" target="_blank" rel="noopener" data-kafi="unterstuetzen">Einen Kaffee spendieren</a></p>
 <h2>Gut zu wissen</h2>
 <ul><li>Die Zahlung läuft über Buy Me a Coffee. Wir sehen keine Kartendaten.</li><li>Der Beitrag ist freiwillig und an keine Gegenleistung gebunden. Alle Inhalte bleiben für alle frei zugänglich.</li><li>{e(SITE_NAME)} ist keine gemeinnützige Organisation. Beiträge sind deshalb nicht steuerlich abziehbar.</li></ul>
 <p>Andere Wege, uns zu helfen: <a href="newsletter.html">Newsletter abonnieren</a> und {e(SITE_NAME)} Kolleginnen und Kollegen weiterempfehlen.</p>
@@ -1995,7 +1996,7 @@ def build_newsletter():
 {form_html}
 {NL_INFO}
 {nl_more_links("newsletter")}
-{support_box("", "Gefällt dir HR Radar?")}
+{support_box("", "Gefällt dir HR Radar?", "newsletter")}
 {NL_FAQ_HTML}
 </div>"""
     write("newsletter.html", layout("Newsletter", body, 0, active="newsletter", ld=[NL_FAQ_LD], desc="Der HR Radar Newsletter: jeden Dienstag die wichtigsten News zu Arbeitsrecht, HR und Legal in der Schweiz, nur aus den Rubriken, die du wählst. Kostenlos, jederzeit abbestellbar."))

@@ -791,7 +791,7 @@ def alt_stats(R):
 
 RECHNER_JS = r"""
 (function(){var D=window.US_DATA||[];var f=document.getElementById('es-form');if(!f)return;
-var L={bis:'bis',ml:'Monatslöhne',ml1:'Monatslohn',oft:'Am häufigsten: rund',etwa:'etwa',spanne:'Spanne',max:'6 Monatslöhne (Maximum)',
+var L={warum:'Warum diese Einstufung?',sumE:'Entschädigung:',sumL:'Ergebnis ansehen',kzt:'Insgesamt mit dem Lohn bis Ende der Kündigungsfrist',kzd:'So setzt sich das zusammen',bis:'bis',ml:'Monatslöhne',ml1:'Monatslohn',oft:'Am häufigsten: rund',etwa:'etwa',spanne:'Spanne',max:'6 Monatslöhne (Maximum)',
 g1:'Grundlage:',g2:'Urteile mit bezifferter Entschädigung. Am stärksten zählen die rund',g3:'passendsten: Je besser die Umstände übereinstimmen und je neuer ein Urteil ist, desto mehr Gewicht hat es.',
 angepasst:'Dienstjahre und Alter sind eingerechnet: Urteile mit weniger Dienstjahren oder jüngeren Personen als in deinem Fall werden hochgerechnet, solche mit mehr heruntergerechnet.',fuerdich:'auf deinen Fall umgerechnet:',mv1:'Mitverschulden berücksichtigt: Abzug von',mv3:'die Spanne oben deckt diesen ganzen Bereich ab.',mv2:'Das ist ein Erfahrungswert, nicht aus den Urteilen berechnet.',
 s1:'sehr ähnlich',s2:'recht ähnlich',s3:'entfernt ähnlich',
@@ -812,11 +812,12 @@ function num(id){var v=parseFloat((document.getElementById(id).value||'').replac
 function kz337(lo,med,hi,dj,lohn,fak13,fr,eig,pz){var m=lohn?lohn*fak13:0;
  function cf(x){return m?' <span class="es-kz-chf">≈ '+chf(x*m)+'</span>':'';}
  function rg(a,b){return a===b?fm(a):fm(a)+'–'+fm(b);}
- return '<div class="es-kz"><p class="es-kz-h">'+L.kzh+'</p><ol>'+
+ var tot=(pz?L.kz7+' + '+rg(lo,hi)+' '+mlw(hi):rg(fr+lo,fr+hi)+' '+mlw(fr+hi))+(m?' <span class="es-kz-chf">≈ '+chf((fr+lo)*m)+' – '+chf((fr+hi)*m)+'</span>':'');
+ return '<div class="es-kz"><p class="es-kz-tot"><span>'+L.kzt+'</span><b>'+tot+'</b></p><details class="es-kz-d"><summary>'+L.kzd+'</summary><ol>'+
   '<li><span><b>'+L.kz1+'</b> '+L.kz1b+' '+(pz?L.kz1z:(eig?L.kz1e.replace('{0}',fm(fr)):(dj===null?L.kz1n:(dj<1?L.kz1p:(dj<9?L.kz1m:L.kz1x)))))+' '+L.kz1c+'</span><b class="es-kz-v">'+(pz?L.kz7:fm(fr)+' '+mlw(fr))+cf(fr)+'</b></li>'+
   '<li><span><b>'+L.kz2+'</b> '+L.kz2b+'</span><b class="es-kz-v">'+rg(lo,hi)+' '+mlw(hi)+(m?' <span class="es-kz-chf">≈ '+chf(lo*m)+(lo!==hi?' – '+chf(hi*m):'')+'</span>':'')+'</b></li>'+
-  '<li class="es-kz-sum"><span><b>'+L.kz3+'</b> '+L.kz3b+'</span><b class="es-kz-v">'+(pz?L.kz7+' + '+rg(lo,hi)+' '+mlw(hi):rg(fr+lo,fr+hi)+' '+mlw(fr+hi))+(m?' <span class="es-kz-chf">≈ '+chf((fr+lo)*m)+' – '+chf((fr+hi)*m)+'</span>':'')+'</b></li>'+
-  '</ol></div>';}
+  '<li class="es-kz-sum"><span><b>'+L.kz3+'</b> '+L.kz3b+'</span><b class="es-kz-v">'+tot+'</b></li>'+
+  '</ol></details></div>';}
 function wq(arr,p){var s=arr.slice().sort(function(a,b){return a.v-b.v;});var tot=0;s.forEach(function(x){tot+=x.w;});var acc=0;for(var i=0;i<s.length;i++){acc+=s[i].w;if(acc>=tot*p)return s[i].v;}return s.length?s[s.length-1].v:null;}
 var EN=(document.documentElement.lang||'').slice(0,2)==='en';function fm(x){var t=(Math.round(x*2)/2).toString();return EN?t:t.replace('.',',');}
 function mlw(x){return Math.round(x*2)/2===1?L.ml1:L.ml;}
@@ -914,9 +915,11 @@ h+=skala(lo/6*100,hi/6*100,med/6*100,'0',L.max,fm(med),6);}
 var kfr=null;if(art==='337c'){var kv=num('es-kfr'),Ke=document.getElementById('es-kfr');kfr=pz?7/30:((Ke&&Ke.dataset.dirty&&kv!==null&&kv>=0&&kv<=12)?kv:(dj===null?2:(dj<1?1:(dj<9?2:3))));h+=kz337(lo,med,hi,dj,lohn,fak13,kfr,!pz&&!!(Ke&&Ke.dataset.dirty),pz);}
 var AU=(window.US_AUS||{})[art],TR=(window.US_TREF||{})[art==='glg'?'336a':art];
 var GZ=pvJa()?gtCalc(mv):null;
-if(art==='337c'&&fg){var fw=fz==='nein'?['fn1','fn2']:(fg==='ohne'?['fo1','fo2']:(fg==='verdacht'?['fq1','fq2']:(fg==='mittel'?['fm1','fm2']:fg==='lverw'?['fl1','fl2']:(fg==='schwer'&&dj!==null&&dj>=(fkAntw().c==='gew'?999:(['dieb','konk','sex'].indexOf(fkAntw().c)>=0?15:5))?['fd1','fd2']:['fs1','fs2']))));h+='<p class="es-why"><b>'+L[fw[0]]+'</b> '+L[fw[1]]+'</p>';}
+var why='';
+if(art==='337c'&&fg){var fw=fz==='nein'?['fn1','fn2']:(fg==='ohne'?['fo1','fo2']:(fg==='verdacht'?['fq1','fq2']:(fg==='mittel'?['fm1','fm2']:fg==='lverw'?['fl1','fl2']:(fg==='schwer'&&dj!==null&&dj>=(fkAntw().c==='gew'?999:(['dieb','konk','sex'].indexOf(fkAntw().c)>=0?15:5))?['fd1','fd2']:['fs1','fs2']))));why+='<p class="es-why"><b>'+L[fw[0]]+'</b> '+L[fw[1]]+'</p>';}
+if(keine){var kk=sauber?['kf1','kf2']:(g==='wirt'&&nb==='ja'?['kw1','kw2']:(g==='pers'&&dk==='nein'?['kp1','kp2']:['k1','k2']));why+='<p class="es-why"><b>'+L[kk[0]]+'</b> '+L[kk[1]]+'</p>';}
 h+=gtBox(GZ);
-if(keine){var kk=sauber?['kf1','kf2']:(g==='wirt'&&nb==='ja'?['kw1','kw2']:(g==='pers'&&dk==='nein'?['kp1','kp2']:['k1','k2']));h+='<p class="es-why"><b>'+L[kk[0]]+'</b> '+L[kk[1]]+'</p>';}
+if(why)h+='<details class="es-warum"><summary>'+L.warum+'</summary>'+why+'</details>';
 h+=aktionen()+'</div>';
 var he='';var FKA=art==='337c'?fkAntw():null,FE=FKA&&FKA.c?fkVergl(FKA,dj):null;if(FE)he+=fkBox(FE);
 else if(AU&&(art==='336a'||art==='337c')){he+='<div class="es-nb"><span class="es-nb-l">'+L.nbx+'</span><span class="es-nb-bar" aria-hidden="true"><span style="width:'+AU.nichts+'%"></span></span><span class="es-nb-k"><span><i class="k0"></i>'+L.nb0+': '+AU.nichts+' %</span><span><i class="k1"></i>'+L.nb1+': '+(100-AU.nichts)+' %</span></span></div>';he+='<p class="es-risk"><b>'+L.n0+'</b> '+L.n1+' '+AU.nichts+' '+(art==='336a'?L.n336:L.n337)+' '+L.nsel+'</p>';}
@@ -1005,11 +1008,18 @@ function geh(n,still,pop){n=Math.max(1,Math.min(ST.length,n));var alt=cur;var kg
  ST.forEach(function(s){s.hidden=+s.dataset.s!==n;});
  if(PR)[].forEach.call(PR.querySelectorAll('button'),function(b){var i=+b.dataset.go;b.disabled=i>maxs;b.classList.toggle('es-done',i<n);if(i===n)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});
  if(APP)APP.dataset.s=n;
+ infoZu(n);if(n>=4)sumFuellen();
  if(!still){var top=APP?APP.getBoundingClientRect().top:0;if(top<0||top>window.innerHeight*0.4)(APP||f).scrollIntoView({behavior:'smooth',block:'start'});
   var h=ST[n-1]&&ST[n-1].querySelector('h2');if(h)try{h.focus({preventScroll:true});}catch(e){}}
  if(kgf){var pe=document.getElementById('es-path-err');if(kgf===KG&&KGE)KGE.hidden=false;else if(pe)pe.hidden=false;setTimeout(function(){kgf.scrollIntoView({behavior:'smooth',block:'center'});},60);}
  if(window.goatcounter&&window.goatcounter.count&&!still){try{window.goatcounter.count({path:'schaetzer-schritt-'+n,title:'Kündigungscheck Schritt '+n,event:true});}catch(e){}}}
 window.esGeh=geh;
+function infoZu(n){var INF=document.getElementById('es-info'),INT=document.getElementById('es-info-tog');if(!INF)return;var zu=n>=2&&!INF.dataset.offen;INF.classList.toggle('es-hg-zu',zu);INF.classList.toggle('es-hg-auf',n>=2&&!zu);if(INT)INT.setAttribute('aria-expanded',zu?'false':'true');}
+(function(){var INF=document.getElementById('es-info'),INT=document.getElementById('es-info-tog');if(INT&&INF)INT.addEventListener('click',function(){if(INF.classList.contains('es-hg-zu')){INF.dataset.offen='1';}else{delete INF.dataset.offen;}infoZu(cur);});})();
+function sumFuellen(){var O=document.getElementById('es-out');[].forEach.call(document.querySelectorAll('.es-b-sum'),function(B){if(!O)return;var c=O.querySelector('.es-chip:not([hidden])'),g=O.querySelector('.es-big');
+ if(!c&&!g){B.hidden=true;return;}B.innerHTML='';if(c){var k=c.cloneNode(true);k.removeAttribute('id');B.appendChild(k);}
+ if(g){var s=document.createElement('span');s.className='es-b-sum-t';s.innerHTML=L.sumE+' <b>'+g.innerHTML+'</b>';B.appendChild(s);}
+ var z=document.createElement('button');z.type='button';z.className='es-b-sum-l';z.dataset.go='3';z.textContent=L.sumL;B.appendChild(z);B.hidden=false;});}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(!b||!APP||!APP.contains(b)||b.disabled)return;e.preventDefault();geh(+b.dataset.go);});
 /* Vorwürfe der missbräuchlichen Kündigung gelten nicht weiter, wenn der Weg wechselt */
 var artVor=null;f.addEventListener('change',function(e){var n=e.target&&e.target.name;if(n!=='art'&&n!=='es-typ')return;var neu_=artVal();
@@ -1153,6 +1163,11 @@ def es_info(k):
     return f'<details class="es-info"><summary>Wann trifft das zu?</summary><ul>{li}</ul><p>{L[-1]}</p></details>'
 
 
+KAFFEE_ICO = ('<svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+              '<path d="M6 13h17v6a7 7 0 0 1-7 7h-3a7 7 0 0 1-7-7z" fill="currentColor" fill-opacity=".14"/><path d="M23 15h2a3 3 0 0 1 0 6h-2.4"/><path d="M4 29h22"/>'
+              '<path d="M11 4c-1.5 1.5 1.5 3 0 4.5M15.5 4c-1.5 1.5 1.5 3 0 4.5M20 4c-1.5 1.5 1.5 3 0 4.5"/></svg>')
+
+
 def bericht_teil(B_, up, R):
     """Wahl vor/nach der Kündigung (Schritt 2) und Schritt 4 mit dem PDF-Bericht. Das PDF entsteht im Browser;
     übermittelt wird nur die E-Mail-Adresse an das Newsletter-Formular von Brevo."""
@@ -1171,13 +1186,26 @@ def bericht_teil(B_, up, R):
     topics = "".join(f'<input type="hidden" name="{B_.nl.ATTR[k]}" value="1">' for k in B_.CATS)
     dse = f' <a href="{up}datenschutz.html">Datenschutz</a>' if B_.HAS_PUBLISHER else ""
     doc_ico = '<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>'
-    html_ = f"""<section id="es-s4" class="es-st es-st4" data-s="4" hidden aria-labelledby="es-b-h">
+    kafi = (f'<div class="es-kafi"><span class="es-kafi-i" aria-hidden="true">{KAFFEE_ICO}</span><div class="es-kafi-t"><b>Der Kündigungscheck ist kostenlos und ohne Werbung.</b>'
+            f'<span>Wenn er dir hilft, freuen wir uns über einen Kaffee.</span></div>'
+            f'<a class="btn es-kafi-b" href="{e(B_.SUPPORT_URL)}" target="_blank" rel="noopener" data-kafi="bericht">Kaffee spendieren</a></div>') if B_.SUPPORT_URL else ""
+    html_ = f"""<section id="es-s4" class="es-st es-st4 es-st-empf" data-s="4" hidden aria-labelledby="es-e-h">
 <button type="button" class="es-back-top" data-go="3" aria-label="Zurück zu Schritt 3">← Zurück</button>
-<div class="es-b-kopf"><span class="es-b-ico">{doc_ico}</span><div><span class="es-st-nr">Letzter Schritt</span>
-<h2 id="es-b-h" tabindex="-1">Empfehlung und Bericht</h2>
-<p class="es-st-lead">Die wichtigsten Empfehlungen für deinen Fall auf einen Blick. Ausführlich begründet stehen sie im PDF-Bericht, zusammen mit Angaben zum Fall, Kostenrisiko, den ähnlichsten Urteilen und den Gesetzesartikeln im Anhang. Kostenlos.</p></div></div>
+<div><span class="es-st-nr">Schritt 4</span>
+<h2 id="es-e-h" tabindex="-1">So milderst du die Folgen</h2></div>
+<div class="es-b-sum" hidden></div>
 <div id="es-p-empf"></div>
-<h3 class="es-b-h3">Ausführlicher Bericht als PDF</h3>
+<div id="es-p-vg"></div>
+<div class="es-nav"><button type="button" class="es-back" data-go="3">← Zurück zum Ergebnis</button><button type="button" class="btn" data-go="5">Weiter zum PDF-Bericht →</button></div>
+</section>
+<section id="es-s5" class="es-st es-st4" data-s="5" hidden aria-labelledby="es-b-h">
+<button type="button" class="es-back-top" data-go="4" aria-label="Zurück zu Schritt 4">← Zurück</button>
+<div><span class="es-st-nr">Letzter Schritt</span>
+<h2 id="es-b-h" tabindex="-1">Dein Bericht als PDF</h2></div>
+<div class="es-b-card">
+<div class="es-b-card-kopf"><span class="es-b-ico">{doc_ico}</span><div><span class="es-b-kick">Kostenlos · für das Dossier</span>
+<p>Alles ausführlich auf einigen Seiten, zum Ablegen oder Weiterleiten an Vorgesetzte oder die Geschäftsleitung:</p>
+<ul class="es-b-inhalt"><li>Kostenrisiko und Entschädigung, nachvollziehbar begründet</li><li>Alle Empfehlungen für deinen Fall mit Erklärung</li><li>Die ähnlichsten Urteile und die Gesetzesartikel im Anhang</li></ul></div></div>
 <form id="es-bf" class="calc es-bf" novalidate>
 <p class="es-b-privat"><span id="es-b-pv-neu">Deine Falldaten bleiben bei dir: Das PDF entsteht direkt in deinem Browser. Name, Sachverhalt und alle anderen Angaben zum Fall werden nicht übermittelt und nicht gespeichert. An uns geht nur deine E-Mail-Adresse für den Newsletter.</span><span id="es-b-pv-schon" hidden>Deine Falldaten bleiben bei dir: Das PDF entsteht direkt in deinem Browser, es wird nichts übermittelt. Eine erneute Anmeldung und Bestätigung ist nicht nötig.</span></p>
 <details class="es-bfeld"><summary>Angaben zum Fall ergänzen <small class="es-opt">optional</small></summary>
@@ -1201,7 +1229,9 @@ def bericht_teil(B_, up, R):
 <p id="es-b-status" class="es-b-status" role="status" aria-live="polite"></p>
 </div>
 </form>
-<div class="es-nav"><button type="button" class="es-back" data-go="3">← Zurück zum Ergebnis</button></div>
+</div>
+{kafi}
+<div class="es-nav"><button type="button" class="es-back" data-go="4">← Zurück zu den Empfehlungen</button></div>
 <iframe name="es-b-frame" id="es-b-frame" title="Newsletter" hidden></iframe>
 <form id="es-b-nlf" action="{e(B_.NL_ACTION)}" method="post" target="es-b-frame" hidden>
 <input type="hidden" name="EMAIL" value=""><input type="hidden" name="OPT_IN" value="1">{topics}<input type="hidden" name="{B_.nl.ALERT_ATTR}" value="1">
@@ -1220,12 +1250,16 @@ def bericht_teil(B_, up, R):
 def build_danke(B_):
     """Dankesseite nach dem PDF-Bericht des Kündigungschecks (noindex), mit Weg zur Urteils-Statistik."""
     up = "../"
+    kafi = (f"""<div class="es-kafi-box"><span class="es-kafi-ico" aria-hidden="true">{KAFFEE_ICO}</span><div><p class="es-cta-h">Hat dir der Kündigungscheck geholfen?</p>
+<p>Er ist kostenlos, ohne Werbung und ohne Paywall. Wenn er dir Zeit oder Ärger erspart hat, freuen wir uns über einen Kaffee. Damit hilfst du, die Urteile und Berechnungen aktuell zu halten.</p>
+<a class="btn" href="{B_.e(B_.SUPPORT_URL)}" target="_blank" rel="noopener" data-kafi="danke">Einen Kaffee spendieren</a></div></div>""") if B_.SUPPORT_URL else ""
     body = f"""<div class="narrow page calc-page es-danke" style="{B_.cat_style('arbeitsrecht')}">
 <span class="eyebrow"><span class="pill">Kündigungscheck</span></span>
 <h1>Danke! Dein PDF-Bericht ist heruntergeladen.</h1>
 <p class="lead">Du findest ihn in deinem Download-Ordner.</p>
 <div class="es-danke-nl" id="es-danke-nl" hidden><p><b>Noch ein Schritt:</b> Bitte bestätige deine Newsletter-Anmeldung. Wir haben dir eine E-Mail mit einem Bestätigungslink geschickt. Du findest sie nicht? Schau im Spam- oder Werbeordner nach; sie kommt von newsletter@hr-radar.ch.</p></div>
-<div class="es-cta es-danke-cta"><span class="es-b-ico" aria-hidden="true">{CHART_ICO}</span><div><p class="es-cta-h">Wie entscheiden Schweizer Gerichte?</p>
+{kafi}
+<div class="es-cta es-danke-cta es-danke-stat"><span class="es-b-ico" aria-hidden="true">{CHART_ICO}</span><div><p class="es-cta-h">Wie entscheiden Schweizer Gerichte?</p>
 <p>Die Urteils-Statistik Arbeitsrecht zeigt, wie oft Kündigungen vor Gericht scheitern, welche Entschädigungen zugesprochen werden und wie sich die Rechtsprechung entwickelt.</p>
 <a class="btn" href="{up}urteile/statistik.html">Zur Urteils-Statistik →</a></div></div>
 <h2>Weiter geht's</h2>
@@ -1238,7 +1272,10 @@ def build_danke(B_):
 </div>
 <script>(function(){{var q=location.search,h=location.hash,a=document.getElementById('es-danke-zur');if(a&&h.indexOf('art=')>=0)a.href='entschaedigung.html'+h;
 if(/[?&]nl=1/.test(q)){{var n=document.getElementById('es-danke-nl');if(n)n.hidden=false;}}}})();</script>"""
-    B_.write("rechner/danke.html", B_.layout("Danke für deinen PDF-Bericht", body, 1, active="kcheck", noindex=True))
+    html_ = B_.layout("Danke für deinen PDF-Bericht", body, 1, active="kcheck", noindex=True)
+    if B_.GOATCOUNTER:  # Dankesseite trotz noindex zählen (= PDF erstellt), inkl. Klicks auf «Kaffee spendieren»
+        html_ = html_.replace("</head>", B_.GC_LOADER + "\n</head>", 1)
+    B_.write("rechner/danke.html", html_)
 
 
 def fristlos_daten():
@@ -1322,7 +1359,7 @@ def build_rechner(B_, R, K):
                   for v, t in (("0", "keines"), ("0-0.2", "leicht (0–20 %)"), ("0.2-0.5", "erheblich (20–50 %)"), ("0.5-1", "schwer (50–100 %)")))
     bericht_html, bericht_js, modus_html = bericht_teil(B_, up, R)
     warn_ico = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>'
-    schritte = ["Person", "Sachverhalt", "Ergebnis"] + (["Empfehlung und Bericht"] if bericht_html else [])
+    schritte = ["Person", "Sachverhalt", "Ergebnis"] + (["Empfehlungen", "Bericht"] if bericht_html else [])
     cur1 = ' aria-current="step"'
     prog = '<ol class="es-prog" id="es-prog" aria-label="Schritte">' + "".join(
         f'<li><button type="button" data-go="{i}"{cur1 if i == 1 else " disabled"}><i>{i}</i><span>{t}</span></button></li>'
@@ -1437,8 +1474,8 @@ def build_rechner(B_, R, K):
 </form>"""
     doc_svg = '<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>'
     cta = (f"""<div class="es-cta"><span class="es-b-ico" aria-hidden="true">{doc_svg}</span>
-<div><p class="es-cta-h">Empfehlung und umfassender Bericht</p><p>Im nächsten Schritt siehst du, wie du das Risiko minderst. Der PDF-Bericht enthält alles ausführlich und eignet sich für das Dossier oder zum Weiterleiten an Vorgesetzte oder die Geschäftsleitung: Angaben zum Fall, Kostenrisiko mit allen Annahmen, sämtliche Empfehlungen, die ähnlichsten Urteile und die Gesetzestexte im Anhang. Kostenlos.</p>
-<button type="button" class="btn" data-go="4">Zu Empfehlung und Bericht →</button></div></div>""" if bericht_html else
+<div><p class="es-cta-h">Was du jetzt tun solltest</p><p>Im nächsten Schritt siehst du die Empfehlungen für deinen Fall und ob sich ein Vergleich lohnt. Danach kannst du alles als PDF-Bericht herunterladen, kostenlos.</p>
+<button type="button" class="btn" data-go="4">Weiter zu den Empfehlungen →</button></div></div>""" if bericht_html else
            f'<div id="es-nl" class="es-nl" hidden>{B_.nl_inline(up, "Neue Urteile zu Kündigung und Entschädigung", "Jeden Dienstag die neuen Entscheide zu Kündigungen, kurz eingeordnet aus Arbeitgebersicht, dazu die wichtigsten HR-News der Woche. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>')
     s3 = f"""<section id="es-s3" class="es-st es-st3" data-s="3" hidden aria-labelledby="es-s3-h">
 <div><button type="button" class="es-back-top" data-go="2" aria-label="Zurück zu Schritt 2">← Zurück</button><span class="es-st-nr">Schritt 3</span><h2 id="es-s3-h" tabindex="-1">Das Ergebnis</h2></div>
@@ -1461,7 +1498,9 @@ def build_rechner(B_, R, K):
 {s3}
 {bericht_html}
 </div>
-<div class="narrow page calc-page" style="{B_.cat_style('arbeitsrecht')}">
+<div class="narrow page calc-page es-hg" id="es-info" style="{B_.cat_style('arbeitsrecht')}">
+<button type="button" class="es-hg-tog" id="es-info-tog" aria-expanded="false" aria-controls="es-info-body"><span>Hintergrund, Methode und häufige Fragen</span><i aria-hidden="true"></i></button>
+<div id="es-info-body">
 <p class="es-kurz">Kurz gesagt: Gerichte sprechen bei missbräuchlicher Kündigung meist {l6} bis {h6} Monatslöhne zu, bei ungerechtfertigter fristloser Kündigung {l7} bis {h7}. Das Maximum von sechs Monatslöhnen ist selten.{kurz_aus}</p>
 <div class="calc-note"><p><b>Wichtig:</b> Die Schätzung beruht auf veröffentlichten Urteilen ({n336} zu missbräuchlichen, {n337} zu fristlosen Kündigungen) und zeigt, was Gerichte in ähnlichen Fällen zugesprochen haben. Jeder Fall ist anders, und die meisten Streitigkeiten enden mit einem Vergleich. Keine Rechtsberatung: Für deinen Fall lohnt sich eine Beratung, etwa bei einer Fachperson für Arbeitsrecht, deinem Verband oder der Gewerkschaft.</p>
 <p class="refs-label">Rechtsgrundlagen</p><div class="refs"><span class="ref">Art. 336 OR</span><span class="ref">Art. 336a OR</span><span class="ref">Art. 336b OR</span><span class="ref">Art. 337c OR</span><span class="ref">Art. 5 GlG</span></div></div>
@@ -1505,6 +1544,7 @@ def build_rechner(B_, R, K):
 <div class="faq">{faq_html}</div>
 <p>Alle Zahlen und die Methode findest du in der <a href="{up}urteile/statistik.html">Urteils-Statistik Arbeitsrecht</a>.</p>
 <h2>Weitere Rechner</h2><div class="tool-chips">{''.join(f'<a class="tool-chip" href="{kk}.html" style="{B_.cat_style(cc)}">{B_.ICONS[cc]}{e(tt)}</a>' for kk, tt, _, cc in B_.tools.RECHNER)}</div>
+</div>
 </div>
 <script>window.US_GT={json.dumps([{k: v for k, v in x.items() if k != "date"} for x in gtd], ensure_ascii=False, separators=(",", ":"))};window.US_GTS={json.dumps({k: (round(v) if isinstance(v, float) else v) for k, v in gts.items() if k != "kat"})};window.US_ALT={json.dumps({k: round(v, 2) for k, v in alts.items()})};window.US_AUS={json.dumps(aus)};window.US_TREF={json.dumps(tref)};window.US_KOEF={json.dumps({k: round(v, 3) for k, v in ko.items() if k in ("dj", "al")})};window.US_JAHR={(R.get("stand") or "2026")[:4]};window.US_DATA={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};window.US_FK={json.dumps(fristlos_daten(), ensure_ascii=False, separators=(",", ":"))};</script>
 <script>{RECHNER_JS}</script>{bericht_js}"""

@@ -1818,3 +1818,81 @@ aside.kc-hint p { margin: 0; font-size: .95rem; line-height: 1.5; color: var(--i
 @media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .kc-hint .kh-kick { color: #a596ff; } :root:where(:not([data-theme="light"])) .kc-hint .kh-btn { background: #6d5ce8; } }
 @media (max-width: 620px) { .kc-hint { flex-wrap: wrap; align-items: flex-start; } .kc-hint .kh-txt { flex-basis: calc(100% - 56px); } .kc-hint .kh-btn { margin-left: 56px; } }
 @media print { .kc-hint { display: none; } }
+
+/* Kündigungscheck Schritt 4: Bericht als Hauptelement, Kurzfassung, Kaffee */
+.es-b-sum { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 4px 0 16px; padding: 12px 16px; border-radius: 16px; background: var(--paper); border: 1.5px solid var(--line); font-size: .95rem; }
+.es-b-sum .es-chip { margin: 0; }
+.es-b-sum-t b span { font-weight: 600; }
+.es-b-sum-l { margin-left: auto; background: none; border: 0; padding: 0; font: inherit; font-weight: 700; color: var(--catc, var(--accent)); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.es-b-card { border-radius: var(--radius); overflow: hidden; background: var(--paper); box-shadow: 0 14px 34px -14px rgba(46,36,112,.45); border: 1.5px solid rgba(90,70,214,.25); }
+.es-b-card-kopf { display: flex; gap: 16px; align-items: flex-start; padding: 22px 24px; color: #fff; background: radial-gradient(120% 140% at 100% 0%, #8b5cf6 0%, #5a46d6 45%, #2e2470 100%); }
+.es-b-card-kopf .es-b-ico { background: rgba(255,255,255,.16); }
+.es-b-kick { display: block; font-size: .75rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; opacity: .85; margin-bottom: 2px; }
+.es-b-card-h { margin: 0 0 6px; font-family: var(--font-display); font-size: 1.35rem; line-height: 1.2; color: #fff; }
+.es-b-card-kopf p { margin: 0 0 8px; font-size: .95rem; line-height: 1.5; color: rgba(255,255,255,.9); }
+.es-b-inhalt { list-style: none; padding: 0; margin: 0; display: grid; gap: 3px; font-size: .95rem; line-height: 1.45; }
+.es-b-inhalt li { padding-left: 22px; position: relative; }
+.es-b-inhalt li::before { content: "✓"; position: absolute; left: 0; top: 0; font-weight: 800; color: #ffd24a; }
+.es-b-card .es-bf.calc { margin: 0; border-radius: 0; box-shadow: none; padding: 22px 24px 20px; }
+.es-b-card .es-b-privat { margin-top: 0; }
+.es-b-card .es-b-go { font-size: 1.05rem; padding: 14px 26px; }
+.es-kafi { display: flex; align-items: center; gap: 14px; margin: 16px 0 26px; padding: 14px 16px; border-radius: 18px; background: var(--paper); border: 2px solid var(--sun, #ffd24a); }
+.es-kafi-i { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 15px; background: var(--sun, #ffd24a); color: #1b1630; }
+.es-kafi-i svg { width: 32px; height: 32px; }
+.es-kafi-t { flex: 1 1 auto; min-width: 0; display: grid; gap: 2px; font-size: .95rem; line-height: 1.45; }
+.es-kafi-t b { color: var(--ink); }
+.es-kafi-t span { color: var(--muted); }
+.es-kafi-b { flex: none; white-space: nowrap; }
+@media (max-width: 620px) { .es-kafi { flex-wrap: wrap; align-items: flex-start; } .es-kafi-t { flex-basis: calc(100% - 66px); } .es-kafi-b { width: 100%; justify-content: center; } }
+.es-st4 #es-p-empf { margin-top: 4px; }
+@media (max-width: 620px) { .es-b-card-kopf { padding: 18px; gap: 12px; } .es-b-card-kopf .es-b-ico { width: 44px; height: 44px; border-radius: 12px; } .es-b-card .es-bf.calc { padding: 18px; } .es-b-card .es-b-go { width: 100%; justify-content: center; } .es-b-sum-l { margin-left: 0; } }
+
+/* Erklärtext unter dem Kündigungscheck: ab Schritt 2 zugeklappt */
+.es-hg-tog { display: none; }
+.es-hg-zu .es-hg-tog, .es-hg-auf .es-hg-tog { display: flex; width: 100%; justify-content: space-between; align-items: center; gap: 12px; margin: 6px 0 18px; padding: 14px 18px;
+  border: 1.5px solid var(--line); border-radius: 16px; background: var(--paper); color: var(--ink); font: 800 1rem var(--font-body); text-align: left; cursor: pointer; }
+.es-hg-tog:hover { border-color: var(--catc, var(--accent)); }
+.es-hg-tog i::after { content: "+"; font-style: normal; font-size: 1.4rem; line-height: 1; color: var(--catc, var(--accent)); }
+.es-hg-auf .es-hg-tog i::after { content: "–"; }
+.es-hg-zu #es-info-body { display: none; }
+
+/* Dankesseite: Kaffee-Box */
+.es-kafi-box { display: flex; gap: 16px; align-items: flex-start; margin: 22px 0 8px; padding: 22px; border-radius: var(--radius); background: var(--paper); border: 2px solid var(--sun, #ffd24a); box-shadow: var(--shadow); }
+.es-kafi-box .es-kafi-ico { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 16px; background: var(--sun, #ffd24a); color: #1b1630; }
+.es-kafi-box .es-kafi-ico svg { width: 34px; height: 34px; }
+.es-kafi-box .es-cta-h { margin: 2px 0 6px; font-family: var(--font-display); font-size: 1.3rem; font-weight: 800; color: var(--ink); }
+.es-kafi-box p { margin: 0 0 12px; }
+.es-danke-stat { background: var(--paper); color: var(--ink); border: 1.5px solid var(--line); box-shadow: none; }
+.es-danke-stat p { color: var(--muted); }
+.es-danke-stat .es-cta-h { color: var(--ink); }
+.es-danke-stat .btn { background: var(--ink); color: var(--paper); }
+
+/* Kündigungscheck in fünf Schritten: kompaktes Ergebnis, nummerierte Empfehlungen */
+.es-warum { margin: 12px 0 2px; }
+.es-warum summary { cursor: pointer; font-weight: 700; font-size: .92rem; color: var(--catc, var(--accent-ink)); list-style: none; display: inline-flex; align-items: center; gap: 6px; }
+.es-warum summary::-webkit-details-marker { display: none; }
+.es-warum summary::after { content: "+"; font-weight: 800; }
+.es-warum[open] summary::after { content: "–"; }
+.es-warum .es-why { margin-top: 8px; }
+.es-kz-tot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; margin: 0; font-size: .95rem; }
+.es-kz-tot > b { font-family: var(--font-display); font-size: 1.05rem; }
+.es-kz-d { margin-top: 8px; }
+.es-kz-d summary { cursor: pointer; font-weight: 600; font-size: .88rem; color: var(--catc, var(--accent-ink)); }
+.es-kz-d ol { margin-top: 10px; }
+.es-empf-num { margin: 4px 0 8px; padding: 0; border: 0; background: none; }
+:root[data-theme="dark"] .es-empf-num { background: none; }
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .es-empf-num { background: none; } }
+.es-schritte { list-style: none; counter-reset: es-e; margin: 0 0 10px; padding: 0; display: grid; gap: 10px; }
+.es-schritte li { counter-increment: es-e; position: relative; padding: 14px 16px 14px 60px; border-radius: 16px; background: var(--paper); border: 1.5px solid var(--line); }
+.es-schritte li::before { content: counter(es-e); position: absolute; left: 16px; top: 14px; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
+  font: 800 .95rem var(--font-display); color: #fff; background: var(--catc, var(--accent)); }
+.es-schritte b { display: block; font-size: 1rem; line-height: 1.35; color: var(--ink); }
+.es-schritte p { margin: 4px 0 0; font-size: .95rem; line-height: 1.55; color: var(--muted); }
+.es-st-empf .es-b-sum { margin-bottom: 14px; }
+.es-st-empf .es-vg { margin-top: 18px; }
+.es-vg-kpis2 { grid-template-columns: repeat(2, 1fr); }
+.es-vg-so { margin: 8px 0 4px; }
+@media (max-width: 620px) { .es-schritte li { padding: 12px 14px 12px 52px; } .es-schritte li::before { left: 12px; top: 12px; width: 28px; height: 28px; } .es-vg-kpis2 { grid-template-columns: 1fr; } }
+.es-kafi-b:hover, .es-kafi-box .btn:hover { background: var(--sun, #ffd24a); color: #1b1630; }
+:root[data-theme="dark"] .es-vg-kpis div:first-child { background: #1d3a2f; }
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .es-vg-kpis div:first-child { background: #1d3a2f; } }
