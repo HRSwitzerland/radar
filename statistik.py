@@ -566,6 +566,14 @@ def ausgang_stats():
         A = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "urteilsstatistik", "ausgang.json"), encoding="utf-8"))["urteile"]
     except Exception:
         return {}
+    # Art. 336a: unsichere Fälle von Hand am Urteilstext geprüft (ausgang_pruefung.json), Parallelfälle einfach gezählt
+    try:
+        P = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "urteilsstatistik", "ausgang_pruefung.json"), encoding="utf-8"))
+        kor, weg = P["korrekturen"], {r for c in P["parallel"] for r in c[1:]}
+        A = [dict(x, ausgang=kor.get(x["ref"], x["ausgang"])) if x["art"] == "336a" else x for x in A]
+        A = [x for x in A if not (x["art"] == "336a" and (x["ausgang"] == "x" or x["ref"] in weg))]
+    except Exception:
+        pass
     out = {}
     for art in ("336a", "337c"):
         ja = sum(gw(x["date"]) for x in A if x["art"] == art and x["ausgang"] == "ja")
@@ -676,7 +684,7 @@ function kz337(lo,med,hi,dj,lohn,fak13,fr,eig,pz){var m=lohn?lohn*fak13:0;
  return '<div class="es-kz"><p class="es-kz-h">'+L.kzh+'</p><ol>'+
   '<li><span><b>'+L.kz1+'</b> '+L.kz1b+' '+(pz?L.kz1z:(eig?L.kz1e.replace('{0}',fm(fr)):(dj===null?L.kz1n:(dj<1?L.kz1p:(dj<9?L.kz1m:L.kz1x)))))+' '+L.kz1c+'</span><b class="es-kz-v">'+(pz?L.kz7:fm(fr)+' '+mlw(fr))+cf(fr)+'</b></li>'+
   '<li><span><b>'+L.kz2+'</b> '+L.kz2b+'</span><b class="es-kz-v">'+rg(lo,hi)+' '+mlw(hi)+(m?' <span class="es-kz-chf">≈ '+chf(lo*m)+(lo!==hi?' – '+chf(hi*m):'')+'</span>':'')+'</b></li>'+
-  '<li class="es-kz-sum"><span><b>'+L.kz3+'</b> '+L.kz3b+'</span><b class="es-kz-v">'+rg(fr+lo,fr+hi)+' '+mlw(fr+hi)+(m?' <span class="es-kz-chf">≈ '+chf((fr+lo)*m)+' – '+chf((fr+hi)*m)+'</span>':'')+'</b></li>'+
+  '<li class="es-kz-sum"><span><b>'+L.kz3+'</b> '+L.kz3b+'</span><b class="es-kz-v">'+(pz?L.kz7+' + '+rg(lo,hi)+' '+mlw(hi):rg(fr+lo,fr+hi)+' '+mlw(fr+hi))+(m?' <span class="es-kz-chf">≈ '+chf((fr+lo)*m)+' – '+chf((fr+hi)*m)+'</span>':'')+'</b></li>'+
   '</ol></div>';}
 function wq(arr,p){var s=arr.slice().sort(function(a,b){return a.v-b.v;});var tot=0;s.forEach(function(x){tot+=x.w;});var acc=0;for(var i=0;i<s.length;i++){acc+=s[i].w;if(acc>=tot*p)return s[i].v;}return s.length?s[s.length-1].v:null;}
 var EN=(document.documentElement.lang||'').slice(0,2)==='en';function fm(x){var t=(Math.round(x*2)/2).toString();return EN?t:t.replace('.',',');}
@@ -1139,7 +1147,7 @@ def build_rechner(B_, R, K):
     if aus and tref:
         a6, a7, t6, t7 = aus.get("336a", {}), aus.get("337c", {}), tref.get("336a", {}), tref.get("337c", {})
         genau_html = f"""<h2 id="genauigkeit">Wie oft gibt es nichts, und wie genau ist der Schätzer?</h2>
-<p><b>Oft gibt es gar nichts:</b> In rund {a6.get("nichts", 0)} Prozent der ausgewerteten Urteile zur missbräuchlichen Kündigung erhielt die gekündigte Person keine Entschädigung, weil das Gericht die Kündigung nicht als missbräuchlich beurteilte. Bei der fristlosen Kündigung war es rund {a7.get("nichts", 0)} Prozent: Dort hielt das Gericht die fristlose Kündigung für gerechtfertigt. Grundlage sind {a6.get("n", 0)} beziehungsweise {a7.get("n", 0)} Urteile des Bundesgerichts und kantonaler Gerichte. Der Ausgang wurde bei der missbräuchlichen Kündigung automatisch aus dem Urteilstext und dem Verfahrensausgang bestimmt und an Stichproben geprüft, bei der fristlosen Kündigung für jedes Urteil von Hand am Urteilstext. Weil vor allem strittige Fälle vor Gericht landen und veröffentlicht werden, ist das ein Richtwert, keine Wahrscheinlichkeit für den Einzelfall.</p>
+<p><b>Oft gibt es gar nichts:</b> In rund {a6.get("nichts", 0)} Prozent der ausgewerteten Urteile zur missbräuchlichen Kündigung erhielt die gekündigte Person keine Entschädigung, weil das Gericht die Kündigung nicht als missbräuchlich beurteilte. Bei der fristlosen Kündigung war es rund {a7.get("nichts", 0)} Prozent: Dort hielt das Gericht die fristlose Kündigung für gerechtfertigt. Grundlage sind {a6.get("n", 0)} beziehungsweise {a7.get("n", 0)} Urteile des Bundesgerichts und kantonaler Gerichte. Der Ausgang wurde bei der missbräuchlichen Kündigung automatisch aus dem Urteilstext und dem Verfahrensausgang bestimmt, alle unsicheren Fälle von Hand am Urteilstext geprüft und gleichlautende Parallelfälle nur einmal gezählt; bei der fristlosen Kündigung wurde jedes Urteil von Hand geprüft. Weil vor allem strittige Fälle vor Gericht landen und veröffentlicht werden, ist das ein Richtwert, keine Wahrscheinlichkeit für den Einzelfall.</p>
 <p><b>Treffsicherheit:</b> Für jedes der {t6.get("n", 0) + t7.get("n", 0)} Urteile mit bezifferter Entschädigung hat der Schätzer das Ergebnis berechnet, ohne dieses Urteil zu kennen. Bei der missbräuchlichen Kündigung lag der tatsächliche Betrag in {t6.get("spanne", 0)} Prozent der Fälle in der angezeigten Spanne, bei der fristlosen in {t7.get("spanne", 0)} Prozent. Der wahrscheinlichste Wert lag im Mittel {str(t6.get("abw", 0)).replace(".", ",")} beziehungsweise {str(t7.get("abw", 0)).replace(".", ",")} Monatslöhne daneben. Dienstjahre, Alter und Umstände verbessern die Schätzung nur wenig: Gerichte entscheiden stark nach den Umständen des Einzelfalls. Der Schätzer zeigt deshalb den üblichen Rahmen, nicht den Betrag im konkreten Fall.</p>"""
     n = len(data)
     n336 = sum(1 for d in data if d["a"] == "336a")
