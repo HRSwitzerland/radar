@@ -86,21 +86,18 @@
     return st;
   }
   // Prozesskosten nach Streitwert (6 Monatslöhne Entschädigung plus allenfalls Lohn für die Kündigungsfrist):
-  // eigene Anwaltskosten rund 18 %, Parteientschädigung rund 12 %, Gerichtskosten ab CHF 30’000 rund 6 % (Art. 114 ZPO), jeweils mit Unter- und Obergrenze
-  function kostenDef(sw) {
-    var r5 = function (x) { return Math.round(x / 500) * 500; }, lim = function (x, a, b) { return Math.min(b, Math.max(a, x)); };
-    return { anwalt: lim(r5(0.18 * sw), 4000, 15000), partei: lim(r5(0.12 * sw), 2000, 10000), gk: sw > 30000 ? lim(r5(0.06 * sw), 2000, 8000) : 0 };
-  }
+  // Anwalts- und Gerichtskosten sind standardmässig nicht eingerechnet (stark abhängig von Kanton, Aufwand und Instanz;
+  // Schlichtung ohne Parteientschädigung, bis CHF 30’000 Streitwert keine Gerichtskosten, Art. 113 f. ZPO). Eigene Annahmen lassen sich ergänzen.
+  var KOSTEN_HINWEIS = 'Ohne Anwalts- und Gerichtskosten gerechnet. Im Schlichtungsverfahren gibt es keine Parteientschädigung (Art. 113 ZPO), und bis CHF 30’000 Streitwert fallen keine Gerichtskosten an (Art. 113 und 114 ZPO). Eigene Anwaltskosten und eine allfällige Parteientschädigung vor Gericht hängen von Kanton, Aufwand und Instanz ab; du kannst sie unter «Annahmen» ergänzen.';
   function vgCalc(S, inp) {
     if (!S || S.art === 'gt' || !S.lohn || S.null0) return null;
     var mlohn = S.lohn * (S.fak13 || 1);
     var frist = S.art === '337c' ? (inp.frist === null || inp.frist === undefined ? fristS(S) : inp.frist) : 0;
     var rest = frist * mlohn;
     var sw = 6 * mlohn + rest;
-    var kd = kostenDef(sw);
-    var gk = inp.gk === null ? kd.gk : inp.gk;
-    var anwalt = inp.anwalt === null ? kd.anwalt : inp.anwalt;
-    var partei = inp.partei === null ? kd.partei : inp.partei;
+    var gk = inp.gk === null ? 0 : inp.gk;
+    var anwalt = inp.anwalt === null ? 0 : inp.anwalt;
+    var partei = inp.partei === null ? 0 : inp.partei;
     var ch = chanceP(S);
     var komp = { lo: S.lo * mlohn, med: S.med * mlohn, hi: S.hi * mlohn };
     var verl = {}, erw = {};
@@ -108,7 +105,7 @@
     var oben = erw.med;
     var unten = ch.p * (komp.lo + rest);
     var res = { mlohn: mlohn, frist: frist, rest: rest, sw: sw, gk: gk, anwalt: anwalt, partei: partei, p: ch.p, nichts: ch.nichts, quelle: ch.quelle,
-      komp: komp, verl: verl, erw: erw, oben: oben, unten: Math.min(unten, oben), angebot: inp.angebot };
+      komp: komp, verl: verl, erw: erw, oben: oben, unten: Math.min(unten, oben), angebot: inp.angebot, kosten: gk + partei + anwalt };
     if (inp.angebot !== null && inp.angebot > 0) {
       res.urteil = inp.angebot <= oben
         ? T('Der Betrag von {0} liegt unter den erwarteten Kosten eines Prozesses von rund {1}. Ein Vergleich in dieser Höhe ist für die Arbeitgeberin im Mittel wirtschaftlich günstiger als ein Prozess.', chf(inp.angebot), chf5(oben))
@@ -164,15 +161,12 @@
     } else if (!S.lohn) {
       box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + T('Gib in Schritt 1 den <b>Monatslohn</b> ein. Dann rechnet der Schätzer aus, bis zu welchem Betrag ein Vergleich wirtschaftlich günstiger ist als ein Prozess.') + '</p>';
     } else {
-      var d = vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null });
       box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3>' +
         '<p class="es-vg-note">' + T('Die Rechnung vergleicht einen Vergleich mit den erwarteten Kosten eines Prozesses.') + '</p>' +
         '<div id="es-vg-res" class="es-vg-res"></div>' +
         '<details class="es-vg-ann"><summary>' + T('Annahmen anpassen und Angebot prüfen') + '</summary>' +
         '<div class="calc-grid es-vg-grid">' +
-        '<div class="field"><label for="vg-anwalt">' + T('Eigene Anwaltskosten bis zum Urteil (CHF)') + '</label><input id="vg-anwalt" type="number" min="0" step="500" value="' + d.anwalt + '"><small>' + T('abgestuft nach Streitwert, bitte anpassen') + '</small></div>' +
-        '<div class="field"><label for="vg-partei">' + T('Parteientschädigung an die Gegenseite, falls verloren (CHF)') + '</label><input id="vg-partei" type="number" min="0" step="500" value="' + d.partei + '"><small>' + T('je nach Kanton und Aufwand') + '</small></div>' +
-        '<div class="field"><label for="vg-gk">' + T('Gerichtskosten, falls verloren (CHF)') + '</label><input id="vg-gk" type="number" min="0" step="500" value="' + d.gk + '"><small>' + T('bis CHF 30’000 Streitwert keine (Art. 114 ZPO)') + '</small></div>' +
+        kostenFelder(true) +
         '<div class="field"><label for="vg-angebot">' + T('Angebot oder Forderung prüfen (CHF)') + '</label><input id="vg-angebot" type="number" min="0" step="500" placeholder="' + T('freiwillig') + '"><small>' + T('z.B. die Forderung der Gegenseite') + '</small></div>' +
         '</div></details>';
     }
@@ -184,6 +178,13 @@
       vgShow(S);
     }
   }
+  // Eingabefelder für eigene Annahmen zu Anwalts- und Gerichtskosten (leer = nicht eingerechnet)
+  function kostenFelder(lang) {
+    var f = function (id, lab, hint) { return '<div class="field"><label for="' + id + '">' + T(lab) + '</label><input id="' + id + '" type="number" min="0" step="500" placeholder="' + T('nicht eingerechnet') + '"><small>' + T(hint) + '</small></div>'; };
+    return f('vg-anwalt', 'Eigene Anwaltskosten bis zum Urteil (CHF)', 'freiwillig, z.B. gemäss Offerte') +
+      f('vg-partei', lang ? 'Parteientschädigung an die Gegenseite, falls verloren (CHF)' : 'Parteientschädigung, falls verloren (CHF)', 'im Schlichtungsverfahren keine (Art. 113 ZPO)') +
+      f('vg-gk', 'Gerichtskosten, falls verloren (CHF)', 'bis CHF 30’000 Streitwert keine (Art. 114 ZPO)');
+  }
   function vgShow(S) {
     var d = vgCalc(S, vgInputs());
     var el = $('es-vg-res');
@@ -194,8 +195,9 @@
       '<div><span>' + T('Falls der Prozess verloren geht') + '</span><b>' + chfR(d.verl.lo, d.verl.hi) + '</b></div></div>';
     h += '<p class="es-vg-txt">' + T('Bis rund <b>{0}</b> ist ein Vergleich für die Arbeitgeberin im Mittel günstiger als ein Prozess.', chf5(d.oben)) + ' ' +
       (d.p < 1 ? T('Eingerechnet ist das geschätzte Verlustrisiko von rund {0} % nach der rechtlichen Einstufung deines Falls.', Math.round(d.p * 100)) + ' ' : '') +
-      T('Die eigenen Anwaltskosten fallen bei einem Prozess in jedem Fall an. Ein Einstieg in die Verhandlung im unteren Bereich, um {0}, ist realistisch.', chf5(d.unten)) + '</p>';
+      (d.anwalt ? T('Die eigenen Anwaltskosten fallen bei einem Prozess in jedem Fall an. Ein Einstieg in die Verhandlung im unteren Bereich, um {0}, ist realistisch.', chf5(d.unten)) : T('Ein Einstieg in die Verhandlung im unteren Bereich, um {0}, ist realistisch.', chf5(d.unten))) + '</p>';
     if (d.urteil) h += '<p class="es-vg-urteil">' + esc(d.urteil) + '</p>';
+    h += '<p class="es-vg-note">' + (d.kosten ? T('Eingerechnet sind deine Annahmen zu Anwalts- und Gerichtskosten.') : T(KOSTEN_HINWEIS) + ' ' + T('Mit eigenen Anwaltskosten lohnt sich ein Vergleich auch noch bei einem entsprechend höheren Betrag.')) + '</p>';
     h += '<p class="es-vg-note">' + T('Nicht eingerechnet: Zeitaufwand, Verfahrensdauer und Reputation. Lohn für die Kündigungsfrist unterliegt den Sozialversicherungsbeiträgen, eine gerichtlich festgesetzte Entschädigung nach Art. 336a oder 337c Abs. 3 OR nicht. Bei einem Vergleich gilt das nur, wenn die Entschädigung klar ausgewiesen ist.') + '</p>';
     el.innerHTML = h;
   }
@@ -213,9 +215,7 @@
     } else {
       h += '<div id="es-vg-res"></div>';
       if (S.lohn && !S.null0 && !sperrK) h += '<details class="es-vg-ann"><summary>' + T('Annahmen zu den Kosten anpassen') + '</summary><div class="calc-grid es-vg-grid">' +
-        '<div class="field"><label for="vg-anwalt">' + T('Eigene Anwaltskosten bis zum Urteil (CHF)') + '</label><input id="vg-anwalt" type="number" min="0" step="500" value="' + (vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) || { anwalt: 8000, partei: 5000, gk: 0 }).anwalt + '"><small>' + T('abgestuft nach Streitwert, bitte anpassen') + '</small></div>' +
-        '<div class="field"><label for="vg-partei">' + T('Parteientschädigung, falls verloren (CHF)') + '</label><input id="vg-partei" type="number" min="0" step="500" value="' + (vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) || { anwalt: 8000, partei: 5000, gk: 0 }).partei + '"></div>' +
-        '<div class="field"><label for="vg-gk">' + T('Gerichtskosten, falls verloren (CHF)') + '</label><input id="vg-gk" type="number" min="0" step="500" value="' + (vgCalc(S, { frist: null, anwalt: null, partei: null, gk: null, angebot: null }) || { gk: 0 }).gk + '"></div></div></details>';
+        kostenFelder(false) + '</div></details>';
     }
     box.innerHTML = h;
     setzeBox(box);
@@ -230,12 +230,13 @@
     var V = S.lohn ? vgCalc(S, vgInputs()) : null, A = ampel(S, V, true);
     var h = '';
     if (S.null0) { el.innerHTML = h + '<p class="es-vg-txt">' + ((S.fac || []).indexOf('persoenlichkeit') >= 0 ? T('Aus der Kündigung selbst ist nach deinen Angaben keine Entschädigung zu erwarten. Wegen der möglichen Persönlichkeitsverletzung bleibt aber das Risiko einer Genugtuung.') : T('Nach deinen Angaben ist kein Kostenrisiko aus einer missbräuchlichen Kündigung zu erwarten. Bleib bei der sauberen Dokumentation, damit das so bleibt.')) + '</p>'; chip(A); return; }
-    if (V) h += '<div class="es-vg-kpis"><div><span>' + T('Falls angefochten und verloren: Kosten total') + '</span><b>' + chfR(V.verl.lo, V.verl.hi) + '</b></div>' +
+    if (V) h += '<div class="es-vg-kpis"><div><span>' + (V.kosten ? T('Falls angefochten und verloren: Kosten total') : T('Falls angefochten und verloren: Kosten ohne Anwalt und Gericht')) + '</span><b>' + chfR(V.verl.lo, V.verl.hi) + '</b></div>' +
       '<div><span>' + T('Geschätztes Verlustrisiko') + '</span><b>' + T('rund {0} %', Math.round(V.p * 100)) + '</b></div></div>';
     else h += '<p class="es-vg-note">' + T('Mit dem Monatslohn aus Schritt 1 siehst du das Kostenrisiko auch in Franken.') + '</p>';
     if ((S.fac || []).indexOf('schwanger') >= 0 && S.art !== '337c' && !S.pz) { el.innerHTML = '<p class="es-vg-urteil">' + T('<b>Kein Prozessrisiko, sondern ein Lohnrisiko:</b> Eine nichtige Kündigung muss nicht angefochten werden. Sie beendet das Arbeitsverhältnis nicht, der Lohn ist weiter geschuldet, bis gültig gekündigt wird.') + '</p>'; chip(A); return; }
     if ((S.fac || []).indexOf('schwanger') >= 0 && !S.pz) h += '<p class="es-vg-urteil">' + T('<b>Achtung Sperrfrist:</b> Während der Schwangerschaft und 16 Wochen nach der Geburt ist eine Kündigung durch die Arbeitgeberin nichtig (Art. 336c OR).') + '</p>';
     chip(A);
+    if (V) h += '<p class="es-vg-note">' + (V.kosten ? T('Eingerechnet sind deine Annahmen zu Anwalts- und Gerichtskosten.') : T(KOSTEN_HINWEIS)) + '</p>';
     h += '<p class="es-vg-note">' + T('Die Einstufung beruht auf einer rechtlichen Beurteilung deiner Angaben, etwa Grund, Belege, Zeitpunkt, Alter und Dienstjahre, nicht auf der Quote in veröffentlichten Urteilen: Vor Gericht kommen vor allem Grenzfälle. Sie ist eine Orientierung und ersetzt keine Beratung im Einzelfall.') + '</p>';
     el.innerHTML = h;
   }
@@ -526,7 +527,7 @@
       var bK = [[{ text: T('So setzen sich die Kosten zusammen, falls die fristlose Kündigung nicht hält'), style: 'small', bold: true, colSpan: 3 }, '', ''],
         [{ text: [{ text: T('Lohn bis zum Ende der ordentlichen Kündigungsfrist'), bold: true }, ' ' + T('(Art. 337c Abs. 1 OR), abzüglich dessen, was die Person in dieser Zeit anderswo verdient')], style: 'small' }, { text: S.pz ? T('7 Tage') : rgK(frK, frK), style: 'small', bold: true }, { text: cfK(frK, frK), style: 'small' }],
         [{ text: [{ text: T('Zusätzlich eine Entschädigung'), bold: true }, ' ' + T('(Art. 337c Abs. 3 OR), höchstens 6 Monatslöhne')], style: 'small' }, { text: rgK(S.lo, S.hi), style: 'small', bold: true }, { text: cfK(S.lo, S.hi), style: 'small' }]];
-      if (V) bK.push([{ text: [{ text: T('Anwalts- und Gerichtskosten'), bold: true }, ' ' + T('(Annahmen)')], style: 'small' }, { text: '', style: 'small' }, { text: chf(V.anwalt + V.partei + V.gk), style: 'small' }]);
+      if (V) bK.push([{ text: [{ text: T('Anwalts- und Gerichtskosten'), bold: true }, ' ' + (V.kosten ? T('(Annahmen)') : T('(nicht eingerechnet)'))], style: 'small' }, { text: '', style: 'small' }, { text: V.kosten ? chf(V.kosten) : '–', style: 'small' }]);
       bK.push([{ text: T('Zusammen'), style: 'small', bold: true }, { text: S.pz ? T('7 Tage') + ' + ' + rgK(S.lo, S.hi) : rgK(frK + S.lo, frK + S.hi), style: 'small', bold: true }, { text: V ? chf(V.verl.lo) + ' – ' + chf(V.verl.hi) : '', style: 'small', bold: true }]);
       c.push({ margin: [0, 8, 0, 0], table: { widths: ['*', 92, 110], body: bK }, layout: LAY });
     }
@@ -536,7 +537,7 @@
 
     // 3. Vergleich
     if (!gt && vor && V && !(S.art !== '337c' && (S.fac || []).indexOf('schwanger') >= 0)) {
-      c.push({ text: (S.art === '337c' ? T('Falls die Kündigung angefochten wird und das Gericht der Person recht gibt, kostet das die Arbeitgeberin insgesamt rund {0}, inklusive Lohn für die Kündigungsfrist, Anwalts- und Gerichtskosten (Annahmen: eigene Anwaltskosten {1}, Parteientschädigung {2}, Gerichtskosten {3}).', chfR(V.verl.lo, V.verl.hi), chf(V.anwalt), chf(V.partei), V.gk ? chf(V.gk) : T('keine')) : T('Falls die Kündigung angefochten wird und das Gericht der Person recht gibt, kostet das die Arbeitgeberin insgesamt rund {0}, inklusive Anwalts- und Gerichtskosten (Annahmen: eigene Anwaltskosten {1}, Parteientschädigung {2}, Gerichtskosten {3}).', chfR(V.verl.lo, V.verl.hi), chf(V.anwalt), chf(V.partei), V.gk ? chf(V.gk) : T('keine'))), style: 'body', margin: [0, 6, 0, 0] });
+      c.push({ text: !V.kosten ? (S.art === '337c' ? T('Falls die Kündigung angefochten wird und das Gericht der Person recht gibt, kostet das die Arbeitgeberin rund {0} für den Lohn bis zum Ende der Kündigungsfrist und die Entschädigung, ohne Anwalts- und Gerichtskosten.', chfR(V.verl.lo, V.verl.hi)) : T('Falls die Kündigung angefochten wird und das Gericht der Person recht gibt, kostet das die Arbeitgeberin rund {0} für die Entschädigung, ohne Anwalts- und Gerichtskosten.', chfR(V.verl.lo, V.verl.hi))) + ' ' + T('Im Schlichtungsverfahren gibt es keine Parteientschädigung, und bis CHF 30’000 Streitwert fallen keine Gerichtskosten an (Art. 113 und 114 ZPO).') : (S.art === '337c' ? T('Falls die Kündigung angefochten wird und das Gericht der Person recht gibt, kostet das die Arbeitgeberin insgesamt rund {0}, inklusive Lohn für die Kündigungsfrist, Anwalts- und Gerichtskosten (Annahmen: eigene Anwaltskosten {1}, Parteientschädigung {2}, Gerichtskosten {3}).', chfR(V.verl.lo, V.verl.hi), chf(V.anwalt), chf(V.partei), V.gk ? chf(V.gk) : T('keine')) : T('Falls die Kündigung angefochten wird und das Gericht der Person recht gibt, kostet das die Arbeitgeberin insgesamt rund {0}, inklusive Anwalts- und Gerichtskosten (Annahmen: eigene Anwaltskosten {1}, Parteientschädigung {2}, Gerichtskosten {3}).', chfR(V.verl.lo, V.verl.hi), chf(V.anwalt), chf(V.partei), V.gk ? chf(V.gk) : T('keine'))), style: 'body', margin: [0, 6, 0, 0] });
     }
     if (!gt && !vor && !S.null0) {
       c.push(sec(T('Vergleich oder Prozess?')));
@@ -546,12 +547,14 @@
         c.push(row3(
           kpi(T('Wirtschaftlich sinnvoller Vergleich'), chfR(V.unten, V.oben), T('Einstieg im unteren Bereich'), C.mint),
           kpi(T('Erwartete Kosten eines Prozesses'), chf5(V.oben), T('gewichtet mit dem geschätzten Verlustrisiko')),
-          kpi(T('Falls der Prozess verloren geht'), chfR(V.verl.lo, V.verl.hi), T('inkl. Anwalts- und Gerichtskosten'), C.sun)));
+          kpi(T('Falls der Prozess verloren geht'), chfR(V.verl.lo, V.verl.hi), V.kosten ? T('inkl. deiner Annahmen zu Anwalts- und Gerichtskosten') : T('exkl. Anwalts- und Gerichtskosten'), C.sun)));
         var ann = [];
         if (S.art === '337c') ann.push(S.pz ? T('Lohn für 7 Tage Kündigungsfrist {0}', chf(V.rest)) : V.frist === 1 ? T('Lohn für 1 Monat Kündigungsfrist {0}', chf(V.rest)) : T('Lohn für {0} Monate Kündigungsfrist {1}', fm(V.frist), chf(V.rest)));
-        ann.push(T('Gerichtskosten {0}', V.gk ? chf(V.gk) : T('keine (bis CHF 30’000)')));
-        ann.push(T('Parteientschädigung {0}', chf(V.partei)));
-        ann.push(T('eigene Anwaltskosten {0}', chf(V.anwalt)));
+        if (V.kosten) {
+          ann.push(T('Gerichtskosten {0}', V.gk ? chf(V.gk) : T('keine (bis CHF 30’000)')));
+          ann.push(T('Parteientschädigung {0}', chf(V.partei)));
+          ann.push(T('eigene Anwaltskosten {0}', chf(V.anwalt)));
+        } else ann.push(T('Anwalts- und Gerichtskosten nicht eingerechnet (Schlichtung ohne Parteientschädigung, bis CHF 30’000 Streitwert keine Gerichtskosten)'));
         if (V.p < 1) ann.push(T('geschätztes Verlustrisiko rund {0} %', Math.round(V.p * 100)));
         c.push({ text: T('Ein Vergleich bis rund {0} ist für die Arbeitgeberin im Mittel günstiger als ein Prozess.', chf5(V.oben)) + ' ' + (V.urteil ? V.urteil : ''), style: 'body', margin: [0, 6, 0, 2] });
         c.push({ text: T('Annahmen:') + ' ' + ann.join('; ') + '. ' + T('Lohn ist sozialversicherungspflichtig, eine gerichtlich festgesetzte Entschädigung nach Art. 336a bzw. 337c Abs. 3 OR nicht.'), style: 'small', color: C.muted });

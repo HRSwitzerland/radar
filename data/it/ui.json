@@ -2334,7 +2334,6 @@
   "Zusätzlich eine Entschädigung": "In più un’indennità",
   "(Art. 337c Abs. 3 OR): die Spanne oben, höchstens 6 Monatslöhne.": "(art. 337c cpv. 3 CO): la forchetta sopra, al massimo 6 salari mensili.",
   "Zusammen": "Totale",
-  "dazu Anwalts- und allenfalls Gerichtskosten, siehe unten.": "più spese legali ed eventualmente giudiziarie, vedi sotto.",
   "Achtung: Diese Kündigung wäre nichtig": "Attenzione: questa disdetta sarebbe nulla",
   "Nach der Probezeit darf während der Schwangerschaft und bis 16 Wochen nach der Geburt nicht gekündigt werden (Art. 336c Abs. 1 lit. c OR). Eine Kündigung in dieser Zeit hat keine Wirkung: Das Arbeitsverhältnis läuft weiter, samt Lohn. Kündige erst nach Ablauf der Sperrfrist, und nur aus einem Grund ohne Bezug zur Schwangerschaft.": "Dopo il periodo di prova non si può disdire durante la gravidanza e fino a 16 settimane dopo il parto (art. 336c cpv. 1 lett. c CO). Una disdetta in questo periodo non ha effetto: il rapporto di lavoro continua, salario compreso. Disdici solo dopo la fine del periodo di protezione e solo per un motivo senza legame con la gravidanza.",
   "Falls nach der Sperrfrist gekündigt wird und die Person einen Zusammenhang mit der Schwangerschaft geltend macht, Entschädigung:": "Se si disdice dopo il periodo di protezione e la persona fa valere un legame con la gravidanza, indennità:",
@@ -2558,7 +2557,8 @@
   "Alle Angaben wurden sorgfältig zusammengestellt, können aber unvollständig oder überholt sein und ersetzen keine Rechtsberatung. Massgebend sind Gesetz, Vertrag, GAV, die offiziellen Quellen und die Umstände des Einzelfalls. Die Vorlage muss vor der Verwendung an den Einzelfall angepasst werden.": "Tutte le indicazioni sono state raccolte con cura, ma possono essere incomplete o superate e non sostituiscono una consulenza legale. Fanno stato la legge, il contratto, il CCL, le fonti ufficiali e le circostanze del singolo caso. Prima dell’uso il modello va adattato al caso concreto.",
   "Alle Angaben wurden sorgfältig zusammengestellt, können aber unvollständig oder überholt sein und ersetzen keine Rechtsberatung. Massgebend sind Gesetz, Vertrag, GAV, die offiziellen Quellen und die Umstände des Einzelfalls. Mustervorlagen decken nicht jeden Fall ab; prüfe Arbeitsvertrag, Reglemente und GAV.": "Tutte le indicazioni sono state raccolte con cura, ma possono essere incomplete o superate e non sostituiscono una consulenza legale. Fanno stato la legge, il contratto, il CCL, le fonti ufficiali e le circostanze del singolo caso. I modelli non coprono ogni caso; verifica contratto di lavoro, regolamenti e CCL.",
   "Kostenlose HR-Vorlagen als Word und PDF: Kündigung, Verwarnung, Freistellung, Arbeitsbestätigung, Aufhebungsvereinbarung, Gesprächsleitfaden (Schweiz).": "Modelli HR gratuiti in Word e PDF: disdetta, ammonimento, esonero, attestazione di lavoro, accordo di risoluzione, guida al colloquio (Svizzera).",
-  "Termine di disdetta:": "Termine di disdetta:"
+  "Termine di disdetta:": "Termine di disdetta:",
+  "ohne Anwalts- und Gerichtskosten.": "escluse spese legali e processuali."
  },
  "sub": {
   "Ereignis vom ": "Evento del ",
