@@ -165,7 +165,7 @@ def _tr_attr(m):
     if not re.search(r"[A-Za-zÄÖÜäöüé]{2}", val) and not val.startswith("z.B."):
         return m.group(0)
     import html as _h
-    return f'{name}="{_h.escape(legal_tr(_tr_text(_h.unescape(val))), quote=True)}"'
+    return f'{name}="{_h.escape(_typo(legal_tr(_tr_text(_h.unescape(val)))), quote=True)}"'
 
 
 _LD_KEYS = {"name", "description", "text", "knowsAbout", "about", "keywords", "alternateName", "headline",
@@ -185,7 +185,7 @@ def _tr_ldjson(block):
     def tr(v):
         if not isinstance(v, str) or v.startswith(("http", "/", "#")) or not re.search(r"[A-Za-zÄÖÜäöü]{2}", v):
             return v
-        return legal_tr(_tr_text(v))
+        return _typo(legal_tr(_tr_text(v)))
 
     def walk(o, key=""):
         if isinstance(o, dict):
@@ -298,6 +298,14 @@ def legal_tr(s):
 legal_fr = legal_tr  # alter Name
 
 
+_PCT = re.compile(r"(\d)[ \u00a0\u202f]%(?![A-Za-z])")
+
+
+def _typo(t):
+    """Englisch: Prozentzeichen ohne Leerschlag («30%» statt «30 %»)."""
+    return _PCT.sub(r"\1%", t) if LANG == "en" else t
+
+
 def translate_html(content):
     import html as _h
     parts = _SPLIT.split(content)
@@ -330,10 +338,11 @@ def translate_html(content):
         else:
             raw = _h.unescape(p)
             if re.search(r"[A-Za-zÄÖÜäöü]{2}", raw):
-                t = legal_tr(_tr_text(raw))
+                t = _typo(legal_tr(_tr_text(raw)))
                 out.append(_h.escape(t, quote=False) if t != raw else p)
             else:
-                out.append(p)
+                t = _typo(raw)
+                out.append(_h.escape(t, quote=False) if t != raw else p)
     return "".join(out)
 
 

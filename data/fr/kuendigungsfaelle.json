@@ -1,0 +1,965 @@
+{
+ "faelle": {
+  "fristlose-kuendigung-diebstahl": {
+   "short": "Vol et fraude aux frais",
+   "title": "Licenciement immédiat pour vol ou fraude aux frais",
+   "seo_title": "Licenciement immédiat pour vol : quand il est justifié",
+   "description": "Vol, fraude aux frais, saisie du temps manipulée : quand un licenciement immédiat tient, ce que les tribunaux ont jugé et comment procéder.",
+   "kurz": "Le vol au travail est un motif classique, mais tous les cas ne justifient pas un licenciement immédiat.",
+   "lead": "Le vol, l’abus de confiance, la fraude aux frais ou une saisie du temps manipulée détruisent la confiance et font partie des motifs classiques de licenciement immédiat. Trois questions sont décisives : les faits sont-ils prouvés, quelle est leur gravité et as-tu réagi rapidement ?",
+   "kurzgesagt": [
+    "Un vol prouvé au travail peut justifier un licenciement immédiat même sans avertissement préalable, et même pour une faible valeur.",
+    "Plus l’engagement a été long et irréprochable, plus les tribunaux examinent de près si la rupture de confiance est vraiment définitive.",
+    "Un simple soupçon ne suffit généralement pas : si le reproche ne peut pas être prouvé, le licenciement est en règle générale injustifié.",
+    "Une fois les faits connus, tu ne disposes en règle générale que de quelques jours ouvrables pour décider."
+   ],
+   "sections": [
+    {
+     "h": "Quand un vol justifie le licenciement immédiat",
+     "p": [
+      "Les infractions commises au travail, par exemple un vol au détriment de l’entreprise, de collègues ou de la clientèle, sont un juste motif classique au sens de l’art. 337 CO. Il en va de même de la fraude aux frais et d’un temps de travail saisi sciemment de manière inexacte : qui s’enrichit aux dépens de l’employeur viole gravement son devoir de fidélité.",
+      "Les tribunaux examinent néanmoins chaque cas : montant et répétition, position de la personne, durée et déroulement de l’engagement, avertissements antérieurs et manière dont l’entreprise a traité des cas semblables. Pour les personnes occupant une position de confiance, par exemple à la caisse, au dépôt ou dans l’encadrement, un petit montant suffit souvent."
+     ]
+    },
+    {
+     "h": "Preuve, audition et rapidité",
+     "p": [
+      "Tu dois prouver le juste motif. Sécurise donc immédiatement les preuves (enregistrements vidéo licites, procès-verbaux, quittances, témoignages) et entends la personne avant de décider. L’audition n’est pas une condition de forme, mais elle aide à exclure les malentendus et montre au tribunal une procédure équitable.",
+      "Dès que tu connais le motif, tu dois décider rapidement. Le Tribunal fédéral accorde en règle générale un délai de réflexion de deux à trois jours ouvrables. Si des clarifications sont nécessaires, elles doivent commencer immédiatement et être menées rapidement. Qui attend montre que la collaboration restait supportable et perd le droit de licencier avec effet immédiat."
+     ]
+    },
+    {
+     "h": "Ce qui se passe si le licenciement ne tient pas",
+     "p": [
+      "Un licenciement immédiat injustifié met tout de même fin aux rapports de travail sur-le-champ. Tu dois cependant le salaire jusqu’à la fin du délai de congé ordinaire, sous déduction de ce que la personne a épargné ou gagné ailleurs (art. 337c al. 1 et 2 CO), ainsi qu’une indemnité pouvant aller jusqu’à six mois de salaire (art. 337c al. 3 CO).",
+      "Si tu n’es pas sûr que les faits suffisent pour un licenciement immédiat, un licenciement ordinaire avec libération immédiate de l’obligation de travailler est souvent la solution la moins chère : il coûte le salaire pendant le délai de congé, mais pas de risque de procès lié au juste motif."
+     ]
+    }
+   ],
+   "varianten": [
+    "Montant important ou répété, faits prouvés, réaction immédiate",
+    "Unique et de faible valeur, prouvé, pas de position de confiance",
+    "Unique et de faible valeur, mais position de cadre ou de confiance",
+    "Faible valeur, mais déjà averti pour les mêmes faits",
+    "Simple soupçon, les faits ne sont pas prouvés",
+    "Prouvé, mais licenciement plus d’une semaine plus tard"
+   ],
+   "beispiele": [
+    "Une caissière (engagée depuis 2004) est surprise lors du contrôle du personnel avec des crackers et de la charcuterie non payés dans son sac à main. Le licenciement immédiat était justifié même sans avertissement préalable.",
+    "Un collaborateur d’un restaurant d’entreprise, engagé depuis onze ans et déjà averti pour d’autres manquements, cache dans son sac une bouteille de vin prise au dépôt. Le Tribunal fédéral a jugé le licenciement immédiat justifié.",
+    "Chez un sous-traitant horloger, des sachets de copeaux d’or disparaissent ; une vidéo montre un collaborateur au tiroir du dépôt. Le vol n’a pas pu être prouvé : le licenciement immédiat était injustifié et, en plus du salaire, une indemnité de CHF 10'000 était due."
+   ],
+   "checkliste": [
+    {
+     "t": "Documenter immédiatement les faits",
+     "d": "Quoi, quand, qui, quelle valeur ; sécuriser pièces et témoins."
+    },
+    {
+     "t": "Entendre la personne",
+     "d": "Formuler concrètement le reproche, consigner sa prise de position."
+    },
+    {
+     "t": "Décider dans les deux à trois jours ouvrables",
+     "d": "Si des clarifications sont nécessaires, les commencer tout de suite et consigner la chronologie."
+    },
+    {
+     "t": "Notifier le licenciement par écrit et motivé",
+     "d": "La motivation doit de toute façon être fournie par écrit sur demande (art. 337 al. 1 CO)."
+    },
+    {
+     "t": "En cas de doute, licencier de manière ordinaire et libérer",
+     "d": "Surtout en cas de faible valeur, de long engagement irréprochable ou de preuves incertaines."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Un petit vol justifie-t-il déjà le licenciement immédiat ?",
+     "a": "C’est possible. Le Tribunal fédéral a confirmé le licenciement immédiat d’une caissière qui n’avait pas payé des denrées de faible valeur. Sont décisifs la position de la personne, les circonstances et la question de savoir si la confiance est définitivement détruite. Après un long engagement irréprochable et pour une bagatelle unique, le risque est plus élevé."
+    },
+    {
+     "q": "Dois-je donner un avertissement avant un licenciement immédiat pour vol ?",
+     "a": "Non, si les faits sont graves. Un avertissement est nécessaire pour les manquements moins graves ; ce n’est que s’ils se répètent malgré l’avertissement que le licenciement immédiat est justifié."
+    },
+    {
+     "q": "Puis-je licencier avec effet immédiat pendant que l’enquête pénale est en cours ?",
+     "a": "Tu ne dois pas attendre la procédure pénale, mais tu supportes le risque de la preuve dans le procès civil. Si tu licencies sans pouvoir prouver les faits, le licenciement est en règle générale jugé injustifié. Attendre le jugement pénal est en revanche presque toujours trop tard pour un licenciement immédiat."
+    }
+   ]
+  },
+  "fristlose-kuendigung-konkurrenz": {
+   "short": "Concurrence et débauchage",
+   "title": "Licenciement immédiat pour concurrence ou débauchage",
+   "seo_title": "Licenciement immédiat pour concurrence ou débauchage",
+   "description": "Concurrence, débauchage de clients ou de personnel, violation du secret : quand le devoir de fidélité est violé et qu’un licenciement immédiat tient.",
+   "kurz": "Qui fait activement concurrence à son employeur ou débauche viole son devoir de fidélité. Se préparer seulement ne suffit généralement pas.",
+   "lead": "Pendant les rapports de travail, le devoir de fidélité s’applique : qui fait activement concurrence à son employeur, débauche des clients ou du personnel ou transmet des secrets d’affaires fournit un juste motif de licenciement immédiat. La simple préparation d’une future activité indépendante ou d’un changement d’emploi est en revanche en principe permise.",
+   "kurzgesagt": [
+    "Faire activement concurrence, débaucher et trahir des secrets pendant l’engagement peuvent justifier un licenciement immédiat sans avertissement.",
+    "Préparer un changement d’emploi ou une activité indépendante est permis, tant que la personne ne nuit pas à l’employeur.",
+    "Les cadres sont soumis à un devoir de fidélité plus strict.",
+    "Les cas de concurrence exigent souvent des clarifications ; elles doivent commencer immédiatement."
+   ],
+   "sections": [
+    {
+     "h": "Ce que le devoir de fidélité interdit",
+     "p": [
+      "Selon l’art. 321a CO, la personne doit sauvegarder les intérêts légitimes de l’employeur. Pendant l’engagement, elle ne peut pas lui faire concurrence, ni débaucher des clients ou du personnel pour elle-même ou pour un concurrent, ni utiliser ou transmettre des secrets d’affaires. Cela vaut aussi pendant le délai de congé et une libération de l’obligation de travailler.",
+      "Il est permis de préparer une activité future : fonder une société, louer des locaux, postuler. La limite est franchie dès que la personne travaille déjà pendant l’engagement pour sa propre concurrence ou pour celle d’un tiers, détourne activement des clients ou emporte des documents."
+     ]
+    },
+    {
+     "h": "Cadres et position de confiance",
+     "p": [
+      "Plus la position est élevée, plus les tribunaux apprécient strictement le devoir de fidélité. Pour des directeurs, des responsables des ventes ou des personnes clés en contact avec la clientèle, un seul entretien de débauchage peut suffire. Une prohibition de concurrence contractuelle pour la période après le départ (art. 340 CO) ne change rien au devoir de fidélité pendant l’engagement, mais rend l’appréciation plus sévère."
+     ]
+    },
+    {
+     "h": "Rapidité et preuve",
+     "p": [
+      "Dès que tu connais le motif, tu dois décider rapidement. Le Tribunal fédéral accorde en règle générale un délai de réflexion de deux à trois jours ouvrables. Si des clarifications sont nécessaires, elles doivent commencer immédiatement et être menées rapidement. Qui attend montre que la collaboration restait supportable et perd le droit de licencier avec effet immédiat.",
+      "Dans les cas de concurrence, la chronologie est un point de litige fréquent, par exemple lorsque l’entreprise connaît les activités depuis longtemps et ne réagit que lorsque la personne démissionne elle-même. Un licenciement immédiat injustifié met tout de même fin aux rapports de travail sur-le-champ. Tu dois cependant le salaire jusqu’à la fin du délai de congé ordinaire, sous déduction de ce que la personne a épargné ou gagné ailleurs (art. 337c al. 1 et 2 CO), ainsi qu’une indemnité pouvant aller jusqu’à six mois de salaire (art. 337c al. 3 CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Concurrence active ou clients débauchés, prouvé",
+    "Seulement préparé, ou activité accessoire sans concurrence",
+    "Préparation par une personne cadre",
+    "Seulement des indices, débauchage non prouvé",
+    "Prouvé, mais licenciement des semaines après en avoir eu connaissance"
+   ],
+   "beispiele": [
+    "Un cadre soumis à une prohibition de concurrence prépare avant sa démission une activité concurrente et sape le modèle d’affaires de son employeur. Le licenciement immédiat était justifié.",
+    "Un groupe licencie un cadre avec effet immédiat pour des reproches de concurrence, mais seulement après un long délai de réflexion. Le Tribunal fédéral a retenu qu’une position élevée ne justifie pas non plus un délai de réflexion supplémentaire : le licenciement immédiat était injustifié.",
+    "Un collaborateur redirige à l’insu de son supérieur tous les e-mails de celui-ci vers sa propre boîte. Le licenciement immédiat était justifié ; l’arrêt souligne en outre qu’il faut agir rapidement."
+   ],
+   "checkliste": [
+    {
+     "t": "Sécuriser les activités",
+     "d": "E-mails, correspondance avec les clients, inscriptions au registre du commerce, déclarations de clients."
+    },
+    {
+     "t": "Clarifier tout de suite, ne pas observer",
+     "d": "Qui sait et attend perd le droit de licencier avec effet immédiat."
+    },
+    {
+     "t": "Entendre la personne",
+     "d": "Confronte-la aux pièces et consigne sa réponse."
+    },
+    {
+     "t": "Bloquer les accès",
+     "d": "En cas de licenciement, sécuriser immédiatement les accès aux systèmes, les données clients et les appareils."
+    },
+    {
+     "t": "Vérifier la prohibition de concurrence",
+     "d": "S’applique-t-elle après le départ, et tombe-t-elle en cas de licenciement par l’employeur (art. 340c al. 2 CO) ?"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Un collaborateur peut-il fonder sa propre société pendant le délai de congé ?",
+     "a": "La fonder et la préparer, oui. Faire concurrence, débaucher des clients ou emmener du personnel, il ne le peut pas jusqu’au dernier jour de travail, pas même pendant une libération de l’obligation de travailler."
+    },
+    {
+     "q": "Une activité accessoire est-elle un motif de licenciement immédiat ?",
+     "a": "En règle générale non, tant qu’elle ne fait pas concurrence à l’employeur et ne nuit pas à la prestation de travail. La situation peut être différente en cas d’interdiction contractuelle ou de travail pendant un arrêt maladie."
+    },
+    {
+     "q": "La prohibition de concurrence tombe-t-elle si je licencie avec effet immédiat ?",
+     "a": "En cas de licenciement immédiat justifié pour violation du devoir de fidélité, elle subsiste. Si tu licencies sans motif justifié imputable à la personne, elle tombe (art. 340c al. 2 CO)."
+    }
+   ]
+  },
+  "fristlose-kuendigung-belaestigung": {
+   "short": "Harcèlement sexuel",
+   "title": "Licenciement immédiat pour harcèlement sexuel",
+   "seo_title": "Licenciement immédiat pour harcèlement sexuel",
+   "description": "Harcèlement sexuel au travail : quand un licenciement immédiat tient, comment clarifier le reproche et ce que les tribunaux ont jugé.",
+   "kurz": "Les agressions justifient le licenciement immédiat. Sont décisives une clarification rapide et équitable ainsi que des preuves.",
+   "lead": "En tant qu’employeur, tu dois protéger le personnel contre le harcèlement sexuel. Des agressions physiques ou un harcèlement persistant justifient un licenciement immédiat même sans avertissement. Pour une seule remarque déplacée, un avertissement est en revanche généralement indiqué d’abord.",
+   "kurzgesagt": [
+    "L’employeur doit prévenir le harcèlement et donner suite aux reproches (art. 328 CO, art. 4 LEg).",
+    "Les agressions physiques et le harcèlement persistant peuvent justifier un licenciement immédiat sans avertissement.",
+    "Une seule remarque déplacée mène généralement d’abord à un avertissement.",
+    "La clarification doit commencer immédiatement, être équitable et inclure l’audition de la personne mise en cause."
+   ],
+   "sections": [
+    {
+     "h": "Devoir de protection et juste motif",
+     "p": [
+      "Le harcèlement sexuel est tout comportement importun de caractère sexuel qui porte atteinte à la dignité : agressions, avances sous pression, remarques déplacées, présentation de matériel pornographique. L’employeur doit prévenir et agir en cas de reproches ; s’il ne le fait pas, il peut devoir une indemnité à la personne concernée (art. 5 al. 3 LEg).",
+      "À l’égard de la personne qui harcèle, le licenciement immédiat est justifié si le comportement est grave : agressions physiques, menaces, harcèlement persistant malgré les refus. Dans les cas plus légers, les tribunaux exigent généralement qu’un avertissement ait été donné d’abord."
+     ]
+    },
+    {
+     "h": "La clarification est décisive",
+     "p": [
+      "Les reproches se résument souvent à parole contre parole. Clarifie donc immédiatement et de manière structurée : recueillir les déclarations de la personne concernée et des témoins, sécuriser les messages, confronter la personne mise en cause aux reproches concrets et l’entendre. Une enquête externe peut être utile ; elle doit toutefois être menée rapidement.",
+      "Une fois la clarification terminée, tu dois décider rapidement. La jurisprudence te laisse en règle générale deux à trois jours ouvrables pour décider. Un licenciement immédiat injustifié met tout de même fin aux rapports de travail sur-le-champ. Tu dois cependant le salaire jusqu’à la fin du délai de congé ordinaire, sous déduction de ce que la personne a épargné ou gagné ailleurs (art. 337c al. 1 et 2 CO), ainsi qu’une indemnité pouvant aller jusqu’à six mois de salaire (art. 337c al. 3 CO)."
+     ]
+    },
+    {
+     "h": "Peu d’arrêts, une ligne claire",
+     "p": [
+      "Peu d’arrêts sur des licenciements immédiats pour harcèlement sexuel sont publiés. Ce sont surtout les cas litigieux qui arrivent devant les tribunaux, par exemple lorsque c’est parole contre parole. Une clarification rigoureuse et des preuves sont d’autant plus importantes ; les tribunaux ont confirmé les agressions prouvées comme juste motif."
+     ]
+    }
+   ],
+   "varianten": [
+    "Agression physique ou harcèlement persistant, prouvé",
+    "Une seule remarque déplacée, pas d’avertissement",
+    "Remarques déplacées répétées malgré un avertissement",
+    "Parole contre parole, reproche non prouvé"
+   ],
+   "beispiele": [
+    "Le Tribunal fédéral a confirmé le licenciement immédiat d’un travailleur pour harcèlement sexuel au travail.",
+    "Des reproches de harcèlement sexuel sont formulés contre un vice-président d’un groupe informatique ; après une enquête interne suit le licenciement immédiat. Les tribunaux l’ont jugé justifié."
+   ],
+   "checkliste": [
+    {
+     "t": "Protéger la personne concernée",
+     "d": "Mesures immédiates comme des affectations séparées, sans la désavantager."
+    },
+    {
+     "t": "Sécuriser déclarations et preuves",
+     "d": "Messages, témoins, dates ; tout consigner par écrit."
+    },
+    {
+     "t": "Entendre la personne mise en cause",
+     "d": "Avec des reproches concrets, pas avec des allusions générales."
+    },
+    {
+     "t": "Terminer rapidement et décider",
+     "d": "Dans les quelques jours ouvrables qui suivent la fin de la clarification."
+    },
+    {
+     "t": "Avertir dans les cas plus légers",
+     "d": "Par écrit, avec une menace claire de licenciement immédiat en cas de récidive."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Une remarque déplacée suffit-elle pour un licenciement immédiat ?",
+     "a": "Généralement pas. Pour une seule remarque plutôt légère, un avertissement écrit est indiqué. Si le comportement se répète malgré l’avertissement, le licenciement immédiat est en règle générale justifié."
+    },
+    {
+     "q": "Puis-je libérer la personne de l’obligation de travailler pendant une enquête interne ?",
+     "a": "Oui. Une libération pendant la clarification est admissible et protège les personnes concernées. L’enquête doit toutefois être menée rapidement, sinon un licenciement immédiat ultérieur intervient trop tard."
+    },
+    {
+     "q": "Qu’est-ce que je risque si je ne fais rien ?",
+     "a": "Qui ne donne pas suite aux reproches viole son devoir de protection. La personne harcelée peut exiger une indemnité pouvant aller jusqu’à six mois de salaire, calculée sur le salaire moyen suisse, si l’employeur ne prouve pas qu’il a pris les mesures raisonnables pour prévenir le harcèlement (art. 5 al. 3 LEg)."
+    }
+   ]
+  },
+  "fristlose-kuendigung-taetlichkeit": {
+   "short": "Voies de fait et menaces",
+   "title": "Licenciement immédiat pour voies de fait ou menaces",
+   "seo_title": "Licenciement immédiat pour voies de fait ou menaces",
+   "description": "Agression d’un collègue, menace contre le chef : quand la violence au travail justifie un licenciement immédiat et quand une dispute ne suffit pas.",
+   "kurz": "Une agression physique justifie le licenciement immédiat, même après de nombreuses années de service. Une bousculade sans blessure souvent pas.",
+   "lead": "Une agression physique contre des supérieurs, des collègues ou la clientèle et des menaces sérieuses font partie des motifs les plus clairs de licenciement immédiat, même sans avertissement et indépendamment de l’ancienneté. En cas de bousculade, d’accès de colère sans blessure ou de dispute que l’employeur a contribué à provoquer, le risque est nettement plus élevé.",
+   "kurzgesagt": [
+    "La violence physique et les menaces sérieuses justifient généralement le licenciement immédiat sans avertissement.",
+    "Une longue ancienneté n’y change pas grand-chose : personne ne doit tolérer la violence.",
+    "En cas de bousculade sans blessure, tout dépend des circonstances et d’une éventuelle provocation.",
+    "Si l’employeur a contribué au conflit, par exemple par du harcèlement psychologique, le licenciement ne tient souvent pas."
+   ],
+   "sections": [
+    {
+     "h": "La violence au travail",
+     "p": [
+      "Qui agresse, blesse ou menace sérieusement une autre personne dans l’entreprise détruit la base de la collaboration. Tu es en outre tenu de protéger les autres membres du personnel (art. 328 CO). Les tribunaux confirment donc régulièrement le licenciement immédiat lorsque l’agression est prouvée.",
+      "Les bagarres, bousculades, objets lancés sans blessure ou menaces proférées sous le coup de l’émotion sont moins clairs. Comptent alors l’occasion, une éventuelle provocation, la position des personnes impliquées et le fait que la personne se soit excusée ou non."
+     ]
+    },
+    {
+     "h": "Établir proprement les faits",
+     "p": [
+      "Interroge immédiatement et séparément les personnes impliquées et les témoins, fais documenter les blessures par un médecin et consigne qui a commencé la dispute. Si tu te fondes uniquement sur le récit d’une partie, tu risques que le tribunal ne tienne pas les faits pour prouvés.",
+      "Dès que tu connais le motif, tu dois décider rapidement. Le Tribunal fédéral accorde en règle générale un délai de réflexion de deux à trois jours ouvrables. Si des clarifications sont nécessaires, elles doivent commencer immédiatement et être menées rapidement. Qui attend montre que la collaboration restait supportable et perd le droit de licencier avec effet immédiat.",
+      "Un licenciement immédiat injustifié met tout de même fin aux rapports de travail sur-le-champ. Tu dois cependant le salaire jusqu’à la fin du délai de congé ordinaire, sous déduction de ce que la personne a épargné ou gagné ailleurs (art. 337c al. 1 et 2 CO), ainsi qu’une indemnité pouvant aller jusqu’à six mois de salaire (art. 337c al. 3 CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Agression physique ou menace sérieuse, prouvée",
+    "Agression physique après 20 ans de service",
+    "Bousculade ou accès de colère sans blessure",
+    "Seulement le récit d’une partie, non prouvé"
+   ],
+   "beispiele": [
+    "Un collaborateur engagé depuis neuf ans saisit un collègue à la nuque pendant la pause de midi et le blesse. Le licenciement immédiat était justifié.",
+    "Un serveur, harcelé pendant longtemps par le gérant, se retrouve mêlé à une altercation. Celle-ci ne justifiait pas le licenciement immédiat."
+   ],
+   "checkliste": [
+    {
+     "t": "Séparer immédiatement les personnes impliquées",
+     "d": "La protection passe avant tout ; libérer de l’obligation de travailler si nécessaire."
+    },
+    {
+     "t": "Interroger toutes les parties et les témoins",
+     "d": "Séparément, rapidement, avec procès-verbal."
+    },
+    {
+     "t": "Documenter les blessures",
+     "d": "Certificat médical, photos, rapport de police s’il existe."
+    },
+    {
+     "t": "Examiner les antécédents",
+     "d": "Y a-t-il eu des provocations, des conflits ou du harcèlement dont l’entreprise est coresponsable ?"
+    },
+    {
+     "t": "Décider dans les quelques jours ouvrables",
+     "d": "Consigner la chronologie."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Dois-je d’abord donner un avertissement après un coup de poing ?",
+     "a": "Non. Une agression physique est une faute grave qui justifie un licenciement immédiat même sans avertissement préalable, pour autant qu’elle soit prouvée."
+    },
+    {
+     "q": "Une longue ancienneté protège-t-elle contre le licenciement immédiat ?",
+     "a": "En cas de violence, guère. L’ancienneté entre dans la pesée des intérêts, mais une agression physique pèse en règle générale plus lourd."
+    },
+    {
+     "q": "Qu’en est-il d’une menace ?",
+     "a": "Une menace sérieuse contre l’intégrité corporelle ou la vie peut suffire. Une parole irréfléchie lors d’une dispute, pour laquelle la personne s’excuse, ne suffit généralement pas ; un avertissement est alors indiqué."
+    }
+   ]
+  },
+  "fristlose-kuendigung-fernbleiben": {
+   "short": "Absence et refus de travailler",
+   "title": "Licenciement immédiat pour absence ou refus de travailler",
+   "seo_title": "Licenciement immédiat pour refus de travailler",
+   "description": "Absence injustifiée, vacances prises sans accord, refus de travailler : quand un licenciement immédiat tient et pourquoi la mise en demeure compte d’abord.",
+   "kurz": "Le litige le plus fréquent. Le licenciement immédiat ne tient généralement que si la personne a d’abord été mise en demeure de revenir ou avertie.",
+   "lead": "L’absence injustifiée, les vacances prises sans autorisation et le refus de travailler sont le motif le plus fréquent de litige sur un licenciement immédiat, et l’employeur le perd souvent. La raison : dans la plupart des cas, les tribunaux exigent que la personne ait d’abord été mise en demeure de reprendre le travail ou avertie.",
+   "kurzgesagt": [
+    "Si quelqu’un est absent sans excuse, mets-le d’abord en demeure par écrit de reprendre le travail et menace-le d’un licenciement immédiat.",
+    "Des vacances prises malgré une interdiction expresse et un refus persistant de travailler malgré un avertissement justifient le licenciement immédiat.",
+    "Si la personne ne revient plus du tout, il peut s’agir d’un abandon d’emploi (art. 337d CO) : tu n’as alors pas besoin de licencier.",
+    "Si la personne est malade, le certificat médical compte ; sans l’avoir invitée à présenter un certificat, un licenciement immédiat est risqué."
+   ],
+   "sections": [
+    {
+     "h": "D’abord mettre en demeure, puis licencier",
+     "p": [
+      "Un seul jour d’absence injustifiée ou un retard pèse rarement assez lourd pour qu’un licenciement immédiat sans mise en garde tienne. Écris à la personne, invite-la à se présenter immédiatement au travail ou à justifier son absence, et annonce un licenciement immédiat si elle refuse. Si elle ne réagit pas, le licenciement est bien mieux étayé.",
+      "Il en va autrement des vacances prises sans autorisation malgré un refus exprès ou lorsque quelqu’un refuse obstinément de travailler malgré un avertissement : dans ces cas, les tribunaux confirment régulièrement le licenciement immédiat. Après plusieurs années de service sans reproche, ils examinent toutefois plus strictement si un avertissement n’aurait pas suffi."
+     ]
+    },
+    {
+     "h": "Abandon d’emploi",
+     "p": [
+      "Si la personne reste définitivement absente sans juste motif, elle a abandonné son emploi (art. 337d CO). Tu n’as alors pas besoin de licencier et tu peux exiger une indemnité égale au quart d’un salaire mensuel, plus la réparation d’un éventuel dommage supplémentaire. Il est important que l’abandon soit clair : en cas de maladie ou de situation peu claire, commence par te renseigner et mettre en demeure."
+     ]
+    },
+    {
+     "h": "Conséquences d’un licenciement précipité",
+     "p": [
+      "Un licenciement immédiat injustifié met tout de même fin aux rapports de travail sur-le-champ. Tu dois cependant le salaire jusqu’à la fin du délai de congé ordinaire, sous déduction de ce que la personne a épargné ou gagné ailleurs (art. 337c al. 1 et 2 CO), ainsi qu’une indemnité pouvant aller jusqu’à six mois de salaire (art. 337c al. 3 CO).",
+      "En cas d’absence justement, il s’avère souvent après coup que la personne était malade. Un certificat médical, même remis ultérieurement, a beaucoup de poids devant le tribunal ; tu peux toutefois exiger un examen par un médecin-conseil."
+     ]
+    }
+   ],
+   "varianten": [
+    "Vacances prises ou travail refusé malgré une interdiction expresse",
+    "Absence injustifiée, sans mise en demeure préalable de revenir",
+    "Nouvelle absence ou nouveau refus après un avertissement écrit",
+    "Vacances prises sans accord après 8 ans de service"
+   ],
+   "beispiele": [
+    "Un collaborateur avait été averti pour refus de travailler, sous menace de licenciement immédiat, et refuse peu après à nouveau d’effectuer son service de nettoyage. Le licenciement immédiat était justifié.",
+    "Une organisation licencie avec effet immédiat un collaborateur dans sa dixième année de service pour absence, sans l’avoir invité au préalable à reprendre le travail ou à justifier son incapacité de travail. Le licenciement immédiat était injustifié."
+   ],
+   "checkliste": [
+    {
+     "t": "Mettre en demeure par écrit de revenir",
+     "d": "Avec un bref délai et la menace d’un licenciement immédiat."
+    },
+    {
+     "t": "Demander un certificat médical",
+     "d": "En cas de maladie, ne pas licencier mais exiger le certificat, au besoin un médecin-conseil."
+    },
+    {
+     "t": "Documenter le refus des vacances",
+     "d": "Un non exprès par écrit, avec motivation."
+    },
+    {
+     "t": "Avertir en cas de refus de travailler",
+     "d": "Instruction concrète, avertissement écrit, puis agir en cas de récidive."
+    },
+    {
+     "t": "Examiner l’abandon d’emploi",
+     "d": "Si la personne reste définitivement absente, art. 337d CO au lieu d’un licenciement."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Après combien de jours d’absence injustifiée puis-je licencier avec effet immédiat ?",
+     "a": "Il n’y a pas de nombre fixe. L’essentiel est de mettre d’abord la personne en demeure de revenir et de la menacer du licenciement. Si elle reste malgré tout absente, le licenciement immédiat est en règle générale justifié, ou il y a déjà abandon d’emploi."
+    },
+    {
+     "q": "Des vacances prises sans accord justifient-elles un licenciement immédiat ?",
+     "a": "Oui, si tu as expressément refusé les vacances et que la personne part quand même. Si tu les as seulement non autorisées, sans les interdire clairement, le risque est plus élevé."
+    },
+    {
+     "q": "Qu’en est-il si la personne apporte un certificat médical après coup ?",
+     "a": "Un certificat médical, même rétroactif, a beaucoup de poids devant le tribunal. En cas de doute, tu peux exiger un examen par un médecin-conseil. Un licenciement immédiat pour absence est risqué dans cette situation."
+    }
+   ]
+  },
+  "fristlose-kuendigung-krankheit-vorgetaeuscht": {
+   "short": "Maladie simulée",
+   "title": "Licenciement immédiat pour maladie simulée",
+   "seo_title": "Licenciement immédiat pour maladie simulée",
+   "description": "En arrêt maladie, mais au travail accessoire ou en vacances : quand un licenciement immédiat pour maladie simulée tient et comment procéder.",
+   "kurz": "Le licenciement immédiat ne tient que si la tromperie est établie. Le certificat médical a beaucoup de poids devant le tribunal.",
+   "lead": "Une maladie simulée est une tromperie envers l’employeur et peut justifier un licenciement immédiat. En pratique, la plupart des cas échouent toutefois sur la preuve : un certificat médical a beaucoup de poids devant le tribunal, et toute activité pendant un arrêt maladie ne montre pas que la personne était apte au travail.",
+   "kurzgesagt": [
+    "S’il est établi que la maladie était simulée, le licenciement immédiat est en règle générale justifié.",
+    "Une activité pendant l’arrêt maladie ne prouve pas automatiquement une tromperie ; selon la maladie, elle est permise, voire recommandée.",
+    "Travailler pour d’autres pendant un arrêt maladie peut en revanche suffire.",
+    "En cas de doute sur le certificat médical : exiger un médecin-conseil avant de licencier."
+   ],
+   "sections": [
+    {
+     "h": "Le certificat médical et ses limites",
+     "p": [
+      "Un certificat médical est un moyen de preuve important, mais pas une preuve irréfutable. Des doutes naissent par exemple s’il a été établi rétroactivement, s’il repose uniquement sur les déclarations de la personne ou si son comportement contredit clairement l’incapacité de travail attestée. Tu peux exiger un examen par un médecin-conseil ; les frais sont à la charge de l’employeur.",
+      "Être en incapacité de travail ne signifie pas être alité. Qui ne peut pas travailler sur un chantier à cause d’une blessure au dos peut aller se promener ; qui souffre d’une maladie psychique peut, selon les circonstances, partir en vacances. Ce qui compte, c’est que le comportement soit compatible avec l’incapacité de travail concrète et ne compromette pas la guérison."
+     ]
+    },
+    {
+     "h": "Quand le licenciement immédiat tient",
+     "p": [
+      "Il est justifié si la tromperie est établie, par exemple parce que la personne exerce pendant l’arrêt maladie une autre activité lucrative comparable à son travail, ou s’il est prouvé qu’elle a inventé la maladie. Si l’incapacité de travail n’est en revanche pas réfutée, le licenciement était généralement injustifié.",
+      "Tiens compte aussi de la protection contre les congés : un licenciement ordinaire pendant la période de protection serait nul (art. 336c CO), le licenciement immédiat pour justes motifs reste possible. Un licenciement immédiat injustifié met tout de même fin aux rapports de travail sur-le-champ. Tu dois cependant le salaire jusqu’à la fin du délai de congé ordinaire, sous déduction de ce que la personne a épargné ou gagné ailleurs (art. 337c al. 1 et 2 CO), ainsi qu’une indemnité pouvant aller jusqu’à six mois de salaire (art. 337c al. 3 CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Maladie clairement simulée, prouvé",
+    "Activité pendant l’arrêt maladie, incapacité de travail non réfutée",
+    "Simple soupçon, sans médecin-conseil"
+   ],
+   "beispiele": [
+    "Un conseiller à la clientèle exerce une autre activité lucrative pendant son incapacité de travail. Le licenciement immédiat était justifié, un avertissement préalable n’était pas nécessaire."
+   ],
+   "checkliste": [
+    {
+     "t": "Consigner concrètement les doutes",
+     "d": "Ce qui contredit l’incapacité de travail attestée, avec date et preuves."
+    },
+    {
+     "t": "Exiger un médecin-conseil",
+     "d": "Par écrit, avant de tirer des conclusions."
+    },
+    {
+     "t": "Entendre la personne",
+     "d": "Il existe souvent une explication compatible avec la maladie."
+    },
+    {
+     "t": "Pas de surveillance sans base",
+     "d": "Détectives privés et observations ne sont admis que de manière limitée et sont délicats au procès."
+    },
+    {
+     "t": "Décider rapidement",
+     "d": "Dès que la tromperie est établie, dans les quelques jours ouvrables."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Un collaborateur en arrêt maladie peut-il partir en vacances ?",
+     "a": "Cela dépend de la maladie. Si le voyage est compatible avec l’incapacité de travail et ne compromet pas la guérison, il est permis. La personne devrait t’informer ; tu peux exiger une confirmation du médecin."
+    },
+    {
+     "q": "Puis-je mettre en doute un certificat médical ?",
+     "a": "Oui, en cas de doutes fondés. Exige un examen par un médecin-conseil. Ta seule impression ne suffit pas devant le tribunal pour infirmer le certificat."
+    },
+    {
+     "q": "La période de protection s’applique-t-elle aussi à un licenciement immédiat ?",
+     "a": "Non. Les périodes de protection selon l’art. 336c CO ne s’appliquent qu’aux licenciements ordinaires. Un licenciement immédiat pour justes motifs est possible même pendant une maladie."
+    }
+   ]
+  },
+  "fristlose-kuendigung-verdacht": {
+   "short": "Licenciement sur soupçon",
+   "title": "Licenciement immédiat sur soupçon : quand il tient",
+   "seo_title": "Licenciement immédiat sur soupçon : risque pour l’employeur",
+   "description": "Licencier avec effet immédiat sans preuve du reproche ? Ce que dit le Tribunal fédéral sur le licenciement sur soupçon et comment réduire le risque.",
+   "kurz": "Le risque de la preuve incombe à l’employeur. Si le reproche ne peut pas être prouvé, le licenciement est généralement injustifié.",
+   "lead": "Souvent, il n’y a au départ qu’un soupçon : de l’argent manque, une collègue formule des reproches, des données ont fuité. Si tu licencies avec effet immédiat et ne peux pas prouver le reproche par la suite, le licenciement est en règle générale injustifié. Ce n’est qu’exceptionnellement qu’un soupçon grave peut déjà suffire.",
+   "kurzgesagt": [
+    "Si le soupçon se révèle infondé ou ne peut pas être prouvé, tu en supportes les conséquences : le licenciement est généralement injustifié.",
+    "Le Tribunal fédéral n’exclut pas que le soupçon d’une faute grave suffise si l’employeur a fait tout ce qu’on pouvait raisonnablement attendre de lui pour clarifier les faits.",
+    "Les clarifications doivent commencer immédiatement ; qui attend perd le droit de licencier avec effet immédiat.",
+    "Un licenciement ordinaire avec libération de l’obligation de travailler est souvent la solution la plus sûre."
+   ],
+   "sections": [
+    {
+     "h": "Ce que dit le Tribunal fédéral",
+     "p": [
+      "Si un soupçon se révèle infondé, l’employeur doit supporter les conséquences de l’absence de preuve : le licenciement immédiat est alors en règle générale injustifié. Une exception peut s’appliquer si la personne a empêché l’éclaircissement des faits de manière déloyale.",
+      "En même temps, le Tribunal fédéral n’exclut pas que le simple soupçon d’une infraction ou d’une faute grave puisse justifier un licenciement immédiat, même si le reproche ne peut pas être prouvé par la suite. Il faut que le soupçon ait été sérieux et que l’employeur ait fait tout ce qu’on pouvait raisonnablement attendre de lui pour établir les faits. Tu ne devrais toutefois pas t’y fier : dans les arrêts publiés, un licenciement sur simple soupçon n’a que rarement tenu."
+     ]
+    },
+    {
+     "h": "Clarifier immédiatement et équitablement",
+     "p": [
+      "Dès qu’un soupçon concret existe, tu dois engager sans délai les clarifications nécessaires. Si tu laisses passer des jours ou des semaines, un licenciement immédiat ultérieur est tardif. Pendant la clarification, tu peux libérer la personne de l’obligation de travailler.",
+      "Une clarification équitable comprend : sécuriser les preuves, interroger les témoins, confronter la personne aux reproches concrets et l’entendre. Consigne chaque étape avec sa date. Un licenciement immédiat injustifié met tout de même fin aux rapports de travail sur-le-champ. Tu dois cependant le salaire jusqu’à la fin du délai de congé ordinaire, sous déduction de ce que la personne a épargné ou gagné ailleurs (art. 337c al. 1 et 2 CO), ainsi qu’une indemnité pouvant aller jusqu’à six mois de salaire (art. 337c al. 3 CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Soupçon grave (p. ex. vol), non prouvé",
+    "Soupçon entre-temps prouvé ou avoué",
+    "Licenciement ordinaire à la place, poste maintenu, motifs documentés"
+   ],
+   "beispiele": [
+    "L’employeur avait procédé à toutes les clarifications qu’on pouvait raisonnablement attendre d’elle pour vérifier un soupçon d’infraction. Le soupçon justifiait le licenciement immédiat, même si le comportement devait se révéler non punissable par la suite.",
+    "Des copeaux d’or disparaissent, une vidéo montre le collaborateur au tiroir concerné. Le vol n’a pas pu être prouvé : le licenciement immédiat était injustifié.",
+    "En cas de soupçon concret, les clarifications doivent commencer sans délai ; qui attend perd le droit de licencier avec effet immédiat (droit de la fonction publique, appliqué de la même manière en droit privé)."
+   ],
+   "checkliste": [
+    {
+     "t": "Lancer immédiatement la clarification",
+     "d": "Le jour même ou le jour ouvrable suivant, documenter la chronologie."
+    },
+    {
+     "t": "Libérer la personne de l’obligation de travailler",
+     "d": "Protège les preuves et les personnes concernées, sans anticiper le licenciement."
+    },
+    {
+     "t": "Sécuriser preuves et témoins",
+     "d": "Avant l’entretien avec la personne soupçonnée."
+    },
+    {
+     "t": "Entendre et consigner",
+     "d": "Reproches concrets, possibilité de prendre position."
+    },
+    {
+     "t": "Évaluer honnêtement le résultat",
+     "d": "Si cela ne suffit pas comme preuve, mieux vaut licencier de manière ordinaire."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Puis-je licencier avec effet immédiat sur simple soupçon ?",
+     "a": "C’est risqué. Si le reproche ne peut pas être prouvé devant le tribunal, le licenciement est en règle générale injustifié. Ce n’est qu’exceptionnellement qu’un soupçon grave suffit, si tu as fait tout ce qu’on pouvait raisonnablement attendre pour clarifier les faits."
+    },
+    {
+     "q": "Combien de temps une enquête interne peut-elle durer ?",
+     "a": "Aussi longtemps que nécessaire, mais sans retard. Elle doit commencer immédiatement et être menée rapidement. Une fois terminée, tu disposes en règle générale de deux à trois jours ouvrables pour décider."
+    },
+    {
+     "q": "Dois-je attendre la procédure pénale ?",
+     "a": "Non, et il serait généralement trop tard pour un licenciement immédiat. Si la procédure pénale se termine sans condamnation, le licenciement est toutefois souvent jugé injustifié."
+    }
+   ]
+  },
+  "kuendigung-nach-krankheit": {
+   "short": "Licenciement après une longue maladie",
+   "title": "Licenciement après une longue maladie : ce qui s’applique après la période de protection",
+   "seo_title": "Licenciement après une longue maladie : période de protection et risque",
+   "description": "Après la période de protection, tu peux licencier même si la maladie dure encore. Quand le licenciement est tout de même abusif et ce qu’il faut vérifier.",
+   "kurz": "Après la période de protection, le licenciement est admissible. Il devient risqué si l’entreprise a contribué à la maladie.",
+   "lead": "Une fois la période de protection écoulée, tu peux aussi licencier une personne qui est encore malade. Le licenciement n’est alors ni nul ni automatiquement abusif. Il y a surtout un risque si l’entreprise a contribué à la maladie, par exemple en ne protégeant pas contre le harcèlement psychologique, ou si la personne est licenciée sans entretien après de nombreuses années de service.",
+   "kurzgesagt": [
+    "Pendant la période de protection, un licenciement ordinaire est nul : 30 jours la première année de service, 90 jours dès la deuxième, 180 jours dès la sixième.",
+    "Une fois la période de protection écoulée, tu peux licencier, même si la maladie dure encore.",
+    "Le licenciement n’est abusif qu’exceptionnellement, par exemple si l’employeur a causé la maladie.",
+    "Chaque nouvelle maladie sans lien avec la précédente déclenche sa propre période de protection."
+   ],
+   "sections": [
+    {
+     "h": "Calculer correctement la période de protection",
+     "p": [
+      "Après le temps d’essai, tu ne peux pas licencier pendant une incapacité de travail non fautive due à une maladie ou à un accident : pendant 30 jours la première année de service, pendant 90 jours de la deuxième à la cinquième année de service et pendant 180 jours dès la sixième année de service (art. 336c al. 1 let. b CO). Un licenciement donné pendant cette période est nul ; tu dois le répéter après son expiration.",
+      "La période de protection s’applique par maladie. Une rechute de la même maladie ne fait pas courir de nouvelle période, une nouvelle maladie indépendante en revanche oui. Si la maladie survient pendant un délai de congé déjà en cours, celui-ci est suspendu et prolongé jusqu’au prochain terme, généralement la fin du mois (art. 336c al. 2 et 3 CO)."
+     ]
+    },
+    {
+     "h": "Après la période de protection : quand cela devient délicat",
+     "p": [
+      "Le Tribunal fédéral a confirmé qu’après l’expiration de la période de protection, il est permis de licencier même pendant une maladie qui dure encore. Si un conflit au travail a conduit à la maladie, le licenciement n’est en principe pas abusif. Il peut en aller autrement si l’employeur a directement causé la maladie, par exemple parce qu’il n’a rien entrepris contre le harcèlement psychologique malgré des signalements.",
+      "Est aussi abusif un licenciement en raison d’une maladie qui n’affecte pas du tout le travail (art. 336 al. 1 let. a CO). Pour les collaborateurs âgés et de longue date, les tribunaux exigent en outre que tu entendes la personne au préalable et examines des solutions moins radicales."
+     ]
+    },
+    {
+     "h": "Salaire, indemnités journalières maladie et départ",
+     "p": [
+      "Avant le licenciement, clarifie ce qu’il advient des indemnités journalières maladie. De nombreuses polices continuent de payer pour un cas en cours même après le départ ; la personne doit en outre être informée de son droit de passer dans l’assurance individuelle. Si cette information fait défaut, cela peut coûter cher."
+     ]
+    }
+   ],
+   "varianten": [
+    "Période de protection écoulée, maladie non causée par l’entreprise",
+    "Comme ci-dessus, mais sans entretien préalable avec la personne",
+    "58 ans, 20 ans de service, entendu au préalable",
+    "58 ans, 20 ans de service, sans audition"
+   ],
+   "beispiele": [
+    "Une fois la période de protection écoulée, il est permis de licencier même pendant une maladie qui dure encore. Si un conflit au travail a conduit à la maladie psychique, le licenciement n’est en principe pas abusif.",
+    "Le licenciement d’une travailleuse en raison de son allergie à la fumée était abusif, parce que l’employeur n’avait pas pris les mesures qu’on pouvait raisonnablement attendre de lui pour protéger sa santé.",
+    "Chaque maladie et chaque accident a sa propre période de protection ; les périodes ne s’additionnent pas en un crédit annuel."
+   ],
+   "checkliste": [
+    {
+     "t": "Calculer exactement la période de protection",
+     "d": "Début de l’incapacité de travail, année de service, même maladie ou nouvelle maladie."
+    },
+    {
+     "t": "Planifier la notification après l’expiration",
+     "d": "C’est la réception du congé qui compte, pas la date figurant sur la lettre."
+    },
+    {
+     "t": "Mener un entretien",
+     "d": "Surtout avec des collaborateurs de longue date : entendre, examiner des alternatives, consigner."
+    },
+    {
+     "t": "Examiner son propre rôle",
+     "d": "Y a-t-il eu des signes de harcèlement psychologique ou de surcharge auxquels l’entreprise n’a pas réagi ?"
+    },
+    {
+     "t": "Clarifier les indemnités journalières et le passage",
+     "d": "Informer l’assurance, renseigner la personne sur son droit de passage."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Puis-je licencier une collaboratrice malade ?",
+     "a": "Une fois la période de protection écoulée, oui, même si elle est encore malade. Pendant la période de protection, un licenciement ordinaire est nul."
+    },
+    {
+     "q": "Un licenciement en raison de maladies fréquentes est-il abusif ?",
+     "a": "Non, si les absences perturbent réellement l’entreprise. Est abusif un licenciement en raison d’une maladie qui n’affecte pas le travail, ou si l’employeur a lui-même causé la maladie."
+    },
+    {
+     "q": "Que se passe-t-il si je licencie pendant la période de protection ?",
+     "a": "Le licenciement est nul, donc sans effet. Tu dois le donner à nouveau après l’expiration de la période de protection. Jusque-là, le salaire est dû dans le cadre du maintien du salaire ou des indemnités journalières maladie."
+    }
+   ]
+  },
+  "rachekuendigung": {
+   "short": "Licenciement après une revendication salariale ou une plainte",
+   "title": "Congé-représailles : licenciement après une revendication salariale ou une plainte",
+   "seo_title": "Congé-représailles : licenciement après une revendication",
+   "description": "Licenciement peu après une revendication salariale ou une plainte : quand il constitue un congé-représailles abusif et comment te protéger.",
+   "kurz": "Si tu licencies peu après une revendication légitime, les tribunaux soupçonnent vite des représailles. Le vrai motif doit être prouvé.",
+   "lead": "Un licenciement donné parce que la personne fait valoir des prétentions légitimes, par exemple un salaire impayé, des heures supplémentaires ou une protection contre le harcèlement psychologique, est abusif (art. 336 al. 1 let. d CO). Il reste valable, mais peut coûter une indemnité pouvant aller jusqu’à six mois de salaire. Après une plainte pour discrimination, le tribunal peut même annuler le licenciement.",
+   "kurzgesagt": [
+    "Le licenciement est abusif si les prétentions invoquées en étaient le motif déterminant.",
+    "Si le licenciement suit de peu la revendication, c’est un indice fort ; tu dois alors prouver un autre motif, réel.",
+    "La revendication ne doit pas forcément être fondée ; il suffit que la personne l’ait formulée de bonne foi.",
+    "Après une plainte pour discrimination, l’art. 10 LEg protège particulièrement : pendant la procédure et six mois après."
+   ],
+   "sections": [
+    {
+     "h": "Quand un licenciement est un congé-représailles",
+     "p": [
+      "La personne doit avoir fait valoir de bonne foi des prétentions découlant du contrat de travail : salaire, heures supplémentaires, vacances, frais, un certificat de travail correct, protection contre le harcèlement psychologique ou sexuel. Qu’elle ait eu raison ou non ne joue aucun rôle, tant qu’elle n’a pas agi de manière abusive.",
+      "Le licenciement n’est abusif que si la revendication a été la cause de la décision. La personne doit le prouver, mais les tribunaux se contentent d’indices : un licenciement quelques jours ou semaines après la revendication, aucune critique auparavant, de bonnes évaluations. Tu dois alors rendre vraisemblable un autre motif, réel."
+     ]
+    },
+    {
+     "h": "Après une plainte pour discrimination",
+     "p": [
+      "Si une personne s’est plainte dans l’entreprise d’une discrimination ou d’un harcèlement sexuel ou a engagé une procédure selon la loi sur l’égalité, un licenciement sans motif justifié est annulable : pendant la procédure et six mois après (art. 10 LEg). Le tribunal peut annuler le licenciement et ordonner la réintégration provisoire."
+     ]
+    },
+    {
+     "h": "Comment réduire le risque",
+     "p": [
+      "Documente les problèmes de prestations ou de comportement au fur et à mesure, pas seulement après la revendication. Traite la revendication de manière factuelle et séparément de la question du licenciement. Et si un licenciement pour d’autres motifs est inévitable : expose les motifs par écrit et évite de donner l’impression d’une réaction entre la revendication et le licenciement.",
+      "La personne doit former opposition par écrit jusqu’à la fin du délai de congé et agir en justice dans les 180 jours après la fin des rapports de travail (art. 336b CO). Sans opposition, l’indemnité n’est pas due."
+     ]
+    }
+   ],
+   "varianten": [
+    "Licenciement peu après une revendication de salaire ou d’heures supplémentaires",
+    "Problèmes de prestations en parallèle, mais non documentés",
+    "Problèmes de prestations déjà soigneusement documentés auparavant",
+    "Licenciement après une plainte pour discrimination"
+   ],
+   "beispiele": [
+    "Il n’y a congé-représailles que si les prétentions invoquées de bonne foi ont été la cause du licenciement. L’employeur ne doit pas tolérer indéfiniment un comportement qui attise les conflits.",
+    "Après une plainte interne pour discrimination, un hôpital a résilié les rapports de travail. La Cour suprême du canton de Berne a admis un congé-représailles selon l’art. 10 LEg.",
+    "Si la participation à une grève licite est le motif déterminant, le licenciement est abusif."
+   ],
+   "checkliste": [
+    {
+     "t": "Examiner le lien temporel",
+     "d": "Une revendication ou une plainte ne date-t-elle que de quelques semaines ?"
+    },
+    {
+     "t": "Prouver le vrai motif",
+     "d": "Avec des documents établis avant la revendication."
+    },
+    {
+     "t": "Régler la revendication de manière factuelle",
+     "d": "Payer les prétentions fondées, refuser par écrit et avec motivation celles qui sont contestées."
+    },
+    {
+     "t": "Être particulièrement prudent après une plainte selon la LEg",
+     "d": "Pendant la procédure et six mois après, ne licencier que pour un motif justifié."
+    },
+    {
+     "t": "Motiver le licenciement",
+     "d": "Sur demande par écrit (art. 335 al. 2 CO), de manière factuelle et avec le vrai motif."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Qu’est-ce qu’un congé-représailles ?",
+     "a": "Un licenciement donné parce que la personne a fait valoir de bonne foi des prétentions découlant du contrat de travail, par exemple un salaire ou des heures supplémentaires. Il est abusif mais reste valable ; le tribunal peut allouer une indemnité pouvant aller jusqu’à six mois de salaire."
+    },
+    {
+     "q": "Combien de temps doit s’écouler entre la revendication et le licenciement ?",
+     "a": "Il n’y a pas de délai fixe. Plus l’écart est court et moins il y a de documentation antérieure, plus le tribunal présumera un lien. L’essentiel est que tu puisses prouver un autre motif, réel."
+    },
+    {
+     "q": "Le tribunal peut-il annuler le licenciement ?",
+     "a": "Pour un congé abusif selon le CO, non, il n’y a qu’une indemnité. Après une plainte pour discrimination, le tribunal peut annuler le licenciement selon l’art. 10 LEg."
+    }
+   ]
+  },
+  "kuendigung-schwangerschaft": {
+   "short": "Grossesse et maternité",
+   "title": "Licenciement pendant la grossesse et après l’accouchement",
+   "seo_title": "Licenciement pendant la grossesse : ce que l’employeur peut faire",
+   "description": "Protection pendant la grossesse et 16 semaines après l’accouchement, temps d’essai, retour du congé de maternité : ce qui s’applique aux employeurs.",
+   "kurz": "Pendant la grossesse et les 16 semaines suivant l’accouchement, un licenciement ordinaire est nul.",
+   "lead": "Après le temps d’essai, un licenciement ordinaire est nul pendant toute la grossesse et durant les 16 semaines qui suivent l’accouchement (art. 336c CO). La protection commence avec la fécondation, même si personne n’est encore au courant. Un licenciement en raison de la grossesse est en outre toujours discriminatoire, même pendant le temps d’essai.",
+   "kurzgesagt": [
+    "Pendant la grossesse et les 16 semaines suivant l’accouchement, un licenciement ordinaire est nul.",
+    "La réception du congé est déterminante ; la grossesse commence avec la fécondation.",
+    "Si le congé a été donné avant la grossesse, le délai de congé est suspendu et reprend ensuite.",
+    "Pendant le temps d’essai, il n’y a pas de période de protection, mais un licenciement en raison de la grossesse viole la loi sur l’égalité."
+   ],
+   "sections": [
+    {
+     "h": "Période de protection pendant la grossesse et après l’accouchement",
+     "p": [
+      "Une fois le temps d’essai écoulé, tu ne peux pas licencier une collaboratrice de manière ordinaire pendant la grossesse et au cours des 16 semaines qui suivent l’accouchement (art. 336c al. 1 let. c CO). Un licenciement donné malgré tout est nul. Le Tribunal fédéral fait commencer la grossesse avec la fécondation : si celle-ci est antérieure à la réception du congé, celui-ci est nul, même si la femme elle-même n’en savait encore rien.",
+      "Si tu as licencié avant le début de la grossesse, le licenciement reste valable. Le délai de congé est toutefois suspendu pendant la grossesse et les 16 semaines, puis reprend, en règle générale jusqu’à la fin du mois suivant (art. 336c al. 2 et 3 CO)."
+     ]
+    },
+    {
+     "h": "Temps d’essai, retour et licenciement immédiat",
+     "p": [
+      "Pendant le temps d’essai, les périodes de protection ne s’appliquent pas. Un licenciement en raison de la grossesse est toutefois une discrimination selon la loi sur l’égalité (art. 3 LEg) et peut coûter une indemnité pouvant aller jusqu’à six mois de salaire. Si tu licencies peu après avoir appris la grossesse, tu dois pouvoir prouver un autre motif.",
+      "Même après le retour du congé de maternité, un licenciement en raison de la maternité ou d’un souhait de travailler à temps partiel est délicat. Un licenciement pour de véritables motifs économiques ou personnels reste admissible après l’expiration des 16 semaines. Un licenciement immédiat pour justes motifs est possible en tout temps ; les périodes de protection ne s’y appliquent pas."
+     ]
+    }
+   ],
+   "varianten": [
+    "Licenciement pendant la grossesse (après le temps d’essai)",
+    "Licenciement pendant le temps d’essai peu après l’annonce de la grossesse",
+    "Après les 16 semaines, le poste est réellement supprimé"
+   ],
+   "beispiele": [
+    "La grossesse commence avec la fécondation. Dans le cas jugé, celle-ci était survenue peu avant la réception du congé ; le licenciement tombait donc dans la période de protection et était nul.",
+    "La protection contre le congé abusif s’applique aussi pendant le temps d’essai, en tenant compte du but de celui-ci."
+   ],
+   "checkliste": [
+    {
+     "t": "Vérifier le temps d’essai",
+     "d": "S’il est écoulé, la période de protection s’applique dès la fécondation."
+    },
+    {
+     "t": "Consigner la réception du congé",
+     "d": "La date de la notification est décisive, pas la date de la lettre."
+    },
+    {
+     "t": "En cas de grossesse connue plus tard",
+     "d": "Vérifier si le licenciement est nul ou si le délai est suspendu ; en cas de doute, licencier à nouveau."
+    },
+    {
+     "t": "Prouver un autre motif",
+     "d": "Documenter avec un soin particulier en cas de licenciement pendant le temps d’essai ou après le retour."
+    },
+    {
+     "t": "Gérer correctement congé de maternité et salaire",
+     "d": "14 semaines d’allocation de maternité, droit aux vacances, temps d’allaitement."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Puis-je licencier une collaboratrice enceinte ?",
+     "a": "Après le temps d’essai, pas de manière ordinaire ; le licenciement serait nul. Seul un licenciement immédiat pour justes motifs reste possible. Pendant le temps d’essai, un licenciement est admissible, mais pas en raison de la grossesse."
+    },
+    {
+     "q": "Qu’en est-il si la collaboratrice n’apprend sa grossesse qu’après le licenciement ?",
+     "a": "Ce qui compte, c’est de savoir si la grossesse avait déjà commencé à la réception du congé. Dans ce cas, le licenciement est nul. Si elle n’a commencé qu’après, le délai de congé est suspendu pendant la grossesse et les 16 semaines suivant l’accouchement."
+    },
+    {
+     "q": "Combien de temps la protection contre le licenciement dure-t-elle après l’accouchement ?",
+     "a": "16 semaines après l’accouchement. Le congé de maternité dure 14 semaines ; la période de protection va donc deux semaines au-delà."
+    }
+   ]
+  },
+  "kuendigung-ungenuegende-leistung": {
+   "short": "Prestations insuffisantes",
+   "title": "Licenciement pour prestations insuffisantes",
+   "seo_title": "Licenciement pour prestations insuffisantes : risque et procédure",
+   "description": "Licenciement pour mauvaises prestations : admis s’il est bien préparé. Documentation, avertissement, âge et pourquoi l’immédiat ne tient presque jamais.",
+   "kurz": "Un licenciement ordinaire pour prestations insuffisantes est admissible. Avec effet immédiat, il ne tient presque jamais.",
+   "lead": "Tu peux licencier de manière ordinaire pour prestations insuffisantes ; en Suisse, la liberté de résiliation s’applique. Le risque se situe ailleurs : sans aucune documentation, la personne affirme vite que le vrai motif est un autre, par exemple une maladie, son âge ou une revendication. Un licenciement immédiat pour prestations insuffisantes ne tient en revanche presque jamais.",
+   "kurzgesagt": [
+    "Des prestations insuffisantes sont un motif admissible de licenciement ordinaire.",
+    "Des entretiens, objectifs et avertissements documentés protègent contre le reproche d’un motif prétexte.",
+    "Pour les collaborateurs âgés et de longue date, les tribunaux exigent davantage : entendre, offrir de l’aide, examiner des alternatives.",
+    "Un licenciement immédiat pour mauvaises prestations n’est presque jamais justifié."
+   ],
+   "sections": [
+    {
+     "h": "Liberté de résiliation avec des limites",
+     "p": [
+      "Un licenciement ordinaire ne requiert pas de motif particulier. Des prestations insuffisantes, des erreurs répétées ou un manque d’aptitude sont sans autre admissibles. Sur demande, tu dois motiver le licenciement par écrit (art. 335 al. 2 CO), et la motivation doit être exacte.",
+      "Cela devient abusif si les prestations ne sont qu’un prétexte et que le vrai motif est réprouvé : une maladie sans influence sur le travail, une grossesse, une revendication de la personne, son âge. Sans documents, tu ne peux alors guère montrer que les prestations étaient le vrai motif."
+     ]
+    },
+    {
+     "h": "Licencier en étant bien préparé",
+     "p": [
+      "Consigne les lacunes lors d’entretiens, fixe des objectifs clairs et un délai pour s’améliorer et donne un avertissement écrit avant de licencier. Ce n’est pas prescrit par la loi, mais c’est la meilleure protection. Veille à ce que le certificat intermédiaire et les évaluations concordent avec le motif du licenciement : qui vient d’attester une entière satisfaction n’est pas crédible.",
+      "Pour les collaborateurs âgés comptant de nombreuses années de service, un devoir d’assistance accru s’applique. Informe tôt, entends la personne et examine des mesures moins radicales, comme une autre tâche."
+     ]
+    },
+    {
+     "h": "Licenciement immédiat pour prestations : presque jamais",
+     "p": [
+      "De mauvaises prestations ne sont pas un juste motif de licenciement immédiat, tant que la personne ne travaille pas mal intentionnellement ou ne répète pas de graves erreurs malgré un avertissement. Dans les arrêts publiés, un licenciement immédiat pour prestations insuffisantes n’a que rarement tenu."
+     ]
+    }
+   ],
+   "varianten": [
+    "Licenciement ordinaire, lacunes soigneusement documentées",
+    "Licenciement ordinaire, rien ou seulement une partie documentée",
+    "58 ans, 20 ans de service, documenté, sans audition",
+    "Licenciement immédiat pour prestations insuffisantes"
+   ],
+   "beispiele": [
+    "Une atteinte au climat de travail ne justifie un licenciement que si l’employeur a préalablement pris toutes les mesures raisonnables pour apaiser la situation.",
+    "Le licenciement d’un collaborateur de 63 ans après 44 ans de service, peu avant la retraite et sans motifs suffisants, était abusif."
+   ],
+   "checkliste": [
+    {
+     "t": "Consigner concrètement les lacunes",
+     "d": "Exemples, dates, conséquences, pas seulement des impressions."
+    },
+    {
+     "t": "Fixer des objectifs et un délai",
+     "d": "Les convenir par écrit et en assurer le suivi."
+    },
+    {
+     "t": "Avertir par écrit",
+     "d": "En indiquant que le licenciement suivra sans amélioration."
+    },
+    {
+     "t": "Comparer certificats et évaluations",
+     "d": "Aucune contradiction avec le motif du licenciement."
+    },
+    {
+     "t": "Exclure d’autres motifs",
+     "d": "Maladie, grossesse, revendications, âge : y a-t-il un lien temporel ?"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Dois-je donner un avertissement avant un licenciement pour prestations insuffisantes ?",
+     "a": "La loi ne l’exige pas. Un avertissement avec un délai pour s’améliorer est toutefois la meilleure preuve que les prestations étaient le vrai motif, et pratiquement indispensable pour les collaborateurs âgés et de longue date."
+    },
+    {
+     "q": "Puis-je licencier avec effet immédiat pour mauvaises prestations ?",
+     "a": "Presque jamais. De mauvaises prestations ne sont pas un juste motif, sauf si la personne travaille mal intentionnellement ou répète de graves erreurs malgré un avertissement."
+    },
+    {
+     "q": "Qu’est-ce que je risque sans documentation ?",
+     "a": "Le licenciement reste valable. Mais si la personne invoque un motif réprouvé, tu n’as pas de contre-preuve. Le tribunal peut alors allouer une indemnité pouvant aller jusqu’à six mois de salaire."
+    }
+   ]
+  },
+  "kuendigung-wirtschaftliche-gruende": {
+   "short": "Suppression de postes et restructuration",
+   "title": "Licenciement pour motifs économiques : suppression de postes et restructuration",
+   "seo_title": "Licenciement pour motifs économiques : ce que l’employeur doit savoir",
+   "description": "Suppressions de postes, réorganisation : quand le licenciement économique tient et quand licenciement collectif, âge ou réembauche sont risqués.",
+   "kurz": "Si le poste est réellement supprimé, le risque est faible. Délicats : la réembauche, les collaborateurs âgés et les licenciements collectifs.",
+   "lead": "Des motifs économiques comme une suppression de postes, une réorganisation ou une externalisation sont un motif de licenciement légitime. Le risque est faible si le poste est effectivement supprimé. Cela devient délicat si le poste est repourvu aussitôt, si des collaborateurs âgés et de longue date sont touchés ou si le seuil du licenciement collectif est atteint.",
+   "kurzgesagt": [
+    "Si le poste est supprimé, le licenciement n’est en règle générale pas abusif.",
+    "Si le poste est repourvu peu après, cela plaide pour un motif prétexte.",
+    "Pour les collaborateurs âgés et de longue date : informer tôt, entendre et examiner des alternatives internes.",
+    "À partir de certains seuils, les règles sur le licenciement collectif s’appliquent, avec consultation et annonce à l’office cantonal du travail."
+   ],
+   "sections": [
+    {
+     "h": "Quand le motif économique tient",
+     "p": [
+      "Une entreprise peut se réorganiser, regrouper ou externaliser des tâches. Le licenciement est alors objectivement fondé, même si l’entreprise se porte bien dans l’ensemble. L’important est que le motif soit réel : si le poste est remis au concours aussitôt sous un autre intitulé, on soupçonne vite qu’un autre motif se cache derrière.",
+      "Pour le choix des personnes, tu disposes d’une marge de manœuvre, mais elle n’est pas illimitée : un choix selon des critères réprouvés comme la grossesse, l’appartenance syndicale ou une maladie sans influence sur le travail est abusif. Les représentants élus des travailleurs ne peuvent être licenciés que pour un motif justifié ; des motifs économiques peuvent suffire (art. 336 al. 2 let. b CO)."
+     ]
+    },
+    {
+     "h": "Collaborateurs âgés et licenciement collectif",
+     "p": [
+      "Envers les collaborateurs âgés comptant de nombreuses années de service, un devoir d’assistance accru s’applique. Informe tôt, entends la personne et examine s’il existe un autre poste dans l’entreprise. Un licenciement peu avant la retraite sans entretien et sans examen d’alternatives est risqué.",
+      "Il y a licenciement collectif lorsque, dans un délai de 30 jours, au moins 10 personnes sont licenciées pour des motifs économiques dans les entreprises employant plus de 20 et moins de 100 travailleurs, au moins 10 pour cent dans celles employant de 100 à 299 travailleurs et au moins 30 personnes dans les entreprises plus grandes (art. 335d CO). Tu dois alors consulter au préalable la représentation des travailleurs ou le personnel et informer l’office cantonal du travail. Sans consultation, le licenciement est abusif ; l’indemnité s’élève à deux mois de salaire au plus (art. 336a al. 3 CO). À partir de 250 travailleurs et d’au moins 30 licenciements, il existe en outre une obligation d’établir un plan social (art. 335i CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Le poste est supprimé sans remplacement",
+    "Le poste est repourvu ou c’est prévu",
+    "58 ans, 20 ans de service, poste supprimé, entendu au préalable",
+    "58 ans, 20 ans de service, poste supprimé, sans audition"
+   ],
+   "beispiele": [
+    "Même envers un représentant élu des travailleurs, un motif économique peut constituer un motif justifié de licenciement.",
+    "En cas de licenciement collectif, la consultation doit avoir lieu avant la décision, afin que les travailleurs puissent encore l’influencer.",
+    "Le licenciement d’un collaborateur de 63 ans après 44 ans de service, peu avant la retraite et sans motifs suffisants, était abusif."
+   ],
+   "checkliste": [
+    {
+     "t": "Consigner le motif par écrit",
+     "d": "Quel poste est supprimé, pourquoi, à partir de quand."
+    },
+    {
+     "t": "Faire un choix compréhensible",
+     "d": "Critères objectifs, pas de motifs réprouvés."
+    },
+    {
+     "t": "Vérifier les seuils du licenciement collectif",
+     "d": "Additionner tous les licenciements sur 30 jours."
+    },
+    {
+     "t": "Impliquer tôt les collaborateurs âgés",
+     "d": "Entretien, alternatives, soutien ; tout documenter."
+    },
+    {
+     "t": "Éviter la réembauche ou la justifier",
+     "d": "Si un poste semblable est créé, prouver la différence."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Puis-je licencier alors que l’entreprise fait des bénéfices ?",
+     "a": "Oui. Une entreprise en bonne santé peut aussi se réorganiser et supprimer des postes. L’essentiel est que le motif existe réellement et ne soit pas un prétexte."
+    },
+    {
+     "q": "À partir de quand y a-t-il licenciement collectif ?",
+     "a": "Lorsque, dans un délai de 30 jours et pour des motifs non inhérents à la personne, au moins 10 personnes sont licenciées dans les entreprises de 21 à 99 travailleurs, au moins 10 pour cent dans celles de 100 à 299 et au moins 30 personnes dès 300 travailleurs."
+    },
+    {
+     "q": "Dois-je proposer un autre poste aux collaborateurs âgés ?",
+     "a": "Il n’existe pas d’obligation générale. Pour les collaborateurs âgés et de longue date, les tribunaux attendent toutefois que tu informes, entendes et examines au préalable des alternatives raisonnables."
+    }
+   ]
+  }
+ }
+}

@@ -160,7 +160,7 @@ FAELLE = [
  "faq": [
   {"q": "Reicht eine anzügliche Bemerkung für eine fristlose Kündigung?", "a": "Meist nicht. Bei einer einzelnen, eher leichten Bemerkung ist eine schriftliche Verwarnung angezeigt. Wiederholt sich das Verhalten trotz Verwarnung, ist die fristlose Kündigung in der Regel gerechtfertigt."},
   {"q": "Darf ich während einer internen Untersuchung freistellen?", "a": "Ja. Eine Freistellung während der Abklärung ist zulässig und schützt die Beteiligten. Die Untersuchung muss aber zügig geführt werden, sonst ist eine spätere fristlose Kündigung zu spät."},
-  {"q": "Was riskiere ich, wenn ich nichts unternehme?", "a": "Wer Vorwürfen nicht nachgeht, verletzt die Fürsorgepflicht. Die belästigte Person kann eine Entschädigung von bis zu sechs Monatslöhnen verlangen, berechnet auf dem schweizerischen Durchschnittslohn,, wenn der Arbeitgeber nicht beweist, dass er das Zumutbare zur Verhinderung getan hat (Art. 5 Abs. 3 GlG)."}
+  {"q": "Was riskiere ich, wenn ich nichts unternehme?", "a": "Wer Vorwürfen nicht nachgeht, verletzt die Fürsorgepflicht. Die belästigte Person kann eine Entschädigung von bis zu sechs Monatslöhnen verlangen, berechnet auf dem schweizerischen Durchschnittslohn, wenn der Arbeitgeber nicht beweist, dass er das Zumutbare zur Verhinderung getan hat (Art. 5 Abs. 3 GlG)."}
  ],
  "refs": ["Art. 328 OR", "Art. 337 OR", "Art. 4 GlG", "Art. 5 GlG"],
  "check": "art=337c&fw=sex", "thema": "mobbing-sexuelle-belaestigung",
@@ -562,7 +562,7 @@ FAELLE = [
  "short": "Stellenabbau und Umstrukturierung",
  "title": "Kündigung aus wirtschaftlichen Gründen: Stellenabbau und Umstrukturierung",
  "seo_title": "Kündigung aus wirtschaftlichen Gründen: Was Arbeitgeber beachten",
- "description": "Stellenabbau, Reorganisation, Auslagerung: Wann die Kündigung aus wirtschaftlichen Gründen sicher ist und wann Massenentlassung, Alter oder Neubesetzung Risiken bringen.",
+ "description": "Stellenabbau, Reorganisation, Auslagerung: Wann die Kündigung aus betrieblichen Gründen hält und wann Massenentlassung, Alter oder Neubesetzung heikel sind.",
  "kurz": "Fällt die Stelle wirklich weg, ist das Risiko gering. Heikel sind Neubesetzung, ältere Mitarbeitende und Massenentlassungen.",
  "lead": "Wirtschaftliche Gründe wie ein Stellenabbau, eine Reorganisation oder eine Auslagerung sind ein legitimer Kündigungsgrund. Das Risiko ist gering, wenn die Stelle tatsächlich wegfällt. Heikel wird es, wenn die Stelle gleich wieder besetzt wird, wenn ältere, langjährige Mitarbeitende betroffen sind oder wenn die Schwelle zur Massenentlassung erreicht ist.",
  "kurzgesagt": [

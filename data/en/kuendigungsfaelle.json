@@ -1,0 +1,965 @@
+{
+ "faelle": {
+  "fristlose-kuendigung-diebstahl": {
+   "short": "Theft and expense fraud",
+   "title": "Summary dismissal for theft or expense fraud",
+   "seo_title": "Summary dismissal for theft: when it holds up",
+   "description": "Theft, expense fraud, manipulated time records: when a summary dismissal holds up, what the courts have decided and how to proceed.",
+   "kurz": "Theft at work is a classic reason, but not every case justifies a summary dismissal.",
+   "lead": "Theft, embezzlement, expense fraud or manipulated time records destroy trust and are among the classic reasons for a summary dismissal. Three questions are decisive: is the incident proven, how serious is it, and did you react quickly?",
+   "kurzgesagt": [
+    "A proven theft at work can justify a summary dismissal even without a prior warning, even where the value is small.",
+    "The longer and more spotless the employment, the more closely courts examine whether the breach of trust is really final.",
+    "A mere suspicion is usually not enough: if the allegation cannot be proven, the dismissal is generally unjustified.",
+    "Once you know about the incident, you generally have only a few working days to decide."
+   ],
+   "sections": [
+    {
+     "h": "When theft justifies summary dismissal",
+     "p": [
+      "Offences committed at work, such as theft from the company, from colleagues or from customers, are a classic good cause under Art. 337 CO. The same applies to expense fraud and to working time recorded incorrectly on purpose: anyone who enriches themselves at the employer’s expense seriously breaches the duty of loyalty.",
+      "Courts nevertheless weigh up the individual case: amount and repetition, the person’s position, length and course of the employment, earlier warnings and how the company has dealt with similar cases. For people in a position of trust, for example at the till, in the warehouse or in management, even a small amount is often enough."
+     ]
+    },
+    {
+     "h": "Evidence, hearing and speed",
+     "p": [
+      "You have to prove the good cause. Secure the evidence immediately (lawful video recordings, records, receipts, witness statements) and hear the person before you decide. The hearing is not a formal requirement, but it helps rule out misunderstandings and shows the court a fair procedure.",
+      "As soon as you know the reason, you must decide quickly. The Federal Supreme Court generally allows two to three working days to think it over. If clarifications are needed, they must start immediately and be completed promptly. Anyone who waits shows that continuing to work together was reasonable after all and loses the right to dismiss summarily."
+     ]
+    },
+    {
+     "h": "What happens if the dismissal does not hold up",
+     "p": [
+      "An unjustified summary dismissal still ends the employment immediately. But you owe the salary until the end of the ordinary notice period, less what the person saves as a result or earns elsewhere (Art. 337c para. 1 and 2 CO), plus compensation of up to six months’ salary (Art. 337c para. 3 CO).",
+      "If you are unsure whether the incident is enough for a summary dismissal, ordinary notice with immediate garden leave is often the cheaper solution: it costs the salary during the notice period, but no litigation risk over the good cause."
+     ]
+    }
+   ],
+   "varianten": [
+    "Significant amount or repeated, incident proven, immediate reaction",
+    "One-off and low value, proven, no position of trust",
+    "One-off and low value, but management or position of trust",
+    "Low value, but already warned for the same conduct",
+    "Only a suspicion, the incident is not proven",
+    "Proven, but dismissed more than a week later"
+   ],
+   "beispiele": [
+    "A cashier (employed since 2004) is caught during a staff check with unpaid crackers and cold cuts in her handbag. The summary dismissal was justified even without a prior warning.",
+    "An employee of a staff restaurant, employed for eleven years and already warned for other misconduct, hides a bottle of wine from the storeroom in his bag. The Federal Supreme Court held the summary dismissal to be justified.",
+    "At a watch industry supplier, bags of gold shavings disappear; a video shows an employee at the storeroom drawer. The theft could not be proven: the summary dismissal was unjustified and, in addition to the salary, compensation of CHF 10'000 was due."
+   ],
+   "checkliste": [
+    {
+     "t": "Document the incident immediately",
+     "d": "What, when, who, what value; secure documents and witnesses."
+    },
+    {
+     "t": "Hear the person",
+     "d": "State the allegation specifically and record their response."
+    },
+    {
+     "t": "Decide within two to three working days",
+     "d": "If clarifications are needed, start them at once and record the timeline."
+    },
+    {
+     "t": "Deliver the dismissal in writing with reasons",
+     "d": "The reasons must in any case be given in writing on request (Art. 337 para. 1 CO)."
+    },
+    {
+     "t": "If in doubt, give ordinary notice with garden leave",
+     "d": "Especially where the value is low, the employment long and spotless or the evidence unclear."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Does even a minor theft justify summary dismissal?",
+     "a": "It can. The Federal Supreme Court upheld the summary dismissal of a cashier who had not paid for groceries of low value. What matters is the person’s position, the circumstances and whether trust has been destroyed for good. After long, spotless employment and for a one-off trivial case, the risk is higher."
+    },
+    {
+     "q": "Do I have to give a warning before a summary dismissal for theft?",
+     "a": "No, if the incident is serious. A warning is needed for less serious misconduct; only if it is repeated despite the warning is summary dismissal justified."
+    },
+    {
+     "q": "Can I dismiss summarily while the criminal investigation is ongoing?",
+     "a": "You do not have to wait for the criminal proceedings, but you bear the burden of proof in the employment case. If you dismiss without being able to prove the incident, the dismissal is generally held to be unjustified. Waiting for the criminal judgment, on the other hand, is usually too late for a summary dismissal."
+    }
+   ]
+  },
+  "fristlose-kuendigung-konkurrenz": {
+   "short": "Competition and poaching",
+   "title": "Summary dismissal for competing or poaching",
+   "seo_title": "Summary dismissal for competing or poaching",
+   "description": "Competing, poaching customers or staff, disclosing secrets: when the duty of loyalty is breached and a summary dismissal holds up.",
+   "kurz": "Anyone who actively competes with the employer or poaches breaches the duty of loyalty. Merely preparing is usually not enough.",
+   "lead": "During employment the duty of loyalty applies: anyone who actively competes with the employer, poaches customers or staff or passes on trade secrets provides good cause for a summary dismissal. Merely preparing to become self-employed or to change jobs, on the other hand, is generally allowed.",
+   "kurzgesagt": [
+    "Actively competing, poaching and disclosing secrets during employment can justify a summary dismissal without a warning.",
+    "Preparing a job change or self-employment is allowed as long as the person does not harm the employer.",
+    "A stricter duty of loyalty applies to managers.",
+    "Competition cases often require clarification; it must start immediately."
+   ],
+   "sections": [
+    {
+     "h": "What the duty of loyalty prohibits",
+     "p": [
+      "Under Art. 321a CO, the person must safeguard the employer’s legitimate interests. During employment they may not compete with the employer, poach customers or staff for themselves or a competitor, or use or pass on trade secrets. This also applies during the notice period and garden leave.",
+      "Preparing a future activity is allowed: founding a company, renting premises, applying for jobs. The line is crossed as soon as the person already works for their own or someone else’s competing business during employment, actively diverts customers or takes documents."
+     ]
+    },
+    {
+     "h": "Management and positions of trust",
+     "p": [
+      "The higher the position, the more strictly courts assess the duty of loyalty. For managing directors, sales managers or key people with customer contact, a single poaching conversation can be enough. A contractual non-compete clause for the period after leaving (Art. 340 CO) does not change the duty of loyalty during employment, but makes the assessment stricter."
+     ]
+    },
+    {
+     "h": "Speed and evidence",
+     "p": [
+      "As soon as you know the reason, you must decide quickly. The Federal Supreme Court generally allows two to three working days to think it over. If clarifications are needed, they must start immediately and be completed promptly. Anyone who waits shows that continuing to work together was reasonable after all and loses the right to dismiss summarily.",
+      "In competition cases, timing is a frequent point of dispute, for example when the company has known about the activities for some time and only reacts when the person resigns. An unjustified summary dismissal still ends the employment immediately. But you owe the salary until the end of the ordinary notice period, less what the person saves as a result or earns elsewhere (Art. 337c para. 1 and 2 CO), plus compensation of up to six months’ salary (Art. 337c para. 3 CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Actively competed or poached customers, proven",
+    "Only preparation, or a side job without competition",
+    "Preparation by a manager",
+    "Only indications, poaching not proven",
+    "Proven, but dismissed weeks after finding out"
+   ],
+   "beispiele": [
+    "A manager bound by a non-compete clause prepares a competing business before resigning and undermines his employer’s business model. The summary dismissal was justified.",
+    "A group summarily dismisses a manager over competition allegations, but only after a longer period of reflection. The Federal Supreme Court held that even a senior position does not justify additional time for reflection: the summary dismissal was unjustified.",
+    "Without his superior’s knowledge, an employee redirects all of the superior’s e-mails to his own mailbox. The summary dismissal was justified; the ruling also stresses that action must be taken quickly."
+   ],
+   "checkliste": [
+    {
+     "t": "Secure evidence of the activities",
+     "d": "E-mails, customer correspondence, commercial register entries, statements from customers."
+    },
+    {
+     "t": "Clarify immediately, do not watch and wait",
+     "d": "Anyone who knows and waits loses the right to dismiss summarily."
+    },
+    {
+     "t": "Hear the person",
+     "d": "Confront them with the evidence and record the answer."
+    },
+    {
+     "t": "Block access",
+     "d": "On dismissal, immediately secure system access, customer data and devices."
+    },
+    {
+     "t": "Check the non-compete clause",
+     "d": "Does it apply after leaving, and does it lapse if the employer gives notice (Art. 340c para. 2 CO)?"
+    }
+   ],
+   "faq": [
+    {
+     "q": "May an employee set up their own company during the notice period?",
+     "a": "Setting it up and preparing, yes. Competing, poaching customers or taking staff along is not allowed until the last working day, not even during garden leave."
+    },
+    {
+     "q": "Is a side job a reason for summary dismissal?",
+     "a": "Generally not, as long as it does not compete with the employer or impair the person’s work. It may be different if the contract prohibits it or if the person works while on sick leave."
+    },
+    {
+     "q": "Does the non-compete clause lapse if I dismiss summarily?",
+     "a": "If the summary dismissal for breach of loyalty is justified, it remains in force. If you give notice without a justified reason for which the person is responsible, it lapses (Art. 340c para. 2 CO)."
+    }
+   ]
+  },
+  "fristlose-kuendigung-belaestigung": {
+   "short": "Sexual harassment",
+   "title": "Summary dismissal for sexual harassment",
+   "seo_title": "Summary dismissal for sexual harassment",
+   "description": "Sexual harassment at work: when a summary dismissal holds up, how to investigate the allegation and what the courts have decided.",
+   "kurz": "Physical assaults justify summary dismissal. A quick, fair investigation and evidence are decisive.",
+   "lead": "As an employer, you must protect your staff from sexual harassment. Physical assaults or persistent harassment justify a summary dismissal even without a warning. For a single suggestive remark, on the other hand, a warning is usually appropriate first.",
+   "kurzgesagt": [
+    "The employer must prevent harassment and follow up on allegations (Art. 328 CO, Art. 4 GEA).",
+    "Physical assaults and persistent harassment can justify a summary dismissal without a warning.",
+    "A single suggestive remark usually leads to a warning first.",
+    "The investigation must start immediately, be fair and include a hearing of the accused person."
+   ],
+   "sections": [
+    {
+     "h": "Duty to protect and good cause",
+     "p": [
+      "Sexual harassment is any unwanted conduct of a sexual nature that violates a person’s dignity: assaults, advances under pressure, suggestive remarks, showing pornographic material. The employer must take preventive action and act on allegations; if it fails to do so, it may owe the person concerned compensation (Art. 5 para. 3 GEA).",
+      "Towards the harasser, summary dismissal is justified if the conduct is serious: physical assaults, threats, persistent harassment despite rejection. In less serious cases, courts usually require a prior warning."
+     ]
+    },
+    {
+     "h": "The investigation is decisive",
+     "p": [
+      "Allegations often come down to one person’s word against another’s. So investigate immediately and in a structured way: take statements from the person concerned and from witnesses, secure messages, confront the accused person with the specific allegations and hear them. An external investigation can make sense, but it must be completed promptly.",
+      "Once the investigation is complete, you must decide quickly. Case law generally gives you two to three working days to decide. An unjustified summary dismissal still ends the employment immediately. But you owe the salary until the end of the ordinary notice period, less what the person saves as a result or earns elsewhere (Art. 337c para. 1 and 2 CO), plus compensation of up to six months’ salary (Art. 337c para. 3 CO)."
+     ]
+    },
+    {
+     "h": "Few rulings, a clear line",
+     "p": [
+      "Only a few rulings on summary dismissals for sexual harassment have been published. It is mainly disputed cases that end up in court, for example when it is one person’s word against another’s. A thorough investigation and evidence are all the more important; the courts have confirmed proven assaults as good cause."
+     ]
+    }
+   ],
+   "varianten": [
+    "Physical assault or persistent harassment, proven",
+    "Single suggestive remark, no warning",
+    "Suggestive remarks repeated despite a warning",
+    "One word against another, allegation not proven"
+   ],
+   "beispiele": [
+    "The Federal Supreme Court upheld the summary dismissal of an employee for sexual harassment at work.",
+    "Allegations of sexual harassment are made against a vice-president of an IT group; an internal investigation is followed by summary dismissal. The courts held it to be justified."
+   ],
+   "checkliste": [
+    {
+     "t": "Protect the person concerned",
+     "d": "Immediate measures such as separate assignments, without putting them at a disadvantage."
+    },
+    {
+     "t": "Secure statements and evidence",
+     "d": "Messages, witnesses, dates; record everything in writing."
+    },
+    {
+     "t": "Hear the accused person",
+     "d": "With specific allegations, not general hints."
+    },
+    {
+     "t": "Complete quickly and decide",
+     "d": "Within a few working days after the investigation is complete."
+    },
+    {
+     "t": "Give a warning in less serious cases",
+     "d": "In writing, with a clear threat of summary dismissal if it happens again."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is a suggestive remark enough for a summary dismissal?",
+     "a": "Usually not. For a single, rather minor remark, a written warning is appropriate. If the conduct is repeated despite the warning, summary dismissal is generally justified."
+    },
+    {
+     "q": "May I put someone on garden leave during an internal investigation?",
+     "a": "Yes. Garden leave during the investigation is permissible and protects those involved. But the investigation must be conducted promptly, otherwise a later summary dismissal comes too late."
+    },
+    {
+     "q": "What do I risk if I do nothing?",
+     "a": "Anyone who does not follow up on allegations breaches the duty of care. The harassed person can claim compensation of up to six months’ salary, calculated on the Swiss average salary, unless the employer proves that it took the reasonable steps to prevent harassment (Art. 5 para. 3 GEA)."
+    }
+   ]
+  },
+  "fristlose-kuendigung-taetlichkeit": {
+   "short": "Assault and threats",
+   "title": "Summary dismissal for assault or threats",
+   "seo_title": "Summary dismissal for assault or threats",
+   "description": "Attacking a colleague, threatening the boss: when violence at work justifies a summary dismissal and when an argument is not enough.",
+   "kurz": "A physical assault justifies summary dismissal, even after many years of service. A scuffle without injury often does not.",
+   "lead": "A physical assault on superiors, colleagues or customers and serious threats are among the clearest reasons for a summary dismissal, even without a warning and regardless of length of service. In a scuffle, an outburst of anger without injury or an argument the employer helped cause, the risk is considerably higher.",
+   "kurzgesagt": [
+    "Physical violence and serious threats usually justify summary dismissal without a warning.",
+    "Long service changes little: nobody has to put up with violence.",
+    "In a scuffle without injury, it depends on the circumstances and any provocation.",
+    "If the employer contributed to the conflict, for example through bullying, the dismissal often does not hold up."
+   ],
+   "sections": [
+    {
+     "h": "Violence at work",
+     "p": [
+      "Anyone who attacks, injures or seriously threatens another person at work destroys the basis for working together. You are also obliged to protect the other employees (Art. 328 CO). Courts therefore regularly uphold summary dismissal when the assault is proven.",
+      "Scuffles, pushing, objects thrown without injury or threats made in the heat of the moment are less clear-cut. What counts here is the cause, any provocation, the position of those involved and whether the person apologised afterwards."
+     ]
+    },
+    {
+     "h": "Establish the facts properly",
+     "p": [
+      "Question those involved and witnesses individually and immediately, have injuries documented by a doctor and record who started the argument. If you rely only on one side’s account, you risk the court not considering the incident proven.",
+      "As soon as you know the reason, you must decide quickly. The Federal Supreme Court generally allows two to three working days to think it over. If clarifications are needed, they must start immediately and be completed promptly. Anyone who waits shows that continuing to work together was reasonable after all and loses the right to dismiss summarily.",
+      "An unjustified summary dismissal still ends the employment immediately. But you owe the salary until the end of the ordinary notice period, less what the person saves as a result or earns elsewhere (Art. 337c para. 1 and 2 CO), plus compensation of up to six months’ salary (Art. 337c para. 3 CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Physical assault or serious threat, proven",
+    "Physical assault after 20 years of service",
+    "Scuffle or outburst of anger without injury",
+    "Only one side’s account, not proven"
+   ],
+   "beispiele": [
+    "An employee of nine years grabs a colleague by the neck during the lunch break and injures him. The summary dismissal was justified.",
+    "A waiter who had been bullied by the manager for a long time gets into an altercation. This did not justify summary dismissal."
+   ],
+   "checkliste": [
+    {
+     "t": "Separate those involved immediately",
+     "d": "Protection comes first; put people on garden leave if necessary."
+    },
+    {
+     "t": "Question all sides and witnesses",
+     "d": "Individually, promptly, with minutes."
+    },
+    {
+     "t": "Document injuries",
+     "d": "Medical certificate, photos, police report if available."
+    },
+    {
+     "t": "Check the background",
+     "d": "Were there provocations, conflicts or bullying for which the company shares responsibility?"
+    },
+    {
+     "t": "Decide within a few working days",
+     "d": "Record the timeline."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I have to give a warning first after a punch?",
+     "a": "No. A physical assault is serious misconduct that justifies summary dismissal even without a prior warning, provided it is proven."
+    },
+    {
+     "q": "Does long service protect against summary dismissal?",
+     "a": "Hardly, where violence is involved. Length of service is part of the assessment, but a physical assault generally weighs more heavily."
+    },
+    {
+     "q": "What about a threat?",
+     "a": "A serious threat to life and limb can be enough. A thoughtless remark during an argument, for which the person apologises, is usually not enough; a warning is appropriate here."
+    }
+   ]
+  },
+  "fristlose-kuendigung-fernbleiben": {
+   "short": "Absence and refusal to work",
+   "title": "Summary dismissal for absence or refusal to work",
+   "seo_title": "Summary dismissal for refusal to work",
+   "description": "Unexcused absence, holidays taken without permission, refusal to work: when a summary dismissal holds up and why a formal demand comes first.",
+   "kurz": "The most common dispute. A summary dismissal usually only holds up if the person was first told to return or warned.",
+   "lead": "Unexcused absence, holidays taken without permission and refusal to work are the most common reason for disputes over summary dismissal, and the employer often loses. The reason: in most cases, courts require that the person was first told to return to work or warned.",
+   "kurzgesagt": [
+    "If someone is absent without excuse, first tell them in writing to return to work and threaten summary dismissal.",
+    "Holidays taken despite an express prohibition and persistent refusal to work despite a warning justify summary dismissal.",
+    "If the person does not come back at all, they may have abandoned the job (Art. 337d CO): then you do not need to give notice.",
+    "If the person is ill, the medical certificate counts; without asking for a certificate, a summary dismissal is risky."
+   ],
+   "sections": [
+    {
+     "h": "First demand a return, then dismiss",
+     "p": [
+      "A single day of unexcused absence or lateness is rarely serious enough for a summary dismissal without warning to hold up. Write to the person, tell them to report for work immediately or to provide evidence for their absence, and announce summary dismissal if they refuse. If they do not react, the dismissal is much better supported.",
+      "It is different with holidays taken without permission despite an express refusal, or when someone persistently refuses to work despite a warning: here, courts regularly uphold summary dismissal. After several years of service without complaint, however, they look more closely at whether a warning would have been enough."
+     ]
+    },
+    {
+     "h": "Abandoning the job",
+     "p": [
+      "If the person stays away for good without good cause, they have abandoned the job (Art. 337d CO). You then do not need to give notice and can claim compensation of a quarter of a monthly salary, plus any further damage. It is important that the abandonment is clear: in case of illness or an unclear situation, ask first and demand a return."
+     ]
+    },
+    {
+     "h": "Consequences of a hasty dismissal",
+     "p": [
+      "An unjustified summary dismissal still ends the employment immediately. But you owe the salary until the end of the ordinary notice period, less what the person saves as a result or earns elsewhere (Art. 337c para. 1 and 2 CO), plus compensation of up to six months’ salary (Art. 337c para. 3 CO).",
+      "With absences in particular, it often turns out afterwards that the person was ill. A medical certificate, even one submitted later, carries great weight in court; but you can require an examination by a medical examiner of your choice."
+     ]
+    }
+   ],
+   "varianten": [
+    "Took holidays or refused to work despite an express prohibition",
+    "Absent without excuse, without a prior demand to return",
+    "Absent or refused again after a written warning",
+    "Unauthorised holidays after 8 years of service"
+   ],
+   "beispiele": [
+    "An employee had been warned for refusing to work, under threat of summary dismissal, and shortly afterwards again refuses to do his cleaning shift. The summary dismissal was justified.",
+    "An organisation summarily dismisses an employee in his tenth year of service for absence, without first asking him to resume work or to prove his incapacity for work. The summary dismissal was unjustified."
+   ],
+   "checkliste": [
+    {
+     "t": "Demand a return in writing",
+     "d": "With a short deadline and the threat of summary dismissal."
+    },
+    {
+     "t": "Ask for a medical certificate",
+     "d": "In case of illness, do not dismiss but require the certificate, if necessary an examination by a medical examiner."
+    },
+    {
+     "t": "Document the refusal of holidays",
+     "d": "An express no in writing, with reasons."
+    },
+    {
+     "t": "Give a warning for refusal to work",
+     "d": "Specific instruction, written warning, then act if it happens again."
+    },
+    {
+     "t": "Check for abandonment of the job",
+     "d": "If the person stays away for good, Art. 337d CO instead of dismissal."
+    }
+   ],
+   "faq": [
+    {
+     "q": "After how many days of unexcused absence may I dismiss summarily?",
+     "a": "There is no fixed number. What matters is that you first tell the person to return and threaten dismissal. If they still stay away, summary dismissal is generally justified, or the person has already abandoned the job."
+    },
+    {
+     "q": "Do unauthorised holidays justify summary dismissal?",
+     "a": "Yes, if you expressly refused the holidays and the person goes anyway. If you merely did not approve them, without clearly prohibiting them, the risk is higher."
+    },
+    {
+     "q": "What if the person brings a medical certificate afterwards?",
+     "a": "A medical certificate, even a retroactive one, carries great weight in court. If in doubt, you can require an examination by a medical examiner. A summary dismissal for absence is risky in this situation."
+    }
+   ]
+  },
+  "fristlose-kuendigung-krankheit-vorgetaeuscht": {
+   "short": "Faked illness",
+   "title": "Summary dismissal for faked illness",
+   "seo_title": "Summary dismissal for faked illness",
+   "description": "Signed off sick, but at a side job or on holiday: when a summary dismissal for faked illness holds up and how to proceed.",
+   "kurz": "A summary dismissal only holds up if the deception is established. The medical certificate carries great weight in court.",
+   "lead": "Faking illness is deceiving the employer and can justify a summary dismissal. In practice, however, most cases fail on the evidence: a medical certificate carries great weight in court, and not every activity while signed off sick shows that the person was fit for work.",
+   "kurzgesagt": [
+    "If it is established that the illness was faked, summary dismissal is generally justified.",
+    "An activity while signed off sick does not automatically prove deception; depending on the illness, it is allowed or even recommended.",
+    "Working for others while signed off sick, on the other hand, can be enough.",
+    "If you doubt the medical certificate: require an examination by a medical examiner before you dismiss."
+   ],
+   "sections": [
+    {
+     "h": "The medical certificate and its limits",
+     "p": [
+      "A medical certificate is strong evidence, but not irrefutable proof. Doubts arise, for example, if it was issued retroactively, is based solely on the person’s own statements or if their behaviour clearly contradicts the certified incapacity for work. You can require an examination by a medical examiner of your choice; the employer bears the costs.",
+      "Being unfit for work does not mean being bedridden. Someone who cannot work on a building site because of a back injury may go for walks; someone with a mental illness may, depending on the circumstances, go on holiday. What matters is whether the behaviour is compatible with the specific incapacity for work and does not endanger recovery."
+     ]
+    },
+    {
+     "h": "When the summary dismissal holds up",
+     "p": [
+      "It is justified if the deception is established, for example because the person works in another paid job comparable to their own work while signed off sick, or if it is proven that they invented the illness. If, on the other hand, the incapacity for work is not disproven, the dismissal was usually unjustified.",
+      "Also bear in mind protection against dismissal: ordinary notice during the protection period would be void (Art. 336c CO), but summary dismissal for good cause remains possible. An unjustified summary dismissal still ends the employment immediately. But you owe the salary until the end of the ordinary notice period, less what the person saves as a result or earns elsewhere (Art. 337c para. 1 and 2 CO), plus compensation of up to six months’ salary (Art. 337c para. 3 CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Illness clearly faked, proven",
+    "Activity while signed off sick, incapacity for work not disproven",
+    "Only a suspicion, without a medical examiner"
+   ],
+   "beispiele": [
+    "A customer adviser works in another paid job while unfit for work. The summary dismissal was justified; a prior warning was not necessary."
+   ],
+   "checkliste": [
+    {
+     "t": "Record doubts specifically",
+     "d": "What contradicts the certified incapacity for work, with dates and evidence."
+    },
+    {
+     "t": "Require a medical examiner",
+     "d": "In writing, before drawing conclusions."
+    },
+    {
+     "t": "Hear the person",
+     "d": "There is often an explanation compatible with the illness."
+    },
+    {
+     "t": "No surveillance without a legal basis",
+     "d": "Private detectives and observation are only permitted to a limited extent and are tricky in court."
+    },
+    {
+     "t": "Decide quickly",
+     "d": "As soon as the deception is established, within a few working days."
+    }
+   ],
+   "faq": [
+    {
+     "q": "May an employee who is signed off sick go on holiday?",
+     "a": "It depends on the illness. If the trip is compatible with the incapacity for work and does not endanger recovery, it is allowed. The person should inform you; you can ask for confirmation from the doctor."
+    },
+    {
+     "q": "Can I challenge a medical certificate?",
+     "a": "Yes, if you have well-founded doubts. Require an examination by a medical examiner. Your own impression alone is not enough in court to rebut the certificate."
+    },
+    {
+     "q": "Does the protection period also apply to summary dismissal?",
+     "a": "No. The protection periods under Art. 336c CO only apply to ordinary notice. Summary dismissal for good cause is possible even during an illness."
+    }
+   ]
+  },
+  "fristlose-kuendigung-verdacht": {
+   "short": "Dismissal on suspicion",
+   "title": "Summary dismissal on suspicion: when it holds up",
+   "seo_title": "Summary dismissal on suspicion: the risk for employers",
+   "description": "Dismissing summarily although the allegation is not proven? What the Federal Supreme Court says about dismissal on suspicion and how to reduce the risk.",
+   "kurz": "The employer bears the burden of proof. If the allegation cannot be proven, the dismissal is usually unjustified.",
+   "lead": "Often there is only a suspicion at first: money is missing, a colleague makes allegations, data has leaked. If you dismiss summarily and cannot prove the allegation later, the dismissal is generally unjustified. Only in exceptional cases can a serious suspicion be enough.",
+   "kurzgesagt": [
+    "If the suspicion turns out to be unfounded or cannot be proven, you bear the consequences: the dismissal is usually unjustified.",
+    "The Federal Supreme Court does not rule out that the suspicion of serious misconduct is enough if the employer did everything that could reasonably be expected to clarify the facts.",
+    "Clarifications must start immediately; anyone who waits loses the right to dismiss summarily.",
+    "Ordinary notice with garden leave is often the safer solution."
+   ],
+   "sections": [
+    {
+     "h": "What the Federal Supreme Court says",
+     "p": [
+      "If a suspicion turns out to be unfounded, the employer must bear the consequences of the missing evidence: the summary dismissal is then generally unjustified. An exception may apply if the person prevented the facts from being clarified by unfair means.",
+      "At the same time, the Federal Supreme Court does not rule out that the mere suspicion of a serious offence or serious misconduct can justify a summary dismissal, even if the allegation cannot be proven later. The condition is that the suspicion was serious and that the employer did everything that could reasonably be expected to establish the facts. You should not rely on this, however: in the published rulings, a dismissal on mere suspicion rarely held up."
+     ]
+    },
+    {
+     "h": "Clarify immediately and fairly",
+     "p": [
+      "As soon as there is a specific suspicion, you must start the necessary clarifications without delay. If you let days or weeks pass, a later summary dismissal comes too late. During the clarification, you can put the person on garden leave.",
+      "A fair clarification includes: securing evidence, questioning witnesses, confronting the person with the specific allegations and hearing them. Record every step with the date. An unjustified summary dismissal still ends the employment immediately. But you owe the salary until the end of the ordinary notice period, less what the person saves as a result or earns elsewhere (Art. 337c para. 1 and 2 CO), plus compensation of up to six months’ salary (Art. 337c para. 3 CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Serious suspicion (e.g. theft), not proven",
+    "Suspicion since proven or admitted",
+    "Ordinary notice instead, job not abolished, reasons documented"
+   ],
+   "beispiele": [
+    "The employer had carried out all the clarifications that could reasonably be expected of it to follow up a suspicion of an offence. The suspicion justified the summary dismissal, even if the conduct were later to turn out not to be a criminal offence.",
+    "Gold shavings disappear, a video shows the employee at the drawer in question. The theft could not be proven: the summary dismissal was unjustified.",
+    "In the event of a specific suspicion, clarifications must start without delay; anyone who waits forfeits the right to dismiss summarily (public service law, applied in the same way in private law)."
+   ],
+   "checkliste": [
+    {
+     "t": "Start the clarification immediately",
+     "d": "On the same or the next working day; document the timeline."
+    },
+    {
+     "t": "Put the person on garden leave",
+     "d": "Protects evidence and those involved, without anticipating the dismissal."
+    },
+    {
+     "t": "Secure evidence and witnesses",
+     "d": "Before the conversation with the suspected person."
+    },
+    {
+     "t": "Hear and record",
+     "d": "Specific allegations, opportunity to respond."
+    },
+    {
+     "t": "Assess the result honestly",
+     "d": "If it is not enough to prove the allegation, it is better to give ordinary notice."
+    }
+   ],
+   "faq": [
+    {
+     "q": "May I dismiss summarily on mere suspicion?",
+     "a": "That is risky. If the allegation cannot be proven in court, the dismissal is generally unjustified. Only in exceptional cases is a serious suspicion enough, if you did everything that could reasonably be expected to clarify the facts."
+    },
+    {
+     "q": "How long may an internal investigation take?",
+     "a": "As long as necessary, but without delay. It must start immediately and be conducted promptly. Once it is complete, you generally have two to three working days to decide."
+    },
+    {
+     "q": "Do I have to wait for the criminal proceedings?",
+     "a": "No, and it would usually be too late for a summary dismissal by then. If the criminal proceedings end without a conviction, however, the dismissal is often held to be unjustified."
+    }
+   ]
+  },
+  "kuendigung-nach-krankheit": {
+   "short": "Dismissal after long illness",
+   "title": "Dismissal after long illness: what applies after the protection period",
+   "seo_title": "Dismissal after long illness: protection period and risk",
+   "description": "After the protection period, you may give notice, even while the illness continues. When the dismissal is nevertheless abusive and what you need to check.",
+   "kurz": "After the protection period, dismissal is permitted. It becomes risky if the company contributed to the illness.",
+   "lead": "Once the protection period has expired, you may also give notice to a person who is still ill. The dismissal is then neither void nor automatically abusive. There is a risk above all if the company contributed to the illness, for example by failing to protect against bullying, or if the person is dismissed without a conversation after many years of service.",
+   "kurzgesagt": [
+    "During the protection period, ordinary notice is void: 30 days in the first year of service, 90 days from the second, 180 days from the sixth.",
+    "Once the protection period has expired, you may give notice, even while the illness continues.",
+    "The dismissal is abusive only in exceptional cases, for example if the employer caused the illness.",
+    "Each new, unrelated illness triggers its own protection period."
+   ],
+   "sections": [
+    {
+     "h": "Calculate the protection period correctly",
+     "p": [
+      "After probation, you may not give notice during an incapacity for work due to illness or accident that is not the person’s fault: for 30 days in the first year of service, for 90 days from the second to the fifth year of service and for 180 days from the sixth year of service (Art. 336c para. 1 let. b CO). Notice given during this period is void; you must repeat it after the period ends.",
+      "The protection period applies per illness. A relapse of the same illness does not start a new period, but a new, unrelated illness does. If the illness occurs during a notice period that is already running, the notice period is suspended and extended until the next end date, usually the end of the month (Art. 336c para. 2 and 3 CO)."
+     ]
+    },
+    {
+     "h": "After the protection period: when it gets tricky",
+     "p": [
+      "The Federal Supreme Court has confirmed that after the protection period has expired, notice may be given even during an ongoing illness. If a conflict at work led to the illness, the dismissal is in principle not abusive. It may be different if the employer directly caused the illness, for example because it did nothing about bullying despite being told about it.",
+      "A dismissal because of an illness that does not affect the work at all is also abusive (Art. 336 para. 1 let. a CO). For older, long-serving employees, courts also require that you hear the person beforehand and consider less drastic solutions."
+     ]
+    },
+    {
+     "h": "Salary, daily sickness benefits and leaving",
+     "p": [
+      "Before giving notice, clarify what happens with the daily sickness benefits. Many policies continue to pay for an ongoing case even after the person leaves; the person must also be informed of their right to transfer to individual insurance. If this information is missing, it can be expensive."
+     ]
+    }
+   ],
+   "varianten": [
+    "Protection period expired, illness not caused by the company",
+    "As above, but without a prior conversation with the person",
+    "Aged 58, 20 years of service, heard beforehand",
+    "Aged 58, 20 years of service, without a hearing"
+   ],
+   "beispiele": [
+    "After the protection period has expired, notice may be given even during an ongoing illness. If a conflict at work led to the mental illness, the dismissal is in principle not abusive.",
+    "The dismissal of an employee because of her allergy to smoke was abusive, because the employer had not done what could reasonably be expected to protect her health.",
+    "Each illness and each accident has its own protection period; the periods are not added up into an annual allowance."
+   ],
+   "checkliste": [
+    {
+     "t": "Calculate the protection period exactly",
+     "d": "Start of the incapacity for work, year of service, same or new illness."
+    },
+    {
+     "t": "Plan delivery after the period ends",
+     "d": "What counts is when the notice is received, not the date on the letter."
+    },
+    {
+     "t": "Hold a conversation",
+     "d": "Especially with long-serving employees: hear them, consider alternatives, record it."
+    },
+    {
+     "t": "Check your own role",
+     "d": "Were there signs of bullying or overload that the company did not react to?"
+    },
+    {
+     "t": "Clarify daily sickness benefits and transfer",
+     "d": "Inform the insurer, tell the person about the right to transfer."
+    }
+   ],
+   "faq": [
+    {
+     "q": "May I dismiss an employee who is ill?",
+     "a": "After the protection period has expired, yes, even if she is still ill. During the protection period, ordinary notice is void."
+    },
+    {
+     "q": "Is dismissal because of frequent illness abusive?",
+     "a": "Not if the absences actually disrupt the business. A dismissal because of an illness that does not affect the work is abusive, as is one where the employer itself caused the illness."
+    },
+    {
+     "q": "What happens if I give notice during the protection period?",
+     "a": "The notice is void, i.e. it has no effect. You must give it again after the protection period has expired. Until then, the salary is owed under continued pay or daily sickness benefits."
+    }
+   ]
+  },
+  "rachekuendigung": {
+   "short": "Dismissal after a pay claim or complaint",
+   "title": "Retaliatory dismissal: dismissal after a pay claim or complaint",
+   "seo_title": "Retaliatory dismissal: notice after a claim or complaint",
+   "description": "Notice shortly after a pay claim, an overtime claim or a complaint: when it is abusive as retaliation and how to protect yourself.",
+   "kurz": "If you give notice shortly after a legitimate claim, courts quickly suspect retaliation. The real reason must be documented.",
+   "lead": "A dismissal because the person asserts legitimate claims, for example outstanding pay, overtime or protection against bullying, is abusive (Art. 336 para. 1 let. d CO). It remains valid, but can cost compensation of up to six months’ salary. After a discrimination complaint, the court can even set the dismissal aside.",
+   "kurzgesagt": [
+    "The dismissal is abusive if the claims asserted were the decisive reason for it.",
+    "If the dismissal follows shortly after the claim, that is a strong indication; you must then prove another, genuine reason.",
+    "The claim does not have to be justified; it is enough that the person made it in good faith.",
+    "After a discrimination complaint, Art. 10 GEA provides special protection: during the proceedings and for six months afterwards."
+   ],
+   "sections": [
+    {
+     "h": "When a dismissal counts as retaliation",
+     "p": [
+      "The person must have asserted claims arising from the employment in good faith: pay, overtime, holidays, expenses, a correct employment reference, protection against bullying or harassment. Whether they were right does not matter, as long as they did not act abusively.",
+      "The dismissal is only abusive if the claim caused the decision. The person has to prove this, but courts accept circumstantial evidence: notice a few days or weeks after the claim, no criticism beforehand, good appraisals. You then have to show another, genuine reason."
+     ]
+    },
+    {
+     "h": "After a discrimination complaint",
+     "p": [
+      "If a person has complained within the company about discrimination or sexual harassment or has started proceedings under the Gender Equality Act, a dismissal without good reason can be challenged: during the proceedings and for six months afterwards (Art. 10 GEA). The court can set the dismissal aside and order provisional reinstatement."
+     ]
+    },
+    {
+     "h": "How to reduce the risk",
+     "p": [
+      "Document performance or conduct problems as they arise, not only after the claim. Deal with the claim objectively and separately from the question of dismissal. And if a dismissal for other reasons is unavoidable: set out the reasons in writing and avoid giving the impression that the dismissal is a reaction to the claim.",
+      "The person must object in writing by the end of the notice period and file a claim within 180 days after the employment ends (Art. 336b CO). Without an objection, no compensation is due."
+     ]
+    }
+   ],
+   "varianten": [
+    "Notice shortly after a pay or overtime claim",
+    "Performance problems at the same time, but not documented",
+    "Performance problems properly documented beforehand",
+    "Notice after a discrimination complaint"
+   ],
+   "beispiele": [
+    "A retaliatory dismissal only exists if the claims asserted in good faith caused the dismissal. The employer does not have to put up with conduct that fuels conflict indefinitely.",
+    "After an internal complaint about discrimination, a hospital terminated the employment. The Bern High Court found a retaliatory dismissal under Art. 10 GEA.",
+    "If taking part in a lawful strike is the decisive motive, the dismissal is abusive."
+   ],
+   "checkliste": [
+    {
+     "t": "Check the timing",
+     "d": "Was a claim or complaint made only in the last few weeks?"
+    },
+    {
+     "t": "Document the real reason",
+     "d": "With records created before the claim."
+    },
+    {
+     "t": "Deal with the claim objectively",
+     "d": "Pay justified claims; reject disputed ones in writing with reasons."
+    },
+    {
+     "t": "Be especially careful after a GEA complaint",
+     "d": "During the proceedings and for six months afterwards, give notice only with good reason."
+    },
+    {
+     "t": "Give reasons for the dismissal",
+     "d": "In writing on request (Art. 335 para. 2 CO), objectively and with the real reason."
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is a retaliatory dismissal?",
+     "a": "A dismissal because the person asserted claims arising from the employment in good faith, such as pay or overtime. It is abusive but remains valid; the court can award compensation of up to six months’ salary."
+    },
+    {
+     "q": "How much time must pass between the claim and the dismissal?",
+     "a": "There is no fixed period. The shorter the gap and the less was documented beforehand, the more likely the court is to assume a connection. What matters is that you can prove another, genuine reason."
+    },
+    {
+     "q": "Can the court set the dismissal aside?",
+     "a": "Not for an abusive dismissal under the CO; there is only compensation. After a discrimination complaint, the court can set the dismissal aside under Art. 10 GEA."
+    }
+   ]
+  },
+  "kuendigung-schwangerschaft": {
+   "short": "Pregnancy and maternity",
+   "title": "Dismissal during pregnancy and after birth",
+   "seo_title": "Dismissal during pregnancy: what employers may do",
+   "description": "Protection against dismissal during pregnancy and for 16 weeks after birth, probation, return from maternity leave: what applies to employers.",
+   "kurz": "During pregnancy and for 16 weeks after birth, ordinary notice is void.",
+   "lead": "After probation, ordinary notice is void throughout the pregnancy and in the 16 weeks after birth (Art. 336c CO). The protection starts at conception, even if nobody knows about it yet. A dismissal because of the pregnancy is also always discriminatory, even during probation.",
+   "kurzgesagt": [
+    "During pregnancy and for 16 weeks after giving birth, ordinary notice is void.",
+    "What counts is when the notice is received; the pregnancy begins at conception.",
+    "If notice was given before the pregnancy, the notice period is suspended and then continues.",
+    "There is no protection period during probation, but a dismissal because of the pregnancy breaches the Gender Equality Act."
+   ],
+   "sections": [
+    {
+     "h": "Protection period during pregnancy and after birth",
+     "p": [
+      "After probation, you may not give ordinary notice to an employee during her pregnancy and in the 16 weeks after she gives birth (Art. 336c para. 1 let. c CO). Notice given nevertheless is void. The Federal Supreme Court holds that the pregnancy begins at conception: if conception occurred before the notice was received, the notice is void, even if the woman herself did not yet know.",
+      "If you gave notice before the pregnancy began, the notice remains valid. The notice period is, however, suspended during the pregnancy and the 16 weeks and then continues, generally until the end of the following month (Art. 336c para. 2 and 3 CO)."
+     ]
+    },
+    {
+     "h": "Probation, return and summary dismissal",
+     "p": [
+      "No protection periods apply during probation. A dismissal because of the pregnancy is, however, discrimination under the Gender Equality Act (Art. 3 GEA) and can cost compensation of up to six months’ salary. If you give notice shortly after learning of the pregnancy, you must be able to prove another reason.",
+      "Even after the return from maternity leave, a dismissal because of motherhood or a wish to work part-time is risky. A dismissal for genuine economic or personal reasons remains permissible after the 16 weeks have expired. Summary dismissal for good cause is possible at any time; the protection periods do not apply to it."
+     ]
+    }
+   ],
+   "varianten": [
+    "Notice during pregnancy (after probation)",
+    "Notice during probation shortly after the pregnancy was announced",
+    "After the 16 weeks, the job is genuinely abolished"
+   ],
+   "beispiele": [
+    "The pregnancy begins at conception. In the case decided, conception had occurred shortly before the notice was received, so the notice fell within the protection period and was void.",
+    "Protection against abusive dismissal also applies during probation, taking its purpose into account."
+   ],
+   "checkliste": [
+    {
+     "t": "Check probation",
+     "d": "If it has ended, the protection period applies from conception."
+    },
+    {
+     "t": "Record when the notice is received",
+     "d": "The date of delivery is decisive, not the date of the letter."
+    },
+    {
+     "t": "If the pregnancy becomes known later",
+     "d": "Check whether the notice is void or the notice period is suspended; if in doubt, give notice again."
+    },
+    {
+     "t": "Document another reason",
+     "d": "Document with particular care if you give notice during probation or after the return."
+    },
+    {
+     "t": "Handle maternity leave and pay correctly",
+     "d": "14 weeks of maternity allowance, holiday entitlement, breastfeeding time."
+    }
+   ],
+   "faq": [
+    {
+     "q": "May I dismiss a pregnant employee?",
+     "a": "After probation, not with ordinary notice; the notice would be void. Only summary dismissal for good cause remains possible. During probation, notice is permitted, but not because of the pregnancy."
+    },
+    {
+     "q": "What if the employee only learns of the pregnancy after the notice?",
+     "a": "What matters is whether the pregnancy had already begun when the notice was received. If so, the notice is void. If it only began afterwards, the notice period is suspended during the pregnancy and for 16 weeks after birth."
+    },
+    {
+     "q": "How long does protection against dismissal last after birth?",
+     "a": "16 weeks after giving birth. Maternity leave lasts 14 weeks, so the protection period extends two weeks beyond it."
+    }
+   ]
+  },
+  "kuendigung-ungenuegende-leistung": {
+   "short": "Poor performance",
+   "title": "Dismissal for poor performance",
+   "seo_title": "Dismissal for poor performance: risk and procedure",
+   "description": "Dismissal for poor performance: permitted if well prepared. Documentation, warnings, older employees and why summary dismissal almost never holds up.",
+   "kurz": "Ordinary notice for poor performance is permitted. Summary dismissal almost never holds up.",
+   "lead": "You may give ordinary notice for poor performance; Switzerland has freedom of dismissal. The risk lies elsewhere: if there is no documentation at all, the person will quickly claim that the real reason was something else, such as an illness, their age or a claim they made. A summary dismissal for performance, on the other hand, almost never holds up.",
+   "kurzgesagt": [
+    "Poor performance is a permissible reason for ordinary notice.",
+    "Documented meetings, objectives and warnings protect against the accusation of a pretext.",
+    "For older, long-serving employees, courts require more: hear them, offer help, consider alternatives.",
+    "A summary dismissal for poor performance is almost never justified."
+   ],
+   "sections": [
+    {
+     "h": "Freedom of dismissal, with limits",
+     "p": [
+      "Ordinary notice does not require any particular reason. Poor performance, repeated mistakes or lack of suitability are readily permissible. On request, you must give the reasons for the dismissal in writing (Art. 335 para. 2 CO), and the reasons must be true.",
+      "It becomes abusive if performance is only a pretext and the real reason is a prohibited one: an illness that does not affect the work, a pregnancy, a claim made by the person, their age. Without records, you can then hardly show that performance was the real reason."
+     ]
+    },
+    {
+     "h": "Give notice well prepared",
+     "p": [
+      "Record shortcomings in meetings, set clear objectives and a deadline for improvement, and give a written warning before you dismiss. This is not required by law, but it is the best protection. Make sure that the interim reference and appraisals are consistent with the reason for dismissal: anyone who has just certified complete satisfaction is not credible.",
+      "An increased duty of care applies to older employees with many years of service. Inform them early, hear them and consider less drastic measures such as a different role."
+     ]
+    },
+    {
+     "h": "Summary dismissal for performance: almost never",
+     "p": [
+      "Poor performance is not good cause for summary dismissal, as long as the person is not deliberately working badly or repeating serious mistakes despite a warning. In the published rulings, a summary dismissal for performance rarely held up."
+     ]
+    }
+   ],
+   "varianten": [
+    "Ordinary notice, shortcomings properly documented",
+    "Ordinary notice, nothing or only partly documented",
+    "Aged 58, 20 years of service, documented, without a hearing",
+    "Summary dismissal for poor performance"
+   ],
+   "beispiele": [
+    "A disruption of the working atmosphere only justifies a dismissal if the employer has first taken all reasonable measures to ease the situation.",
+    "The dismissal of a 63-year-old employee after 44 years of service, shortly before retirement and without sufficient reasons, was abusive."
+   ],
+   "checkliste": [
+    {
+     "t": "Record shortcomings specifically",
+     "d": "Examples, dates, effects, not just impressions."
+    },
+    {
+     "t": "Set objectives and a deadline",
+     "d": "Agree them in writing and follow up."
+    },
+    {
+     "t": "Give a written warning",
+     "d": "Stating that notice will follow if there is no improvement."
+    },
+    {
+     "t": "Check references and appraisals",
+     "d": "No contradictions with the reason for dismissal."
+    },
+    {
+     "t": "Rule out other motives",
+     "d": "Illness, pregnancy, claims, age: is there a connection in time?"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I have to give a warning before dismissing for performance?",
+     "a": "Not by law. A warning with a deadline for improvement is, however, the best evidence that performance was the real reason, and practically a must for older, long-serving employees."
+    },
+    {
+     "q": "Can I dismiss summarily for poor performance?",
+     "a": "Almost never. Poor performance is not good cause, unless the person deliberately works badly or repeats serious mistakes despite a warning."
+    },
+    {
+     "q": "What do I risk without documentation?",
+     "a": "The dismissal remains valid. But if the person claims a prohibited reason, you have no evidence to the contrary. The court can then award compensation of up to six months’ salary."
+    }
+   ]
+  },
+  "kuendigung-wirtschaftliche-gruende": {
+   "short": "Job cuts and restructuring",
+   "title": "Dismissal for economic reasons: job cuts and restructuring",
+   "seo_title": "Dismissal for economic reasons: what employers need to know",
+   "description": "Job cuts, reorganisation, outsourcing: when a dismissal for economic reasons is safe and when mass redundancy, age or refilling the job create risks.",
+   "kurz": "If the job is genuinely abolished, the risk is low. Refilling the job, older employees and mass redundancies are tricky.",
+   "lead": "Economic reasons such as job cuts, a reorganisation or outsourcing are a legitimate reason for dismissal. The risk is low if the job is actually abolished. It becomes tricky if the job is filled again right away, if older, long-serving employees are affected or if the threshold for a mass redundancy is reached.",
+   "kurzgesagt": [
+    "If the job is abolished, the dismissal is generally not abusive.",
+    "If the job is refilled shortly afterwards, that suggests a pretext.",
+    "For older, long-serving employees: inform them early, hear them and consider internal alternatives.",
+    "Above certain thresholds, the rules on mass redundancy apply, with consultation and notification of the cantonal employment office."
+   ],
+   "sections": [
+    {
+     "h": "When the economic reason holds up",
+     "p": [
+      "A company may reorganise, merge or outsource tasks. The dismissal is then objectively justified, even if the company is doing well overall. What matters is that the reason is genuine: if the job is advertised again right away under a different title, it suggests that another reason lies behind it.",
+      "You have some leeway in choosing whom to dismiss, but it is not unlimited: a choice based on prohibited criteria such as pregnancy, trade union membership or an illness that does not affect the work is abusive. Elected employee representatives may only be dismissed for good reason; economic reasons can be enough (Art. 336 para. 2 let. b CO)."
+     ]
+    },
+    {
+     "h": "Older employees and mass redundancy",
+     "p": [
+      "An increased duty of care applies to older employees with many years of service. Inform them early, hear them and check whether there is another job in the company. A dismissal shortly before retirement without a conversation and without considering alternatives is risky.",
+      "A mass redundancy occurs when, within 30 days, at least 10 employees are dismissed for economic reasons in businesses with more than 20 and fewer than 100 employees, at least 10 per cent in businesses with 100 to 299 employees and at least 30 people in larger businesses (Art. 335d CO). You must then consult the employee representatives or the workforce beforehand and inform the cantonal employment office. Without consultation, the dismissal is abusive; compensation is up to two months’ salary (Art. 336a para. 3 CO). From 250 employees and at least 30 dismissals, there is also an obligation to draw up a social plan (Art. 335i CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Job is abolished without replacement",
+    "Job is refilled or this is planned",
+    "Aged 58, 20 years of service, job abolished, heard beforehand",
+    "Aged 58, 20 years of service, job abolished, without a hearing"
+   ],
+   "beispiele": [
+    "Even in the case of an elected employee representative, an economic reason can be good reason for dismissal.",
+    "In a mass redundancy, consultation must take place before the decision, so that employees can still influence it.",
+    "The dismissal of a 63-year-old employee after 44 years of service, shortly before retirement and without sufficient reasons, was abusive."
+   ],
+   "checkliste": [
+    {
+     "t": "Record the reason in writing",
+     "d": "Which job is abolished, why, from when."
+    },
+    {
+     "t": "Make a comprehensible choice",
+     "d": "Objective criteria, no prohibited motives."
+    },
+    {
+     "t": "Check the mass redundancy thresholds",
+     "d": "Add up all dismissals within 30 days."
+    },
+    {
+     "t": "Involve older employees early",
+     "d": "Conversation, alternatives, support; document everything."
+    },
+    {
+     "t": "Avoid refilling the job or justify it",
+     "d": "If a similar job is created, document the difference."
+    }
+   ],
+   "faq": [
+    {
+     "q": "May I dismiss even though the company is making a profit?",
+     "a": "Yes. A healthy company may also reorganise and cut jobs. What matters is that the reason actually exists and is not a pretext."
+    },
+    {
+     "q": "When is it a mass redundancy?",
+     "a": "When, within 30 days and for reasons not related to the person, at least 10 people are dismissed in businesses with 21 to 99 employees, at least 10 per cent in businesses with 100 to 299 and at least 30 people in businesses with 300 or more employees."
+    },
+    {
+     "q": "Do I have to offer older employees another job?",
+     "a": "There is no general obligation. For older, long-serving employees, however, courts expect you to inform them, hear them and consider reasonable alternatives beforehand."
+    }
+   ]
+  }
+ }
+}

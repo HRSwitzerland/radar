@@ -1,0 +1,965 @@
+{
+ "faelle": {
+  "fristlose-kuendigung-diebstahl": {
+   "short": "Furto e frode sulle spese",
+   "title": "Licenziamento immediato per furto o frode sulle spese",
+   "seo_title": "Licenziamento immediato per furto: quando è giustificato",
+   "description": "Furto, frode sulle spese, registrazione del tempo manipolata: quando un licenziamento immediato regge, cosa hanno deciso i tribunali e come procedere.",
+   "kurz": "Il furto sul posto di lavoro è un motivo classico, ma non ogni caso giustifica un licenziamento immediato.",
+   "lead": "Furto, appropriazione indebita, frode sulle spese o una registrazione del tempo manipolata distruggono la fiducia e sono tra i motivi classici di licenziamento immediato. Tre domande sono decisive: i fatti sono provati, quanto sono gravi e hai reagito rapidamente?",
+   "kurzgesagt": [
+    "Un furto provato sul posto di lavoro può giustificare un licenziamento immediato anche senza ammonimento preventivo, perfino per un valore esiguo.",
+    "Più il rapporto di lavoro è stato lungo e irreprensibile, più i tribunali verificano con attenzione se la rottura della fiducia è davvero definitiva.",
+    "Un semplice sospetto di regola non basta: se l’accusa non può essere provata, il licenziamento è di regola ingiustificato.",
+    "Dal momento in cui conosci i fatti hai di regola solo pochi giorni lavorativi per decidere."
+   ],
+   "sections": [
+    {
+     "h": "Quando un furto giustifica il licenziamento immediato",
+     "p": [
+      "I reati commessi sul lavoro, per esempio un furto a danno dell’azienda, di colleghe e colleghi o della clientela, sono una causa grave classica ai sensi dell’art. 337 CO. Lo stesso vale per la frode sulle spese e per un tempo di lavoro registrato consapevolmente in modo errato: chi si arricchisce a spese del datore di lavoro viola gravemente il dovere di fedeltà.",
+      "I tribunali valutano comunque il singolo caso: importo e ripetizione, posizione della persona, durata e andamento del rapporto di lavoro, ammonimenti precedenti e come l’azienda ha trattato casi simili. Per le persone in una posizione di fiducia, per esempio alla cassa, in magazzino o nei quadri, basta spesso già un importo modesto."
+     ]
+    },
+    {
+     "h": "Prova, audizione e rapidità",
+     "p": [
+      "Devi provare la causa grave. Metti quindi subito al sicuro le prove (registrazioni video lecite, verbali, ricevute, testimonianze) e senti la persona prima di decidere. L’audizione non è un requisito formale, ma aiuta a escludere malintesi e mostra al tribunale un modo di procedere corretto.",
+      "Appena conosci il motivo devi decidere rapidamente. Il Tribunale federale concede di regola un tempo di riflessione di due o tre giorni lavorativi. Se servono accertamenti, devono iniziare subito ed essere conclusi rapidamente. Chi aspetta dimostra che la collaborazione era ancora sopportabile e perde il diritto al licenziamento immediato."
+     ]
+    },
+    {
+     "h": "Cosa succede se il licenziamento non regge",
+     "p": [
+      "Un licenziamento immediato ingiustificato pone comunque fine subito al rapporto di lavoro. Devi però il salario fino alla fine del termine di disdetta ordinario, dedotto quanto la persona ha risparmiato o guadagnato altrove (art. 337c cpv. 1 e 2 CO), e inoltre un’indennità fino a sei mesi di salario (art. 337c cpv. 3 CO).",
+      "Se non sei sicuro che i fatti bastino per un licenziamento immediato, una disdetta ordinaria con esonero immediato dal lavoro è spesso la soluzione più conveniente: costa il salario durante il termine di disdetta, ma nessun rischio processuale legato alla causa grave."
+     ]
+    }
+   ],
+   "varianten": [
+    "Importo considerevole o ripetuto, fatti provati, reazione immediata",
+    "Unico e di valore esiguo, provato, nessuna posizione di fiducia",
+    "Unico e di valore esiguo, ma posizione di quadro o di fiducia",
+    "Valore esiguo, ma già ammonito per lo stesso comportamento",
+    "Solo un sospetto, i fatti non sono provati",
+    "Provato, ma licenziamento dopo più di una settimana"
+   ],
+   "beispiele": [
+    "Una cassiera (assunta dal 2004) viene sorpresa al controllo del personale con cracker e affettati non pagati nella borsetta. Il licenziamento immediato era giustificato anche senza ammonimento preventivo.",
+    "Un collaboratore di un ristorante aziendale, assunto da undici anni e già ammonito per altre mancanze, nasconde nella sua borsa una bottiglia di vino presa dal magazzino. Il Tribunale federale ha ritenuto giustificato il licenziamento immediato.",
+    "Presso un fornitore dell’industria orologiera spariscono sacchetti di trucioli d’oro; un video mostra un collaboratore al cassetto del magazzino. Il furto non ha potuto essere provato: il licenziamento immediato era ingiustificato e, oltre al salario, era dovuta un’indennità di CHF 10'000."
+   ],
+   "checkliste": [
+    {
+     "t": "Documentare subito i fatti",
+     "d": "Cosa, quando, chi, quale valore; mettere al sicuro documenti e testimoni."
+    },
+    {
+     "t": "Sentire la persona",
+     "d": "Formulare concretamente l’accusa, verbalizzare la presa di posizione."
+    },
+    {
+     "t": "Decidere entro due o tre giorni lavorativi",
+     "d": "Se servono accertamenti, iniziarli subito e annotare la cronologia."
+    },
+    {
+     "t": "Notificare il licenziamento per iscritto e motivato",
+     "d": "Su richiesta la motivazione va comunque fornita per iscritto (art. 337 cpv. 1 CO)."
+    },
+    {
+     "t": "In caso di dubbio disdire in via ordinaria ed esonerare",
+     "d": "Soprattutto per valori esigui, lunga attività irreprensibile o prove incerte."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Un piccolo furto giustifica già il licenziamento immediato?",
+     "a": "Può darsi. Il Tribunale federale ha confermato il licenziamento immediato di una cassiera che non aveva pagato generi alimentari di valore esiguo. Decisivi sono la posizione della persona, le circostanze e se la fiducia è definitivamente distrutta. Dopo un lungo rapporto irreprensibile e per un’unica bagatella il rischio è più elevato."
+    },
+    {
+     "q": "Devo ammonire prima di un licenziamento immediato per furto?",
+     "a": "No, se i fatti sono gravi. L’ammonimento è necessario per le mancanze meno gravi; solo se si ripetono nonostante l’ammonimento il licenziamento immediato è giustificato."
+    },
+    {
+     "q": "Posso licenziare con effetto immediato mentre è in corso l’inchiesta penale?",
+     "a": "Non devi attendere il procedimento penale, ma porti il rischio della prova nel processo civile. Se licenzi senza poter provare i fatti, il licenziamento è di regola giudicato ingiustificato. Attendere la sentenza penale è invece quasi sempre troppo tardi per un licenziamento immediato."
+    }
+   ]
+  },
+  "fristlose-kuendigung-konkurrenz": {
+   "short": "Concorrenza e sottrazione di clienti",
+   "title": "Licenziamento immediato per concorrenza o sottrazione di clienti e personale",
+   "seo_title": "Licenziamento immediato per concorrenza o sottrazione di clienti",
+   "description": "Concorrenza, sottrazione di clienti o personale, violazione del segreto: quando il dovere di fedeltà è violato e un licenziamento immediato regge.",
+   "kurz": "Chi fa attivamente concorrenza al datore di lavoro o sottrae clienti viola il dovere di fedeltà. Limitarsi a prepararsi di regola non basta.",
+   "lead": "Durante il rapporto di lavoro vale il dovere di fedeltà: chi fa attivamente concorrenza al datore di lavoro, sottrae clienti o personale o trasmette segreti d’affari fornisce una causa grave per il licenziamento immediato. La semplice preparazione di una futura attività indipendente o di un cambio d’impiego è invece di principio consentita.",
+   "kurzgesagt": [
+    "Fare attivamente concorrenza, sottrarre clienti o personale e violare segreti durante l’impiego possono giustificare un licenziamento immediato senza ammonimento.",
+    "Preparare un cambio d’impiego o un’attività indipendente è consentito, purché la persona non danneggi il datore di lavoro.",
+    "Per i quadri vale un dovere di fedeltà più severo.",
+    "I casi di concorrenza richiedono spesso accertamenti; devono iniziare subito."
+   ],
+   "sections": [
+    {
+     "h": "Cosa vieta il dovere di fedeltà",
+     "p": [
+      "Secondo l’art. 321a CO la persona deve salvaguardare gli interessi legittimi del datore di lavoro. Durante l’impiego non può fargli concorrenza, non può sottrarre clienti o personale per sé o per un concorrente e non può utilizzare o trasmettere segreti d’affari. Ciò vale anche durante il termine di disdetta e un esonero dal lavoro.",
+      "È consentito preparare un’attività futura: fondare una società, affittare locali, candidarsi. Il limite è superato appena la persona lavora già durante l’impiego per una concorrenza propria o altrui, devia attivamente la clientela o porta via documenti."
+     ]
+    },
+    {
+     "h": "Quadri e posizione di fiducia",
+     "p": [
+      "Più alta è la posizione, più severamente i tribunali valutano il dovere di fedeltà. Per direttori, responsabili delle vendite o persone chiave a contatto con la clientela può bastare già un singolo colloquio per sottrarre clienti o personale. Un divieto di concorrenza contrattuale per il periodo dopo l’uscita (art. 340 CO) non cambia nulla al dovere di fedeltà durante l’impiego, ma rende la valutazione più severa."
+     ]
+    },
+    {
+     "h": "Rapidità e prova",
+     "p": [
+      "Appena conosci il motivo devi decidere rapidamente. Il Tribunale federale concede di regola un tempo di riflessione di due o tre giorni lavorativi. Se servono accertamenti, devono iniziare subito ed essere conclusi rapidamente. Chi aspetta dimostra che la collaborazione era ancora sopportabile e perde il diritto al licenziamento immediato.",
+      "Nei casi di concorrenza la cronologia è un punto controverso frequente, per esempio quando l’azienda conosce da tempo le attività e reagisce solo quando la persona dà essa stessa la disdetta. Un licenziamento immediato ingiustificato pone comunque fine subito al rapporto di lavoro. Devi però il salario fino alla fine del termine di disdetta ordinario, dedotto quanto la persona ha risparmiato o guadagnato altrove (art. 337c cpv. 1 e 2 CO), e inoltre un’indennità fino a sei mesi di salario (art. 337c cpv. 3 CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Concorrenza attiva o clienti sottratti, provato",
+    "Solo preparato, o attività accessoria senza concorrenza",
+    "Preparazione da parte di un quadro",
+    "Solo indizi, sottrazione non provata",
+    "Provato, ma licenziamento settimane dopo esserne venuti a conoscenza"
+   ],
+   "beispiele": [
+    "Un quadro con divieto di concorrenza prepara prima della sua disdetta un’attività concorrente e mina il modello d’affari del suo datore di lavoro. Il licenziamento immediato era giustificato.",
+    "Un gruppo licenzia un quadro con effetto immediato per accuse di concorrenza, ma solo dopo un lungo tempo di riflessione. Il Tribunale federale ha stabilito che nemmeno una posizione elevata giustifica un tempo di riflessione supplementare: il licenziamento immediato era ingiustificato.",
+    "Un collaboratore inoltra all’insaputa del suo superiore tutte le e-mail di quest’ultimo alla propria casella. Il licenziamento immediato era giustificato; la sentenza sottolinea inoltre che occorre agire rapidamente."
+   ],
+   "checkliste": [
+    {
+     "t": "Mettere al sicuro le attività",
+     "d": "E-mail, corrispondenza con i clienti, iscrizioni nel registro di commercio, dichiarazioni dei clienti."
+    },
+    {
+     "t": "Accertare subito, non osservare",
+     "d": "Chi sa e aspetta perde il diritto al licenziamento immediato."
+    },
+    {
+     "t": "Sentire la persona",
+     "d": "Confrontala con le prove e annota la risposta."
+    },
+    {
+     "t": "Bloccare gli accessi",
+     "d": "In caso di licenziamento mettere subito al sicuro accessi ai sistemi, dati dei clienti e apparecchi."
+    },
+    {
+     "t": "Verificare il divieto di concorrenza",
+     "d": "Vale dopo l’uscita, e decade in caso di disdetta da parte del datore di lavoro (art. 340c cpv. 2 CO)?"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Un collaboratore può fondare una propria società durante il termine di disdetta?",
+     "a": "Fondarla e prepararla sì. Fare concorrenza, sottrarre clienti o portare con sé personale non può farlo fino all’ultimo giorno di lavoro, nemmeno durante un esonero dal lavoro."
+    },
+    {
+     "q": "Un’attività accessoria è un motivo di licenziamento immediato?",
+     "a": "Di regola no, purché non faccia concorrenza al datore di lavoro e non pregiudichi la prestazione lavorativa. Con un divieto contrattuale o in caso di lavoro durante un’incapacità per malattia la situazione può essere diversa."
+    },
+    {
+     "q": "Il divieto di concorrenza decade se licenzio con effetto immediato?",
+     "a": "In caso di licenziamento immediato giustificato per violazione del dovere di fedeltà, rimane in vigore. Se disdici senza un motivo giustificato imputabile alla persona, decade (art. 340c cpv. 2 CO)."
+    }
+   ]
+  },
+  "fristlose-kuendigung-belaestigung": {
+   "short": "Molestie sessuali",
+   "title": "Licenziamento immediato per molestie sessuali",
+   "seo_title": "Licenziamento immediato per molestie sessuali",
+   "description": "Molestie sessuali sul posto di lavoro: quando un licenziamento immediato regge, come accertare l’accusa e cosa hanno deciso i tribunali.",
+   "kurz": "Le aggressioni giustificano il licenziamento immediato. Decisivi sono un accertamento rapido e corretto e le prove.",
+   "lead": "Come datore di lavoro devi proteggere il personale dalle molestie sessuali. Aggressioni fisiche o molestie persistenti giustificano un licenziamento immediato anche senza ammonimento. Per una singola osservazione allusiva è invece di regola indicato prima un ammonimento.",
+   "kurzgesagt": [
+    "Il datore di lavoro deve prevenire le molestie e dare seguito alle accuse (art. 328 CO, art. 4 LPar).",
+    "Aggressioni fisiche e molestie persistenti possono giustificare un licenziamento immediato senza ammonimento.",
+    "Una singola osservazione allusiva porta di regola prima a un ammonimento.",
+    "L’accertamento deve iniziare subito, essere corretto e comprendere l’audizione della persona accusata."
+   ],
+   "sections": [
+    {
+     "h": "Dovere di protezione e causa grave",
+     "p": [
+      "La molestia sessuale è ogni comportamento indesiderato a sfondo sessuale che lede la dignità: aggressioni, avances sotto pressione, osservazioni allusive, esibizione di materiale pornografico. Il datore di lavoro deve prevenire e agire in caso di accuse; se non lo fa, può dovere un’indennità alla persona interessata (art. 5 cpv. 3 LPar).",
+      "Nei confronti della persona molestatrice il licenziamento immediato è giustificato se il comportamento è grave: aggressioni fisiche, minacce, molestie persistenti nonostante il rifiuto. Nei casi più lievi i tribunali esigono di regola che prima sia stato dato un ammonimento."
+     ]
+    },
+    {
+     "h": "L’accertamento è decisivo",
+     "p": [
+      "Spesso le accuse si riducono a parola contro parola. Accerta quindi subito e in modo strutturato: raccogliere le dichiarazioni della persona interessata e dei testimoni, mettere al sicuro i messaggi, confrontare la persona accusata con le accuse concrete e sentirla. Un’indagine esterna può essere utile, ma deve essere conclusa rapidamente.",
+      "Concluso l’accertamento devi decidere rapidamente. La giurisprudenza ti lascia di regola due o tre giorni lavorativi per decidere. Un licenziamento immediato ingiustificato pone comunque fine subito al rapporto di lavoro. Devi però il salario fino alla fine del termine di disdetta ordinario, dedotto quanto la persona ha risparmiato o guadagnato altrove (art. 337c cpv. 1 e 2 CO), e inoltre un’indennità fino a sei mesi di salario (art. 337c cpv. 3 CO)."
+     ]
+    },
+    {
+     "h": "Poche sentenze, una linea chiara",
+     "p": [
+      "Sui licenziamenti immediati per molestie sessuali sono pubblicate solo poche sentenze. Davanti ai tribunali arrivano soprattutto i casi controversi, per esempio quando è parola contro parola. Tanto più importanti sono un accertamento accurato e le prove; le aggressioni provate sono state confermate dai tribunali come causa grave."
+     ]
+    }
+   ],
+   "varianten": [
+    "Aggressione fisica o molestie persistenti, provate",
+    "Singola osservazione allusiva, nessun ammonimento",
+    "Osservazioni allusive ripetute nonostante un ammonimento",
+    "Parola contro parola, accusa non provata"
+   ],
+   "beispiele": [
+    "Il Tribunale federale ha confermato il licenziamento immediato di un lavoratore per molestie sessuali sul posto di lavoro.",
+    "Contro un vicepresidente di un gruppo informatico vengono sollevate accuse di molestie sessuali; dopo un’indagine interna segue il licenziamento immediato. I tribunali lo hanno ritenuto giustificato."
+   ],
+   "checkliste": [
+    {
+     "t": "Proteggere la persona interessata",
+     "d": "Misure immediate come impieghi separati, senza svantaggiarla."
+    },
+    {
+     "t": "Mettere al sicuro dichiarazioni e prove",
+     "d": "Messaggi, testimoni, date; mettere tutto per iscritto."
+    },
+    {
+     "t": "Sentire la persona accusata",
+     "d": "Con accuse concrete, non con allusioni generiche."
+    },
+    {
+     "t": "Concludere rapidamente e decidere",
+     "d": "Entro pochi giorni lavorativi dalla conclusione dell’accertamento."
+    },
+    {
+     "t": "Nei casi più lievi ammonire",
+     "d": "Per iscritto, con una chiara comminatoria del licenziamento immediato in caso di recidiva."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Un’osservazione allusiva basta per un licenziamento immediato?",
+     "a": "Di regola no. Per una singola osservazione piuttosto lieve è indicato un ammonimento scritto. Se il comportamento si ripete nonostante l’ammonimento, il licenziamento immediato è di regola giustificato."
+    },
+    {
+     "q": "Posso esonerare dal lavoro durante un’indagine interna?",
+     "a": "Sì. Un esonero durante l’accertamento è ammesso e protegge le persone coinvolte. L’indagine deve però essere condotta rapidamente, altrimenti un licenziamento immediato successivo arriva troppo tardi."
+    },
+    {
+     "q": "Cosa rischio se non faccio nulla?",
+     "a": "Chi non dà seguito alle accuse viola il dovere di protezione. La persona molestata può chiedere un’indennità fino a sei mesi di salario, calcolata sul salario medio svizzero, se il datore di lavoro non prova di aver fatto quanto ragionevolmente possibile per prevenire le molestie (art. 5 cpv. 3 LPar)."
+    }
+   ]
+  },
+  "fristlose-kuendigung-taetlichkeit": {
+   "short": "Vie di fatto e minacce",
+   "title": "Licenziamento immediato per vie di fatto o minacce",
+   "seo_title": "Licenziamento immediato per vie di fatto o minacce",
+   "description": "Aggressione a un collega, minaccia al capo: quando la violenza sul lavoro giustifica un licenziamento immediato e quando un litigio non basta.",
+   "kurz": "Un’aggressione fisica giustifica il licenziamento immediato, anche dopo molti anni di servizio. Uno spintone senza ferite spesso no.",
+   "lead": "Un’aggressione fisica contro superiori, colleghi o clientela e minacce serie sono tra i motivi più chiari di licenziamento immediato, anche senza ammonimento e indipendentemente dall’anzianità. In caso di spintoni, di uno scatto d’ira senza ferite o di un litigio provocato anche dal datore di lavoro, il rischio è nettamente più alto.",
+   "kurzgesagt": [
+    "La violenza fisica e le minacce serie giustificano di regola il licenziamento immediato senza ammonimento.",
+    "Una lunga anzianità cambia poco: nessuno deve tollerare la violenza.",
+    "In caso di spintoni senza ferite contano le circostanze e un’eventuale provocazione.",
+    "Se il datore di lavoro ha contribuito al conflitto, per esempio con il mobbing, il licenziamento spesso non regge."
+   ],
+   "sections": [
+    {
+     "h": "Violenza sul posto di lavoro",
+     "p": [
+      "Chi aggredisce, ferisce o minaccia seriamente un’altra persona in azienda distrugge la base della collaborazione. Sei inoltre tenuto a proteggere gli altri collaboratori (art. 328 CO). Per questo i tribunali confermano regolarmente il licenziamento immediato quando l’aggressione è provata.",
+      "Meno chiari sono zuffe, spintoni, oggetti lanciati senza ferite o minacce pronunciate in un momento di rabbia. Contano allora l’occasione, un’eventuale provocazione, la posizione delle persone coinvolte e se la persona si è poi scusata."
+     ]
+    },
+    {
+     "h": "Accertare correttamente i fatti",
+     "p": [
+      "Interroga subito e separatamente le persone coinvolte e i testimoni, fai documentare le ferite da un medico e annota chi ha iniziato il litigio. Se ti basi solo sul racconto di una parte, rischi che il tribunale non consideri provati i fatti.",
+      "Appena conosci il motivo devi decidere rapidamente. Il Tribunale federale concede di regola un tempo di riflessione di due o tre giorni lavorativi. Se servono accertamenti, devono iniziare subito ed essere conclusi rapidamente. Chi aspetta dimostra che la collaborazione era ancora sopportabile e perde il diritto al licenziamento immediato.",
+      "Un licenziamento immediato ingiustificato pone comunque fine subito al rapporto di lavoro. Devi però il salario fino alla fine del termine di disdetta ordinario, dedotto quanto la persona ha risparmiato o guadagnato altrove (art. 337c cpv. 1 e 2 CO), e inoltre un’indennità fino a sei mesi di salario (art. 337c cpv. 3 CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Aggressione fisica o minaccia seria, provata",
+    "Aggressione fisica dopo 20 anni di servizio",
+    "Spintoni o scatto d’ira senza ferite",
+    "Solo il racconto di una parte, non provato"
+   ],
+   "beispiele": [
+    "Un collaboratore assunto da nove anni afferra un collega per la nuca durante la pausa pranzo e lo ferisce. Il licenziamento immediato era giustificato.",
+    "Un cameriere, a lungo vittima di mobbing da parte del gerente, viene coinvolto in un alterco. Questo non giustificava il licenziamento immediato."
+   ],
+   "checkliste": [
+    {
+     "t": "Separare subito le persone coinvolte",
+     "d": "La protezione viene prima; se necessario esonerare dal lavoro."
+    },
+    {
+     "t": "Interrogare tutte le parti e i testimoni",
+     "d": "Separatamente, tempestivamente, con verbale."
+    },
+    {
+     "t": "Documentare le ferite",
+     "d": "Certificato medico, foto, rapporto di polizia se disponibile."
+    },
+    {
+     "t": "Esaminare i precedenti",
+     "d": "Ci sono state provocazioni, conflitti o mobbing di cui l’azienda è corresponsabile?"
+    },
+    {
+     "t": "Decidere entro pochi giorni lavorativi",
+     "d": "Annotare la cronologia."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Dopo un pugno devo prima ammonire?",
+     "a": "No. Un’aggressione fisica è una mancanza grave che giustifica il licenziamento immediato anche senza ammonimento preventivo, purché sia provata."
+    },
+    {
+     "q": "Una lunga anzianità protegge dal licenziamento immediato?",
+     "a": "In caso di violenza difficilmente. L’anzianità rientra nella ponderazione, ma un’aggressione fisica pesa di regola di più."
+    },
+    {
+     "q": "Cosa vale in caso di minaccia?",
+     "a": "Una minaccia seria contro l’integrità fisica o la vita può bastare. Un’espressione sconsiderata durante un litigio, per la quale la persona si scusa, di regola non basta; è allora indicato un ammonimento."
+    }
+   ]
+  },
+  "fristlose-kuendigung-fernbleiben": {
+   "short": "Assenza e rifiuto di lavorare",
+   "title": "Licenziamento immediato per assenza o rifiuto di lavorare",
+   "seo_title": "Licenziamento immediato per rifiuto di lavorare",
+   "description": "Assenza ingiustificata, vacanze prese senza permesso, rifiuto di lavorare: quando un licenziamento immediato regge e perché conta prima la diffida.",
+   "kurz": "Il caso di lite più frequente. Di regola il licenziamento immediato regge solo se prima c’è stata una diffida a rientrare o un ammonimento.",
+   "lead": "L’assenza ingiustificata, le vacanze prese senza permesso e il rifiuto di lavorare sono il motivo più frequente di lite su un licenziamento immediato, e il datore di lavoro spesso la perde. Il motivo: nella maggior parte dei casi i tribunali esigono che la persona sia stata prima diffidata a riprendere il lavoro o ammonita.",
+   "kurzgesagt": [
+    "Se qualcuno manca senza giustificazione, diffidalo prima per iscritto a riprendere il lavoro e commina il licenziamento immediato.",
+    "Vacanze prese nonostante un divieto espresso e un rifiuto ostinato di lavorare nonostante un ammonimento giustificano il licenziamento immediato.",
+    "Se la persona non si presenta più, può esserci un abbandono dell’impiego (art. 337d CO): allora non devi dare la disdetta.",
+    "Se la persona è malata conta il certificato medico; senza averle chiesto di presentarlo, un licenziamento immediato è rischioso."
+   ],
+   "sections": [
+    {
+     "h": "Prima diffidare, poi licenziare",
+     "p": [
+      "Un singolo giorno di assenza ingiustificata o un ritardo raramente pesa tanto da far reggere un licenziamento immediato senza preavviso. Scrivi alla persona, invitala a presentarsi subito al lavoro o a giustificare l’assenza e annuncia il licenziamento immediato in caso di rifiuto. Se non reagisce, il licenziamento è molto più fondato.",
+      "Diverso è il caso di vacanze prese senza permesso nonostante un rifiuto espresso o quando qualcuno rifiuta ostinatamente di lavorare nonostante un ammonimento: qui i tribunali confermano regolarmente il licenziamento immediato. Dopo diversi anni di servizio senza contestazioni valutano però più severamente se un ammonimento non sarebbe bastato."
+     ]
+    },
+    {
+     "h": "Abbandono dell’impiego",
+     "p": [
+      "Se la persona resta definitivamente assente senza una causa grave, ha abbandonato l’impiego (art. 337d CO). Non devi allora dare la disdetta e puoi chiedere un’indennità pari a un quarto del salario mensile, oltre al risarcimento di un eventuale danno supplementare. È importante che l’abbandono sia chiaro: in caso di malattia o di situazione poco chiara, prima informarsi e diffidare."
+     ]
+    },
+    {
+     "h": "Conseguenze di un licenziamento affrettato",
+     "p": [
+      "Un licenziamento immediato ingiustificato pone comunque fine subito al rapporto di lavoro. Devi però il salario fino alla fine del termine di disdetta ordinario, dedotto quanto la persona ha risparmiato o guadagnato altrove (art. 337c cpv. 1 e 2 CO), e inoltre un’indennità fino a sei mesi di salario (art. 337c cpv. 3 CO).",
+      "Proprio in caso di assenze risulta spesso a posteriori che la persona era malata. Un certificato medico, anche presentato in seguito, ha molto peso davanti al tribunale; puoi però chiedere una visita da parte di un medico di fiducia."
+     ]
+    }
+   ],
+   "varianten": [
+    "Vacanze prese o lavoro rifiutato nonostante un divieto espresso",
+    "Assenza ingiustificata, senza previa diffida a rientrare",
+    "Nuova assenza o nuovo rifiuto dopo un ammonimento scritto",
+    "Vacanze prese senza permesso dopo 8 anni di servizio"
+   ],
+   "beispiele": [
+    "Un collaboratore era stato ammonito per rifiuto di lavorare con la comminatoria del licenziamento immediato e poco dopo rifiuta di nuovo di svolgere il suo turno di pulizia. Il licenziamento immediato era giustificato.",
+    "Un’organizzazione licenzia con effetto immediato un collaboratore al decimo anno di servizio per assenza, senza averlo prima invitato a riprendere il lavoro o a giustificare la sua incapacità lavorativa. Il licenziamento immediato era ingiustificato."
+   ],
+   "checkliste": [
+    {
+     "t": "Diffidare per iscritto a rientrare",
+     "d": "Con un breve termine e la comminatoria del licenziamento immediato."
+    },
+    {
+     "t": "Chiedere un certificato medico",
+     "d": "In caso di malattia non licenziare, ma chiedere il certificato ed eventualmente un medico di fiducia."
+    },
+    {
+     "t": "Documentare il rifiuto delle vacanze",
+     "d": "Un no espresso per iscritto, con motivazione."
+    },
+    {
+     "t": "Ammonire in caso di rifiuto di lavorare",
+     "d": "Istruzione concreta, ammonimento scritto, poi agire in caso di recidiva."
+    },
+    {
+     "t": "Verificare l’abbandono dell’impiego",
+     "d": "Se la persona resta definitivamente assente, art. 337d CO invece della disdetta."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Dopo quanti giorni di assenza ingiustificata posso licenziare con effetto immediato?",
+     "a": "Non c’è un numero fisso. Decisivo è che prima diffidi la persona a rientrare e le commini il licenziamento. Se resta comunque assente, il licenziamento immediato è di regola giustificato, oppure c’è già un abbandono dell’impiego."
+    },
+    {
+     "q": "Le vacanze prese senza permesso giustificano un licenziamento immediato?",
+     "a": "Sì, se hai espressamente rifiutato le vacanze e la persona parte comunque. Se le hai solo non autorizzate, ma senza vietarle chiaramente, il rischio è più alto."
+    },
+    {
+     "q": "Cosa vale se la persona porta un certificato medico a posteriori?",
+     "a": "Un certificato medico, anche retroattivo, ha molto peso davanti al tribunale. In caso di dubbi puoi chiedere una visita dal medico di fiducia. Un licenziamento immediato per assenza è rischioso in questa situazione."
+    }
+   ]
+  },
+  "fristlose-kuendigung-krankheit-vorgetaeuscht": {
+   "short": "Malattia simulata",
+   "title": "Licenziamento immediato per malattia simulata",
+   "seo_title": "Licenziamento immediato per malattia simulata",
+   "description": "In malattia, ma al lavoro accessorio o in vacanza: quando un licenziamento immediato per malattia simulata regge e come procedere.",
+   "kurz": "Il licenziamento immediato regge solo se l’inganno è accertato. Il certificato medico ha molto peso davanti al tribunale.",
+   "lead": "Una malattia simulata è un inganno ai danni del datore di lavoro e può giustificare un licenziamento immediato. Nella pratica la maggior parte dei casi fallisce però sulla prova: un certificato medico ha molto peso davanti al tribunale, e non ogni attività durante un’incapacità per malattia dimostra che la persona era abile al lavoro.",
+   "kurzgesagt": [
+    "Se è accertato che la malattia era simulata, il licenziamento immediato è di regola giustificato.",
+    "Un’attività durante l’incapacità per malattia non prova automaticamente un inganno; a seconda della malattia è consentita o persino consigliata.",
+    "Lavorare per altri durante un’incapacità per malattia può invece bastare.",
+    "In caso di dubbi sul certificato medico: chiedere un medico di fiducia prima di licenziare."
+   ],
+   "sections": [
+    {
+     "h": "Il certificato medico e i suoi limiti",
+     "p": [
+      "Un certificato medico è un mezzo di prova forte, ma non una prova inconfutabile. Dubbi sorgono per esempio se è stato rilasciato retroattivamente, se si basa solo sulle dichiarazioni della persona o se il suo comportamento contraddice chiaramente l’incapacità lavorativa attestata. Puoi chiedere una visita da parte di un medico di fiducia; i costi sono a carico del datore di lavoro.",
+      "Essere inabili al lavoro non significa essere costretti a letto. Chi non può lavorare in cantiere per una lesione alla schiena può andare a passeggio; chi soffre di una malattia psichica può, secondo le circostanze, andare in vacanza. Decisivo è se il comportamento è compatibile con la concreta incapacità lavorativa e non mette a rischio la guarigione."
+     ]
+    },
+    {
+     "h": "Quando il licenziamento immediato regge",
+     "p": [
+      "È giustificato se l’inganno è accertato, per esempio perché durante l’incapacità per malattia la persona svolge un’altra attività lucrativa paragonabile al suo lavoro, o se è provato che ha inventato la malattia. Se invece l’incapacità lavorativa non è confutata, il licenziamento era di regola ingiustificato.",
+      "Considera anche la protezione dalla disdetta: una disdetta ordinaria durante il periodo di protezione sarebbe nulla (art. 336c CO), mentre il licenziamento immediato per cause gravi resta possibile. Un licenziamento immediato ingiustificato pone comunque fine subito al rapporto di lavoro. Devi però il salario fino alla fine del termine di disdetta ordinario, dedotto quanto la persona ha risparmiato o guadagnato altrove (art. 337c cpv. 1 e 2 CO), e inoltre un’indennità fino a sei mesi di salario (art. 337c cpv. 3 CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Malattia chiaramente simulata, provata",
+    "Attività durante l’incapacità per malattia, incapacità lavorativa non confutata",
+    "Solo un sospetto, senza medico di fiducia"
+   ],
+   "beispiele": [
+    "Un consulente alla clientela svolge un’altra attività lucrativa durante la sua incapacità lavorativa. Il licenziamento immediato era giustificato, un ammonimento preventivo non era necessario."
+   ],
+   "checkliste": [
+    {
+     "t": "Annotare concretamente i dubbi",
+     "d": "Cosa contraddice l’incapacità lavorativa attestata, con data e prove."
+    },
+    {
+     "t": "Chiedere un medico di fiducia",
+     "d": "Per iscritto, prima di trarre conclusioni."
+    },
+    {
+     "t": "Sentire la persona",
+     "d": "Spesso c’è una spiegazione compatibile con la malattia."
+    },
+    {
+     "t": "Nessuna sorveglianza senza base",
+     "d": "Investigatori privati e osservazioni sono ammessi solo in modo limitato e delicati nel processo."
+    },
+    {
+     "t": "Decidere rapidamente",
+     "d": "Appena l’inganno è accertato, entro pochi giorni lavorativi."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Un collaboratore in malattia può andare in vacanza?",
+     "a": "Dipende dalla malattia. Se il viaggio è compatibile con l’incapacità lavorativa e non mette a rischio la guarigione, è consentito. La persona dovrebbe informarti; puoi chiedere una conferma del medico."
+    },
+    {
+     "q": "Posso mettere in dubbio un certificato medico?",
+     "a": "Sì, in caso di dubbi fondati. Chiedi una visita dal medico di fiducia. La sola impressione personale non basta davanti al tribunale per invalidare il certificato."
+    },
+    {
+     "q": "Il periodo di protezione vale anche per un licenziamento immediato?",
+     "a": "No. I periodi di protezione secondo l’art. 336c CO valgono solo per le disdette ordinarie. Un licenziamento immediato per cause gravi è possibile anche durante una malattia."
+    }
+   ]
+  },
+  "fristlose-kuendigung-verdacht": {
+   "short": "Licenziamento su sospetto",
+   "title": "Licenziamento immediato su sospetto: quando regge",
+   "seo_title": "Licenziamento immediato su sospetto: rischio per il datore di lavoro",
+   "description": "Licenziare con effetto immediato anche se l’accusa non è provata? Cosa dice il Tribunale federale sul licenziamento su sospetto e come ridurre il rischio.",
+   "kurz": "Il rischio della prova è a carico del datore di lavoro. Se l’accusa non può essere provata, il licenziamento è di regola ingiustificato.",
+   "lead": "Spesso all’inizio c’è solo un sospetto: manca denaro, una collega solleva accuse, sono usciti dati. Se licenzi con effetto immediato e in seguito non puoi provare l’accusa, il licenziamento è di regola ingiustificato. Solo eccezionalmente può bastare già un sospetto grave.",
+   "kurzgesagt": [
+    "Se il sospetto si rivela infondato o non può essere provato, ne porti le conseguenze: il licenziamento è di regola ingiustificato.",
+    "Il Tribunale federale non esclude che il sospetto di una mancanza grave basti, se il datore di lavoro ha fatto tutto quanto ragionevolmente possibile per accertare i fatti.",
+    "Gli accertamenti devono iniziare subito; chi aspetta perde il diritto al licenziamento immediato.",
+    "Spesso una disdetta ordinaria con esonero dal lavoro è la soluzione più sicura."
+   ],
+   "sections": [
+    {
+     "h": "Cosa dice il Tribunale federale",
+     "p": [
+      "Se un sospetto si rivela infondato, il datore di lavoro deve portare le conseguenze della mancanza di prove: il licenziamento immediato è allora di regola ingiustificato. Un’eccezione può valere se la persona ha impedito l’accertamento dei fatti in modo sleale.",
+      "Allo stesso tempo il Tribunale federale non esclude che già il sospetto di un reato o di una mancanza grave possa giustificare un licenziamento immediato, anche se in seguito l’accusa non può essere provata. Presupposto è che il sospetto fosse serio e che il datore di lavoro abbia fatto tutto quanto ragionevolmente possibile per accertare i fatti. Non dovresti però farci affidamento: nelle sentenze pubblicate un licenziamento su semplice sospetto ha retto solo di rado."
+     ]
+    },
+    {
+     "h": "Accertare subito e correttamente",
+     "p": [
+      "Appena esiste un sospetto concreto, devi avviare senza indugio gli accertamenti necessari. Se lasci passare giorni o settimane, un licenziamento immediato successivo è tardivo. Durante l’accertamento puoi esonerare la persona dal lavoro.",
+      "Un accertamento corretto comprende: mettere al sicuro le prove, interrogare i testimoni, confrontare la persona con le accuse concrete e sentirla. Annota ogni passo con la data. Un licenziamento immediato ingiustificato pone comunque fine subito al rapporto di lavoro. Devi però il salario fino alla fine del termine di disdetta ordinario, dedotto quanto la persona ha risparmiato o guadagnato altrove (art. 337c cpv. 1 e 2 CO), e inoltre un’indennità fino a sei mesi di salario (art. 337c cpv. 3 CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Sospetto grave (p. es. furto), non provato",
+    "Sospetto nel frattempo provato o ammesso",
+    "Invece disdetta ordinaria, posto mantenuto, motivi documentati"
+   ],
+   "beispiele": [
+    "Il datore di lavoro aveva svolto tutti gli accertamenti ragionevolmente possibili per verificare il sospetto di un reato. Il sospetto giustificava il licenziamento immediato, anche se il comportamento si fosse poi rivelato non punibile.",
+    "Spariscono trucioli d’oro, un video mostra il collaboratore al cassetto in questione. Il furto non ha potuto essere provato: il licenziamento immediato era ingiustificato.",
+    "In caso di sospetto concreto gli accertamenti devono iniziare senza indugio; chi aspetta perde il diritto al licenziamento immediato (diritto del personale pubblico, applicato allo stesso modo nel diritto privato)."
+   ],
+   "checkliste": [
+    {
+     "t": "Avviare subito l’accertamento",
+     "d": "Lo stesso giorno o il giorno lavorativo successivo, documentare la cronologia."
+    },
+    {
+     "t": "Esonerare la persona dal lavoro",
+     "d": "Protegge prove e persone coinvolte, senza anticipare il licenziamento."
+    },
+    {
+     "t": "Mettere al sicuro prove e testimoni",
+     "d": "Prima del colloquio con la persona sospettata."
+    },
+    {
+     "t": "Sentire e verbalizzare",
+     "d": "Accuse concrete, possibilità di prendere posizione."
+    },
+    {
+     "t": "Valutare onestamente il risultato",
+     "d": "Se non basta come prova, meglio disdire in via ordinaria."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Posso licenziare con effetto immediato su semplice sospetto?",
+     "a": "È rischioso. Se l’accusa non può essere provata davanti al tribunale, il licenziamento è di regola ingiustificato. Solo eccezionalmente basta un sospetto grave, se hai fatto tutto quanto ragionevolmente possibile per accertare i fatti."
+    },
+    {
+     "q": "Quanto può durare un’indagine interna?",
+     "a": "Quanto necessario, ma senza ritardi. Deve iniziare subito ed essere condotta rapidamente. Conclusa l’indagine hai di regola due o tre giorni lavorativi per decidere."
+    },
+    {
+     "q": "Devo attendere il procedimento penale?",
+     "a": "No, e di regola sarebbe poi troppo tardi per un licenziamento immediato. Se il procedimento penale si conclude senza condanna, il licenziamento è però spesso giudicato ingiustificato."
+    }
+   ]
+  },
+  "kuendigung-nach-krankheit": {
+   "short": "Disdetta dopo una lunga malattia",
+   "title": "Disdetta dopo una lunga malattia: cosa vale dopo il periodo di protezione",
+   "seo_title": "Disdetta dopo una lunga malattia: periodo di protezione e rischio",
+   "description": "Dopo il periodo di protezione si può disdire, anche se la malattia continua. Quando la disdetta è comunque abusiva e cosa devi verificare.",
+   "kurz": "Dopo il periodo di protezione la disdetta è ammessa. Diventa rischiosa se l’azienda ha contribuito alla malattia.",
+   "lead": "Trascorso il periodo di protezione, puoi disdire il rapporto anche con una persona ancora malata. La disdetta non è allora né nulla né automaticamente abusiva. Un rischio esiste soprattutto se l’azienda ha contribuito alla malattia, per esempio non proteggendo dal mobbing, o se la persona viene licenziata senza colloquio dopo molti anni di servizio.",
+   "kurzgesagt": [
+    "Durante il periodo di protezione una disdetta ordinaria è nulla: 30 giorni nel primo anno di servizio, 90 giorni dal secondo, 180 giorni dal sesto.",
+    "Trascorso il periodo di protezione puoi disdire, anche se la malattia continua.",
+    "La disdetta è abusiva solo eccezionalmente, per esempio se il datore di lavoro ha causato la malattia.",
+    "Ogni nuova malattia non collegata fa decorrere un proprio periodo di protezione."
+   ],
+   "sections": [
+    {
+     "h": "Calcolare correttamente il periodo di protezione",
+     "p": [
+      "Dopo il periodo di prova non puoi disdire durante un’incapacità lavorativa incolpevole dovuta a malattia o infortunio: nel primo anno di servizio per 30 giorni, dal secondo al quinto anno di servizio per 90 giorni e dal sesto anno di servizio per 180 giorni (art. 336c cpv. 1 lett. b CO). Una disdetta data in questo periodo è nulla; devi ripeterla dopo la scadenza.",
+      "Il periodo di protezione vale per ogni malattia. Una ricaduta della stessa malattia non fa decorrere un nuovo periodo, una nuova malattia indipendente invece sì. Se la malattia sopraggiunge durante un termine di disdetta già in corso, questo è sospeso e si prolunga fino al termine successivo, di regola la fine del mese (art. 336c cpv. 2 e 3 CO)."
+     ]
+    },
+    {
+     "h": "Dopo il periodo di protezione: quando diventa delicato",
+     "p": [
+      "Il Tribunale federale ha confermato che dopo la scadenza del periodo di protezione si può disdire anche durante una malattia che continua. Se un conflitto sul lavoro ha portato alla malattia, la disdetta di principio non è abusiva. Diverso può essere il caso se il datore di lavoro ha causato direttamente la malattia, per esempio perché non ha fatto nulla contro il mobbing nonostante le segnalazioni.",
+      "È abusiva anche una disdetta a causa di una malattia che non pregiudica affatto il lavoro (art. 336 cpv. 1 lett. a CO). Per i collaboratori anziani e di lunga data i tribunali esigono inoltre che tu senta prima la persona ed esamini soluzioni meno incisive."
+     ]
+    },
+    {
+     "h": "Salario, indennità giornaliera di malattia e uscita",
+     "p": [
+      "Prima della disdetta chiarisci cosa succede con l’indennità giornaliera di malattia. Molte polizze continuano a pagare per un caso in corso anche dopo l’uscita; la persona deve inoltre essere informata sul suo diritto di passare all’assicurazione individuale. Se questa informazione manca, può costare caro."
+     ]
+    }
+   ],
+   "varianten": [
+    "Periodo di protezione scaduto, malattia non causata dall’azienda",
+    "Come sopra, ma senza colloquio preventivo con la persona",
+    "58 anni, 20 anni di servizio, sentito prima",
+    "58 anni, 20 anni di servizio, senza audizione"
+   ],
+   "beispiele": [
+    "Dopo la scadenza del periodo di protezione si può disdire anche durante una malattia che continua. Se un conflitto sul lavoro ha portato alla malattia psichica, la disdetta di principio non è abusiva.",
+    "La disdetta di una lavoratrice a causa della sua allergia al fumo era abusiva, perché il datore di lavoro non aveva fatto quanto ragionevolmente possibile per proteggerne la salute.",
+    "Ogni malattia e ogni infortunio ha un proprio periodo di protezione; i periodi non si sommano in un credito annuale."
+   ],
+   "checkliste": [
+    {
+     "t": "Calcolare esattamente il periodo di protezione",
+     "d": "Inizio dell’incapacità lavorativa, anno di servizio, stessa o nuova malattia."
+    },
+    {
+     "t": "Pianificare la notifica dopo la scadenza",
+     "d": "Determinante è la ricezione della disdetta, non la data sulla lettera."
+    },
+    {
+     "t": "Condurre un colloquio",
+     "d": "Soprattutto con collaboratori di lunga data: sentire, esaminare alternative, verbalizzare."
+    },
+    {
+     "t": "Esaminare il proprio ruolo",
+     "d": "C’erano segnali di mobbing o sovraccarico a cui l’azienda non ha reagito?"
+    },
+    {
+     "t": "Chiarire indennità giornaliera e passaggio",
+     "d": "Informare l’assicurazione, informare la persona sul diritto di passaggio."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Posso disdire il rapporto con una collaboratrice malata?",
+     "a": "Dopo la scadenza del periodo di protezione sì, anche se è ancora malata. Durante il periodo di protezione una disdetta ordinaria è nulla."
+    },
+    {
+     "q": "Una disdetta per malattie frequenti è abusiva?",
+     "a": "No, se le assenze pregiudicano effettivamente l’azienda. È abusiva una disdetta a causa di una malattia che non pregiudica il lavoro, o se il datore di lavoro ha causato egli stesso la malattia."
+    },
+    {
+     "q": "Cosa succede se do la disdetta durante il periodo di protezione?",
+     "a": "La disdetta è nulla, quindi senza effetto. Devi darla di nuovo dopo la scadenza del periodo di protezione. Fino ad allora il salario è dovuto nel quadro della continuazione del pagamento del salario o dell’indennità giornaliera di malattia."
+    }
+   ]
+  },
+  "rachekuendigung": {
+   "short": "Disdetta dopo una rivendicazione salariale o un reclamo",
+   "title": "Disdetta per ritorsione: disdetta dopo una rivendicazione salariale o un reclamo",
+   "seo_title": "Disdetta per ritorsione: disdetta dopo una rivendicazione",
+   "description": "Disdetta poco dopo una rivendicazione salariale, un’azione per ore supplementari o un reclamo: quando è abusiva come ritorsione e come tutelarti.",
+   "kurz": "Se disdici poco dopo una rivendicazione legittima, i tribunali sospettano presto una ritorsione. Il vero motivo deve essere provato.",
+   "lead": "Una disdetta data perché la persona fa valere pretese legittime, per esempio salario arretrato, ore supplementari o protezione dal mobbing, è abusiva (art. 336 cpv. 1 lett. d CO). Resta valida, ma può costare un’indennità fino a sei mesi di salario. Dopo un reclamo per discriminazione il tribunale può persino annullare la disdetta.",
+   "kurzgesagt": [
+    "La disdetta è abusiva se le pretese fatte valere ne sono state il motivo determinante.",
+    "Se la disdetta segue di poco la rivendicazione, è un indizio forte; devi allora provare un altro motivo, reale.",
+    "La rivendicazione non deve per forza essere fondata; basta che la persona l’abbia sollevata in buona fede.",
+    "Dopo un reclamo per discriminazione l’art. 10 LPar protegge in modo particolare: durante la procedura e per sei mesi dopo."
+   ],
+   "sections": [
+    {
+     "h": "Quando una disdetta è una ritorsione",
+     "p": [
+      "La persona deve aver fatto valere in buona fede pretese derivanti dal rapporto di lavoro: salario, ore supplementari, vacanze, spese, un certificato di lavoro corretto, protezione dal mobbing o dalle molestie. Che avesse ragione o no non ha importanza, purché non abbia agito in modo abusivo.",
+      "La disdetta è abusiva solo se la rivendicazione è stata la causa della decisione. La persona deve provarlo, ma i tribunali si accontentano di indizi: una disdetta pochi giorni o settimane dopo la rivendicazione, nessuna critica prima, buone valutazioni. Devi allora rendere verosimile un altro motivo, reale."
+     ]
+    },
+    {
+     "h": "Dopo un reclamo per discriminazione",
+     "p": [
+      "Se una persona si è lamentata in azienda di discriminazione o molestie sessuali o ha avviato una procedura secondo la legge sulla parità dei sessi, una disdetta senza motivo giustificato è impugnabile: durante la procedura e per sei mesi dopo (art. 10 LPar). Il tribunale può annullare la disdetta e ordinare la riassunzione provvisoria."
+     ]
+    },
+    {
+     "h": "Come ridurre il rischio",
+     "p": [
+      "Documenta i problemi di prestazione o di comportamento man mano, non solo dopo la rivendicazione. Tratta la rivendicazione in modo oggettivo e separato dalla questione della disdetta. E se una disdetta per altri motivi è inevitabile: esponi i motivi per iscritto ed evita che tra rivendicazione e disdetta nasca l’impressione di una reazione.",
+      "La persona deve fare opposizione per iscritto entro la fine del termine di disdetta e promuovere l’azione entro 180 giorni dalla fine del rapporto di lavoro (art. 336b CO). Senza opposizione l’indennità non è dovuta."
+     ]
+    }
+   ],
+   "varianten": [
+    "Disdetta poco dopo una rivendicazione di salario o ore supplementari",
+    "Contemporaneamente problemi di prestazione, ma non documentati",
+    "Problemi di prestazione già documentati con cura in precedenza",
+    "Disdetta dopo un reclamo per discriminazione"
+   ],
+   "beispiele": [
+    "C’è disdetta per ritorsione solo se le pretese fatte valere in buona fede sono state la causa della disdetta. Il datore di lavoro non deve tollerare all’infinito un comportamento che alimenta i conflitti.",
+    "Dopo un reclamo interno per discriminazione un ospedale ha disdetto il rapporto di lavoro. La Corte suprema del Canton Berna ha ammesso una disdetta per ritorsione secondo l’art. 10 LPar.",
+    "Se la partecipazione a uno sciopero lecito è il motivo determinante, la disdetta è abusiva."
+   ],
+   "checkliste": [
+    {
+     "t": "Verificare il nesso temporale",
+     "d": "Una rivendicazione o un reclamo risale solo a poche settimane fa?"
+    },
+    {
+     "t": "Provare il vero motivo",
+     "d": "Con documenti nati prima della rivendicazione."
+    },
+    {
+     "t": "Evadere la rivendicazione in modo oggettivo",
+     "d": "Pagare le pretese fondate, respingere per iscritto e con motivazione quelle contestate."
+    },
+    {
+     "t": "Essere particolarmente prudenti dopo un reclamo secondo la LPar",
+     "d": "Durante la procedura e per sei mesi dopo disdire solo per un motivo giustificato."
+    },
+    {
+     "t": "Motivare la disdetta",
+     "d": "Su richiesta per iscritto (art. 335 cpv. 2 CO), in modo oggettivo e con il vero motivo."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Che cos’è una disdetta per ritorsione?",
+     "a": "Una disdetta data perché la persona ha fatto valere in buona fede pretese derivanti dal rapporto di lavoro, per esempio salario o ore supplementari. È abusiva, ma resta valida; il tribunale può riconoscere un’indennità fino a sei mesi di salario."
+    },
+    {
+     "q": "Quanto tempo deve passare tra rivendicazione e disdetta?",
+     "a": "Non c’è un termine fisso. Più breve è l’intervallo e meno è documentato prima, più il tribunale presumerà un nesso. Decisivo è che tu possa provare un altro motivo, reale."
+    },
+    {
+     "q": "Il tribunale può annullare la disdetta?",
+     "a": "In caso di disdetta abusiva secondo il CO no, c’è solo un’indennità. Dopo un reclamo per discriminazione il tribunale può annullare la disdetta secondo l’art. 10 LPar."
+    }
+   ]
+  },
+  "kuendigung-schwangerschaft": {
+   "short": "Gravidanza e maternità",
+   "title": "Disdetta durante la gravidanza e dopo il parto",
+   "seo_title": "Disdetta durante la gravidanza: cosa può fare il datore di lavoro",
+   "description": "Protezione durante la gravidanza e 16 settimane dopo il parto, periodo di prova, rientro dal congedo di maternità: cosa vale per i datori di lavoro.",
+   "kurz": "Durante la gravidanza e nelle 16 settimane dopo il parto una disdetta ordinaria è nulla.",
+   "lead": "Dopo il periodo di prova una disdetta ordinaria è nulla durante tutta la gravidanza e nelle 16 settimane dopo il parto (art. 336c CO). La protezione inizia con il concepimento, anche se nessuno lo sa ancora. Una disdetta a causa della gravidanza è inoltre sempre discriminatoria, anche durante il periodo di prova.",
+   "kurzgesagt": [
+    "Durante la gravidanza e nelle 16 settimane dopo il parto una disdetta ordinaria è nulla.",
+    "Determinante è la ricezione della disdetta; la gravidanza inizia con il concepimento.",
+    "Se la disdetta è stata data prima della gravidanza, il termine di disdetta è sospeso e poi riprende a decorrere.",
+    "Nel periodo di prova non c’è periodo di protezione, ma una disdetta a causa della gravidanza viola la legge sulla parità dei sessi."
+   ],
+   "sections": [
+    {
+     "h": "Periodo di protezione durante la gravidanza e dopo il parto",
+     "p": [
+      "Trascorso il periodo di prova non puoi disdire in via ordinaria il rapporto con una collaboratrice durante la gravidanza e nelle 16 settimane dopo il parto (art. 336c cpv. 1 lett. c CO). Una disdetta data comunque è nulla. Il Tribunale federale fa iniziare la gravidanza con il concepimento: se questo precede la ricezione della disdetta, la disdetta è nulla, anche se la donna stessa non ne sapeva ancora nulla.",
+      "Se hai dato la disdetta prima dell’inizio della gravidanza, la disdetta resta valida. Il termine di disdetta è però sospeso durante la gravidanza e le 16 settimane e poi riprende a decorrere, di regola fino alla fine del mese successivo (art. 336c cpv. 2 e 3 CO)."
+     ]
+    },
+    {
+     "h": "Periodo di prova, rientro e licenziamento immediato",
+     "p": [
+      "Nel periodo di prova non valgono periodi di protezione. Una disdetta a causa della gravidanza è però una discriminazione secondo la legge sulla parità dei sessi (art. 3 LPar) e può costare un’indennità fino a sei mesi di salario. Se disdici poco dopo essere venuto a conoscenza della gravidanza, devi poter provare un altro motivo.",
+      "Anche dopo il rientro dal congedo di maternità una disdetta a causa della maternità o del desiderio di lavorare a tempo parziale è delicata. Resta ammessa una disdetta per veri motivi economici o personali dopo la scadenza delle 16 settimane. Un licenziamento immediato per cause gravi è possibile in ogni momento; i periodi di protezione non valgono in questo caso."
+     ]
+    }
+   ],
+   "varianten": [
+    "Disdetta durante la gravidanza (dopo il periodo di prova)",
+    "Disdetta nel periodo di prova poco dopo l’annuncio della gravidanza",
+    "Dopo le 16 settimane, il posto viene davvero soppresso"
+   ],
+   "beispiele": [
+    "La gravidanza inizia con il concepimento. Nel caso deciso questo era avvenuto poco prima della ricezione della disdetta, che cadeva quindi nel periodo di protezione ed era nulla.",
+    "La protezione dalla disdetta abusiva vale anche nel periodo di prova, tenendo conto del suo scopo."
+   ],
+   "checkliste": [
+    {
+     "t": "Verificare il periodo di prova",
+     "d": "Se è scaduto, il periodo di protezione vale dal concepimento."
+    },
+    {
+     "t": "Annotare la ricezione della disdetta",
+     "d": "Decide la data della notifica, non la data della lettera."
+    },
+    {
+     "t": "In caso di gravidanza nota solo in seguito",
+     "d": "Verificare se la disdetta è nulla o se il termine è sospeso; in caso di dubbio disdire di nuovo."
+    },
+    {
+     "t": "Provare un altro motivo",
+     "d": "Documentare con particolare cura in caso di disdetta nel periodo di prova o dopo il rientro."
+    },
+    {
+     "t": "Gestire correttamente congedo di maternità e salario",
+     "d": "14 settimane di indennità di maternità, diritto alle vacanze, tempi per l’allattamento."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Posso disdire il rapporto con una collaboratrice incinta?",
+     "a": "Dopo il periodo di prova non in via ordinaria; la disdetta sarebbe nulla. Resta possibile solo un licenziamento immediato per cause gravi. Nel periodo di prova una disdetta è ammessa, ma non a causa della gravidanza."
+    },
+    {
+     "q": "Cosa vale se la collaboratrice scopre la gravidanza solo dopo la disdetta?",
+     "a": "Determinante è se la gravidanza era già iniziata al momento della ricezione della disdetta. In tal caso la disdetta è nulla. Se è iniziata solo dopo, il termine di disdetta è sospeso durante la gravidanza e nelle 16 settimane dopo il parto."
+    },
+    {
+     "q": "Quanto dura la protezione dalla disdetta dopo il parto?",
+     "a": "16 settimane dopo il parto. Il congedo di maternità dura 14 settimane; il periodo di protezione va quindi due settimane oltre."
+    }
+   ]
+  },
+  "kuendigung-ungenuegende-leistung": {
+   "short": "Prestazioni insufficienti",
+   "title": "Disdetta per prestazioni insufficienti",
+   "seo_title": "Disdetta per prestazioni insufficienti: rischio e procedura",
+   "description": "Disdetta per prestazioni scarse: ammessa se ben preparata. Documentazione, ammonimento, collaboratori anziani e perché l’immediato non regge quasi mai.",
+   "kurz": "Una disdetta ordinaria per prestazioni insufficienti è ammessa. Con effetto immediato non regge quasi mai.",
+   "lead": "Per prestazioni insufficienti puoi disdire in via ordinaria; in Svizzera vale la libertà di disdetta. Il rischio sta altrove: se manca ogni documentazione, la persona afferma presto che il vero motivo è un altro, per esempio una malattia, la sua età o una rivendicazione. Un licenziamento immediato per prestazioni insufficienti invece non regge quasi mai.",
+   "kurzgesagt": [
+    "Le prestazioni insufficienti sono un motivo ammesso per una disdetta ordinaria.",
+    "Colloqui, obiettivi e ammonimenti documentati proteggono dall’accusa di un motivo pretestuoso.",
+    "Per i collaboratori anziani e di lunga data i tribunali esigono di più: sentire, offrire aiuto, esaminare alternative.",
+    "Un licenziamento immediato per prestazioni scarse non è quasi mai giustificato."
+   ],
+   "sections": [
+    {
+     "h": "Libertà di disdetta con dei limiti",
+     "p": [
+      "Una disdetta ordinaria non richiede un motivo particolare. Prestazioni insufficienti, errori ripetuti o mancanza di idoneità sono senz’altro ammessi. Su richiesta devi motivare la disdetta per iscritto (art. 335 cpv. 2 CO), e la motivazione deve essere veritiera.",
+      "Diventa abusiva se le prestazioni sono solo un pretesto e il vero motivo è riprovevole: una malattia senza influsso sul lavoro, una gravidanza, una rivendicazione della persona, la sua età. Senza documenti difficilmente puoi dimostrare che le prestazioni erano il vero motivo."
+     ]
+    },
+    {
+     "h": "Disdire ben preparati",
+     "p": [
+      "Annota le lacune nei colloqui, fissa obiettivi chiari e un termine per migliorare e ammonisci per iscritto prima di disdire. Non è prescritto dalla legge, ma è la migliore protezione. Fai attenzione che certificato intermedio e valutazioni corrispondano al motivo della disdetta: chi ha appena attestato piena soddisfazione non è credibile.",
+      "Per i collaboratori anziani con molti anni di servizio vale un dovere di assistenza accresciuto. Informa presto, senti la persona ed esamina misure meno incisive, come un altro compito."
+     ]
+    },
+    {
+     "h": "Licenziamento immediato per prestazioni: quasi mai",
+     "p": [
+      "Prestazioni scarse non sono una causa grave per un licenziamento immediato, purché la persona non lavori male intenzionalmente o non ripeta errori gravi nonostante un ammonimento. Nelle sentenze pubblicate un licenziamento immediato per prestazioni insufficienti ha retto solo di rado."
+     ]
+    }
+   ],
+   "varianten": [
+    "Disdetta ordinaria, lacune documentate con cura",
+    "Disdetta ordinaria, niente o solo in parte documentato",
+    "58 anni, 20 anni di servizio, documentato, senza audizione",
+    "Licenziamento immediato per prestazioni insufficienti"
+   ],
+   "beispiele": [
+    "Un peggioramento del clima di lavoro giustifica una disdetta solo se il datore di lavoro ha prima adottato tutte le misure ragionevoli per distendere la situazione.",
+    "La disdetta di un collaboratore di 63 anni dopo 44 anni di servizio, poco prima del pensionamento e senza motivi sufficienti, era abusiva."
+   ],
+   "checkliste": [
+    {
+     "t": "Annotare concretamente le lacune",
+     "d": "Esempi, date, conseguenze, non solo impressioni."
+    },
+    {
+     "t": "Fissare obiettivi e un termine",
+     "d": "Concordarli per iscritto e seguirli."
+    },
+    {
+     "t": "Ammonire per iscritto",
+     "d": "Indicando che senza miglioramento seguirà la disdetta."
+    },
+    {
+     "t": "Confrontare certificati e valutazioni",
+     "d": "Nessuna contraddizione con il motivo della disdetta."
+    },
+    {
+     "t": "Escludere altri motivi",
+     "d": "Malattia, gravidanza, rivendicazioni, età: c’è un nesso temporale?"
+    }
+   ],
+   "faq": [
+    {
+     "q": "Devo ammonire prima di una disdetta per prestazioni insufficienti?",
+     "a": "La legge non lo esige. Un ammonimento con un termine per migliorare è però la prova migliore che le prestazioni erano il vero motivo, e per i collaboratori anziani e di lunga data praticamente un obbligo."
+    },
+    {
+     "q": "Posso licenziare con effetto immediato per prestazioni scarse?",
+     "a": "Quasi mai. Prestazioni scarse non sono una causa grave, a meno che la persona lavori male intenzionalmente o ripeta errori gravi nonostante un ammonimento."
+    },
+    {
+     "q": "Cosa rischio senza documentazione?",
+     "a": "La disdetta resta valida. Ma se la persona fa valere un motivo riprovevole, ti manca la controprova. Il tribunale può allora riconoscere un’indennità fino a sei mesi di salario."
+    }
+   ]
+  },
+  "kuendigung-wirtschaftliche-gruende": {
+   "short": "Soppressione di posti e ristrutturazione",
+   "title": "Disdetta per motivi economici: soppressione di posti e ristrutturazione",
+   "seo_title": "Disdetta per motivi economici: cosa devono sapere i datori di lavoro",
+   "description": "Soppressione di posti, riorganizzazione: quando la disdetta economica regge e quando licenziamento collettivo, età o nuova assunzione sono rischiosi.",
+   "kurz": "Se il posto viene davvero soppresso, il rischio è basso. Delicati sono nuova assunzione, collaboratori anziani e licenziamenti collettivi.",
+   "lead": "Motivi economici come una soppressione di posti, una riorganizzazione o un’esternalizzazione sono un motivo legittimo di disdetta. Il rischio è basso se il posto viene effettivamente soppresso. Diventa delicato se il posto viene subito rioccupato, se sono coinvolti collaboratori anziani e di lunga data o se è raggiunta la soglia del licenziamento collettivo.",
+   "kurzgesagt": [
+    "Se il posto viene soppresso, la disdetta di regola non è abusiva.",
+    "Se il posto viene rioccupato poco dopo, ciò indica un motivo pretestuoso.",
+    "Per i collaboratori anziani e di lunga data: informare presto, sentire ed esaminare alternative interne.",
+    "Da determinate soglie valgono le regole sul licenziamento collettivo, con consultazione e notifica all’ufficio cantonale del lavoro."
+   ],
+   "sections": [
+    {
+     "h": "Quando il motivo economico regge",
+     "p": [
+      "Un’azienda può riorganizzarsi, accorpare o esternalizzare compiti. La disdetta è allora oggettivamente fondata, anche se all’azienda nel complesso va bene. Importante è che il motivo sia vero: se il posto viene subito rimesso a concorso con un altro titolo, nasce il sospetto che dietro ci sia un altro motivo.",
+      "Nella scelta hai un margine di manovra, ma non è illimitato: una scelta secondo criteri riprovevoli come gravidanza, appartenenza sindacale o una malattia senza influsso sul lavoro è abusiva. I rappresentanti eletti dei lavoratori possono essere licenziati solo per un motivo giustificato; i motivi economici possono bastare (art. 336 cpv. 2 lett. b CO)."
+     ]
+    },
+    {
+     "h": "Collaboratori anziani e licenziamento collettivo",
+     "p": [
+      "Nei confronti dei collaboratori anziani con molti anni di servizio vale un dovere di assistenza accresciuto. Informa presto, senti la persona e verifica se esiste un altro posto in azienda. Una disdetta poco prima del pensionamento senza colloquio e senza esame di alternative è rischiosa.",
+      "C’è licenziamento collettivo quando entro 30 giorni vengono licenziate per motivi economici almeno 10 persone nelle aziende con più di 20 e meno di 100 lavoratori, almeno il 10 per cento nelle aziende con 100 a 299 lavoratori e almeno 30 persone nelle aziende più grandi (art. 335d CO). Devi allora consultare prima la rappresentanza dei lavoratori o il personale e informare l’ufficio cantonale del lavoro. Se manca la consultazione, la disdetta è abusiva; l’indennità ammonta al massimo a due mesi di salario (art. 336a cpv. 3 CO). Da 250 lavoratori e almeno 30 disdette esiste inoltre l’obbligo di un piano sociale (art. 335i CO)."
+     ]
+    }
+   ],
+   "varianten": [
+    "Il posto viene soppresso senza sostituzione",
+    "Il posto viene rioccupato o è previsto",
+    "58 anni, 20 anni di servizio, posto soppresso, sentito prima",
+    "58 anni, 20 anni di servizio, posto soppresso, senza audizione"
+   ],
+   "beispiele": [
+    "Anche nei confronti di un rappresentante eletto dei lavoratori un motivo economico può costituire un motivo giustificato di disdetta.",
+    "In caso di licenziamento collettivo la consultazione deve avvenire prima della decisione, affinché i lavoratori possano ancora influire.",
+    "La disdetta di un collaboratore di 63 anni dopo 44 anni di servizio, poco prima del pensionamento e senza motivi sufficienti, era abusiva."
+   ],
+   "checkliste": [
+    {
+     "t": "Mettere per iscritto il motivo",
+     "d": "Quale posto viene soppresso, perché, da quando."
+    },
+    {
+     "t": "Fare una scelta comprensibile",
+     "d": "Criteri oggettivi, nessun motivo riprovevole."
+    },
+    {
+     "t": "Verificare le soglie del licenziamento collettivo",
+     "d": "Sommare tutte le disdette nell’arco di 30 giorni."
+    },
+    {
+     "t": "Coinvolgere presto i collaboratori anziani",
+     "d": "Colloquio, alternative, sostegno; documentare tutto."
+    },
+    {
+     "t": "Evitare una nuova assunzione o motivarla",
+     "d": "Se viene creato un posto simile, provare la differenza."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Posso disdire anche se l’azienda fa utili?",
+     "a": "Sì. Anche un’azienda sana può riorganizzarsi e sopprimere posti. Decisivo è che il motivo esista davvero e non sia pretestuoso."
+    },
+    {
+     "q": "Da quando c’è un licenziamento collettivo?",
+     "a": "Quando entro 30 giorni, per motivi non inerenti alla persona, vengono licenziate almeno 10 persone nelle aziende con 21 a 99 lavoratori, almeno il 10 per cento in quelle con 100 a 299 e almeno 30 persone da 300 lavoratori."
+    },
+    {
+     "q": "Devo offrire un altro posto ai collaboratori anziani?",
+     "a": "Un obbligo generale non esiste. Per i collaboratori anziani e di lunga data i tribunali si aspettano però che tu prima informi, senta ed esamini alternative ragionevoli."
+    }
+   ]
+  }
+ }
+}

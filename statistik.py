@@ -5,6 +5,7 @@ erzeugt von scripts/urteilsstatistik_auswerten.py und scripts/urteilsstatistik_k
 Wird von build.py importiert: statistik.build(B).
 """
 import csv, io, json, os, re, statistics as st
+_EN = os.environ.get("HR_LANG") == "en"  # englische Fassung: Dezimalpunkt
 from collections import Counter, defaultdict
 
 DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "urteilsstatistik")
@@ -94,7 +95,7 @@ def fmt(x, d=1):
     if x is None:
         return "–"
     s = f"{x:.{d}f}".rstrip("0").rstrip(".") if d else f"{round(x)}"
-    return s.replace(".", ",")
+    return s if _EN else s.replace(".", ",")
 
 
 def chf(x):
@@ -360,7 +361,7 @@ def build_page(B_, R, BG, K):
            ("Woher stammen die Daten?",
             "Aus den veröffentlichten Entscheiden des Bundesgerichts und der kantonalen Gerichte, wie sie entscheidsuche.ch und opencaselaw.ch frei zugänglich sammeln. Die Auswertung erfolgt automatisch und wird monatlich aktualisiert; die Entschädigungen samt Dienstjahren und Alter wurden zusätzlich von Hand geprüft.")]
     # Erkenntnisse aus dem Kündigungscheck (von Hand geprüfte Ausgänge und Umstände); vorerst nur Deutsch
-    X = neu_abschnitte(B_, R, K, up) if not B_.TR else {}
+    X = neu_abschnitte(B_, R, K, up)
     faq = faq[:3] + X.get("faq", []) + faq[3:]
     faq_html = "".join(f'<details class="faq-item"><summary>{e(qq)}</summary><p>{e(a)}</p></details>' for qq, a in faq)
     if X.get("kpis"):
@@ -466,7 +467,12 @@ def build_page(B_, R, BG, K):
 
 def neu_abschnitte(B_, R, K, up):
     """Abschnitte der Urteils-Statistik aus den Erkenntnissen des Kündigungschecks: Ausgang der fristlosen Kündigung nach Grund
-    und Umständen (von Hand geprüft), Erfolgsquote bei missbräuchlicher Kündigung, Entschädigung nach Umstand, Genugtuung, Treffsicherheit."""
+    und Umständen (von Hand geprüft), Erfolgsquote bei missbräuchlicher Kündigung, Entschädigung nach Umstand, Genugtuung, Treffsicherheit.
+    Texte je Sprache in statistik_tx.py."""
+    import i18n
+    from statistik_tx import NX
+    T = NX.get(i18n.LANG, NX["de"])
+    en = i18n.LANG == "en"
     e = B_.e
     X = {}
     fq = fristlos_quoten()
@@ -475,78 +481,68 @@ def neu_abschnitte(B_, R, K, up):
     gwr = {x["ref"]: gw(x["date"]) for x in R["entsch"]}
     import faelle
     fs = {f.get("gruppe"): f for f in faelle.daten() if f.get("typ") == "fristlos"}
-    pc = lambda d: f"{d['p']} %" if d and d.get("p") is not None else "–"
+    proz = lambda p: f"{p}%" if en else f"{p} %"
+    pc = lambda d: proz(d["p"]) if d and d.get("p") is not None else "–"
+    kpi = lambda wert, txt, klein: f'  <div class="us-kpi"><b>{wert}</b><span>{txt}</span><small>{klein}</small></div>'
+    kpis = []
     if fq and fq.get("n"):
         G = fq["gruppen"]
-        rows = sorted(((FK_NAME[g], G[g]["p"], f"{G[g]['n']} Urteile") for g in FK_GRUPPEN if G[g]["n"] >= 8), key=lambda r: -r[1])
-        um = [("Vorfall bewiesen oder zugegeben", pc(fq["bewiesen"]), fq["bewiesen"]["n"]),
-              ("Nur Verdacht, im Prozess nicht bewiesen", pc(fq["verdacht"]), fq["verdacht"]["n"]),
-              ("Kader- oder Vertrauensstellung", pc(fq["kader"]), fq["kader"]["n"]),
-              ("Ohne Kader- oder Vertrauensstellung", pc(fq["kader0"]), fq["kader0"]["n"]),
-              ("Vorher wegen gleichen Verhaltens verwarnt", pc(fq["verwarnt"]), fq["verwarnt"]["n"]),
-              ("Keine Verwarnung erkennbar", pc(fq["verwarnt0"]), fq["verwarnt0"]["n"]),
-              ("Zu langes Zuwarten war ein Thema", pc(fq["zuwarten"]), fq["zuwarten"]["n"]),
-              ("Alle Urteile mit erkennbarem Grund", pc(fq["alle"]), fq["alle"]["n"])]
+        rows = sorted(((T["fk"][g], G[g]["p"], T["urteile"].format(n=G[g]["n"])) for g in FK_GRUPPEN if G[g]["n"] >= 8), key=lambda r: -r[1])
+        keys = ("bewiesen", "verdacht", "kader", "kader0", "verwarnt", "verwarnt0", "zuwarten", "alle")
+        um = [(lab, pc(fq[k]), fq[k]["n"]) for lab, k in zip(T["um"], keys)]
         links = " · ".join(f'<a href="{up}kuendigung/{fs[g]["slug"]}.html">{e(fs[g]["short"])}</a>' for g in ("dieb", "konk", "sex", "gew", "abw", "krank", "verdacht") if g in fs)
-        X["fristlos"] = f"""<h2 id="fristlos">Fristlose Kündigung: Wann sie vor Gericht hält</h2>
-<p>Bevor es um eine Entschädigung geht, entscheidet das Gericht, ob die fristlose Kündigung gerechtfertigt war. Dafür braucht es einen wichtigen Grund: einen Vorfall, der das Vertrauen so schwer erschüttert, dass die Zusammenarbeit bis zum Ende der Kündigungsfrist nicht mehr zumutbar ist (Art. 337 OR). Wir haben alle veröffentlichten Urteile zur fristlosen Kündigung von Hand gelesen und {fq["n"]} Fälle mit erkennbarem Grund eingeordnet. Insgesamt hielten die Gerichte die fristlose Kündigung in <b>{fq["alle"]["p"]} %</b> der Fälle für gerechtfertigt.</p>
-{bars(rows, maxv=100, note="Anteil der Urteile, in denen die fristlose Kündigung gerechtfertigt war, nach Kündigungsgrund (Gründe mit mindestens 8 Urteilen).")}
-<h3>Was die Chancen verändert</h3>
-<p>Über alle Gründe hinweg zeigen sich die Muster, nach denen auch der <a href="{up}rechner/entschaedigung.html">Kündigungscheck</a> fragt:</p>
-{table(["Umstand", "Kündigung gehalten", "Urteile"], um)}
-<ul class="us-facts">
-<li><b>Beweis:</b> War der Vorfall bewiesen oder zugegeben, hielt die Kündigung in {pc(fq["bewiesen"])} der Fälle, bei blossem Verdacht nur in {pc(fq["verdacht"])}. Ein Verdacht kann nur ausnahmsweise genügen, wenn er schwer wiegt und die Arbeitgeberin alles Zumutbare zur Abklärung getan hat.</li>
-<li><b>Stellung:</b> Bei Kader- und Vertrauenspersonen hielt die Kündigung in {pc(fq["kader"])}, sonst in {pc(fq["kader0"])}. An Personen in einer Vertrauensstellung legen Gerichte einen strengeren Massstab an.</li>
-<li><b>Verwarnung:</b> Nach einer Verwarnung wegen gleichen Verhaltens hielt die Kündigung in {pc(fq["verwarnt"])}, ohne Verwarnung in {pc(fq["verwarnt0"])}; beim unentschuldigten Fernbleiben in {pc(fq["abw_verwarnt"])} gegenüber {pc(fq["abw_verwarnt0"])}. Bei weniger schweren Verstössen setzt eine fristlose Kündigung in der Regel eine Verwarnung voraus.</li>
-<li><b>Reaktionszeit:</b> Wo das Zuwarten ein Thema war, hielt die Kündigung nur in {pc(fq["zuwarten"])}. Die fristlose Kündigung muss sofort ausgesprochen werden, in der Regel innert zwei bis drei Arbeitstagen, nachdem der Vorfall bekannt ist.</li>
-</ul>
-<p class="us-note">Vor Gericht kommen vor allem Grenzfälle; eindeutige Fälle werden selten eingeklagt. Die Quoten vergleichen die Gruppen untereinander und sind keine Prognose für einen einzelnen Fall. Der Kündigungscheck beurteilt das Risiko deshalb nach den Kriterien der Rechtsprechung (Schwere, Beweis, Verwarnung, Reaktionszeit) und nutzt die Urteile vor allem für die Höhe der Entschädigung.</p>
-{f'<p>Typische Fälle mit Beispielen aus der Rechtsprechung: {links}</p>' if links else ""}"""
+        lis = "".join(f"<li>{x}</li>" for x in (
+            T["li_b"].format(b=pc(fq["bewiesen"]), v=pc(fq["verdacht"])),
+            T["li_k"].format(k=pc(fq["kader"]), k0=pc(fq["kader0"])),
+            T["li_v"].format(v=pc(fq["verwarnt"]), v0=pc(fq["verwarnt0"]), a=pc(fq["abw_verwarnt"]), a0=pc(fq["abw_verwarnt0"])),
+            T["li_z"].format(z=pc(fq["zuwarten"]))))
+        X["fristlos"] = f"""<h2 id="fristlos">{T["fl_h"]}</h2>
+<p>{T["fl_p"].format(n=fq["n"], p=fq["alle"]["p"])}</p>
+{bars(rows, unit="%" if en else " %", maxv=100, note=T["fl_note"])}
+<h3>{T["ch_h"]}</h3>
+<p>{T["ch_p"].format(a=f'<a href="{up}rechner/entschaedigung.html">{T["kcheck"]}</a>')}</p>
+{table(T["th_um"], um)}
+<ul class="us-facts">{lis}</ul>
+<p class="us-note">{T["fl_grenz"]}</p>
+{f'<p>{T["fl_faelle"]} {links}</p>' if links else ""}"""
+        kpis.append(kpi(proz(fq["alle"]["p"]), T["kpi_fl"][0], T["kpi_fl"][1].format(n=fq["n"], v=pc(fq["verdacht"]))))
     if aus.get("336a"):
         a6 = aus["336a"]
-        X["missbrauch"] = f"""<h2 id="missbrauch">Missbräuchliche Kündigung: Wie oft Gerichte Missbrauch bejahen</h2>
-<p>Eine ordentliche Kündigung braucht keinen Grund. Missbräuchlich ist sie nur in den Fällen von Art. 336 OR, etwa als Rachekündigung, wegen einer persönlichen Eigenschaft oder wenn die Art der Kündigung die Persönlichkeit verletzt. Den Missbrauch muss die gekündigte Person beweisen. In den {chf(a6["n"])} ausgewerteten Urteilen sprach das Gericht in rund <b>{100 - a6["nichts"]} %</b> eine Entschädigung zu; in rund {a6["nichts"]} % ging die gekündigte Person leer aus.</p>
-{bars([("Missbrauch bejaht, Entschädigung zugesprochen", 100 - a6["nichts"], ""), ("Kein Missbrauch, keine Entschädigung", a6["nichts"], "")], maxv=100, note="Urteile des Bundesgerichts und kantonaler Gerichte zu Art. 336a OR, nach Aktualität gewichtet und auf 5 % gerundet; unsichere Fälle von Hand am Urteilstext geprüft, Parallelfälle einmal gezählt.")}"""
-        X["kpis"] = ""
-        if fq and fq.get("n"):
-            X["kpis"] += f'  <div class="us-kpi"><b>{fq["alle"]["p"]} %</b><span>der fristlosen Kündigungen hielten vor Gericht</span><small>{fq["n"]} von Hand geprüfte Urteile; bei blossem Verdacht {pc(fq["verdacht"])}</small></div>\n'
-        X["kpis"] += f'  <div class="us-kpi"><b>{a6["nichts"]} %</b><span>der Klagen wegen missbräuchlicher Kündigung ohne Entschädigung</span><small>aus {chf(a6["n"])} Urteilen; den Missbrauch muss die gekündigte Person beweisen</small></div>'
+        X["missbrauch"] = f"""<h2 id="missbrauch">{T["mb_h"]}</h2>
+<p>{T["mb_p"].format(n=chf(a6["n"]), ja=100 - a6["nichts"], nein=a6["nichts"])}</p>
+{bars([(T["mb_ja"], 100 - a6["nichts"], ""), (T["mb_nein"], a6["nichts"], "")], unit="%" if en else " %", maxv=100, note=T["mb_note"])}"""
+        kpis.append(kpi(proz(a6["nichts"]), T["kpi_mb"][0], T["kpi_mb"][1].format(n=chf(a6["n"]))))
     # Entschädigung nach Umstand
     def zelle(art, f):
         r = [(x["m"], gwr.get(x["r"], 1)) for x in data if x["a"] == art and x["m"] > 0 and (f is None or f in x["f"])]
         return f"{fmt(median(r))} ({len(r)})" if len(r) >= 5 else "–"
-    urows = [("Alle Urteile", zelle("336a", None), zelle("337c", None))] + [(FAKTOR_DE[f], zelle("336a", f), zelle("337c", f)) for f in ("persoenlichkeit", "anhoerung", "schwanger", "verdacht", "krankheit", "rache", "gewerkschaft")]
-    X["umstaende"] = f"""<h3>Entschädigung nach Umstand</h3>
-<p>Besonders ins Gewicht fällt die Art der Kündigung: Wer brüsk, ohne Anhörung oder auf demütigende Weise gekündigt wurde, erhielt deutlich mehr. Bei einer ungerechtfertigten fristlosen Kündigung liegen die Beträge tiefer, weil dort zusätzlich der Lohn bis zum Ende der Kündigungsfrist geschuldet ist.</p>
-{table(["Umstand", "Missbräuchliche Kündigung", "Fristlose Kündigung"], urows)}
-<p class="us-note">Median der Entschädigung in Monatslöhnen (nach Aktualität gewichtet), in Klammern die Anzahl Urteile mit diesem Umstand; «–» bei weniger als 5 Urteilen. Ein Urteil kann mehrere Umstände aufweisen.</p>"""
+    urows = [(T["fak"]["alle"], zelle("336a", None), zelle("337c", None))] + [(T["fak"][f], zelle("336a", f), zelle("337c", f)) for f in ("persoenlichkeit", "anhoerung", "schwanger", "verdacht", "krankheit", "rache", "gewerkschaft")]
+    X["umstaende"] = f"""<h3>{T["us_h"]}</h3>
+<p>{T["us_p"]}</p>
+{table(T["th_us"], urows)}
+<p class="us-note">{T["us_note"]}</p>"""
     gtd, gts = genugtuung()
     if gts.get("n"):
-        grows = [(GT_KAT[k], gts["kat"][k][0], f"CHF {chf(gts['kat'][k][1])}" if gts["kat"][k][0] >= 4 else "–") for k in GT_KAT if gts["kat"][k][0]]
-        X["genugtuung"] = f"""<h2 id="genugtuung">Genugtuung bei Persönlichkeitsverletzung</h2>
-<p>Die Entschädigung nach Art. 336a und 337c OR deckt die Kränkung durch die Kündigung bereits ab. Eine zusätzliche Genugtuung gibt es nur, wenn die Persönlichkeit darüber hinaus schwer verletzt wurde, etwa durch Mobbing, sexuelle Belästigung oder Rufschädigung (Art. 328 und 49 OR). In {gts["n"]} von Hand geprüften Urteilen zur Genugtuung sprachen die Gerichte in {gts["n_pos"]} Fällen einen Betrag zu, im Median <b>CHF {chf(gts["med"])}</b>; die mittlere Hälfte lag zwischen CHF {chf(gts["lo"])} und {chf(gts["hi"])}, der höchste Betrag bei CHF {chf(gts["max"])}. In {gts["n_null"]} Fällen gab es nichts.</p>
-{table(["Anlass", "Urteile", "Median"], grows)}
-<p class="us-note">Median nach Aktualität gewichtet; bei weniger als 4 Urteilen kein Wert.</p>"""
-        if X.get("kpis"):
-            X["kpis"] += f'\n  <div class="us-kpi"><b>{chf(gts["med"])}</b><span>Franken Genugtuung bei schwerer Persönlichkeitsverletzung</span><small>Median aus {gts["n_pos"]} Urteilen mit Betrag; in {gts["n_null"]} weiteren gab es nichts</small></div>'
+        grows = [(T["gt_kat"][k], gts["kat"][k][0], f"CHF {chf(gts['kat'][k][1])}" if gts["kat"][k][0] >= 4 else "–") for k in GT_KAT if gts["kat"][k][0]]
+        X["genugtuung"] = f"""<h2 id="genugtuung">{T["gt_h"]}</h2>
+<p>{T["gt_p"].format(n=gts["n"], n_pos=gts["n_pos"], med=chf(gts["med"]), lo=chf(gts["lo"]), hi=chf(gts["hi"]), max=chf(gts["max"]), n_null=gts["n_null"])}</p>
+{table(T["th_gt"], grows)}
+<p class="us-note">{T["gt_note"]}</p>"""
+        kpis.append(kpi(chf(gts["med"]), T["kpi_gt"][0], T["kpi_gt"][1].format(n=gts["n_pos"], n0=gts["n_null"])))
+    X["kpis"] = "\n".join(kpis)
     tref = treffsicherheit(data, koeffizienten(R), int((R.get("stand") or "2026")[:4]))
     meth = ""
     if fq and fq.get("n"):
-        meth += f"<p><b>Fristlose Kündigung:</b> Jedes veröffentlichte Urteil zur fristlosen Kündigung wurde von Hand gelesen und kodiert: Kündigungsgrund, ob der Vorfall bewiesen war, ob vorher verwarnt wurde, Kader- oder Vertrauensstellung, Dienstjahre, ob zu lange zugewartet wurde, und der Ausgang, geprüft an Erwägungen und Dispositiv. {fq['n_gelesen']} Urteile betreffen eine fristlose Kündigung durch die Arbeitgeberin, bei {fq['n']} davon ist der Grund erkennbar. Parallelfälle derselben Streitigkeit zählen einmal.</p>"
+        meth += f"<p>{T['me_fl'].format(n1=fq['n_gelesen'], n=fq['n'])}</p>"
     if tref.get("336a") and tref.get("337c"):
         t6, t7 = tref["336a"], tref["337c"]
-        meth += (f"<p><b>Treffsicherheit des Kündigungschecks:</b> Für jedes der {t6['n'] + t7['n']} Urteile mit bezifferter Entschädigung hat der Kündigungscheck die Spanne berechnet, ohne dieses Urteil zu kennen. "
-                 f"Der tatsächliche Betrag lag bei der missbräuchlichen Kündigung in {t6['spanne']} %, bei der fristlosen in {t7['spanne']} % der Fälle in der angezeigten Spanne; "
-                 f"der wahrscheinlichste Wert lag im Mittel {fmt(t6['abw'])} beziehungsweise {fmt(t7['abw'])} Monatslöhne daneben.</p>")
+        meth += f"<p>{T['me_tr'].format(n=t6['n'] + t7['n'], s6=t6['spanne'], s7=t7['spanne'], a6=fmt(t6['abw']), a7=fmt(t7['abw']))}</p>"
     X["methodik"] = meth
     if fq and fq.get("n") and aus.get("336a"):
         G = fq["gruppen"]
-        X["faq"] = [("Wann hält eine fristlose Kündigung vor Gericht?",
-                     f"In den von Hand ausgewerteten Urteilen in rund {fq['alle']['p']} % der Fälle. Am häufigsten hielt sie bei Konkurrenz und Treuebruch ({pc(G['konk'])}) und bei Tätlichkeiten oder Drohungen ({pc(G['gew'])}), "
-                     f"am seltensten bei ungenügender Leistung ({pc(G['leist'])}) und bei blossem Verdacht ({pc(fq['verdacht'])}). Entscheidend sind die Schwere des Vorfalls, der Beweis, bei weniger schweren Verstössen eine vorgängige Verwarnung und eine sofortige Reaktion."),
-                    ("Wie oft ist eine Klage wegen missbräuchlicher Kündigung erfolgreich?",
-                     f"In rund {100 - aus['336a']['nichts']} % der ausgewerteten Urteile sprach das Gericht eine Entschädigung zu, in rund {aus['336a']['nichts']} % ging die gekündigte Person leer aus. Den Missbrauch muss die gekündigte Person beweisen.")]
-    X["faelle"] = (f'<p class="us-cta"><a class="btn ghost" href="{up}kuendigung/index.html">Typische Kündigungsfälle und ihr Risiko →</a></p>' if fs else "")
+        X["faq"] = [(T["faq_fl"][0], T["faq_fl"][1].format(p=fq["alle"]["p"], konk=pc(G["konk"]), gew=pc(G["gew"]), leist=pc(G["leist"]), v=pc(fq["verdacht"]))),
+                    (T["faq_mb"][0], T["faq_mb"][1].format(ja=100 - aus["336a"]["nichts"], nein=aus["336a"]["nichts"]))]
+    X["faelle"] = (f'<p class="us-cta"><a class="btn ghost" href="{up}kuendigung/index.html">{T["faelle_btn"]}</a></p>' if fs else "")
     return X
 
 
@@ -1286,9 +1282,9 @@ def build_rechner(B_, R, K):
 <p><b>Treffsicherheit:</b> Für jedes der {t6.get("n", 0) + t7.get("n", 0)} Urteile mit bezifferter Entschädigung hat der Schätzer das Ergebnis berechnet, ohne dieses Urteil zu kennen. Bei der missbräuchlichen Kündigung lag der tatsächliche Betrag in {t6.get("spanne", 0)} Prozent der Fälle in der angezeigten Spanne, bei der fristlosen in {t7.get("spanne", 0)} Prozent. Der wahrscheinlichste Wert lag im Mittel {str(t6.get("abw", 0)).replace(".", ",")} beziehungsweise {str(t7.get("abw", 0)).replace(".", ",")} Monatslöhne daneben. Dienstjahre, Alter und Umstände verbessern die Schätzung nur wenig: Gerichte entscheiden stark nach den Umständen des Einzelfalls. Der Schätzer zeigt deshalb den üblichen Rahmen, nicht den Betrag im konkreten Fall.</p>"""
     import faelle
     _F = faelle.daten()
-    faelle_html = (f'<h2 id="faelle">Typische Fälle</h2><p>Was bei Diebstahl, Konkurrenz, Krankheit, Schwangerschaft oder Stellenabbau gilt, wie Gerichte entschieden haben und wie der Check typische Varianten einschätzt:</p>'
+    faelle_html = (f'<h2 id="faelle">{faelle.L["rf_h"]}</h2><p>{faelle.L["rf_t"]}</p>'
                    + '<div class="kf-cards">' + "".join(f'<a class="kf-card" href="{up}kuendigung/{x["slug"]}.html"><span class="kf-k">{e(faelle.TYP[x["typ"]])}</span><b>{e(x["short"])}</b><span>{e(x["kurz"])}</span></a>' for x in _F)
-                   + f'</div><p><a href="{up}kuendigung/index.html">Alle typischen Fälle im Überblick</a></p>') if _F else ""
+                   + f'</div><p><a href="{up}kuendigung/index.html">{faelle.L["rf_all"]}</a></p>') if _F else ""
     n = len(data)
     n336 = sum(1 for d in data if d["a"] == "336a")
     n337 = sum(1 for d in data if d["a"] == "337c")
