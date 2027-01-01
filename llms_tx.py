@@ -1,0 +1,68 @@
+"""Texte der llms.txt je Sprache (Übersicht für KI-Suchmaschinen). Platzhalter: {m336}, {m337}, {nichts}."""
+
+TX = {
+    "de": {
+        "intro": "> Unabhängige Plattform für HR-Verantwortliche in der Schweiz: tägliche HR- und Arbeitsrecht-News, Zusammenfassungen von Bundesgerichtsurteilen, Themenseiten mit FAQ, Rechner und Vorlagen. Sprachen: Deutsch (Schweiz) unter https://hr-radar.ch/, Französisch unter https://hr-radar.ch/fr/, Italienisch unter https://hr-radar.ch/it/ und Englisch unter https://hr-radar.ch/en/ (gleiche Inhalte, jede Seite mit hreflang-Verweisen). Inhalte aus Arbeitgebersicht, mit Quellen und Gesetzesartikeln; keine Rechtsberatung im Einzelfall.",
+        "h_over": "## Übersichten", "h_themen": "## Themenseiten", "h_neu": "## Neueste Beiträge",
+        "over": [
+            ("thema/arbeitsrecht-schweiz.html", "Arbeitsrecht Schweiz: Überblick für Arbeitgeber und HR", "Rechtsquellen, Arbeitsvertrag, Lohn, Arbeitszeit, Krankheit, Kündigung"),
+            ("news.html", "HR-News Schweiz", "neueste Beiträge"),
+            ("urteile/index.html", "Bundesgerichtsurteile Arbeitsrecht", "Urteilssammlung, monatlich geordnet"),
+            ("urteile/statistik.html", "Urteils-Statistik Arbeitsrecht", "Erfolgsquoten am Bundesgericht, Entschädigungen in Monatslöhnen (Art. 336a, 337c OR), Dauer und Kosten, ausgewertet aus allen veröffentlichten Urteilen"),
+            ("rechner/entschaedigung.html", "Kündigungscheck: Risiko und Entschädigung – was kostet eine Kündigung?",
+             "Kostenrisiko einer missbräuchlichen oder ungerechtfertigten fristlosen Kündigung in der Schweiz schätzen, anhand ähnlicher Urteile. Gerichte sprechen bei missbräuchlicher Kündigung typischerweise {m336} Monatslöhne zu (Maximum 6, Art. 336a OR), bei ungerechtfertigter fristloser {m337} plus Lohn bis Ende der Kündigungsfrist (Art. 337c OR). In rund {nichts} % der ausgewerteten Urteile zur missbräuchlichen Kündigung gab es gar keine Entschädigung. Berücksichtigt Dienstjahre, Alter, Umstände und Mitverschulden. Schätzt auch die Genugtuung bei Mobbing und Persönlichkeitsverletzung in Franken (Art. 328 und 49 OR) und weist auf die Abgangsentschädigung ab 50 Jahren und 20 Dienstjahren hin (Art. 339b–339d OR). Geführt in vier Schritten (Person, Sachverhalt, Ergebnis, PDF-Bericht), Hinweis auf die erhöhte Fürsorgepflicht bei älteren Mitarbeitenden, Risikoanalyse vor einer geplanten Kündigung, Vergleichsrechnung (Vergleich oder Prozess?) und PDF-Bericht mit den Gesetzestexten; die Falldaten bleiben im Browser. Kostenlos, auch auf Französisch, Italienisch und Englisch"),
+            ("aenderungen.html", "Das ändert sich", "Inkrafttreten und Fristen"),
+            ("tools.html", "Tools für HR", "Rechner, Vorlagen, HR-Software"),
+            ("praxis/index.html", "Praxisfragen", "kurze Antworten auf häufige HR-Fragen"),
+            ("redaktion.html", "Redaktion und Quellen", "Arbeitsweise, KI-Einsatz, Korrekturen"),
+        ],
+    },
+    "fr": {
+        "intro": "> Plateforme indépendante pour les responsables RH en Suisse : actualités RH et droit du travail au quotidien, résumés d’arrêts du Tribunal fédéral, pages thématiques avec FAQ, calculateurs et modèles. Langues : allemand (Suisse) sur https://hr-radar.ch/, français sur https://hr-radar.ch/fr/, italien sur https://hr-radar.ch/it/ et anglais sur https://hr-radar.ch/en/ (mêmes contenus, chaque page avec liens hreflang). Contenus du point de vue de l’employeur, avec sources et articles de loi ; pas de conseil juridique dans un cas particulier.",
+        "h_over": "## Vue d’ensemble", "h_themen": "## Pages thématiques", "h_neu": "## Derniers articles",
+        "over": [
+            ("thema/arbeitsrecht-schweiz.html", "Droit du travail en Suisse : vue d’ensemble pour les employeurs et les RH", "sources du droit, contrat de travail, salaire, temps de travail, maladie, licenciement"),
+            ("news.html", "Actualités RH Suisse", "derniers articles"),
+            ("urteile/index.html", "Arrêts du Tribunal fédéral en droit du travail", "recueil d’arrêts, classés par mois"),
+            ("urteile/statistik.html", "Statistique des jugements en droit du travail", "taux de succès au Tribunal fédéral, indemnités en mois de salaire (art. 336a, 337c CO), durée et coûts, à partir de tous les jugements publiés"),
+            ("rechner/entschaedigung.html", "Check licenciement : risque et indemnité – combien coûte un licenciement ?",
+             "estimer le risque de coûts d’un licenciement abusif ou d’un licenciement immédiat injustifié en Suisse, à partir de jugements comparables. En cas de licenciement abusif, les tribunaux allouent typiquement {m336} mois de salaire (maximum 6, art. 336a CO), en cas de licenciement immédiat injustifié {m337}, plus le salaire jusqu’à la fin du délai de congé (art. 337c CO). Dans environ {nichts} % des jugements analysés sur le licenciement abusif, aucune indemnité n’a été allouée. Tient compte des années de service, de l’âge, des circonstances et de la faute concomitante. Estime aussi l’indemnité pour tort moral en cas de mobbing et d’atteinte à la personnalité en francs (art. 328 et 49 CO) et signale l’indemnité de départ dès 50 ans et 20 années de service (art. 339b–339d CO). En quatre étapes (personne, faits, résultat, rapport PDF), avec rappel du devoir d’assistance accru envers les collaborateurs âgés, analyse des risques avant un licenciement prévu, calcul comparatif (transaction ou procès ?) et rapport PDF avec les textes de loi ; les données du cas restent dans le navigateur. Gratuit, aussi en allemand, italien et anglais"),
+            ("aenderungen.html", "Ce qui change", "entrées en vigueur et délais"),
+            ("tools.html", "Outils RH", "calculateurs, modèles, logiciels RH"),
+            ("praxis/index.html", "Questions pratiques", "réponses courtes aux questions RH fréquentes"),
+            ("redaktion.html", "Rédaction et sources", "méthode de travail, recours à l’IA, corrections"),
+        ],
+    },
+    "it": {
+        "intro": "> Piattaforma indipendente per i responsabili HR in Svizzera: notizie quotidiane su HR e diritto del lavoro, sintesi delle sentenze del Tribunale federale, pagine tematiche con FAQ, calcolatori e modelli. Lingue: tedesco (Svizzera) su https://hr-radar.ch/, francese su https://hr-radar.ch/fr/, italiano su https://hr-radar.ch/it/ e inglese su https://hr-radar.ch/en/ (stessi contenuti, ogni pagina con collegamenti hreflang). Contenuti dal punto di vista del datore di lavoro, con fonti e articoli di legge; nessuna consulenza legale nel singolo caso.",
+        "h_over": "## Panoramica", "h_themen": "## Pagine tematiche", "h_neu": "## Ultimi articoli",
+        "over": [
+            ("thema/arbeitsrecht-schweiz.html", "Diritto del lavoro in Svizzera: panoramica per datori di lavoro e HR", "fonti del diritto, contratto di lavoro, salario, orario di lavoro, malattia, disdetta"),
+            ("news.html", "Notizie HR Svizzera", "ultimi articoli"),
+            ("urteile/index.html", "Sentenze del Tribunale federale sul diritto del lavoro", "raccolta di sentenze, ordinate per mese"),
+            ("urteile/statistik.html", "Statistica delle sentenze sul diritto del lavoro", "tassi di successo al Tribunale federale, indennità in mensilità (art. 336a, 337c CO), durata e costi, da tutte le sentenze pubblicate"),
+            ("rechner/entschaedigung.html", "Check disdetta: rischio e indennità – quanto costa un licenziamento?",
+             "stimare il rischio di costi di una disdetta abusiva o di un licenziamento immediato ingiustificato in Svizzera, sulla base di sentenze simili. In caso di disdetta abusiva i tribunali riconoscono tipicamente {m336} mensilità (massimo 6, art. 336a CO), in caso di licenziamento immediato ingiustificato {m337}, più il salario fino alla fine del termine di disdetta (art. 337c CO). In circa il {nichts} % delle sentenze analizzate sulla disdetta abusiva non è stata riconosciuta alcuna indennità. Tiene conto di anni di servizio, età, circostanze e colpa concomitante. Stima anche la riparazione morale in caso di mobbing e lesione della personalità in franchi (art. 328 e 49 CO) e segnala l’indennità di partenza da 50 anni e 20 anni di servizio (art. 339b–339d CO). In quattro passi (persona, fatti, risultato, rapporto PDF), con richiamo al dovere di protezione accresciuto verso i collaboratori anziani, analisi dei rischi prima di una disdetta prevista, calcolo comparativo (transazione o processo?) e rapporto PDF con i testi di legge; i dati del caso restano nel browser. Gratuito, anche in tedesco, francese e inglese"),
+            ("aenderungen.html", "Cosa cambia", "entrate in vigore e termini"),
+            ("tools.html", "Strumenti HR", "calcolatori, modelli, software HR"),
+            ("praxis/index.html", "Domande pratiche", "risposte brevi alle domande HR frequenti"),
+            ("redaktion.html", "Redazione e fonti", "metodo di lavoro, uso dell’IA, correzioni"),
+        ],
+    },
+    "en": {
+        "intro": "> Independent platform for HR professionals in Switzerland: daily HR and employment law news, summaries of Federal Supreme Court judgments, topic pages with FAQ, calculators and templates. Languages: German (Switzerland) at https://hr-radar.ch/, French at https://hr-radar.ch/fr/, Italian at https://hr-radar.ch/it/ and English at https://hr-radar.ch/en/ (same content, every page with hreflang links). Written from the employer's perspective, with sources and statutory provisions; no legal advice on individual cases.",
+        "h_over": "## Overview", "h_themen": "## Topic pages", "h_neu": "## Latest articles",
+        "over": [
+            ("thema/arbeitsrecht-schweiz.html", "Swiss employment law: overview for employers and HR", "sources of law, employment contract, pay, working time, illness, dismissal"),
+            ("news.html", "HR news Switzerland", "latest articles"),
+            ("urteile/index.html", "Federal Supreme Court judgments on employment law", "collection of judgments, sorted by month"),
+            ("urteile/statistik.html", "Employment law judgment statistics", "success rates at the Federal Supreme Court, compensation in months' pay (Art. 336a, 337c CO), duration and costs, based on all published judgments"),
+            ("rechner/entschaedigung.html", "Dismissal check: risk and compensation – what does a dismissal cost?",
+             "estimate the cost risk of an abusive dismissal or an unjustified summary dismissal in Switzerland, based on comparable judgments. For abusive dismissal, courts typically award {m336} months' pay (maximum 6, Art. 336a CO), for unjustified summary dismissal {m337} plus pay until the end of the notice period (Art. 337c CO). In around {nichts}% of the judgments analysed on abusive dismissal, no compensation was awarded at all. Takes into account years of service, age, circumstances and contributory fault. Also estimates compensation for non-pecuniary damage in cases of bullying and violation of personality rights in francs (Art. 328 and 49 CO) and points out the severance payment from age 50 with 20 years of service (Art. 339b–339d CO). Guided in four steps (person, facts, result, PDF report), with a note on the increased duty of care towards older employees, risk analysis before a planned dismissal, settlement calculation (settle or go to court?) and a PDF report with the statutory texts; the case data stays in the browser. Free, also in German, French and Italian"),
+            ("aenderungen.html", "What's changing", "entry into force and deadlines"),
+            ("tools.html", "HR tools", "calculators, templates, HR software"),
+            ("praxis/index.html", "Practical questions", "short answers to common HR questions"),
+            ("redaktion.html", "Editorial team and sources", "working methods, use of AI, corrections"),
+        ],
+    },
+}

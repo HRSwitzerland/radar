@@ -470,7 +470,7 @@ article.post { padding: 0 0 30px; }
 .calc-result ol, .calc-result ul { margin: 0 0 8px; padding-left: 1.2em; display: grid; gap: 6px; }
 .calc-result .danger b { color: var(--accent-ink); }
 .warn { margin: 0; font-weight: 700; color: var(--accent-ink); }
-.calc-note { background: var(--paper); border-radius: 20px; padding: 18px 22px; margin: 20px 0 30px; font-size: .94rem; box-shadow: var(--shadow); }
+.calc-note { background: var(--paper); border-radius: 20px; padding: 18px 22px; margin: 20px 0 30px; font-size: .95rem; box-shadow: var(--shadow); }
 .calc-note p { margin: 0 0 6px; }
 
 @media print {
@@ -508,11 +508,11 @@ nav.cats a.bg-chip:hover, nav.cats a.bg-chip[aria-current="page"] { border-color
 .theme-body h2 { margin-top: 1.6em; }
 .faq { display: grid; gap: 10px; margin: 12px 0 8px; }
 .faq-item { border: 1.5px solid var(--line); border-radius: 18px; background: var(--paper); padding: 14px 18px; }
-.faq-item summary { cursor: pointer; font-weight: 800; list-style: none; position: relative; padding-right: 28px; }
+.faq-item summary { cursor: pointer; font-weight: 800; font-size: 17px; line-height: 1.5; list-style: none; position: relative; padding-right: 28px; }
 .faq-item summary::-webkit-details-marker { display: none; }
 .faq-item summary::after { content: "+"; position: absolute; right: 0; top: -2px; font-size: 1.4rem; color: var(--catc, var(--accent)); }
 .faq-item[open] summary::after { content: "–"; }
-.faq-item p { margin: 10px 0 0; line-height: 1.6; }
+.faq-item p { margin: 10px 0 0; font-size: 16.5px; line-height: 1.65; }
 .theme-note { font-size: .9rem; color: var(--muted); margin-top: 26px; }
 .more-themes { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .topic.theme-link { background: var(--catb, var(--lilac)); color: var(--catc, var(--ink)); font-weight: 800; }
@@ -1307,7 +1307,7 @@ html { scroll-padding-top: calc(var(--sticky-top, 0px) + 12px); }
 .es-seg input:focus-visible + span { outline: 2px solid var(--catc, var(--accent)); outline-offset: 2px; }
 .es-hint { display: block; margin-top: 6px; color: var(--muted); font-size: .85rem; }
 .es-mv { margin: 8px 0 0; font-size: .9rem; color: var(--muted); }
-.es-kurz { margin-top: 10px; font-size: .98rem; padding: 10px 14px; border-left: 3px solid var(--catc, var(--accent)); background: color-mix(in srgb, var(--paper) 70%, transparent); border-radius: 0 8px 8px 0; max-width: 62ch; }
+.es-kurz { margin-top: 10px; font-size: .95rem; padding: 10px 14px; border-left: 3px solid var(--catc, var(--accent)); background: color-mix(in srgb, var(--paper) 70%, transparent); border-radius: 0 8px 8px 0; max-width: 62ch; }
 @media (max-width: 600px) {
   .es-cost thead { display: none; }
   .es-cost, .es-cost tbody, .es-cost tr, .es-cost th, .es-cost td { display: block; width: auto; }
@@ -1797,10 +1797,8 @@ table.cmp.kf-amp td { width: 1%; min-width: 0; white-space: nowrap; }
 
 /* Infotexte unterhalb der Rechner: etwas kleiner als Artikeltext, damit der Rechner im Vordergrund bleibt */
 .calc-page > p:not(.es-kurz):not(.lead), .calc-page > ul > li, .calc-page > ol > li { font-size: 16px; line-height: 1.7; }
-.calc-page > h2 { font-size: 1.35rem; margin-top: 34px; }
+.calc-page > h2 { font-size: 1.5rem; margin-top: 34px; }
 .calc-page > h3 { font-size: 1.1rem; }
-.calc-page .faq-item summary { font-size: 16.5px; }
-.calc-page .faq-item p { font-size: 15.5px; line-height: 1.65; }
 
 /* Kompakte Hinweisbox Kündigungscheck (oben auf Seiten mit Kündigungsbezug) */
 .kc-hint { display: flex; align-items: center; gap: 14px; margin: 0 0 26px; padding: 13px 14px 13px 13px; border-radius: 18px;
@@ -1809,8 +1807,8 @@ table.cmp.kf-amp td { width: 1%; min-width: 0; white-space: nowrap; }
   background: radial-gradient(120% 140% at 100% 0%, #8b5cf6 0%, #5a46d6 55%, #2e2470 100%); }
 .kc-hint .kh-ico svg { width: 22px; height: 22px; }
 .kc-hint .kh-txt { flex: 1 1 auto; min-width: 0; }
-.kc-hint .kh-kick { display: block; font-size: .7rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #5a46d6; line-height: 1.3; margin-bottom: 2px; }
-aside.kc-hint p { margin: 0; font-size: 15.5px; line-height: 1.5; color: var(--ink); }
+.kc-hint .kh-kick { display: block; font-size: .75rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #5a46d6; line-height: 1.3; margin-bottom: 2px; }
+aside.kc-hint p { margin: 0; font-size: .95rem; line-height: 1.5; color: var(--ink); }
 .kc-hint .kh-btn { flex: 0 0 auto; display: inline-flex; align-items: center; padding: 9px 16px; border-radius: 999px; background: #5a46d6; color: #fff;
   font-weight: 700; font-size: .9rem; line-height: 1.2; text-decoration: none; white-space: nowrap; }
 .kc-hint .kh-btn:hover { background: #2e2470; color: #fff; }

@@ -2544,22 +2544,18 @@ def build_sitemap():
           f'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">{news}</urlset>\n')
     from urllib.parse import urlparse
     base = urlparse(SITE_URL).path or "/"
-    _llms = [f"# {SITE_NAME}", "",
-             "> Unabhängige Plattform für HR-Verantwortliche in der Schweiz: tägliche HR- und Arbeitsrecht-News, Zusammenfassungen von Bundesgerichtsurteilen, Themenseiten mit FAQ, Rechner und Vorlagen. Sprachen: Deutsch (Schweiz) unter https://hr-radar.ch/, Französisch unter https://hr-radar.ch/fr/, Italienisch unter https://hr-radar.ch/it/ und Englisch unter https://hr-radar.ch/en/ (gleiche Inhalte, jede Seite mit hreflang-Verweisen). Inhalte aus Arbeitgebersicht, mit Quellen und Gesetzesartikeln; keine Rechtsberatung im Einzelfall.", "",
-             "## Übersichten",
-             f"- [Arbeitsrecht Schweiz: Überblick für Arbeitgeber und HR]({SITE_URL}thema/arbeitsrecht-schweiz.html): Rechtsquellen, Arbeitsvertrag, Lohn, Arbeitszeit, Krankheit, Kündigung",
-             f"- [HR-News Schweiz]({SITE_URL}news.html): neueste Beiträge",
-             f"- [Bundesgerichtsurteile Arbeitsrecht]({SITE_URL}urteile/index.html): Urteilssammlung, monatlich geordnet",
-             f"- [Urteils-Statistik Arbeitsrecht]({SITE_URL}urteile/statistik.html): Erfolgsquoten am Bundesgericht, Entschädigungen in Monatslöhnen (Art. 336a, 337c OR), Dauer und Kosten, ausgewertet aus allen veröffentlichten Urteilen",
-             f"- [Kündigungscheck: Risiko und Entschädigung – was kostet eine Kündigung?]({SITE_URL}rechner/entschaedigung.html): Kostenrisiko einer missbräuchlichen oder ungerechtfertigten fristlosen Kündigung in der Schweiz schätzen, anhand ähnlicher Urteile. Gerichte sprechen bei missbräuchlicher Kündigung typischerweise {statistik.fmt(statistik.kpis()['m336'])} Monatslöhne zu (Maximum 6, Art. 336a OR), bei ungerechtfertigter fristloser {statistik.fmt(statistik.kpis()['m337'])} plus Lohn bis Ende der Kündigungsfrist (Art. 337c OR). In rund {statistik.ausgang_stats().get('336a', {}).get('nichts', '–')} % der ausgewerteten Urteile zur missbräuchlichen Kündigung gab es gar keine Entschädigung. Berücksichtigt Dienstjahre, Alter, Umstände und Mitverschulden. Schätzt auch die Genugtuung bei Mobbing und Persönlichkeitsverletzung in Franken (Art. 328 und 49 OR) und weist auf die Abgangsentschädigung ab 50 Jahren und 20 Dienstjahren hin (Art. 339b–339d OR). Geführt in vier Schritten (Person, Sachverhalt, Ergebnis, PDF-Bericht), Hinweis auf die erhöhte Fürsorgepflicht bei älteren Mitarbeitenden, Risikoanalyse vor einer geplanten Kündigung, Vergleichsrechnung (Vergleich oder Prozess?) und PDF-Bericht mit den Gesetzestexten; die Falldaten bleiben im Browser. Auch auf Französisch, Italienisch und Englisch",
-             f"- [Das ändert sich]({SITE_URL}aenderungen.html): Inkrafttreten und Fristen",
-             f"- [Tools für HR]({SITE_URL}tools.html): Rechner, Vorlagen, HR-Software",
-             f"- [Praxisfragen]({SITE_URL}praxis/index.html): kurze Antworten auf häufige HR-Fragen",
-             f"- [Redaktion und Quellen]({SITE_URL}redaktion.html): Arbeitsweise, KI-Einsatz, Korrekturen", "",
-             "## Themenseiten"]
-    _llms += [f"- [{t['title']}]({SITE_URL}thema/{t['slug']}.html): {t.get('description', '')}" for t in THEMEN if t['slug'] != 'arbeitsrecht-schweiz']
-    _llms += ["", "## Neueste Beiträge"]
-    _llms += [f"- [{a['title']}]({SITE_URL}artikel/{a['id']}.html) ({a['published']}): {a.get('teaser', '')}" for a in articles()[:40]]
+    import llms_tx
+    LX = llms_tx.TX.get(i18n.LANG, llms_tx.TX["de"])
+    LU = SITE_URL + i18n.PREFIX  # Links in der Sprache der llms.txt
+    _k = statistik.kpis()
+    _ph = {"m336": statistik.fmt(_k["m336"]) if _k.get("ok") else "–", "m337": statistik.fmt(_k["m337"]) if _k.get("ok") else "–",
+           "nichts": statistik.ausgang_stats().get("336a", {}).get("nichts", "–")}
+    _llms = [f"# {SITE_NAME}", "", LX["intro"], "", LX["h_over"]]
+    _llms += [f"- [{lbl}]({LU}{href}): {d.format(**_ph)}" for href, lbl, d in LX["over"]]
+    _llms += ["", LX["h_themen"]]
+    _llms += [f"- [{t['title']}]({LU}thema/{t['slug']}.html): {t.get('description', '')}" for t in THEMEN if t['slug'] != 'arbeitsrecht-schweiz']
+    _llms += ["", LX["h_neu"]]
+    _llms += [f"- [{a['title']}]({LU}artikel/{a['id']}.html) ({a['published']}): {a.get('teaser', '')}" for a in articles()[:40]]
     write("llms.txt", "\n".join(_llms) + "\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: {base}vorschau/\nDisallow: {base}assets/downloads/\nDisallow: {base}newsletter/vorlagen/\n\nSitemap: {SITE_URL}sitemap.xml\nSitemap: {SITE_URL}news-sitemap.xml" + "".join(f"\nSitemap: {SITE_URL}{l}/sitemap.xml\nSitemap: {SITE_URL}{l}/news-sitemap.xml" for l in i18n.LANGS if l != "de") + "\n")
 
