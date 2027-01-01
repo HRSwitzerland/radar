@@ -204,11 +204,12 @@ def build(B):
 <h1>{e(d["az"])}: {e(d["titel"])}</h1>
 <div class="pf-short"><span class="pf-label">{"Das hat das Bundesgericht entschieden" if d["gericht"] == "Bundesgericht" else "Das hat das Gericht entschieden"}</span><p>{e(d["kern"])}</p></div>
 {f'<div class="pf-box pf-do"><h2>Das heisst für HR</h2><p>{e(d["praxis"])}</p></div>' if d.get("praxis") else ''}
-{__import__("statistik").schaetzer_strip(up, d["thema_de"] == "Fristlose Kündigung") if d["thema_de"] in KUENDIGUNG_THEMEN else ''}
+{__import__("statistik").hinweis(up, "fristlos" if d["thema_de"] == "Fristlose Kündigung" else "kuendigung") if d["thema_de"] in KUENDIGUNG_THEMEN else ''}
 <p><a class="btn ghost" href="{d['url']}" target="_blank" rel="noopener">{"Originalentscheid auf bger.ch" if d["gericht"] == "Bundesgericht" else "Zum Entscheid"}</a></p>
 {f'<h2>Beiträge zu diesem Urteil</h2><ul class="ur-theme">{arts_html}</ul>' if arts_html else ''}
 {f'<h2>Mehr zum Thema</h2><div class="tool-chips">{themes}</div>' if themes else ''}
 {f'<h2>Weitere Urteile: {e(d["thema"])}</h2><ul class="ur-theme">{rel}</ul>' if rel else ''}
+{__import__("statistik").box(up, "fristlos" if d["thema_de"] == "Fristlose Kündigung" else "kuendigung") if d["thema_de"] in KUENDIGUNG_THEMEN else ''}
 <p class="theme-note">Vereinfachte Zusammenfassung, keine Rechtsberatung. Massgebend ist der Originalentscheid; spätere Rechtsprechung kann die Praxis präzisiert haben.</p>
 {B.nl_inline(up, "Neue Urteile nicht verpassen", "Jeden Dienstag die neuen Urteile und Gesetzesänderungen für HR, kurz eingeordnet. Kostenlos und jederzeit abbestellbar.", narrow=True)}
 </div>"""

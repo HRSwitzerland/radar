@@ -59,6 +59,7 @@ def dl_suffix():
 
 
 def build_vorlagen():
+    import statistik as S
     up = "../"
     V = _load("vorlagen.json")["vorlagen"]
     themes = {t["slug"]: t for t in B.THEMEN}
@@ -87,11 +88,13 @@ def build_vorlagen():
 {gewaehr("Die Vorlage muss vor der Verwendung an den Einzelfall angepasst werden.")}
 <div class="dl-box"><div><b>Vorlage herunterladen</b><p>Gelb markierte Stellen ergänzen, Optionen streichen, Unpassendes löschen.</p></div>
 <div class="dl-btns"><a class="btn red" href="{dl}.docx" download>Word (.docx)</a><a class="btn ghost" href="{dl}.pdf" download>PDF</a></div></div>
+{S.hinweis(up, S.VORLAGE_KC.get(v["slug"]))}
 <h2>Wann du diese Vorlage brauchst</h2>{wann}
 <h2>Das musst du beachten</h2><ul class="edu-list">{hinw}</ul>
 {tool}
 <h2>Vorschau</h2>
 <div class="vp" aria-label="Vorschau der Vorlage">{preview(v["text"])}</div>
+{S.box(up, S.VORLAGE_KC[v["slug"]]) if v["slug"] in S.VORLAGE_KC else ""}
 {f'<p class="refs-label">Rechtsgrundlagen</p><div class="refs">{refs}</div>' if refs else ""}
 {f'<h2>Mehr zum Thema</h2><div class="topics">{"".join(rel)}</div>' if rel else ""}
 <div class="topics more-themes"><b>Weitere Vorlagen:</b> {others}</div>

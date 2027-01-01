@@ -1608,11 +1608,48 @@ STAT_THEMEN = {"kuendigung": "kuendigung", "kuendigungsgespraech": "kuendigung",
                "unterschied-kuendigung-aufhebungsvertrag": "kuendigung", "unterschied-sperrfrist-kuendigungsfrist": "kuendigung",
                "lohngleichheit": "gericht", "konkurrenzverbot": "gericht", "ueberstunden-ueberzeit": "gericht", "arbeitszeugnis": "gericht"}
 
+# Kompakte Hinweisbox zum Kündigungscheck (oben auf Seiten mit Kündigungsbezug); unten steht die grosse Infobox (box()).
+KH_TXT = {
+    "kuendigung": ("Kündigung geplant oder ausgesprochen?", "Prüfe in drei Minuten Risiko und mögliche Kosten, gestützt auf Schweizer Urteile."),
+    "fristlos": ("Fristlos kündigen?", "Prüfe vorher in drei Minuten, ob die Kündigung halten dürfte und was sie kosten kann."),
+    "beschwerde": ("Kündigung nach einer Beschwerde?", "Prüfe in drei Minuten, ob sie als missbräuchlich gelten könnte und was sie kosten kann."),
+}
+HINT_THEMEN = {**{k: v for k, v in STAT_THEMEN.items() if v in ("kuendigung", "fristlos")},
+               "mobbing-sexuelle-belaestigung": "beschwerde", "arbeitsrecht-schweiz": "kuendigung"}
+VORLAGE_KC = {"kuendigung-arbeitgeber": "kuendigung", "gespraechsleitfaden-kuendigung": "kuendigung", "verwarnung": "fristlos",
+              "freistellung": "kuendigung", "aufhebungsvereinbarung": "kuendigung"}
+
+
+def hinweis(up, variante):
+    """Kleine Hinweisbox zum Kündigungscheck für den oberen Seitenbereich."""
+    if variante not in KH_TXT or not kpis().get("ok"):
+        return ""
+    href = f"{up}rechner/entschaedigung.html" + ("#art=337c" if variante == "fristlos" else "")
+    h, s = KH_TXT[variante]
+    return (f'<aside class="kc-hint" aria-label="Kündigungscheck"><span class="kh-ico">{KC_ICO}</span>'
+            f'<div class="kh-txt"><span class="kh-kick">Kündigungscheck · kostenlos</span><p><b>{h}</b> <span>{s}</span></p></div>'
+            f'<a class="kh-btn" href="{href}">Jetzt prüfen →</a></aside>')
+
+
 _REL = __import__("re").compile(r"Kündigung|kündig|Entlassung|entlass|Freistellung|Aufhebungsvertrag|Sperrfrist|Mobbing|Diskriminierung|Arbeitsgericht|Schlichtung", __import__("re").I)
+
+
+_DE_ART = {}
+
+
+def _de_artikel(a):
+    """Deutsches Original eines Artikels (die Zuordnung läuft in allen Sprachen auf dem deutschen Text)."""
+    if not _DE_ART:
+        import json as _j, os as _o
+        src = _j.load(open(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "data", "articles.json"), encoding="utf-8"))
+        _DE_ART.update({x["id"]: x for x in src.get("articles", []) if "id" in x})
+        _DE_ART.setdefault("__", {})
+    return _DE_ART.get(a.get("id"), a)
 
 
 def artikel_variante(a):
     """Passt die Infobox zum Artikel? Gibt die Variante zurück oder None."""
+    a = _de_artikel(a)
     if a.get("id", "").startswith("urteils-statistik"):
         return "gericht"
     tags = " ".join(a.get("tags", []))

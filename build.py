@@ -1340,6 +1340,7 @@ def build_article(a, draft=False):
   </div></div>
   <div class="narrow">
     {tldr}
+    {"" if draft else statistik.hinweis(up, statistik.artikel_variante(a))}
     {statistik.box(up, "gericht") if a["id"].startswith("urteils-statistik") and not draft else ""}
     {toc}
     <div class="body">{secs}</div>
@@ -1379,7 +1380,7 @@ def build_category(k):
   <span class="cat-big" aria-hidden="true">{ICONS[k]}</span>
   <div><span class="hand">Rubrik {e(CATS[k][1])}</span><h1>{e(RUBRIK_SEO.get(k, (0, CATS[k][0]))[1])}</h1><p class="lead">{e(CATS[k][2])}</p>{'<p class="lead"><a href="../thema/arbeitsrecht-schweiz.html">Arbeitsrecht Schweiz im Überblick</a>: Rechtsquellen, Arbeitsvertrag, Lohn, Arbeitszeit, Krankheit und Kündigung auf einer Seite.</p>' if k == "arbeitsrecht" else ""}<p class="count">{len(items)} Beiträge</p></div>
 </div></section>
-<section class="block"><div class="wrap">{statistik.strip(up) if k == "arbeitsrecht" else ""}<h2 class="sr-only">Alle Beiträge der Rubrik</h2><div class="grid">{"".join(card(a, up) + (f'<div class="grid-span">{nl_inline(up, "Willst du auf dem Laufenden bleiben?", f"Neues zu {CATS[k][0]} und den anderen HR-Themen jeden Dienstag kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>' if i == 5 and len(items) > 8 else "") for i, a in enumerate(items)) or '<p class="empty">Noch keine Beiträge in dieser Rubrik. Schau bald wieder vorbei.</p>'}</div></div></section>"""
+<section class="block"><div class="wrap">{statistik.hinweis(up, "kuendigung") if k == "arbeitsrecht" else ""}<h2 class="sr-only">Alle Beiträge der Rubrik</h2><div class="grid">{"".join(card(a, up) + (f'<div class="grid-span">{nl_inline(up, "Willst du auf dem Laufenden bleiben?", f"Neues zu {CATS[k][0]} und den anderen HR-Themen jeden Dienstag kompakt im Postfach. Kostenlos und jederzeit abbestellbar.", narrow=True)}</div>' if i == 5 and len(items) > 8 else "") for i, a in enumerate(items)) or '<p class="empty">Noch keine Beiträge in dieser Rubrik. Schau bald wieder vorbei.</p>'}</div></div></section>"""
     url = f"{SITE_URL}rubrik/{k}.html"
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": CATS[k][0], "description": CATS[k][2], "url": url, "inLanguage": "de-CH",
            "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE_URL}artikel/{a['id']}.html"} for i, a in enumerate(items[:20])]}},
@@ -2318,6 +2319,7 @@ def build_themes():
   <div><div class="crumbs">{f'<a href="index.html">Home</a> › <a href="karriere.html">Karriere</a>' if root else f'<a href="{up}index.html">Home</a> › <a href="index.html">Themen</a>'}</div><span class="hand">{e(t.get("kicker") or ("Vergleich" if t.get("compare") else "Thema"))}</span><h1>{e(t['title'])}</h1><p class="lead">{e(t['intro'])}</p>{f'<p class="count">{len(items)} {"Beitrag" if len(items) == 1 else "Beiträge"} zum Thema</p>' if items else ""}</div>
 </div></section>
 <div class="narrow theme-body" style="{cat_style(k)}">
+  {statistik.hinweis(up, statistik.HINT_THEMEN.get(t["slug"])) if not root else ''}
   <div class="body">{secs}</div>
   {f'<p class="refs-label">Rechtsgrundlagen</p><div class="refs">{refs}</div>' if refs else ''}
   {f'<h2>Häufige Fragen</h2><div class="faq">{faq}</div>' if faq else ''}
@@ -2457,6 +2459,7 @@ def build_praxis():
 <span class="eyebrow"><span class="pill">{badge}</span>{origin} · {d_short(f["date"])}</span>
 <h1>{e(f["title"])}</h1>
 <div class="pf-short"><span class="pf-label">Kurz gesagt</span><p>{e(f["kurz"])}</p></div>
+{statistik.hinweis(up, statistik.HINT_THEMEN.get((f.get("themen") or [""])[0]) or ("kuendigung" if statistik._REL.search(f["title"]) else None))}
 <div class="body">{secs}</div>
 {f'<div class="pf-box pf-do"><h2>Was HR jetzt tun sollte</h2><ul>{chk}</ul></div>' if chk else ''}
 {f'<div class="pf-box pf-dont"><h2>Typische Fehler</h2><ul>{err}</ul></div>' if err else ''}

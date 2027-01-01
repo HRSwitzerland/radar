@@ -2550,7 +2550,14 @@
   "ohne Anwalts- und Gerichtskosten.": "escluse spese legali e processuali.",
   "Bei älteren Mitarbeitenden mit vielen Dienstjahren verlangt das Bundesgericht eine erhöhte Fürsorgepflicht: die Person frühzeitig informieren und anhören und nach milderen Lösungen suchen, etwa einer anderen Stelle, einem tieferen Pensum oder einer Frühpensionierung. Fehlt das, kann die Kündigung missbräuchlich sein, und die Entschädigung fällt höher aus (BGE 132 III 115, BGer 4A_384/2014). Auch bei kürzerer Dienstzeit achten Gerichte bei älteren Mitarbeitenden besonders auf die Art der Kündigung (BGer 4A_117/2023).": "Per i collaboratori anziani con molti anni di servizio, il Tribunale federale esige un maggiore dovere di assistenza: informare e sentire la persona per tempo e cercare soluzioni meno drastiche, ad esempio un altro posto, una percentuale ridotta o un pensionamento anticipato. In mancanza, la disdetta può essere abusiva e l'indennità risulta più alta (DTF 132 III 115, TF 4A_384/2014). Anche con un’anzianità di servizio più breve, i tribunali esaminano con attenzione il modo della disdetta nei confronti dei collaboratori anziani (TF 4A_117/2023).",
   "Erhöhtes Risiko: ältere Person": "Rischio elevato: persona anziana",
-  "Kündigungscheck: Was kostet eine Kündigung? Gerichte sprechen bei missbräuchlicher Kündigung meist {n} bis {n} Monatslöhne zu, bei fristloser {n} bis {n}.": "Check disdetta: quanto costa un licenziamento? Per un licenziamento abusivo i tribunali riconoscono per lo più da {n} a {n} mensilità, per uno immediato da {n} a {n}."
+  "Kündigungscheck: Was kostet eine Kündigung? Gerichte sprechen bei missbräuchlicher Kündigung meist {n} bis {n} Monatslöhne zu, bei fristloser {n} bis {n}.": "Check disdetta: quanto costa un licenziamento? Per un licenziamento abusivo i tribunali riconoscono per lo più da {n} a {n} mensilità, per uno immediato da {n} a {n}.",
+  "Kündigung geplant oder ausgesprochen?": "Disdetta prevista o già data?",
+  "Prüfe in drei Minuten Risiko und mögliche Kosten, gestützt auf Schweizer Urteile.": "Verifica in tre minuti il rischio e i possibili costi, sulla base di sentenze svizzere.",
+  "Fristlos kündigen?": "Licenziamento immediato?",
+  "Prüfe vorher in drei Minuten, ob die Kündigung halten dürfte und was sie kosten kann.": "Verifica prima, in tre minuti, se il licenziamento reggerebbe e quanto può costare.",
+  "Kündigung nach einer Beschwerde?": "Disdetta dopo un reclamo?",
+  "Prüfe in drei Minuten, ob sie als missbräuchlich gelten könnte und was sie kosten kann.": "Verifica in tre minuti se potrebbe essere considerata abusiva e quanto può costare.",
+  "Jetzt prüfen →": "Verifica ora →"
  },
  "sub": {
   "Ereignis vom ": "Evento del ",

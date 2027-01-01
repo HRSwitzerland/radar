@@ -2547,7 +2547,14 @@
   "ohne Anwalts- und Gerichtskosten.": "excluding legal and court costs.",
   "Bei älteren Mitarbeitenden mit vielen Dienstjahren verlangt das Bundesgericht eine erhöhte Fürsorgepflicht: die Person frühzeitig informieren und anhören und nach milderen Lösungen suchen, etwa einer anderen Stelle, einem tieferen Pensum oder einer Frühpensionierung. Fehlt das, kann die Kündigung missbräuchlich sein, und die Entschädigung fällt höher aus (BGE 132 III 115, BGer 4A_384/2014). Auch bei kürzerer Dienstzeit achten Gerichte bei älteren Mitarbeitenden besonders auf die Art der Kündigung (BGer 4A_117/2023).": "For older employees with many years of service, the Federal Supreme Court requires an increased duty of care: inform and hear the person early and look for less drastic solutions, such as another position, a lower workload or early retirement. Without this, the dismissal may be abusive, and the compensation is higher (BGE 132 III 115, FSC 4A_384/2014). Even with shorter service, courts look closely at the manner of dismissal for older employees (FSC 4A_117/2023).",
   "Erhöhtes Risiko: ältere Person": "Increased risk: older person",
-  "Kündigungscheck: Was kostet eine Kündigung? Gerichte sprechen bei missbräuchlicher Kündigung meist {n} bis {n} Monatslöhne zu, bei fristloser {n} bis {n}.": "Dismissal check: what does a dismissal cost? For abusive dismissal, Swiss courts usually award {n} to {n} months' pay, for summary dismissal {n} to {n}."
+  "Kündigungscheck: Was kostet eine Kündigung? Gerichte sprechen bei missbräuchlicher Kündigung meist {n} bis {n} Monatslöhne zu, bei fristloser {n} bis {n}.": "Dismissal check: what does a dismissal cost? For abusive dismissal, Swiss courts usually award {n} to {n} months' pay, for summary dismissal {n} to {n}.",
+  "Kündigung geplant oder ausgesprochen?": "Planning a dismissal or already given notice?",
+  "Prüfe in drei Minuten Risiko und mögliche Kosten, gestützt auf Schweizer Urteile.": "Check the risk and possible costs in three minutes, based on Swiss judgments.",
+  "Fristlos kündigen?": "Considering summary dismissal?",
+  "Prüfe vorher in drei Minuten, ob die Kündigung halten dürfte und was sie kosten kann.": "Check in three minutes beforehand whether the dismissal is likely to stand and what it could cost.",
+  "Kündigung nach einer Beschwerde?": "Dismissal after a complaint?",
+  "Prüfe in drei Minuten, ob sie als missbräuchlich gelten könnte und was sie kosten kann.": "Check in three minutes whether it could be considered abusive and what it could cost.",
+  "Jetzt prüfen →": "Check now →"
  },
  "sub": {
   "Ereignis vom ": "Event of ",
