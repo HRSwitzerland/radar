@@ -70,6 +70,7 @@ def zahlen():
         return Z
     G = [u for u in T if u["gruppe"] not in ("x", "unk") and not u.get("dup")]
     grp = {u["ref"]: u for u in G}
+    FQ = statistik.fristlos_quoten()
 
     def spanne(rows):
         rows = [(x["m"], gw.get(x["r"], 1)) for x in rows if x["m"] and x["m"] > 0]
@@ -80,8 +81,9 @@ def zahlen():
     for g in ("dieb", "konk", "sex", "gew", "abw", "krank", "leist", "verdacht"):
         a = [u for u in G if (u["beweis"] == "v" if g == "verdacht" else u["gruppe"] == g)]
         rows = [x for x in d if x["a"] == "337c" and x["r"] in grp and (grp[x["r"]]["beweis"] == "v" if g == "verdacht" else grp[x["r"]]["gruppe"] == g)]
-        Z["fk"][g] = {"n": len(a), "p": round(100 * sum(1 for u in a if u["gehalten"]) / len(a)) if a else 0, "e": spanne(rows)}
-    Z["p_alle"] = round(100 * sum(1 for u in G if u["gehalten"]) / len(G)) if G else 0
+        qg = FQ.get("gruppen", {}).get(g) or {}
+        Z["fk"][g] = {"n": len(a), "p": qg["p"] if qg.get("p") is not None else 0, "e": spanne(rows)}  # Quote nach Aktualität gewichtet wie in der Urteils-Statistik
+    Z["p_alle"] = (FQ.get("alle") or {}).get("p") or 0
     for f in ("rache", "krankheit", "schwanger"):
         Z["fak"][f] = spanne([x for x in d if x["a"] == "336a" and f in (x.get("f") or [])])
     Z["all336"] = spanne([x for x in d if x["a"] == "336a"])
