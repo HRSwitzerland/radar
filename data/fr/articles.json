@@ -3246,7 +3246,7 @@
   },
   "nufg-botschaft-konzernverantwortung": {
    "title": "Responsabilité des entreprises : le Conseil fédéral présente une loi, l'obligation de rapport ne touche plus qu'environ 110 entreprises",
-   "seo_title": "Responsabilité des entreprises : rapport pour 110 entreprises seulement",
+   "seo_title": "Responsabilité des entreprises : rapport exigé de 110 sociétés",
    "teaser": "Le Conseil fédéral a adopté le message relatif à la nouvelle loi fédérale sur la gestion d'entreprise durable (LGED). Les obligations de diligence ne s'appliquent qu'aux plus grands groupes, le rapport de durabilité est presque réduit de moitié, la responsabilité reste fondée sur la faute.",
    "summary": "Le 25 novembre 2026, le Conseil fédéral a transmis au Parlement la LGED comme contre-projet indirect à l'initiative pour des multinationales responsables 2.0. Les obligations de diligence touchent environ 30 à au plus 60 groupes comptant plus de 5000 postes à plein temps et plus de CHF 1,5 milliard de chiffre d'affaires, le rapport de durabilité encore environ 110 entreprises. Par rapport à la consultation, les obligations ont été conçues de manière plus axée sur les risques et les sanctions abaissées ; la responsabilité n'est engagée qu'en cas de faute prouvée. Il n'y a pas encore de date d'entrée en vigueur, le Parlement délibère d'abord.",
    "takeaways": [
@@ -3805,7 +3805,7 @@
   },
   "eu-lohntransparenz-schweiz": {
    "title": "Directive européenne sur la transparence salariale : ce que les employeurs suisses ayant des sites dans l'UE doivent savoir",
-   "seo_title": "Directive UE sur la transparence salariale : conséquences pour la Suisse",
+   "seo_title": "Transparence salariale UE : conséquences pour la Suisse",
    "teaser": "Depuis juin 2026, la directive européenne sur la transparence salariale s'applique, les premiers rapports sont dus en 2027. Les entreprises suisses sont concernées là où elles emploient du personnel dans l'UE.",
    "summary": "Les États membres de l'UE devaient transposer la directive sur la transparence salariale d'ici au 7 juin 2026, beaucoup ont manqué le délai. Dès le 7 juin 2027, les entreprises de 150 salariés et plus doivent faire rapport sur l'écart de rémunération entre femmes et hommes. Cela touche les employeurs suisses pour leurs collaborateurs dans l'UE, mais les standards marquent aussi de plus en plus le marché suisse.",
    "takeaways": [
@@ -4016,7 +4016,8 @@
    "takeaways": [
     "D'ici mi-2027, aligner sur les nouvelles prestations APG les règles sur le maintien du salaire et la maternité dans les règlements et le logiciel salarial."
    ],
-   "_src": "0e00f4b3a721"
+   "_src": "0e00f4b3a721",
+   "seo_title": "APG pour les parents : prestations harmonisées au 1er juillet 2027"
   },
   "bvv-anpassungen": {
    "title": "Pilier 3a : plus de flexibilité pour les bénéficiaires dès le 1er juin 2027",
@@ -4025,7 +4026,8 @@
    "takeaways": [
     "Lors des conseils de retraite et de prévoyance aux collaborateurs, signaler le nouvel ordre des bénéficiaires du pilier 3a."
    ],
-   "_src": "805d53d7a866"
+   "_src": "805d53d7a866",
+   "seo_title": "Pilier 3a : plus de souplesse pour les bénéficiaires dès juin 2027"
   },
   "grenzgaenger-frankreich": {
    "title": "Frontaliers de France : les jours de télétravail et les données salariales doivent être annoncés",
@@ -4111,7 +4113,8 @@
    "takeaways": [
     "Contrôler les taux cantonaux de la caisse d'allocations familiales pour 2027."
    ],
-   "_src": "6531996bae69"
+   "_src": "6531996bae69",
+   "seo_title": "Allocations familiales 2027 : montants minimaux inchangés"
   },
   "referenzalter-frauen": {
    "title": "Âge de référence des femmes : classe 1963 à 64 ans et 9 mois",
@@ -4130,7 +4133,8 @@
    "takeaways": [
     "Dès janvier 2027, vérifier les postes vacants avec le Check-Up sur travail.swiss ; ne mettre au concours publiquement les postes soumis à l'obligation d'annoncer qu'après le délai d'interdiction de cinq jours."
    ],
-   "_src": "00f10f75f008"
+   "_src": "00f10f75f008",
+   "seo_title": "Obligation d'annoncer les postes 2027 : aussi le commerce de détail"
   },
   "kontingente-2027": {
    "title": "Contingents pour les États tiers 2027 : article préalable (entre-temps décidé)",

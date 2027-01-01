@@ -90,7 +90,8 @@
    "titel": "Non-competition clause where customers are tied to the person",
    "kern": "A non-competition clause based on knowledge of the customer base is not binding if customers value mainly the employee's personal skills, as in the case of a coach decided here. The duty of loyalty ends with the employment relationship; the decision also defines the concept of a business secret.",
    "praxis": "Only agree non-competition clauses where customers are tied to the company rather than the person; keep their scope narrow.",
-   "_src": "68516a1fb035"
+   "_src": "68516a1fb035",
+   "seo": "Non-compete clause and personal customer ties"
   },
   "BGE 123 III 469": {
    "thema": "Working time, holidays and garden leave",
@@ -314,7 +315,8 @@
    "titel": "Non-solicitation clause and lapse of the non-competition clause",
    "kern": "A ban on soliciting customers is subject to the same rules as a non-competition clause. The non-competition clause lapses if the employer gives notice without justified cause. Justified cause does not have to be a breach of contract; what matters is the actual reason for the end of the employment relationship.",
    "praxis": "Before the employer gives notice, check whether there is a non-competition clause and whether it would lapse as a result. Document the reasons for dismissal.",
-   "_src": "eaea98910c89"
+   "_src": "eaea98910c89",
+   "seo": "Non-solicitation and lapse of the non-compete clause"
   },
   "BGE 101 II 69": {
    "thema": "Employment reference",
@@ -423,7 +425,7 @@
    "titel": "Retaliatory dismissal after a discrimination complaint",
    "kern": "Under the Gender Equality Act, a dismissal can be challenged if it follows an internal complaint about discrimination without justified cause (Art. 10 GEA). A causal link is required. The employer can only rebut the presumption with justified cause. The High Court found a retaliatory dismissal in the case of a hospital.",
    "praxis": "After a discrimination complaint, be particularly cautious about dismissals and document every reason for dismissal independently and in writing.",
-   "seo": "Retaliatory dismissal after discrimination complaint",
+   "seo": "Revenge dismissal after discrimination complaint",
    "_src": "cdf3892481f2"
   },
   "KGer SG BZ.2006.90": {

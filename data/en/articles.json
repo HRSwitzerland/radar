@@ -1540,7 +1540,7 @@
   },
   "homeoffice-regeln-arbeitsgesetz-staenderat-17-stunden-ruhezeit": {
    "title": "Home office rules: Council of States approves a 17-hour daily window and nine hours' rest",
-   "seo_title": "Home office rules in Switzerland: Council of States approves relaxation",
+   "seo_title": "Home office rules: Council of States approves relaxation",
    "teaser": "Those who largely set their own working hours are to be allowed to work later in the evening and start earlier again when working from home. The Council of States agreed on 15 December but struck out Sunday work. What would change and what applies until then.",
    "summary": "On 15 December, the Council of States approved the relaxation of the Labour Act for home office by 29 votes to 11. Both chambers want to extend the daily working window from 14 to 17 hours and cut the minimum rest period from 11 to 9 hours. The Council of States struck out permit-free Sunday work and the express right to be unreachable; the bill therefore goes back to the National Council. Nothing is in force, and today's rest periods still apply.",
    "takeaways": [
@@ -2130,7 +2130,7 @@
   },
   "bvger-a-3790-2024-datenleck-information-betroffene": {
    "title": "FAC A-3790/2024: after a data leak, those affected must be informed, publicly if necessary",
-   "seo_title": "Data leak: Federal Administrative Court requires informing those affected",
+   "seo_title": "Data leak: affected people must be informed, court rules",
    "teaser": "An online shop did not want to inform around 19,000 customers after a data leak because it had closed the gap quickly. The Federal Administrative Court sided with the FDPIC. The ruling shows when Art. 24 para. 4 FADP applies and how companies must inform people when they no longer know who was affected.",
    "summary": "In ruling A-3790/2024 of 8 April 2026, the Federal Administrative Court upheld an order by the FDPIC: an online shop operator must inform the people whose support pages, containing names, addresses and IBANs, could be found via a search engine. The fact that the gap was closed immediately and no damage is known changes nothing, because those affected can still protect themselves against phishing and direct debit fraud. If those affected can no longer be identified, the information must be replaced by a public announcement. The FDPIC published the final ruling in November 2026.",
    "takeaways": [
@@ -2255,7 +2255,7 @@
   },
   "obergericht-zh-la260001-rachekuendigung-spesen": {
    "title": "Retaliatory dismissal after an expenses dispute: two months' pay in compensation, but no damages for distress",
-   "seo_title": "Retaliatory dismissal after expenses dispute: Zurich High Court LA260001",
+   "seo_title": "Retaliatory dismissal over expenses: Zurich High Court LA260001",
    "teaser": "A teacher asked to be paid for travel time and travel expenses and shortly afterwards was dismissed. The Zurich High Court confirms a retaliatory dismissal but rejects almost all other claims. What the decision says about compensation, damages for distress and garden leave.",
    "summary": "In judgment LA260001 of 8 July 2026, the High Court of the Canton of Zurich dismissed a teacher's appeal. The labour court had found his dismissal, following a dispute over travel time and travel expenses, to be a retaliatory dismissal and had awarded him two months' pay in compensation. Damages for distress, damages and other claims failed, and the garden leave was also lawful. Because the teacher lost on most of his claims, he must pay the employer more in party costs than he receives in compensation. The Federal Supreme Court declined to hear the teacher's appeal (4A_498/2026), so the judgment is final.",
    "takeaways": [
@@ -4736,7 +4736,8 @@
    "takeaways": [
     "Align continued pay and maternity rules in regulations and payroll software with the new EO benefits by mid-2027."
    ],
-   "_src": "0e00f4b3a721"
+   "_src": "0e00f4b3a721",
+   "seo_title": "EO benefits for parents to be aligned from 1 July 2027"
   },
   "bvv-anpassungen": {
    "title": "Pillar 3a: more flexibility on beneficiaries from 1 June 2027",

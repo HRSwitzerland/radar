@@ -90,21 +90,24 @@
    "titel": "Prohibition de concurrence en cas de lien personnel avec la clientèle",
    "kern": "Une prohibition de concurrence fondée sur la connaissance de la clientèle n'est pas contraignante si les clients apprécient surtout les capacités personnelles du travailleur, comme dans le cas jugé d'un coach. Le devoir de fidélité prend fin avec les rapports de travail ; l'arrêt définit en outre la notion de secret d'affaires.",
    "praxis": "Ne convenir de prohibitions de concurrence que là où les clients sont liés à l'entreprise et non à la personne ; limiter étroitement le champ d'application.",
-   "_src": "68516a1fb035"
+   "_src": "68516a1fb035",
+   "seo": "Non-concurrence et lien personnel avec la clientèle"
   },
   "BGE 123 III 469": {
    "thema": "Temps de travail, vacances et libération",
    "titel": "Les soldes d'horaire variable ne sont pas des heures supplémentaires",
    "kern": "Un excédent d'horaire variable doit en principe être compensé par du temps libre et ne constitue pas automatiquement des heures supplémentaires à rémunérer.",
    "praxis": "Doter le règlement sur l'horaire variable de plafonds et de règles de compensation et faire réduire les soldes avant le départ.",
-   "_src": "99f56c2d54c0"
+   "_src": "99f56c2d54c0",
+   "seo": "Soldes d'horaire mobile : compensation en temps libre"
   },
   "BGE 128 III 271": {
    "thema": "Temps de travail, vacances et libération",
    "titel": "Preuve des heures supplémentaires, vacances en cas de libération",
    "kern": "L'arrêt concerne les droits aux vacances et aux jours de congé en cas de libération de l'obligation de travailler ainsi que la preuve des heures supplémentaires. Si leur ampleur ne peut pas être chiffrée exactement, une estimation par application analogique de l'art. 42 al. 2 CO est possible.",
    "praxis": "Enregistrer proprement le temps de travail ; sans enregistrement, l'employeur risque que le tribunal estime les heures supplémentaires.",
-   "_src": "a0bc14def3dc"
+   "_src": "a0bc14def3dc",
+   "seo": "Preuve des heures supplémentaires et vacances"
   },
   "BGE 136 III 94": {
    "thema": "Temps de travail, vacances et libération",
@@ -118,7 +121,7 @@
    "titel": "Pas de période de protection en cas d'incapacité liée au poste",
    "kern": "Si une personne n'est incapable de travailler que pour son poste concret, par exemple en raison d'un conflit, mais pourrait occuper un nouvel emploi, cela ne déclenche pas de période de protection selon l'art. 336c CO. L'employeur doit prouver que l'incapacité de travail est uniquement liée au poste.",
    "praxis": "En cas d'incapacité de travail dans un contexte de conflit, faire demander au médecin si elle ne concerne que le poste actuel et, en cas de doute, faire appel à un médecin-conseil. Consigner le résultat par écrit avant de licencier.",
-   "seo": "Pas de période de protection si la maladie est liée au poste",
+   "seo": "Pas de protection si la maladie est liée au poste",
    "_src": "d7e47a650a14"
   },
   "BGer 4A_549/2024": {
@@ -190,7 +193,7 @@
    "titel": "Licenciement après la période de protection malgré la maladie",
    "kern": "Une fois la période de protection expirée, il est possible de licencier même pendant une maladie qui se prolonge. Si un conflit au travail a provoqué la maladie psychique, le licenciement n'est en principe pas abusif. Il ne l'est qu'exceptionnellement, par exemple si l'employeur a directement causé la maladie.",
    "praxis": "Avant un licenciement après une longue maladie, vérifier si la période de protection est expirée et si l'employeur a contribué à la maladie, par exemple faute de protection contre le mobbing.",
-   "seo": "Licenciement après expiration de la période de protection",
+   "seo": "Licenciement après la fin de la période de protection",
    "_src": "db18c5039ed8"
   },
   "BGE 133 III 512": {
@@ -278,28 +281,32 @@
    "titel": "Les règles de la CCT sur les heures supplémentaires priment",
    "kern": "Si une convention collective de travail règle la rémunération des heures supplémentaires, l'employeur et le travailleur ne peuvent pas valablement convenir de conditions moins favorables.",
    "praxis": "Dans les entreprises soumises à une CCT, reprendre les règles de la CCT sur les heures supplémentaires dans les contrats et règlements au lieu de prévoir des solutions propres.",
-   "_src": "cd708a7d8e41"
+   "_src": "cd708a7d8e41",
+   "seo": "Les règles CCT sur les heures supplémentaires priment"
   },
   "BGE 123 III 84": {
    "thema": "Temps de travail, vacances et libération",
    "titel": "Compenser les heures supplémentaires seulement avec accord",
    "kern": "Les heures supplémentaires ne peuvent être compensées par du temps libre que si l'employeur et le travailleur sont d'accord, y compris sur le moment. Sans accord, elles doivent en principe être payées.",
    "praxis": "Convenir par écrit de la compensation des heures supplémentaires, avec la période. En cas de libération de l'obligation de travailler, obtenir expressément l'accord pour la compensation.",
-   "_src": "63d63fa448f6"
+   "_src": "63d63fa448f6",
+   "seo": "Compenser le travail supplémentaire exige un accord"
   },
   "BGer 4A_381/2020": {
    "thema": "Temps de travail, vacances et libération",
    "titel": "Vacances et heures supplémentaires pendant le délai de congé",
    "kern": "Pendant le délai de congé, les heures supplémentaires ne peuvent en principe être compensées par du temps libre qu'avec l'accord de la travailleuse. Les vacances ne peuvent être considérées comme prises que partiellement pendant une libération, car celle-ci sert aussi à la recherche d'emploi.",
    "praxis": "En cas de libération, indiquer expressément si et dans quelle mesure les vacances et heures supplémentaires sont considérées comme compensées, et obtenir l'accord pour les heures supplémentaires.",
-   "_src": "3efaa449e6c2"
+   "_src": "3efaa449e6c2",
+   "seo": "Vacances et heures supplémentaires pendant le préavis"
   },
   "BGE 129 III 493": {
    "thema": "Temps de travail, vacances et libération",
    "titel": "« Salaire de vacances compris » seulement exceptionnellement",
    "kern": "Pendant les rapports de travail, les vacances ne peuvent pas être compensées en argent. Exceptionnellement, le salaire afférent aux vacances peut être payé avec le salaire courant si l'activité est irrégulière et que la part de salaire de vacances figure dans le contrat et sur chaque décompte de salaire en montant ou en pourcentage. Qui réclame à la fin le salaire de vacances n'agit pas de manière abusive.",
    "praxis": "Pour le salaire horaire, indiquer séparément le supplément pour vacances dans le contrat et sur chaque décompte. En cas de travail régulier, accorder effectivement les vacances au lieu de les payer.",
-   "_src": "8f19846302d5"
+   "_src": "8f19846302d5",
+   "seo": "« Salaire de vacances compris » : rarement admis"
   },
   "BGer 4A_533/2018": {
    "thema": "Salaire, bonus et frais",
@@ -314,7 +321,8 @@
    "titel": "Interdiction de débauchage et caducité de la prohibition de concurrence",
    "kern": "Une interdiction de débaucher des clients est soumise aux mêmes règles qu'une prohibition de concurrence. La prohibition de concurrence cesse si l'employeur licencie sans motif justifié. Un motif justifié ne doit pas nécessairement être une violation du contrat ; la raison effective de la fin des rapports de travail est déterminante.",
    "praxis": "Avant un licenciement par l'employeur, vérifier s'il existe une prohibition de concurrence et si elle tombe du fait du licenciement. Documenter les motifs du licenciement.",
-   "_src": "eaea98910c89"
+   "_src": "eaea98910c89",
+   "seo": "Débauchage et fin de la clause de non-concurrence"
   },
   "BGE 101 II 69": {
    "thema": "Certificat de travail",
@@ -335,7 +343,8 @@
    "titel": "Licenciement collectif : ce qui compte comme entreprise",
    "kern": "Le Tribunal fédéral a précisé ce qui constitue une entreprise au sens de l'art. 335d CO. Il en dépend si les seuils d'un licenciement collectif sont atteints, car ceux-ci sont calculés par établissement et non pour l'ensemble de la société.",
    "praxis": "En cas de suppression de postes sur plusieurs sites, examiner séparément pour chaque établissement si les seuils sont atteints.",
-   "_src": "de5408cf1517"
+   "_src": "de5408cf1517",
+   "seo": "Licenciement collectif : qu'est-ce qu'une entreprise"
   },
   "OGer ZH LA200039": {
    "gericht": "Tribunal supérieur de Zurich",
@@ -387,7 +396,7 @@
    "titel": "Des soldes Excel transmis aux RH valent travail supplémentaire approuvé",
    "kern": "Un responsable informatique qui dirigeait directement cinq des 500 collaborateurs n'a pas été considéré comme cadre supérieur. Comme il envoyait chaque année à l'administration RH un aperçu de ses soldes horaires tiré d'un tableau Excel tenu avec l'accord de l'employeuse, celle-ci avait connaissance du travail supplémentaire. Les heures ont donc été considérées comme approuvées.",
    "praxis": "Ne pas simplement classer les soldes horaires annoncés : qui les reçoit sans contester risque d'approuver le travail supplémentaire. Autoriser ou refuser activement les heures supplémentaires.",
-   "seo": "Des soldes Excel valent travail supplémentaire approuvé",
+   "seo": "Soldes Excel : travail supplémentaire approuvé",
    "_src": "5510b2c7c91a"
   },
   "OGer SO ZKBER.2016.71": {
@@ -423,7 +432,7 @@
    "titel": "Congé-représailles après une plainte pour discrimination",
    "kern": "Selon la loi sur l'égalité, un licenciement est annulable s'il fait suite, sans motif justifié, à une réclamation interne pour discrimination (art. 10 LEg). Un lien de causalité est requis. L'employeur ne peut renverser la présomption qu'avec un motif justifié. Dans le cas d'un hôpital, le Tribunal supérieur a admis un congé-représailles.",
    "praxis": "Après une plainte pour discrimination, faire preuve d'une retenue particulière en matière de licenciement et établir chaque motif de licenciement de manière indépendante et écrite.",
-   "seo": "Congé-représailles après plainte pour discrimination",
+   "seo": "Congé-représailles après plainte de discrimination",
    "_src": "cdf3892481f2"
   },
   "KGer SG BZ.2006.90": {
@@ -440,7 +449,8 @@
    "titel": "Les heures supplémentaires connues doivent être rémunérées",
    "kern": "Les heures supplémentaires connues ou qui auraient dû être connues de l'employeur doivent être rémunérées, même si elles n'ont pas été expressément ordonnées. Le Tribunal fédéral a confirmé l'arrêt (4C.20/2007).",
    "praxis": "Ne pas laisser courir tacitement les heures supplémentaires : qui les connaît et n'intervient pas doit les payer. Piloter activement le travail supplémentaire.",
-   "_src": "f9519e417aad"
+   "_src": "f9519e417aad",
+   "seo": "Heures supplémentaires connues : rémunération due"
   },
   "KGer SG BO.2014.32": {
    "gericht": "Tribunal cantonal de Saint-Gall",
@@ -448,7 +458,7 @@
    "titel": "La prohibition de concurrence tombe avec le licenciement par l'employeur",
    "kern": "Le Tribunal cantonal a admis la caducité d'une prohibition de concurrence post-contractuelle selon l'art. 340c CO. Un motif justifié ne doit pas nécessairement être une violation du contrat ; la raison effective de la fin des rapports de travail est déterminante.",
    "praxis": "Avant un licenciement par l'employeur, vérifier s'il existe une prohibition de concurrence et documenter le motif du licenciement si l'interdiction doit continuer à s'appliquer.",
-   "seo": "Prohibition de concurrence après licenciement par l'employeur",
+   "seo": "Non-concurrence après congé donné par l'employeur",
    "_src": "e74a19149c18"
   },
   "KGer LU 1B 24 50": {

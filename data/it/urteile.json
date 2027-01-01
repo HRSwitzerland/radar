@@ -90,21 +90,24 @@
    "titel": "Divieto di concorrenza con legame personale con la clientela",
    "kern": "Un divieto di concorrenza fondato sulla conoscenza della clientela non è vincolante se i clienti apprezzano soprattutto le capacità personali del lavoratore, come nel caso giudicato di un coach. Il dovere di fedeltà termina con il rapporto di lavoro; la decisione definisce inoltre la nozione di segreto d'affari.",
    "praxis": "Convenire divieti di concorrenza solo dove i clienti sono legati all'azienda e non alla persona; delimitare strettamente il campo d'applicazione.",
-   "_src": "68516a1fb035"
+   "_src": "68516a1fb035",
+   "seo": "Non concorrenza e legame personale con i clienti"
   },
   "BGE 123 III 469": {
    "thema": "Durata del lavoro, vacanze ed esonero",
    "titel": "I crediti di orario flessibile non sono ore supplementari",
    "kern": "Un'eccedenza di orario flessibile va di principio compensata con tempo libero e non è automaticamente un'ora supplementare da indennizzare.",
    "praxis": "Dotare il regolamento sull'orario flessibile di limiti massimi e regole di compensazione e far ridurre i saldi prima dell'uscita.",
-   "_src": "99f56c2d54c0"
+   "_src": "99f56c2d54c0",
+   "seo": "Orario flessibile: i saldi non sono ore supplementari"
   },
   "BGE 128 III 271": {
    "thema": "Durata del lavoro, vacanze ed esonero",
    "titel": "Prova delle ore supplementari, vacanze in caso di esonero",
    "kern": "La decisione riguarda i diritti a vacanze e giorni liberi in caso di esonero dal lavoro nonché la prova delle ore supplementari. Se la loro entità non può essere quantificata esattamente, è possibile una stima in applicazione analogica dell'art. 42 cpv. 2 CO.",
    "praxis": "Registrare accuratamente la durata del lavoro; senza registrazione il datore di lavoro rischia che il tribunale stimi le ore supplementari.",
-   "_src": "a0bc14def3dc"
+   "_src": "a0bc14def3dc",
+   "seo": "Ore supplementari: prova, vacanze ed esonero"
   },
   "BGE 136 III 94": {
    "thema": "Durata del lavoro, vacanze ed esonero",
@@ -118,7 +121,7 @@
    "titel": "Nessun periodo di protezione in caso di incapacità lavorativa riferita al posto di lavoro",
    "kern": "Se una persona è incapace al lavoro solo per il suo posto di lavoro concreto, per esempio a causa di un conflitto, ma potrebbe assumere un nuovo impiego, ciò non fa scattare un periodo di protezione secondo l'art. 336c CO. Che l'incapacità lavorativa sia riferita solo al posto di lavoro deve provarlo il datore di lavoro.",
    "praxis": "In caso di incapacità lavorativa in un conflitto far chiedere al medico se riguarda solo il posto di lavoro attuale e, in caso di dubbio, ricorrere a un medico di fiducia. Registrare per iscritto il risultato prima di licenziare.",
-   "seo": "Nessun periodo di protezione per malattia legata al posto di lavoro",
+   "seo": "Nessuna protezione se la malattia è legata al posto",
    "_src": "d7e47a650a14"
   },
   "BGer 4A_549/2024": {
@@ -190,7 +193,7 @@
    "titel": "Licenziamento dopo la scadenza del periodo di protezione nonostante la malattia",
    "kern": "Se il periodo di protezione è scaduto, si può licenziare anche durante una malattia che continua. Se un conflitto sul posto di lavoro ha portato alla malattia psichica, il licenziamento di principio non è abusivo. È abusivo solo eccezionalmente, per esempio se il datore di lavoro ha causato direttamente la malattia.",
    "praxis": "Prima di un licenziamento dopo una lunga malattia verificare se il periodo di protezione è scaduto e se il datore di lavoro ha contribuito alla malattia, per esempio per mancata protezione dal mobbing.",
-   "seo": "Licenziamento dopo la scadenza del periodo di protezione",
+   "seo": "Licenziamento dopo la fine del periodo di protezione",
    "_src": "db18c5039ed8"
   },
   "BGE 133 III 512": {
@@ -198,7 +201,8 @@
    "titel": "Licenziamento di un rappresentante eletto dei lavoratori",
    "kern": "L'art. 336 cpv. 2 lett. b CO protegge i rappresentanti eletti dei lavoratori da licenziamenti fondati sul malcontento per la loro attività. Un licenziamento per motivi economici è di principio ammesso se non è legato all'attività di rappresentanza. Il motivo giustificato deve provarlo il datore di lavoro.",
    "praxis": "In caso di licenziamento di membri della commissione del personale documentare particolarmente bene il motivo oggettivo, in particolare economico.",
-   "_src": "802187e0c332"
+   "_src": "802187e0c332",
+   "seo": "Licenziamento di un rappresentante dei lavoratori"
   },
   "BGE 138 III 359": {
    "thema": "Partenariato sociale e CCL",
@@ -242,7 +246,8 @@
    "titel": "Prolungamento del periodo di prova in caso di malattia",
    "kern": "Se una persona è assente durante il periodo di prova per malattia, infortunio o servizio obbligatorio, il periodo di prova si prolunga di conseguenza (art. 335b cpv. 3 CO). Il Tribunale federale ha chiarito che il prolungamento è calcolato in base ai giorni di lavoro persi.",
    "praxis": "Registrare con precisione le assenze nel periodo di prova e calcolare la nuova fine del periodo di prova prima di licenziare con il breve termine del periodo di prova.",
-   "_src": "e672b5ffbd9a"
+   "_src": "e672b5ffbd9a",
+   "seo": "Periodo di prova prolungato in caso di malattia"
   },
   "BGE 134 III 354": {
    "thema": "Periodo di prova, termini e ricezione",
@@ -292,7 +297,8 @@
    "titel": "Vacanze e ore supplementari durante il termine di disdetta",
    "kern": "Durante il termine di disdetta le ore supplementari possono di principio essere compensate con tempo libero solo con il consenso della lavoratrice. Durante un esonero le vacanze possono essere considerate godute solo in parte, perché l'esonero serve anche alla ricerca di un impiego.",
    "praxis": "In caso di esonero stabilire espressamente se e in quale misura vacanze e ore supplementari sono considerate compensate, e ottenere il consenso per le ore supplementari.",
-   "_src": "3efaa449e6c2"
+   "_src": "3efaa449e6c2",
+   "seo": "Vacanze e ore supplementari nel periodo di disdetta"
   },
   "BGE 129 III 493": {
    "thema": "Durata del lavoro, vacanze ed esonero",
@@ -314,7 +320,8 @@
    "titel": "Divieto di sviamento della clientela e decadenza del divieto di concorrenza",
    "kern": "Un divieto di sviare clienti soggiace alle stesse regole di un divieto di concorrenza. Il divieto di concorrenza decade se il datore di lavoro licenzia senza motivo giustificato. Un motivo giustificato non deve essere una violazione del contratto; determinante è il motivo effettivo della fine del rapporto di lavoro.",
    "praxis": "Prima di un licenziamento da parte del datore di lavoro verificare se esiste un divieto di concorrenza e se decade con il licenziamento. Documentare i motivi del licenziamento.",
-   "_src": "eaea98910c89"
+   "_src": "eaea98910c89",
+   "seo": "Storno di clientela e fine del divieto di concorrenza"
   },
   "BGE 101 II 69": {
    "thema": "Certificato di lavoro",
@@ -328,7 +335,8 @@
    "titel": "Licenziamento collettivo: che cosa richiede la consultazione",
    "kern": "Nella consultazione prima di un licenziamento collettivo il datore di lavoro deve fornire le informazioni utili. I lavoratori possono formulare proposte, il datore di lavoro deve esaminarle seriamente, ma non è obbligato ad attuarle.",
    "praxis": "Nella procedura di consultazione fornire per iscritto tutte le informazioni necessarie e rispondere in modo motivato a ogni proposta del personale.",
-   "_src": "65e2f8f888dd"
+   "_src": "65e2f8f888dd",
+   "seo": "Licenziamento collettivo: cosa esige la consultazione"
   },
   "BGE 149 III 98": {
    "thema": "Licenziamento collettivo",
@@ -352,7 +360,7 @@
    "titel": "Licenziamento immediato in un rapporto di lavoro già disdetto",
    "kern": "Il Tribunale superiore ha giudicato un licenziamento immediato pronunciato dopo una disdetta ordinaria. Senza una mancanza particolarmente grave e senza un precedente ammonimento concreto o altre misure non vi era un motivo grave.",
    "praxis": "Non usare un licenziamento immediato per abbreviare un rapporto di lavoro che termina comunque. In caso di mancanze meno gravi ammonire prima per iscritto.",
-   "seo": "Licenziamento immediato durante il termine di disdetta",
+   "seo": "Licenziamento immediato nel periodo di disdetta",
    "_src": "082b5041eb15"
   },
   "OGer AR ERV 22 38": {
@@ -387,7 +395,7 @@
    "titel": "I saldi Excel inviati all'HR valgono come lavoro supplementare approvato",
    "kern": "Un responsabile IT che dirigeva direttamente cinque dei 500 collaboratori non è stato considerato con funzione dirigenziale elevata. Poiché inviava ogni anno all'amministrazione HR una panoramica dei suoi saldi orari da una tabella Excel tenuta con il consenso della datrice di lavoro, quest'ultima era a conoscenza del lavoro supplementare. Le ore erano quindi considerate approvate.",
    "praxis": "Non archiviare semplicemente i saldi orari notificati: chi li riceve e non contesta rischia di approvare il lavoro supplementare. Autorizzare o respingere attivamente le ore supplementari.",
-   "seo": "Saldi Excel valgono come lavoro supplementare approvato",
+   "seo": "Saldi Excel: lavoro supplementare approvato",
    "_src": "5510b2c7c91a"
   },
   "OGer SO ZKBER.2016.71": {
@@ -423,7 +431,7 @@
    "titel": "Licenziamento per vendetta dopo un reclamo per discriminazione",
    "kern": "Secondo la legge sulla parità dei sessi un licenziamento è contestabile se segue senza motivo giustificato un reclamo interno per discriminazione (art. 10 LPar). È presupposto un nesso causale. Il datore di lavoro può confutare la presunzione solo con un motivo giustificato. Il Tribunale superiore ha ammesso nel caso di un ospedale un licenziamento per vendetta.",
    "praxis": "Dopo un reclamo per discriminazione essere particolarmente prudenti con i licenziamenti e provare per iscritto e in modo indipendente ogni motivo di licenziamento.",
-   "seo": "Licenziamento per vendetta dopo reclamo per discriminazione",
+   "seo": "Disdetta ritorsiva dopo reclamo per discriminazione",
    "_src": "cdf3892481f2"
   },
   "KGer SG BZ.2006.90": {
@@ -448,7 +456,7 @@
    "titel": "Il divieto di concorrenza decade con il licenziamento da parte del datore di lavoro",
    "kern": "Il Tribunale cantonale ha ammesso la decadenza di un divieto di concorrenza postcontrattuale secondo l'art. 340c CO. Un motivo giustificato non deve essere una violazione del contratto, determinante è il motivo effettivo della fine del rapporto di lavoro.",
    "praxis": "Prima di un licenziamento da parte del datore di lavoro verificare se esiste un divieto di concorrenza, e documentare il motivo del licenziamento se il divieto deve continuare a valere.",
-   "seo": "Divieto di concorrenza dopo licenziamento del datore di lavoro",
+   "seo": "Non concorrenza dopo disdetta del datore di lavoro",
    "_src": "e74a19149c18"
   },
   "KGer LU 1B 24 50": {
@@ -457,7 +465,8 @@
    "titel": "Continuazione del pagamento del salario in caso di dipendenza dall'alcol",
    "kern": "Un collaboratore alcolista è stato ricoverato per il trattamento stazionario della sua dipendenza e non poteva quindi lavorare. Il Tribunale cantonale ha ammesso il diritto alla continuazione del pagamento del salario, perché l'impedimento al lavoro era dovuto a malattia. Il Tribunale federale ha confermato la decisione (4A_221/2025).",
    "praxis": "Trattare le dipendenze come altre malattie: verificare la continuazione del pagamento del salario, informare l'assicurazione d'indennità giornaliera di malattia e offrire sostegno.",
-   "_src": "d12c04072855"
+   "_src": "d12c04072855",
+   "seo": "Salario in caso di malattia e dipendenza dall'alcol"
   }
  }
 }
