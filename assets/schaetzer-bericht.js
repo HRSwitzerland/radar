@@ -1,4 +1,4 @@
-/* Kündigungskosten-Schätzer: Vergleichsrechnung und PDF-Kurzbericht (HR Radar).
+/* Kündigungscheck: Vergleichsrechnung und PDF-Kurzbericht (HR Radar).
    Das PDF entsteht vollständig im Browser (pdfmake). Übermittelt wird nur die E-Mail-Adresse
    an das Newsletter-Formular. Falldaten verlassen das Gerät nicht. */
 (function () {
@@ -164,7 +164,7 @@
     } else if (S.null0) {
       box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + ((S.fac || []).indexOf('persoenlichkeit') >= 0 ? T('Nach deinen Angaben ist die Kündigung nicht missbräuchlich; offen bleibt eine allfällige Genugtuung. Die Vergleichsrechnung für eine Entschädigung entfällt.') : T('Nach deinen Angaben ist die Kündigung nicht missbräuchlich. Ein Vergleich drängt sich nicht auf; die Vergleichsrechnung entfällt.')) + '</p>';
     } else if (!S.lohn) {
-      box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + T('Gib in Schritt 1 den <b>Monatslohn</b> ein. Dann rechnet der Schätzer aus, bis zu welchem Betrag ein Vergleich wirtschaftlich günstiger ist als ein Prozess.') + '</p>';
+      box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3><p class="es-vg-note">' + T('Gib in Schritt 1 den <b>Monatslohn</b> ein. Dann rechnet der Kündigungscheck aus, bis zu welchem Betrag ein Vergleich wirtschaftlich günstiger ist als ein Prozess.') + '</p>';
     } else {
       box.innerHTML = '<h3>' + T('Lohnt sich ein Vergleich?') + '</h3>' +
         '<p class="es-vg-note">' + T('Die Rechnung vergleicht einen Vergleich mit den erwarteten Kosten eines Prozesses.') + '</p>' +
@@ -547,7 +547,7 @@
     if (!gt && !vor && !S.null0) {
       c.push(sec(T('Vergleich oder Prozess?')));
       if (!V) {
-        c.push({ text: T('Für die Rechnung in Franken im Schätzer den Monatslohn eingeben.'), style: 'body' });
+        c.push({ text: T('Für die Rechnung in Franken im Kündigungscheck den Monatslohn eingeben.'), style: 'body' });
       } else {
         c.push(row3(
           kpi(T('Wirtschaftlich sinnvoller Vergleich'), chfR(V.unten, V.oben), T('Einstieg im unteren Bereich'), C.mint),

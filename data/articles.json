@@ -704,7 +704,7 @@
       ],
       "title": "7036 Arbeitsrechtsurteile ausgewertet: Wer vor Gericht gewinnt und was eine Kündigung kostet",
       "seo_title": "Urteils-Statistik Arbeitsrecht: Chancen und Entschädigungen",
-      "teaser": "HR Radar hat alle veröffentlichten Arbeitsrechtsurteile des Bundesgerichts seit 2000 und der kantonalen Rechtsmittelinstanzen seit 1996 ausgewertet. Ergebnis: Beschwerden in Lausanne haben selten Erfolg, Arbeitgebende etwas öfter. Bei einer missbräuchlichen Kündigung liegt die typische Entschädigung bei drei Monatslöhnen. Ein neuer Schätzer rechnet das für deinen Fall durch.",
+      "teaser": "HR Radar hat alle veröffentlichten Arbeitsrechtsurteile des Bundesgerichts seit 2000 und der kantonalen Rechtsmittelinstanzen seit 1996 ausgewertet. Ergebnis: Beschwerden in Lausanne haben selten Erfolg, Arbeitgebende etwas öfter. Bei einer missbräuchlichen Kündigung liegt die typische Entschädigung bei drei Monatslöhnen. Der neue Kündigungscheck rechnet das für deinen Fall durch.",
       "summary": "Für die neue Urteils-Statistik hat HR Radar 7036 Urteile ausgewertet: 2009 arbeitsrechtliche Urteile des Bundesgerichts (2000 bis 2026) und 5027 Urteile kantonaler Rechtsmittelinstanzen (seit 1996). Kantonale Urteile, die das Bundesgericht später aufgehoben oder zurückgewiesen hat, sind nicht enthalten. Neuere Urteile zählen stärker: Ein zehn Jahre altes Urteil hat halb so viel Gewicht wie ein aktuelles. Am Bundesgericht hatten 13 % der Beschwerden ganz oder teilweise Erfolg, Arbeitgebende mit 15 % häufiger als Arbeitnehmende mit 10 %. Die Entschädigung bei missbräuchlicher Kündigung liegt im Median bei drei Monatslöhnen, bei ungerechtfertigter fristloser Kündigung bei zwei. Ein Verfahren in Lausanne dauert im Median sechs Monate und kostet rund CHF 2000 Gerichtsgebühr.",
       "sections": [
         {
@@ -725,7 +725,7 @@
         },
         {
           "h": "Neu: Entschädigung für den eigenen Fall schätzen",
-          "p": "Mit dem Kündigungscheck auf HR Radar lässt sich abschätzen, wie viele Monatslöhne Gerichte in vergleichbaren Fällen zugesprochen haben. Eingegeben werden die Art der Kündigung, Dienstjahre, Alter, auf Wunsch der Monatslohn und Umstände wie eine Rachekündigung, Krankheit, Schwangerschaft, ein unbewiesener Verdacht oder ein Mitverschulden. Der Schätzer sucht unter 282 Urteilen mit bezifferter Entschädigung die ähnlichsten, gewichtet sie nach Ähnlichkeit und Aktualität und zeigt die übliche Spanne in Monatslöhnen und Franken, zusammen mit Links auf die ähnlichsten Urteile. Er läuft im Browser, speichert keine Angaben und ersetzt keine Beratung im Einzelfall."
+          "p": "Mit dem Kündigungscheck auf HR Radar lässt sich abschätzen, wie viele Monatslöhne Gerichte in vergleichbaren Fällen zugesprochen haben. Eingegeben werden die Art der Kündigung, Dienstjahre, Alter, auf Wunsch der Monatslohn und Umstände wie eine Rachekündigung, Krankheit, Schwangerschaft, ein unbewiesener Verdacht oder ein Mitverschulden. Der Kündigungscheck sucht unter 282 Urteilen mit bezifferter Entschädigung die ähnlichsten, gewichtet sie nach Ähnlichkeit und Aktualität und zeigt die übliche Spanne in Monatslöhnen und Franken, zusammen mit Links auf die ähnlichsten Urteile. Er läuft im Browser, speichert keine Angaben und ersetzt keine Beratung im Einzelfall."
         }
       ],
       "takeaways": [
@@ -770,9 +770,9 @@
           "href": "rechner/entschaedigung.html",
           "text": [
             "Kündigungscheck",
-            "estimateur des coûts de licenciement",
-            "stimatore dei costi di licenziamento",
-            "dismissal cost estimator"
+            "check licenciement",
+            "check disdetta",
+            "dismissal check"
           ]
         },
         {

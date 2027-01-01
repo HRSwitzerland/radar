@@ -1,4 +1,4 @@
-"""Erzeugt assets/schaetzer-bericht-i18n.js aus texte.py (Texte des Schätzers, DE → FR/IT/EN)
+"""Erzeugt assets/schaetzer-bericht-i18n.js aus texte.py (Texte des Kündigungschecks, DE → FR/IT/EN)
 und gesetze.py (Gesetzestexte FR/IT nach Fedlex). Aufruf: python3 scripts/schaetzer_i18n/erzeugen.py
 Neue Texte in schaetzer-bericht.js mit T('…') markieren und hier ergänzen; fehlende werden gemeldet."""
 import json, os, re, sys
@@ -16,7 +16,7 @@ if fehlt:
 I = {"fr": {}, "it": {}, "en": {}}
 for de, fr, it, en in TR:
     I["fr"][de], I["it"][de], I["en"][de] = fr, it, en
-out = ("/* Übersetzungen für den Kündigungskosten-Schätzer (schaetzer-bericht.js). "
+out = ("/* Übersetzungen für den Kündigungscheck (schaetzer-bericht.js). "
        "Erzeugt mit scripts/schaetzer_i18n/erzeugen.py, nicht von Hand ändern. */\n"
        "window.ES_I18N=" + json.dumps(I, ensure_ascii=False, separators=(",", ":")) + ";\n"
        "window.ES_GESETZ=" + json.dumps(G, ensure_ascii=False, separators=(",", ":")) + ";\n")

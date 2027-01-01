@@ -5383,7 +5383,7 @@
   "urteils-statistik-arbeitsrecht-entschaedigung-kuendigung": {
    "title": "7036 jugements en droit du travail analysés : qui gagne devant le tribunal et ce que coûte un licenciement",
    "seo_title": "Statistique des jugements en droit du travail : chances et indemnités",
-   "teaser": "HR Radar a analysé tous les arrêts publiés du Tribunal fédéral en droit du travail depuis 2000 et les jugements des instances cantonales de recours depuis 1996. Résultat : les recours à Lausanne aboutissent rarement, ceux des employeurs un peu plus souvent. En cas de licenciement abusif, l'indemnité typique est de trois mois de salaire. Un nouvel estimateur fait le calcul pour ton cas.",
+   "teaser": "HR Radar a analysé tous les arrêts publiés du Tribunal fédéral en droit du travail depuis 2000 et les jugements des instances cantonales de recours depuis 1996. Résultat : les recours à Lausanne aboutissent rarement, ceux des employeurs un peu plus souvent. En cas de licenciement abusif, l'indemnité typique est de trois mois de salaire. Le nouveau check licenciement fait le calcul pour ton cas.",
    "summary": "Pour la nouvelle statistique des jugements, HR Radar a analysé 7036 décisions : 2009 arrêts du Tribunal fédéral en droit du travail (2000 à 2026) et 5027 jugements d'instances cantonales de recours (depuis 1996). Les jugements cantonaux que le Tribunal fédéral a ensuite annulés ou renvoyés ne sont pas inclus. Les jugements récents comptent davantage : un jugement de dix ans pèse moitié moins qu'un jugement actuel. Au Tribunal fédéral, 13 % des recours ont abouti totalement ou partiellement, ceux des employeurs (15 %) plus souvent que ceux des travailleurs (10 %). L'indemnité médiane pour licenciement abusif est de trois mois de salaire, pour licenciement immédiat injustifié de deux. Une procédure à Lausanne dure en médiane six mois et coûte environ CHF 2000 d'émolument.",
    "sections": [
     {
@@ -5404,7 +5404,7 @@
     },
     {
      "h": "Nouveau : estimer l'indemnité pour son propre cas",
-     "p": "Le check licenciement de HR Radar permet d'évaluer combien de mois de salaire les tribunaux ont alloués dans des cas comparables. On saisit le type de licenciement, les années de service, l'âge, si on le souhaite le salaire mensuel, ainsi que des circonstances comme un congé-représailles, une maladie, une grossesse, un soupçon non prouvé ou une faute concomitante. L'estimateur cherche les plus semblables parmi 282 jugements avec une indemnité chiffrée, les pondère selon la similitude et l'actualité et affiche la fourchette habituelle en mois de salaire et en francs, avec des liens vers les jugements les plus proches. Il fonctionne dans le navigateur, n'enregistre aucune donnée et ne remplace pas un conseil dans le cas concret."
+     "p": "Le check licenciement de HR Radar permet d'évaluer combien de mois de salaire les tribunaux ont alloués dans des cas comparables. On saisit le type de licenciement, les années de service, l'âge, si on le souhaite le salaire mensuel, ainsi que des circonstances comme un congé-représailles, une maladie, une grossesse, un soupçon non prouvé ou une faute concomitante. Le check licenciement cherche les plus semblables parmi 282 jugements avec une indemnité chiffrée, les pondère selon la similitude et l'actualité et affiche la fourchette habituelle en mois de salaire et en francs, avec des liens vers les jugements les plus proches. Il fonctionne dans le navigateur, n'enregistre aucune donnée et ne remplace pas un conseil dans le cas concret."
     }
    ],
    "takeaways": [

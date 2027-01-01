@@ -5361,7 +5361,7 @@
   "urteils-statistik-arbeitsrecht-entschaedigung-kuendigung": {
    "title": "7036 sentenze di diritto del lavoro analizzate: chi vince in tribunale e quanto costa un licenziamento",
    "seo_title": "Statistica delle sentenze in diritto del lavoro: possibilità e indennità",
-   "teaser": "HR Radar ha analizzato tutte le sentenze pubblicate del Tribunale federale in diritto del lavoro dal 2000 e delle istanze cantonali di ricorso dal 1996. Risultato: i ricorsi a Losanna hanno raramente successo, quelli dei datori di lavoro un po' più spesso. In caso di licenziamento abusivo l'indennità tipica è di tre mensilità. Un nuovo stimatore fa il calcolo per il tuo caso.",
+   "teaser": "HR Radar ha analizzato tutte le sentenze pubblicate del Tribunale federale in diritto del lavoro dal 2000 e delle istanze cantonali di ricorso dal 1996. Risultato: i ricorsi a Losanna hanno raramente successo, quelli dei datori di lavoro un po' più spesso. In caso di licenziamento abusivo l'indennità tipica è di tre mensilità. Il nuovo check disdetta fa il calcolo per il tuo caso.",
    "summary": "Per la nuova statistica delle sentenze HR Radar ha analizzato 7036 decisioni: 2009 sentenze del Tribunale federale in diritto del lavoro (dal 2000 al 2026) e 5027 sentenze di istanze cantonali di ricorso (dal 1996). Le sentenze cantonali poi annullate o rinviate dal Tribunale federale non sono incluse. Le sentenze più recenti contano di più: una sentenza di dieci anni pesa la metà di una attuale. Al Tribunale federale il 13 % dei ricorsi è stato accolto in tutto o in parte, quelli dei datori di lavoro (15 %) più spesso di quelli dei lavoratori (10 %). L'indennità mediana per licenziamento abusivo è di tre mensilità, per licenziamento immediato ingiustificato di due. Una procedura a Losanna dura in mediana sei mesi e costa circa CHF 2000 di tassa di giustizia.",
    "sections": [
     {
@@ -5382,7 +5382,7 @@
     },
     {
      "h": "Novità: stimare l'indennità per il proprio caso",
-     "p": "Con il check disdetta di HR Radar si può valutare quante mensilità i tribunali hanno riconosciuto in casi comparabili. Si inseriscono il tipo di licenziamento, gli anni di servizio, l'età, se si vuole il salario mensile e circostanze come una disdetta per ritorsione, una malattia, una gravidanza, un sospetto non provato o una colpa concomitante. Lo stimatore cerca le più simili tra 282 sentenze con un'indennità quantificata, le pondera secondo somiglianza e attualità e mostra la forchetta abituale in mensilità e in franchi, con i link alle sentenze più vicine. Funziona nel browser, non salva alcun dato e non sostituisce una consulenza nel caso concreto."
+     "p": "Con il check disdetta di HR Radar si può valutare quante mensilità i tribunali hanno riconosciuto in casi comparabili. Si inseriscono il tipo di licenziamento, gli anni di servizio, l'età, se si vuole il salario mensile e circostanze come una disdetta per ritorsione, una malattia, una gravidanza, un sospetto non provato o una colpa concomitante. Il check disdetta cerca le più simili tra 282 sentenze con un'indennità quantificata, le pondera secondo somiglianza e attualità e mostra la forchetta abituale in mensilità e in franchi, con i link alle sentenze più vicine. Funziona nel browser, non salva alcun dato e non sostituisce una consulenza nel caso concreto."
     }
    ],
    "takeaways": [
