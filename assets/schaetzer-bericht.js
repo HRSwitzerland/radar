@@ -677,7 +677,7 @@
       return new Promise(function (ok) { window.pdfMake.createPdf(baueDoc(S, V, M), null, PDF_FONTS).download(dateiname(M), ok); setTimeout(ok, 3000); });
     }).then(function () {
       setStatus(schon ? T('Fertig: Das PDF wurde heruntergeladen.') : T('Fertig: Das PDF wurde heruntergeladen. Bitte bestätige noch deine Newsletter-Anmeldung im E-Mail, das du gleich erhältst.'), true);
-      if (window.goatcounter && window.goatcounter.count) { try { window.goatcounter.count({ path: 'schaetzer-pdf', title: 'PDF-Bericht', event: true }); } catch (e) { } }
+      if (window.goatcounter && window.goatcounter.count) { try { window.goatcounter.count({ path: 'schaetzer-pdf' + (LANG === 'de' ? '' : '-' + LANG), title: 'Kündigungscheck: PDF heruntergeladen (' + LANG.toUpperCase() + ')', event: true }); } catch (e) { } }
       return nl;
     }).then(function () {
       // Weiter zur Dankesseite; der Hash trägt die Schätzung mit, damit man zurückkommt

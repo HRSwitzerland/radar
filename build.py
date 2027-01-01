@@ -30,6 +30,10 @@ SITE_URL = SITE.get("url", "https://hrswitzerland.github.io/radar/").rstrip("/")
 NL_ACTION = SITE.get("newsletter_form_action", "")
 SUPPORT_URL = SITE.get("support_url", "")
 GOATCOUNTER = SITE.get("goatcounter", "")  # z.B. "hrradar" fuer https://hrradar.goatcounter.com
+# GoatCounter nur laden, wenn der Browser nicht ausgeschlossen ist (nicht-zaehlen.html setzt localStorage "skipgc").
+GC_LOADER = ("<script>(function(){try{if(localStorage.getItem('skipgc')==='t')return}catch(e){}var s=document.createElement('script');"
+             f"s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://{GOATCOUNTER}.goatcounter.com/count');"
+             "document.head.appendChild(s)})();</script>")
 PUBLISHER = SITE.get("publisher", "[Name, Adresse und E-Mail ergänzen]")
 HAS_PUBLISHER = bool(PUBLISHER.strip()) and not PUBLISHER.strip().startswith("[")
 CONTACT_EMAIL = SITE.get("contact_email", "")
@@ -569,7 +573,7 @@ def layout(title, body, depth=0, desc="", active="", article=False, noindex=Fals
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(full_title)}</title>
-{f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>' if GOATCOUNTER and not noindex else ""}
+{GC_LOADER if GOATCOUNTER and not noindex else ""}
 <meta name="description" content="{e(desc)}">
 {'<meta name="robots" content="noindex, nofollow">' if noindex else '<meta name="robots" content="index, follow, max-image-preview:large">'}
 <!--SEO:CANON-->
@@ -2508,6 +2512,24 @@ def build_404():
     write("404.html", html_)
 
 
+def build_nicht_zaehlen():
+    """Interne Seite (noindex, nur Deutsch): schliesst den aktuellen Browser von GoatCounter aus oder wieder ein."""
+    body = """<div class="narrow page">
+<span class="eyebrow"><span class="pill">Intern</span></span>
+<h1>Besucherstatistik: diesen Browser nicht zählen</h1>
+<div class="pf-short"><span class="pf-label">Status</span><p id="gc-status">Wird geprüft …</p></div>
+<p>Die Einstellung gilt nur für diesen Browser auf diesem Gerät. Öffne die Seite einmal in jedem Browser, den du für HR Radar nutzt (zum Beispiel Safari und Chrome, auch auf dem Handy). Seitenaufrufe, Schritte im Kündigungscheck und PDF-Downloads aus diesem Browser werden danach nicht mehr gezählt.</p>
+<p>Ein privates Fenster zählt wieder. Safari löscht gespeicherte Website-Daten, wenn du HR Radar länger als sieben Tage nicht besuchst; dann die Seite einfach nochmals öffnen.</p>
+<p><button class="btn ghost" id="gc-toggle" type="button">Wieder zählen</button></p>
+</div>
+<script>(function(){var s=document.getElementById('gc-status'),b=document.getElementById('gc-toggle');
+function aus(){try{return localStorage.getItem('skipgc')==='t'}catch(e){return false}}
+function zeigen(){if(aus()){s.textContent='Erledigt: Dieser Browser wird von der Besucherstatistik nicht gezählt.';b.textContent='Wieder zählen';}else{s.textContent='Dieser Browser wird gezählt.';b.textContent='Nicht mehr zählen';}}
+try{if(location.hash!=='#an')localStorage.setItem('skipgc','t');else localStorage.removeItem('skipgc');}catch(e){s.textContent='Der Browser erlaubt keine gespeicherten Einstellungen (privates Fenster?).';b.hidden=true;return;}
+b.addEventListener('click',function(){try{if(aus())localStorage.removeItem('skipgc');else localStorage.setItem('skipgc','t');}catch(e){}zeigen();});zeigen();})();</script>"""
+    write("nicht-zaehlen.html", layout("Besucherstatistik: diesen Browser nicht zählen", body, 0, noindex=True))
+
+
 def build_sitemap():
     rows = "".join(f"<url><loc>{e(u)}</loc><lastmod>{m}</lastmod></url>" for u, m in sorted(SITEMAP.items()))
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{rows}</urlset>\n')
@@ -2602,6 +2624,8 @@ def main():
     software.build(sys.modules[__name__])
     build_tools_hub()
     build_404()
+    if not i18n.TR:
+        build_nicht_zaehlen()
     build_sitemap()
     if TR:
         if os.environ.get("DUMP_MISSING"):
