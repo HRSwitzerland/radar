@@ -229,7 +229,7 @@ SEO_OVERRIDES = {
     "rechner/brutto-netto.html": ("Brutto-Netto-Rechner Schweiz 2027: Lohn und Arbeitgeberkosten",
                                   "Nettolohn und Lohnnebenkosten berechnen: AHV/IV/EO, ALV, NBU/BU, Krankentaggeld, FAK nach Kanton und BVG, mit den Werten 2026 und 2027. Kostenlos, ohne Anmeldung."),
     "rechner/kuendigung.html": ("Kündigungsfrist-Rechner Schweiz mit Sperrfrist (OR)",
-                                "Kündigungsfrist berechnen: Enddatum des Arbeitsverhältnisses mit Probezeit, Dienstjahren und Verlängerung durch Krankheit oder Unfall (Art. 335c, 336c OR)."),
+                                "Kündigungsfrist berechnen: Ende des Arbeitsverhältnisses mit Probezeit und Sperrfristen bei Krankheit, Unfall, Schwangerschaft und Militärdienst (OR)."),
     "rechner/lohnfortzahlung.html": ("Lohnfortzahlung bei Krankheit berechnen: Berner Skala",
                                      "Wie lange muss der Lohn bei Krankheit bezahlt werden? Rechner nach Berner, Zürcher und Basler Skala (Art. 324a OR), mit Dienstjahren."),
     "rechner/ferien.html": ("Ferienanspruch pro rata berechnen (Schweiz)",

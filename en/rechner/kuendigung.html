@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Swiss notice period calculator with protection period (CO)</title>
 <script data-goatcounter="https://hrradar.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<meta name="description" content="Calculate the notice period: end date of employment with probation, years of service and extension due to illness or accident (Art. 335c, 336c CO).">
+<meta name="description" content="Calculate the notice period: end of employment with probation and protection periods for illness, accident, pregnancy and military service (CO).">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://hr-radar.ch/en/rechner/kuendigung.html">
 <meta property="og:url" content="https://hr-radar.ch/en/rechner/kuendigung.html">
@@ -13,14 +13,14 @@
 <meta property="og:locale" content="en_GB">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Notice period &amp; protection period">
-<meta property="og:description" content="Calculate the notice period: end date of employment with probation, years of service and extension due to illness or accident (Art. 335c, 336c CO).">
+<meta property="og:description" content="Calculate the notice period: end of employment with probation and protection periods for illness, accident, pregnancy and military service (CO).">
 <meta property="og:image" content="https://hr-radar.ch/assets/og/default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@hrradar_ch">
 <meta name="twitter:title" content="Notice period &amp; protection period">
-<meta name="twitter:description" content="Calculate the notice period: end date of employment with probation, years of service and extension due to illness or accident (Art. 335c, 336c CO).">
+<meta name="twitter:description" content="Calculate the notice period: end of employment with probation and protection periods for illness, accident, pregnancy and military service (CO).">
 <meta name="twitter:image" content="https://hr-radar.ch/assets/og/default.png">
 <meta name="theme-color" content="#ffd76e">
 <link rel="icon" href="../../assets/og/favicon-192.png" sizes="192x192" type="image/png">
@@ -36,9 +36,9 @@
 <link rel="alternate" type="application/rss+xml" title="HR Radar" href="../feed.xml">
 <link rel="preload" href="../../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=0cec4032">
+<link rel="stylesheet" href="../../assets/style.css?v=fcbd73e4">
 <script>try{var t=localStorage.getItem('hr-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(err){}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Swiss notice period calculator with protection period (CO)", "description": "Calculate the notice period: end date of employment with probation, years of service and extension due to illness or accident (Art. 335c, 336c CO).", "url": "https://hr-radar.ch/en/rechner/kuendigung.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "HR Radar", "url": "https://hr-radar.ch/en/"}}</script></head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Swiss notice period calculator with protection period (CO)", "description": "Calculate the notice period: end of employment with probation and protection periods for illness, accident, pregnancy and military service (CO).", "url": "https://hr-radar.ch/en/rechner/kuendigung.html", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "HR Radar", "url": "https://hr-radar.ch/en/"}}</script></head>
 <body>
 <a class="skip-link" href="#inhalt">Skip to content</a>
 
@@ -64,32 +64,36 @@
 <main id="inhalt" tabindex="-1">
 <section class="cat-hero" style="--catc:var(--cc-arbeitsrecht);--catb:var(--cb-arbeitsrecht);"><div class="wrap">
   <span class="cat-big" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 21h14M7 7h10M7 7l-3 7a3 3 0 0 0 6 0L7 7zM17 7l-3 7a3 3 0 0 0 6 0l-3-7z"/></svg></span>
-  <div><div class="crumbs"><a href="../">Home</a> › <a href="../tools.html">Tools</a> › <a href="./">Calculators</a></div><h1>Notice period &amp; protection period</h1><p class="lead">When does the employment end? With probation, years of service and extension due to illness or accident (Art. 335b, 335c, 336c CO).</p></div>
+  <div><div class="crumbs"><a href="../">Home</a> › <a href="../tools.html">Tools</a> › <a href="./">Calculators</a></div><h1>Notice period &amp; protection period</h1><p class="lead">When does employment end? With probation, years of service and protection periods for illness, accident, pregnancy and military service (Art. 335b, 335c, 336c CO).</p></div>
 </div></section>
 <div class="narrow page calc-page" style="--catc:var(--cc-arbeitsrecht);--catb:var(--cb-arbeitsrecht);">
 
 <form class="calc" id="f" novalidate>
   <div class="calc-grid">
     <div class="field"><label for="start">Start date</label><input type="date" id="start" required></div>
-    <div class="field"><label for="notice">Notice received on</label><input type="date" id="notice" required><small>What counts is receipt by the recipient, not the date of sending.</small></div>
+    <div class="field"><label for="notice">Notice received on</label><input type="date" id="notice" required><small>What counts is receipt by the recipient, not the date of dispatch.</small></div>
     <div class="field"><label for="probe">Probation period</label><select id="probe"><option value="0">none</option><option value="1" selected>1 month (statutory)</option><option value="2">2 months</option><option value="3">3 months</option></select></div>
-    <div class="field"><label for="who">Who gives notice?</label><select id="who"><option value="ag">Employer</option><option value="an">Employee</option></select></div>
+    <div class="field"><label for="who">Who gives notice?</label><select id="who"><option value="ag">The employer</option><option value="an">The employee</option></select></div>
     <div class="field"><label for="frist">Notice period</label><select id="frist"><option value="0" selected>statutory (Art. 335c CO)</option><option value="1">1 month (contractual)</option><option value="2">2 months (contractual)</option><option value="3">3 months (contractual)</option><option value="4">4 months (contractual)</option><option value="6">6 months (contractual)</option></select></div>
-    <div class="field"><label for="termin">Termination date</label><select id="termin"><option value="me" selected>to the end of a month</option><option value="any">to any day (only if agreed)</option></select></div>
+    <div class="field"><label for="termin">Termination date</label><select id="termin"><option value="me" selected>end of a month</option><option value="any">any day (only if agreed)</option></select></div>
   </div>
-  <fieldset class="calc-opt"><legend>Illness or accident of the employee (optional)</legend>
-    <p class="hint">Only relevant if the employer gives notice. Enter one incapacity for work; pregnancy and military service are not covered.</p>
-    <div class="calc-grid">
-      <div class="field"><label for="au1">unable to work from</label><input type="date" id="au1"></div>
-      <div class="field"><label for="au2">up to and including</label><input type="date" id="au2"></div>
-    </div>
+  <fieldset class="calc-opt"><legend>Illness or accident (optional)</legend>
+    <p class="hint">Counts for the protection period when the employer gives notice and for extending the probation period. Every new illness or accident has its own protection period, a relapse does not.</p>
+    <div class="calc-grid kf-au" id="au1"><div class="field"><label for="au1a">Incapacity for work 1: from</label><input type="date" id="au1a"></div><div class="field"><label for="au1b">up to and including</label><input type="date" id="au1b"></div></div><div class="calc-grid kf-au" hidden id="au2"><div class="field"><label for="au2a">Incapacity for work 2: from</label><input type="date" id="au2a"></div><div class="field"><label for="au2b">up to and including</label><input type="date" id="au2b"></div><div class="field"><label for="au2r">Cause</label><select id="au2r"><option value="0">different illness or accident</option><option value="1">relapse of no. 1</option></select></div></div><div class="calc-grid kf-au" hidden id="au3"><div class="field"><label for="au3a">Incapacity for work 3: from</label><input type="date" id="au3a"></div><div class="field"><label for="au3b">up to and including</label><input type="date" id="au3b"></div><div class="field"><label for="au3r">Cause</label><select id="au3r"><option value="0">different illness or accident</option><option value="1">relapse of no. 1</option><option value="2">relapse of no. 2</option></select></div></div>
+    <button type="button" class="btn ghost kf-plus" id="au-plus">+ another incapacity for work</button>
+  </fieldset>
+  <fieldset class="calc-opt"><legend>Pregnancy (optional)</legend>
+    <div class="calc-grid"><div class="field"><label for="sw2">Birth or expected due date</label><input type="date" id="sw2"></div><div class="field"><label for="sw1">Pregnant since (if known)</label><input type="date" id="sw1"></div></div>
+  </fieldset>
+  <fieldset class="calc-opt"><legend>Military, civilian or civil protection service (optional)</legend>
+    <div class="calc-grid"><div class="field"><label for="md1">Service from</label><input type="date" id="md1"></div><div class="field"><label for="md2">up to and including</label><input type="date" id="md2"></div></div>
   </fieldset>
   <button class="btn red" type="submit">Calculate</button>
 </form>
 <div class="calc-result" id="res" hidden aria-live="polite"></div>
 
 <div class="calc-note"><p><b>Important:</b> The calculator reflects the basic statutory rule and is a first guide. Contract, regulations, CLA and the individual case may lead to different results. No legal advice.</p>
-<p class="refs-label">Legal basis</p><div class="refs"><span class="ref">Art. 335b CO</span><span class="ref">Art. 335c CO</span><span class="ref">Art. 336c CO</span><span class="ref">BGE 134 III 354</span></div></div>
+<p class="refs-label">Legal basis</p><div class="refs"><span class="ref">Art. 335b CO</span><span class="ref">Art. 335c CO</span><span class="ref">Art. 336c CO</span><span class="ref">BGE 134 III 354</span><span class="ref">BGE 143 III 21</span><span class="ref">BGE 148 III 126</span></div></div>
 <aside class="stat-box kc-box" aria-label="Dismissal check">
 <div class="sb-head"><span class="sb-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6"/></svg></span><div><span class="sb-kicker">Dismissal check · free</span><h3 class="sb-h">Planning a dismissal or already given notice? Check risk and costs in three minutes</h3>
 <p class="kc-sub">Enter the key details and see straight away: a legal assessment of the risk, compensation based on comparable Swiss judgments and what you can do to soften the consequences.</p></div></div>
@@ -112,44 +116,73 @@ function anniversary(start,n){return addMonths(start,12*n);}
 function out(id,html){var el=$(id);el.innerHTML=html;el.hidden=false;var f=$('f');if(!f)return;f.querySelectorAll('[aria-invalid]').forEach(function(x){x.removeAttribute('aria-invalid');});if(html.indexOf('class="warn"')<0)return;var bad=[].filter.call(f.querySelectorAll('input:invalid,select:invalid'),function(x){return x.offsetParent!==null;});bad.forEach(function(x){x.setAttribute('aria-invalid','true');});if(bad.length)bad[0].focus();}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function chf(n){return 'CHF '+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,"'");}
-
+var KT={"start": "Start date", "notice": "Notice received on", "notice_h": "What counts is receipt by the recipient, not the date of dispatch.", "probe": "Probation period", "p0": "none", "p1": "1 month (statutory)", "p2": "2 months", "p3": "3 months", "who": "Who gives notice?", "ag": "The employer", "an": "The employee", "frist": "Notice period", "f0": "statutory (Art. 335c CO)", "fm": "{0} (contractual)", "termin": "Termination date", "tme": "end of a month", "tany": "any day (only if agreed)", "lg_au": "Illness or accident (optional)", "h_au": "Counts for the protection period when the employer gives notice and for extending the probation period. Every new illness or accident has its own protection period, a relapse does not.", "au_von": "Incapacity for work {0}: from", "bis": "up to and including", "ursache": "Cause", "neu": "different illness or accident", "rf": "relapse of no. {0}", "plus": "+ another incapacity for work", "lg_sw": "Pregnancy (optional)", "sw2": "Birth or expected due date", "sw1": "Pregnant since (if known)", "lg_md": "Military, civilian or civil protection service (optional)", "md1": "Service from", "calc": "Calculate", "mo1": "month", "mon": "months", "e_req": "Please enter the start date and the date the notice was received.", "e_before": "The notice was received before the start of employment. Cantons differ on whether the period runs from receipt or from the start of employment. This case is not calculated here.", "e_au": "Please enter a valid start and end date for incapacity for work {0}.", "e_md": "Please enter a valid start and end date for the service.", "e_sw": "Please enter the date of birth or the expected due date.", "e_sw2": "The start of the pregnancy must be before the birth.", "r_end": "End of employment: <b>{0}</b>", "r_nichtig": "The notice is <b>void</b>.", "p_in": "The notice was received on {0}, i.e. during the probation period (probation until {1}).", "p_ext": "Illness, accident or service caused {0} working days to be lost during probation. The probation period is extended by these days: from {1} to {2} (Art. 335b para. 3 CO, BGE 148 III 126).", "p_7": "During probation a notice period of 7 days to any day applies (Art. 335b para. 1 CO), unless otherwise agreed.", "p_nosperr": "Protection periods under Art. 336c CO do not apply during probation.", "p_after": "The probation period ended on {0}{1}.", "p_after_x": ", extended by {0} lost working days", "o_dj": "Notice received in year {0} of service (receipt is decisive).", "o_fv": "Contractual notice period: {0}.", "o_fg": "Statutory notice period in year {0} of service: {1} to the end of a month (Art. 335c para. 1 CO).", "o_end": "Regular end: {0} (notice period from {1} to {2}).", "o_an": "The protection periods under Art. 336c CO only protect against notice given by the employer. If the employee gives notice, illness, pregnancy or service do not extend the period.", "k_au": "Incapacity for work {0}", "k_new": "{0} days in year {1} of service (Art. 336c para. 1 let. b CO)", "k_rf": "Relapse of no. {0}: remainder of the {1}-day protection period", "k_used": "protection period for this illness already used up", "k_inprobe": "starts during probation: no protection period", "k_sw": "Pregnancy and 16 weeks after birth", "k_sw_d": "Art. 336c para. 1 let. c CO", "k_sw_est": "start estimated: due date minus 266 days (Art. 336c para. 1 let. c CO)", "k_md": "Military, civilian or civil protection service", "k_md4": "more than 11 days: also 4 weeks before and after (Art. 336c para. 1 let. a CO)", "k_md0": "only during the service (Art. 336c para. 1 let. a CO)", "k_h": "Protection periods", "k_c1": "Reason", "k_c2": "Period", "k_c3": "Note", "n_hit": "The notice was received during a protection period ({0}: {1} to {2}). Notice given at an improper time is void (Art. 336c para. 2 CO).", "n_new": "Notice must be given again. Based on your entries, the earliest receipt for valid notice is <b>{0}</b>.", "s_sus": "A protection period ran on {0} days of the notice period. The notice period was suspended accordingly and now ends on {1} (Art. 336c para. 2 CO, counted back from the end date under BGE 134 III 354).", "s_me": "As the new end does not fall on the end of a month, employment continues until the next end of month (Art. 336c para. 3 CO).", "s_none": "The protection periods do not fall within the notice period and therefore do not extend it.", "h1": "The extension of the probation period is calculated in working days from Monday to Friday. If the person works on other days, the result may differ.", "h2": "For pregnancy, conception is decisive, even if nobody knows yet (BGE 143 III 21). After birth, protection lasts 16 weeks; if maternity leave is extended because the newborn must stay in hospital, protection lasts until it ends.", "h3": "If the employer gives notice and the employee has not yet taken his full paternity leave, the notice period is extended by the days not yet taken (Art. 335c para. 3 CO)."};
+function T(k){var s=KT[k]||k;for(var i=1;i<arguments.length;i++)s=s.split('{'+(i-1)+'}').join(arguments[i]);return s;}
+function isWd(d){var w=d.getUTCDay();return w>=1&&w<=5;}
+function inIv(d,iv){for(var i=0;i<iv.length;i++){if(d>=iv[i].a&&d<=iv[i].b)return iv[i];}return null;}
+function mo(n){return n+' '+(n===1?T('mo1'):T('mon'));}
+function li(a){return '<ol>'+a.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol>';}
+(function(){var b=$('au-plus');if(!b)return;b.addEventListener('click',function(){var r2=$('au2'),r3=$('au3');if(r2.hidden){r2.hidden=false;$('au2a').focus();}else if(r3.hidden){r3.hidden=false;$('au3a').focus();b.hidden=true;}});})();
 $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var start=parseD($('start').value),notice=parseD($('notice').value);
-  if(!start||!notice){out('res','<p class="warn">Please enter the start date and the date notice was received.</p>');return;}
-  if(notice<start){out('res','<p class="warn">Notice was received before the job started. Whether the period runs from receipt or from the start of employment is handled differently by the cantons. This case is not calculated here.</p>');return;}
+  if(!start||!notice){out('res','<p class="warn">'+T('e_req')+'</p>');return;}
+  if(notice<start){out('res','<p class="warn">'+T('e_before')+'</p>');return;}
   var probe=+$('probe').value,who=$('who').value,fv=+$('frist').value,me=$('termin').value==='me'||fv===0;
-  var steps=[];var probeEnd=probe?addDays(addMonths(start,probe),-1):null;
+  var AU=[],err='';
+  [1,2,3].forEach(function(i){var a=parseD($('au'+i+'a').value),b=parseD($('au'+i+'b').value);if(!a&&!b)return;if(!a||!b||b<a){err=err||T('e_au',i);return;}var r=$('au'+i+'r');AU.push({n:i,a:a,b:b,r:r?+r.value:0});});
+  var md1=parseD($('md1').value),md2=parseD($('md2').value);if((md1||md2)&&(!md1||!md2||md2<md1))err=err||T('e_md');
+  var sw1=parseD($('sw1').value),sw2=parseD($('sw2').value);if(sw1&&!sw2)err=err||T('e_sw');else if(sw1&&sw2&&sw1>sw2)err=err||T('e_sw2');
+  if(err){out('res','<p class="warn">'+err+'</p>');return;}
+  var steps=[],hints=[];
+  // Probezeit mit Verlängerung um ausgefallene Arbeitstage (Art. 335b Abs. 3 OR, BGE 148 III 126)
+  var probeEnd=null,p0=null,lost=0;
+  if(probe){p0=addDays(addMonths(start,probe),-1);probeEnd=p0;
+    var abs=AU.map(function(x){return {a:x.a,b:x.b};});if(md1)abs.push({a:md1,b:md2});
+    for(var d=start;d<=p0;d=addDays(d,1)){if(isWd(d)&&inIv(d,abs))lost++;}
+    if(lost){var k=0,d2=p0,g=0;while(k<lost&&g<800){d2=addDays(d2,1);g++;if(isWd(d2)&&!inIv(d2,abs))k++;}probeEnd=d2;hints.push(T('h1'));}
+  }
   if(probe&&notice<=probeEnd){
-    var end=addDays(notice,7);
-    steps.push('Notice was received on '+fmt(notice)+' and therefore during probation (probation until '+fmt(probeEnd)+').');
-    steps.push('During probation a notice period of 7 days to any day applies (Art. 335b para. 1 CO), unless otherwise agreed.');
-    steps.push('Protection periods under Art. 336c CO do not apply during probation.');
-    out('res','<p class="big">Letzter Arbeitstag: <b>'+fmt(end)+'</b></p><ol>'+steps.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p class="hint">Note: if the person was ill during probation, the probation period is extended accordingly (Art. 335b para. 3 CO). This is not taken into account here.</p>');return;}
-  var dj=dienstjahr(start,notice);var months=fv||(dj===1?1:(dj<=9?2:3));
-  steps.push('Notice received in year '+dj+'of service (receipt is decisive).');
-  steps.push(fv?('Contractual notice period: '+months+(months===1?' month':' months')+'.'):('Statutory notice period in year '+dj+'of service: '+months+(months===1?' month':' months')+' to the end of a month (Art. 335c para. 1 CO).'));
-  var raw=addMonths(notice,months);var end=me?endOfMonth(raw):raw;
-  var fStart=me?addDays(addMonths(end,-months),1):addDays(notice,1);
-  if(me&&fStart<=notice){fStart=addDays(notice,1);}
-  steps.push('Ordentliches Ende: '+fmt(end)+' (Kündigungsfrist of '+fmt(fStart)+' bis '+fmt(end)+').');
-  var au1=parseD($('au1').value),au2=parseD($('au2').value),extra='';
-  if(who==='ag'&&au1){
-    if(!au2||au2<au1){out('res','<p class="warn">Please enter a valid end date for the incapacity for work.</p>');return;}
-    var djAu=dienstjahr(start,au1);var dur=djAu===1?30:(djAu<=5?90:180);
-    var sEnd=addDays(au1,dur-1);if(au2<sEnd)sEnd=au2;
-    var inProbe=probe&&au1<=probeEnd;
-    if(inProbe){steps.push('The incapacity for work starts during probation; no protection periods apply there.');}
-    else if(notice>=au1&&notice<=sEnd){
-      out('res','<p class="big danger">The notice is <b>void</b>.</p><ol>'+steps.concat(['Notice was received during the protection period ('+fmt(au1)+' bis '+fmt(sEnd)+', '+dur+' days in year '+djAu+'of service). Notice given at an improper time is void (Art. 336c para. 2 CO).','It must be given again after the protection period ends.']).map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol>');return;}
-    else if(au1<=end&&sEnd>=fStart&&au1>notice){
-      var from=au1>fStart?au1:fStart;var remaining=diffDays(from,end)+1;var newEnd=addDays(sEnd,remaining);var finalEnd=me?endOfMonth(newEnd):newEnd;
-      steps.push('Protection period in year '+djAu+'of service: max. '+dur+' Tage (Art. 336c Abs. 1 lit. b OR). Sie dauert hier of '+fmt(au1)+' bis '+fmt(sEnd)+'.');
-      steps.push('When the protection period began, '+remaining+' days of the notice period were still outstanding. They resume from '+fmt(addDays(sEnd,1))+' and end on '+fmt(newEnd)+'.');
-      if(me&&+finalEnd!==+newEnd)steps.push('Because the new end date does not fall at the end of a month, employment continues until the next month-end (Art. 336c para. 3 CO).');
-      end=finalEnd;extra='<p class="hint">A second incapacity for work with a different cause can trigger a further protection period. Relapses of the same illness do not trigger a new protection period.</p>';
-    } else { steps.push('The incapacity for work does not fall within the notice period and therefore does not extend it.'); }
-  } else if(who==='an'&&au1){ steps.push('Protection periods only protect against termination by the employer. If the employee resigns, illness does not extend the notice period.'); }
-  out('res','<p class="big">Letzter Arbeitstag: <b>'+fmt(end)+'</b></p><ol>'+steps.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol>'+extra);
+    var e7=addDays(notice,7);
+    steps.push(T('p_in',fmt(notice),fmt(probeEnd)));
+    if(lost)steps.push(T('p_ext',lost,fmt(p0),fmt(probeEnd)));
+    steps.push(T('p_7'));steps.push(T('p_nosperr'));
+    out('res','<p class="big">'+T('r_end',fmt(e7))+'</p>'+li(steps)+hints.map(function(h){return '<p class="hint">'+h+'</p>';}).join(''));return;}
+  var dj=dienstjahr(start,notice),months=fv||(dj===1?1:(dj<=9?2:3));
+  if(probe&&lost)steps.push(T('p_after',fmt(probeEnd),T('p_after_x',lost)));
+  steps.push(T('o_dj',dj));var nHead=steps.length;
+  steps.push(fv?T('o_fv',mo(months)):T('o_fg',dj,mo(months)));
+  var raw=addMonths(notice,months),end=me?endOfMonth(raw):raw;
+  var fStart=me?addDays(addMonths(end,-months),1):addDays(notice,1);if(me&&fStart<=notice)fStart=addDays(notice,1);
+  steps.push(T('o_end',fmt(end),fmt(fStart),fmt(end)));
+  // Sperrfristen (Art. 336c Abs. 1 OR), nur bei Kündigung durch den Arbeitgeber und nach der Probezeit
+  var IV=[],rows=[],pe=probeEnd?addDays(probeEnd,1):null;
+  if(who==='ag'){
+    var used={};
+    AU.forEach(function(x){
+      var base=x.r?AU.filter(function(y){return y.n===x.r;})[0]:null,root=base||x;
+      if(probeEnd&&x.a<=probeEnd){rows.push([T('k_au',x.n),fmt(x.a)+' – '+fmt(x.b),T('k_inprobe')]);return;}
+      var djA=dienstjahr(start,root.a),max=djA===1?30:(djA<=5?90:180),left=max-(used[root.n]||0);
+      if(left<=0){rows.push([T('k_au',x.n),fmt(x.a)+' – '+fmt(x.b),T('k_used')]);return;}
+      var b=addDays(x.a,left-1);if(x.b<b)b=x.b;used[root.n]=(used[root.n]||0)+diffDays(x.a,b)+1;
+      IV.push({a:x.a,b:b,t:T('k_au',x.n)});rows.push([T('k_au',x.n),fmt(x.a)+' – '+fmt(b),base?T('k_rf',base.n,max):T('k_new',max,djA)]);
+    });
+    if(sw2){var sa=sw1||addDays(sw2,-266),sb=addDays(sw2,112),a2=(pe&&sa<pe)?pe:sa;
+      if(sb>=a2){IV.push({a:a2,b:sb,t:T('k_sw')});rows.push([T('k_sw'),fmt(a2)+' – '+fmt(sb),sw1?T('k_sw_d'):T('k_sw_est')]);}
+      hints.push(T('h2'));}
+    if(md1){var ln=diffDays(md1,md2)+1,a3=ln>11?addDays(md1,-28):md1,b3=ln>11?addDays(md2,28):md2;if(pe&&a3<pe)a3=pe;
+      if(b3>=a3){IV.push({a:a3,b:b3,t:T('k_md')});rows.push([T('k_md'),fmt(a3)+' – '+fmt(b3),ln>11?T('k_md4'):T('k_md0')]);}}
+    hints.push(T('h3'));
+  } else if(AU.length||md1||sw2){steps.push(T('o_an'));}
+  var tab=rows.length?'<h3>'+T('k_h')+'</h3><div class="calc-table-wrap"><table class="calc-table kf-sperr"><thead><tr><th scope="col">'+T('k_c1')+'</th><th scope="col">'+T('k_c2')+'</th><th scope="col">'+T('k_c3')+'</th></tr></thead><tbody>'+rows.map(function(r){return '<tr><th scope="row">'+r[0]+'</th><td>'+r[1]+'</td><td>'+r[2]+'</td></tr>';}).join('')+'</tbody></table></div>':'';
+  var hin=hints.map(function(h){return '<p class="hint">'+h+'</p>';}).join('');
+  var hit=inIv(notice,IV);
+  if(hit){var d3=notice,g3=0;while(inIv(d3,IV)&&g3<2000){d3=addDays(d3,1);g3++;}
+    out('res','<p class="big danger">'+T('r_nichtig')+'</p>'+li(steps.slice(0,nHead).concat([T('n_hit',hit.t,fmt(hit.a),fmt(hit.b)),T('n_new',fmt(d3))]))+tab+hin);return;}
+  var total=diffDays(fStart,end)+1,cnt=0,d4=addDays(fStart,-1),sus=0,g4=0;
+  while(cnt<total&&g4<4000){d4=addDays(d4,1);g4++;if(inIv(d4,IV))sus++;else cnt++;}
+  if(sus){var fin=me?endOfMonth(d4):d4;steps.push(T('s_sus',sus,fmt(d4)));if(me&&+fin!==+d4)steps.push(T('s_me'));end=fin;}
+  else if(IV.length)steps.push(T('s_none'));
+  out('res','<p class="big">'+T('r_end',fmt(end))+'</p>'+li(steps)+tab+hin);
 });
 </script>
 </main>

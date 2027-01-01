@@ -1786,3 +1786,11 @@ table.cmp.kf-amp td { width: 1%; min-width: 0; white-space: nowrap; }
   table.cmp.kf-amp td::before { content: none; }
 }
 .refs + .kf-cta { margin-top: 28px; }
+/* Kündigungsfrist-Rechner: weitere Arbeitsunfähigkeiten, Sperrfristen-Tabelle */
+.kf-au[hidden] { display: none !important; }
+.kf-au + .kf-au { margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--line); }
+.kf-plus { margin-top: 12px; }
+.calc-result .calc-table th, .calc-result .calc-table td { white-space: normal; }
+.calc-table.kf-sperr th, .calc-table.kf-sperr td { text-align: left; }
+.calc-table.kf-sperr td:nth-child(2) { white-space: nowrap; }
+@media (max-width: 560px) { .calc-table.kf-sperr thead { display: none; } .calc-table.kf-sperr, .calc-table.kf-sperr tbody, .calc-table.kf-sperr tr, .calc-table.kf-sperr th, .calc-table.kf-sperr td { display: block; width: auto; } .calc-table.kf-sperr tr { border-bottom: 1px solid var(--line); padding: 8px 0; } .calc-table.kf-sperr th, .calc-table.kf-sperr td { border: 0; padding: 2px 12px; } .calc-table.kf-sperr td:last-child { color: var(--muted); font-size: .88rem; } }

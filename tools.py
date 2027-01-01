@@ -4,7 +4,7 @@ from datetime import date, datetime, timedelta
 RECHNER = [
     ("entschaedigung", "Kündigungscheck", "Was kostet eine Kündigung vor Gericht? Entschädigung bei missbräuchlicher, fristloser oder diskriminierender Kündigung und Genugtuung bei Persönlichkeitsverletzung, geschätzt anhand ähnlicher Schweizer Urteile.", "arbeitsrecht"),
     ("brutto-netto", "Brutto-Netto-Lohnrechner", "Vom Bruttolohn zum Nettolohn und zu den Arbeitgeberkosten: AHV/IV/EO, ALV, Unfall, Krankentaggeld, FAK und BVG, mit den Werten 2026 und 2027.", "lohn"),
-    ("kuendigung", "Kündigungsfrist & Sperrfrist", "Wann endet das Arbeitsverhältnis? Mit Probezeit, Dienstjahren und Verlängerung durch Krankheit oder Unfall (Art. 335b, 335c, 336c OR).", "arbeitsrecht"),
+    ("kuendigung", "Kündigungsfrist & Sperrfrist", "Wann endet das Arbeitsverhältnis? Mit Probezeit, Dienstjahren und Sperrfristen bei Krankheit, Unfall, Schwangerschaft und Militärdienst (Art. 335b, 335c, 336c OR).", "arbeitsrecht"),
     ("lohnfortzahlung", "Lohnfortzahlung bei Krankheit", "Wie lange muss der Lohn weiterbezahlt werden? Nach Berner, Zürcher oder Basler Skala (Art. 324a OR).", "lohn"),
     ("ferien", "Ferienanspruch pro rata", "Ferientage bei Ein- oder Austritt unter dem Jahr und bei Teilzeit (Art. 329a OR).", "gesundheit"),
     ("bvg", "BVG-Check", "Ist der Lohn BVG-pflichtig, wie hoch ist der koordinierte Lohn und die minimale Altersgutschrift? Werte 2026 und 2027.", "praxis"),
@@ -36,69 +36,6 @@ function anniversary(start,n){return addMonths(start,12*n);}
 function out(id,html){var el=$(id);el.innerHTML=html;el.hidden=false;var f=$('f');if(!f)return;f.querySelectorAll('[aria-invalid]').forEach(function(x){x.removeAttribute('aria-invalid');});if(html.indexOf('class="warn"')<0)return;var bad=[].filter.call(f.querySelectorAll('input:invalid,select:invalid'),function(x){return x.offsetParent!==null;});bad.forEach(function(x){x.setAttribute('aria-invalid','true');});if(bad.length)bad[0].focus();}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function chf(n){return 'CHF '+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,"'");}
-"""
-
-KUENDIGUNG_FORM = """
-<form class="calc" id="f" novalidate>
-  <div class="calc-grid">
-    <div class="field"><label for="start">Eintrittsdatum</label><input type="date" id="start" required></div>
-    <div class="field"><label for="notice">Kündigung zugegangen am</label><input type="date" id="notice" required><small>Massgebend ist der Zugang beim Empfänger, nicht das Versanddatum.</small></div>
-    <div class="field"><label for="probe">Probezeit</label><select id="probe"><option value="0">keine</option><option value="1" selected>1 Monat (gesetzlich)</option><option value="2">2 Monate</option><option value="3">3 Monate</option></select></div>
-    <div class="field"><label for="who">Wer kündigt?</label><select id="who"><option value="ag">Arbeitgeber</option><option value="an">Arbeitnehmer/in</option></select></div>
-    <div class="field"><label for="frist">Kündigungsfrist</label><select id="frist"><option value="0" selected>gesetzlich (Art. 335c OR)</option><option value="1">1 Monat (vertraglich)</option><option value="2">2 Monate (vertraglich)</option><option value="3">3 Monate (vertraglich)</option><option value="4">4 Monate (vertraglich)</option><option value="6">6 Monate (vertraglich)</option></select></div>
-    <div class="field"><label for="termin">Kündigungstermin</label><select id="termin"><option value="me" selected>auf Ende eines Monats</option><option value="any">auf jeden Tag (nur wenn vereinbart)</option></select></div>
-  </div>
-  <fieldset class="calc-opt"><legend>Krankheit oder Unfall der Arbeitnehmerin/des Arbeitnehmers (optional)</legend>
-    <p class="hint">Nur relevant, wenn der Arbeitgeber kündigt. Eine Arbeitsunfähigkeit eingeben; Schwangerschaft und Militärdienst sind nicht abgebildet.</p>
-    <div class="calc-grid">
-      <div class="field"><label for="au1">arbeitsunfähig ab</label><input type="date" id="au1"></div>
-      <div class="field"><label for="au2">bis und mit</label><input type="date" id="au2"></div>
-    </div>
-  </fieldset>
-  <button class="btn red" type="submit">Berechnen</button>
-</form>
-<div class="calc-result" id="res" hidden aria-live="polite"></div>
-"""
-
-KUENDIGUNG_JS = r"""
-$('f').addEventListener('submit',function(ev){ev.preventDefault();
-  var start=parseD($('start').value),notice=parseD($('notice').value);
-  if(!start||!notice){out('res','<p class="warn">Bitte Eintrittsdatum und Zugang der Kündigung eingeben.</p>');return;}
-  if(notice<start){out('res','<p class="warn">Die Kündigung ging vor Stellenantritt zu. Ob die Frist ab Zugang oder ab Stellenantritt läuft, wird von den Kantonen unterschiedlich gehandhabt. Dieser Fall wird hier nicht berechnet.</p>');return;}
-  var probe=+$('probe').value,who=$('who').value,fv=+$('frist').value,me=$('termin').value==='me'||fv===0;
-  var steps=[];var probeEnd=probe?addDays(addMonths(start,probe),-1):null;
-  if(probe&&notice<=probeEnd){
-    var end=addDays(notice,7);
-    steps.push('Die Kündigung ging am '+fmt(notice)+' und damit in der Probezeit zu (Probezeit bis '+fmt(probeEnd)+').');
-    steps.push('In der Probezeit gilt eine Frist von 7 Tagen auf jeden beliebigen Tag (Art. 335b Abs. 1 OR), sofern nichts anderes vereinbart ist.');
-    steps.push('Sperrfristen nach Art. 336c OR gelten in der Probezeit nicht.');
-    out('res','<p class="big">Letzter Arbeitstag: <b>'+fmt(end)+'</b></p><ol>'+steps.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><p class="hint">Hinweis: War die Person während der Probezeit krank, verlängert sich die Probezeit entsprechend (Art. 335b Abs. 3 OR). Das ist hier nicht berücksichtigt.</p>');return;}
-  var dj=dienstjahr(start,notice);var months=fv||(dj===1?1:(dj<=9?2:3));
-  steps.push('Zugang der Kündigung im '+dj+'. Dienstjahr (massgebend ist der Zugang).');
-  steps.push(fv?('Vertragliche Frist: '+months+(months===1?' Monat':' Monate')+'.'):('Gesetzliche Frist im '+dj+'. Dienstjahr: '+months+(months===1?' Monat':' Monate')+' auf Ende eines Monats (Art. 335c Abs. 1 OR).'));
-  var raw=addMonths(notice,months);var end=me?endOfMonth(raw):raw;
-  var fStart=me?addDays(addMonths(end,-months),1):addDays(notice,1);
-  if(me&&fStart<=notice){fStart=addDays(notice,1);}
-  steps.push('Ordentliches Ende: '+fmt(end)+' (Kündigungsfrist vom '+fmt(fStart)+' bis '+fmt(end)+').');
-  var au1=parseD($('au1').value),au2=parseD($('au2').value),extra='';
-  if(who==='ag'&&au1){
-    if(!au2||au2<au1){out('res','<p class="warn">Bitte bei der Arbeitsunfähigkeit ein gültiges Enddatum eingeben.</p>');return;}
-    var djAu=dienstjahr(start,au1);var dur=djAu===1?30:(djAu<=5?90:180);
-    var sEnd=addDays(au1,dur-1);if(au2<sEnd)sEnd=au2;
-    var inProbe=probe&&au1<=probeEnd;
-    if(inProbe){steps.push('Die Arbeitsunfähigkeit beginnt in der Probezeit; dort gelten keine Sperrfristen.');}
-    else if(notice>=au1&&notice<=sEnd){
-      out('res','<p class="big danger">Die Kündigung ist <b>nichtig</b>.</p><ol>'+steps.concat(['Die Kündigung ging während der Sperrfrist zu ('+fmt(au1)+' bis '+fmt(sEnd)+', '+dur+' Tage im '+djAu+'. Dienstjahr). Eine Kündigung zur Unzeit ist nichtig (Art. 336c Abs. 2 OR).','Sie muss nach Ablauf der Sperrfrist neu ausgesprochen werden.']).map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol>');return;}
-    else if(au1<=end&&sEnd>=fStart&&au1>notice){
-      var from=au1>fStart?au1:fStart;var remaining=diffDays(from,end)+1;var newEnd=addDays(sEnd,remaining);var finalEnd=me?endOfMonth(newEnd):newEnd;
-      steps.push('Sperrfrist im '+djAu+'. Dienstjahr: höchstens '+dur+' Tage (Art. 336c Abs. 1 lit. b OR). Sie dauert hier vom '+fmt(au1)+' bis '+fmt(sEnd)+'.');
-      steps.push('Bei Beginn der Sperrfrist waren noch '+remaining+' Tage der Kündigungsfrist offen. Sie laufen ab dem '+fmt(addDays(sEnd,1))+' weiter und enden am '+fmt(newEnd)+'.');
-      if(me&&+finalEnd!==+newEnd)steps.push('Weil das neue Ende nicht auf ein Monatsende fällt, verlängert sich das Arbeitsverhältnis bis zum nächsten Monatsende (Art. 336c Abs. 3 OR).');
-      end=finalEnd;extra='<p class="hint">Eine zweite Arbeitsunfähigkeit mit anderer Ursache kann eine weitere Sperrfrist auslösen. Rückfälle derselben Krankheit lösen keine neue Sperrfrist aus.</p>';
-    } else { steps.push('Die Arbeitsunfähigkeit fällt nicht in die Kündigungsfrist und verlängert sie deshalb nicht.'); }
-  } else if(who==='an'&&au1){ steps.push('Die Sperrfristen schützen nur vor Kündigungen durch den Arbeitgeber. Bei einer Kündigung durch die Arbeitnehmerin/den Arbeitnehmer verlängert eine Krankheit die Frist nicht.'); }
-  out('res','<p class="big">Letzter Arbeitstag: <b>'+fmt(end)+'</b></p><ol>'+steps.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol>'+extra);
-});
 """
 
 LOHNF_FORM = """
@@ -267,9 +204,11 @@ $('f').addEventListener('submit',function(ev){ev.preventDefault();
 });
 """
 
+import tools_kuendigung as _tk  # noqa: E402
+
 CALCS = {
     "brutto-netto": (LOHN_FORM, LOHN_JS, ["Art. 5 AHVG", "Art. 6quater AHVV", "Art. 3 AVIG", "Art. 91 UVG", "Art. 8 und 16 BVG", "kant. Familienzulagengesetze"]),
-    "kuendigung": (KUENDIGUNG_FORM, KUENDIGUNG_JS, ["Art. 335b OR", "Art. 335c OR", "Art. 336c OR", "BGE 134 III 354"]),
+    "kuendigung": (_tk.FORM, _tk.JS, ["Art. 335b OR", "Art. 335c OR", "Art. 336c OR", "BGE 134 III 354", "BGE 143 III 21", "BGE 148 III 126"]),
     "lohnfortzahlung": (LOHNF_FORM, LOHNF_JS, ["Art. 324a OR", "Art. 324b OR"]),
     "ferien": (FERIEN_FORM, FERIEN_JS, ["Art. 329a OR", "Art. 329b OR"]),
     "bvg": (BVG_FORM, BVG_JS, ["Art. 2 BVG", "Art. 7–8 BVG", "Art. 16 BVG"]),
