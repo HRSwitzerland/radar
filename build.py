@@ -2257,6 +2257,7 @@ def build_themes():
     up = "../"
     import tools
     import urteile
+    import faelle
     calc = {r[0]: r for r in tools.RECHNER}
     theme_cards = []
     cards = ""
@@ -2320,6 +2321,7 @@ def build_themes():
   {statistik.box(up, statistik.STAT_THEMEN[t["slug"]]) if (t["slug"] in statistik.STAT_THEMEN and not root) else ''}
   {f'<h2>Passender Rechner</h2><div class="tool-grid">{tools_html}</div>' if tools_html else ''}
   {theme_tool_links(t["slug"], "" if root else up)}
+  {faelle.theme_block(sys.modules[__name__], t["slug"], "" if root else up)}
   {urteile.theme_block(sys.modules[__name__], t["slug"], "" if root else up)}
   {praxis_theme_block(t["slug"], "" if root else up)}
   <p class="theme-note">Ohne Gewähr. Allgemeine Information, keine Rechtsberatung. Massgebend sind Gesetz, Vertrag, GAV und die Umstände des Einzelfalls. Stand: {d_short(t.get('stand') or DATA['updated'])}.</p>
@@ -2537,7 +2539,7 @@ def check():
 def main():
     check()
     check_contrast()
-    for d in ("artikel", "rubrik", "thema", "feeds", "meldungen", "ausgaben", "woche", "rechner", "praxis", "urteile", "software", "vorschau", "vorlagen", os.path.join("newsletter", "archiv")):
+    for d in ("artikel", "rubrik", "thema", "feeds", "meldungen", "ausgaben", "woche", "rechner", "praxis", "urteile", "software", "vorschau", "vorlagen", "kuendigung", os.path.join("newsletter", "archiv")):
         shutil.rmtree(os.path.join(ROOT, i18n.PREFIX + d), ignore_errors=True)
     build_home()
     build_news()
@@ -2577,6 +2579,8 @@ def main():
     urteile.build(sys.modules[__name__])
     import statistik
     statistik.build(sys.modules[__name__])
+    import faelle
+    faelle.build(sys.modules[__name__])
     import software
     software.build(sys.modules[__name__])
     build_tools_hub()

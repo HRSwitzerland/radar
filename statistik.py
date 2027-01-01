@@ -849,7 +849,7 @@ function hashLesen(){var h=location.hash.slice(1);if(h.indexOf('art=')<0)return 
  var x13=document.getElementById('es-13');if(x13)x13.checked=p.get('x13')==='1';var pzE=document.getElementById('es-pz');if(pzE)pzE.checked=p.get('pz')==='1';
  var Kh=document.getElementById('es-kfr');if(Kh){if(p.get('kf')!==null){Kh.value=p.get('kf');Kh.dataset.dirty='1';}else{delete Kh.dataset.dirty;}}
  var fa=(p.get('f')||'').split('.');[].forEach.call(f.querySelectorAll('input[name=fak]'),function(x){x.checked=fa.indexOf(x.value)>=0;});
- var n=0;p.forEach(function(v,k){if(k!=='art')n++;});return n?3:1;}
+ var n=0;p.forEach(function(v,k){if(k!=='art'&&k!=='s')n++;});if(p.get('s')==='1')return 1;return n?3:1;}
 function nachSetzen(){toggle();altHinweis();if(AHC&&FAN)AHC.checked=FAN.checked;var mr=chk('es-modus');if(mr)mr.dispatchEvent(new Event('change'));}
 function neu(){f.reset();var Kn=document.getElementById('es-kfr');if(Kn)delete Kn.dataset.dirty;touched=false;try{history.replaceState({esS:1},'',location.pathname+location.search);}catch(e){}nachSetzen();run();
  var t=document.getElementById('es-t-erg');if(t)tab(t.id);maxs=1;geh(1);}
@@ -1149,6 +1149,11 @@ def build_rechner(B_, R, K):
         genau_html = f"""<h2 id="genauigkeit">Wie oft gibt es nichts, und wie genau ist der Schätzer?</h2>
 <p><b>Oft gibt es gar nichts:</b> In rund {a6.get("nichts", 0)} Prozent der ausgewerteten Urteile zur missbräuchlichen Kündigung erhielt die gekündigte Person keine Entschädigung, weil das Gericht die Kündigung nicht als missbräuchlich beurteilte. Bei der fristlosen Kündigung war es rund {a7.get("nichts", 0)} Prozent: Dort hielt das Gericht die fristlose Kündigung für gerechtfertigt. Grundlage sind {a6.get("n", 0)} beziehungsweise {a7.get("n", 0)} Urteile des Bundesgerichts und kantonaler Gerichte. Der Ausgang wurde bei der missbräuchlichen Kündigung automatisch aus dem Urteilstext und dem Verfahrensausgang bestimmt, alle unsicheren Fälle von Hand am Urteilstext geprüft und gleichlautende Parallelfälle nur einmal gezählt; bei der fristlosen Kündigung wurde jedes Urteil von Hand geprüft. Weil vor allem strittige Fälle vor Gericht landen und veröffentlicht werden, ist das ein Richtwert, keine Wahrscheinlichkeit für den Einzelfall.</p>
 <p><b>Treffsicherheit:</b> Für jedes der {t6.get("n", 0) + t7.get("n", 0)} Urteile mit bezifferter Entschädigung hat der Schätzer das Ergebnis berechnet, ohne dieses Urteil zu kennen. Bei der missbräuchlichen Kündigung lag der tatsächliche Betrag in {t6.get("spanne", 0)} Prozent der Fälle in der angezeigten Spanne, bei der fristlosen in {t7.get("spanne", 0)} Prozent. Der wahrscheinlichste Wert lag im Mittel {str(t6.get("abw", 0)).replace(".", ",")} beziehungsweise {str(t7.get("abw", 0)).replace(".", ",")} Monatslöhne daneben. Dienstjahre, Alter und Umstände verbessern die Schätzung nur wenig: Gerichte entscheiden stark nach den Umständen des Einzelfalls. Der Schätzer zeigt deshalb den üblichen Rahmen, nicht den Betrag im konkreten Fall.</p>"""
+    import faelle
+    _F = faelle.daten()
+    faelle_html = (f'<h2 id="faelle">Typische Fälle</h2><p>Was bei Diebstahl, Konkurrenz, Krankheit, Schwangerschaft oder Stellenabbau gilt, wie Gerichte entschieden haben und wie der Check typische Varianten einschätzt:</p>'
+                   + '<div class="kf-cards">' + "".join(f'<a class="kf-card" href="{up}kuendigung/{x["slug"]}.html"><span class="kf-k">{e(faelle.TYP[x["typ"]])}</span><b>{e(x["short"])}</b><span>{e(x["kurz"])}</span></a>' for x in _F)
+                   + f'</div><p><a href="{up}kuendigung/index.html">Alle typischen Fälle im Überblick</a></p>') if _F else ""
     n = len(data)
     n336 = sum(1 for d in data if d["a"] == "336a")
     n337 = sum(1 for d in data if d["a"] == "337c")
@@ -1362,6 +1367,7 @@ def build_rechner(B_, R, K):
 <li><b>Kosten:</b> Bis zu einem Streitwert von CHF 30’000 sind arbeitsrechtliche Verfahren vor den kantonalen Gerichten kostenlos (Art. 114 ZPO); Anwaltskosten trägt man aber in der Regel selbst.</li>
 <li><b>Lohnbasis:</b> Gerechnet wird mit dem Bruttolohn, inklusive regelmässiger Lohnbestandteile wie dem anteiligen 13. Monatslohn.</li>
 </ul>
+{faelle_html}
 <h2 id="faq">Häufige Fragen</h2>
 <div class="faq">{faq_html}</div>
 <p>Alle Zahlen und die Methode findest du in der <a href="{up}urteile/statistik.html">Urteils-Statistik Arbeitsrecht</a>.</p>
