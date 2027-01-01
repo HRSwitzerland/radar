@@ -1794,3 +1794,10 @@ table.cmp.kf-amp td { width: 1%; min-width: 0; white-space: nowrap; }
 .calc-table.kf-sperr th, .calc-table.kf-sperr td { text-align: left; }
 .calc-table.kf-sperr td:nth-child(2) { white-space: nowrap; }
 @media (max-width: 560px) { .calc-table.kf-sperr thead { display: none; } .calc-table.kf-sperr, .calc-table.kf-sperr tbody, .calc-table.kf-sperr tr, .calc-table.kf-sperr th, .calc-table.kf-sperr td { display: block; width: auto; } .calc-table.kf-sperr tr { border-bottom: 1px solid var(--line); padding: 8px 0; } .calc-table.kf-sperr th, .calc-table.kf-sperr td { border: 0; padding: 2px 12px; } .calc-table.kf-sperr td:last-child { color: var(--muted); font-size: .88rem; } }
+
+/* Infotexte unterhalb der Rechner: etwas kleiner als Artikeltext, damit der Rechner im Vordergrund bleibt */
+.calc-page > p:not(.es-kurz):not(.lead), .calc-page > ul > li, .calc-page > ol > li { font-size: 16px; line-height: 1.7; }
+.calc-page > h2 { font-size: 1.35rem; margin-top: 34px; }
+.calc-page > h3 { font-size: 1.1rem; }
+.calc-page .faq-item summary { font-size: 16.5px; }
+.calc-page .faq-item p { font-size: 15.5px; line-height: 1.65; }
